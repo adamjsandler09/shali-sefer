@@ -1,0 +1,1004 @@
+{
+ "ref": "Tosafot on Berakhot 34a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מהיכן הוא מתחיל מתחלת הברכה שטעה בה",
+   "literal": "From where does he begin? From the beginning of the bracha in which he erred",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "- ירושלמי בטיטי אשתתק באופנים אתון שיילון",
+   "literal": "- Yerushalmi: Bitiyi fell silent at \"the Ofanim\"; they came and asked",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "לר' בון אמר להו בשם ריב\"ל זה",
+   "literal": "Rabbi Bun; he said to them in the name of Rabbi Yehoshua ben Levi: this one",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "שעבר תחתיו יתחיל ממקום שפסק ופריך והתנן",
+   "literal": "who passes in his place begins from the place where he stopped. And it asks: but we learned,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "מתחיל מתחלת הברכה שטעה בה אמר להו",
+   "literal": "\"he begins from the beginning of the bracha in which he erred\"? He said to them:",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 44,
+   "he": "מכיון דעניתון קדושת השם כמי שהוא תחלת הברכה דמי:",
+   "literal": "since you answered the Kedushah of the Name, it is as if it is the beginning of the bracha:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא יענה אמן אחר הכהנים מפני הטרוף",
+   "literal": "He should not answer Amen after the Kohanim because of the confusion",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "- תימה תיפוק ליה דמפסיק תפלה אם",
+   "literal": "- it is astonishing: let him derive it from the fact that he interrupts the Tefillah if",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "עונה אמן וי\"ל מאחר שלא אמר האי",
+   "literal": "he answers Amen. And one can say: since he did not say this",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "טעמא ש\"מ דעניית אמן לא חשיב ליה",
+   "literal": "reason, learn from it that answering Amen is not considered",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "הפסקה מאחר שצורך תפלה הוא אבל לקרות",
+   "literal": "an interruption, since it is a need of the Tefillah. But to call",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "כהנים לדוכן אומר ר\"ת שאין ש\"צ יכול",
+   "literal": "the Kohanim to the duchan, Rabbeinu Tam says that the shliach tzibbur cannot",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "לקוראם דחשיב הפסקה לתפלה אם קוראם אלא",
+   "literal": "call them, for it is considered an interruption of the Tefillah if he calls them; rather",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "אחד מבני הקהל קוראם והא דאמרינן בסוטה",
+   "literal": "one of the members of the congregation calls them. And that which we say in Sotah,",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 56,
+   "to": 62,
+   "he": "פ' אלו נאמרים (סוטה ד' לח.)",
+   "literal": "chapter Elu Ne'emarin (Sotah 38a),",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 62,
+   "to": 69,
+   "he": "לשנים קורא כהנים וכו' לאו אשליח צבור",
+   "literal": "\"for two, he calls 'Kohanim'\" etc., does not refer to the shliach tzibbur",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 69,
+   "to": 76,
+   "he": "קאי אלא אחזן כדתניא בספרי (פרשת נשא)",
+   "literal": "but to the chazzan, as it is taught in the Sifrei (Parshas Naso):",
+   "note": ""
+  },
+  {
+   "id": "2_0.11",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 76,
+   "to": 83,
+   "he": "אמור להם מלמד שהחזן אומר להם אמרו",
+   "literal": "\"Say to them\" – this teaches that the chazzan says to them \"Say.\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.12",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 83,
+   "to": 90,
+   "he": "וחזן לאו היינו שליח צבור דחזן היינו",
+   "literal": "And the chazzan is not the shliach tzibbur, for the chazzan is",
+   "note": ""
+  },
+  {
+   "id": "2_0.13",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 90,
+   "to": 97,
+   "he": "המתעסק בצרכי צבור וכן משמע נמי בסוטה",
+   "literal": "the one who busies himself with the needs of the congregation. And so too it is implied in Sotah",
+   "note": ""
+  },
+  {
+   "id": "2_0.14",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 97,
+   "to": 104,
+   "he": "(ד' לט:) דלאו אשליח צבור קאי דמעיקרא",
+   "literal": "(39b) that it does not refer to the shliach tzibbur, for at first",
+   "note": ""
+  },
+  {
+   "id": "2_0.15",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 104,
+   "to": 111,
+   "he": "קאמר אין הכהנים רשאין להתחיל בברכה עד",
+   "literal": "it says, \"The Kohanim are not permitted to begin the bracha until",
+   "note": ""
+  },
+  {
+   "id": "2_0.16",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 111,
+   "to": 118,
+   "he": "שיכלה הדבור מפי הקורא פי' הקורא כהנים",
+   "literal": "the speech is finished from the mouth of the caller,\" explained: the one who calls \"Kohanim,\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.17",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 118,
+   "to": 125,
+   "he": "ואח\"כ אומר אין שליח צבור רשאי וכו'",
+   "literal": "and afterward it says, \"the shliach tzibbur is not permitted\" etc.,",
+   "note": ""
+  },
+  {
+   "id": "2_0.18",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 125,
+   "to": 132,
+   "he": "משמע דשנים הם ויש שהיו רוצים לומר",
+   "literal": "implying that they are two. And there are some who wanted to say",
+   "note": ""
+  },
+  {
+   "id": "2_0.19",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 132,
+   "to": 139,
+   "he": "דכמו כן אין ש\"צ רשאי להקרות יברכך",
+   "literal": "that likewise the shliach tzibbur is not permitted to prompt \"Yevarechecha\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.20",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 139,
+   "to": 146,
+   "he": "לכהנים דכמו כן הוי הפסקה אמנם רבינו",
+   "literal": "to the Kohanim, for likewise it is an interruption. However Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "2_0.21",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 146,
+   "to": 153,
+   "he": "יהודה פי' דבהדיא יש במדרש טעמי יתרות",
+   "literal": "Yehuda explained that explicitly there is in the Midrash of reasons of extra",
+   "note": ""
+  },
+  {
+   "id": "2_0.22",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 153,
+   "to": 160,
+   "he": "וחסרות אמור להם מלמד ששליח צבור אומר",
+   "literal": "and missing letters: \"Say to them\" – this teaches that the shliach tzibbur says",
+   "note": ""
+  },
+  {
+   "id": "2_0.23",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 160,
+   "to": 167,
+   "he": "להם על כל דבור ודבור וכן יש",
+   "literal": "to them each and every word. And so there are some",
+   "note": ""
+  },
+  {
+   "id": "2_0.24",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 167,
+   "to": 174,
+   "he": "שרוצים להתיר לשליח צבור עצמו לקרות כהנים",
+   "literal": "who want to permit the shliach tzibbur himself to call \"Kohanim,\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.25",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 174,
+   "to": 181,
+   "he": "אפילו לפי' ר\"ת דמה דפי' דהויא הפסקה",
+   "literal": "even according to the explanation of Rabbeinu Tam, for what he explained that it is an interruption,",
+   "note": ""
+  },
+  {
+   "id": "2_0.26",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 181,
+   "to": 188,
+   "he": "היינו דוקא בימיהם מיד כשסיימו ברכת הודאה",
+   "literal": "that is specifically in their days: immediately when they finished the bracha of thanksgiving",
+   "note": ""
+  },
+  {
+   "id": "2_0.27",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 188,
+   "to": 195,
+   "he": "לא היו אומרים או\"א ברכנו בברכה כדמשמע",
+   "literal": "they would not say \"Our God and God of our fathers, bless us with the blessing,\" as is implied",
+   "note": ""
+  },
+  {
+   "id": "2_0.28",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 195,
+   "to": 202,
+   "he": "בסוטה (שם) דקאמר אין הקורא רשאי לקרות",
+   "literal": "in Sotah (there), that it says, \"the caller is not permitted to call",
+   "note": ""
+  },
+  {
+   "id": "2_0.29",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 202,
+   "to": 209,
+   "he": "כהנים עד שיכלה אמן מפי הצבור פי'",
+   "literal": "'Kohanim' until the Amen is finished from the mouth of the congregation,\" explained:",
+   "note": ""
+  },
+  {
+   "id": "2_0.30",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 209,
+   "to": 216,
+   "he": "אמן שעונין בסיום ברכת הודאה אלמא משמע",
+   "literal": "the Amen that they answer at the end of the bracha of thanksgiving; evidently it implies",
+   "note": ""
+  },
+  {
+   "id": "2_0.31",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 216,
+   "to": 223,
+   "he": "שלא היו אומרים אלא כהנים מיד אבל",
+   "literal": "that they would say only \"Kohanim\" immediately. But",
+   "note": ""
+  },
+  {
+   "id": "2_0.32",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 223,
+   "to": 230,
+   "he": "עכשיו שהורגלו לומר אלהינו בלשון ברכה ותפלה",
+   "literal": "now that they are accustomed to say \"Our God\" in the language of blessing and prayer,",
+   "note": ""
+  },
+  {
+   "id": "2_0.33",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 230,
+   "to": 237,
+   "he": "אין זו הפסק דלא גרע מעניית אמן",
+   "literal": "this is not an interruption, for it is no worse than answering Amen",
+   "note": ""
+  },
+  {
+   "id": "2_0.34",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 237,
+   "to": 242,
+   "he": "דהכא דלא חשיבא הפסק כדפרישית:",
+   "literal": "here, which is not considered an interruption, as I explained:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אמצעיות אין להן סדר - פי' בקונטרס",
+   "literal": "The middle ones have no order - Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "ואם דלג ברכה אחת ואחר כך נזכר",
+   "literal": "and if he skipped one bracha and afterward remembered",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 20,
+   "he": "בה שלא במקומה אומרה במקום שנזכר.",
+   "literal": "it not in its place, he says it in the place where he remembered.",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 27,
+   "he": "ולא נהירא דהא תנן במגילה (פ\"ב ד'",
+   "literal": "And this is not clear, for we learned in Megillah (chapter 2,",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 27,
+   "to": 34,
+   "he": "יז.) הקורא את המגילה למפרע לא יצא",
+   "literal": "17a): one who reads the Megillah out of order has not fulfilled his obligation,",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 34,
+   "to": 41,
+   "he": "ותניא (שם) וכן בהלל וכן בק\"ש וכן",
+   "literal": "and it is taught (there): and so with Hallel, and so with Kriyas Shema, and so",
+   "note": ""
+  },
+  {
+   "id": "6_0.6",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 41,
+   "to": 48,
+   "he": "בתפלה לכך נראה כפירוש רשב\"ם ורב אלפס",
+   "literal": "with the Tefillah. Therefore it seems like the explanation of the Rashbam and Rav Alfas,",
+   "note": ""
+  },
+  {
+   "id": "6_0.7",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 48,
+   "to": 55,
+   "he": "דאין להן סדר דקאמר היינו שיתחיל במקום",
+   "literal": "that \"they have no order\" which it says means that he begins at the place",
+   "note": ""
+  },
+  {
+   "id": "6_0.8",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 55,
+   "to": 62,
+   "he": "שדלג הברכה ומשם ואילך יאמר הכל על",
+   "literal": "where he skipped the bracha, and from there onward he says everything in",
+   "note": ""
+  },
+  {
+   "id": "6_0.9",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 62,
+   "to": 69,
+   "he": "הסדר אבל ודאי לא יתחיל באתה חונן",
+   "literal": "order; but certainly he does not begin at \"You graciously grant,\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.10",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 69,
+   "to": 76,
+   "he": "כמו בג' ראשונות וג' אחרונות שחוזר לראש",
+   "literal": "as with the first three and the last three, where he returns to the beginning.",
+   "note": ""
+  },
+  {
+   "id": "6_0.11",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 76,
+   "to": 83,
+   "he": "וראיה מדתניא בתוספתא דמכילתין הקורא את שמע",
+   "literal": "And a proof is from what is taught in the Tosefta of our tractate: one who reads Shema",
+   "note": ""
+  },
+  {
+   "id": "6_0.12",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 83,
+   "to": 90,
+   "he": "והשמיט בה פסוק אחד לא יקרא אותו",
+   "literal": "and omitted one verse in it should not read that",
+   "note": ""
+  },
+  {
+   "id": "6_0.13",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 90,
+   "to": 97,
+   "he": "פסוק בפני עצמו אלא מתחיל מאותו פסוק",
+   "literal": "verse by itself, but begins from that verse",
+   "note": ""
+  },
+  {
+   "id": "6_0.14",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 97,
+   "to": 104,
+   "he": "ואילך וגומר עד סופה ותניא נמי בפ\"ב",
+   "literal": "onward and finishes until its end. And it is also taught in chapter 2",
+   "note": ""
+  },
+  {
+   "id": "6_0.15",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 104,
+   "to": 107,
+   "he": "דמגילה (ד' יח:)",
+   "literal": "of Megillah (18b)",
+   "note": ""
+  },
+  {
+   "id": "6_0.16",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 107,
+   "to": 114,
+   "he": "שאם השמיט פסוק א' במגילה שקורא על",
+   "literal": "that if he omitted one verse in the Megillah, he reads in",
+   "note": ""
+  },
+  {
+   "id": "6_0.17",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 114,
+   "to": 121,
+   "he": "הסדר מאותו פסוק ואילך והתם משוי תפלה",
+   "literal": "order from that verse onward; and there it equates Tefillah",
+   "note": ""
+  },
+  {
+   "id": "6_0.18",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 121,
+   "to": 128,
+   "he": "למגילה לענין הך מילתא כדפרישית ובה\"ג פסק",
+   "literal": "to Megillah regarding this matter, as I explained. And the Halachos Gedolos ruled",
+   "note": ""
+  },
+  {
+   "id": "6_0.19",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 128,
+   "to": 135,
+   "he": "כרב אסי דאמר אמצעיות אין להן סדר",
+   "literal": "like Rav Assi, who says the middle ones have no order:",
+   "note": ""
+  },
+  {
+   "id": "6_0.20",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 135,
+   "to": 142,
+   "he": "חדא דרב הונא כתלמיד לגבי רב אסי",
+   "literal": "one, that Rav Huna is like a student relative to Rav Assi,",
+   "note": ""
+  },
+  {
+   "id": "6_0.21",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 142,
+   "to": 149,
+   "he": "כדאמרינן בכמה מקומות אמר רב הונא אמר",
+   "literal": "as we say in several places, \"Rav Huna said in the name of",
+   "note": ""
+  },
+  {
+   "id": "6_0.22",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 149,
+   "to": 156,
+   "he": "רב אסי ועוד דלרב הונא צריך לדחוק",
+   "literal": "Rav Assi\"; and further, that according to Rav Huna one must strain",
+   "note": ""
+  },
+  {
+   "id": "6_0.23",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 156,
+   "to": 163,
+   "he": "ולשנויי מתני' דכולהו חדא ברכתא נינהו ואשנויי",
+   "literal": "and answer the Mishnah that they are all one bracha, and on strained",
+   "note": ""
+  },
+  {
+   "id": "6_0.24",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 163,
+   "to": 170,
+   "he": "דחיקי לא ניקום ונסמוך ועוד דרב אסי",
+   "literal": "answers we do not rise and rely; and further, that Rav Assi",
+   "note": ""
+  },
+  {
+   "id": "6_0.25",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 170,
+   "to": 177,
+   "he": "ורב ששת קיימי בחד שיטתא ועוד דבשל",
+   "literal": "and Rav Sheshes stand in one approach; and further, that in a matter of",
+   "note": ""
+  },
+  {
+   "id": "6_0.26",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 177,
+   "to": 184,
+   "he": "סופרים הלך אחר המיקל וא\"כ אדם שטעה",
+   "literal": "Sofrim follow the lenient one. And if so, a person who erred",
+   "note": ""
+  },
+  {
+   "id": "6_0.27",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 184,
+   "to": 191,
+   "he": "ודלג ברכה אחת באמצעיות או שלא אמר",
+   "literal": "and skipped one bracha in the middle ones, or did not say",
+   "note": ""
+  },
+  {
+   "id": "6_0.28",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 191,
+   "to": 198,
+   "he": "המלך המשפט בין ר\"ה ליוה\"כ דקי\"ל בפ\"ק",
+   "literal": "\"the King of judgment\" between Rosh Hashanah and Yom Kippur, which we hold in the first chapter",
+   "note": ""
+  },
+  {
+   "id": "6_0.29",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 198,
+   "to": 205,
+   "he": "(דף יב:) דמחזירין אותו לא יחזור לאתה",
+   "literal": "(12b) that they make him go back – he does not return to \"You graciously",
+   "note": ""
+  },
+  {
+   "id": "6_0.30",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 205,
+   "to": 212,
+   "he": "חונן אלא לאותה ברכה שדלג ומשם ואילך",
+   "literal": "grant,\" but to that bracha that he skipped, and from there onward",
+   "note": ""
+  },
+  {
+   "id": "6_0.31",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 212,
+   "to": 219,
+   "he": "יאמר על הסדר כדפי' רשב\"ם והיכא שטעה",
+   "literal": "he says in order, as the Rashbam explained. And where he erred",
+   "note": ""
+  },
+  {
+   "id": "6_0.32",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 219,
+   "to": 226,
+   "he": "בג' ראשונות כגון שטעה בחתימתן או לא",
+   "literal": "in the first three, for example he erred in their conclusions, or did not",
+   "note": ""
+  },
+  {
+   "id": "6_0.33",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 226,
+   "to": 233,
+   "he": "הזכיר בין ר\"ה ליוה\"כ בברכת אבות זכרנו",
+   "literal": "mention between Rosh Hashanah and Yom Kippur in the bracha of Avos \"Remember us,\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.34",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 233,
+   "to": 240,
+   "he": "או בתחיית המתים מי כמוך או שלא",
+   "literal": "or in Techiyas HaMeisim \"Who is like You,\" or did not",
+   "note": ""
+  },
+  {
+   "id": "6_0.35",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 240,
+   "to": 247,
+   "he": "אמר המלך הקדוש חוזר לראשונה והיכא שטעה",
+   "literal": "say \"the holy King,\" he returns to the first. And where he erred",
+   "note": ""
+  },
+  {
+   "id": "6_0.36",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 247,
+   "to": 254,
+   "he": "בשלש אחרונות כגון שטעה כמו כן בחתימתן",
+   "literal": "in the last three, for example he erred likewise in their conclusions,",
+   "note": ""
+  },
+  {
+   "id": "6_0.37",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 254,
+   "to": 261,
+   "he": "או שלא הזכיר בין ראש השנה ליוה\"כ",
+   "literal": "or did not mention between Rosh Hashanah and Yom Kippur",
+   "note": ""
+  },
+  {
+   "id": "6_0.38",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 261,
+   "to": 268,
+   "he": "בשים שלום בספר חיים טובים או וכתוב",
+   "literal": "in Sim Shalom \"in the book of good life,\" or \"and inscribe",
+   "note": ""
+  },
+  {
+   "id": "6_0.39",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 268,
+   "to": 275,
+   "he": "לחיים טובים בהודאה חוזר לעבודה וטעמא דכיון",
+   "literal": "for good life\" in Hoda'ah, he returns to Avodah. And the reason: since",
+   "note": ""
+  },
+  {
+   "id": "6_0.40",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 275,
+   "to": 280,
+   "he": "שכולה שבח הוי כברכה א'.",
+   "literal": "it is all praise, it is like one bracha.",
+   "note": ""
+  },
+  {
+   "id": "6_0.41",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 280,
+   "to": 287,
+   "he": "ותענית צבור שש\"צ קובע ברכה לעצמו שאומר",
+   "literal": "And a public fast, when the shliach tzibbur establishes a bracha by itself, that he says",
+   "note": ""
+  },
+  {
+   "id": "6_0.42",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 287,
+   "to": 294,
+   "he": "עננו בין גואל לרופא אם שכחה ונזכר",
+   "literal": "\"Answer us\" between \"Redeemer\" and \"Healer\" – if he forgot it and remembered",
+   "note": ""
+  },
+  {
+   "id": "6_0.43",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 294,
+   "to": 301,
+   "he": "בה קודם סיום תפלה אין מחזירין אותו",
+   "literal": "it before the end of the Tefillah, they do not make him go back,",
+   "note": ""
+  },
+  {
+   "id": "6_0.44",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 301,
+   "to": 308,
+   "he": "כיון שהיה צריך לחזור ולומר על הסדר",
+   "literal": "since he would need to return and say in order",
+   "note": ""
+  },
+  {
+   "id": "6_0.45",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 308,
+   "to": 315,
+   "he": "כפי' רשב\"ם א\"כ הויא ברכה לבטלה אם",
+   "literal": "according to the explanation of the Rashbam; if so it would be a bracha in vain if",
+   "note": ""
+  },
+  {
+   "id": "6_0.46",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 315,
+   "to": 322,
+   "he": "מחזירין אותו אבל לפי' הקונטרס היה אומרה",
+   "literal": "they make him go back. But according to Rashi's explanation he would say it",
+   "note": ""
+  },
+  {
+   "id": "6_0.47",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 322,
+   "to": 328,
+   "he": "במקום שנזכר ואין כאן ברכה לבטלה:",
+   "literal": "in the place where he remembered, and there is no bracha in vain here:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אל ישאל אדם צרכיו לא בג' ראשונות",
+   "literal": "A person should not request his needs, not in the first three",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ולא בג' אחרונות - פי' ר\"ח ורבינו",
+   "literal": "and not in the last three - Rabbeinu Chananel and Rabbeinu explained:",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "האי דוקא ליחיד אבל צרכי צבור שואלין",
+   "literal": "this is specifically for an individual, but the needs of the congregation one requests;",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "ולכך אנו אומרים זכרנו וקרובץ ויעלה ויבא",
+   "literal": "and therefore we say \"Remember us\" and the krovetz and \"Ya'aleh v'Yavo\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "בהם ותדע דדוקא יחיד קאמר שהרי עיקר",
+   "literal": "in them. And know that it says specifically an individual, for the essence",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 40,
+   "he": "ברכות אחרונות צרכי צבור הם:",
+   "literal": "of the last brachos are the needs of the congregation:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מלמדין אותו שלא ישחה - וא\"ת וישחה",
+   "literal": "They teach him that he should not bow - and if you will say: let him bow,",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ומה בכך וי\"ל שלא יבא לעקור דברי",
+   "literal": "and what of it? And one can say: so that he not come to uproot the words",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "חכמים שלא יאמרו כל אחד מחמיר כמו",
+   "literal": "of the Sages, that they should not say each one is stringent as",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 29,
+   "he": "שהוא רוצה ואין כאן תקנת חכמי' וחיישינן ליוהרא:",
+   "literal": "he wishes and there is no enactment of the Sages here; and we are concerned for arrogance:",
+   "note": ""
+  }
+ ]
+}

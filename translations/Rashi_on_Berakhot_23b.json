@@ -1,0 +1,1044 @@
+{
+ "ref": "Rashi on Berakhot 23b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "ננטרן – ישמרוני אכניסם עמי וישמרוני מן המזיקין:",
+   "literal": "They should guard me – let them guard me; I will bring them in with me and they will guard me from the damagers:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "לא יאחוז בידו וכו' ויתפלל – שאין",
+   "literal": "He should not hold in his hand etc. and pray – for his",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "דעתו מיושבת עליו בתפלה שהרי לבו תמיד",
+   "literal": "mind is not settled on him in the Tefillah, since his heart is always",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 18,
+   "he": "עליהן שלא יפלו מידו:",
+   "literal": "on them, that they not fall from his hand:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "ולא יישן בהן – שמא יפיח:",
+   "literal": "And he should not sleep in them – perhaps he will pass wind:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "הרי אלו כיוצא בהן – לענין תפלה",
+   "literal": "These are like them – regarding Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "שדואג עליהן שלא תפול הסכין ותזיקנו והקערה",
+   "literal": "that he worries about them, that the knife not fall and harm him, and the bowl",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "תשפך והמעות יאבדו והככר יטנף:",
+   "literal": "spill, and the coins be lost, and the loaf become dirty:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לית הלכתא כי הא מתניתא – דקתני",
+   "literal": "The halachah is not like this baraita – which teaches",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "לא ישתין בתפילין:",
+   "literal": "he should not urinate in tefillin:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דבית שמאי היא – דאמרי לעיל מניחן",
+   "literal": "It is Beis Shammai – who said above he places them",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 15,
+   "he": "בחלון הסמוך לרשות הרבים ולא יכניסם בידו ויכנס:",
+   "literal": "in the window near the public domain, and he should not bring them in his hand and enter:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דאי בית הלל – הא אמרי לעיל",
+   "literal": "For if Beis Hillel – they said above",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "אוחזן בידו ונכנס:",
+   "literal": "he holds them in his hand and enters:",
+   "note": ""
+  },
+  {
+   "id": "2_3.0",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "בית הכסא עראי – כגון להשתין שאין",
+   "literal": "A temporary bathroom – such as to urinate, for",
+   "note": ""
+  },
+  {
+   "id": "2_3.1",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "אדם הולך בשבילם לבית הכסא והפעם הזאת",
+   "literal": "a person does not go to the bathroom for them, and this time",
+   "note": ""
+  },
+  {
+   "id": "2_3.2",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 14,
+   "to": 20,
+   "he": "נעשה המקום הזה בית הכסא תחלה:",
+   "literal": "this place becomes a bathroom for the first time:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "שהתרתי לך כאן – בבית הכסא קבוע:",
+   "literal": "That I permitted to you here – in a fixed bathroom:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אסרתי לך כאן – בבית הכסא עראי:",
+   "literal": "I forbade to you here – in a temporary bathroom:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מאי לאו תפילין – שאמרו בית הלל",
+   "literal": "Is it not tefillin – that Beis Hillel said",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "אוחזן בידו ונכנס לבית הכסא קבוע ולהשתין",
+   "literal": "he holds them in his hand and enters a fixed bathroom, and to urinate",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "בהם אסרו כדמפרש טעמא לקמן:",
+   "literal": "in them they forbade, as the reason is explained later:",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הא לא שרו – בבית הכסא קבוע:",
+   "literal": "Here they did not permit – in a fixed bathroom:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כי תניא ההיא – לאו לענין תפילין",
+   "literal": "When that was taught – it was not taught regarding tefillin,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "תניא אלא לענין גלוי טפח וטפחיים דלגדולים",
+   "literal": "but regarding uncovering a tefach and two tefachim, that for the major kind",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אינו מגלה אלא טפח ולקטנים מגלה טפחיים",
+   "literal": "he uncovers only a tefach and for the minor kind he uncovers two tefachim,",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "ועלה קאי גלוי טפחיים שהתרתי לך כאן",
+   "literal": "and on that stands: uncovering two tefachim that I permitted to you here,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 31,
+   "he": "אסרתי לך כאן:",
+   "literal": "I forbade to you here:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "לאחריו טפח – ולא יותר משום צניעות:",
+   "literal": "Behind him a tefach – and not more, because of modesty:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "ולפניו טפחיים – משום קילוח מי רגלים הנתזין למרחוק:",
+   "literal": "And in front of him two tefachim – because of the stream of urine that sprays far:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מאי לאו כו' – והיינו דקאמר לעיל",
+   "literal": "Is it not etc. – and this is what it says above,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "דברים שהתרתי לך בבית הכסא עראי אסרתי לך בקבוע:",
+   "literal": "things that I permitted to you in a temporary bathroom I forbade to you in a fixed one:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אידי ואידי בגדולים – ומתוך שהוא",
+   "literal": "Rather, both this and that are for the major kind – and since he",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דוחק עצמו לגדולים הוא בא לידי קטנים",
+   "literal": "strains himself for the major kind, he comes to the minor kind;",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "הלכך באיש מלאחריו טפח ומלפניו טפחיים ובאשה",
+   "literal": "therefore for a man, behind him a tefach and in front of him two tefachim, and for a woman",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "מלפניה ולא כלום והכי קאמר הא דלעיל",
+   "literal": "in front of her nothing at all; and this is what it says, that which is above,",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "דברים שאסרתי לך באשה התרתי לך באיש:",
+   "literal": "things that I forbade to you for a woman I permitted to you for a man:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אי הכי – דלענין טפח וטפחיים קתני",
+   "literal": "If so – that it teaches regarding a tefach and two tefachim,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דברים שהתרתי לך כאן אסרתי לך כאן:",
+   "literal": "things that I permitted to you here I forbade to you here:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הא דקתני עלה – בסיפא דידה וזה",
+   "literal": "That which it teaches on it – in its end: and this",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "הוא ק\"ו שאין עליו תשובה בדבר הזה",
+   "literal": "is a kal vachomer that has no answer; in this matter",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "יש לך להשיבני ק\"ו ואין לי עליו",
+   "literal": "you have a kal vachomer to answer me and I have no",
+   "note": ""
+  },
+  {
+   "id": "7_1.3",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "תשובה להחזיר לך אי אמרת בשלמא בתפילין",
+   "literal": "answer to return to you. It is well if you say it speaks of tefillin,",
+   "note": ""
+  },
+  {
+   "id": "7_1.4",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "קאמר וכדאמרן וב\"ה היא היינו דקתני דיש",
+   "literal": "and as we said, and it is Beis Hillel; that is why it teaches that there is",
+   "note": ""
+  },
+  {
+   "id": "7_1.5",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "כאן להקשות קל וחומר השתא בית הכסא",
+   "literal": "here to ask a kal vachomer: now that a fixed bathroom",
+   "note": ""
+  },
+  {
+   "id": "7_1.6",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "קבוע שרי בית הכסא עראי מיבעיא ואין",
+   "literal": "is permitted, is it necessary to say a temporary bathroom? And I have no",
+   "note": ""
+  },
+  {
+   "id": "7_1.7",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "לי תשובה להשיבך עליו אלא אי אמרת",
+   "literal": "answer to answer you on it; but if you say",
+   "note": ""
+  },
+  {
+   "id": "7_1.8",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 56,
+   "to": 64,
+   "he": "לענין טפח וטפחיים מאי ק\"ו יש להקשות כאן:",
+   "literal": "regarding a tefach and two tefachim, what kal vachomer is there to ask here:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אורחא דמילתא הכי הוא – שהאיש צריך",
+   "literal": "The way of the matter is so – that the man needs",
+   "note": ""
+  },
+  {
+   "id": "7_2.1",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "לגלות לפניו ולא האשה:",
+   "literal": "to uncover in front of him, and not the woman:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "תיובתא דרבא אמר רב ששת – דאמר",
+   "literal": "A refutation of Rava said Rav Sheshes – who said",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בית שמאי היא ולא בית הלל דאם",
+   "literal": "it is Beis Shammai and not Beis Hillel, for if",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "כן לא משכחת מידי לאוקמה הך ברייתא",
+   "literal": "so, you do not find anything to establish this baraita,",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 29,
+   "he": "דקתני מאי שהתרתי לך כאן אסרתי לך כאן:",
+   "literal": "which teaches what I permitted to you here I forbade to you here:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "דליכא ניצוצות – שיהא צריך לשפשפן בימינו מעל רגליו:",
+   "literal": "That there are no drops – that he would need to wipe them with his right hand off his legs:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "בית הכסא עראי – לקטנים:",
+   "literal": "A temporary bathroom – for the minor kind:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "דאיכא ניצוצות – הניתזין על גבי רגליו",
+   "literal": "That there are drops – that spray on his legs,",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "ואמרינן במסכת יומא (דף ל.)",
+   "literal": "and we say in Maseches Yoma (30a)",
+   "note": ""
+  },
+  {
+   "id": "10_2.2",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 12,
+   "to": 19,
+   "he": "מצוה לשפשפן שאסור לאדם שיצא בניצוצות שעל",
+   "literal": "it is a mitzvah to wipe them, for it is forbidden for a person to go out with drops that are on",
+   "note": ""
+  },
+  {
+   "id": "10_2.3",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 19,
+   "to": 26,
+   "he": "גבי רגליו שמא יראה ככרות שפכה ונמצא",
+   "literal": "his legs, perhaps he will appear as one with a severed organ, and he is found",
+   "note": ""
+  },
+  {
+   "id": "10_2.4",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 26,
+   "to": 33,
+   "he": "מוציא לעז על בניו שהם ממזרים הילכך",
+   "literal": "spreading slander on his children that they are mamzerim; therefore",
+   "note": ""
+  },
+  {
+   "id": "10_2.5",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 33,
+   "to": 38,
+   "he": "אי אפשר לאחוז תפילין בידו:",
+   "literal": "it is impossible to hold tefillin in his hand:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "הא מילתא – דתפילין דבית הכסא עראי וקבוע:",
+   "literal": "This matter – of tefillin in a temporary and fixed bathroom:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "תיתי לה בתורת טעמא – להתיר בבית",
+   "literal": "Let it come by way of a reason – to permit in a fixed",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "הכסא קבוע את האסור בבית הכסא עראי",
+   "literal": "bathroom that which is forbidden in a temporary bathroom,",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "משום טעמא דניצוצות:",
+   "literal": "because of the reason of drops:",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "דאי אתיא לה בתורת ק\"ו – לומר",
+   "literal": "For if it came by way of a kal vachomer – to say",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "דין הוא להקל בבית הכסא עראי קל",
+   "literal": "it is logical to be lenient in a temporary bathroom which is light,",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "ולהחמיר בבית הכסא חמור ולא תזול בתר",
+   "literal": "and to be stringent in a bathroom which is severe, and you would not go after",
+   "note": ""
+  },
+  {
+   "id": "12_2.3",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "טעמא אלא בתר חומרא וקולא ואנן עבדינן",
+   "literal": "the reason but after stringency and leniency, and we do",
+   "note": ""
+  },
+  {
+   "id": "12_2.4",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "איפכא אין לי עליו מה להשיבך שאין",
+   "literal": "the opposite, I have nothing to answer you on it, for I do not",
+   "note": ""
+  },
+  {
+   "id": "12_2.5",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "לי למצוא שיהא בשום מקום בית הכסא",
+   "literal": "have to find that anywhere a temporary bathroom",
+   "note": ""
+  },
+  {
+   "id": "12_2.6",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 42,
+   "to": 49,
+   "he": "עראי חמור מן הקבוע שאוכל להשיבך אם",
+   "literal": "is more severe than the fixed one, so that I could answer you: if",
+   "note": ""
+  },
+  {
+   "id": "12_2.7",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 49,
+   "to": 56,
+   "he": "התרתי בקבוע שהוא קל בדבר פלוני נתיר",
+   "literal": "I permitted in the fixed one, which is light in such-and-such a matter, shall we permit",
+   "note": ""
+  },
+  {
+   "id": "12_2.8",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 56,
+   "to": 63,
+   "he": "בשל עראי שהוא חמור בה אבל טעמא",
+   "literal": "in the temporary one, which is severe in it? But a reason",
+   "note": ""
+  },
+  {
+   "id": "12_2.9",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "איכא למאי דעבדינן דהכא איכא ניצוצות והכא",
+   "literal": "there is for what we do, for here there are drops and here",
+   "note": ""
+  },
+  {
+   "id": "12_2.10",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "ליכא ודבר זה לאו קל וחומר לא",
+   "literal": "there are not, and this matter is not a kal vachomer, neither",
+   "note": ""
+  },
+  {
+   "id": "12_2.11",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 77,
+   "to": 80,
+   "he": "קל ולא חמור:",
+   "literal": "light nor severe:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הנכנס לסעודת קבע – וגנאי הוא שיצטרך",
+   "literal": "One who enters a fixed meal – and it is a disgrace that he should need",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "לנקביו בתוך הסעודה:",
+   "literal": "to relieve himself in the middle of the meal:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מהלך עשרה פעמים כו' – ובכל פעם",
+   "literal": "Walks ten times etc. – and each",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ופעם בודק עצמו ויושב אולי יוכל להפנות",
+   "literal": "time he checks himself and sits, perhaps he will be able to relieve himself,",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 18,
+   "he": "שההילוך מוריד הגדולים לנקב:",
+   "literal": "for walking brings the major kind down to the orifice:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "חולץ תפיליו – שמא ישתכר בסעודה ויתגנה בתפיליו:",
+   "literal": "He removes his tefillin – perhaps he will become drunk at the meal and be disgraceful in his tefillin:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וכן הדור לו – שיהו מזומנים לו",
+   "literal": "And so he goes back to them – that they should be ready for him,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "ויחזור ויניחם בשעת ברכה:",
+   "literal": "and he will put them on again at the time of the berachah:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "באפרקסותיה – סודר של ראשו:",
+   "literal": "In her apron – the cloth of his head:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "עם מעותיו – לא עם המעות ממש",
+   "literal": "With his coins – not with the coins themselves,",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "אלא שני קשרים זה אצל זה:",
+   "literal": "but two knots, one next to the other:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג הא דאזמניה הא דלא אזמניה –",
+   "literal": "This is the reading: here where he designated it, here where he did not designate it –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "לההיא סודר לתפילין דכיון דאזמניה שוב אסור",
+   "literal": "that cloth for tefillin, for since he designated it, it is again forbidden",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 20,
+   "he": "לצור בו מעות מאחר שהקצו לכך:",
+   "literal": "to tie coins in it, since they set it aside for this:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "צר ביה – אי אזמניה אין אי",
+   "literal": "He ties in it – if he designated it, yes; if",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "לא אזמניה לא קדיש ושרי למיצר ביה",
+   "literal": "he did not designate it, it is not holy and it is permitted to tie in it,",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 19,
+   "he": "דהכי תניא בהדיא בסנהדרין (מח:)",
+   "literal": "for so it was taught explicitly in Sanhedrin (48b):",
+   "note": ""
+  },
+  {
+   "id": "17_1.3",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 19,
+   "to": 25,
+   "he": "הניח בו תפיליו יניח בו מעות:",
+   "literal": "if he placed his tefillin in it, he may place coins in it:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ולאביי דאמר הזמנה מילתא היא – גבי",
+   "literal": "And according to Abaye who said designation is a significant matter – regarding",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "אורג בגד למת בסנהדרין בפרק נגמר הדין",
+   "literal": "one who weaves a garment for a dead person, in Sanhedrin in Perek Nigmar HaDin",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 17,
+   "he": "(סנהדרין ד' מז:):",
+   "literal": "(Sanhedrin 47b):",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "מהו שיניח תפיליו תחת מראשותיו – בלילה כשהוא ישן:",
+   "literal": "What is the law that he place his tefillin under his pillow – at night when he sleeps:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אם היה מקום גבוה ג' טפחים –",
+   "literal": "If there was a place three tefachim high –",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "למעלה מראשותיו ועליו נותן התפילין או למטה",
+   "literal": "above his pillow and on it he places the tefillin, or below",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 19,
+   "he": "מראשותיו יוצא מקום מן המטה:",
+   "literal": "his pillow, a place that protrudes from the bed:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+{
+ "ref": "Rashi on Berakhot 50a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אף ברכו – שפיר דמי ומיהו טוב",
+   "literal": "Even \"Barchu\" – it is fine; however it is better",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "לו להיות בכלל המברכים:",
+   "literal": "for him to be in the group of those blessing.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "תנינא – סיעתא לשמואל:",
+   "literal": "We have learned it – a support for Shmuel.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ששה נחלקין – אם רצו ליחלק לשתי",
+   "literal": "Six divide – if they wished to divide into two",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "חבורות ולזמן אלו לעצמן ואלו לעצמן רשאין",
+   "literal": "groups and to make a zimun, these for themselves and these for themselves, they are permitted,",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "הן שהרי יש זימון כאן וכאן:",
+   "literal": "since there is a zimun here and here.",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "עד עשרה – כלומר וכן ז' וכן",
+   "literal": "Until ten – that is to say, and likewise seven and likewise",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ח' לשתי חבורות וכן ט' לשתי חבורות",
+   "literal": "eight into two groups, and likewise nine into two groups",
+   "note": ""
+  },
+  {
+   "id": "0_3.2",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "או לשלשה עד עשרה אבל אם היו",
+   "literal": "or into three, until ten; but if they were",
+   "note": ""
+  },
+  {
+   "id": "0_3.3",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "עשרה חלה עליהן הזכרת השם ואם יחלקו",
+   "literal": "ten, the mention of the Name has fallen upon them, and if they divide",
+   "note": ""
+  },
+  {
+   "id": "0_3.4",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "לא יהיה שם הזכרה אין נחלקין עד",
+   "literal": "there will be no mention there; they do not divide until",
+   "note": ""
+  },
+  {
+   "id": "0_3.5",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 35,
+   "to": 38,
+   "he": "שיהיו שם עשרים:",
+   "literal": "there are twenty there.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג ואי אמרת ברכו עדיף אמאי ששה",
+   "literal": "This is the reading: And if you say \"Barchu\" is preferable, why do six",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "נחלקין – אם ירצו הא מעיקרא יכולין",
+   "literal": "divide – if they wish? Originally they could",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 20,
+   "he": "לומר ברכו והשתא תו לא אמרי:",
+   "literal": "say \"Barchu\", and now they no longer say it!",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לאו ש\"מ – אף ברכו קאמר",
+   "literal": "Rather, is it not to be learned from this – that the Mishnah says even \"Barchu\"?",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "מתני' וכיון דמתני' אף ברכו קאמר מסתברא",
+   "literal": "And since the Mishnah says even \"Barchu\", it is logical",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "היא שטוב לו לאדם להיות מן המברכים",
+   "literal": "that it is better for a person to be among those blessing,",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "וסייעתא דשמואל וגירסא הכי איתא ששה עד",
+   "literal": "and it is a support for Shmuel. And the reading is like this: six until",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "עשרה ואי אמרת ברכו דוקא אמאי ששה",
+   "literal": "ten; and if you say \"Barchu\" specifically, why do six",
+   "note": ""
+  },
+  {
+   "id": "1_1.5",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "נחלקין אלא לאו ש\"מ אף ברכו ש\"מ:",
+   "literal": "divide? Rather, is it not to be learned from this: even \"Barchu\"; learn from it.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "תנ\"ה – דמתני' אף ברכו קאמר:",
+   "literal": "It was taught likewise in a baraita – that the Mishnah says even \"Barchu\".",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "והנקדנין – דווקנין תופסין אותו על שהוציא",
+   "literal": "And the punctilious ones – the exacting ones catch him for having excluded",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "עצמו מן הכלל:",
+   "literal": "himself from the group.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ומטובו הרי זה בור – שממעט בתגמוליו",
+   "literal": "\"And from His goodness\" – this one is ignorant – for he diminishes the rewards",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "של מקום דמשמע דבר מועט כדי חיים:",
+   "literal": "of the Omnipresent, since it implies a small thing, enough for life.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בשאלה שאני – שהשואל שואל כעני על",
+   "literal": "A request is different – for the one asking asks like a poor man at",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "פתח שאינו מרים ראש לשאול שאלה גדולה:",
+   "literal": "the door, who does not raise his head to ask a great request.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "הרחב פיך – לשאול כל תאותך:",
+   "literal": "\"Open wide your mouth\" – to ask all your desire.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "חיים ה\"ז בור – דהוציא עצמו מן הכלל:",
+   "literal": "\"Live\" – this one is ignorant – for he excluded himself from the group.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מתני איפכא – חיים עדיף שכולל את",
+   "literal": "The Mishnah teaches the reverse – \"live\" is preferable, for it includes",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "כל באי עולם:",
+   "literal": "all who come into the world.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "נברך שאכלנו משלו – משמע שהוא יחידי",
+   "literal": "\"Let us bless Him of whose we have eaten\" – implies that He is singular,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "שהכל אוכלים משלו:",
+   "literal": "that all eat of His.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "למי שאכלנו משלו – משמע מרובים הן",
+   "literal": "\"Him of whose we have eaten\" – implies there are many:",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "זה זן את זה וזה זן את",
+   "literal": "this one feeds that one and that one feeds",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "זה ולפי דבריו מברך את בעל הבית:",
+   "literal": "this one, and according to his words he blesses the householder.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "התם מוכחא מילתא – דבמעשה נסים ליכא למימר מרובין:",
+   "literal": "There the matter is evident – for regarding the deed of miracles one cannot say \"many\".",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "כדתנן על המזון שאכלנו – ולא קתני משלו:",
+   "literal": "As we learned: \"For the food that we have eaten\" – and it does not teach \"of His\".",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "ואידך – עוברים ממקור נפקא ואנן ממקהלות דרשינן:",
+   "literal": "And the other – \"those from the source\" he derives, and we expound \"in assemblies\".",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "הלכה כר\"ע – בבהמ\"ז דאחד עשרה ואחד עשרה רבוא:",
+   "literal": "The halacha is like Rabbi Akiva – in Birkas HaMazon, that whether ten or ten myriads.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מברכינן תלתא תלתא – ריש גלותא מאריך",
+   "literal": "We bless three by three – the Reish Galusa lengthens",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "בסעודתו ואנן כל ג' וג' שגמרו סעודתן",
+   "literal": "his meal, and we, every three and three who finished their meal,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "מזמנין בקול נמוך ויושבין אחר הברכה עד",
+   "literal": "make a zimun in a low voice and sit after the bracha until",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "שגמר ריש גלותא ויזמנו הוא והיושבין אצלו",
+   "literal": "the Reish Galusa finished, and he and those sitting with him make a zimun",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 36,
+   "he": "בקול רם ולקמן פריך וניפקו בברכה דריש גלותא:",
+   "literal": "in a loud voice. And below it asks: let them fulfill with the bracha of the Reish Galusa.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "שמע ריש גלותא – אם היו מזמנין",
+   "literal": "The Reish Galusa would hear – if they made a zimun",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "י' י' היה צריך המברך להגביה קולו",
+   "literal": "by tens, the one blessing would need to raise his voice,",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "וישמע ריש גלותא ויחרה לו שאנו עושין",
+   "literal": "and the Reish Galusa would hear and be angry with him that we make",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "חבורה לעצמנו בפרהסיא אע\"ג דמפקי נפשייהו מידי",
+   "literal": "a group for ourselves publicly. Even though they exclude themselves from",
+   "note": ""
+  },
+  {
+   "id": "13_1.4",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "זמון של הזכרת השם וכי הדר מזמן",
+   "literal": "the zimun of the mention of the Name, and when the Reish Galusa then makes a zimun",
+   "note": ""
+  },
+  {
+   "id": "13_1.5",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "ריש גלותא בהזכרת השם לאו אינהו נפקי",
+   "literal": "with mention of the Name they do not fulfill",
+   "note": ""
+  },
+  {
+   "id": "13_1.6",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "ביה כדאמר רבה תוספאה דאין זמון למפרע",
+   "literal": "with it, as Rabbah Tosfa'ah said that there is no zimun retroactively,",
+   "note": ""
+  },
+  {
+   "id": "13_1.7",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 49,
+   "to": 56,
+   "he": "אפ\"ה ניחא להו בהכי משום דאוושי כולי",
+   "literal": "even so they are content with this, because everyone",
+   "note": ""
+  },
+  {
+   "id": "13_1.8",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 56,
+   "to": 65,
+   "he": "עלמא שהיו שם מסובין רבים ואין קול המברך נשמע:",
+   "literal": "is noisy, for many were reclining there and the voice of the one blessing is not heard.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "ובריך לדעתיה – לעצמו בלא זימון:",
+   "literal": "And blessed by his own intent – for himself, without zimun.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "למפרע – משבירך וידי זמון לא יצא:",
+   "literal": "Retroactively – once he has blessed, he has not fulfilled zimun.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "פתיא – כלי חרס כדאמר (ע\"ז ד'",
+   "literal": "A pasya – an earthenware vessel, as it says (Avodah Zarah",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "לג:) הני פתיותא דבי מכסי:",
+   "literal": "33b): these pasyasa of the customs house.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בהדי פלוגתא למה לך – טוב לך",
+   "literal": "Why do you need to be involved in a dispute – it is better for you",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "לאחוז דברי רבי ישמעאל שאף ר\"ע מודה",
+   "literal": "to hold the words of Rabbi Yishmael, for even Rabbi Akiva agrees",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 22,
+   "he": "דכי אמר המבורך טפי עדיף אלא שאין צריך:",
+   "literal": "that when he says \"HaMevorach\" it is more preferable, only that it is not required.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "מתני' אינן רשאין ליחלק – דאיתחייבו להו בזמון:",
+   "literal": "Mishnah: They are not permitted to divide – for they became obligated in zimun.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וכן ד' – אין הג' מזמנין והיחיד",
+   "literal": "And likewise four – the three do not make a zimun while the single one",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "יחלק מהם דאיהו נמי איקבע בחובת זמון:",
+   "literal": "divides from them, for he too was fixed in the obligation of zimun.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "ששה נחלקים – כדי זמון לכאן וכדי זמון לכאן:",
+   "literal": "Six divide – enough for a zimun here and enough for a zimun here.",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "עד עשרה – אבל עשרה אין נחלקים",
+   "literal": "Until ten – but ten do not divide,",
+   "note": ""
+  },
+  {
+   "id": "16_3.1",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "דאיתחייבו להו בזמון הזכרת השם עד שיהא",
+   "literal": "for they became obligated in a zimun with mention of the Name, until there are",
+   "note": ""
+  },
+  {
+   "id": "16_3.2",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "עשרים ואז יחלקו אם ירצו לשתי חבורות:",
+   "literal": "twenty, and then they may divide, if they wish, into two groups.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' ג' שבאו משלש חבורות – וכדמסיים",
+   "literal": "Gemara: Three who came from three groups – and as",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "רב חסדא שבאו מג' חבורות של ג'",
+   "literal": "Rav Chisda concludes: who came from three groups of three",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "בני אדם בכל חבורה ונתחייבו אלו בזמון",
+   "literal": "people in each group, and these became obligated in zimun,",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 21,
+   "to": 28,
+   "he": "ועמד אחד מכל חבורה ונצטרפו שלשה לחבורה",
+   "literal": "and one from each group stood up and the three joined into one",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 28,
+   "to": 35,
+   "he": "אחת חייבין לזמן ואינן רשאין ליחלק שכבר",
+   "literal": "group; they are obligated to make a zimun and are not permitted to divide, since they already",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 35,
+   "to": 42,
+   "he": "הוקבעו ואפילו לא אכלו אלו השלשה משנצטרפו",
+   "literal": "became fixed, and even if these three did not eat once they joined",
+   "note": ""
+  },
+  {
+   "id": "21_0.6",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 42,
+   "to": 48,
+   "he": "יחד שכבר גמרו סעודתן עם הראשונים:",
+   "literal": "together, since they already finished their meal with the first ones.",
+   "note": ""
+  }
+ ]
+}

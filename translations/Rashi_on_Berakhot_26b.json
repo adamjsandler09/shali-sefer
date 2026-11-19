@@ -1,0 +1,404 @@
+{
+ "ref": "Rashi on Berakhot 26b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מבדיל בראשונה – פעם ראשונה מתפלל בשביל",
+   "literal": "He makes Havdalah in the first – the first time he prays for the sake of",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "תפלה של עכשיו לפיכך אומר בה הבדלה",
+   "literal": "the Tefillah of now, therefore he says Havdalah in it",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "בחונן הדעת והשניה היא בשביל תשלומי תפלת",
+   "literal": "in Chonen HaDa'as, and the second is for the sake of making up the Tefillah",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 25,
+   "he": "שבת אינו מבדיל בה:",
+   "literal": "of Shabbos, he does not make Havdalah in it:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "שניה עלתה לו – בשביל תפלת מוצאי",
+   "literal": "The second counted for him – for the sake of the Tefillah of Motzaei",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "שבת וראשונה לא עלתה לו שאינה כלום",
+   "literal": "Shabbos, and the first did not count for him, for it is nothing,",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "שאין לו להקדים תפלה שעבר זמנה לתפלה",
+   "literal": "for he should not put first a Tefillah whose time has passed before a Tefillah",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "שזמנה עכשיו והשניה נמי לא עלתה לו",
+   "literal": "whose time is now; and the second also did not count for him",
+   "note": ""
+  },
+  {
+   "id": "0_1.4",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "לשל שבת הואיל והבדיל בה גילה דעתו",
+   "literal": "for that of Shabbos, since he made Havdalah in it, he revealed his mind",
+   "note": ""
+  },
+  {
+   "id": "0_1.5",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "שאינה של שבת והיא תחשב לשל ערבית:",
+   "literal": "that it is not of Shabbos, and it is counted as that of Maariv:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "אבות תקנום – כדקתני בברייתא לקמיה:",
+   "literal": "The Avos enacted them – as it teaches in the baraita next:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כנגד תמידים תקנום – אנשי כנסת הגדולה:",
+   "literal": "Corresponding to the tamid offerings they enacted them – the Men of the Great Assembly:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "רבי יהודה – ס\"ל שאין תמיד של",
+   "literal": "Rabbi Yehuda – holds that the tamid of",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "שחר קרב אלא עד ארבע שעות:",
+   "literal": "the morning is only offered until four hours:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "אברים – של עולות:",
+   "literal": "Limbs – of olos:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ופדרים – של שאר קרבנות שנזרק דמן",
+   "literal": "And fats – of other offerings whose blood was sprinkled",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "קודם שקיעת החמה קרבין כל הלילה וכנגדן",
+   "literal": "before sunset are offered all night, and corresponding to them",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 17,
+   "he": "תקנו תפלת ערבית:",
+   "literal": "they enacted the Tefillah of Maariv:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מנחה גדולה – אם בא להקדים תמיד",
+   "literal": "Minchah gedolah – if he comes to bring early the tamid",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "של בין הערבים אינו יכול להקדימו קודם",
+   "literal": "of the afternoon, he cannot bring it early before",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "שש שעות ומחצה דבין הערבים כתיב ביה",
+   "literal": "six and a half hours, for \"bein ha'arbayim\" is written about it,",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "מכי ינטו צללי ערב משהחמה נוטה למערב",
+   "literal": "from when the shadows of evening stretch, from when the sun leans to the west,",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "דהיינו משש שעות ומחצה ולמעלה דאמר מר",
+   "literal": "which is from six and a half hours and onward, for the master said:",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 42,
+   "he": "חצי שש וחצי שבע חמה עומדת בראש",
+   "literal": "half of six and half of seven, the sun stands at the head of",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 42,
+   "to": 49,
+   "he": "כל אדם באמצע הרקיע (פסחים ד' צד.):",
+   "literal": "every person, in the middle of the sky (Pesachim 94a):",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מנחה קטנה – זמן תמיד של בין",
+   "literal": "Minchah ketanah – the time of the tamid of the",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "הערבים בכל יום מתשע שעות ומחצה ולמעלה",
+   "literal": "afternoon every day, from nine and a half hours and onward,",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 19,
+   "he": "כדתנן בתמיד נשחט (ד' נח.)",
+   "literal": "as we learned in Tamid Nishchat (58a):",
+   "note": ""
+  },
+  {
+   "id": "11_1.3",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 19,
+   "to": 28,
+   "he": "נשחט בשמונה ומחצה וקרב בתשע ומחצה והתם מפרש טעמא:",
+   "literal": "it is slaughtered at eight and a half and offered at nine and a half, and there it explains the reason:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "פלג מנחה אחרונה – חלק את ב'",
+   "literal": "The plag of the latter Minchah – divide the two",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "שעות ומחצה הנותרים ביום ותמצא פלג אחרון",
+   "literal": "and a half hours remaining in the day, and you will find the latter plag",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "של מנחה מי\"א שעות חסר רביע ולמעלה:",
+   "literal": "of Minchah is from eleven hours less a quarter and onward:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "דאי לא תימא הכי – דמודה רבי",
+   "literal": "For if you do not say so – that Rabbi Yosi",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "יוסי ברבי חנינא דרבנן אסמכינהו אקרבנות:",
+   "literal": "bar Rabbi Chanina agrees that the Rabbanan supported them on the offerings:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "תפלת המוספין מאן תקנה – אלא ע\"כ",
+   "literal": "The Tefillah of Mussaf, who enacted it – rather perforce",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "רבנן אסמכינהו אקרבנות וכי עיינו במוספין ולא",
+   "literal": "the Rabbanan supported them on the offerings, and when they looked at the mussafim and did not",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 20,
+   "he": "מצאו תפלה כנגדה עמדו הם ותקנוה:",
+   "literal": "find a Tefillah corresponding to it, they stood and enacted it:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עד ועד בכלל – לרבי יהודה הוא",
+   "literal": "\"Until\" and \"until\" inclusive – according to Rabbi Yehuda it is",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "דקא בעי דאילו לרבנן עד ולא עד בכלל:",
+   "literal": "that he asks, for according to the Rabbanan, \"until\" and not \"until\" inclusive:",
+   "note": ""
+  }
+ ]
+}

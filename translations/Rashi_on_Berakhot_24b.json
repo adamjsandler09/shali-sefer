@@ -1,0 +1,454 @@
+{
+ "ref": "Rashi on Berakhot 24b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "וממשמש בבגדו – להעביר הכינה העוקצתו:",
+   "literal": "And feels his garment – to remove the louse that bites him:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לא היה מתעטף – אם נפלה",
+   "literal": "But he would not wrap himself – if his",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "טליתו כשהוא מתפלל לא היה נוטלה ומתעטף שלא להפסיק:",
+   "literal": "tallis fell while he was praying, he would not take it and wrap himself, so as not to interrupt:",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "על סנטרו – מנטו\"ן בלע\"ז שלא תראה פתיחת פיו:",
+   "literal": "On his chin – menton in the vernacular, so that the opening of his mouth not be seen:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "הרי זה מקטני אמנה – כאילו אין",
+   "literal": "This one is of those of little faith – as if",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "הקב\"ה שומע תפלת לחש ומגביה הרבה:",
+   "literal": "HaKadosh Baruch Hu does not hear a whispered Tefillah, and he raises it a lot:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "הרי זה מנביאי השקר – דכתיב ויקראו",
+   "literal": "This one is of the false prophets – as it is written \"and they called",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "בקול גדול (מלכים א י״ח:כ״ח):",
+   "literal": "with a loud voice\" (Melachim I 18:28):",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "המגהק והמפהק הרי זה מגסי הרוח וי\"א",
+   "literal": "One who burps and one who yawns, this one is of the arrogant; and some say",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "ניכר שהוא מכוער גרסינן:",
+   "literal": "\"it is recognizable that he is repulsive\" we read:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "אלא עטוש אעטוש קשיא – דאין עטוש אלא לאונסו:",
+   "literal": "Rather, a sneeze against a sneeze is difficult – for a sneeze is only by his compulsion:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 4,
+   "he": "למטה – מפיח בקול:",
+   "literal": "Below – he passes wind with a sound:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ותקילא לי כי כולי תלמודאי – שקולה",
+   "literal": "And it is weighed for me like all my learning – it is weighed",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "עלי וחביבה לפי שהיה רגיל להתעטש:",
+   "literal": "to me and beloved, because he was accustomed to sneeze:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כשם שעושים לו נחת רוח – שהעטוש",
+   "literal": "Just as they make for him satisfaction – for sneezing",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "נחת רוח לאדם:",
+   "literal": "is satisfaction for a person:",
+   "note": ""
+  },
+  {
+   "id": "4_3.0",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כך עושים לו נחת רוח מלמעלה –",
+   "literal": "So they make for him satisfaction from above –",
+   "note": ""
+  },
+  {
+   "id": "4_3.1",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "מן השמים למלאת שאלתו:",
+   "literal": "from Heaven, to fulfill his request:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אפשר כדרבי יהודה – להבליע באפרקסותו סודר",
+   "literal": "It is possible like Rabbi Yehuda – to swallow it into his apron, the cloth",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "שבראשו ושני ראשין תלויין בפניו:",
+   "literal": "that is on his head, and two ends hang in front of him:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "פתקיה – זרקו:",
+   "literal": "He threw it – he threw it:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מישתמיט מיניה – לא היה נראה אליו",
+   "literal": "He would slip away from him – he would not appear to him,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שהיה רבי אבא חפץ לעלות לא\"י",
+   "literal": "because Rabbi Abba wanted to go up to Eretz Yisrael",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "ורב יהודה אוסר לו לפיכך לא היה",
+   "literal": "and Rav Yehuda forbade him; therefore he would not",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 24,
+   "he": "נכנס לבית המדרש:",
+   "literal": "enter the beis midrash:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "ואשמע מיניה מילתא – מבחוץ:",
+   "literal": "And I will hear from him a matter – from outside:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "מבית וועדא – מבית המדרש:",
+   "literal": "From the house of assembly – from the beis midrash:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "ונתעטש – מלמטה:",
+   "literal": "And he sneezed – below:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "עד שיכלה הרוח – מגופו שנודף מאותו רוח:",
+   "literal": "Until the wind is gone – from his body, which wafts from that wind:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "וחוזר לתפלה – למקום שפסק:",
+   "literal": "And he goes back to the Tefillah – to the place where he stopped:",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואומר – בתוך התפלה דהא מופסקת ועומדת",
+   "literal": "And he says – in the middle of the Tefillah, for it is already interrupted",
+   "note": ""
+  },
+  {
+   "id": "8_3.1",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "כבר על ידי הרוח לפיכך יכול להפסיק",
+   "literal": "by the wind; therefore he can interrupt",
+   "note": ""
+  },
+  {
+   "id": "8_3.2",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "נמי ולומר דבר זה באמצע:",
+   "literal": "also and say this thing in the middle:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "חוצץ בטליתו על צוארו – מה שיש",
+   "literal": "He separates with his tallis at his neck – what there is",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "מן הטלית ולמעלה מן כתפיו מדביק בצוארו",
+   "literal": "of the tallis above his shoulders he presses against his neck,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 17,
+   "he": "ובישן ערום קאמר:",
+   "literal": "and it is said about one sleeping naked:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "לדידי לא סבירא לי – לא הייתי מזקיקו להפסיק:",
+   "literal": "To me it does not seem so – I would not have required him to interrupt:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "בחבלי השוא – בחבלים שאינם חזקים אלא",
+   "literal": "With cords of vanity – with cords that are not strong but",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "נוחין להנתק הן מושכין העון על עצמם",
+   "literal": "easy to snap, they pull the sin upon themselves;",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 22,
+   "he": "אף זה על ידי דבור בעלמא הוא נענש:",
+   "literal": "this one too, through mere speech he is punished:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ובדבר הזה – בשביל דבור זה שנזהרתם",
+   "literal": "And through this matter – because of this speech that you were warned",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "עליו תאריכון ימים:",
+   "literal": "about, you will lengthen days:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "היתה טליתו חגורה על מתניו – לכסותו",
+   "literal": "His tallis was belted on his loins – to cover him",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 16,
+   "he": "ממתניו ולמטה אע\"פ שממתניו ולמעלה הוא ערום קורא ק\"ש:",
+   "literal": "from his loins and below; even though from his loins and above he is naked, he reads Kriyas Shema:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "ref": "Rashi on Berakhot 15a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "יפנה – לנקביו:",
+   "literal": "He should relieve himself – for his orifices.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "דכתיב ארחץ בנקיון – משמע ארחץ כל",
+   "literal": "For it is written \"I will wash in cleanliness\" – it implies I will wash the whole",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "הגוף ולא כתיב ארחיץ כפי לדרשה אתא",
+   "literal": "body, and it does not write \"I will wash my hands\"; it comes for an exposition,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "לומר שמעלה עליו שכר רחיצת כפיו כאלו",
+   "literal": "to say that He credits him the reward of washing his hands as if",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 24,
+   "he": "טבל כל גופו:",
+   "literal": "he immersed his whole body.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "קסמית – קיסם:",
+   "literal": "A splinter – a chip of wood.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "לק\"ש – בעידנא דק\"ש שזמנה קבוע פן",
+   "literal": "For Kriyas Shema – at the time of Kriyas Shema, whose time is fixed, lest",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "יעבור הזמן אבל לתפלה דכל היום זמנה",
+   "literal": "the time pass; but for Tefillah, whose time is the whole day,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "הוא צריך למהדר אמיא:",
+   "literal": "he must go back for water.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "מתני' ולא דקדק באותיותיה – לפרשן יפה בשפתיו:",
+   "literal": "Mishnah: And he was not precise in its letters – to articulate them well with his lips.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "תרתי ש\"מ – כי דרשת נמי שמע",
+   "literal": "Learn two things from it – when you expound also \"Shema\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "בכל לשון שאתה שומע ש\"מ נמי דצריך להשמיע לאזנו:",
+   "literal": "in any language that you understand, learn from it also that one must make it audible to his ear.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לא יתרום – לפי שאינו שומע הברכה",
+   "literal": "He should not separate terumah – since he does not hear the berachah",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "שהוא מברך עליה:",
+   "literal": "that he blesses on it.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מאן תנא כו' לא יצא – אפי'",
+   "literal": "Who is the Tanna etc. he has not fulfilled – even",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "בדיעבד ה\"מ כו':",
+   "literal": "after the fact; these words etc.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ברכה דרבנן היא – דאמור רבנן (פסחים",
+   "literal": "The berachah is Rabbinic – for the Rabbanan said (Pesachim",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 16,
+   "he": "ד' ז:) כל המצות כולן מברך עליהן עובר לעשייתן:",
+   "literal": "7b) all the mitzvos, one blesses on them before doing them.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וממאי דר' יוסי היא – קס\"ד האי",
+   "literal": "And from where that it is Rabbi Yosi – it entered our mind that this",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "דמוקמי לה כר' יוסי משום דסבירא לן",
+   "literal": "that they establish it like Rabbi Yosi is because we hold",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 19,
+   "he": "דר' יהודה לכתחלה נמי מכשיר:",
+   "literal": "that Rabbi Yehuda validates even at the outset.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דלמא ר' יהודה היא – וק\"ש נמי",
+   "literal": "Perhaps it is Rabbi Yehuda – and Kriyas Shema too,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "דיעבד אין לכתחלה לא.",
+   "literal": "after the fact yes, at the outset no.",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 11,
+   "to": 14,
+   "he": "ה\"ג ול\"ג אפילו:",
+   "literal": "This is the reading, and we do not read \"even.\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "משום ר' יוסי – להודיעך כחו דאפי'",
+   "literal": "In the name of Rabbi Yosi – to inform you of his strength, that even",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "דיעבד נמי לא יצא:",
+   "literal": "after the fact he has not fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "בלבו – שלא השמיע לאזנו:",
+   "literal": "In his heart – that he did not make it audible to his ear.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ואי ר' יוסי דיעבד נמי לא –",
+   "literal": "And if Rabbi Yosi, even after the fact no –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 16,
+   "he": "דהא בהמ\"ז דאורייתא היא ואכלת ושבעת וברכת (דברים ח׳:י׳):",
+   "literal": "for Birkas Hamazon is from the Torah: \"And you shall eat and be satisfied and bless\" (Devarim 8:10).",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אלא מאי ר' יהודה – וק\"ש דיעבד",
+   "literal": "Rather what, Rabbi Yehuda – and Kriyas Shema after the fact",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 16,
+   "he": "אין לכתחלה לא והא דתרומה וברכת המזון דר' יהודה:",
+   "literal": "yes, at the outset no; and these of terumah and Birkas Hamazon are Rabbi Yehuda.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אלא רבי יהודה לכתחלה קאמר – והא",
+   "literal": "Rather Rabbi Yehuda said at the outset – and this",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "דרבי יהודה בריה דר' שמעון בן פזי",
+   "literal": "of Rabbi Yehuda son of Rabbi Shimon ben Pazi",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "ר' יהודה היא ודתרומה ר' יוסי היא",
+   "literal": "is Rabbi Yehuda, and that of terumah is Rabbi Yosi,",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 21,
+   "to": 28,
+   "he": "ומודה הוא דברכות דרבנן דיעבד שפיר דמי",
+   "literal": "and he concedes that for Rabbinic berachos after the fact it is fine;",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 28,
+   "to": 35,
+   "he": "והא דברכת המזון ר' יהודה היא משמיה",
+   "literal": "and that of Birkas Hamazon is Rabbi Yehuda in the name",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 35,
+   "to": 42,
+   "he": "דרביה ר' אלעזר בן עזריה דאומר צריך",
+   "literal": "of his teacher Rabbi Elazar ben Azaryah, who says one must",
+   "note": ""
+  },
+  {
+   "id": "21_0.6",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 42,
+   "to": 49,
+   "he": "שישמיע לאזנו וכל צריך לכתחלה משמע הא",
+   "literal": "make it audible to his ear, and every \"must\" implies at the outset, but",
+   "note": ""
+  },
+  {
+   "id": "21_0.7",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 49,
+   "to": 52,
+   "he": "דיעבד שפיר דמי:",
+   "literal": "after the fact it is fine.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "אחר כוונת הלב כו' – ואפי' לכתחלה נמי א\"צ:",
+   "literal": "After the intention of the heart etc. – and even at the outset he need not.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "השתא דאתית להכי – דאשמעת לן פלוגתא דר\"מ:",
+   "literal": "Now that you have come to this – that you informed us of the dispute of Rabbi Meir.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "אפילו תימא ר' יהודה – דאמר בק\"ש",
+   "literal": "Even if you say Rabbi Yehuda – who says in Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "נמי יצא דיעבד אין לכתחלה לא והא",
+   "literal": "too he has fulfilled, after the fact yes, at the outset no; and these",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "דברכת המזון ודתרומה רבי יהודה היא ודקא",
+   "literal": "of Birkas Hamazon and of terumah are Rabbi Yehuda; and what",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "קשיא לך דר' יהודה בריה דר\"ש בן",
+   "literal": "is difficult for you, Rabbi Yehuda son of Rabbi Shimon ben",
+   "note": ""
+  },
+  {
+   "id": "22_1.4",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 28,
+   "to": 34,
+   "he": "פזי מני ר\"מ היא דמכשר לכתחלה:",
+   "literal": "Pazi, whose is it? It is Rabbi Meir, who validates at the outset.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "מאן תנא חרש דיעבד נמי לא –",
+   "literal": "Who is the Tanna that a deaf person, even after the fact no –",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 10,
+   "he": "דקתני גבי שוטה:",
+   "literal": "for it teaches him together with a shoteh.",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 5,
+   "he": "לא יצא – דיעבד הוא:",
+   "literal": "He has not fulfilled – it is after the fact.",
+   "note": ""
+  }
+ ]
+}

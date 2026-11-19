@@ -1,0 +1,314 @@
+{
+ "ref": "Tosafot on Berakhot 14b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ומנח תפילין ומצלי - ומהתם משמע שמותר",
+   "literal": "And he put on tefillin and prayed – and from there it is implied that it is permitted",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "להניח תפילין בין גאולה לתפלה וכן בטלית",
+   "literal": "to put on tefillin between geulah and Tefillah; and so with a tallis,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 20,
+   "he": "מניח אדם טליתו בין גאולה לתפלה.",
+   "literal": "a person puts on his tallis between geulah and Tefillah.",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 20,
+   "to": 27,
+   "he": "וכן מצינו שרבי יצחק ברבי יהודה שלח",
+   "literal": "And so we found that Rabbi Yitzchak son of Rabbi Yehuda sent",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 27,
+   "to": 34,
+   "he": "אחר טליתו ושהה השליח וכבר קרא ק\"ש",
+   "literal": "for his tallis, and the messenger delayed, and he had already read Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 34,
+   "to": 41,
+   "he": "בברכותיה ונתעטף בטליתו וגמר שמונה עשרה והביא",
+   "literal": "with its berachos, and he wrapped himself in his tallis and finished Shemoneh Esrei, and he brought",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 41,
+   "to": 45,
+   "he": "ראיה מהכא מההיא דרב.",
+   "literal": "a proof from here, from this of Rav.",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 45,
+   "to": 52,
+   "he": "מ\"מ יש לחלק בין תפילין לטלית דעיקר",
+   "literal": "Nevertheless one can distinguish between tefillin and tallis, for the essence of",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 52,
+   "to": 59,
+   "he": "ק\"ש ותפלה שייכי בתפילין כדאמר בסמוך כאילו",
+   "literal": "Kriyas Shema and Tefillah pertain to tefillin, as it says nearby: as if",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 59,
+   "to": 66,
+   "he": "מעיד עדות שקר בעצמו פירוש באדון שצוה",
+   "literal": "he testifies false testimony about himself, explained: about the Master who commanded,",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 66,
+   "to": 73,
+   "he": "שהוא קורא והיו לטוטפת ולאות על ידך",
+   "literal": "for he reads \"and they shall be for totafos\" and \"for a sign on your hand,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 73,
+   "to": 80,
+   "he": "ואין. ותפלה נמי כדאמרן קרי ק\"ש ומתפלל",
+   "literal": "and there are none. And Tefillah too, as we said: he reads Kriyas Shema and prays,",
+   "note": ""
+  },
+  {
+   "id": "15_0.12",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 80,
+   "to": 87,
+   "he": "זו היא מלכות שמים אבל ציצית שאינו",
+   "literal": "this is the kingdom of Heaven. But tzitzis, which is only",
+   "note": ""
+  },
+  {
+   "id": "15_0.13",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 87,
+   "to": 94,
+   "he": "אלא חובת טלית שאם יש לו טלית",
+   "literal": "an obligation of the garment, for if he has a garment",
+   "note": ""
+  },
+  {
+   "id": "15_0.14",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 94,
+   "to": 101,
+   "he": "חייב ואם אין לו פטור מציצית ויכול",
+   "literal": "he is obligated, and if he has none he is exempt from tzitzis, and he can",
+   "note": ""
+  },
+  {
+   "id": "15_0.15",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 101,
+   "to": 108,
+   "he": "לקרוא ק\"ש בלא ציצית ודאי דהוי הפסקה.",
+   "literal": "read Kriyas Shema without tzitzis, certainly it is an interruption.",
+   "note": ""
+  },
+  {
+   "id": "15_0.16",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 108,
+   "to": 115,
+   "he": "והרב רבי משה מקוצי היה אומר דאפי'",
+   "literal": "And the Rav Rabbi Moshe of Coucy would say that even",
+   "note": ""
+  },
+  {
+   "id": "15_0.17",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 115,
+   "to": 122,
+   "he": "מכאן אין ראיה דמצי למימר הניח תפילין",
+   "literal": "from here there is no proof, for one can say he put on tefillin",
+   "note": ""
+  },
+  {
+   "id": "15_0.18",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 122,
+   "to": 129,
+   "he": "בלא ברכה ולאחר י\"ח ממשמש בהם ומברך",
+   "literal": "without a berachah, and after Shemoneh Esrei he touches them and blesses",
+   "note": ""
+  },
+  {
+   "id": "15_0.19",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 129,
+   "to": 136,
+   "he": "עליהם ובהכי סגי שגם מותר להתעטף בטלית",
+   "literal": "on them, and this suffices; for it is also permitted to wrap himself in a tallis",
+   "note": ""
+  },
+  {
+   "id": "15_0.20",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 136,
+   "to": 145,
+   "he": "בעת שידיו מטונפות ואחר שיטול ידיו ימשמש בטליתו ומברך:",
+   "literal": "when his hands are soiled, and after he washes his hands he touches his tallis and blesses.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ומכל מצות האמורות בתורה - וא\"ת וכי",
+   "literal": "And from all the mitzvos stated in the Torah – and if you will say, is",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ק\"ש לא הוה בכלל מצות האמורות בתורה.",
+   "literal": "Kriyas Shema not included in the mitzvos stated in the Torah?",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "וי\"ל דאי לא תני בהדיא ק\"ש הוה",
+   "literal": "And one can say that if it did not explicitly teach Kriyas Shema, I would",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "אמינא דדוקא הני דלית להו קביעות זמן",
+   "literal": "have said: specifically these that have no fixed time,",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "אבל ק\"ש דקביע להו זמן לא הואיל",
+   "literal": "but Kriyas Shema, for which a time is fixed, no, since",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 35,
+   "to": 38,
+   "he": "וזמן עובר קמ\"ל:",
+   "literal": "the time passes; it teaches us.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "עולה בלא מנחה - ה\"ה דמצי למימר",
+   "literal": "An olah without a minchah – the same is true that he could have said",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "בלא נסכים שהרי עולה נמי טעונה נסכים",
+   "literal": "without libations, for an olah too requires libations,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "אלא לישנא דקרא נקט עולה ומנחה וגו':",
+   "literal": "but it took the language of the verse: olah and minchah etc.",
+   "note": ""
+  }
+ ]
+}

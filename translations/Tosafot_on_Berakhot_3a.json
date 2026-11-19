@@ -1,0 +1,674 @@
+{
+ "ref": "Tosafot on Berakhot 3a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "קשיא דר' מאיר אדר' מאיר - דלא",
+   "literal": "It is difficult, Rabbi Meir against Rabbi Meir – for",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "מצי למימר בשעה שבני אדם נכנסין וכהן",
+   "literal": "he cannot say that \"when people go in\" and \"kohanim\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "חד שעורא הוא דאם כן רבי מאיר",
+   "literal": "are one measure, for if so, Rabbi Meir",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "היינו רבי אחאי לפי' רש\"י שפי' שרוב",
+   "literal": "is the same as Rabbi Achai, according to the explanation of Rashi, who explained that most",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 34,
+   "he": "בני אדם נכנסין להסב דהיינו בע\"ש.",
+   "literal": "people go in to recline, that is, on Erev Shabbos.",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 34,
+   "to": 41,
+   "he": "*[וגם כן] לא מסתברא למימר דבני אדם",
+   "literal": "*[And also] it is not reasonable to say that people",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 41,
+   "to": 48,
+   "he": "ממהרין כל כך בערבי שבתות כמו בזמן",
+   "literal": "hurry so much on Erev Shabbos as at the time",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 48,
+   "to": 55,
+   "he": "שהכהנים טובלין דהיינו מבעוד יום קודם הערב",
+   "literal": "that the kohanim immerse, that is, while it is still day, before the setting",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 55,
+   "to": 59,
+   "he": "שמש: * [גי' מהרש\"ל.",
+   "literal": "of the sun: * [the reading of the Maharshal.",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 59,
+   "to": 64,
+   "he": "ורש\"א גריס אי נמי ]",
+   "literal": "And the Maharsha reads \"alternatively\"]",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "קשיא דרבי אליעזר אדר' אליעזר - דלא",
+   "literal": "It is difficult, Rabbi Eliezer against Rabbi Eliezer – for",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "מצי למימר משקדש היום וכהנים נכנסין לאכול",
+   "literal": "he cannot say that \"from when the day is sanctified\" and \"the kohanim go in to eat",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "בתרומתן חד שעורא הוא דא\"כ ר' אליעזר",
+   "literal": "their terumah\" are one measure, for if so, Rabbi Eliezer",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 25,
+   "he": "היינו ר' יהושע :",
+   "literal": "is the same as Rabbi Yehoshua:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "למאן דגני בבית אפל – וא\"ת והלא",
+   "literal": "For one who sleeps in a dark house – and if you will say, but",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "רבי אליעזר בעי (לקמן ברכות ד' ט:)",
+   "literal": "Rabbi Eliezer requires (below, Berakhot 9b)",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "עד שיכיר בין תכלת לכרתי בק\"ש של",
+   "literal": "until one can distinguish between techeles and leek-green for Kriyas Shema of",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "שחרית. וי\"ל מ\"מ כיון שידע מתי יעלה",
+   "literal": "Shacharis. And one can say, nevertheless, since he knows when",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "עמוד השחר. קודם שיקום ויזמן עצמו כבר",
+   "literal": "dawn will rise, before he gets up and prepares himself, already",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 38,
+   "he": "הגיע אותו עת:",
+   "literal": "that time has arrived:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "היה לך להתפלל תפילה קצרה - לכאורה",
+   "literal": "You should have prayed a short prayer – seemingly",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "משמע שאין זה הביננו.",
+   "literal": "it implies that this is not Havineinu,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 11,
+   "to": 18,
+   "he": "דהא קא בעי לקמן (ברכות ד' ל.)",
+   "literal": "for it asks below (Berakhot 30a)",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 18,
+   "to": 24,
+   "he": "מאי איכא בין הביננו לתפלה קצרה.",
+   "literal": "what is there between Havineinu and a short prayer?",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 24,
+   "to": 31,
+   "he": "א\"כ לפי' הקונ' שפי' בכאן דהיינו הביננו",
+   "literal": "If so, according to the explanation of Rashi, who explained here that it is Havineinu,",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 31,
+   "to": 38,
+   "he": "קשה. אלא ע\"כ היינו תפלה אחרינא כדמפרש",
+   "literal": "it is difficult. Rather, perforce it is a different prayer, as it explains",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 38,
+   "to": 43,
+   "he": "לקמן צרכי עמך מרובים וכו'.",
+   "literal": "below, \"the needs of Your people are many,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 43,
+   "to": 50,
+   "he": "וגם על זה קשה דלקמן אמירנן שאין",
+   "literal": "And also on this it is difficult, for below we say that one may not",
+   "note": ""
+  },
+  {
+   "id": "11_0.8",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 50,
+   "to": 57,
+   "he": "לומר תפלת של צרכי עמך אלא במקום",
+   "literal": "say the prayer of \"the needs of Your people\" except in a place",
+   "note": ""
+  },
+  {
+   "id": "11_0.9",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 57,
+   "to": 64,
+   "he": "סכנה. ורבי יוסי לא הוה במקום סכנה",
+   "literal": "of danger, and Rabbi Yosi was not in a place of danger,",
+   "note": ""
+  },
+  {
+   "id": "11_0.10",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 64,
+   "to": 67,
+   "he": "פי' במקום לסטים.",
+   "literal": "meaning, a place of bandits,",
+   "note": ""
+  },
+  {
+   "id": "11_0.11",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 67,
+   "to": 74,
+   "he": "מדהשיב לו שמא יפסיקו בי עוברי דרכים",
+   "literal": "since he answered him, \"lest passersby interrupt me,\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.12",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 74,
+   "to": 79,
+   "he": "ולא השיב שמא יהרגוני לסטים.",
+   "literal": "and did not answer, \"lest bandits kill me.\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.13",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 79,
+   "to": 86,
+   "he": "ונראה לי כפ\"ה תפלה קצרה דהכא היינו",
+   "literal": "And it seems to me like Rashi's explanation, that the short prayer here is",
+   "note": ""
+  },
+  {
+   "id": "11_0.14",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 86,
+   "to": 93,
+   "he": "הביננו. ואע\"ג דלייט עלה אביי אמאן דמתפלל",
+   "literal": "Havineinu. And even though Abaye cursed one who prays",
+   "note": ""
+  },
+  {
+   "id": "11_0.15",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 93,
+   "to": 100,
+   "he": "הביננו. היינו דוקא בעיר אבל בשדה מותר.",
+   "literal": "Havineinu, that is specifically in a city, but in the field it is permitted.",
+   "note": ""
+  },
+  {
+   "id": "11_0.16",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 100,
+   "to": 107,
+   "he": "והא דאמרי' לקמן מאי איכא בין הביננו",
+   "literal": "And that which we say below, what is there between Havineinu",
+   "note": ""
+  },
+  {
+   "id": "11_0.17",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 107,
+   "to": 114,
+   "he": "לתפלה קצרה. הכי קאמר בין תפלה קצרה",
+   "literal": "and a short prayer, this is what it means: between the short prayer",
+   "note": ""
+  },
+  {
+   "id": "11_0.18",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 114,
+   "to": 121,
+   "he": "דאמר בפ' תפלת השחר (ברכות דף כט:)",
+   "literal": "that it says in Perek Tefillas HaShachar (Berakhot 29b),",
+   "note": ""
+  },
+  {
+   "id": "11_0.19",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 121,
+   "to": 125,
+   "he": "כגון צרכי עמך וכו'.",
+   "literal": "such as \"the needs of Your people,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "11_0.20",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 125,
+   "to": 132,
+   "he": "אבל ודאי תפלה קצרה דהכא צ\"ל הביננו:",
+   "literal": "But certainly the short prayer here must be Havineinu:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ועונין יהא שמיה הגדול מבורך - מכאן",
+   "literal": "And they answer \"may His great name be blessed\" – from here",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "יש לסתור מה שפי' במחזור ויטרי יהא",
+   "literal": "one can refute what is explained in Machzor Vitry, that \"Yehei",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "שמיה רבא שזו תפלה שאנו מתפללין שימלא",
+   "literal": "Shmei Rabba\" is a prayer that we pray that His name be filled,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "שמו כדכתיב (שמות י״ז:ט״ז) כי יד על",
+   "literal": "as it is written (Shemot 17:16) \"for a hand is upon",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "כס יה שלא יהא שמו שלם וכסאו",
+   "literal": "the throne of Yah,\" that His name is not complete and His throne is not",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "שלם עד שימחה זרעו של עמלק ופירושו",
+   "literal": "complete until the seed of Amalek is wiped out, and its explanation",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "כך יהא שמי\"ה שם יה רבא כלומר",
+   "literal": "is thus: \"Yehei Shem Yah\" – the name Yah – \"Rabba,\" that is,",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 49,
+   "to": 56,
+   "he": "שאנו מתפללין שיהא שמו גדול ושלם ומבורך",
+   "literal": "that we pray that His name be great and complete; \"and blessed",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 56,
+   "to": 63,
+   "he": "לעולם הוי תפלה אחרת כלומ' ומבורך לעולם",
+   "literal": "forever\" is another prayer, that is, \"and blessed for the World",
+   "note": ""
+  },
+  {
+   "id": "13_0.9",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 63,
+   "to": 70,
+   "he": "הבא. וזה לא נראה מדקאמר הכא יהא",
+   "literal": "to Come.\" And this does not seem so, since it says here \"may",
+   "note": ""
+  },
+  {
+   "id": "13_0.10",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 70,
+   "to": 77,
+   "he": "שמיה הגדול מבורך משמע דתפלה אחת היא",
+   "literal": "His great name be blessed,\" implying that it is one prayer,",
+   "note": ""
+  },
+  {
+   "id": "13_0.11",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 77,
+   "to": 84,
+   "he": "ואינו רוצה לומר שיהא שמו גדול ושלם",
+   "literal": "and it does not mean that His name be great and complete,",
+   "note": ""
+  },
+  {
+   "id": "13_0.12",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 84,
+   "to": 91,
+   "he": "אלא יהא שמו הגדול מבורך וגם מה",
+   "literal": "but rather \"may His great name be blessed.\" And also what",
+   "note": ""
+  },
+  {
+   "id": "13_0.13",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 91,
+   "to": 98,
+   "he": "שאומרי' העולם לכך אומרים קדיש בלשון ארמית",
+   "literal": "people say, that therefore we say Kaddish in Aramaic,",
+   "note": ""
+  },
+  {
+   "id": "13_0.14",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 98,
+   "to": 105,
+   "he": "לפי שתפלה נאה ושבח גדול הוא על",
+   "literal": "because it is a beautiful prayer and great praise, there-",
+   "note": ""
+  },
+  {
+   "id": "13_0.15",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 105,
+   "to": 112,
+   "he": "כן נתקן בלשון תרגום שלא יבינו המלאכים",
+   "literal": "fore it was instituted in the Targum language so that the angels not understand",
+   "note": ""
+  },
+  {
+   "id": "13_0.16",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 112,
+   "to": 119,
+   "he": "ויהיו מתקנאין בנו וזה אינו נראה שהרי",
+   "literal": "and be jealous of us – and this does not seem so, for",
+   "note": ""
+  },
+  {
+   "id": "13_0.17",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 119,
+   "to": 126,
+   "he": "כמה תפלות יפות שהם בלשון עברי אלא",
+   "literal": "many beautiful prayers are in Hebrew. Rather,",
+   "note": ""
+  },
+  {
+   "id": "13_0.18",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 126,
+   "to": 132,
+   "he": "נראה כדאמרינן בסוף סוטה (דף מט.)",
+   "literal": "it seems as we say at the end of Sotah (49a):",
+   "note": ""
+  },
+  {
+   "id": "13_0.19",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 132,
+   "to": 139,
+   "he": "אין העולם מתקיים אלא אסדרא דקדושתא ואיהא",
+   "literal": "the world endures only on the Sidra d'Kedushta and on the \"Yehei",
+   "note": ""
+  },
+  {
+   "id": "13_0.20",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 139,
+   "to": 146,
+   "he": "שמיה רבא דבתר אגדתא שהיו רגילין לומר",
+   "literal": "Shmei Rabba\" after the Aggadah, for they were accustomed to say",
+   "note": ""
+  },
+  {
+   "id": "13_0.21",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 146,
+   "to": 153,
+   "he": "קדיש אחר הדרשה ושם היו עמי הארצות",
+   "literal": "Kaddish after the derashah, and the ignorant were there,",
+   "note": ""
+  },
+  {
+   "id": "13_0.22",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 153,
+   "to": 160,
+   "he": "ולא היו מבינים כולם לשון הקודש לכך",
+   "literal": "and not all of them understood the Holy Tongue; therefore",
+   "note": ""
+  },
+  {
+   "id": "13_0.23",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 160,
+   "to": 167,
+   "he": "תקנוהו בלשון תרגום שהיו הכל מבינים שזה",
+   "literal": "they instituted it in the Targum language, which everyone understood, for this",
+   "note": ""
+  },
+  {
+   "id": "13_0.24",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 167,
+   "to": 170,
+   "he": "היה לשונם :",
+   "literal": "was their language:",
+   "note": ""
+  }
+ ]
+}

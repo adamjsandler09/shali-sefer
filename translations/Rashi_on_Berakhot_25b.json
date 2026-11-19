@@ -1,0 +1,574 @@
+{
+ "ref": "Rashi on Berakhot 25b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בטופח ע\"מ להטפיח איכא בינייהו – ת\"ק",
+   "literal": "Moist enough to moisten is between them – the Tanna Kamma",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בעי על מנת להטפיח ור' יוסי מחמיר:",
+   "literal": "requires enough to moisten, and Rabbi Yosi is stringent:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "לימא תנא סתמא כר' אליעזר – והלכה כמותו:",
+   "literal": "Shall we say the Tanna taught anonymously like Rabbi Eliezer – and the halachah is like him:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא לותיקין קאמרה מתני' עם הנץ החמה",
+   "literal": "Perhaps for the vasikin the Mishnah says it, with sunrise,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "אבל לכ\"ע עד שלש שעות:",
+   "literal": "but for everyone until three hours:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והרי לבו רואה את הערוה – קס\"ד",
+   "literal": "But his heart sees the nakedness – it entered our mind",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "כל אבר שאין דרכו לראות את הערוה",
+   "literal": "that any limb whose way is not to see the nakedness,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "[ורואה] אותו בשעה שקורא בתורה קרינן ביה",
+   "literal": "[and it sees] it at the time he reads in the Torah, we read about it",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 26,
+   "he": "ולא יראה בך ערות דבר:",
+   "literal": "\"and He shall not see in you a nakedness of a thing\":",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "לא נתנה תורה למלאכי השרת – שאין",
+   "literal": "The Torah was not given to the ministering angels – who have no",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "להם ערוה על כרחנו יש לנו ערוה",
+   "literal": "nakedness; perforce we have nakedness,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "ואין אנו יכולים להשמר מכל זה:",
+   "literal": "and we are not able to guard ourselves from all this:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בעששית – לנטירנ\"א בלע\"ז כלומר מחיצת זכוכית",
+   "literal": "In a lantern – lanterne in the vernacular, that is to say a partition of glass",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "או קלף דק מפסיק בנתיים והיא נראית:",
+   "literal": "or thin parchment separates between them, and it is visible:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בכסוי תליא מילתא – וכסית את צאתך:",
+   "literal": "The matter depends on covering – \"and you shall cover your excrement\":",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "כל שהוא – מעט:",
+   "literal": "Any amount – a little:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ברוק – רוקק עליה ומכסה אותה ברוק:",
+   "literal": "With spit – he spits on it and covers it with spit:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "מים הרעים – סרוחים:",
+   "literal": "Bad water – putrid:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וכמה מיא רמי ואזיל – כמה ישליך",
+   "literal": "And how much water shall he keep throwing – how much shall he throw",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "לתוכם ויבטלם הלא מרובין הם:",
+   "literal": "into them and nullify them, are they not many:",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ומי רגלים – מועטין והם בכלי והוא",
+   "literal": "And urine – it is little, and it is in a vessel, and he",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "בא לקרות ק\"ש אצלם:",
+   "literal": "comes to read Kriyas Shema near them:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לבסוף – שמי רגלים בכלי וזה נותן",
+   "literal": "At the end – that the urine is in the vessel and this one puts",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "לתוכן מים בההיא קאמר ר' זכאי רביעית:",
+   "literal": "water into it; in that case Rabbi Zakkai says a revi'is:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לכתחלה – שקדמו המים למי רגלים",
+   "literal": "But at the outset – where the water preceded the urine,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "דברי הכל כל שהוא שכשמטיל מי רגלים",
+   "literal": "according to everyone any amount, for when he passes urine",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "בכלי לבסוף ראשון ראשון שנופל לתוך המים",
+   "literal": "into the vessel afterward, each first bit that falls into the water",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "מתבטל ואע\"פ שהם רבים והולכין כבר בטלו:",
+   "literal": "is nullified, and even though they keep increasing, they were already nullified:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "אייתי לי רביעתא – אפי' בתחלה:",
+   "literal": "Bring me a revi'is – even at the outset:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "גרף ועביט – שניהם כלי חרס הם",
+   "literal": "A pot and a chamber pot – both of them are earthenware vessels,",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אלא של רעי קרוי גרף ושל מי",
+   "literal": "but that of feces is called a pot and that of",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "רגלים קרוי עביט:",
+   "literal": "urine is called a chamber pot:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אסור לקרות ק\"ש כנגדם – הואיל ומיוחדין",
+   "literal": "It is forbidden to read Kriyas Shema opposite them – since they are designated",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "לכך ואע\"פ שאין בתוכן כלום:",
+   "literal": "for this, and even though there is nothing in them:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "ומי רגלים עצמן – בכלי שאינו מיוחד להם:",
+   "literal": "And the urine itself – in a vessel that is not designated for them:",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "בין לפני המטה – שאין המטה מפסקת בינו לבינם:",
+   "literal": "Whether in front of the bed – where the bed does not separate between him and them:",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "בין לאחר המטה – שהמטה מפסקת ביניהם אסור:",
+   "literal": "Or behind the bed – where the bed separates between them, it is forbidden:",
+   "note": ""
+  },
+  {
+   "id": "15_5.0",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "או שיניחם תחת המטה גרסינן – ולא",
+   "literal": "\"Or he places them under the bed\" we read – and we",
+   "note": ""
+  },
+  {
+   "id": "15_5.1",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "גרסינן כלי בתוך כלי:",
+   "literal": "do not read \"a vessel inside a vessel\":",
+   "note": ""
+  },
+  {
+   "id": "15_6.0",
+   "unit": "15_6",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "תחת המטה – כאילו היו טמונים בארץ:",
+   "literal": "Under the bed – as if they were buried in the ground:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "היכי קאמר – רשב\"ג:",
+   "literal": "How does he say it – Rabban Shimon ben Gamliel:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "בעיין איפשיטא לן – שאלתנו נתפרשה לה",
+   "literal": "Our question was resolved for us – our question was explained",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "בחלוק שבין לפני המטה ולאחר המטה:",
+   "literal": "in the distinction between in front of the bed and behind the bed:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "מתנייתא מיהו קשיין – שהוחלפה שיטתן:",
+   "literal": "The baraitos, however, are difficult – that their positions were switched:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "מאן שמעת ליה וכו' – לא ידעתי היכן היא:",
+   "literal": "Whom did you hear say etc. – I do not know where it is:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "פשיטא לי – במניחן תחת המטה ורגליה",
+   "literal": "It is obvious to me – where he places them under the bed and its legs",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "קצרים שאין הימנה ולקרקע שלשה טפחים כלבוד",
+   "literal": "are short, so that there are not three tefachim from it to the ground, it is like",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 18,
+   "he": "דמי והרי הן כטמונים:",
+   "literal": "attached, and they are as if buried:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "עשרה ודאי – לא שאלתי ממנו דנראה",
+   "literal": "Ten, certainly – I did not ask from him, for it appears",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "כאילו אינה תחתיה מאחר שיש הפסק כל",
+   "literal": "as if it is not under it, since there is so much",
+   "note": ""
+  },
+  {
+   "id": "21_1.2",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 14,
+   "to": 18,
+   "he": "כך אין זה כסוי:",
+   "literal": "separation; this is not covering:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "עייליה לחופה ולא הוה מסתייעא מילתא –",
+   "literal": "He brought him into the chuppah and the matter did not succeed –",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 12,
+   "he": "דנישואין שלא היה יכול לבעול:",
+   "literal": "of the marriage, that he was not able to consummate:",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "סכנתון לברי – כמעט סכנתם את בני",
+   "literal": "You endangered my son – you almost endangered my son",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 10,
+   "he": "למות בעונש העון:",
+   "literal": "to die by the punishment of the sin:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "אפילו עשרה מאני – וכולן כליין כחד מאנא דמי:",
+   "literal": "Even ten vessels – and all of them are their vessels; it is like one vessel:",
+   "note": ""
+  }
+ ]
+}

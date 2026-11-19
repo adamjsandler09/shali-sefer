@@ -777,9 +777,8 @@
     const root = $("#app");
     root.innerHTML = "";
     const bar = h(`<header class="bar">
-      <div class="brand"><span class="mark">ש</span><span class="name">OTZAR <span class="red">SHALHEVET</span></span><span class="brand-he">אוצר שלהבת</span></div>
+      <button class="brand" data-act="home" title="Home"><span class="mark">ש</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
-      ${state.view !== "home" ? `<button class="icon-btn" data-act="home">${ICON.home}<span class="lbl">Home</span></button>` : ""}
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
       <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">Sources</span></button>
@@ -943,7 +942,7 @@
   // Reader: Merkava's structure — the page fills the screen, a slim bar on top,
   // amud arrows at the side, and the one-phrase translation bar at the bottom.
   // =====================================================================
-  const TAGS = [["Statement", "#2563eb"], ["Proof", "#ea580c"], ["Attack", "#dc2626"], ["Defense", "#16a34a"], ["Question", "#ca8a04"], ["Answer", "#9333ea"]];
+  const TAGS = [["מימרא", "Statement", "#475569"], ["ראיה", "Proof", "#0d9488"], ["קושיא", "Challenge", "#ea580c"], ["תירוץ", "Resolution", "#16a34a"], ["שאלה", "Question", "#7c3aed"], ["תשובה", "Answer", "#0284c7"]];
   function readerView() {
     const b = state.book, page = b.pages[b.page];
     const comCount = page.kind === "daf" ? countConnections(page) : Object.values(page.streams).reduce((a, l, i) => a + (i ? new Set(l.map((x) => x.key)).size : 0), 0);
@@ -985,10 +984,10 @@
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
           <div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
           <span class="sp"></span>
-          ${TAGS.map(([t, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}"><i></i>${t}</button>`).join("")}
+          <span class="tag-k">סימן</span>${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}" title="${en}"><span class="he">${he}</span><small>${en}</small></button>`).join("")}
           <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
           <span class="sp"></span>
-          <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Shakla v'Tarya ${state.autoTags ? "on" : "off"}</button>
+          <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Sugya colors ${state.autoTags ? "on" : "off"}</button>
         </div>
         <div class="mk-foot">
           <button class="link-s" data-act="coms">${comCount} ${page.kind === "daf" ? "Connections" : "Commentaries"}</button>
@@ -1147,7 +1146,7 @@
       cur = tag === "question" ? "answer" : tag === "attack" ? "defense" : tag;
     });
   }
-  const TAG_COLOR = { statement: "#2563eb", proof: "#ea580c", attack: "#dc2626", defense: "#16a34a", question: "#ca8a04", answer: "#9333ea" };
+  const TAG_COLOR = { statement: "#475569", proof: "#0d9488", attack: "#ea580c", defense: "#16a34a", question: "#7c3aed", answer: "#0284c7" };
   function paintTags(root, page) {
     root.querySelectorAll(".w[data-auto]").forEach((w) => { w.removeAttribute("data-auto"); w.style.removeProperty("--tag"); });
     if (!state.autoTags || !page.streams.gemara) return;
@@ -1292,7 +1291,7 @@
   function paintUserTags(root) {
     if (!root) return;
     const tags = store.get(tagKey(), {});
-    root.querySelectorAll(".w[data-w]").forEach((w) => { w.style.color = tags[w.dataset.w] || ""; });
+    root.querySelectorAll(".w[data-w]").forEach((w) => { const c = tags[w.dataset.w]; w.classList.toggle("ut", !!c); if (c) w.style.setProperty("--ut", c); else w.style.removeProperty("--ut"); });
   }
   function tagPhrase(color) {
     const p = currentStream()[state.idx]; if (!p) return;

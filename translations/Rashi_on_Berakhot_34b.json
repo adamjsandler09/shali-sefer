@@ -1,0 +1,394 @@
+{
+ "ref": "Rashi on Berakhot 34b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כהן גדול בסוף כל ברכה – כל",
+   "literal": "A Kohen Gadol at the end of each bracha – whoever",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "מה שהוא גדול ביותר צריך להכניע ולהשפיל עצמו:",
+   "literal": "is greater must humble and lower himself more:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "אינו זוקף – עד שיגמור:",
+   "literal": "He does not straighten – until he finishes:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "קם מלפני מזבח ה' מכרוע – רישיה",
+   "literal": "He rose from before the altar of Hashem from kneeling – the beginning",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "דקרא ויהי ככלות שלמה להתפלל והדר קם מכרוע:",
+   "literal": "of the verse is \"And it was when Shlomo finished praying,\" and then he rose from kneeling:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "ארצה – לשון משתטח משמע:",
+   "literal": "To the ground – implies an expression of prostrating:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "דמצלו אצלויי – כשנופלין על פניהם אין",
+   "literal": "That they tilt in prayer – when they fall on their faces they do not",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "פושטין ידיהם ורגליהם אלא מטין על צדיהן:",
+   "literal": "stretch out their hands and feet, but tilt on their sides:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "בתחלה – כורע:",
+   "literal": "At the beginning – he bows:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "חזינא לרב נחמן דכרע – תחלה וסוף:",
+   "literal": "I saw Rav Nachman who bowed – at the beginning and end:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בהודאה דהלל – הודו לה' כי טוב:",
+   "literal": "At the thanksgiving of Hallel – \"Give thanks to Hashem for He is good\":",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' אם שגורה – אם סדורה תפלתי",
+   "literal": "Mishnah. If it is fluent – if my Tefillah is arranged",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "בפי במרוצה ואיני נכשל ותחנתי נובעת מלבי",
+   "literal": "in my mouth with speed and I do not stumble, and my supplication flows from my heart",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 22,
+   "he": "אל פי כל מה שאני חפץ להאריך בתחנונים:",
+   "literal": "to my mouth, all that I wish to lengthen in supplications:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "שהוא מטורף – החולה לשון אחר [לשון]",
+   "literal": "That he is torn – the sick person; another explanation: an expression of",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "טורפין לו תפלתו בפניו כלומר התפלה שהתפללו",
+   "literal": "\"they throw his Tefillah back in his face,\" that is to say, the Tefillah that they prayed",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 20,
+   "he": "עליו מטורפת וטרודה ממנו ואינה מקובלת:",
+   "literal": "for him is torn and pushed away from him and is not accepted:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' אהייא – בהיכא ובאיזו מן הברכות",
+   "literal": "Gemara. On which – where, and in which of the brachos,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "הוי טעות בסימן רע:",
+   "literal": "is an error a bad sign:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "באבות – שהוא תחלת התפלה רמז הוא",
+   "literal": "In Avos – which is the beginning of the Tefillah, it is a hint",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "שאין חפץ בה:",
+   "literal": "that He does not desire it:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "בורא ניב שפתים – כשהניב בריא באדם",
+   "literal": "Who creates the speech of the lips – when the speech is healthy in a person",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "אז מובטח על השלום:",
+   "literal": "then he is assured of peace:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "לא נתנבאו – הטובות והנחמות:",
+   "literal": "They did not prophesy – the good things and consolations:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "עין לא ראתה – לא נראית ולא",
+   "literal": "No eye has seen – it was not seen and not",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "נגלית לשום נביא:",
+   "literal": "revealed to any prophet:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "רחוק – שהיה רחוק כל ימיו מן",
+   "literal": "Far – who was far all his days from",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "העבירה דהיינו צדיק מעיקרו:",
+   "literal": "sin, that is, righteous from the start:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "חלצתו חמה – שלפתו ניטלה מגופו החמה",
+   "literal": "The fever left him – it was drawn out, removed from his body; the fever",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "הוא החולי הקודחו חלצתו לשון חלץ מהם:",
+   "literal": "is the illness that burns him; \"left him\" is an expression of \"he withdrew from them\":",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 4,
+   "he": "לא חסרתם – שעה:",
+   "literal": "You did not lack – an hour:",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "כעבד – בן בית נכנס ויוצא שלא ברשות:",
+   "literal": "Like a servant – a member of the household goes in and out without permission:",
+   "note": ""
+  },
+  {
+   "id": "27_1.0",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "כשר לפני המלך – שאינו רגיל לבא לפניו:",
+   "literal": "Like a minister before the king – who is not accustomed to come before him:",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "חלונות – שגורמין לו שיכוין לבו שהוא",
+   "literal": "Windows – that cause him to direct his heart, for he",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 12,
+   "he": "מסתכל כלפי שמים ולבו נכנע:",
+   "literal": "looks toward heaven and his heart is humbled:",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "דמצלי בבקתא – בבקעה שכשהוא במקום צניעות",
+   "literal": "Who prays in a valley – in a valley, for when he is in a private place",
+   "note": ""
+  },
+  {
+   "id": "29_0.1",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "חלה עליו אימת מלך ולבו נשבר:",
+   "literal": "the awe of the King rests upon him and his heart is broken:",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך אין עומדין",
+   "literal": "We will return to you, Ein Omdin",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "ref": "Rashi on Berakhot 5a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואם תלמיד חכם הוא – שרגיל במשנתו",
+   "literal": "And if he is a talmid chacham – who is accustomed in his learning",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "לחזור על גרסתו תמיד דיו בכך:",
+   "literal": "to review his studies constantly, it is enough for him with this:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "ירגיז יצר טוב – שיעשה מלחמה עם יצר הרע:",
+   "literal": "Let him rouse the good inclination – that it make war with the evil inclination:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ודומו סלה – יום הדומיה הוא יום",
+   "literal": "And be silent, selah – the day of silence is the day",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "המות שהוא דומיה עולמית:",
+   "literal": "of death, which is eternal silence:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "זה מקרא – חומש שמצוה לקרות בתורה:",
+   "literal": "This is Mikra – Chumash, which is a mitzvah to read in the Torah:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "זו משנה – שיתעסקו במשנה:",
+   "literal": "This is Mishnah – that they occupy themselves in Mishnah:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "זה גמרא – סברת טעמי המשניות שממנו",
+   "literal": "This is Gemara – the reasoning of the reasons of the Mishnayos, from which",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "יוצאה הוראה. אבל המורים הוראה מן המשנה",
+   "literal": "a ruling comes out. But those who issue rulings from the Mishnah",
+   "note": ""
+  },
+  {
+   "id": "2_2.2",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "נקראו מבלי העולם במס' סוטה (דף כב.):",
+   "literal": "are called destroyers of the world in Tractate Sotah (22a):",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כאלו אוחז חרב של שתי פיות בידו",
+   "literal": "As if he holds a double-edged sword in his hand",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "– להרוג את המזיקין:",
+   "literal": "– to kill the mazikin:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "מאי משמע – דבקריאת שמע:",
+   "literal": "What implies – that it is with Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "ובני רשף יגביהו עוף – העוף מסלקם ממך:",
+   "literal": "And the sons of Reshef fly high – the bird removes them from you:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "התעיף עיניך בו – אם תכפל וסגרת",
+   "literal": "\"Will you close your eyes from it\" – if you fold and close",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "עיניך בתורה היא משתכחת ממך:",
+   "literal": "your eyes from the Torah, it is forgotten from you:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "קטב מרירי – זה שם שד הצהרים",
+   "literal": "Ketev Meriri – this is the name of the noontime demon",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "במסכת פסחים (דף קיא:):",
+   "literal": "in Tractate Pesachim (111b):",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ולחומי רשף – כתיב בין רעב למזיקין",
+   "literal": "And consumed by Reshef – it is written between famine and mazikin,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "נדרש לפניו ולאחריו יסורין ומזיקין:",
+   "literal": "expounded with what is before it and after it, sufferings and mazikin:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אפילו תינוקות של בית רבן יודעים –",
+   "literal": "Even schoolchildren know –",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "שהתורה מגינה שלמדין מספר חומש אם שמוע",
+   "literal": "that the Torah protects, for they learn from the book of Chumash, \"If you",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 20,
+   "he": "תשמע כל המחלה אשר שמתי וגו'.",
+   "literal": "will diligently listen... all the illness that I placed,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 28,
+   "he": "ואפילו הקטנים שלא הגיעו לספר איוב כבר למדו:",
+   "literal": "And even the young ones who have not reached the book of Iyov already learned it:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "החשיתי מטוב – מן התורה:",
+   "literal": "I was silent from good – from the Torah:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "וכאבי נעכר – מכה עכורה:",
+   "literal": "And my pain was stirred up – a festering wound:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "המוכר עצב – שפירש הימנו דבר חשוב",
+   "literal": "The seller is sad – for he separated from himself an important thing",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "כזה ומתוך דוחקו מכרו:",
+   "literal": "such as this, and out of his distress sold it:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ושמח – שהרי הקב\"ה מזהירם מלעזוב אותה",
+   "literal": "And is happy – for Hakadosh Baruch Hu warns them not to abandon it,",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "ומשבחה לפניהם בלקח טוב אחר שנתנה להם:",
+   "literal": "and praises it before them as \"good teaching\" after He gave it to them:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "פשפש ולא מצא – לא מצא עבירה",
+   "literal": "He examined and did not find – he did not find a transgression",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 13,
+   "he": "בידו שבשבילה ראוין יסורין הללו לבא:",
+   "literal": "in his hand for which these sufferings are fit to come:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אשרי הגבר אשר תיסרנו יה ומתורתך תלמדנו",
+   "literal": "Fortunate is the man whom You chastise, Yah, and from Your Torah You teach him",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 16,
+   "he": "– שבשביל יסורין צריך אדם לבא לידי תלמוד תורה:",
+   "literal": "– for because of sufferings a person must come to the study of Torah:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "יסורין של אהבה – הקב\"ה מייסרו בעוה\"ז",
+   "literal": "Sufferings of love – Hakadosh Baruch Hu chastises him in this world",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "בלא שום עון כדי להרבות שכרו בעולם",
+   "literal": "without any sin, in order to increase his reward in the World",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 18,
+   "he": "הבא יותר מכדי זכיותיו:",
+   "literal": "to Come beyond his merits:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "וה' חפץ דכאו החלי – מי שהקב\"ה",
+   "literal": "And Hashem desired to crush him, He made him ill – one whom Hakadosh Baruch Hu",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "חפץ בו מחלהו ביסורין:",
+   "literal": "desires, He makes him ill with sufferings:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "אשם – קרבן:",
+   "literal": "Asham – an offering:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "נפשו – מדעתו:",
+   "literal": "Nafsho – with his consent:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "דבר זה – שאשרי אדם אשר תיסרנו יה:",
+   "literal": "This thing – that fortunate is the man whom You chastise, Yah:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "מתורתך תלמדנו – כלומר מתורתך אנו למדין אותו:",
+   "literal": "From Your Torah You teach him – that is, from Your Torah we learn it:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "נאמר ברית ביסורין דכתיב אלה דברי הברית",
+   "literal": "\"Covenant\" is said with sufferings, as it is written, \"These are the words of the covenant\"",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "– אחר הקללות נאמר במשנה תורה:",
+   "literal": "– after the curses it is said, in Mishneh Torah:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "אף יסורין ממרקין כל עונותיו של אדם – גרסי':",
+   "literal": "So too sufferings cleanse all of a person's sins – this is our reading:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ודרך חיים – חיי העוה\"ב הויין לו",
+   "literal": "And the way of life – the life of the World to Come is for him",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "תוכחות מוסר לאדם:",
+   "literal": "the rebukes of discipline for a person:",
+   "note": ""
+  }
+ ]
+}

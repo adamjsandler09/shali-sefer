@@ -1,0 +1,394 @@
+{
+ "ref": "Rashi on Berakhot 7a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "ונענע לי בראשו – כמודה בברכתי ועונה אמן:",
+   "literal": "And He nodded to me with His head – as one who agrees to my berachah and answers amen:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דעת בהמתו לא הוה ידע – במסכת",
+   "literal": "The mind of his animal he did not know – in Tractate",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "ע\"א מפרש לה בפ\"ק:",
+   "literal": "Avodah Zarah it explains it in the first perek:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "מאי קרא – דאף הוי כרגע דכתיב",
+   "literal": "What is the verse – that anger is a moment, as it is written,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "כי רגע באפו חיים ברצונו:",
+   "literal": "\"for a moment in His anger, life in His favor\":",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "בתלת שעי קמייתא – באחד מרגעי תלת שעות ראשונות:",
+   "literal": "In the first three hours – in one of the moments of the first three hours:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 4,
+   "he": "שורייקי – טיי\"ש בלעז:",
+   "literal": "Shuraikei – teis in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "לצדיק לא טוב – לענוש את הבריות:",
+   "literal": "For a tzaddik it is not good – to punish people:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מרדות אחת – לשון רדוי והכנעה שאדם",
+   "literal": "One rebuke – an expression of subduing and submission that a person",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 11,
+   "he": "שם על לבו מאליו:",
+   "literal": "places on his heart by himself:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ורדפה את מאהביה וגו' – וכשתראה שאין",
+   "literal": "\"And she will pursue her lovers,\" etc. – and when she sees that there is no",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 16,
+   "he": "עוזר תשים על לבה לאמר אשובה אל אישי הראשון:",
+   "literal": "helper, she will place on her heart to say, \"I will return to my first husband\":",
+   "note": ""
+  },
+  {
+   "id": "21_2.0",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "תחת גערה במבין – תחת גערה באדם",
+   "literal": "\"Teichat a rebuke in one who understands\" – a rebuke subdues a person",
+   "note": ""
+  },
+  {
+   "id": "21_2.1",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "מבין טובה מהכות כסיל מאה.",
+   "literal": "who understands more than striking a fool a hundred times.",
+   "note": ""
+  },
+  {
+   "id": "21_2.2",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 12,
+   "to": 19,
+   "he": "תחת הטעם למעלה תחת התי\"ו ולא כמו",
+   "literal": "\"Teichat\" – the accent is above, under the tav, and not like",
+   "note": ""
+  },
+  {
+   "id": "21_2.3",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 19,
+   "to": 26,
+   "he": "אל תירא ואל תחת (דברים א׳:כ״א) שטעמו",
+   "literal": "\"do not fear and do not teichat\" (Devarim 1:21), whose accent is",
+   "note": ""
+  },
+  {
+   "id": "21_2.4",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 26,
+   "to": 33,
+   "he": "בחי\"ת אלא למעלה תחת התי\"ו ראשון לומר",
+   "literal": "on the chet; rather above, under the first tav, to say",
+   "note": ""
+  },
+  {
+   "id": "21_2.5",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 33,
+   "to": 40,
+   "he": "שהוא שם דבר שאי אפשר לפותרו לשון",
+   "literal": "that it is a noun, for it is impossible to interpret it as the form",
+   "note": ""
+  },
+  {
+   "id": "21_2.6",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 40,
+   "to": 47,
+   "he": "תפעל לומר תכניע את האדם אלא תכנע",
+   "literal": "of tif'al, to say \"you will subdue the person,\" rather \"it subdues,\"",
+   "note": ""
+  },
+  {
+   "id": "21_2.7",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 47,
+   "to": 54,
+   "he": "היא בעצמה. ולכך שינה את נקודתה לומר",
+   "literal": "it by itself. And therefore he changed its vowelization, to say",
+   "note": ""
+  },
+  {
+   "id": "21_2.8",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 54,
+   "to": 57,
+   "he": "שהוא שם דבר:",
+   "literal": "that it is a noun:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ג' דברים בקש משה ונתן לו –",
+   "literal": "Moshe requested three things and He gave him –",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "שהרי לסוף שאלתו כתיב גם את הדבר",
+   "literal": "for at the end of his request it is written, \"Also this",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 18,
+   "he": "הזה אשר דברת אעשה:",
+   "literal": "thing that you spoke I will do\":",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "להודיעו דרכיו – מנהג מדת משפטיו כגון",
+   "literal": "To make His ways known to him – the conduct of the measure of His judgments, such as",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "מפני מה צדיק וטוב לו רשע ורע",
+   "literal": "for what reason is there a tzaddik who has good, a rasha who has bad,",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 21,
+   "he": "לו צדיק ורע לו רשע וטוב לו:",
+   "literal": "a tzaddik who has bad, a rasha who has good:",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "את אשר אחון – את אשר יכמרו",
+   "literal": "Whom I will favor – whom My mercy",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 13,
+   "he": "רחמי עליו לשעה ואע\"פ שאינו כדאי:",
+   "literal": "will be stirred over for the moment, even though he is not worthy:",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 3,
+   "he": "כשרציתי – בסנה:",
+   "literal": "When I wanted – at the bush:",
+   "note": ""
+  },
+  {
+   "id": "29_1.0",
+   "unit": "29_1",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "לא רצית – שנא' ויסתר משה פניו:",
+   "literal": "You did not want – as it says, \"and Moshe hid his face\":",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ופליגא – דר' יהושע בן קרחה שמענישו",
+   "literal": "And it disagrees – that of Rabbi Yehoshua ben Korchah, who punishes him",
+   "note": ""
+  },
+  {
+   "id": "30_0.1",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 7,
+   "to": 16,
+   "he": "על כך אדרבי שמואל שאמר קבל שכר על זה:",
+   "literal": "for this, with Rabbi Shmuel, who said he received reward for this:",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "לקלסתר פנים – כי קרן עור פניו:",
+   "literal": "The radiance of the face – for the skin of his face shone:",
+   "note": ""
+  },
+  {
+   "id": "31_1.0",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ותמונת ה' יביט – זה מראה אחורים",
+   "literal": "And the image of Hashem he beholds – this is the vision of the back,",
+   "note": ""
+  },
+  {
+   "id": "31_1.1",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 7,
+   "to": 12,
+   "he": "כך שנוי' בספרי (פ' בהעלותך):",
+   "literal": "so it is taught in the Sifrei (Parshas Behaaloscha):",
+   "note": ""
+  },
+  {
+   "id": "32_0.0",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "קשר של תפילין – מאחוריו הוא ואמרי'",
+   "literal": "The knot of the tefillin – it is at His back, and we said",
+   "note": ""
+  },
+  {
+   "id": "32_0.1",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 7,
+   "to": 11,
+   "he": "לעיל דהקב\"ה מניח תפילין:",
+   "literal": "above that Hakadosh Baruch Hu puts on tefillin:",
+   "note": ""
+  }
+ ]
+}

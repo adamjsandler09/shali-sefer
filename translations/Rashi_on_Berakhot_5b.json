@@ -1,0 +1,594 @@
+{
+ "ref": "Rashi on Berakhot 5b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "ובנים – קא סלקא דעתיה הקובר את בניו:",
+   "literal": "And children – it entered our mind: one who buries his children:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ארבע מראות – שאת ותולדתה בהרת ותולדתה.",
+   "literal": "Four appearances – se'es and its derivative, baheres and its derivative.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "בהרת עזה כשלג שניה לה כסיד ההיכל.",
+   "literal": "Baheres is intense like snow; second to it, like the lime of the Heichal.",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "שאת כצמר לבן שניה לה כקרום ביצה:",
+   "literal": "Se'es is like white wool; second to it, like the membrane of an egg:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הא לן והא להו – בא\"י שערי",
+   "literal": "This is for us and this is for them – in Eretz Yisrael, whose walled",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "חומה מקודשות בה ומצורע טעון שילוח חוצה",
+   "literal": "cities are sanctified, and a metzora requires being sent outside",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 19,
+   "he": "להן אינן יסורין של אהבה.",
+   "literal": "of them, they are not sufferings of love.",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 19,
+   "to": 26,
+   "he": "בבל שאין טעונין שילוח והן מזבח כפרה",
+   "literal": "Bavel, where they do not require sending, and they are an altar of atonement,",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 26,
+   "to": 30,
+   "he": "הוו יסורין של אהבה:",
+   "literal": "they are sufferings of love:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 4,
+   "he": "בצנעא – תחת בגדיו:",
+   "literal": "In private – under his garments:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דין גרמא דעשיראה ביר – זה עצם",
+   "literal": "This is the bone of my tenth son – this is a bone",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "של בן עשירי שמת לו:",
+   "literal": "of the tenth son who died to him:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ביר – כמו בר וצר עצם פחות",
+   "literal": "Bir – like bar, and he would tie a bone less",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "מכשעורה ממנו בסודרו לעגמת נפש.",
+   "literal": "than a barley-grain of him in his kerchief for grief.",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 12,
+   "to": 19,
+   "he": "וגברא רבא כר\"י לא באו לו יסורין",
+   "literal": "And a great man like Rabbi Yochanan, sufferings did not come to him",
+   "note": ""
+  },
+  {
+   "id": "8_1.3",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 19,
+   "to": 22,
+   "he": "שאינן של אהבה:",
+   "literal": "that are not of love:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דהוו להו בנים ומתו – הוו להו",
+   "literal": "That they had children and they died – they had",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "יסורין של אהבה שהאבלות מכפרת על עונותיו:",
+   "literal": "sufferings of love, for mourning atones for his sins:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "גלייה – ר' יוחנן לדרעיה:",
+   "literal": "He uncovered – Rabbi Yochanan, his arm:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ונפל נהורא – שהיה בשרו מבהיק שיפה",
+   "literal": "And light fell – for his flesh would shine, for he was",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "היה מאד כדאמרינן בב\"מ בהשוכר את הפועלים",
+   "literal": "very handsome, as we say in Bava Metzia in Perek HaSocher es HaPoalim",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 17,
+   "he": "(ב\"מ דף פד.):",
+   "literal": "(Bava Metzia 84a):",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 8,
+   "he": "אי משום תורה – שלא למדת הרבה כרצונך:",
+   "literal": "If because of Torah – that you did not learn as much as you wanted:",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אחד המרבה ואחד הממעיט – לענין קרבנות",
+   "literal": "One who does much and one who does little – regarding offerings",
+   "note": ""
+  },
+  {
+   "id": "13_3.1",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "שנויה בשלהי מנחות (דף קי.)",
+   "literal": "it is taught at the end of Menachos (110a):",
+   "note": ""
+  },
+  {
+   "id": "13_3.2",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 12,
+   "to": 19,
+   "he": "נאמר בעולת בהמה ריח ניחוח ובמנחה ריח",
+   "literal": "it says regarding an animal olah \"a pleasing aroma,\" and regarding a minchah \"a pleasing",
+   "note": ""
+  },
+  {
+   "id": "13_3.3",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 19,
+   "to": 24,
+   "he": "ניחוח ללמדך שאחד המרבה וכו':",
+   "literal": "aroma,\" to teach you that one who does much, etc.:",
+   "note": ""
+  },
+  {
+   "id": "13_4.0",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "אי משום מזוני – שאינך עשיר:",
+   "literal": "If because of sustenance – that you are not wealthy:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "על דא ודאי קא בכית – על",
+   "literal": "For this certainly you are crying – for",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "זה ודאי יש לך לבכות:",
+   "literal": "this certainly you have reason to cry:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "תקיפו – החמיצו:",
+   "literal": "Turned – soured:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "דני – חביות:",
+   "literal": "Danei – barrels:",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 6,
+   "he": "ליעיין מר במיליה – יפשפש במעשיו:",
+   "literal": "Let the master examine his matters – let him examine his deeds:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אי איכא דשמיע עלי מילתא לימא –",
+   "literal": "If there is one who heard something about me, let him say –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אם יש בכם ששמע עלי דבר שאני",
+   "literal": "if there is among you one who heard something about me that I",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 18,
+   "he": "צריך לחזור בי יודיעני:",
+   "literal": "need to repent of, let him inform me:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "שבישא – חלקו בזמורות הגפן שחותכין מהן",
+   "literal": "Shevisha – his share of the vine branches that they cut from them",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "בשעת הזמיר ותנן (בב\"מ דף קג.)",
+   "literal": "at the time of pruning, and we learned (in Bava Metzia 103a):",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 13,
+   "to": 20,
+   "he": "כשם שחולקין ביין כך חולקין בזמורות ובקנים.",
+   "literal": "just as they divide the wine, so they divide the branches and the reeds.",
+   "note": ""
+  },
+  {
+   "id": "17_1.3",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 20,
+   "to": 25,
+   "he": "שריגים מתרגמינן שבשין (בראשית מ):",
+   "literal": "\"Sarigim\" we translate in Targum as \"shivshin\" (Bereshit 40):",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מי שביק לי מידי מיניה – וכי",
+   "literal": "Does he leave me anything of it – and",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 16,
+   "he": "אינו חשוד בעיניכם שהוא גונב לי הרבה יותר מחלקו:",
+   "literal": "is he not suspect in your eyes of stealing from me much more than his share?",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "בתר גנבא גנוב כו' – הגונב מן",
+   "literal": "After a thief steal, etc. – one who steals from",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "הגנב אף הוא טועם טעם גנבה:",
+   "literal": "the thief also tastes the taste of theft:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "סמוך למטתי – כל ימי נזהרתי שלא",
+   "literal": "Near my bed – all my days I was careful not",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "לעשות מלאכה ושלא לעסוק בתורה כשעמדתי ממטתי",
+   "literal": "to do work and not to occupy myself in Torah when I got up from my bed",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 18,
+   "he": "עד שאקרא ק\"ש ואתפלל:",
+   "literal": "until I read Kriyas Shema and prayed:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "צפון לדרום – ראשה ומרגלותיה זה לצפון",
+   "literal": "North to south – its head and its foot, this to the north",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "וזה לדרום. ונראה בעיני שהשכינה במזרח או",
+   "literal": "and this to the south. And it seems in my eyes that the Shechinah is in the east or",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 22,
+   "he": "במערב לפיכך נכון להסב דרך תשמיש לרוחות אחרות:",
+   "literal": "in the west; therefore it is proper to turn the manner of marital relations to the other directions:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "וצפונך – לשון צפון וסיפיה דקרא ישבעו בנים:",
+   "literal": "And Your hidden one – an expression of north, and the end of the verse is \"they will be sated with children\":",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 6,
+   "he": "תמלא בטנם – תמלא ימי הריונם:",
+   "literal": "You fill their belly – You fill the days of their pregnancy:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "טורף נפשו באפו – לך אומר אשר",
+   "literal": "He tears his soul in his anger – to you he says: that",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "גרמת לך לטרוף את נפשך בפניך ומה",
+   "literal": "you caused yourself to tear your soul before you; and what",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 21,
+   "he": "היא הנפש זו תפלה כמו שנאמר ואשפוך",
+   "literal": "is the soul? This is Tefillah, as it says, \"and I poured out",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 21,
+   "to": 28,
+   "he": "את נפשי לפני ה' (שמואל א א׳:ט״ו):",
+   "literal": "my soul before Hashem\" (Shmuel I 1:15):",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "הלמענך תעזב ארץ – וכי סבור היית",
+   "literal": "Shall the land be forsaken for your sake – and did you think",
+   "note": ""
+  },
+  {
+   "id": "24_1.1",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 7,
+   "to": 16,
+   "he": "שבשבילך שיצאת תסתלק השכינה ויעזוב את חבירך המתפלל לפניו:",
+   "literal": "that because of you who went out, the Shechinah will depart and abandon your friend who prays before Him?",
+   "note": ""
+  }
+ ]
+}

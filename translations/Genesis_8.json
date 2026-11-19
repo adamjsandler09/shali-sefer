@@ -1,0 +1,404 @@
+{
+ "ref": "Genesis 8",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויזכר אלהים אתנח ואת כלהחיה ואתכלהבהמה אשר",
+   "literal": "And Elokim remembered Noach and every beast and every animal which were",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "אתו בתבה ויעבר אלהים רוח עלהארץ וישכו המים",
+   "literal": "with him in the ark; and Elokim caused a wind to pass over the earth, and the waters subsided.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "ויסכרו מעינת תהום וארבת השמים ויכלא הגשם מןהשמים",
+   "literal": "And the fountains of the deep and the windows of the heavens were stopped, and the rain was restrained from the heavens.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "וישבו המים מעל הארץ הלוך ושוב ויחסרו",
+   "literal": "And the waters returned from upon the earth, going and returning, and the waters decreased",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "המים מקצה חמשים ומאת יום",
+   "literal": "at the end of a hundred and fifty days.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ותנח התבה בחדש השביעי בשבעהעשר יום לחדש",
+   "literal": "And the ark rested in the seventh month, on the seventeenth day of the month,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "על הרי אררט",
+   "literal": "upon the mountains of Ararat.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "והמים היו הלוך וחסור עד החדש העשירי",
+   "literal": "And the waters were going and decreasing until the tenth month;",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "בעשירי באחד לחדש נראו ראשי ההרים",
+   "literal": "in the tenth, on the first of the month, the tops of the mountains were seen.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי מקץ ארבעים יום ויפתח נח אתחלון",
+   "literal": "And it was at the end of forty days, and Noach opened the window",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "התבה אשר עשה",
+   "literal": "of the ark which he had made.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "וישלח אתהערב ויצא יצוא ושוב עדיבשת המים מעל הארץ",
+   "literal": "And he sent the raven, and it went out, going out and returning, until the drying of the waters from upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "וישלח אתהיונה מאתו לראות הקלו המים מעל פני האדמה",
+   "literal": "And he sent the dove from with him, to see whether the waters had lessened from upon the face of the ground.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ולאמצאה היונה מנוח לכףרגלה ותשב אליו אלהתבה",
+   "literal": "And the dove did not find a resting place for the sole of her foot, and she returned to him to the ark,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "כימים עלפני כלהארץ וישלח ידו ויקחה ויבא",
+   "literal": "for water was upon the face of all the earth; and he sent forth his hand and took her and brought",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "אתה אליו אלהתבה",
+   "literal": "her to him into the ark.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ויחל עוד שבעת ימים אחרים ויסף שלח אתהיונה מןהתבה",
+   "literal": "And he waited yet seven other days, and again he sent the dove from the ark.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ותבא אליו היונה לעת ערב והנה עלהזית",
+   "literal": "And the dove came to him at the time of evening, and behold, an olive leaf",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 15,
+   "he": "טרף בפיה וידע נח כיקלו המים מעל הארץ",
+   "literal": "plucked in her mouth; and Noach knew that the waters had lessened from upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וייחל עוד שבעת ימים אחרים וישלח אתהיונה",
+   "literal": "And he waited yet seven other days, and he sent the dove,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "ולאיספה שובאליו עוד",
+   "literal": "and she did not again return to him anymore.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי באחת וששמאות שנה בראשון באחד לחדש",
+   "literal": "And it was in the six hundred and first year, in the first month, on the first of the month,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "חרבו המים מעל הארץ ויסר נח אתמכסה",
+   "literal": "the waters dried from upon the earth; and Noach removed the covering",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 20,
+   "he": "התבה וירא והנה חרבו פני האדמה",
+   "literal": "of the ark, and he saw, and behold, the face of the ground had dried.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "ובחדש השני בשבעה ועשרים יום לחדש יבשה הארץ {ס}",
+   "literal": "And in the second month, on the twenty-seventh day of the month, the earth was dry.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "וידבר אלהים אלנח לאמר",
+   "literal": "And Elokim spoke to Noach, saying,",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "צא מןהתבה אתה ואשתך ובניך ונשיבניך אתך",
+   "literal": "Go out from the ark, you and your wife and your sons and the wives of your sons with you.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "כלהחיה אשראתך מכלבשר בעוף ובבהמה ובכלהרמש הרמש",
+   "literal": "Every beast that is with you of all flesh, among the fowl and among the cattle and among every creeping thing that creeps",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 16,
+   "he": "עלהארץ (הוצא) [היצא] אתך ושרצו בארץ ופרו ורבו עלהארץ",
+   "literal": "upon the earth, bring out with you, and let them swarm in the earth and be fruitful and multiply upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "ויצאנח ובניו ואשתו ונשיבניו אתו",
+   "literal": "And Noach went out, and his sons and his wife and the wives of his sons with him.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "כלהחיה כלהרמש וכלהעוף כל רומש עלהארץ למשפחתיהם יצאו מןהתבה",
+   "literal": "Every beast, every creeping thing, and every fowl, everything that creeps upon the earth, by their families they went out from the ark.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויבן נח מזבח ליהוה ויקח מכל ",
+   "literal": "And Noach built an altar to Hashem, and he took from every",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 15,
+   "he": "הבהמה הטהרה ומכל העוף הטהור ויעל עלת במזבח",
+   "literal": "clean animal and from every clean fowl, and he offered up burnt offerings on the altar.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "וירח יהוה אתריח הניחח ויאמר יהוה אללבו",
+   "literal": "And Hashem smelled the pleasing scent, and Hashem said to His heart,",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "לאאסף לקלל עוד אתהאדמה בעבור האדם כי",
+   "literal": "I will not again curse anymore the ground for the sake of man, for",
+   "note": ""
+  },
+  {
+   "id": "20.2",
+   "unit": "20",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "יצר לב האדם רע מנעריו ולאאסף עוד",
+   "literal": "the inclination of the heart of man is evil from his youth; and I will not again anymore",
+   "note": ""
+  },
+  {
+   "id": "20.3",
+   "unit": "20",
+   "seg": 20,
+   "from": 21,
+   "to": 25,
+   "he": "להכות אתכלחי כאשר עשיתי",
+   "literal": "strike all living as I have done.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "עד כלימי הארץ זרע וקציר וקר וחם",
+   "literal": "Further, all the days of the earth, seed and harvest, and cold and heat,",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 13,
+   "he": "וקיץ וחרף ויום ולילה לא ישבתו",
+   "literal": "and summer and winter, and day and night, shall not cease.",
+   "note": ""
+  }
+ ]
+}

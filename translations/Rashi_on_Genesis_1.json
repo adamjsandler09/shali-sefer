@@ -1,0 +1,2654 @@
+{
+ "ref": "Rashi on Genesis 1",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בראשית. אמר רבי יצחק לא היה צריך",
+   "literal": "In the beginning. Rabbi Yitzchak said: it was not necessary",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "להתחיל את התורה אלא מהחדש הזה לכם,",
+   "literal": "to begin the Torah except from \"This month shall be for you,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "שהיא מצוה ראשונה שנצטוו בה ישראל,",
+   "literal": "which is the first mitzvah that Israel was commanded,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 20,
+   "to": 24,
+   "he": "ומה טעם פתח בבראשית?",
+   "literal": "and what is the reason it opened with \"In the beginning\"?",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 24,
+   "to": 31,
+   "he": "משום כח מעשיו הגיד לעמו לתת להם",
+   "literal": "Because of \"The power of His deeds He told to His people, to give them",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 31,
+   "to": 35,
+   "he": "נחלת גוים (תהילים קי\"א),",
+   "literal": "the inheritance of nations\" (Tehillim 111),",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "שאם יאמרו אמות העולם לישראל לסטים אתם,",
+   "literal": "that if the nations of the world say to Israel, \"You are robbers,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 46,
+   "he": "שכבשתם ארצות שבעה גוים,",
+   "literal": "for you conquered the lands of the seven nations,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 46,
+   "to": 53,
+   "he": "הם אומרים להם כל הארץ של הקב\"ה",
+   "literal": "they say to them: The whole earth belongs to the Holy One, blessed be He;",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 53,
+   "to": 60,
+   "he": "היא, הוא בראה ונתנה לאשר ישר בעיניו,",
+   "literal": "He created it and gave it to whomever is upright in His eyes,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 60,
+   "to": 63,
+   "he": "ברצונו נתנה להם,",
+   "literal": "by His will He gave it to them,",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 68,
+   "he": "וברצונו נטלה מהם ונתנה לנו:",
+   "literal": "and by His will He took it from them and gave it to us.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בראשית ברא אין המקרא הזה אומר אלא",
+   "literal": "In the beginning He created. This verse says nothing but",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "דרשני, כמו שדרשוהו רבותינו בשביל התורה שנקראת",
+   "literal": "\"expound me,\" as our Rabbis expounded it: for the sake of the Torah, which is called",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 18,
+   "he": "ראשית דרכו (משלי ח'),",
+   "literal": "\"the beginning of His way\" (Mishlei 8),",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 18,
+   "to": 25,
+   "he": "ובשביל ישראל שנקראו ראשית תבואתו (ירמיה ב');",
+   "literal": "and for the sake of Israel, who are called \"the beginning of His produce\" (Yirmiyahu 2);",
+   "note": ""
+  },
+  {
+   "id": "0_1.4",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 25,
+   "to": 29,
+   "he": "ואם באת לפרשו כפשוטו,",
+   "literal": "and if you come to explain it according to its plain meaning,",
+   "note": ""
+  },
+  {
+   "id": "0_1.5",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 29,
+   "to": 35,
+   "he": "כך פרשהו בראשית בריאת שמים וארץ,",
+   "literal": "explain it thus: In the beginning of the creation of heaven and earth,",
+   "note": ""
+  },
+  {
+   "id": "0_1.6",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "והארץ היתה תהו ובהו וחשך ויאמר אלהים",
+   "literal": "when the earth was formless and void and darkness, God said:",
+   "note": ""
+  },
+  {
+   "id": "0_1.7",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "יהי אור ולא בא המקרא להורות סדר",
+   "literal": "\"Let there be light.\" And the verse did not come to teach the order",
+   "note": ""
+  },
+  {
+   "id": "0_1.8",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 49,
+   "to": 53,
+   "he": "הבריאה לומר שאלו קדמו,",
+   "literal": "of creation, to say that these came first,",
+   "note": ""
+  },
+  {
+   "id": "0_1.9",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 53,
+   "to": 57,
+   "he": "שאם בא להורות כך,",
+   "literal": "for if it came to teach this,",
+   "note": ""
+  },
+  {
+   "id": "0_1.10",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 57,
+   "to": 64,
+   "he": "היה לו לכתב בראשונה ברא את השמים",
+   "literal": "it should have written \"At first He created the heavens",
+   "note": ""
+  },
+  {
+   "id": "0_1.11",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 64,
+   "to": 71,
+   "he": "וגו' שאין לך ראשית במקרא שאינו דבוק",
+   "literal": "etc.,\" for you have no \"reishit\" in Scripture that is not attached",
+   "note": ""
+  },
+  {
+   "id": "0_1.12",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 71,
+   "to": 78,
+   "he": "לתבה שלאחריו, כמו בראשית ממלכת יהויקים (שם",
+   "literal": "to the word after it, like \"In the beginning of the reign of Yehoyakim\" (ibid.",
+   "note": ""
+  },
+  {
+   "id": "0_1.13",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 78,
+   "to": 83,
+   "he": "כ\"ז), ראשית ממלכתו (בראשית י'),",
+   "literal": "27), \"The beginning of his kingdom\" (Bereishit 10),",
+   "note": ""
+  },
+  {
+   "id": "0_1.14",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 83,
+   "to": 87,
+   "he": "ראשית דגנך (דברים י\"ח,",
+   "literal": "\"The beginning of your grain\" (Devarim 18,",
+   "note": ""
+  },
+  {
+   "id": "0_1.15",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 87,
+   "to": 94,
+   "he": "ד'), – אף כאן אתה אומר בראשית",
+   "literal": "4) – here too you say \"In the beginning",
+   "note": ""
+  },
+  {
+   "id": "0_1.16",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 94,
+   "to": 97,
+   "he": "ברא אלהים וגו',",
+   "literal": "of God's creating etc.,\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.17",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 97,
+   "to": 100,
+   "he": "כמו בראשית ברא;",
+   "literal": "like \"in the beginning of creating\";",
+   "note": ""
+  },
+  {
+   "id": "0_1.18",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 100,
+   "to": 107,
+   "he": "ודומה לו תחלת דבר ה' בהושע (הושע",
+   "literal": "and similar to it is \"The beginning of Hashem's speaking with Hoshea\" (Hoshea",
+   "note": ""
+  },
+  {
+   "id": "0_1.19",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 107,
+   "to": 114,
+   "he": "א'), כלומר תחלת דבורו של הקב\"ה בהושע,",
+   "literal": "1), that is to say, the beginning of the speech of the Holy One, blessed be He, with Hoshea:",
+   "note": ""
+  },
+  {
+   "id": "0_1.20",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 114,
+   "to": 119,
+   "he": "ויאמר ה' אל הושע וגו'.",
+   "literal": "\"And Hashem said to Hoshea etc.\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.21",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 119,
+   "to": 125,
+   "he": "וא\"ת להורות בא שאלו תחלה נבראו,",
+   "literal": "And if you say it came to teach that these were created first,",
+   "note": ""
+  },
+  {
+   "id": "0_1.22",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 125,
+   "to": 132,
+   "he": "ופרושו בראשית הכל ברא אלו – ויש",
+   "literal": "and its explanation is \"In the beginning of all He created these\" – there are",
+   "note": ""
+  },
+  {
+   "id": "0_1.23",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 132,
+   "to": 139,
+   "he": "לך מקראות שמקצרים לשונם וממעטים תבה אחת,",
+   "literal": "for you verses that shorten their language and omit one word,",
+   "note": ""
+  },
+  {
+   "id": "0_1.24",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 139,
+   "to": 146,
+   "he": "כמו כי לא סגר דלתי בטני (איוב",
+   "literal": "like \"For it did not shut the doors of my womb\" (Iyov",
+   "note": ""
+  },
+  {
+   "id": "0_1.25",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 146,
+   "to": 153,
+   "he": "ג'), ולא פרש מי הסוגר וכמו ישא",
+   "literal": "3), and it did not explain who shuts; and like \"He shall carry",
+   "note": ""
+  },
+  {
+   "id": "0_1.26",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 153,
+   "to": 158,
+   "he": "את חיל דמשק (ישעיהו ח'),",
+   "literal": "the wealth of Damesek\" (Yeshayahu 8),",
+   "note": ""
+  },
+  {
+   "id": "0_1.27",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 158,
+   "to": 162,
+   "he": "ולא פרש מי ישאנו;",
+   "literal": "and it did not explain who shall carry it;",
+   "note": ""
+  },
+  {
+   "id": "0_1.28",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 162,
+   "to": 168,
+   "he": "וכמו אם יחרוש בבקרים (עמוס ו'),",
+   "literal": "and like \"Will one plow with oxen\" (Amos 6),",
+   "note": ""
+  },
+  {
+   "id": "0_1.29",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 168,
+   "to": 174,
+   "he": "ולא פרש אם יחרוש אדם בבקרים,",
+   "literal": "and it did not explain \"will a man plow with oxen\";",
+   "note": ""
+  },
+  {
+   "id": "0_1.30",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 174,
+   "to": 180,
+   "he": "וכמו מגיד מראשית אחרית (ישעיהו מ\"ו),",
+   "literal": "and like \"Telling from the beginning the end\" (Yeshayahu 46),",
+   "note": ""
+  },
+  {
+   "id": "0_1.31",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 180,
+   "to": 187,
+   "he": "ולא פרש מגיד מראשית דבר אחרית דבר",
+   "literal": "and it did not explain \"telling from the beginning of a thing the end of a thing\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.32",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 187,
+   "to": 192,
+   "he": "– א\"כ, תמה על עצמך,",
+   "literal": "– if so, be astonished at yourself,",
+   "note": ""
+  },
+  {
+   "id": "0_1.33",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 192,
+   "to": 195,
+   "he": "שהרי המים קדמו,",
+   "literal": "for behold the waters came first,",
+   "note": ""
+  },
+  {
+   "id": "0_1.34",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 195,
+   "to": 202,
+   "he": "שהרי כתיב ורוח אלהים מרחפת על פני",
+   "literal": "for behold it is written \"And the spirit of God hovered over the face of",
+   "note": ""
+  },
+  {
+   "id": "0_1.35",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 202,
+   "to": 207,
+   "he": "המים, ועדיין לא גלה המקרא,",
+   "literal": "the waters,\" and the verse has not yet revealed",
+   "note": ""
+  },
+  {
+   "id": "0_1.36",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 207,
+   "to": 211,
+   "he": "בריאת המים מתי היתה,",
+   "literal": "when the creation of the waters was;",
+   "note": ""
+  },
+  {
+   "id": "0_1.37",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 211,
+   "to": 216,
+   "he": "הא למדת, שקדמו המים לארץ,",
+   "literal": "so you have learned that the waters preceded the earth,",
+   "note": ""
+  },
+  {
+   "id": "0_1.38",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 216,
+   "to": 221,
+   "he": "ועוד, שהשמים מאש ומים נבראו,",
+   "literal": "and moreover, that the heavens were created from fire and water;",
+   "note": ""
+  },
+  {
+   "id": "0_1.39",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 221,
+   "to": 230,
+   "he": "על כרחך לא למד המקרא סדר המקדמים והמאחרים כלום:",
+   "literal": "perforce the verse did not teach the order of the earlier and the later at all.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "ברא אלהים ולא נאמר ברא ה',",
+   "literal": "God created. And it did not say \"Hashem created,\"",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 6,
+   "to": 12,
+   "he": "שבתחלה עלה במחשבה לבראתו במדת הדין,",
+   "literal": "for at first it arose in thought to create it with the attribute of judgment;",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 12,
+   "to": 16,
+   "he": "ראה שאין העולם מתקים,",
+   "literal": "He saw that the world would not endure,",
+   "note": ""
+  },
+  {
+   "id": "0_2.3",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 16,
+   "to": 21,
+   "he": "הקדים מדת רחמים ושתפה למה\"ד,",
+   "literal": "He put first the attribute of mercy and joined it to the attribute of judgment,",
+   "note": ""
+  },
+  {
+   "id": "0_2.4",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 21,
+   "to": 29,
+   "he": "והיינו דכתיב ביום עשות ה' אלהים ארץ ושמים:",
+   "literal": "and this is what is written: \"On the day Hashem God made earth and heaven.\"",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "תהו ובהו. תהו לשון תמה ושממון,",
+   "literal": "Formless and void. \"Tohu\" is a term of astonishment and desolation,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 6,
+   "to": 12,
+   "he": "שאדם תוהא ומשתומם על בהו שבה:",
+   "literal": "that a person would be astonished and bewildered at the emptiness in it.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "תהו. אשטורדי\"שון בלע\"ז:",
+   "literal": "Tohu. \"estordison\" in la'az.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "בהו. לשון רקות וצדו:",
+   "literal": "Bohu. A term of emptiness and desolation.",
+   "note": ""
+  },
+  {
+   "id": "1_3.0",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "על פני תהום.",
+   "literal": "Upon the face of the deep.",
+   "note": ""
+  },
+  {
+   "id": "1_3.1",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 3,
+   "to": 8,
+   "he": "על פני המים שעל הארץ:",
+   "literal": "Upon the face of the waters that were on the earth.",
+   "note": ""
+  },
+  {
+   "id": "1_4.0",
+   "unit": "1_4",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "ורוח אלהים מרחפת.",
+   "literal": "And the spirit of God hovered.",
+   "note": ""
+  },
+  {
+   "id": "1_4.1",
+   "unit": "1_4",
+   "seg": 1,
+   "from": 3,
+   "to": 10,
+   "he": "כסא הכבוד עומד באויר ומרחף על פני",
+   "literal": "The Throne of Glory stands in the air and hovers over the face of",
+   "note": ""
+  },
+  {
+   "id": "1_4.2",
+   "unit": "1_4",
+   "seg": 1,
+   "from": 10,
+   "to": 16,
+   "he": "המים ברוח פיו של הקב\"ה ובמאמרו,",
+   "literal": "the waters by the breath of the mouth of the Holy One, blessed be He, and by His word,",
+   "note": ""
+  },
+  {
+   "id": "1_4.3",
+   "unit": "1_4",
+   "seg": 1,
+   "from": 16,
+   "to": 22,
+   "he": "כיונה המרחפת על הקן, אקוב\"טיר בלע\"ז:",
+   "literal": "like a dove that hovers over the nest, \"acoveter\" in la'az.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אלהים את האור כי טוב ויבדל.",
+   "literal": "And God saw the light that it was good, and He separated.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "אף בזה אנו צריכין לדברי אגדה,",
+   "literal": "In this too we need the words of Aggadah:",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 13,
+   "to": 19,
+   "he": "ראהו שאינו כדאי להשתמש בו רשעים,",
+   "literal": "He saw that it was not fitting for the wicked to make use of it,",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 19,
+   "to": 23,
+   "he": "והבדילו לצדיקים לעתיד לבא.",
+   "literal": "and He separated it for the righteous in the time to come.",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 23,
+   "to": 27,
+   "he": "ולפי פשוטו כך פרשהו,",
+   "literal": "And according to its plain meaning explain it thus:",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 27,
+   "to": 30,
+   "he": "ראהו כי טוב,",
+   "literal": "He saw it, that it was good,",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 30,
+   "to": 37,
+   "he": "ואין נאה לו ולחשך שיהיו משתמשים בערבוביא,",
+   "literal": "and it is not fitting for it and for darkness to be used in confusion,",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 37,
+   "to": 41,
+   "he": "וקבע לזה תחומו ביום,",
+   "literal": "and He set for this one its boundary in the day,",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 41,
+   "to": 44,
+   "he": "ולזה תחומו בלילה:",
+   "literal": "and for that one its boundary in the night.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "יום אחד. לפי סדר לשון הפרשה היה",
+   "literal": "One day. According to the order of the language of the section it should have",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "לו לכתב יום ראשון,",
+   "literal": "written \"first day,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 11,
+   "to": 16,
+   "he": "כמו שכתוב בשאר הימים שני,",
+   "literal": "as is written for the other days: second,",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 16,
+   "to": 21,
+   "he": "שלישי, רביעי, למה כתב אחד?",
+   "literal": "third, fourth. Why did it write \"one\"?",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 26,
+   "he": "לפי שהיה הקב\"ה יחיד בעולמו,",
+   "literal": "Because the Holy One, blessed be He, was alone in His world,",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 26,
+   "to": 32,
+   "he": "שלא נבראו המלאכים עד יום שני,",
+   "literal": "for the angels were not created until the second day.",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 32,
+   "to": 35,
+   "he": "כך מפרש בב\"ר:",
+   "literal": "So it is explained in Bereishit Rabbah.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "יהי רקיע. יחזק הרקיע,",
+   "literal": "Let there be a firmament. Let the firmament be strengthened,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 4,
+   "to": 11,
+   "he": "שאף על פי שנבראו שמים ביום א'",
+   "literal": "for even though the heavens were created on the first day,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 11,
+   "to": 18,
+   "he": "עדין לחים היו וקרשו בשני מגערת הקב\"ה",
+   "literal": "they were still moist, and they congealed on the second from the rebuke of the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 18,
+   "to": 21,
+   "he": "באמרו יהי רקיע,",
+   "literal": "when He said \"Let there be a firmament,\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "וזהו שכתב (איוב כ\"ו) עמודי שמים ירופפו",
+   "literal": "and this is what is written (Iyov 26): \"The pillars of heaven trembled\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 32,
+   "he": "– כל יום ראשון,",
+   "literal": "– the whole first day,",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 32,
+   "to": 35,
+   "he": "ובשני יתמהו מגערתו,",
+   "literal": "\"and on the second they were astonished at His rebuke,\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 41,
+   "he": "כאדם שמשתומם ועומד מגערת המאים עליו:",
+   "literal": "like a man who is bewildered and stands still from the rebuke of one who threatens him.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "בתוך המים. באמצע המים,",
+   "literal": "In the midst of the waters. In the middle of the waters,",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 4,
+   "to": 11,
+   "he": "שיש הפרש בין מים העליונים לרקיע כמו",
+   "literal": "for there is a distance between the upper waters and the firmament like",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 11,
+   "to": 16,
+   "he": "בין הרקיע למים שעל הארץ,",
+   "literal": "between the firmament and the waters that are on the earth;",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 16,
+   "to": 23,
+   "he": "הא למדת, שהם תלויים במאמרו של מלך:",
+   "literal": "so you have learned that they hang by the word of the King.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "ויעש אלהים את הרקיע.",
+   "literal": "And God made the firmament.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 4,
+   "to": 7,
+   "he": "תקנו על עמדו,",
+   "literal": "He set it upon its standing,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "והיא עשיתו, כמו ועשתה את צפרניה (דברים כ\"א):",
+   "literal": "and this is its making, like \"and she shall do her nails\" (Devarim 21).",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מעל לרקיע. על הרקיע לא נאמר אלא",
+   "literal": "Above the firmament. \"On the firmament\" is not said, but",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "מעל לרקיע, לפי שהן תלויין באויר.",
+   "literal": "\"above the firmament,\" because they hang in the air.",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 13,
+   "to": 20,
+   "he": "ומפני מה לא נאמר כי טוב ביום",
+   "literal": "And for what reason is \"that it was good\" not said on the",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 20,
+   "to": 27,
+   "he": "שני? לפי שלא היה נגמר מלאכת המים",
+   "literal": "second day? Because the work of the waters was not completed",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 27,
+   "to": 30,
+   "he": "עד יום שלישי,",
+   "literal": "until the third day,",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 30,
+   "to": 34,
+   "he": "והרי התחיל בה בשני,",
+   "literal": "and behold He began it on the second,",
+   "note": ""
+  },
+  {
+   "id": "6_1.6",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 34,
+   "to": 40,
+   "he": "ודבר שלא נגמר אינו במלואו וטובו;",
+   "literal": "and a thing that is not completed is not in its fullness and its goodness;",
+   "note": ""
+  },
+  {
+   "id": "6_1.7",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 40,
+   "to": 47,
+   "he": "ובשלישי שנגמר מלאכת המים והתחיל וגמר מלאכה",
+   "literal": "and on the third, when the work of the waters was completed and He began and completed another",
+   "note": ""
+  },
+  {
+   "id": "6_1.8",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 47,
+   "to": 54,
+   "he": "אחרת, כפל בו כי טוב שתי פעמים,",
+   "literal": "work, He doubled in it \"that it was good\" two times,",
+   "note": ""
+  },
+  {
+   "id": "6_1.9",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 54,
+   "to": 62,
+   "he": "אחת לגמר מלאכת השני ואחת לגמר מלאכת היום:",
+   "literal": "once for the completion of the work of the second and once for the completion of the work of the day.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 4,
+   "he": "ויקרא אלהים לרקיע שמים.",
+   "literal": "And God called the firmament heaven.",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 4,
+   "to": 8,
+   "he": "שא מים, שם מים,",
+   "literal": "\"Sa mayim,\" carry water; \"sham mayim,\" there is water;",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 8,
+   "to": 16,
+   "he": "אש ומים, שערבן זה בזה ועשה מהם שמים:",
+   "literal": "\"esh u-mayim,\" fire and water, that He mixed them with each other and made from them heaven.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "יקוו המים. שהיו שטוחין על פני כל",
+   "literal": "Let the waters be gathered. For they were spread over the face of all",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "הארץ והקום באוקינוס הוא הים הגדול שבכל הימים:",
+   "literal": "the earth, and He gathered them into the Okeanos, which is the great sea among all the seas.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "קרא ימים. והלא ים אחד הוא?",
+   "literal": "He called seas. But is it not one sea?",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 6,
+   "to": 13,
+   "he": "אלא אינו דומה טעם דג העולה מן",
+   "literal": "But the taste of a fish that comes up from",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 13,
+   "to": 21,
+   "he": "הים בעכו לטעם דג העולה מן הים באספמיא:",
+   "literal": "the sea at Akko is not similar to the taste of a fish that comes up from the sea at Aspamia.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "תדשא הארץ דשא עשב.",
+   "literal": "Let the earth sprout grass, herb.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 4,
+   "to": 11,
+   "he": "לא דשא לשון עשב ולא עשב לשון",
+   "literal": "\"Deshe\" is not a term for \"esev,\" and \"esev\" is not a term for",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 11,
+   "to": 18,
+   "he": "דשא, ולא היה לשון המקרא לומר תעשיב",
+   "literal": "\"deshe,\" and it would not be the language of the verse to say \"let",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 18,
+   "to": 22,
+   "he": "הארץ, שמיני דשאים מחלקין,",
+   "literal": "the earth bring forth herbs,\" for the kinds of grasses are divided,",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 22,
+   "to": 28,
+   "he": "כל אחד לעצמו נקרא עשב פלוני,",
+   "literal": "each one by itself is called such-and-such herb,",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 34,
+   "he": "ואין לשון למדבר לומר דשא פלוני,",
+   "literal": "and there is no language for a speaker to say such-and-such grass,",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 34,
+   "to": 42,
+   "he": "שלשון דשא הוא לבישת הארץ כשהיא מתמלאת בדשאים:",
+   "literal": "for the term \"deshe\" is the clothing of the earth when it fills with grasses.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "תדשא הארץ. תתמלא ותתכסה לבוש עשבים.",
+   "literal": "Let the earth sprout. Let it be filled and covered with a garment of herbs.",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 6,
+   "to": 11,
+   "he": "בלשון לעז נקרא דשא ארבריץ,",
+   "literal": "In the language of la'az \"deshe\" is called \"erbetz,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 11,
+   "to": 18,
+   "he": "כלן בערבוביא, וכל שרש לעצמו נקרא עשב:",
+   "literal": "all of them in a mixture, and each root by itself is called \"esev.\"",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "מזריע זרע. שיגדל בו זרעו לזרע ממנו במקום אחר:",
+   "literal": "Yielding seed. That its seed should grow in it, to sow from it in another place.",
+   "note": ""
+  },
+  {
+   "id": "10_3.0",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "עץ פרי. שיהא טעם העץ כטעם הפרי,",
+   "literal": "Fruit tree. That the taste of the tree should be like the taste of the fruit,",
+   "note": ""
+  },
+  {
+   "id": "10_3.1",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "והיא לא עשתה כן,",
+   "literal": "and it did not do so,",
+   "note": ""
+  },
+  {
+   "id": "10_3.2",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 11,
+   "to": 18,
+   "he": "אלא ותוצא הארץ עץ עושה פרי ולא",
+   "literal": "but \"and the earth brought forth tree making fruit,\" and not",
+   "note": ""
+  },
+  {
+   "id": "10_3.3",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 18,
+   "to": 25,
+   "he": "העץ פרי, לפיכך כשנתקלל אדם על עונו",
+   "literal": "\"fruit tree\"; therefore when Adam was cursed for his sin,",
+   "note": ""
+  },
+  {
+   "id": "10_3.4",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 25,
+   "to": 31,
+   "he": "נפקדה גם היא על עונה ונתקללה:",
+   "literal": "it too was punished for its sin and was cursed.",
+   "note": ""
+  },
+  {
+   "id": "10_4.0",
+   "unit": "10_4",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "אשר זרעו בו.",
+   "literal": "Whose seed is in it.",
+   "note": ""
+  },
+  {
+   "id": "10_4.1",
+   "unit": "10_4",
+   "seg": 10,
+   "from": 3,
+   "to": 12,
+   "he": "הן גרעיני כל פרי שמהן האילן צומח כשנוטעין אותו:",
+   "literal": "These are the kernels of every fruit from which the tree grows when they plant it.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "ותוצא הארץ וגו'.",
+   "literal": "And the earth brought forth etc.",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 3,
+   "to": 9,
+   "he": "אע\"פ שלא נאמר למינהו בדשאין בצווייהן,",
+   "literal": "Even though \"after its kind\" was not said of the grasses in their command,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 9,
+   "to": 14,
+   "he": "שמעו שנצטוו האילנות על כך,",
+   "literal": "they heard that the trees were commanded about this,",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 17,
+   "he": "נשאו ק\"ו בעצמן,",
+   "literal": "they drew a kal vachomer for themselves,",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 17,
+   "to": 21,
+   "he": "כמפרש באגדה בשחיטת חלין:",
+   "literal": "as is explained in the Aggadah in Shechitat Chullin.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "יהי מארת וגו'.",
+   "literal": "Let there be luminaries etc.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 3,
+   "to": 10,
+   "he": "מיום ראשון נבראו וברביעי צוה עליהם להתלות",
+   "literal": "From the first day they were created, and on the fourth He commanded them to be hung",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 10,
+   "to": 17,
+   "he": "ברקיע, וכן כל תולדות שמים וארץ נבראו",
+   "literal": "in the firmament; and so all the products of heaven and earth were created",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 17,
+   "to": 24,
+   "he": "מיום ראשון, וכל אחד ואחד נקבע ביום",
+   "literal": "from the first day, and each and every one was set on the day",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 24,
+   "to": 30,
+   "he": "שנגזר עליו, הוא שכתוב את השמים,",
+   "literal": "that was decreed upon it. This is what is written: \"et the heavens,\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 30,
+   "to": 36,
+   "he": "לרבות תולדותיהם, ואת הארץ, לרבות תולדותיה:",
+   "literal": "to include their products, \"and et the earth,\" to include its products.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "יהי מארת. חסר וי\"ו כתיב,",
+   "literal": "Let there be luminaries. It is written lacking the vav,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 5,
+   "to": 12,
+   "he": "על שהוא יום מארה לפל אסכרה בתינוקות,",
+   "literal": "because it is a day of curse, for croup to fall on children;",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 12,
+   "to": 19,
+   "he": "הוא ששנינו בד' היו מתענים על אסכרה",
+   "literal": "this is what we learned: On the fourth they would fast over croup,",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 19,
+   "to": 22,
+   "he": "שלא תפל בתינוקות:",
+   "literal": "that it should not fall on children.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "להבדיל בין היום ובין הלילה.",
+   "literal": "To separate between the day and between the night.",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 5,
+   "to": 8,
+   "he": "משנגנז האור הראשון,",
+   "literal": "From when the first light was hidden away,",
+   "note": ""
+  },
+  {
+   "id": "13_2.2",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 8,
+   "to": 15,
+   "he": "אבל בשבעת ימי בראשית שמשו האור והחשך",
+   "literal": "but in the seven days of creation the first light and darkness",
+   "note": ""
+  },
+  {
+   "id": "13_2.3",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 15,
+   "to": 21,
+   "he": "הראשונים יחד בין ביום ובין בלילה:",
+   "literal": "served together, both by day and by night.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "והיו לאותות. כשהמאורות לוקין,",
+   "literal": "And they shall be for signs. When the luminaries are eclipsed,",
+   "note": ""
+  },
+  {
+   "id": "13_3.1",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 4,
+   "to": 8,
+   "he": "סימן רע הוא לעולם,",
+   "literal": "it is a bad sign for the world,",
+   "note": ""
+  },
+  {
+   "id": "13_3.2",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 8,
+   "to": 15,
+   "he": "שנאמר מאתות השמים אל תחתו (ירמיה י'),",
+   "literal": "as it is said: \"From the signs of the heavens do not be dismayed\" (Yirmiyahu 10);",
+   "note": ""
+  },
+  {
+   "id": "13_3.3",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 15,
+   "to": 24,
+   "he": "בעשותכם רצון הקב\"ה אין אתם צריכין לדאג מן הפרענות:",
+   "literal": "when you do the will of the Holy One, blessed be He, you need not worry about the retribution.",
+   "note": ""
+  },
+  {
+   "id": "13_4.0",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "ולמועדים. על שם העתיד,",
+   "literal": "And for appointed times. On account of the future,",
+   "note": ""
+  },
+  {
+   "id": "13_4.1",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 4,
+   "to": 13,
+   "he": "שעתידים ישראל להצטוות על המועדות והם נמנים למולד הלבנה:",
+   "literal": "for Israel is destined to be commanded about the festivals, and they are counted by the molad of the moon.",
+   "note": ""
+  },
+  {
+   "id": "13_5.0",
+   "unit": "13_5",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ולימים. שמוש החמה חצי יום ושמוש הלבנה",
+   "literal": "And for days. The service of the sun is half a day, and the service of the moon",
+   "note": ""
+  },
+  {
+   "id": "13_5.1",
+   "unit": "13_5",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "חציו, הרי יום שלם:",
+   "literal": "is its half; behold, a whole day.",
+   "note": ""
+  },
+  {
+   "id": "13_6.0",
+   "unit": "13_6",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ושנים. לסוף שס\"ה ימים (ס\"א ורביע יום),",
+   "literal": "And years. At the end of 365 days (another version: and a quarter day),",
+   "note": ""
+  },
+  {
+   "id": "13_6.1",
+   "unit": "13_6",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "יגמרו מהלכתם בי\"ב מזלות המשרתים אותם,",
+   "literal": "they complete their circuit through the twelve constellations that serve them,",
+   "note": ""
+  },
+  {
+   "id": "13_6.2",
+   "unit": "13_6",
+   "seg": 13,
+   "from": 13,
+   "to": 20,
+   "he": "והיא שנה, וחוזרים ומתחילים פעם שניה לסבב",
+   "literal": "and this is a year, and they return and begin a second time to go around",
+   "note": ""
+  },
+  {
+   "id": "13_6.3",
+   "unit": "13_6",
+   "seg": 13,
+   "from": 20,
+   "to": 23,
+   "he": "בגלגל כמהלכן הראשון:",
+   "literal": "in the sphere like their first circuit.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "והיו למאורת. עוד זאת ישמשו, שיאירו לעולם:",
+   "literal": "And they shall be for luminaries. They shall serve this too: that they give light to the world.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "המארת הגדולים. שוים נבראו ונתמעטה הלבנה על",
+   "literal": "The great luminaries. They were created equal, and the moon was diminished because",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "שקטרגה ואמרה א\"א לשני מלכים שישתמשו בכתר אחד:",
+   "literal": "it accused and said: It is impossible for two kings to use one crown.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ואת הכוכבים. על ידי שמעט את הלבנה",
+   "literal": "And the stars. Because He diminished the moon,",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "הרבה צבאיה להפיס דעתה:",
+   "literal": "He multiplied its hosts to appease its mind.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 5,
+   "he": "נפש חיה. שיהא בה חיות:",
+   "literal": "Living soul. That there should be life in it.",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "שרץ. כל דבר חי שאינו גבוה מן",
+   "literal": "Swarming creature. Every living thing that is not high above",
+   "note": ""
+  },
+  {
+   "id": "19_1.1",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "הארץ קרוי שרץ:",
+   "literal": "the earth is called \"sheretz\":",
+   "note": ""
+  },
+  {
+   "id": "19_1.2",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 10,
+   "to": 13,
+   "he": "בעוף, כגון זבובים,",
+   "literal": "among fowl, such as flies,",
+   "note": ""
+  },
+  {
+   "id": "19_1.3",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 13,
+   "to": 18,
+   "he": "בשקצים, כגון נמלים וחפושים ותולעים,",
+   "literal": "among vermin, such as ants and beetles and worms,",
+   "note": ""
+  },
+  {
+   "id": "19_1.4",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 18,
+   "to": 27,
+   "he": "בבריות, כגון חלד ועכבר וחמט וכיוצא בהם, וכל הדגים:",
+   "literal": "among creatures, such as the weasel and the mouse and the lizard and the like, and all the fish.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "התנינם. דגים גדולים שבים,",
+   "literal": "The sea-monsters. The great fish that are in the sea,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 4,
+   "to": 11,
+   "he": "ובדברי אגדה הוא לויתן ובן זוגו שבראם",
+   "literal": "and in the words of Aggadah it is the Livyatan and its mate, whom He created",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 11,
+   "to": 18,
+   "he": "זכר ונקבה והרג את הנקבה ומלחה לצדיקים",
+   "literal": "male and female, and He killed the female and salted it for the righteous",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 18,
+   "to": 27,
+   "he": "לעתיד לבא, שאם יפרו וירבו לא יתקים העולם בפניהם:",
+   "literal": "in the time to come, for if they were fruitful and multiplied the world could not endure before them.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "נפש החיה. שיש בה חיות:",
+   "literal": "The living soul. That there is life in it.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך אותם. לפי שמחסרים אותם וצדין מהם",
+   "literal": "And He blessed them. Because they diminish them and hunt from them",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 11,
+   "he": "ואוכלין אותם, הצרכו לברכה,",
+   "literal": "and eat them, they needed a blessing,",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 11,
+   "to": 15,
+   "he": "ואף החיות הצרכו לברכה,",
+   "literal": "and the beasts too needed a blessing,",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 15,
+   "to": 20,
+   "he": "אלא מפני הנחש שעתיד לקללה,",
+   "literal": "but because of the serpent, which He was destined to curse,",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 20,
+   "to": 23,
+   "he": "לכך לא ברכן,",
+   "literal": "therefore He did not bless them,",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 23,
+   "to": 27,
+   "he": "שלא יהא הוא בכלל:",
+   "literal": "so that it should not be included.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "פרו. ל' פרי כלו' עשו פרות:",
+   "literal": "Be fruitful. A term of fruit, that is to say, make fruits.",
+   "note": ""
+  },
+  {
+   "id": "21_2.0",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "ורבו. אם לא אמר אלא פרו,",
+   "literal": "And multiply. Had He said only \"be fruitful,\"",
+   "note": ""
+  },
+  {
+   "id": "21_2.1",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 6,
+   "to": 12,
+   "he": "היה אחד מוליד אחד ולא יותר,",
+   "literal": "one would beget one and no more,",
+   "note": ""
+  },
+  {
+   "id": "21_2.2",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 12,
+   "to": 17,
+   "he": "ובא ורבו שאחד מוליד הרבה:",
+   "literal": "and \"multiply\" came, that one begets many.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "תוצא הארץ. הוא שפרשתי שהכל נברא מיום",
+   "literal": "Let the earth bring forth. This is what I explained, that everything was created from the first",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 12,
+   "he": "ראשון, ולא הצרכו אלא להוציאם:",
+   "literal": "day, and they needed only to bring them forth.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 5,
+   "he": "נפש חיה. שיש בה חיות:",
+   "literal": "Living soul. That there is life in it.",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 3,
+   "he": "ורמש. הם שרצים,",
+   "literal": "And creeping thing. These are the swarming creatures,",
+   "note": ""
+  },
+  {
+   "id": "23_2.1",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 3,
+   "to": 10,
+   "he": "שהם נמוכים ורומשים על הארץ ונראים כאלו",
+   "literal": "for they are low and creep on the earth and appear as if",
+   "note": ""
+  },
+  {
+   "id": "23_2.2",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 10,
+   "to": 14,
+   "he": "נגררים שאין הלוכן נכר.",
+   "literal": "they are dragged, for their walking is not discernible.",
+   "note": ""
+  },
+  {
+   "id": "23_2.3",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "כל לשון רמש ושרץ בלשוננו קונמו\"בריש בלע\"ז:",
+   "literal": "Every term of \"remes\" and \"sheretz\" in our language is \"comovemenz\" in la'az.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 4,
+   "he": "ויעש. תקנם בצביונם ובקומתן:",
+   "literal": "And He made. He fashioned them in their form and in their stature.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "נעשה אדם. ענותנותו של הקב\"ה למדנו מכאן,",
+   "literal": "Let us make man. The humility of the Holy One, blessed be He, we learn from here:",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שאדם הוא בדמות המלאכים ויתקנאו בו,",
+   "literal": "because man is in the likeness of the angels and they would be jealous of him,",
+   "note": ""
+  },
+  {
+   "id": "25_0.2",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 14,
+   "to": 17,
+   "he": "לפיכך נמלך בהם,",
+   "literal": "therefore He consulted with them;",
+   "note": ""
+  },
+  {
+   "id": "25_0.3",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 17,
+   "to": 24,
+   "he": "וכשהוא דן את המלכים הוא נמלך בפמליא",
+   "literal": "and when He judges the kings He consults with His",
+   "note": ""
+  },
+  {
+   "id": "25_0.4",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 24,
+   "to": 28,
+   "he": "שלו, שכן מצינו באחאב,",
+   "literal": "retinue, for so we find with Achav,",
+   "note": ""
+  },
+  {
+   "id": "25_0.5",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 28,
+   "to": 35,
+   "he": "שאמר לו מיכה ראיתי את ה' ישב",
+   "literal": "that Michah said to him: \"I saw Hashem sitting",
+   "note": ""
+  },
+  {
+   "id": "25_0.6",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 35,
+   "to": 42,
+   "he": "על כסאו וכל צבא השמים עומדים עליו",
+   "literal": "on His throne and all the host of heaven standing by Him",
+   "note": ""
+  },
+  {
+   "id": "25_0.7",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 42,
+   "to": 47,
+   "he": "מימינו ומשמאלו (מלכים א כ\"ב),",
+   "literal": "on His right and on His left\" (Melachim I 22).",
+   "note": ""
+  },
+  {
+   "id": "25_0.8",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 47,
+   "to": 52,
+   "he": "וכי יש ימין ושמאל לפניו?",
+   "literal": "And is there right and left before Him?",
+   "note": ""
+  },
+  {
+   "id": "25_0.9",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 52,
+   "to": 59,
+   "he": "אלא אלו מימינים לזכות ואלו משמאילים לחובה,",
+   "literal": "But these go to the right, toward merit, and these go to the left, toward guilt;",
+   "note": ""
+  },
+  {
+   "id": "25_0.10",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 59,
+   "to": 66,
+   "he": "וכן בגזרת עירין פתגמא ובמאמר קדישין שאלתא",
+   "literal": "and so \"By the decree of the watchers is the matter, and by the word of the holy ones the request\"",
+   "note": ""
+  },
+  {
+   "id": "25_0.11",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 66,
+   "to": 73,
+   "he": "(דניאל ד'), אף כאן בפמליא שלו נטל",
+   "literal": "(Daniel 4); here too He took permission from His",
+   "note": ""
+  },
+  {
+   "id": "25_0.12",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 73,
+   "to": 79,
+   "he": "רשות, אמר להם יש בעליונים כדמותי;",
+   "literal": "retinue. He said to them: There are among the upper beings in My likeness;",
+   "note": ""
+  },
+  {
+   "id": "25_0.13",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 79,
+   "to": 88,
+   "he": "אם אין כדמותי בתחתונים הרי יש קנאה במעשה בראשית:",
+   "literal": "if there are none in My likeness among the lower beings, behold there is jealousy in the work of creation.",
+   "note": ""
+  },
+  {
+   "id": "25_1.0",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "נעשה אדם. אע\"פ שלא סיעוהו ביצירתו ויש",
+   "literal": "Let us make man. Even though they did not assist Him in his formation, and there is",
+   "note": ""
+  },
+  {
+   "id": "25_1.1",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 7,
+   "to": 10,
+   "he": "מקום למינים לרדות,",
+   "literal": "room for the heretics to rebel,",
+   "note": ""
+  },
+  {
+   "id": "25_1.2",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 10,
+   "to": 17,
+   "he": "לא נמנע הכתוב מללמד דרך ארץ ומדת",
+   "literal": "the verse did not refrain from teaching proper conduct and the trait",
+   "note": ""
+  },
+  {
+   "id": "25_1.3",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 17,
+   "to": 24,
+   "he": "ענוה שיהא הגדול נמלך ונוטל רשות מן",
+   "literal": "of humility, that the great one should consult and take permission from",
+   "note": ""
+  },
+  {
+   "id": "25_1.4",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 24,
+   "to": 29,
+   "he": "הקטן; ואם כתב אעשה אדם,",
+   "literal": "the small one; and had it written \"I will make man,\"",
+   "note": ""
+  },
+  {
+   "id": "25_1.5",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 29,
+   "to": 36,
+   "he": "לא למדנו שיהא מדבר עם בית דינו,",
+   "literal": "we would not have learned that He was speaking with His court,",
+   "note": ""
+  },
+  {
+   "id": "25_1.6",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 36,
+   "to": 39,
+   "he": "אלא עם עצמו,",
+   "literal": "but with Himself;",
+   "note": ""
+  },
+  {
+   "id": "25_1.7",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 39,
+   "to": 43,
+   "he": "ותשובת המינים כתב בצדו,",
+   "literal": "and the answer to the heretics it wrote at its side:",
+   "note": ""
+  },
+  {
+   "id": "25_1.8",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 43,
+   "to": 46,
+   "he": "ויברא את האדם,",
+   "literal": "\"And He created the man,\"",
+   "note": ""
+  },
+  {
+   "id": "25_1.9",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 46,
+   "to": 49,
+   "he": "ולא כתב ויבראו:",
+   "literal": "and it did not write \"and they created.\"",
+   "note": ""
+  },
+  {
+   "id": "25_2.0",
+   "unit": "25_2",
+   "seg": 25,
+   "from": 0,
+   "to": 3,
+   "he": "בצלמנו. בדפוס שלנו:",
+   "literal": "In our image. In our mold.",
+   "note": ""
+  },
+  {
+   "id": "25_3.0",
+   "unit": "25_3",
+   "seg": 25,
+   "from": 0,
+   "to": 3,
+   "he": "כדמותנו. להבין ולהשכיל:",
+   "literal": "According to our likeness. To understand and to discern.",
+   "note": ""
+  },
+  {
+   "id": "25_4.0",
+   "unit": "25_4",
+   "seg": 25,
+   "from": 0,
+   "to": 3,
+   "he": "וירדו בדגת הים.",
+   "literal": "And let them rule over the fish of the sea.",
+   "note": ""
+  },
+  {
+   "id": "25_4.1",
+   "unit": "25_4",
+   "seg": 25,
+   "from": 3,
+   "to": 10,
+   "he": "יש בלשון הזה לשון רדוי ולשון ירידה;",
+   "literal": "There is in this word a term of ruling and a term of descent;",
+   "note": ""
+  },
+  {
+   "id": "25_4.2",
+   "unit": "25_4",
+   "seg": 25,
+   "from": 10,
+   "to": 14,
+   "he": "זכה, רודה בחיות ובבהמות,",
+   "literal": "if he merits, he rules over the beasts and over the animals;",
+   "note": ""
+  },
+  {
+   "id": "25_4.3",
+   "unit": "25_4",
+   "seg": 25,
+   "from": 14,
+   "to": 22,
+   "he": "לא זכה, נעשה ירוד לפניהם והחיה מושלת בו:",
+   "literal": "if he does not merit, he becomes lowered before them and the beast rules over him.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "ויברא אלהים את האדם בצלמו.",
+   "literal": "And God created the man in His image.",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 5,
+   "to": 8,
+   "he": "בדפוס העשוי לו,",
+   "literal": "In the mold made for him,",
+   "note": ""
+  },
+  {
+   "id": "26_0.2",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 8,
+   "to": 14,
+   "he": "שהכל נברא במאמר והוא נברא בידים,",
+   "literal": "for everything was created by a word, and he was created by hands,",
+   "note": ""
+  },
+  {
+   "id": "26_0.3",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 14,
+   "to": 20,
+   "he": "שנאמר ותשת עלי כפכה (תהילים קל\"ט);",
+   "literal": "as it is said: \"And You laid Your palm upon me\" (Tehillim 139);",
+   "note": ""
+  },
+  {
+   "id": "26_0.4",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 20,
+   "to": 27,
+   "he": "נעשה בחותם כמטבע העשויה על ידי רשם",
+   "literal": "he was made with a seal, like a coin that is made by means of a die,",
+   "note": ""
+  },
+  {
+   "id": "26_0.5",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 27,
+   "to": 34,
+   "he": "שקורין קוי\"ן בלע\"ז וכן הוא אומר תתהפך",
+   "literal": "which they call \"coin\" in la'az, and so it says: \"It is transformed",
+   "note": ""
+  },
+  {
+   "id": "26_0.6",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 34,
+   "to": 38,
+   "he": "כחמר חותם (איוב ל\"ח):",
+   "literal": "like the clay of a seal\" (Iyov 38).",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 4,
+   "he": "בצלם אלהים ברא אותו.",
+   "literal": "In the image of God He created him.",
+   "note": ""
+  },
+  {
+   "id": "26_1.1",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 4,
+   "to": 10,
+   "he": "פרש לך שאותו צלם המתקן לו,",
+   "literal": "It explained to you that that image prepared for him",
+   "note": ""
+  },
+  {
+   "id": "26_1.2",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 10,
+   "to": 14,
+   "he": "צלם דיוקן יוצרו הוא:",
+   "literal": "is the image of the likeness of his Creator.",
+   "note": ""
+  },
+  {
+   "id": "26_2.0",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 0,
+   "to": 4,
+   "he": "זכר ונקבה ברא אותם.",
+   "literal": "Male and female He created them.",
+   "note": ""
+  },
+  {
+   "id": "26_2.1",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 4,
+   "to": 11,
+   "he": "ולהלן הוא אומר ויקח אחת מצלעתיו וגו'",
+   "literal": "And further on it says \"And He took one of his ribs etc.\"",
+   "note": ""
+  },
+  {
+   "id": "26_2.2",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 11,
+   "to": 18,
+   "he": "(בראשית ב')? מדרש אגדה שבראו שני פרצופים",
+   "literal": "(Bereishit 2)? The Midrash Aggadah is that He created him with two faces",
+   "note": ""
+  },
+  {
+   "id": "26_2.3",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 18,
+   "to": 23,
+   "he": "בבריאה ראשונה, ואחר כך חלקו.",
+   "literal": "in the first creation, and afterward He divided him.",
+   "note": ""
+  },
+  {
+   "id": "26_2.4",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 23,
+   "to": 26,
+   "he": "ופשוטו של מקרא,",
+   "literal": "And the plain meaning of the verse:",
+   "note": ""
+  },
+  {
+   "id": "26_2.5",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 26,
+   "to": 33,
+   "he": "כאן הודיעך שנבראו שניהם בששי ולא פי'",
+   "literal": "here it informed you that both of them were created on the sixth, and it did not explain",
+   "note": ""
+  },
+  {
+   "id": "26_2.6",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 33,
+   "to": 36,
+   "he": "לך כיצד בריתן,",
+   "literal": "to you how their creation was,",
+   "note": ""
+  },
+  {
+   "id": "26_2.7",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 36,
+   "to": 40,
+   "he": "ופרש לך במקום אחר:",
+   "literal": "and it explained it to you in another place.",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "וכבשה. חסר וי\"ו ללמדך שהזכר כובש את",
+   "literal": "And subdue it. Lacking the vav, to teach you that the male subdues",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 11,
+   "he": "הנקבה, שלא תהא יצאנית,",
+   "literal": "the female, so that she should not be one who goes out;",
+   "note": ""
+  },
+  {
+   "id": "27_0.2",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 11,
+   "to": 18,
+   "he": "ועוד ללמדך שהאיש שדרכו לכבש מצוה על",
+   "literal": "and further to teach you that the man, whose way is to subdue, is commanded about",
+   "note": ""
+  },
+  {
+   "id": "27_0.3",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 18,
+   "to": 22,
+   "he": "פריה ורביה ולא האשה:",
+   "literal": "being fruitful and multiplying, and not the woman.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 6,
+   "he": "לכם יהיה לאכלה ולכל חית הארץ.",
+   "literal": "To you it shall be for food, and to every beast of the earth.",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 6,
+   "to": 11,
+   "he": "השוה להם בהמות וחיות למאכל,",
+   "literal": "He made equal to them the animals and beasts for food,",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 11,
+   "to": 18,
+   "he": "ולא הרשה לאדם ולאשתו להמית בריה ולאכל",
+   "literal": "and He did not permit Adam and his wife to kill a creature and to eat",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 18,
+   "to": 25,
+   "he": "בשר, אך כל ירק עשב יאכלו יחד",
+   "literal": "meat, but every green herb they shall eat together,",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 25,
+   "to": 32,
+   "he": "כלם, וכשבאו בני נח התיר להם בשר,",
+   "literal": "all of them; and when the sons of Noach came, He permitted them meat,",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 32,
+   "to": 39,
+   "he": "שנאמר כל רמש אשר הוא חי וגו'",
+   "literal": "as it is said: \"Every creeping thing that lives etc.,",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 39,
+   "to": 48,
+   "he": "כירק עשב שהתרתי לאדם הראשון נתתי לכם את כל:",
+   "literal": "like the green herb that I permitted to the first Adam, I have given you everything.\"",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "יום הששי. הוסיף ה' בששי בגמר מעשה",
+   "literal": "The sixth day. Hashem added a \"heh\" on the sixth at the completion of the work of",
+   "note": ""
+  },
+  {
+   "id": "30_0.1",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 7,
+   "to": 11,
+   "he": "בראשית, לומר שהתנה עמהם,",
+   "literal": "creation, to say that He made a condition with them:",
+   "note": ""
+  },
+  {
+   "id": "30_0.2",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 11,
+   "to": 18,
+   "he": "על מנת שיקבלו עליהם ישראל חמשה חמשי",
+   "literal": "on condition that Israel accept upon themselves the five fifths of the",
+   "note": ""
+  },
+  {
+   "id": "30_0.3",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 18,
+   "to": 23,
+   "he": "תורה. דבר אחר יום הששי,",
+   "literal": "Torah. Another explanation: \"the sixth day,\"",
+   "note": ""
+  },
+  {
+   "id": "30_0.4",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 23,
+   "to": 29,
+   "he": "כלם תלוים ועומדים עד יום הששי,",
+   "literal": "all of them are suspended and standing until \"the sixth day,\"",
+   "note": ""
+  },
+  {
+   "id": "30_0.5",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 29,
+   "to": 35,
+   "he": "הוא ו' בסיון המוכן למתן תורה:",
+   "literal": "which is the sixth of Sivan, prepared for the giving of the Torah.",
+   "note": ""
+  }
+ ]
+}

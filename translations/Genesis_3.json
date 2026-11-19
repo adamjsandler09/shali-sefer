@@ -1,0 +1,494 @@
+{
+ "ref": "Genesis 3",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והנחש היה ערום מכל חית השדה אשר",
+   "literal": "And the serpent was cunning more than every beast of the field which",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "עשה יהוה אלהים ויאמר אלהאשה אף כיאמר",
+   "literal": "Hashem Elokim had made; and he said to the woman, Even though Elokim said,",
+   "note": ""
+  },
+  {
+   "id": "0.2",
+   "unit": "0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "אלהים לא תאכלו מכל עץ הגן",
+   "literal": "You shall not eat from every tree of the garden?",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "ותאמר האשה אלהנחש מפרי עץהגן נאכל",
+   "literal": "And the woman said to the serpent, From the fruit of the trees of the garden we may eat.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ומפרי העץ אשר בתוךהגן אמר אלהים לא",
+   "literal": "And from the fruit of the tree which is in the midst of the garden Elokim said, You shall not",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "תאכלו ממנו ולא תגעו בו פןתמתון",
+   "literal": "eat from it and you shall not touch it, lest you die.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר הנחש אלהאשה לאמות תמתון",
+   "literal": "And the serpent said to the woman, You will not surely die.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כי ידע אלהים כי ביום אכלכם ממנו",
+   "literal": "For Elokim knows that on the day you eat from it,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ונפקחו עיניכם והייתם כאלהים ידעי טוב ורע",
+   "literal": "your eyes will be opened, and you will be like Elokim, knowers of good and evil.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ותרא האשה כי טוב העץ למאכל וכי",
+   "literal": "And the woman saw that the tree was good for food, and that",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "תאוההוא לעינים ונחמד העץ להשכיל ותקח מפריו",
+   "literal": "it was a desire to the eyes, and the tree was pleasant to make wise; and she took from its fruit",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "ותאכל ותתן גםלאישה עמה ויאכל",
+   "literal": "and she ate, and she gave also to her husband with her, and he ate.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ותפקחנה עיני שניהם וידעו כי עירמם הם",
+   "literal": "And the eyes of the two of them were opened, and they knew that they were naked,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "ויתפרו עלה תאנה ויעשו להם חגרת",
+   "literal": "and they sewed fig leaves and made for themselves girdles.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וישמעו אתקול יהוה אלהים מתהלך בגן לרוח",
+   "literal": "And they heard the voice of Hashem Elokim walking in the garden at the wind",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "היום ויתחבא האדם ואשתו מפני יהוה אלהים",
+   "literal": "of the day; and the man and his wife hid from before Hashem Elokim",
+   "note": ""
+  },
+  {
+   "id": "7.2",
+   "unit": "7",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "בתוך עץ הגן",
+   "literal": "in the midst of the trees of the garden.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא יהוה אלהים אלהאדם ויאמר לו איכה",
+   "literal": "And Hashem Elokim called to the man and said to him, Where are you?",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "ויאמר אתקלך שמעתי בגן ואירא כיעירם אנכי ואחבא",
+   "literal": "And he said, Your voice I heard in the garden, and I feared because I am naked, and I hid.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר מי הגיד לך כי עירם אתה",
+   "literal": "And He said, Who told you that you are naked?",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "המןהעץ אשר צויתיך לבלתי אכלממנו אכלת",
+   "literal": "From the tree which I commanded you not to eat from it, have you eaten?",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר האדם האשה אשר נתתה עמדי הוא",
+   "literal": "And the man said, The woman whom You gave with me, she",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "נתנהלי מןהעץ ואכל",
+   "literal": "gave to me from the tree, and I ate.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלהים לאשה מהזאת עשית ותאמר",
+   "literal": "And Hashem Elokim said to the woman, What is this you have done? And said",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "האשה הנחש השיאני ואכל",
+   "literal": "the woman, The serpent enticed me, and I ate.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלהים  אלהנחש כי עשית",
+   "literal": "And Hashem Elokim said to the serpent, Because you have done",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "זאת ארור אתה מכלהבהמה ומכל חית השדה",
+   "literal": "this, cursed are you more than all the cattle and more than every beast of the field;",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 20,
+   "he": "עלגחנך תלך ועפר תאכל כלימי חייך",
+   "literal": "upon your belly you shall go, and dust you shall eat all the days of your life.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ואיבה  אשית בינך ובין האשה ובין",
+   "literal": "And enmity I will set between you and between the woman, and between",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "זרעך ובין זרעה הוא ישופך ראש ואתה",
+   "literal": "your seed and between her seed; he will crush your head, and you",
+   "note": ""
+  },
+  {
+   "id": "14.2",
+   "unit": "14",
+   "seg": 14,
+   "from": 14,
+   "to": 17,
+   "he": "תשופנו עקב {ס}",
+   "literal": "will bite his heel.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אלהאשה אמר הרבה ארבה עצבונך והרנך בעצב",
+   "literal": "To the woman He said, I will greatly increase your pain and your pregnancy; in pain",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "תלדי בנים ואלאישך תשוקתך והוא ימשלבך {ס}",
+   "literal": "you shall bear children, and to your husband is your desire, and he shall rule over you.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ולאדם אמר כישמעת לקול אשתך ותאכל מןהעץ",
+   "literal": "And to Adam He said, Because you listened to the voice of your wife and ate from the tree",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "אשר צויתיך לאמר לא תאכל ממנו ארורה",
+   "literal": "which I commanded you, saying, You shall not eat from it, cursed is",
+   "note": ""
+  },
+  {
+   "id": "16.2",
+   "unit": "16",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "האדמה בעבורך בעצבון תאכלנה כל ימי חייך",
+   "literal": "the ground for your sake; in pain you shall eat of it all the days of your life.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וקוץ ודרדר תצמיח לך ואכלת אתעשב השדה",
+   "literal": "And thorn and thistle it shall sprout for you, and you shall eat the herb of the field.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "בזעת אפיך תאכל לחם עד שובך אלהאדמה",
+   "literal": "By the sweat of your face you shall eat bread, until your return to the ground,",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "כי ממנה לקחת כיעפר אתה ואלעפר תשוב",
+   "literal": "for from it you were taken; for dust you are, and to dust you shall return.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא האדם שם אשתו חוה כי הוא",
+   "literal": "And the man called the name of his wife Chavah, because she",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "היתה אם כלחי",
+   "literal": "was the mother of all living.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "ויעש יהוה אלהים לאדם ולאשתו כתנות עור וילבשם {פ}",
+   "literal": "And Hashem Elokim made for Adam and for his wife garments of skin, and He clothed them.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר  יהוה אלהים הן האדם היה",
+   "literal": "And Hashem Elokim said, Behold, the man has become",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "כאחד ממנו לדעת טוב ורע ועתה ",
+   "literal": "like one of us, to know good and evil; and now,",
+   "note": ""
+  },
+  {
+   "id": "21.2",
+   "unit": "21",
+   "seg": 21,
+   "from": 14,
+   "to": 23,
+   "he": "פןישלח ידו ולקח גם מעץ החיים ואכל וחי לעלם",
+   "literal": "lest he send forth his hand and take also from the tree of life and eat and live forever.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "וישלחהו יהוה אלהים מגןעדן לעבד אתהאדמה אשר לקח משם",
+   "literal": "And Hashem Elokim sent him from the garden of Eden to work the ground from which he was taken.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויגרש אתהאדם וישכן מקדם לגןעדן אתהכרבים ואת",
+   "literal": "And He drove out the man, and He settled east of the garden of Eden the keruvim and",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 15,
+   "he": "להט החרב המתהפכת לשמר אתדרך עץ החיים {ס}",
+   "literal": "the flame of the sword that turns about, to guard the way of the tree of life.",
+   "note": ""
+  }
+ ]
+}

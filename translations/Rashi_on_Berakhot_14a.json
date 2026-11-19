@@ -1,0 +1,294 @@
+{
+ "ref": "Rashi on Berakhot 14a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 4,
+   "he": "אחי – כך שמו:",
+   "literal": "Achai – so is his name.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "תנא דבי רבי חייא – שהיה שונה",
+   "literal": "A Tanna of the house of Rabbi Chiya – who would teach",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "בבית רבי חייא:",
+   "literal": "in the house of Rabbi Chiya.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "מהו שיפסיק – לשאלת שלום:",
+   "literal": "May he interrupt – for a greeting of shalom.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ימים שהיחיד גומר בהן את ההלל –",
+   "literal": "The days on which the individual completes the Hallel –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא חובה לכל אדם והם אחד ועשרים",
+   "literal": "which is an obligation for every person, and they are twenty-one",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "יום בשנה כדאמרינן במסכת ערכין (ד' י.):",
+   "literal": "days in the year, as we say in Maseches Arachin (10a).",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מהו שיטעום – את התבשיל לדעת אם",
+   "literal": "May he taste – the cooked dish, to know whether",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "צריך מלח או תבלין:",
+   "literal": "it needs salt or spices.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 4,
+   "he": "מטעמת – טעימת תבשיל:",
+   "literal": "A tasting – tasting a cooked dish.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "רביעתא – רביעית הלוג:",
+   "literal": "A revi'is – a quarter of a log.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "חדלו לכם מן האדם – כשיש לכם",
+   "literal": "\"Desist from man\" – when you have",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "לעסוק בכבוד המקום אל תתעסקו בכבוד אדם",
+   "literal": "to engage in the honor of the Omnipresent, do not engage in the honor of man,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 20,
+   "he": "דאי לאו הכי למה ליה לחדול:",
+   "literal": "for if not so, why does he need to desist?",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ושמואל – לא דריש לשון במה אלא",
+   "literal": "And Shmuel – does not expound the word \"bameh,\" but",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "כמשמעו במה חשבתו לזה שהקדמת כבודו לכבודי:",
+   "literal": "as it implies: \"in what have you esteemed him,\" that you put his honor before My honor.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שואל מפני הכבוד – והא ק\"ש קודם",
+   "literal": "He greets out of respect – but Kriyas Shema is before",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "תפלה הוא וקתני שואל:",
+   "literal": "Tefillah, and it teaches he greets!",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 8,
+   "he": "תרגמה רבי אבא – להא דרב ושמואל דאסרי:",
+   "literal": "Rabbi Abba explained it – this statement of Rav and Shmuel who forbid.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "במשכים לפתחו – אבל פגעו בדרך שואל:",
+   "literal": "With one who rises early to go to his door – but if he met him on the road he greets.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג – אמר רב אידי בר אבין",
+   "literal": "This is the reading: Rav Idi bar Avin said",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אמר רבי יצחק בר אשיאן אסור לאדם",
+   "literal": "Rabbi Yitzchak bar Ashiyan said: it is forbidden for a person",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 18,
+   "he": "לעשות חפציו קודם שיתפלל:",
+   "literal": "to do his affairs before he prays.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "צדק – תפלה שמצדיקו לבוראו והדר וישם",
+   "literal": "Righteousness – Tefillah, which justifies him before his Creator, and then \"and set",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "פעמיו לדרכי חפציו:",
+   "literal": "his steps\" on the way of his affairs.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אל תקרי שבע אלא שבע – ילין",
+   "literal": "Do not read \"sava\" but \"sheva\" – \"he will lie",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "בל יפקד מן השמים בחלום הרי הוא",
+   "literal": "not visited\" from heaven in a dream, he is",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 19,
+   "he": "רע לכך אין משגיחין לפקדו:",
+   "literal": "bad, therefore they do not take care to visit him.",
+   "note": ""
+  }
+ ]
+}

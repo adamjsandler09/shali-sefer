@@ -1,0 +1,194 @@
+{
+ "ref": "Tosafot on Berakhot 15b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא ר' יהודה וחסורי מחסרא וכו' -",
+   "literal": "Perhaps it is Rabbi Yehuda, and it is lacking and thus teaches etc. –",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "תימה דאין זה בשום מקום דקאמר חסורי",
+   "literal": "it is astonishing, for this is not anywhere, that it says \"it is lacking",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "מחסרא ולאוקמי אליבא דחד תנא ועוד לוקמיה",
+   "literal": "and thus teaches\" in order to establish it according to one Tanna; and furthermore, let it establish it",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 26,
+   "he": "כר' יוסי ובלא חסורי מחסרא.",
+   "literal": "like Rabbi Yosi and without \"it is lacking.\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 26,
+   "to": 33,
+   "he": "וי\"ל משום דלקמן פסקינן כר' יהודה לכך",
+   "literal": "And one can say, because below we rule like Rabbi Yehuda, therefore",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 33,
+   "to": 38,
+   "he": "ניחא לאוקמיה אליבא דר' יהודה:",
+   "literal": "it is preferable to establish it according to Rabbi Yehuda.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אבל בשאר מצות יצא - וא\"ת הא",
+   "literal": "But in other mitzvos he has fulfilled – and if you will say, but",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "לעיל אמר דשאר מצות ילפינן מק\"ש כגון",
+   "literal": "above it said that other mitzvos we derive from Kriyas Shema, such as",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "תרומה ומגילה וברכת המזון.",
+   "literal": "terumah and Megillah and Birkas Hamazon.",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 18,
+   "to": 24,
+   "he": "וי\"ל דרב יוסף פליג אסוגיא דלעיל:",
+   "literal": "And one can say that Rav Yosef disputes the sugya above.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "בין הדבקים - רב אלפס מוסיף כגון",
+   "literal": "Between the joined ones – Rav Alfas adds, such as",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "וחרה אף דאם לא יתן ריוח אז",
+   "literal": "\"vechara af,\" for if he does not put space then",
+   "note": ""
+  },
+  {
+   "id": "26_0.2",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 14,
+   "to": 21,
+   "he": "נראה כמו וחרף וכן מוסיף וראיתם אותו",
+   "literal": "it appears like \"vecharaf\"; and so he adds \"u're'isem oso,\"",
+   "note": ""
+  },
+  {
+   "id": "26_0.3",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 21,
+   "to": 28,
+   "he": "וזכרתם את ועשיתם את שצריך ליתן ריוח",
+   "literal": "\"uzechartem es,\" \"va'asisem es,\" that one must put space",
+   "note": ""
+  },
+  {
+   "id": "26_0.4",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 28,
+   "to": 35,
+   "he": "בין מ\"ם שבסוף תיבה לאל\"ף שבתחלת תיבה",
+   "literal": "between the mem at the end of a word and the alef at the beginning of the word",
+   "note": ""
+  },
+  {
+   "id": "26_0.5",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 35,
+   "to": 42,
+   "he": "שאחרי' וכן צריך להתיז זיי\"ן של תזכרו",
+   "literal": "after it; and so one must sharpen the zayin of \"tizkeru\"",
+   "note": ""
+  },
+  {
+   "id": "26_0.6",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 42,
+   "to": 49,
+   "he": "שלא ישמע שי\"ן למען שיהיה לנו שכר",
+   "literal": "so that a shin not be heard, \"in order that\" we should have reward",
+   "note": ""
+  },
+  {
+   "id": "26_0.7",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 49,
+   "to": 57,
+   "he": "מצות ואין לנו לעשו' על מנת לקבל פרס:",
+   "literal": "for mitzvos, and we should not do on condition of receiving a reward.",
+   "note": ""
+  }
+ ]
+}

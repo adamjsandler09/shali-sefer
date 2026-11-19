@@ -1,0 +1,534 @@
+{
+ "ref": "Rashi on Berakhot 35a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כיצד מברכין וכו' חוץ מן היין –",
+   "literal": "How do we make brachos etc. except for wine –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "שמתוך חשיבותו קבעו לו ברכה לעצמו וכן הפת:",
+   "literal": "that because of its importance they established for it a bracha of its own, and so bread:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בורא מיני דשאים – לפי שיש בכלל",
+   "literal": "Who creates kinds of herbs – because included in",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "פרי האדמה דשאים וזרעים כגון קטניות ורבי",
+   "literal": "\"fruit of the ground\" are herbs and seeds, for example legumes, and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "יהודה בעי היכר ברכה לכל מין ומין:",
+   "literal": "Yehuda requires a distinction of bracha for each and every kind:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' קדש הלולים – בנטע רבעי כתיב",
+   "literal": "Gemara. Holy for praises – it is written regarding the fourth-year planting,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ומשמע שני הלולים טעון באכילתו כשתאכלנו בשנה",
+   "literal": "and it implies that two praises are required in eating it, when you eat it in the",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 18,
+   "he": "הרביעית שהוא מותר באכילה:",
+   "literal": "fourth year, when it is permitted to be eaten:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "האי מיבעי ליה – הלולים לשון חלולים",
+   "literal": "This is needed for it – \"hilulim\" is an expression of \"chilulim\";",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "חד מינייהו אתא לאורויי אחליה והדר אכליה",
+   "literal": "one of them comes to teach: redeem it and then eat it,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "הוציאהו לחולין ע\"י פדיון אם באת לאוכלו",
+   "literal": "take it out to chullin through redemption if you come to eat it",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "חוץ לירושלים וחד ללמדך שלא נאמרה תורת",
+   "literal": "outside of Yerushalayim; and one to teach you that the law of",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "רבעי אלא בכרם שנא' קדש הלולים דבר",
+   "literal": "the fourth year was stated only for a vineyard, as it says \"holy for praises\" – a thing",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 41,
+   "he": "שמהללין בו טעון חלול וזהו יין:",
+   "literal": "with which they praise requires redemption, and this is wine:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שאין אומרים – הלוים שיר של קרבן",
+   "literal": "That they do not say – the Levi'im, the song of the offering",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "במקדש אלא על היין כשמנסכין נסכי מזבח:",
+   "literal": "in the Mikdash, except over the wine, when they pour the libations of the altar:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הניחא למ\"ד כו' – כולה סיומא דפרכא",
+   "literal": "This works well for the one who says etc. – it is all the conclusion of the question,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "הוא וה\"ק הניחא הא דילפת ברכה מהכא",
+   "literal": "and this is what it says: this works well, that you derive a bracha from here,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "למאן דתני נטע רבעי דאית ליה כל",
+   "literal": "for the one who teaches \"a fourth-year planting,\" who holds that all",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "פירות האילן בתורת רבעי ולא דריש מהכא",
+   "literal": "fruits of the tree are under the law of the fourth year, and does not expound from here",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "דבר דטעון הלול טעון חלול אייתר ליה",
+   "literal": "\"a thing that requires praise requires redemption\"; there is left over for him",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 38,
+   "he": "חד הלול לברכה:",
+   "literal": "one \"praise\" for a bracha:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מאי איכא למימר – הא מיבעי ליה",
+   "literal": "What is there to say – but it is needed for him",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "למדרש שאין חלול אלא במקום הלול:",
+   "literal": "to expound that there is no redemption except in the place of praise:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "חד תני כרם רבעי – בכל מקום",
+   "literal": "One teaches \"a fourth-year vineyard\" – in every place",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "שיש במשנה נטע רבעי תני איהו כרם:",
+   "literal": "where there is in the Mishnah \"a fourth-year planting,\" he teaches \"vineyard\":",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הניחא אי יליף בג\"ש – דריש למלתיה",
+   "literal": "This works well if he derives it through a gezeirah shavah – he expounds his matter",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "בג\"ש ואייתר ליה חד הלול לברכה:",
+   "literal": "through a gezeirah shavah, and there is left over for him one \"praise\" for a bracha:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אשכחן לאחריו – כדאשכחן בברכת המזון דכתיב",
+   "literal": "We have found after it – as we find in Birkas HaMazon, as it is written",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "ואכלת ושבעת וברכת (דברים ח׳:י׳):",
+   "literal": "\"And you shall eat and be satisfied and bless\" (Devarim 8:10):",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "חייב בעוללות – וכרמך לא תעולל (ויקרא",
+   "literal": "Is obligated in oleilos – \"And your vineyard you shall not glean\" (Vayikra",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "י״ט:י׳) איזהו עוללות כל שאין להן פסיגין",
+   "literal": "19:10); what are oleilos? Any that have no branches,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 23,
+   "he": "לא כתף ולא נטף אלא שורה יחידית של ענבים:",
+   "literal": "neither shoulder nor drip, but a single row of grapes:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "קמה תוכיח – דאשכחן דאצרכה רחמנא ברכה",
+   "literal": "Standing grain will prove – for we find that the Merciful One required a bracha,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "דכתיב תאכל בה לחם וגו' (דברים ח׳:י׳)",
+   "literal": "as it is written \"you will eat bread in it\" etc. (Devarim 8:9),",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "וסמיך ליה ואכלת ושבעת וברכת:",
+   "literal": "and next to it \"And you shall eat and be satisfied and bless\":",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "צד מזבח – יין לנסכים וסלת למנחות:",
+   "literal": "The aspect of the altar – wine for libations and fine flour for meal-offerings:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "שבעה מינין – האמורים בארץ חטה ושעורה",
+   "literal": "Seven species – stated regarding the land, \"wheat and barley\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "וגו' (שם ח) ובתרייהו כתיב ואכלת ושבעת וברכת:",
+   "literal": "etc. (there 8), and after them it is written \"And you shall eat and be satisfied and bless\":",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שכן טעונים בכורים – דהכי אמרינן במנחות",
+   "literal": "For they require bikkurim – for thus we say in Menachos",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "(פ\"ט ד' פד:)",
+   "literal": "(chapter 9, 84b):",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 10,
+   "to": 17,
+   "he": "נאמר כאן ארץ כי באתי אל הארץ",
+   "literal": "it says here \"land\": \"that I have come to the land\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 17,
+   "to": 24,
+   "he": "(דברים כ״ו:ג׳) ונאמר להלן ארץ חטה ושעורה",
+   "literal": "(Devarim 26:3), and it says there \"land\": \"a land of wheat and barley\";",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 24,
+   "to": 32,
+   "he": "מה להלן שבח הארץ אף כאן שבח הארץ:",
+   "literal": "just as there it is the praise of the land, so too here the praise of the land:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אלא סברא הוא – דלתרווייהו אית להו",
+   "literal": "Rather it is logic – for according to both of them there is",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "פירכא למאן דתני כרם ויליף ברכה מז'",
+   "literal": "a refutation: for the one who teaches \"vineyard\" and derives a bracha from the seven",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "המינים איכא פירכא שכן טעונים בכורים ולמאן",
+   "literal": "species, there is the refutation \"for they require bikkurim\"; and for the one",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "דתני נטע רבעי איכא למפרך התינח מידי",
+   "literal": "who teaches \"a fourth-year planting,\" one can refute: this works well for a thing",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "דבר נטיעה דלאו בר נטיעה מנלן אלא",
+   "literal": "that is subject to planting; that which is not subject to planting, from where do we know? Rather",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 43,
+   "he": "סברא הוא דכיון דנהנה צריך להודות למי שבראם:",
+   "literal": "it is logic: since he benefits, he must give thanks to the One Who created them:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מעל – כנהנה מן ההקדש דכתיב לה'",
+   "literal": "He trespassed – like one who benefits from hekdesh, as it is written \"To Hashem",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 11,
+   "he": "הארץ ומלואה כדאמרינן לקמן:",
+   "literal": "is the earth and its fullness,\" as we say later:",
+   "note": ""
+  }
+ ]
+}

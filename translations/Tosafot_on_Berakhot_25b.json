@@ -1,0 +1,164 @@
+{
+ "ref": "Tosafot on Berakhot 25b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והרי לבו רואה את הערוה - פירש",
+   "literal": "But his heart sees the nakedness - the Ri",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ר\"י מדפריך גמרא הכי בפשיטות משמע דלבו",
+   "literal": "explained: since the Gemara asks so plainly, it implies that his heart",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "רואה את הערוה אסור אלא דרבינו שמעיה",
+   "literal": "seeing the nakedness is forbidden; but Rabbeinu Shemayah,",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "תלמידו של רש\"י פסק כת\"ק דלבו רואה",
+   "literal": "the student of Rashi, ruled like the Tanna Kamma that his heart seeing",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "את הערוה מותר ומיהו בסמוך משמע דאסור",
+   "literal": "the nakedness is permitted. And however, shortly it implies that it is forbidden,",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "דלא פליגי הני אמוראי אלא בעקבו רואה",
+   "literal": "for these Amoraim only disagree about his heel seeing",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "את הערוה אבל בלבו רואה את הערוה",
+   "literal": "the nakedness, but about his heart seeing the nakedness",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 52,
+   "he": "כ\"ע מודו דאסור:",
+   "literal": "everyone agrees that it is forbidden:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא נוגע עקבו אסור - וטעמא דגזרינן",
+   "literal": "And the halachah is: his heel touching is forbidden - and the reason is that we decree",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "נוגע עקבו שמא יגע בידיו:",
+   "literal": "about his heel touching, perhaps he will touch with his hands:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "גרף של רעי - פי' רש\"י של",
+   "literal": "A pot of feces - Rashi explained: of",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "חרס בלוע משמע לפירושו אבל כלי דלא",
+   "literal": "absorbent earthenware, it implies by his explanation; but a vessel that does not",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 19,
+   "he": "בלע כגון זכוכית אפשר דשרי:",
+   "literal": "absorb, such as glass, it is possible that it is permitted:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ובלבד שיטיל בהן רביעית מים – אבל",
+   "literal": "And provided that he puts a revi'is of water in them – but",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "בגרף אפשר דלא מהני מים:",
+   "literal": "in a pot it is possible that water does not help:",
+   "note": ""
+  }
+ ]
+}

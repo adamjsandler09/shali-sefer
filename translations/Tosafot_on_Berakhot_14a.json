@@ -1,0 +1,1124 @@
+{
+ "ref": "Tosafot on Berakhot 14a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ימים שהיחיד גומר בהם את ההלל -",
+   "literal": "The days on which the individual completes the Hallel –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "לאו דוקא יחיד אלא אפילו צבור קורא",
+   "literal": "not specifically an individual, but even a tzibbur is called",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "יחיד כיון שאין כל ישראל ביחד כמו",
+   "literal": "an individual, since all of Yisrael are not together as",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "שהיו בשחיטת פסחים בי\"ד בניסן ולאו דוקא",
+   "literal": "they were at the slaughter of the Pesach offerings on the 14th of Nisan; and not specifically",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "גומר דודאי קי\"ל דימים שאין יחיד גומר",
+   "literal": "\"completes,\" for certainly we hold that on days on which the individual does not complete",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "את ההלל אין חובה לאמרו כלל אפילו",
+   "literal": "the Hallel there is no obligation to say it at all, even",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "בדילוג דהכי משמע בערכין (פ\"ב ד' י:)",
+   "literal": "with skipping, for so it is implied in Arachin (second perek, 10b),",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "דחשיב כ\"א יום דיחיד גומר בהן את",
+   "literal": "which counts twenty-one days on which the individual completes",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "ההלל ופריך ר\"ה וי\"כ נמי לימא משמע",
+   "literal": "the Hallel, and asks: Rosh Hashanah and Yom Kippur too, let him say it! It is implied",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "דבשאר ימים טובים כמו בראשי חדשים פשיטא",
+   "literal": "that on the other Yamim Tovim, like on Roshei Chodashim, it is obvious",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 70,
+   "to": 77,
+   "he": "ליה דאין לומר מדלא חשיב יותר מכ\"א",
+   "literal": "to him that one does not say it, since he does not count more than twenty-one",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 77,
+   "to": 84,
+   "he": "יום וגם מדלא קאמר לגמור בר\"ה ובי\"ה",
+   "literal": "days, and also since he does not say \"to complete\" on Rosh Hashanah and Yom Kippur,",
+   "note": ""
+  },
+  {
+   "id": "3_0.12",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 84,
+   "to": 91,
+   "he": "דאז הוה משמע דבשאר ימים טובים כמו",
+   "literal": "for then it would be implied that on the other Yamim Tovim, like",
+   "note": ""
+  },
+  {
+   "id": "3_0.13",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 91,
+   "to": 98,
+   "he": "בר\"ח ודאי אין גומרין אבל קורין אבל",
+   "literal": "on Rosh Chodesh, certainly one does not complete, but one reads; but",
+   "note": ""
+  },
+  {
+   "id": "3_0.14",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 98,
+   "to": 105,
+   "he": "עתה משמע אפילו קורין לא וכן משמע",
+   "literal": "now it is implied that one does not even read; and so it is implied",
+   "note": ""
+  },
+  {
+   "id": "3_0.15",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 105,
+   "to": 110,
+   "he": "בפרק בתרא דתענית (ד' כח:)",
+   "literal": "in the last perek of Taanis (28b):",
+   "note": ""
+  },
+  {
+   "id": "3_0.16",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 110,
+   "to": 117,
+   "he": "רב איקלע לבבל חזנהו דהוו קא קרו",
+   "literal": "Rav came to Bavel and saw them reading",
+   "note": ""
+  },
+  {
+   "id": "3_0.17",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 117,
+   "to": 120,
+   "he": "בר\"ח סבר לאפסוקינהו.",
+   "literal": "on Rosh Chodesh; he thought to stop them.",
+   "note": ""
+  },
+  {
+   "id": "3_0.18",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 120,
+   "to": 127,
+   "he": "פירוש שהיה סובר שהיו גומרים אותו כיון",
+   "literal": "Explained: for he thought they were completing it; once",
+   "note": ""
+  },
+  {
+   "id": "3_0.19",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 127,
+   "to": 134,
+   "he": "דחזא דקא מדלגי דלוגי אמר ש\"מ מנהג",
+   "literal": "he saw that they were skipping, he said: learn from this, the custom",
+   "note": ""
+  },
+  {
+   "id": "3_0.20",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 134,
+   "to": 141,
+   "he": "אבותיהם בידיהם אלמא דימים דאין גומרין בהן",
+   "literal": "of their fathers is in their hands. Evidently on the days on which one does not complete",
+   "note": ""
+  },
+  {
+   "id": "3_0.21",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 141,
+   "to": 148,
+   "he": "הלל אין חובה לאמרו ומה שאנו אומרין",
+   "literal": "Hallel there is no obligation to say it, and that which we say",
+   "note": ""
+  },
+  {
+   "id": "3_0.22",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 148,
+   "to": 152,
+   "he": "אותו היינו משום מנהג.",
+   "literal": "it, this is because of custom.",
+   "note": ""
+  },
+  {
+   "id": "3_0.23",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 152,
+   "to": 159,
+   "he": "וכתוב במחזור ויטרי כיון שאינו אלא מנהג",
+   "literal": "And it is written in the Machzor Vitri: since it is only a mere custom",
+   "note": ""
+  },
+  {
+   "id": "3_0.24",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 159,
+   "to": 166,
+   "he": "בעלמא לא מברכינן עליה כדאמר פרק לולב",
+   "literal": "we do not make a berachah on it, as it says in perek Lulav",
+   "note": ""
+  },
+  {
+   "id": "3_0.25",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 166,
+   "to": 170,
+   "he": "וערבה (סוכה ד' מד:)",
+   "literal": "v'Aravah (Sukkah 44b):",
+   "note": ""
+  },
+  {
+   "id": "3_0.26",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 170,
+   "to": 176,
+   "he": "אין מברכין על דבר שהוא מנהג.",
+   "literal": "one does not make a berachah on a thing that is a custom.",
+   "note": ""
+  },
+  {
+   "id": "3_0.27",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 176,
+   "to": 183,
+   "he": "ומיהו אומר ר\"ת דאינו ראיה דאטלטול ודאי",
+   "literal": "However, Rabbeinu Tam says that this is no proof, for on the beating, certainly",
+   "note": ""
+  },
+  {
+   "id": "3_0.28",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 183,
+   "to": 190,
+   "he": "לא מברכינן אבל על מצוה פשיטא דמברכינן",
+   "literal": "we do not make a berachah, but on a mitzvah it is obvious that we make a berachah,",
+   "note": ""
+  },
+  {
+   "id": "3_0.29",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 190,
+   "to": 197,
+   "he": "דהא חזינן כל יו\"ט שני אינו אלא",
+   "literal": "for we see that all of the second Yom Tov is only",
+   "note": ""
+  },
+  {
+   "id": "3_0.30",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 197,
+   "to": 204,
+   "he": "מנהגא ומברכין והכא נמי משמע דמברכין דאי",
+   "literal": "a custom and we make berachos; and here too it is implied that one makes a berachah, for if",
+   "note": ""
+  },
+  {
+   "id": "3_0.31",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 204,
+   "to": 211,
+   "he": "לא מברכין מאי הפסקה שייך בה ועוד",
+   "literal": "one does not make a berachah, what interruption applies to it? And furthermore",
+   "note": ""
+  },
+  {
+   "id": "3_0.32",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 211,
+   "to": 218,
+   "he": "ראיה דמברכינן על מנהגא מהא דרב על",
+   "literal": "a proof that we make a berachah on a custom is from this of Rav who entered",
+   "note": ""
+  },
+  {
+   "id": "3_0.33",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 218,
+   "to": 225,
+   "he": "לבי כנישתא וכו' ואם לא ברכו בתחלה",
+   "literal": "the synagogue etc.; and if they did not make a berachah at first,",
+   "note": ""
+  },
+  {
+   "id": "3_0.34",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 225,
+   "to": 232,
+   "he": "אמאי לא הרגיש רב דהוה מנהגא עד",
+   "literal": "why did Rav not sense that it was a custom until",
+   "note": ""
+  },
+  {
+   "id": "3_0.35",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 232,
+   "to": 239,
+   "he": "שדלגו אלא בוודאי ברכו מפני שמברכים בטוב",
+   "literal": "they skipped? Rather certainly they made a berachah, since one may well make a berachah",
+   "note": ""
+  },
+  {
+   "id": "3_0.36",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 239,
+   "to": 246,
+   "he": "על מנהגא ובשביל כן לא הרגיש עד",
+   "literal": "on a custom, and because of this he did not sense until",
+   "note": ""
+  },
+  {
+   "id": "3_0.37",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 246,
+   "to": 253,
+   "he": "הדלוג וא\"ת אמאי לא אסיק אדעתיה אם",
+   "literal": "the skipping. And if you will say, why did he not consider whether",
+   "note": ""
+  },
+  {
+   "id": "3_0.38",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 253,
+   "to": 260,
+   "he": "ברכו לקרות או לגמור וי\"ל דבכך אין",
+   "literal": "they blessed \"to read\" or \"to complete\"? And one can say that in this there is no",
+   "note": ""
+  },
+  {
+   "id": "3_0.39",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 260,
+   "to": 267,
+   "he": "לחוש שבטוב יכול לברך לגמור אפי' כשהוא",
+   "literal": "concern, for one may well bless \"to complete\" even when he",
+   "note": ""
+  },
+  {
+   "id": "3_0.40",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 267,
+   "to": 274,
+   "he": "מדלג או איפכא ומה שמברכין כך על",
+   "literal": "skips, or the reverse; and that which they bless thus, on",
+   "note": ""
+  },
+  {
+   "id": "3_0.41",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 274,
+   "to": 281,
+   "he": "הדלוג לקרות וכשהן גומרין לגמור כדי שלא",
+   "literal": "the skipping \"to read\" and when they complete \"to complete,\" is so that they not",
+   "note": ""
+  },
+  {
+   "id": "3_0.42",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 281,
+   "to": 288,
+   "he": "יטעו ומשום הכי לא היה יכול להבין",
+   "literal": "err; and because of this he could not understand",
+   "note": ""
+  },
+  {
+   "id": "3_0.43",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 288,
+   "to": 295,
+   "he": "מתוך הברכה עד הדלוג ויש שרוצין לומר",
+   "literal": "from the berachah until the skipping. And there are those who want to say",
+   "note": ""
+  },
+  {
+   "id": "3_0.44",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 295,
+   "to": 302,
+   "he": "דיחיד האומר הלל בימים שאין גומרין שאין",
+   "literal": "that an individual who says Hallel on the days one does not complete does not",
+   "note": ""
+  },
+  {
+   "id": "3_0.45",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 302,
+   "to": 309,
+   "he": "לו לברך ומיהו השר מקוצי היה אומר",
+   "literal": "make a berachah; however the Sar of Coucy would say",
+   "note": ""
+  },
+  {
+   "id": "3_0.46",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 309,
+   "to": 316,
+   "he": "דכיון שרצה לחייב עצמו מברך ואין זה",
+   "literal": "that since he wanted to obligate himself he makes a berachah, and this is not",
+   "note": ""
+  },
+  {
+   "id": "3_0.47",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 316,
+   "to": 323,
+   "he": "ברכה לבטלה מידי דהוה אלולב ואתפילין דהני",
+   "literal": "a berachah in vain, just as with lulav and tefillin, for these",
+   "note": ""
+  },
+  {
+   "id": "3_0.48",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 323,
+   "to": 330,
+   "he": "נשי מברכות אע\"ג שאינן חייבות ובלילי פסחים",
+   "literal": "women make a berachah even though they are not obligated. And on the nights of Pesach",
+   "note": ""
+  },
+  {
+   "id": "3_0.49",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 330,
+   "to": 337,
+   "he": "יש שמברכין פעמים בתחלה לקרות ואחר הסעודה",
+   "literal": "there are those who make the berachah twice: at first \"to read,\" and after the meal,",
+   "note": ""
+  },
+  {
+   "id": "3_0.50",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 337,
+   "to": 344,
+   "he": "אחר שפוך מברכין לגמור ומייתי ראיה מירושלמי",
+   "literal": "after \"Shefoch,\" they bless \"to complete\"; and they bring a proof from the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "3_0.51",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 344,
+   "to": 351,
+   "he": "(דפרק א') מההיא דמייתי עלה דכל הברכות",
+   "literal": "(first perek), from what it brings about it: that all the berachos",
+   "note": ""
+  },
+  {
+   "id": "3_0.52",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 351,
+   "to": 358,
+   "he": "פותחין בברוך חוץ מן הברכות הסמוכות לחברתה",
+   "literal": "open with \"Baruch\" except for the berachos adjacent to their fellow",
+   "note": ""
+  },
+  {
+   "id": "3_0.53",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 358,
+   "to": 365,
+   "he": "וברכת הפירות והמצות ופריך בירושלמי עלה והא",
+   "literal": "and the berachah on fruits and mitzvos; and the Yerushalmi asks on it: but",
+   "note": ""
+  },
+  {
+   "id": "3_0.54",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 365,
+   "to": 372,
+   "he": "איכא גאולה פירוש אשר גאלנו דסמוכה לחברתה",
+   "literal": "there is the Geulah, explained \"asher ge'alanu,\" which is adjacent to its fellow,",
+   "note": ""
+  },
+  {
+   "id": "3_0.55",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 372,
+   "to": 379,
+   "he": "ואמאי פותחת בברוך שנייא דאם שמעה בבהכ\"נ",
+   "literal": "and why does it open with \"Baruch\"? It is different, for if he heard it in the synagogue",
+   "note": ""
+  },
+  {
+   "id": "3_0.56",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 379,
+   "to": 386,
+   "he": "יצא ופריך והרי סופה פירוש יהללוך דאינה",
+   "literal": "he has fulfilled. And it asks: but there is its end, explained \"Yehalelucha,\" which is not",
+   "note": ""
+  },
+  {
+   "id": "3_0.57",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 386,
+   "to": 393,
+   "he": "סמוכה שהסעודה מפסקת ואפ\"ה אינה פותחת בברוך",
+   "literal": "adjacent, for the meal interrupts, and even so it does not open with \"Baruch\"?",
+   "note": ""
+  },
+  {
+   "id": "3_0.58",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 393,
+   "to": 400,
+   "he": "ומשני שתים הנה אחת להבא ואחת לשעבר",
+   "literal": "And it answers: these are two, one for the future and one for the past;",
+   "note": ""
+  },
+  {
+   "id": "3_0.59",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 400,
+   "to": 407,
+   "he": "פירוש אחת להבא זו היא אותה ברכה",
+   "literal": "explained: one for the future, this is that berachah",
+   "note": ""
+  },
+  {
+   "id": "3_0.60",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 407,
+   "to": 414,
+   "he": "שמברכין אחר אכילה לגמור ולאותה ברכה היא",
+   "literal": "which they bless after eating, \"to complete,\" and to that berachah it is",
+   "note": ""
+  },
+  {
+   "id": "3_0.61",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 414,
+   "to": 421,
+   "he": "סמוכה אחת לשעבר היינו אותה שבירך קודם",
+   "literal": "adjacent; one for the past, this is the one he blessed before",
+   "note": ""
+  },
+  {
+   "id": "3_0.62",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 421,
+   "to": 428,
+   "he": "אכילה אלמא דמברכין שני פעמים אבל זה",
+   "literal": "eating. Evidently one blesses twice. But this",
+   "note": ""
+  },
+  {
+   "id": "3_0.63",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 428,
+   "to": 435,
+   "he": "הפירוש אינו מיושב דהרי סיפא משמע דקאי",
+   "literal": "explanation is not settled, for the end implies that it refers",
+   "note": ""
+  },
+  {
+   "id": "3_0.64",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 435,
+   "to": 442,
+   "he": "אברכה דאשר גאלנו דקאי בה מתחלה אלא",
+   "literal": "to the berachah of \"asher ge'alanu,\" which it was discussing from the start; rather",
+   "note": ""
+  },
+  {
+   "id": "3_0.65",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 442,
+   "to": 449,
+   "he": "ודאי אברכה דאשר גאלנו קאי כאשר אפרש",
+   "literal": "certainly it refers to the berachah of \"asher ge'alanu,\" as I will explain.",
+   "note": ""
+  },
+  {
+   "id": "3_0.66",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 449,
+   "to": 456,
+   "he": "מיהו משמע בירושלמי כאשר פירשתי תחלה שהיו",
+   "literal": "However, it is implied in the Yerushalmi as I explained at first, that they would",
+   "note": ""
+  },
+  {
+   "id": "3_0.67",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 456,
+   "to": 463,
+   "he": "מברכין ב' פעמים תחלה וסוף אבל אומר",
+   "literal": "bless twice, beginning and end; but",
+   "note": ""
+  },
+  {
+   "id": "3_0.68",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 463,
+   "to": 470,
+   "he": "ר' יהודה דזו היא תמיהא גדולה מאחר",
+   "literal": "Rabbi Yehuda says that this is a great astonishment: since",
+   "note": ""
+  },
+  {
+   "id": "3_0.69",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 470,
+   "to": 477,
+   "he": "שבירך קודם אכילה אמאי מפסיק ואוכל בינתים",
+   "literal": "he blessed before eating, why does he interrupt and eat in between?",
+   "note": ""
+  },
+  {
+   "id": "3_0.70",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 477,
+   "to": 484,
+   "he": "שהרי בימים שאין יחיד גומר בהן את",
+   "literal": "For on the days on which the individual does not complete",
+   "note": ""
+  },
+  {
+   "id": "3_0.71",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 484,
+   "to": 491,
+   "he": "ההלל כיון שבירך תחלה כמו הכא אינו",
+   "literal": "the Hallel, since he blessed at first, as here, it is not",
+   "note": ""
+  },
+  {
+   "id": "3_0.72",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 491,
+   "to": 498,
+   "he": "מותר לפסוק אלא מפני הכבוד דאי בשלא",
+   "literal": "permitted to interrupt except out of respect; for if when he did not",
+   "note": ""
+  },
+  {
+   "id": "3_0.73",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 498,
+   "to": 505,
+   "he": "בירך אמאי לא יפסיק באמצע אפילו שלא",
+   "literal": "bless, why should he not interrupt in the middle even not",
+   "note": ""
+  },
+  {
+   "id": "3_0.74",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 505,
+   "to": 512,
+   "he": "מפני הכבוד הא לא היה מפסיק שום",
+   "literal": "out of respect? He would not be interrupting any",
+   "note": ""
+  },
+  {
+   "id": "3_0.75",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 512,
+   "to": 519,
+   "he": "ברכה אלא נראה הא דפריך בירושלמי הרי",
+   "literal": "berachah. Rather it appears that what the Yerushalmi asks, \"but there is",
+   "note": ""
+  },
+  {
+   "id": "3_0.76",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 519,
+   "to": 526,
+   "he": "גאולה דמשמע דמברכין עליה בתחלה איירי באדם",
+   "literal": "the Geulah,\" which implies that one blesses on it at first, deals with a person",
+   "note": ""
+  },
+  {
+   "id": "3_0.77",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 526,
+   "to": 533,
+   "he": "שעושה הסדר בבת אחת שאז אינו מפסיק",
+   "literal": "who does the Seder all at once, for then he does not interrupt",
+   "note": ""
+  },
+  {
+   "id": "3_0.78",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 533,
+   "to": 540,
+   "he": "שאינו צריך אבל אנו שמפסיקין לאכול אין",
+   "literal": "since he does not need to; but we who interrupt to eat do not",
+   "note": ""
+  },
+  {
+   "id": "3_0.79",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 540,
+   "to": 547,
+   "he": "לנו לברך כלל לא בתחלה ולא בסוף",
+   "literal": "need to bless at all, neither at the beginning nor at the end.",
+   "note": ""
+  },
+  {
+   "id": "3_0.80",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 547,
+   "to": 554,
+   "he": "והא דקאמר בירושלמי והרי סיפא זהו אשר",
+   "literal": "And what it says in the Yerushalmi, \"but there is its end,\" this is \"asher",
+   "note": ""
+  },
+  {
+   "id": "3_0.81",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 554,
+   "to": 561,
+   "he": "גאלנו דחותמת בברוך ואמאי והא הודאה בעלמא",
+   "literal": "ge'alanu,\" which concludes with \"Baruch\"; and why? It is merely a thanksgiving,",
+   "note": ""
+  },
+  {
+   "id": "3_0.82",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 561,
+   "to": 568,
+   "he": "היא כברכת פירות ואמאי חותמת בברוך ומשני",
+   "literal": "like the berachah on fruits, and why does it conclude with \"Baruch\"? And it answers:",
+   "note": ""
+  },
+  {
+   "id": "3_0.83",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 568,
+   "to": 575,
+   "he": "שתים הנה שתי גאולות אחת להבא ואחת",
+   "literal": "these are two, two redemptions, one for the future and one",
+   "note": ""
+  },
+  {
+   "id": "3_0.84",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 575,
+   "to": 582,
+   "he": "לשעבר פירוש לעתיד כמו יגיענו וגם היא",
+   "literal": "for the past; explained: for the future, like \"yagi'enu,\" and also it",
+   "note": ""
+  },
+  {
+   "id": "3_0.85",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 582,
+   "to": 589,
+   "he": "ארוכה קצת וגם יש בה לשעבר כמו",
+   "literal": "is somewhat long, and also it has the past, like",
+   "note": ""
+  },
+  {
+   "id": "3_0.86",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 589,
+   "to": 596,
+   "he": "אשר גאלנו מגאולת מצרים לפיכך חותמת בברוך",
+   "literal": "\"asher ge'alanu\" from the redemption of Egypt; therefore it concludes with \"Baruch.\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.87",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 596,
+   "to": 603,
+   "he": "ומה שהקשה מיהללוך שאינה סמוכה לפי מה",
+   "literal": "And what he asked from \"Yehalelucha,\" which is not adjacent according to what",
+   "note": ""
+  },
+  {
+   "id": "3_0.88",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 603,
+   "to": 610,
+   "he": "שפרשתי עתה ואפ\"ה אינה פותחת בברוך יש",
+   "literal": "I explained now, and even so does not open with \"Baruch,\" one can",
+   "note": ""
+  },
+  {
+   "id": "3_0.89",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 610,
+   "to": 617,
+   "he": "ליתן טעם לפי שהיא הודאה בעלמא ואפילו",
+   "literal": "give a reason: since it is merely a thanksgiving, and even",
+   "note": ""
+  },
+  {
+   "id": "3_0.90",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 617,
+   "to": 624,
+   "he": "שהיא ארוכה קצת תקנו בה חתימה ולא",
+   "literal": "though it is somewhat long, they instituted a conclusion in it and not",
+   "note": ""
+  },
+  {
+   "id": "3_0.91",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 624,
+   "to": 628,
+   "he": "פתיחה כמו אלהי נשמה.",
+   "literal": "an opening, like \"Elokai neshamah.\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.92",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 628,
+   "to": 635,
+   "he": "וכן משמע בירושלמי שהיה דרכן לומר הלל",
+   "literal": "And so it is implied in the Yerushalmi, that their way was to say Hallel",
+   "note": ""
+  },
+  {
+   "id": "3_0.93",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 635,
+   "to": 642,
+   "he": "בבית הכנסת ואח\"כ שותין כוסות שלהם בביתם",
+   "literal": "in the synagogue and afterward drink their cups in their homes",
+   "note": ""
+  },
+  {
+   "id": "3_0.94",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 642,
+   "to": 649,
+   "he": "בלא שום סדר דבעי בירושלמי (פ' ע\"פ)",
+   "literal": "without any order, for the Yerushalmi asks (perek Arvei Pesachim):",
+   "note": ""
+  },
+  {
+   "id": "3_0.95",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 649,
+   "to": 656,
+   "he": "שתאן בבת אחת מהו פירוש זה אחר",
+   "literal": "if he drank them all at once, what is the law? Explained: one after",
+   "note": ""
+  },
+  {
+   "id": "3_0.96",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 656,
+   "to": 663,
+   "he": "זה בלא הלל וסדר בינתים מהו שמעינן",
+   "literal": "the other without Hallel and the Seder in between, what is the law? We learn",
+   "note": ""
+  },
+  {
+   "id": "3_0.97",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 663,
+   "to": 670,
+   "he": "מן הדא דא\"ר יוחנן הלל אם שמעה",
+   "literal": "from this that Rabbi Yochanan said: Hallel, if he heard it",
+   "note": ""
+  },
+  {
+   "id": "3_0.98",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 670,
+   "to": 677,
+   "he": "בבית הכנסת יצא וכן משמע בתוספתא דמי",
+   "literal": "in the synagogue he has fulfilled. And so it is implied in the Tosefta: one",
+   "note": ""
+  },
+  {
+   "id": "3_0.99",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 677,
+   "to": 684,
+   "he": "שלא היה יודע ונכנס בבית הכנסת וכו'",
+   "literal": "who did not know and entered the synagogue etc.",
+   "note": ""
+  },
+  {
+   "id": "3_0.100",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 684,
+   "to": 691,
+   "he": "והשתא נמי מיושב דבשביל כך פותחת ברכה",
+   "literal": "And now it is also settled why the berachah",
+   "note": ""
+  },
+  {
+   "id": "3_0.101",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 691,
+   "to": 698,
+   "he": "דאשר גאלנו בברוך דטעמא שאינה סמוכה כי",
+   "literal": "of \"asher ge'alanu\" opens with \"Baruch\": the reason is that it is not adjacent, as in",
+   "note": ""
+  },
+  {
+   "id": "3_0.102",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 698,
+   "to": 704,
+   "he": "הא דאם קרא הלל בבהכ\"נ יצא:",
+   "literal": "this, that if he read Hallel in the synagogue he has fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "או דילמא הנאה קביל עליה - האי",
+   "literal": "Or perhaps he accepted upon himself pleasure – this",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "לישנא משמע דמיירי בתענית יחיד שקבל עליו",
+   "literal": "language implies that it deals with an individual's fast that he accepted upon himself,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 18,
+   "he": "אבל בתענית הכתוב לא:",
+   "literal": "but with a fast of Scripture, no.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "טועם ואין בכך כלום - פירש ר\"ח",
+   "literal": "He tastes and there is nothing in it – Rabbeinu Chananel explained",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "שחוזר ופולט דלא חשיב הנאה מן הטעימה",
+   "literal": "that he spits it out again, for it is not considered pleasure from the tasting;",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אבל בולע לא אפילו בשאר תעניות ומשום",
+   "literal": "but swallowing, no, even in other fasts; and because",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "הכי הפולט אינו צריך ברכה שאינו נהנה:",
+   "literal": "of this one who spits out does not need a berachah, since he does not benefit.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "במשכים לפתחו - וכן הלכה אבל פגעו באקראי מותר:",
+   "literal": "With one who rises early to go to his door – and so is the halachah; but if he met him by chance it is permitted.",
+   "note": ""
+  }
+ ]
+}

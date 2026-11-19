@@ -1,0 +1,314 @@
+{
+ "ref": "Tosafot on Berakhot 7b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לא היה אדם שקראו אדון - וא\"ת",
+   "literal": "There was no person who called Him Adon – and if you will say,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "והא כתיב ברוך ה' אלהי שם (בראשית",
+   "literal": "but it is written, \"Blessed is Hashem, the God of Shem\" (Bereshit",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "ט׳:כ״ו) וי\"ל דהתם אינו באל\"ף דל\"ת שהוא",
+   "literal": "9:26)? And one can say, there it is not with aleph dalet, which is",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "לשון אדנות. וא\"ת אמאי לא מייתי קרא",
+   "literal": "an expression of mastery. And if you will say, why does he not bring the verse",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "אדני (אלהים) מה תתן לי (שם טו)",
+   "literal": "\"Adon-ai (Elokim), what will You give me\" (there 15),",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 38,
+   "he": "שהוא כתוב קודם.",
+   "literal": "which is written earlier?",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 38,
+   "to": 45,
+   "he": "וי\"ל שהפרשיות לא נאמרו כסדר ואין מוקדם",
+   "literal": "And one can say, the parshiyos were not said in order, and there is no early",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 45,
+   "to": 52,
+   "he": "ומאוחר בתורה וזה הפסוק דבין הבתרים היה",
+   "literal": "and late in the Torah, and this verse of Bein HaBesarim was",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 52,
+   "to": 59,
+   "he": "קודם לכן. וכן צ\"ל ע\"כ שהרי אברהם",
+   "literal": "before that. And so one must say perforce, for Avraham",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 59,
+   "to": 66,
+   "he": "היה בן שבעים שנה בברית בין הבתרים.",
+   "literal": "was seventy years old at the Bris Bein HaBesarim.",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 66,
+   "to": 73,
+   "he": "ואחר הדברים האלה (שם) נאמר אחר מלחמת",
+   "literal": "And \"after these things\" (there) was said after the war",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 73,
+   "to": 80,
+   "he": "המלכים כדפירש רש\"י בפירוש חומש ובמלחמת המלכים",
+   "literal": "of the kings, as Rashi explained in the commentary on Chumash, and at the war of the kings",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 80,
+   "to": 87,
+   "he": "היה בן ע\"ג שנים שהרי כל הימים",
+   "literal": "he was seventy-three years old, for all the days",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 87,
+   "to": 94,
+   "he": "של סדום נ\"ב שנים כדאמרי' בפ\"ק דשבת",
+   "literal": "of Sodom were fifty-two years, as we say in the first perek of Shabbos",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 94,
+   "to": 101,
+   "he": "(דף יא.) צא מהם י\"ב שנים שעבדו",
+   "literal": "(11a); remove from them twelve years that they served",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 101,
+   "to": 108,
+   "he": "את כדרלעומר וי\"ג שנים של מרידה ונשאר",
+   "literal": "Kedarlaomer and thirteen years of rebellion, and there remains",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 108,
+   "to": 115,
+   "he": "מישובה כ\"ו שנים שהיתה בשלוה ובהפיכתה היה",
+   "literal": "of its settlement twenty-six years that it was in tranquility, and at its overturning",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 115,
+   "to": 122,
+   "he": "אברהם בן צ\"ט שנה שהרי היתה ההפיכה",
+   "literal": "Avraham was ninety-nine years old, for the overturning was",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 122,
+   "to": 129,
+   "he": "שנה אחת קודם שנולד יצחק צא מהם",
+   "literal": "one year before Yitzchak was born; remove from them",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 129,
+   "to": 136,
+   "he": "ששה ועשרים שנה למפרע של שלוה נמצא",
+   "literal": "twenty-six years backward of tranquility, it comes out",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 136,
+   "to": 142,
+   "he": "שבן ע\"ג שנה היה במלחמת המלכים.",
+   "literal": "that he was seventy-three years old at the war of the kings.",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 142,
+   "to": 149,
+   "he": "אם כן היתה פרשת בין הבתרים קודם",
+   "literal": "If so, the parshah of Bein HaBesarim was before",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 149,
+   "to": 156,
+   "he": "לפרשת אחר הדברים שלש שנים ואותה פרשה",
+   "literal": "the parshah of \"after these things\" by three years, and that parshah",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 156,
+   "to": 163,
+   "he": "מסיימת ויחשבה לו צדקה ולכך הביא אותו",
+   "literal": "ends \"and He counted it for him as righteousness,\" and therefore he brought that",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 163,
+   "to": 168,
+   "he": "פסוק דבמה אדע שהוא מוקדם.",
+   "literal": "verse of \"how will I know,\" which is earlier.",
+   "note": ""
+  },
+  {
+   "id": "0_0.25",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 168,
+   "to": 175,
+   "he": "ומזה מיישב רשב\"ם דבמקום אחד משמע שהיה",
+   "literal": "And from this the Rashbam settles that in one place it implies that it was",
+   "note": ""
+  },
+  {
+   "id": "0_0.26",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 175,
+   "to": 182,
+   "he": "לילה דכתיב וספור הככבי' (בראשי' טו) ובתר",
+   "literal": "night, as it is written, \"and count the stars\" (Bereshit 15), and after",
+   "note": ""
+  },
+  {
+   "id": "0_0.27",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 182,
+   "to": 189,
+   "he": "הכי כתי' ויהי השמש לבוא משמע שהוא",
+   "literal": "that it is written, \"and the sun was about to set,\" implying that it is",
+   "note": ""
+  },
+  {
+   "id": "0_0.28",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 189,
+   "to": 196,
+   "he": "יום. אלא ודאי ש\"מ דשני פרשיות הם",
+   "literal": "day. Rather, certainly learn from it that they are two parshiyos",
+   "note": ""
+  },
+  {
+   "id": "0_0.29",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 196,
+   "to": 204,
+   "he": "ולאו בבת אחת נאמרו ואין מוקדם ומאוחר בתורה:",
+   "literal": "and were not said at once, and there is no early and late in the Torah:",
+   "note": ""
+  }
+ ]
+}

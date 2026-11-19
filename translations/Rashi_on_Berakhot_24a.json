@@ -1,0 +1,834 @@
+{
+ "ref": "Rashi on Berakhot 24a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כל לנטורינהו טפי עדיף – להו מבזיוני",
+   "literal": "Whatever guards them more is better – for them than disgrace;",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "כמה שהוא מוזהר על שמירתן מן העכברים",
+   "literal": "as much as he is warned about guarding them from the mice",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "ומן הגנבים טפי עדיף להו מבזיוני:",
+   "literal": "and from the thieves, it is better for them than disgrace:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "בכובע – הוא הכיס שלהם:",
+   "literal": "In a hat – that is their pouch:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "למורשא דכובע – שהתפילין נכרין בבליטתן בקצה",
+   "literal": "Toward the tip of the hat – that the tefillin are recognizable by their protrusion at the end",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "הכיס והוא כמורשא:",
+   "literal": "of the pouch, and that is like a tip:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "צייר להו בכילתא – ביריעה הפרוסה סביבו' מטתו קושרן:",
+   "literal": "He tied them in the canopy – in the sheet spread around his bed he ties them:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ומפיק למורשהון לבר – בליטת הקשר שהתפילין",
+   "literal": "And he put their tip outside – the protrusion of the knot, where the tefillin",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "בולטין מן היריעה היה הופך לצד החוץ",
+   "literal": "protrude from the sheet, he would turn to the outer side",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 17,
+   "he": "ולא לצד המטה:",
+   "literal": "and not to the side of the bed:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "אשרשיפא – ספסל:",
+   "literal": "On a bench – a bench:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "יום טבילה הוה – יום שטבלה אשתו",
+   "literal": "It was a day of immersion – the day his wife immersed,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "דהוה ליה ליל תשמיש והיינו כשמואל דאמר",
+   "literal": "so that it was for him a night of relations; and this is like Shmuel who said",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 17,
+   "he": "אפילו אשתו עמו:",
+   "literal": "even if his wife is with him:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ולאגמורן הלכה למעשה – מה שצוני להביאם",
+   "literal": "And to teach us the halachah in practice – that which he commanded me to bring them",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 16,
+   "he": "לו לא עשה אלא ללמדני הלכה לעשות מעשה כשמואל:",
+   "literal": "to him, he did only to teach me the halachah to do in practice like Shmuel:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ואפילו אשתו עמו – שיחזיר פניו דכל",
+   "literal": "And even if his wife is with him – that he turns his face, for all",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "זמן שהן פונים פנים כנגד פנים פשיטא",
+   "literal": "the time that they are facing face to face, it is obvious",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "ליה דאסור דאיכא הרהור נגיעת ערוה על",
+   "literal": "to him that it is forbidden, for there is thought of touching nakedness by",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 24,
+   "he": "ידי אברי תשמיש:",
+   "literal": "means of the organs of relations:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "אשתו כגופו – ורגיל בה וליכא הרהור כולי האי:",
+   "literal": "His wife is like his body – and he is accustomed to her and there is not so much thought:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "בשלמא לרב יוסף – דאמר אשתו היא",
+   "literal": "It is well according to Rav Yosef – who said it is his wife",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דשריא אבל אחר לא מתרץ להו למתניתא",
+   "literal": "who is permitted but another not, he answers the baraitos for them:",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "הא באשתו הא באחר והא דקתני בני",
+   "literal": "this with his wife, this with another; and that which it teaches the members",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 24,
+   "he": "ביתו אינו אשתו:",
+   "literal": "of his household, that is not his wife:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "היה ישן במטה ובני ביתו – ואשתו בכלל ביתו:",
+   "literal": "He was sleeping in the bed and the members of his household – and his wife is included in his household:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לדידי נמי – בין אשתו בין אחר",
+   "literal": "For me too – whether his wife or another,",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "פלוגתא דהני תנאי היא:",
+   "literal": "it is a dispute of these Tannaim:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "הא איכא עגבות – דנגעי אהדדי:",
+   "literal": "But there are the buttocks – that touch each other:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וקוצה חלתה ערומה – ואף על פי",
+   "literal": "And she separates her challah naked – and even though",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "שערום אסור לברך אשה יושבת מותרת שבישיבתה",
+   "literal": "a naked person is forbidden to bless, a woman sitting is permitted, for in her sitting",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 18,
+   "he": "פניה שלמטה מכוסים בקרקע:",
+   "literal": "her lower face is covered in the ground:",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לא האיש – מפני שהביצים והגיד",
+   "literal": "But not the man – because the testicles and the organ",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "בולטין ונראין ואף על פי שמגולות עגבותיו והיינו סייעתא:",
+   "literal": "protrude and are visible, even though his buttocks are uncovered; and this is a support:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כגון שהיו פניה טוחות – דבוקות ומכוסות",
+   "literal": "Such as where her face was plastered – stuck to and covered",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "בקרקע טוחות משמע לשון שעיעות טיח חלק",
+   "literal": "in the ground; \"plastered\" implies a term of smoothing, smooth plaster",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 18,
+   "he": "שאינה בולטת אפלטיירש\"א בלע\"ז:",
+   "literal": "that does not protrude, aplatirsa in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "בת שלש ובן תשע – שהוא זמן",
+   "literal": "A girl of three and a boy of nine – which is the time",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "שהן באין לכלל ביאה:",
+   "literal": "that they come to the category of relations:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "בת י\"א ובן י\"ב – זמן שהן",
+   "literal": "A girl of eleven and a boy of twelve – the time that they",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "באות לכלל שערות ושדיהן נכונים שמשם ואילך",
+   "literal": "come to the category of hairs and their breasts are formed, for from then on",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 20,
+   "he": "באות לכלל [ביאה] שאדם מתאוה להן:",
+   "literal": "they come to the category [of relations] that a man desires them:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "התם אמר רבא – גבי תפילין תחת",
+   "literal": "There Rava said – regarding tefillin under",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "מראשותיו דקאמר שמואל אפי' אשתו עמו הלכה כשמואל:",
+   "literal": "his pillow, where Shmuel says even if his wife is with him, the halachah is like Shmuel:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "הכא – גבי שנים שהם ישנים דקא",
+   "literal": "Here – regarding two who are sleeping, where",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "שרי שמואל באשתו עמו מאי:",
+   "literal": "Shmuel permits with his wife with him, what:",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "מחתא מחתינהו – באריגה אחת ארגתם:",
+   "literal": "He struck them together – in one weaving he wove them:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "יצא שערו בבגדו – שנקב בגדו כנגד",
+   "literal": "His hair came out of his garment – that his garment was pierced opposite",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "זקן התחתון ויצא מן השער בנקב מהו",
+   "literal": "the lower beard, and some of the hair came out through the hole; what is it,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "מי הוי ערוה לקרות ק\"ש כנגדו או לא:",
+   "literal": "is it nakedness for reading Kriyas Shema opposite it or not:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "שער שער – כלומר מה בכך:",
+   "literal": "Hair is hair – that is to say, what of it:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "לאסתכולי בה – אם אשת איש היא:",
+   "literal": "To gaze at her – if she is a married woman:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "תכשיטין שבפנים – כומז דפוס של בית",
+   "literal": "The inner ornaments – a kumaz, a form of the womb,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "הרחם שהיו עושין לבנותיהן ונוקבין כותלי בית",
+   "literal": "that they would make for their daughters, and they would pierce the walls of",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "הרחם כדרך שנוקבין את האזנים ותוחבין אותו",
+   "literal": "the womb the way they pierce the ears, and insert it,",
+   "note": ""
+  },
+  {
+   "id": "14_1.3",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 21,
+   "to": 26,
+   "he": "כדי שלא יזדקקו להן זכרים:",
+   "literal": "so that males would not have relations with them:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עם תכשיטין שבחוץ – אצעדה וצמיד הן",
+   "literal": "With the outer ornaments – they are anklet and bracelet;",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 16,
+   "he": "הביאו אותן על כפרת הרהור עבירה שנסתכלו בבנות מדין:",
+   "literal": "they brought them for atonement for thought of transgression, that they gazed at the daughters of Midian:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לאשתו ולק\"ש – אם טפח מגולה בה",
+   "literal": "For his wife and for Kriyas Shema – if a tefach is uncovered in her",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "לא יקרא ק\"ש כנגדה:",
+   "literal": "he should not read Kriyas Shema opposite her:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "שוק – באשת איש:",
+   "literal": "The thigh – in a married woman:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 6,
+   "he": "ערוה – להסתכל וכן באשתו לק\"ש:",
+   "literal": "Is nakedness – to gaze at, and so with his wife for Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "גלי שוק – וכתיב בתריה תגל ערותך:",
+   "literal": "\"Uncover the thigh\" – and it is written after it \"your nakedness shall be uncovered\":",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "קולך ערב – מדמשבח לה קרא בגוה",
+   "literal": "\"Your voice is sweet\" – since the verse praises her with it,",
+   "note": ""
+  },
+  {
+   "id": "16_3.1",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "שמע מינה תאוה היא:",
+   "literal": "learn from it that it is a desire:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "התולה תפיליו – ביתד יתלו חייו:",
+   "literal": "One who hangs his tefillin – on a peg his life will be hung:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "דורשי רשומות – קשרים וסתומים הכלולים בתורה",
+   "literal": "The expounders of reshumos – knots and closed things that are included in the Torah;",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "דורשי חמורות גרסינן והיא היא:",
+   "literal": "\"expounders of chamuros\" we read, and it is the same:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "זה התולה תפיליו – שהתורה חייו של",
+   "literal": "This is one who hangs his tefillin – for the Torah is the life of",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "אדם ורמז לך הכתוב שיתלו חייו:",
+   "literal": "a person, and the verse hinted to you that his life will be hung:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ברצועה – והקציצה למטה גנאי הוא להם",
+   "literal": "By the strap – and the box below, it is a disgrace for them;",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "אבל תולה הוא אותם בקציצה ותהא הקציצה",
+   "literal": "but he may hang them by the box, and the box will be",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 19,
+   "he": "מונחת על היתד והרצועה למטה:",
+   "literal": "resting on the peg and the strap below:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "בכיסתא תלה – בתוך תיקן היו ותלה התיק:",
+   "literal": "He hung in a pouch – they were inside their case and he hung the case:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "שגיהק – ריט\"ייר בלע\"ז פעמים שאדם מוציא",
+   "literal": "Who burped – ritier in the vernacular; sometimes a person brings out",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 16,
+   "he": "מגופו לפיו נפיחה מתוך שובעו וריחה כריח המאכל שאכל:",
+   "literal": "from his body to his mouth air from his satiety, and its smell is like the smell of the food he ate:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "פיהק – באליי\"ר בלע\"ז חיך מלקוחיו פותח",
+   "literal": "Yawned – baailer in the vernacular; he opens his jaws",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "להוציא רוח הפה מלא כאדם שרוצה לישן",
+   "literal": "to bring out the breath of a full mouth, like a person who wants to sleep",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "או שעמד משינה:",
+   "literal": "or who got up from sleep:",
+   "note": ""
+  },
+  {
+   "id": "22_2.0",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ונתעטש – שטרנוד\"ר בלע\"ז ויש שדורשים גיהק",
+   "literal": "And sneezed – esternuder in the vernacular; and some expound gihek",
+   "note": ""
+  },
+  {
+   "id": "22_2.1",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "נוטריקון גו הקים שטריליי\"ר פיהק פיו הקים:",
+   "literal": "as an acronym, \"gu hekim,\" estrilier; pihek, \"piv hekim\":",
+   "note": ""
+  },
+  {
+   "id": "22_3.0",
+   "unit": "22_3",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "ורק – ע\"ג קרקע:",
+   "literal": "And spat – on the ground:",
+   "note": ""
+  }
+ ]
+}

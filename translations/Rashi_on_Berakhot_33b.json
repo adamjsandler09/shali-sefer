@@ -1,0 +1,804 @@
+{
+ "ref": "Rashi on Berakhot 33b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הלכתא מאי – המבדיל בתפילה צריך שיבדיל",
+   "literal": "What is the halacha – one who makes Havdalah in the Tefillah, must he make Havdalah",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "על הכוס או לא:",
+   "literal": "over the cup or not:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ביום טוב שחל להיות אחר השבת –",
+   "literal": "On Yom Tov that falls after Shabbos –",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "שאין מתפללין אתה חונן:",
+   "literal": "when they do not pray \"You graciously grant\":",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג הלכה מכלל דפליגי ולא פליגי והא",
+   "literal": "This is the reading: \"The halacha – by implication they dispute; but do they not dispute? But",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "פליגי רבנן אימר דפליגי רבנן בשאר ימות",
+   "literal": "the Rabbanan dispute! Say that the Rabbanan dispute on the rest of the days of",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "השנה בי\"ט שחל להיות אחר השבת מי",
+   "literal": "the year; on Yom Tov that falls after Shabbos do",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "פליגי והא פליג ר\"ע אטו כל השנה",
+   "literal": "they dispute? But Rabbi Akiva disputes! Is it that the whole year",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "מי עבדינן כר\"ע דהשתא נעביד וכו' –",
+   "literal": "we act like Rabbi Akiva, that now we should act etc.\" –",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "והכי פריך א\"ל רבי זירא הלכה מכלל",
+   "literal": "and thus he asks: Rabbi Zeira said to him, \"The halacha\" – by implication",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "דפליגי בתמיה ופריך הגמרא ולא פליגי והא",
+   "literal": "they dispute? In astonishment; and the Gemara asks: and do they not dispute? But",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 52,
+   "he": "פליגי רבנן וכו':",
+   "literal": "the Rabbanan dispute etc.:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "והא פליג ר' עקיבא – לומרה ברכה",
+   "literal": "But Rabbi Akiva disputes – to say it as a fourth bracha",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "רביעית לעצמה ואצטרי' למימר הלכה כר\"א לאפוקי מדר\"ע:",
+   "literal": "by itself, and it was needed to say the halacha is like Rabbi Eliezer, to exclude Rabbi Akiva:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אטו כל השנה כולה מי עבדינן כר\"ע",
+   "literal": "Is it that the whole year we act like Rabbi Akiva,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "דהשתא נעביד כותיה – דאצטריך למימר הלכה כר\"א:",
+   "literal": "that now we should act like him – that it was needed to say the halacha is like Rabbi Eliezer:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה – מ\"ד הלכה דרשינן לה בפרקין",
+   "literal": "The halacha – the one who says \"the halacha\": we expound it in the public lecture;",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ומ\"ד מטין מדרש לא דרשינן ברבים אבל",
+   "literal": "and the one who says \"they incline\": we do not expound in public, but",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "אורויי מורינן ליחיד לעשות כר\"א בי\"ט שחל",
+   "literal": "to instruct, we instruct an individual to act like Rabbi Eliezer on Yom Tov that falls",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "להיות בא' בשבת ומ\"ד נראין אורויי נמי",
+   "literal": "on Sunday; and the one who says \"they appear\": to instruct also",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "לא מורינן ואי עביד לא מהדרינן עובדא:",
+   "literal": "we do not instruct, but if he did so we do not reverse the deed:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "מודים – חכמים לר\"א בי\"ט שחל להיות אחר השבת:",
+   "literal": "They agree – the Sages to Rabbi Eliezer on Yom Tov that falls after Shabbos:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "נקוט דר' חייא בר אבא בידך –",
+   "literal": "Take that of Rabbi Chiya bar Abba in your hand –",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא מדקדק בלשון רבו וקובע בו סימנים",
+   "literal": "for he is precise in the wording of his teacher and sets signs for it",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "שלא יתחלף לו נראין במטין או במודים:",
+   "literal": "so that \"they appear\" will not be confused for him with \"they incline\" or \"they agree\":",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "כרחבא – שהיה מדקדק בלשון רבו ואומר",
+   "literal": "Like Rachava – who was precise in the wording of his teacher and said",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "סטיו כפול היה ואע\"פ שבלשון משנה קורהו",
+   "literal": "\"it was a double stav\"; and even though in the language of the Mishnah it calls it",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "אצטבא בפסחים ובסוכה על גב האצטבא הוא",
+   "literal": "\"itztaba\" in Pesachim and in Sukkah, \"on top of the itztaba,\" he",
+   "note": ""
+  },
+  {
+   "id": "11_1.3",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "דקדק בלשון רבו ולא אמר אצטבא כפולה",
+   "literal": "was precise in the wording of his teacher and did not say \"it was a double",
+   "note": ""
+  },
+  {
+   "id": "11_1.4",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "היתה יש פותרין הא דרחבא מדאמר ר'",
+   "literal": "itztaba.\" Some explain this of Rachava from what Rabbi",
+   "note": ""
+  },
+  {
+   "id": "11_1.5",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 35,
+   "to": 42,
+   "he": "יהודה דדייק ספיקי דרבוותיה אי מדרבי יהודה",
+   "literal": "Yehuda said, that he was precise about the doubts of his teachers, whether from Rabbi Yehuda",
+   "note": ""
+  },
+  {
+   "id": "11_1.6",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 42,
+   "to": 49,
+   "he": "אי מדרב יהודה וקשיא לי בגוה טובא",
+   "literal": "or from Rav Yehuda; and it is very difficult to me in it:",
+   "note": ""
+  },
+  {
+   "id": "11_1.7",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 49,
+   "to": 56,
+   "he": "חדא דרחבא לא ראה רבי יהודה מימיו",
+   "literal": "one, that Rachava never in his days saw Rabbi Yehuda,",
+   "note": ""
+  },
+  {
+   "id": "11_1.8",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 56,
+   "to": 63,
+   "he": "לא רבי יהודה ברבי אלעאי ולא ר'",
+   "literal": "neither Rabbi Yehuda son of Rabbi Ila'i nor Rabbi",
+   "note": ""
+  },
+  {
+   "id": "11_1.9",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 63,
+   "to": 70,
+   "he": "יהודה נשיאה ועוד כולהו אמוראי נמי דייקו",
+   "literal": "Yehuda Nesiah; and further, all the Amoraim also were precise",
+   "note": ""
+  },
+  {
+   "id": "11_1.10",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 70,
+   "to": 77,
+   "he": "לומר דבר בשם אומרו ועוד ליכא למימר",
+   "literal": "to say a thing in the name of the one who said it; and further, one cannot say",
+   "note": ""
+  },
+  {
+   "id": "11_1.11",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 77,
+   "to": 84,
+   "he": "מהא דדייק לישנא דשמעתא אלא ספיקי דרבוותא:",
+   "literal": "from this that he was precise in the wording of the teaching, but only the doubts of the teachers:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "סטיו כפול – אצטבאות זו לפנים מזו",
+   "literal": "A double stav – benches one inside the other",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "בהיקף עגול לישב שם:",
+   "literal": "in a round circuit, to sit there:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לא האי ידענא כו' – לא נראין",
+   "literal": "I do not know this etc. – not \"they appear\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "ולא מודים ולא מטים:",
+   "literal": "and not \"they agree\" and not \"they incline\":",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותודיענו – לומר במקום ותתן לנו ולכשיגיע",
+   "literal": "\"And You made known to us\" – to say in place of \"And You gave us\"; and when he reaches",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "בין קדושת שבת לקדושת י\"ט וכו' הבדלת",
+   "literal": "\"between the holiness of Shabbos and the holiness of Yom Tov\" etc., \"You distinguished",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "וקדשת את עמך ישראל בקדושתך יאמר ותתן",
+   "literal": "and sanctified Your people Israel with Your holiness,\" he says \"And You gave",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "לנו ה' אלהינו מועדים לשמחה וכו' ומסיים",
+   "literal": "us, Hashem our God, festivals for joy\" etc., and concludes",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 31,
+   "he": "מקדש ישראל והזמנים:",
+   "literal": "\"Who sanctifies Israel and the seasons\":",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "מתני' האומר – בתפלתו:",
+   "literal": "Mishnah. One who says – in his Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "על קן צפור יגיעו רחמיך – אנשים",
+   "literal": "\"Upon a bird's nest Your mercy extends\" – people",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "שהיו מראים עצמם כמתכונים להעמיק בלשון תחנונים",
+   "literal": "who would show themselves as intending to go deep in the language of supplication,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "ואומרים רחום וחנון אתה ועל קן צפור",
+   "literal": "and say, \"You are merciful and gracious, and upon a bird's nest",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "יגיעו רחמיך שאמרת לשלח את האם או",
+   "literal": "Your mercy extends, that You said to send away the mother\"; or",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "שאומר על טוב שאתה עושה לנו יזכר",
+   "literal": "who says, \"for the good that You do for us may Your name be",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "שמך או שאומר מודים מודים משתקין אותו:",
+   "literal": "remembered\"; or who says \"Modim, Modim\" – they silence him:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' שמטיל קנאה – לומר על אלה",
+   "literal": "Gemara. That he casts jealousy – to say that on these",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "חס ולא על שאר בריותיו:",
+   "literal": "He has pity and not on the rest of His creatures:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "מדותיו – מצותיו והוא לא לרחמים עשה",
+   "literal": "His attributes – His mitzvos; and He did not make it for mercy",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אלא להטיל על ישראל חקי גזרותיו להודיע",
+   "literal": "but to impose upon Israel the statutes of His decrees, to make known",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "שהם עבדיו ושומרי מצותיו וגזרות חקותיו אף",
+   "literal": "that they are His servants and keepers of His mitzvos and the decrees of His statutes, even",
+   "note": ""
+  },
+  {
+   "id": "17_1.3",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "בדברי' שיש לשטן ולעכו\"ם להשיב עליהם ולומר",
+   "literal": "in matters about which the Satan and the idolaters have something to answer and say,",
+   "note": ""
+  },
+  {
+   "id": "17_1.4",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 28,
+   "to": 32,
+   "he": "מה צורך במצוה זו:",
+   "literal": "\"What need is there for this mitzvah\":",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ורבה נמי לחדודי לאביי הוא דבעי –",
+   "literal": "And Rabbah too wanted to sharpen Abaye –",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 11,
+   "he": "שישיב לו מה שהשיב:",
+   "literal": "that he should answer him what he answered:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אי לאו דאמרינהו משה – האל הגדול",
+   "literal": "Were it not that Moshe said them – \"The great God,",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "הגבור והנורא אשר לא ישא פנים ולא",
+   "literal": "the mighty and the awesome, Who does not show favor and does not",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 18,
+   "he": "יקח שוחד (דברים י׳:י״ז):",
+   "literal": "take a bribe\" (Devarim 10:17):",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ותקנינהו בתפלה – כשהתפלל עזרא על מעל",
+   "literal": "And they established them in the Tefillah – when Ezra prayed about the trespass of",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "הגולה בספר עזרא (נחמיה ט):",
+   "literal": "the exile, in the book of Ezra (Nechemiah 9):",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "הכל בידי שמים – כל הבא על",
+   "literal": "Everything is in the hands of Heaven – everything that comes upon",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "האדם ביד הקב\"ה הוא כגון ארוך קצר",
+   "literal": "a person is in the hand of the Holy One, Blessed is He, for example tall, short,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "עני עשיר חכם שוטה לבן שחור הכל",
+   "literal": "poor, rich, wise, foolish, white, black – everything",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "בידי שמים הוא אבל צדיק ורשע אינו",
+   "literal": "is in the hands of Heaven; but righteous and wicked does not",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 28,
+   "to": 35,
+   "he": "בא על ידי שמים את זו מסר",
+   "literal": "come through Heaven; this He handed over",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 35,
+   "to": 42,
+   "he": "בידו של אדם ונתן לפניו שני דרכים",
+   "literal": "into the hand of man and placed before him two paths,",
+   "note": ""
+  },
+  {
+   "id": "22_0.6",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 42,
+   "to": 47,
+   "he": "והוא יבחר לו יראת שמים:",
+   "literal": "and he will choose for himself fear of Heaven:",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "מילתא מילתא ותני לה – כל תיבה",
+   "literal": "Word by word and repeats it – each and every word",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "ותיבה חוזר ושונה מגונה הוי שתוקי לא",
+   "literal": "he goes back and repeats; it is disgraceful, but we do not silence",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "משתקינן ליה שאין זה דומה למקבל עליו",
+   "literal": "him, for this is not like one who accepts upon himself",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "שתי מלכיות אלא למתלוצץ אמר פסוק שלם",
+   "literal": "two dominions but like one who jests; he said a whole verse",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 28,
+   "to": 35,
+   "he": "ותני ליה משתקינן ליה דמחזי כשתי רשויות:",
+   "literal": "and repeats it – we silence him, for it appears like two authorities:",
+   "note": ""
+  }
+ ]
+}

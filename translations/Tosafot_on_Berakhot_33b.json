@@ -1,0 +1,184 @@
+{
+ "ref": "Tosafot on Berakhot 33b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אמר מודים מודים משתקין אותו - ירושלמי",
+   "literal": "He said \"Modim, Modim,\" they silence him - Yerushalmi:",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הדא דתימא בצבור אבל ביחיד תחנונים הם:",
+   "literal": "this that you say is in the congregation, but for an individual they are supplications:",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "אמר פסוקא פסוקא וכפליה - פי' בקונטרס",
+   "literal": "He said a verse, a verse, and doubled it - Rashi explained",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "משתקין אותו דמחזי כעושה ב' רשויות ובה\"ג",
+   "literal": "they silence him, for it appears like one who makes two authorities; and the Halachos Gedolos",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "ובפר\"ח מפרש איפכא פסוקא אין משתקין אותו",
+   "literal": "and Rabbeinu Chananel explain the reverse: a verse – they do not silence him,",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "מיהו מגונה הוי אך לשון הגמרא לא",
+   "literal": "however it is disgraceful; but the language of the Gemara does not",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 28,
+   "to": 35,
+   "he": "משמע כפי' ואותן בני אדם שאומרים ב'",
+   "literal": "imply like his explanation. And those people who say two",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 35,
+   "to": 42,
+   "he": "או ג' פעמים שמע ישראל ביוה\"כ משתקין",
+   "literal": "or three times \"Shema Yisrael\" on Yom Kippur – they silence",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 42,
+   "to": 49,
+   "he": "אותם לפירש\"י ולפר\"ח מגונה מיהא הוי או",
+   "literal": "them according to Rashi, and according to Rabbeinu Chananel it is at least disgraceful; or",
+   "note": ""
+  },
+  {
+   "id": "28_0.7",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 49,
+   "to": 56,
+   "he": "שמא אין לחוש רק כשקורא ק\"ש בעונתה",
+   "literal": "perhaps there is only concern when he reads Kriyas Shema in its time",
+   "note": ""
+  },
+  {
+   "id": "28_0.8",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 56,
+   "to": 63,
+   "he": "ומקבל עליו עול מלכות שמים ומ\"מ טוב",
+   "literal": "and accepts upon himself the yoke of the kingdom of Heaven; and in any case it is good",
+   "note": ""
+  },
+  {
+   "id": "28_0.9",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 63,
+   "to": 70,
+   "he": "שלא לומר אך מה שאומרים ה' הוא",
+   "literal": "not to say it. But what they say \"Hashem, He is",
+   "note": ""
+  },
+  {
+   "id": "28_0.10",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 70,
+   "to": 77,
+   "he": "האלהים ז' פעמים ביוה\"כ ויום ערבה כנגד",
+   "literal": "the God\" seven times on Yom Kippur and Yom Aravah, corresponding to",
+   "note": ""
+  },
+  {
+   "id": "28_0.11",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 77,
+   "to": 84,
+   "he": "ז' רקיעים משבחים לבורא שהוא דר למעלה",
+   "literal": "the seven heavens, praising the Creator that He dwells above",
+   "note": ""
+  },
+  {
+   "id": "28_0.12",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 84,
+   "to": 91,
+   "he": "מז' מנהג כשר הוא וגם מצינו בקרא",
+   "literal": "the seven – it is a proper custom; and also we find in the verse",
+   "note": ""
+  },
+  {
+   "id": "28_0.13",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 91,
+   "to": 98,
+   "he": "שתי פעמים ה' הוא האלהים גבי אליהו",
+   "literal": "twice \"Hashem, He is the God\" regarding Eliyahu",
+   "note": ""
+  },
+  {
+   "id": "28_0.14",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 98,
+   "to": 101,
+   "he": "(מלכים א י״ח:ל״ט-מ׳):",
+   "literal": "(I Melachim 18:39-40):",
+   "note": ""
+  }
+ ]
+}

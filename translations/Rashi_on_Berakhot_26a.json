@@ -1,0 +1,544 @@
+{
+ "ref": "Rashi on Berakhot 26a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אקמטרא – ארגז של ספרים ובמגילה (מגילה",
+   "literal": "In a chest – a box of books, and in Megillah (Megillah",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "כו ב) קמטרי דספרי וכן תרגם יונתן",
+   "literal": "26b) \"chests of books\"; and so Yonasan translated",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "ובגנזי ברומים (יחזקאל כ״ז:כ״ד) אלמין דזהירין מחתין",
+   "literal": "\"and in treasuries of rich garments\" (Yechezkel 27:24): \"garments of splendor placed",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "בקמטרין וכן לאשר על המלתחה (מלכים ב",
+   "literal": "in chests\"; and so \"to the one who was over the wardrobe\" (Melachim II",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 31,
+   "he": "י׳:כ״ב) לדעל קמטרא:",
+   "literal": "10:22): \"to the one over the chest\":",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ככלי בתוך כלי דמי – דהא גלימא",
+   "literal": "It is like a vessel inside a vessel – for the cloak",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לאו כליין הוא:",
+   "literal": "is not their vessel:",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מחיצה עשרה – ואם לאו לא ישמש:",
+   "literal": "A partition of ten – and if not, he should not have relations:",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "לדוכתיה – במקום מטתו:",
+   "literal": "To its place – in the place of his bed:",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "לאו אדעתאי – לא נתתי לבי:",
+   "literal": "It was not in my mind – I did not set my heart:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כנגד בית הכסא – ברחוק ארבע אמות:",
+   "literal": "Opposite a bathroom – at a distance of four amos:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "דלית בה צואה – שפינו אותה:",
+   "literal": "That has no excrement in it – that they cleared it out:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "בית המרחץ – אסור להרהר בו:",
+   "literal": "A bathhouse – it is forbidden to think in it:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דפרסאי – בחפירה היו ופיהם ברחוק מן",
+   "literal": "Of the Persians – they were over a pit, and their opening was far from",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "הגומא והוא בשיפוע והרעי מתגלגל ונופל לגומא:",
+   "literal": "the hole, and it is on a slope, and the feces rolls and falls into the hole:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' זב שראה קרי – אע\"פ שטמא",
+   "literal": "Mishnah. A zav who saw keri – even though he is tamei",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "טומאת שבעה משום זיבה ואין טבילה זו",
+   "literal": "with the tumah of seven because of zivah, and this immersion does not",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "מטהרתו אפ\"ה צריך טבילה לדברי תורה כתקנת",
+   "literal": "purify him, even so he needs immersion for words of Torah, as the enactment",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 30,
+   "he": "עזרא משום קרי וכן נדה אם באה להתפלל י\"ח:",
+   "literal": "of Ezra because of keri; and so a niddah, if she comes to pray Shemoneh Esrei:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שפלטה שכבת זרע – הרי היא כבעל",
+   "literal": "Who discharged semen – she is like a ba'al",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "קרי כדאשכחן בסיני שלשת ימים אל תגשו",
+   "literal": "keri, as we find at Sinai: \"be ready for three days, do not approach",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "אל אשה (שמות י״ט:ט״ו) לפי ששכבת זרע",
+   "literal": "a woman\" (Shemos 19:15), because semen",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "מטמא בפליטתו כל שלשה ולאחר מכאן כבר",
+   "literal": "makes tamei in its discharge all three, and after that it has already",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "הסריח בגופה ואין ראוי עוד להזריע להיות",
+   "literal": "putrefied in her body and is no longer fit to inseminate, that",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 35,
+   "to": 42,
+   "he": "עוד ולד נוצר הימנה וה\"פ נדה שפלטה",
+   "literal": "a child could still be formed from it; and this is the explanation: a niddah who discharged",
+   "note": ""
+  },
+  {
+   "id": "6_1.6",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 42,
+   "to": 48,
+   "he": "עתה התשמיש ששמשה אתמול קודם שראתה:",
+   "literal": "now from the relations she had yesterday before she saw:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי יהודה פוטר – קא סלקא דעתך",
+   "literal": "And Rabbi Yehuda exempts – it entered our mind",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "השתא הואיל וטומאת זיבה קודמת והרי הוא",
+   "literal": "now: since the tumah of zivah came first and he is",
+   "note": ""
+  },
+  {
+   "id": "6_2.2",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "טמא טומאה חמורה ואינו אוסרתו בדברי תורה",
+   "literal": "tamei with a severe tumah and it does not forbid him in words of Torah,",
+   "note": ""
+  },
+  {
+   "id": "6_2.3",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "כדאמרינן בפרקין הזבים והמצורעים מותרים תו לא",
+   "literal": "as we say in our chapter that zavim and metzora'im are permitted, no more",
+   "note": ""
+  },
+  {
+   "id": "6_2.4",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 28,
+   "to": 34,
+   "he": "אתיא טומאת קרי דקילא ואסרה ליה:",
+   "literal": "does the tumah of keri, which is light, come and forbid him:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' לאו בר טבילה הוא – לדברי",
+   "literal": "Gemara. He is not fit for immersion – for words",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "תורה ואע\"פ שטומאתו חמורה ותו לא אתי",
+   "literal": "of Torah, even though his tumah is severe, and no more does",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "קרי ומצריך ליה:",
+   "literal": "keri come and require it of him:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך מי שמתו",
+   "literal": "We will return to you, Mi Shemeso",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 2,
+   "he": "תפלת השחר:",
+   "literal": "The Tefillah of Shacharis:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "עד הערב – עד חשכה:",
+   "literal": "Until the evening – until dark:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "עד פלג המנחה – בגמרא מפרש לה:",
+   "literal": "Until plag haMinchah – in the Gemara it explains it:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אין לה קבע – כל הלילה זמנה",
+   "literal": "It has no fixed time – all the night is its time,",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "ובגמרא מפרש מאי לשון אין לה קבע:",
+   "literal": "and in the Gemara it explains what the expression \"it has no fixed time\" means:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "גמ' מצותה – של קריאת שמע:",
+   "literal": "Gemara. Its mitzvah – of Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לותיקין – המקדימין למצות ומחזרים לעשות דבר",
+   "literal": "For the vasikin – who are early for mitzvos and seek to do a thing",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "בזמנו ומצותו מקדימים לאחר הנץ החמה להתפלל",
+   "literal": "in its time and its mitzvah; they are early to pray right after sunrise,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "וכי תנן במתני' למאחרים שלא יאחר יותר",
+   "literal": "and when we learned in the Mishnah, it is for those who are late, that he not be later",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 26,
+   "he": "מחצות שמשם ואילך עבר הזמן:",
+   "literal": "than midday, for from then on the time has passed:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וכולי עלמא – שאר המתפללין המאחרין עד",
+   "literal": "And everyone – the other people praying, who are late, until",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "חצות יכולין לאחר ותו לא:",
+   "literal": "midday they can be late and no more:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "במנחה – היינו אחר חצות:",
+   "literal": "At Minchah – that is after midday:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אם תימצי לומר – כלומר אם תשיבני",
+   "literal": "If you will find to say – that is to say, if you answer me",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "בשאלתי ממה שאמרנו טעה ולא התפלל ערבית וכו':",
+   "literal": "in my question from what we said: he erred and did not pray Maariv etc.:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וכיון דעבר יומו בטל קרבנו – ואינו",
+   "literal": "And since its day has passed, its offering is void – and he does not",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "מקריבו ביום אחר אם זמנו קבוע כגון",
+   "literal": "offer it on another day, if its time is fixed, such as",
+   "note": ""
+  },
+  {
+   "id": "16_1.2",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 14,
+   "to": 19,
+   "he": "מוספים של כל יום ויום:",
+   "literal": "the mussafim of each and every day:",
+   "note": ""
+  }
+ ]
+}

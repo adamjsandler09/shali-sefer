@@ -1,0 +1,74 @@
+{
+ "ref": "Tosafot on Berakhot 23b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "דברים שהתרתי לך כאן כו' - ולא",
+   "literal": "Things that I permitted to you here etc. - and",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "בעי לשנויי דברים שהתרתי לך בבית הכסא",
+   "literal": "it did not want to answer: things that I permitted to you in a temporary bathroom",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "עראי אסרתי לך בקבוע דאסור לפנות בגדולים",
+   "literal": "I forbade to you in a fixed one, for it is forbidden to relieve the major kind",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "והתפילין בראשו אבל להשתין מותר משום דלא",
+   "literal": "with the tefillin on his head, but to urinate is permitted; because we did not",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "אשכחן בברייתא אבל הך דטפח וטפחיים אשכחן",
+   "literal": "find it in a baraita, but this of a tefach and two tefachim we found",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 40,
+   "he": "ליה בברייתא בהדיא הר\"ר יוסף:",
+   "literal": "explicitly in a baraita. Rabbi Yosef:",
+   "note": ""
+  }
+ ]
+}

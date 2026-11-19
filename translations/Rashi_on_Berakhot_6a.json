@@ -1,0 +1,604 @@
+{
+ "ref": "Rashi on Berakhot 6a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "לוא הקשבת – לשון המתנה היא:",
+   "literal": "\"If only you had listened\" – it is an expression of hoping:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "למצותי – בשביל מצותי אשר צויתי לגמול חסד:",
+   "literal": "To My mitzvos – for the sake of My mitzvos that I commanded, to do kindness:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "לראות – כל השדים העומדים לפניו:",
+   "literal": "To see – all the demons that stand before him:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כי כסלא לאוגיא – כשורת חפירה המקפת",
+   "literal": "Like the kesla to the ugya – like the row of digging that surrounds",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "האוגיא שעושין תחת הגפנים כמו ששנינו (מ\"ק",
+   "literal": "the ugya that they make under the vines, as we learned (Moed Katan",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "דף ב) אין עושין אוגיות לגפנים לאסוף",
+   "literal": "2b): one may not make ugyos for vines, to gather",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 25,
+   "he": "שם מים להשקות הגפן.",
+   "literal": "water there to water the vine.",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 25,
+   "to": 32,
+   "he": "כסלא הוא תלם של מענה המקפת סביב",
+   "literal": "Kesla is the furrow of the plowing that surrounds all",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 32,
+   "to": 39,
+   "he": "סביב את תל האוגיא והגפן נטוע בתל",
+   "literal": "around the mound of the ugya, and the vine is planted in the mound,",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 39,
+   "to": 48,
+   "he": "ובריש נדרים (דף ו ב) הדין אוגיא להוי פאה:",
+   "literal": "and at the beginning of Nedarim (6b): this ugya shall be pe'ah:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "האי דוחקא דהוי בכלה – פעמים שבני",
+   "literal": "This crowding that is at the kallah – sometimes",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אדם יושבים רווחים ביום השבת שבאין לשמוע",
+   "literal": "people sit spaciously on Shabbos when they come to hear",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 19,
+   "he": "דרשה ודומה להם כיושבים דחוקים:",
+   "literal": "the derashah, and it seems to them as if they sit crowded:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "הני ברכי דשלהי – ברכים עייפים:",
+   "literal": "These knees that are weary – tired knees:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מאני דרבנן דבלו – בגדי התלמידים שבלים",
+   "literal": "The garments of the Rabbanan that wear out – the garments of the students wear out",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "מהר והם אינם בני מלאכה שיבלו בגדיהם:",
+   "literal": "quickly, and they are not people of labor that their garments should wear out:",
+   "note": ""
+  },
+  {
+   "id": "4_3.0",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מחופיא דידהו – באין המזיקים ויושבין אצלם",
+   "literal": "From their rubbing – the mazikin come and sit next to them",
+   "note": ""
+  },
+  {
+   "id": "4_3.1",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ומתחככים בהם. חופיא לשון חופף ומפספס (שבת",
+   "literal": "and rub against them. Chufya is an expression of \"rubs and scrapes\" (Shabbos",
+   "note": ""
+  },
+  {
+   "id": "4_3.2",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "דף נ) פריי\"ר בלע\"ז:",
+   "literal": "50b), frayer in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "שלייתא דשונרתא – שליית הולד של חתול נקבה:",
+   "literal": "The afterbirth of a female cat – the afterbirth of the offspring of a female cat:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "בוכרתא – הבכורה לאמה:",
+   "literal": "Bucharta – the firstborn to its mother:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "בת בוכרתא – ואף אמה היתה בכורה:",
+   "literal": "Daughter of a bucharta – and its mother too was a firstborn:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ולימלי עיניה מניה – ישים ממנה מעט",
+   "literal": "And let him fill his eyes with it – let him put a little of it",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "בעיניו. כל לשון נתינה בעין קורהו בלשון",
+   "literal": "in his eyes. Every expression of putting in the eye is called in the language",
+   "note": ""
+  },
+  {
+   "id": "5_3.2",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 14,
+   "to": 22,
+   "he": "גמרא לשון מלוי לפי שבדבר מועט הוא מלא:",
+   "literal": "of Gemara an expression of filling, because with a small thing it is full:",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "גובתא דפרזלא – קנה חלול של ברזל:",
+   "literal": "A tube of iron – a hollow tube of iron:",
+   "note": ""
+  },
+  {
+   "id": "5_5.0",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ולחתמיה – לקנה:",
+   "literal": "And let him seal it – the tube:",
+   "note": ""
+  },
+  {
+   "id": "5_6.0",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "בגושפנקא דפרזלא – בחותם של ברזל דבמידי",
+   "literal": "With a seal of iron – with a seal of iron, for over something",
+   "note": ""
+  },
+  {
+   "id": "5_6.1",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "דצייר וחתים לית להו רשותא כדאמרינן בכל",
+   "literal": "that is tied and sealed they have no power, as we say in Kol",
+   "note": ""
+  },
+  {
+   "id": "5_6.2",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "הבשר בשחיטת חולין (דף קה ב):",
+   "literal": "HaBasar in Shechitas Chullin (105b):",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "במקום רנה – בבהכ\"נ ששם אומרים הצבור",
+   "literal": "In the place of song – in the shul, where the congregation says",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "שירות ותשבחות בנעימת קול ערב:",
+   "literal": "songs and praises with a pleasant melody of voice:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "בעדת אל – בבית מועד שלו:",
+   "literal": "In the congregation of God – in His house of assembly:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ומנין לעשרה וכו' – עדה קרויה בעשרה",
+   "literal": "And from where for ten, etc. – a congregation is called ten,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "שנא' עד מתי לעדה הרעה הזאת (במדבר",
+   "literal": "as it says, \"How long for this evil congregation\" (Bamidbar",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 18,
+   "he": "י״ד:כ״ז) יצאו כלב ויהושע:",
+   "literal": "14:27) – Kalev and Yehoshua are excluded:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "בקרב אלהים ישפוט – ואין בית דין",
+   "literal": "In the midst of judges He judges – and a beis din is not",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "קרוים אלהים אלא בג' בפ\"ק דסנהדרין (דף",
+   "literal": "called elohim except with three, in the first perek of Sanhedrin (",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 17,
+   "he": "ג ב ):",
+   "literal": "3b):",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "ויקשב ה' – ממתין להם שם:",
+   "literal": "And Hashem listened – He waits for them there:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אשר אזכיר את שמי – אשר יזכר",
+   "literal": "Where I will mention My name – where My name",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "שמי על מצותי ודברי:",
+   "literal": "will be mentioned over My mitzvos and My words:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "אבא אליך – לשון יחיד הוא:",
+   "literal": "I will come to you – it is singular language:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מכתבן מלייהו – כדכתיב ויכתב ספר זכרון",
+   "literal": "Their words are written – as it is written, \"and a book of remembrance was written",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "לפניו (סיפא דקרא):",
+   "literal": "before Him\" (the end of the verse):",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "קדמה שכינה ואתיא – קודם שיהיו כל העשרה:",
+   "literal": "The Shechinah comes first – before all ten are there:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "נצב בעדת אל – מעיקרא משמע:",
+   "literal": "Stands in the congregation of God – it implies from the start:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "עד דיתבי – כדכתיב ישפוט בשעת המשפט:",
+   "literal": "Until they sit – as it is written, \"He judges,\" at the time of judgment:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "עוז לעמו – ומנין שהתפילין עוז הם",
+   "literal": "Strength to His people – and from where that tefillin are strength",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "לישראל דכתיב וראו וגו' ויראו ממך:",
+   "literal": "for Israel? As it is written, \"And they will see,\" etc., \"and they will fear you\":",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "מה כתיב בהו – בשלמא בתפילין דידן",
+   "literal": "What is written in them – granted, in our tefillin",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "כתיב שמע (דברים ו) והיה אם שמוע",
+   "literal": "is written Shema (Devarim 6), V'haya Im Shamoa",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "(שם יא) קדש לי כל בכור (שמות",
+   "literal": "(there 11), Kadesh Li Kol Bechor (Shemos",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 28,
+   "he": "י״ג:ב׳) והיה כי יביאך (שם) פרשיות שנצטוו",
+   "literal": "13:2), V'haya Ki Yeviacha (there), parshiyos that they were commanded",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 28,
+   "to": 35,
+   "he": "בהם לשום זכרון מצותיו של הקב\"ה אות",
+   "literal": "in them to place as a remembrance of the mitzvos of Hakadosh Baruch Hu, a sign",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 35,
+   "to": 43,
+   "he": "וזכרון להם לישראל אלא בדידיה מאי כתיב בהו:",
+   "literal": "and remembrance for Israel; but in His, what is written in them?",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "האמרת – לשון חשיבות ושבח כמו יתאמרו",
+   "literal": "He'emarta – an expression of importance and praise, like \"yis'amru",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "כל פועלי און (תהילים צ״ד:ד׳) ישתבחו:",
+   "literal": "all doers of iniquity\" (Tehillim 94:4) – they praise themselves:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "בשאר בתי מאי – שהרי ארבעה בתים הם:",
+   "literal": "In the other compartments, what – for they are four compartments:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "ref": "Tosafot on Berakhot 13b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אשר אנכי מצוך - דאי כדקא אמרת",
+   "literal": "Which I command you – for if it were as you say,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "הוה ליה למכתב אשר צויתיך דמצוך משמע",
+   "literal": "it should have written \"which I commanded you,\" for \"metzavecha\" implies",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "אפילו מכאן ואילך ומ\"מ אצטריך האלה דאי",
+   "literal": "even from here on; and in any case \"ha'eileh\" is needed, for if",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 29,
+   "he": "לאו הכי הוה אמינא דאף פרשה שנייה בכלל:",
+   "literal": "not so I would have said that even the second parsha is included.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רבא הלכה כרבי מאיר - והכי",
+   "literal": "Rava said: the halachah is like Rabbi Meir – and so",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "הלכתא דקיי\"ל כרבא דהוא בתראה:",
+   "literal": "is the halachah, for we hold like Rava, who is later.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "על לבבך בעמידה - בירושלמי מפרש לאו",
+   "literal": "\"Al levavecha\" standing – in the Yerushalmi it explains: not",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "דאי היה יושב עומד אלא דאם היה",
+   "literal": "that if he was sitting he stands, but that if he was",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "מהלך עומד אע\"ג דב\"ה אמרי כל אדם",
+   "literal": "walking he stands; even though Beis Hillel say every person",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "קורא כדרכו מ\"מ מצוה מן המובחר לעמוד",
+   "literal": "reads in his own way, nevertheless the choicest mitzvah is to stand",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "כשהוא מהלך לפי שאינו מיושב כל כך",
+   "literal": "when he is walking, since he is not so settled",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "ואינו יכול לכוין כשהוא מהלך כאשר היה",
+   "literal": "and cannot concentrate when he is walking as when he was",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "עומד וכן הלכה דמהלך בדרך מצוה לעמוד",
+   "literal": "standing; and so is the halachah, that one walking on the road, it is a mitzvah to stand",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 49,
+   "to": 56,
+   "he": "בפסוק א' ובעינן כונה בפסוק ראשון לבד",
+   "literal": "in the first verse, and we require intention in the first verse alone.",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 63,
+   "he": "וכן איתא בתנחומא רב יהודה בשם שמואל",
+   "literal": "And so it is in the Tanchuma: Rav Yehuda in the name of Shmuel",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 63,
+   "to": 70,
+   "he": "אמר אסור לקבל עליו עול מלכות שמים",
+   "literal": "said it is forbidden to accept upon himself the yoke of the kingdom of Heaven",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 70,
+   "to": 79,
+   "he": "כשהוא מהלך אלא יעמוד ויקרא וכשיגיע לואהבת ילך לדרכו:",
+   "literal": "when he is walking, but he should stand and read, and when he reaches \"V'ahavta\" he may go on his way.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "שואל מפני היראה וכו' - ר\"מ ור'",
+   "literal": "He greets out of fear etc. – Rabbi Meir and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "יהודה הלכה כרבי יהודה דאמר אפילו באמצע",
+   "literal": "Yehuda: the halachah is like Rabbi Yehuda, who said even in the middle",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "משיב מפני הכבוד א\"כ נראה שמותר לענות",
+   "literal": "he responds out of respect; if so it appears that it is permitted to answer",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "קדיש וקדושה באמצע ק\"ש דאין לך מפני",
+   "literal": "Kaddish and Kedushah in the middle of Kriyas Shema, for there is no",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 28,
+   "to": 35,
+   "he": "הכבוד גדול מזה אבל באמצע י\"ח אסור",
+   "literal": "respect greater than this; but in the middle of the Shemoneh Esrei it is forbidden,",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 35,
+   "to": 42,
+   "he": "דמשמע לקמן בפ' אין עומדין (ברכות ד'",
+   "literal": "for it is implied below in perek Ein Omdin (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 42,
+   "to": 49,
+   "he": "לא.) דבין גאולה לתפלה אין לענות וכ\"ש",
+   "literal": "31a) that between geulah and Tefillah one may not answer, and all the more so",
+   "note": ""
+  },
+  {
+   "id": "28_0.7",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 49,
+   "to": 56,
+   "he": "בתפלה עצמה ומי שמתפלל לבדו וש\"צ מגיע",
+   "literal": "in the Tefillah itself; and one who prays alone and the chazzan reaches",
+   "note": ""
+  },
+  {
+   "id": "28_0.8",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 56,
+   "to": 63,
+   "he": "למודים ישחה למודים אבל לא יאמר מודים",
+   "literal": "Modim should bow at Modim, but not say Modim,",
+   "note": ""
+  },
+  {
+   "id": "28_0.9",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 63,
+   "to": 70,
+   "he": "ודוקא שהיה באמצע הברכה אבל בסוף הברכה",
+   "literal": "and specifically when he was in the middle of the berachah, but at the end of the berachah",
+   "note": ""
+  },
+  {
+   "id": "28_0.10",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 70,
+   "to": 77,
+   "he": "לא דנראה ככורע בשביל הברכה ואמרינן (לקמן",
+   "literal": "not, for it appears as bowing for the berachah, and we say (below",
+   "note": ""
+  },
+  {
+   "id": "28_0.11",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 77,
+   "to": 80,
+   "he": "ברכות ד' לד.)",
+   "literal": "Berakhot 34a)",
+   "note": ""
+  },
+  {
+   "id": "28_0.12",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 80,
+   "to": 87,
+   "he": "דאין לכרוע בכל ברכות אלא באותן שתקנו",
+   "literal": "that one may not bow at all the berachos except those that the",
+   "note": ""
+  },
+  {
+   "id": "28_0.13",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 87,
+   "to": 94,
+   "he": "חכמים ור\"ת היה רגיל שהיה ממתין בעושה",
+   "literal": "Chachamim instituted; and Rabbeinu Tam was accustomed to wait at \"Oseh",
+   "note": ""
+  },
+  {
+   "id": "28_0.14",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 94,
+   "to": 101,
+   "he": "פלא כדי לענות קדיש וקדושה עם הצבו'",
+   "literal": "fele\" in order to answer Kaddish and Kedushah with the tzibbur,",
+   "note": ""
+  },
+  {
+   "id": "28_0.15",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 101,
+   "to": 108,
+   "he": "והי' סובר אפי' שהה כדי לגמור את",
+   "literal": "and he held that even if he paused long enough to finish",
+   "note": ""
+  },
+  {
+   "id": "28_0.16",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 108,
+   "to": 112,
+   "he": "הכל אינו חוזר לראש:",
+   "literal": "the whole thing he does not go back to the beginning.",
+   "note": ""
+  }
+ ]
+}

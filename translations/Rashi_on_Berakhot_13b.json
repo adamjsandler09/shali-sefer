@@ -1,0 +1,484 @@
+{
+ "ref": "Rashi on Berakhot 13b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "איכא דמתני לה – להא דרבה בב\"ח:",
+   "literal": "There are those who teach it – this statement of Rabbah bar bar Chanah.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "בפרק ראשון – כל פרשת שמע:",
+   "literal": "In the first perek – the whole parsha of Shema.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "ע\"כ מצות כוונה כו' – כולה מפרש לה ואזיל:",
+   "literal": "Until here is the mitzvah of intention etc. – it explains all of it as it goes on.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "א\"ר יאשיה עד כאן – פרק ראשון:",
+   "literal": "Rabbi Yoshiya said: until here – the first perek.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "מצוות כוונה כו' – קס\"ד דכוונה בלא קריאה:",
+   "literal": "The mitzvah of intention etc. – it entered our mind: intention without reading.",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מכאן ואילך – פרשת והיה אם שמוע:",
+   "literal": "From here on – the parsha of \"V'haya im shamoa.\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שתהא שימה כנגד הלב – דהא ושמתם",
+   "literal": "That the placing be opposite the heart – for \"v'samtem\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דכתיב לאו בקריאה וכוונה איירי אלא בשימת",
+   "literal": "that is written does not speak of reading and intention, but of placing",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "תפילין של יד שיהא שם אותה על",
+   "literal": "the tefillin shel yad, that he put it on",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 30,
+   "he": "גובה של יד כנגד הלב על קבורת הזרוע ברדו\"ן:",
+   "literal": "the height of the arm opposite the heart, on the bulge of the upper arm, \"bradon.\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג ההוא בדברי תורה כתיב – כדמוכח",
+   "literal": "This is the reading: that one is written regarding words of Torah – as the verse",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "קרא ולמדתם אותם את בניכם וגו':",
+   "literal": "proves: \"And you shall teach them to your children\" etc.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "עד כאן – פסוק ראשון לבדו:",
+   "literal": "Until here – the first verse alone.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ובדל\"ת – ולא בחי\"ת דכל כמה דאמר",
+   "literal": "And on the dalet – and not on the ches, for as long as he says",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אח בלא דל\"ת לא משתמע מידי ומה",
+   "literal": "\"ach\" without the dalet nothing is understood, and what",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "בצע בהארכתו אבל בדל\"ת יאריך עד כשיעור",
+   "literal": "profit is there in lengthening it? But on the dalet he lengthens as long as the measure",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 30,
+   "he": "שיעשנו בלבו יחיד בשמים ובארץ ולארבע רוחותיה כדמפרש לקמן:",
+   "literal": "that he makes Him in his heart One in the heavens and the earth and its four directions, as it explains below.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ובלבד שלא יחטוף בחי\"ת – בשביל אריכות",
+   "literal": "Provided that he does not rush the ches – because of lengthening",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "הדל\"ת לא ימהר בקריאתה שלא יקראנה בחטף",
+   "literal": "the dalet he should not hurry in reading it, that he not read it with a chataf",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 19,
+   "he": "בלא פתח ואין זה כלום:",
+   "literal": "without a patach, and this is nothing.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דאמליכתיה למעלה וכו' – שהארכת שיעור שתחשוב",
+   "literal": "That you have made Him King above etc. – for the length of the measure is that you think",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "בלבך ה' אחד בשמים ובארץ וארבע רוחותיה:",
+   "literal": "in your heart Hashem is One in the heavens and the earth and its four directions.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בעמידה – אפילו לב\"ה דאמרי [לעיל (ברכות",
+   "literal": "Standing – even according to Beis Hillel, who said [above (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "יא.)] עוסקין במלאכתן וקורין ומהלכין וקורין מודים",
+   "literal": "11a)] they engage in their work and read, and walk and read, they concede",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "הם שצריך לעמוד במקום אחד עד המקרא",
+   "literal": "that one must stand in one place until this verse,",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 27,
+   "he": "הזה לפי שעד כאן מצות כוונה:",
+   "literal": "since until here is the mitzvah of intention.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "לא חזינא דמקבל עליה מלכות שמים –",
+   "literal": "I did not see that he accepts upon himself the kingdom of Heaven –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה שונה לתלמידיו מקודם זמן ק\"ש וכשהגיע",
+   "literal": "for he was teaching his students from before the time of Kriyas Shema, and when the",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 18,
+   "he": "הזמן לא ראיתיו מפסיק:",
+   "literal": "time arrived I did not see him interrupt.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "חוזר וגומרה – לאחר שעמדו התלמידים:",
+   "literal": "He goes back and finishes it – after the students stood up.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "דקא מהדר – לשנות לתלמידים בכל יום",
+   "literal": "For he goes over – to teach the students each day",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "שמעתא דאית בה יציאת מצרים במקום פרשת",
+   "literal": "a teaching that has in it the Exodus from Egypt, in place of the parsha of",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 14,
+   "to": 17,
+   "he": "ציצית ואמת ויציב:",
+   "literal": "tzitzis and Emes v'yatziv.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "בזמנה – בזמן ק\"ש:",
+   "literal": "In its time – in the time of Kriyas Shema.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "בפסוקא קמא צערן – אם ראיתני מנמנם",
+   "literal": "In the first verse, pain me – if you see me dozing,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "צערני עד שאנער יפה בפסוק ראשון:",
+   "literal": "pain me until I wake up well, in the first verse.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "פרקדן – שוכב על גבו ופניו למעלה:",
+   "literal": "Face up – lying on his back with his face upward.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "לייט אמאן דגני אפרקיד – שמא יתקשה",
+   "literal": "He cursed one who sleeps face up – lest his",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 15,
+   "he": "אברו בתוך שנתו ונראה לרבים והוא דרך גנאי:",
+   "literal": "limb become hard during his sleep and be seen by the public, and it is a disgraceful way.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "מיגנא – לישן:",
+   "literal": "To sleep – to sleep.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "כי מצלי שפיר דמי – כשהוא מוטה",
+   "literal": "When he is tilted it is fine – when he is tilted",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "על צדו מעט שפיר דמי אבל מקרי",
+   "literal": "on his side a little it is fine; but to recite",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "ק\"ש אפילו מצלי נמי אסור שמקבל עליו",
+   "literal": "Kriyas Shema even tilted is also forbidden, for he accepts upon himself",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 21,
+   "to": 26,
+   "he": "מלכות שמים דרך שררה וגאוה:",
+   "literal": "the kingdom of Heaven in a manner of dominance and arrogance.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 6,
+   "he": "לכל אדם – אפילו אינו נכבד:",
+   "literal": "To every person – even if he is not honored.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "חסורי מחסרא – דהוה ליה למתני בתרווייהו",
+   "literal": "It is lacking and thus teaches – for it should have taught in both",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "אין צריך לומר ותו ליכא למקשי מידי:",
+   "literal": "\"it is unnecessary to say,\" and then there is nothing more to ask.",
+   "note": ""
+  }
+ ]
+}

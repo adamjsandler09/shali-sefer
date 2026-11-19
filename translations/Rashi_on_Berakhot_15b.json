@@ -1,0 +1,764 @@
+{
+ "ref": "Rashi on Berakhot 15b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ולכתחלה הוא דלא הא דיעבד שפיר דמי",
+   "literal": "And at the outset is it that it is not, but after the fact it is fine",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "– ובהא איכא למימר דאפילו ר' יהודה",
+   "literal": "– and in this one can say that even Rabbi Yehuda",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "מודה דלא שמעינן דפליג בק\"ש אלא דיעבד:",
+   "literal": "concedes, for we have not heard that he disputes in Kriyas Shema except after the fact.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "מדסיפא ר' יהודה – דקתני ר' יהודה מכשיר בקטן:",
+   "literal": "Since the end is Rabbi Yehuda – for it teaches: Rabbi Yehuda validates a minor.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ודילמא כולה ר' יהודה היא וחסורי מחסרא",
+   "literal": "But perhaps all of it is Rabbi Yehuda, and it is lacking and thus",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "והכי קתני הכל כשרין לקרות את המגילה",
+   "literal": "teaches: all are fit to read the Megillah",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "חוץ מחש\"ו – והא כדאיתא והא כדאיתא:",
+   "literal": "except a deaf-mute, a shoteh and a minor – this as it is and that as it is.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "בד\"א – דקטן לכתחלה לא בקטן שלא",
+   "literal": "In what case are these words said – that a minor at the outset not, with a minor who has not",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "הגיע לחנוך אבל הגיע לחנוך אפי' לכתחלה",
+   "literal": "reached chinuch; but one who reached chinuch, even at the outset",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "שרי. הגיע לחנוך מצות כגון בן תשע",
+   "literal": "it is permitted. Reached chinuch of mitzvos, such as nine years old",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 29,
+   "he": "ובן עשר כדאמרינן ביומא פרק בתרא (ד' פב.):",
+   "literal": "and ten years old, as we say in Yoma, the last perek (82a).",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "במאי אוקימתא – למתניתין דמגילה:",
+   "literal": "How did you establish it – our Mishnah of Megillah.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "כרבי יהודה – ואשמעת לן דכי אמר",
+   "literal": "Like Rabbi Yehuda – and you informed us that when",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 15,
+   "he": "ר' יהודה בק\"ש יצא דיעבד קאמר ולא לכתחלה:",
+   "literal": "Rabbi Yehuda says in Kriyas Shema he has fulfilled, he says after the fact and not at the outset.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אלא הא דתני כו' תורם – ואע\"פ",
+   "literal": "But this that it teaches etc. separates terumah – and even though",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא צריך לברך ואין אזניו שומעות מני:",
+   "literal": "he must bless and his ears do not hear, whose is it?",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אלא מאי – בעית למימר דר' יהודה",
+   "literal": "Rather what – do you want to say that it is Rabbi Yehuda,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "היא דק\"ש אפי' לכתחלה קאמר כי היכי",
+   "literal": "who said Kriyas Shema even at the outset, so that",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "דתיקו הא דר' יהודה בריה דר' שמעון",
+   "literal": "this of Rabbi Yehuda son of Rabbi Shimon",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "בן פזי אליביה והאי דאפליגו בדיעבד להודיעך",
+   "literal": "ben Pazi stands according to him, and that they disputed after the fact is to inform you",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 31,
+   "he": "כחו דר' יוסי:",
+   "literal": "of the strength of Rabbi Yosi?",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "אלא הא דתניא כו' – מני:",
+   "literal": "But this that was taught etc. – whose is it?",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "לעולם ר' יהודה אפי' לכתחלה מכשיר –",
+   "literal": "Really Rabbi Yehuda validates even at the outset –",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ודמגילה רבי יוסי היא ואפי' דיעבד נמי",
+   "literal": "and that of Megillah is Rabbi Yosi, and even after the fact too",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "פסיל והא דתורם לכתחלה ר' יהודה והא",
+   "literal": "he invalidates; and that of separating terumah at the outset is Rabbi Yehuda; and that",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "דברכת המזון דרביה הוא דאמר ר' יהודה",
+   "literal": "of Birkas Hamazon is of his teacher, for Rabbi Yehuda said",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "משום רבי אלעזר בן עזריה צריך להשמיע",
+   "literal": "in the name of Rabbi Elazar ben Azaryah: one must make it audible",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 43,
+   "he": "לאזנו והאי לישנא לכתחלה משמע אבל דיעבד יצא:",
+   "literal": "to his ear, and this expression implies at the outset, but after the fact he has fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "השתא דאתית להכי – דאשמעתן הא פלוגתא דר\"מ:",
+   "literal": "Now that you have come to this – that you informed us of this dispute of Rabbi Meir.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אפי' תימא ר' יהודה – דאמר בק\"ש",
+   "literal": "Even if you say Rabbi Yehuda – who said in Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "יצא דיעבד אין לכתחלה לא ומתני' דמגילה",
+   "literal": "he has fulfilled after the fact yes, at the outset no; and our Mishnah of Megillah",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "לכתחלה היא דפסלה לחרש ור' יהודה היא",
+   "literal": "is at the outset, that it invalidates a deaf person, and it is Rabbi Yehuda;",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "והא דברכת המזון נמי ר' יהודה היא",
+   "literal": "and that of Birkas Hamazon too is Rabbi Yehuda;",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "ודקא קשיא לך הא דר\"י בריה דר'",
+   "literal": "and what is difficult for you, this of Rabbi Yehuda son of Rabbi",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 35,
+   "to": 43,
+   "he": "שמעון בן פזי מני ר\"מ היא דמכשיר לכתחלה:",
+   "literal": "Shimon ben Pazi, whose is it? It is Rabbi Meir, who validates at the outset.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "הלכה כר' יהודה – דק\"ש שלא השמיע לאזנו יצא:",
+   "literal": "The halachah is like Rabbi Yehuda – that Kriyas Shema which he did not make audible to his ear, he has fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "הוה אמינא – דרבי יהודה לכתחלה נמי",
+   "literal": "I would have said – that Rabbi Yehuda said at the outset too,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "אמר והאי דאפליג דיעבד משום דרבי יוסי:",
+   "literal": "and that he disputed after the fact is because of Rabbi Yosi.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "ואין לו תקנה – אפילו בדיעבד:",
+   "literal": "And he has no remedy – even after the fact.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "בשאר מצות – בכל הברכות:",
+   "literal": "In other mitzvos – in all the berachos.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ההוא – הסכת ושמע בדברי תורה כתיב",
+   "literal": "That one – \"Be attentive and hear\" is written about words of Torah,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "כדאמרי' בפ' הרואה (ברכות ד' סג:)",
+   "literal": "as we say in perek Haro'eh (Berakhot 63b):",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 13,
+   "to": 18,
+   "he": "כתתו עצמכם על דברי תורה:",
+   "literal": "make yourselves into groups for words of Torah.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "ולא דקדק – שמגמגם:",
+   "literal": "And he was not precise – that he stammers.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה כדברי שניהם להקל – הלכה כר'",
+   "literal": "The halachah is like the words of both of them to be lenient – the halachah is like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "יהודה דלא בעי שמיעה והלכה כר' יוסי",
+   "literal": "Yehuda, who does not require hearing, and the halachah is like Rabbi Yosi,",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 17,
+   "he": "דלא בעי דקדוק:",
+   "literal": "who does not require precision.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "שאול ועוצר רחם – פסוק הוא בספר",
+   "literal": "The grave and the closed womb – it is a verse in the book",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 12,
+   "he": "משלי שלש הנה לא תשבענה:",
+   "literal": "of Mishlei: \"three are these that are never satisfied.\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "רחם מכניס – הזרע ומוציא הולד:",
+   "literal": "The womb brings in – the seed and brings out the child.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "שאול – קבר:",
+   "literal": "The grave – the burial.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 8,
+   "he": "שמכניסין בו בקולי קולות – של בכי ומספד:",
+   "literal": "For they bring into it with loud voices – of weeping and eulogy.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "וכתבתם – שתהא כתיבה תמה ושלימה:",
+   "literal": "And you shall write – that it be a writing complete and whole.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ואפילו צואות – שבפרשה כגון וקשרתם וכתבתם",
+   "literal": "And even the commands – that are in the parsha, such as \"and you shall bind,\" \"and you shall write,\"",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "צריך לכתוב בתפילין ומזוזות:",
+   "literal": "one must write in tefillin and mezuzos.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "דאמר לך מני – הא דאצטריך ליה",
+   "literal": "Who will tell you whose it is – this that he needed",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 11,
+   "he": "קרא לרבות צואות לכתיבה:",
+   "literal": "a verse to include the commands for writing.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "רבי יהודה היא – דשמעינן גבי כתיבת",
+   "literal": "It is Rabbi Yehuda – for we have heard regarding the writing",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "פרשת סוטה משום דלא כתיב ביה וכתבתם",
+   "literal": "of the parsha of sotah, because \"and you shall write\" is not written in it",
+   "note": ""
+  },
+  {
+   "id": "23_1.2",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "אלא וכתב דאמר אלות אין צואות לא",
+   "literal": "but \"and he shall write,\" that he said curses yes, commands no,",
+   "note": ""
+  },
+  {
+   "id": "23_1.3",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 21,
+   "to": 28,
+   "he": "כגון והשביע אותה הכהן ואמר הכהן דתנן",
+   "literal": "such as \"and the kohen shall make her swear\" and \"and the kohen shall say,\" for we learned",
+   "note": ""
+  },
+  {
+   "id": "23_1.4",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 28,
+   "to": 35,
+   "he": "(סוטה ד' יז) רבי יהודה אומר כל",
+   "literal": "(Sotah 17): Rabbi Yehuda says, all of it",
+   "note": ""
+  },
+  {
+   "id": "23_1.5",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 35,
+   "to": 44,
+   "he": "עצמו אינו כותב אלא יתן ה' אותך לאלה ולשבועה:",
+   "literal": "he does not write, but only \"Hashem shall make you a curse and an oath.\"",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "משום אלה הוא – דמשמע מיעוטא הא",
+   "literal": "Because \"curse\" it is – which implies an exclusion; if",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "לא כתיב מיעוטא הוה משמע כולה מלתא",
+   "literal": "an exclusion was not written, it would imply the whole matter",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 22,
+   "he": "מוכתב והכא דליכא מיעוטא למה ליה לרבויינהו מוכתבתם:",
+   "literal": "from \"and he shall write\"; and here where there is no exclusion, why does he need to include them from \"and you shall write\"?",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "בין הדבקים – תיבות המדובקות זו בזו",
+   "literal": "Between the joined ones – words that are joined to each other;",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "אם אינך מפרידן כשהתיבה השניה מתחלת באות",
+   "literal": "if you do not separate them, when the second word begins with the letter",
+   "note": ""
+  },
+  {
+   "id": "26_0.2",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 14,
+   "to": 21,
+   "he": "שהתיבה שמלפניה נגמרת הוא קורא אותן שתי",
+   "literal": "with which the word before it ends, he reads those two",
+   "note": ""
+  },
+  {
+   "id": "26_0.3",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 21,
+   "to": 28,
+   "he": "אותיות באות אחת אם אינו מתעסק ליתן",
+   "literal": "letters as one letter, if he does not take care to put",
+   "note": ""
+  },
+  {
+   "id": "26_0.4",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 28,
+   "to": 32,
+   "he": "ריוח ביניהן כדמפרש רבא:",
+   "literal": "space between them, as Rava explains.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "בפרש שדי – אם תפרש שדי ותבדיל",
+   "literal": "\"When the Almighty spreads out\" – if you articulate \"Shaddai\" and separate",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "תיבות של מלכות שמים מלכים בה תשלג",
+   "literal": "the words of the kingdom of Heaven, \"kings in it, it will snow",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "בצלמון התורה אשר בה מלכים ימלוכו תשלג",
+   "literal": "in Tzalmon\": the Torah, in which kings reign, will snow",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 26,
+   "he": "ותצנן לך את צל המות:",
+   "literal": "and cool for you the shadow of death.",
+   "note": ""
+  }
+ ]
+}

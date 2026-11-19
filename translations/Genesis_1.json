@@ -1,0 +1,594 @@
+{
+ "ref": "Genesis 1",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "ב ראשית ברא אלהים את השמים ואת הארץ",
+   "literal": "In the beginning Elokim created the heavens and the earth.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והארץ היתה תהו ובהו וחשך עלפני תהום",
+   "literal": "And the earth was formless and void, and darkness upon the face of the deep,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "ורוח אלהים מרחפת עלפני המים",
+   "literal": "and the spirit of Elokim hovered upon the face of the waters.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר אלהים יהי אור ויהיאור",
+   "literal": "And Elokim said, Let there be light, and there was light.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אלהים אתהאור כיטוב ויבדל אלהים בין",
+   "literal": "And Elokim saw the light, that it was good, and Elokim separated between",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "האור ובין החשך",
+   "literal": "the light and between the darkness.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אלהים  לאור יום ולחשך קרא",
+   "literal": "And Elokim called to the light Day, and to the darkness He called",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "לילה ויהיערב ויהיבקר יום אחד {פ}",
+   "literal": "Night; and it was evening and it was morning, one day.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים יהי רקיע בתוך המים ויהי",
+   "literal": "And Elokim said, Let there be a firmament in the midst of the waters, and let it be",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "מבדיל בין מים למים",
+   "literal": "separating between waters and waters.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש אלהים אתהרקיע ויבדל בין המים אשר",
+   "literal": "And Elokim made the firmament, and He separated between the waters which are",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "מתחת לרקיע ובין המים אשר מעל לרקיע ויהיכן",
+   "literal": "below the firmament and between the waters which are above the firmament; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ויקרא אלהים לרקיע שמים ויהיערב ויהיבקר יום שני {פ}",
+   "literal": "And Elokim called the firmament Heavens; and it was evening and it was morning, a second day.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים יקוו המים מתחת השמים אלמקום",
+   "literal": "And Elokim said, Let the waters be gathered from under the heavens to one",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "אחד ותראה היבשה ויהיכן",
+   "literal": "place, and let the dry land be seen; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אלהים  ליבשה ארץ ולמקוה המים",
+   "literal": "And Elokim called the dry land Earth, and the gathering of the waters",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "קרא ימים וירא אלהים כיטוב",
+   "literal": "He called Seas; and Elokim saw that it was good.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים תדשא הארץ דשא עשב מזריע",
+   "literal": "And Elokim said, Let the earth sprout vegetation, herb yielding",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "זרע עץ פרי עשה פרי למינו אשר",
+   "literal": "seed, fruit tree making fruit after its kind, whose",
+   "note": ""
+  },
+  {
+   "id": "10.2",
+   "unit": "10",
+   "seg": 10,
+   "from": 14,
+   "to": 17,
+   "he": "זרעובו עלהארץ ויהיכן",
+   "literal": "seed is in it, upon the earth; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ותוצא הארץ דשא עשב מזריע זרע למינהו",
+   "literal": "And the earth brought forth vegetation, herb yielding seed after its kind,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "ועץ עשהפרי אשר זרעובו למינהו וירא אלהים כיטוב",
+   "literal": "and tree making fruit whose seed is in it, after its kind; and Elokim saw that it was good.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "ויהיערב ויהיבקר יום שלישי {פ}",
+   "literal": "And it was evening and it was morning, a third day.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים יהי מארת ברקיע השמים להבדיל",
+   "literal": "And Elokim said, Let there be luminaries in the firmament of the heavens to separate",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 16,
+   "he": "בין היום ובין הלילה והיו לאתת ולמועדים ולימים ושנים",
+   "literal": "between the day and between the night; and they shall be for signs and for seasons and for days and years.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "והיו למאורת ברקיע השמים להאיר עלהארץ ויהיכן",
+   "literal": "And they shall be for luminaries in the firmament of the heavens to give light upon the earth; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש אלהים אתשני המארת הגדלים אתהמאור הגדל",
+   "literal": "And Elokim made the two great luminaries, the great luminary",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "לממשלת היום ואתהמאור הקטן לממשלת הלילה ואת הכוכבים",
+   "literal": "for the rule of the day and the small luminary for the rule of the night, and the stars.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויתן אתם אלהים ברקיע השמים להאיר עלהארץ",
+   "literal": "And Elokim placed them in the firmament of the heavens to give light upon the earth,",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ולמשל ביום ובלילה ולהבדיל בין האור ובין",
+   "literal": "and to rule in the day and in the night, and to separate between the light and between",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "החשך וירא אלהים כיטוב",
+   "literal": "the darkness; and Elokim saw that it was good.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 5,
+   "he": "ויהיערב ויהיבקר יום רביעי {פ}",
+   "literal": "And it was evening and it was morning, a fourth day.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים ישרצו המים שרץ נפש חיה",
+   "literal": "And Elokim said, Let the waters swarm a swarm of living soul,",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "ועוף יעופף עלהארץ עלפני רקיע השמים",
+   "literal": "and let fowl fly upon the earth, upon the face of the firmament of the heavens.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויברא אלהים אתהתנינם הגדלים ואת כלנפש החיה",
+   "literal": "And Elokim created the great sea-creatures and every living soul",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": " הרמשת אשר שרצו המים למינהם ואת",
+   "literal": "that creeps, with which the waters swarmed, after their kind, and",
+   "note": ""
+  },
+  {
+   "id": "20.2",
+   "unit": "20",
+   "seg": 20,
+   "from": 14,
+   "to": 20,
+   "he": "כלעוף כנף למינהו וירא אלהים כיטוב",
+   "literal": "every winged fowl after its kind; and Elokim saw that it was good.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך אתם אלהים לאמר פרו ורבו ומלאו",
+   "literal": "And Elokim blessed them, saying, Be fruitful and multiply and fill",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "אתהמים בימים והעוף ירב בארץ",
+   "literal": "the waters in the seas, and let the fowl multiply in the earth.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "ויהיערב ויהיבקר יום חמישי {פ}",
+   "literal": "And it was evening and it was morning, a fifth day.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים תוצא הארץ נפש חיה למינה",
+   "literal": "And Elokim said, Let the earth bring forth living soul after its kind,",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 12,
+   "he": "בהמה ורמש וחיתוארץ למינה ויהיכן",
+   "literal": "cattle and creeping thing and beast of the earth after its kind; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש אלהים אתחית הארץ למינה ואתהבהמה למינה",
+   "literal": "And Elokim made the beast of the earth after its kind, and the cattle after its kind,",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "ואת כלרמש האדמה למינהו וירא אלהים כיטוב",
+   "literal": "and every creeping thing of the ground after its kind; and Elokim saw that it was good.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים נעשה אדם בצלמנו כדמותנו וירדו",
+   "literal": "And Elokim said, Let us make man in our image, after our likeness, and let them rule",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 16,
+   "he": "בדגת הים ובעוף השמים ובבהמה ובכלהארץ ובכלהרמש הרמש עלהארץ",
+   "literal": "over the fish of the sea and over the fowl of the heavens and over the cattle and over all the earth and over every creeping thing that creeps upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויברא אלהים  אתהאדם בצלמו בצלם אלהים",
+   "literal": "And Elokim created the man in His image, in the image of Elokim",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 13,
+   "he": "ברא אתו זכר ונקבה ברא אתם",
+   "literal": "He created him; male and female He created them.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך אתם אלהים ויאמר להם אלהים פרו",
+   "literal": "And Elokim blessed them, and Elokim said to them, Be fruitful",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "ורבו ומלאו אתהארץ וכבשה ורדו בדגת הים",
+   "literal": "and multiply and fill the earth and subdue it, and rule over the fish of the sea",
+   "note": ""
+  },
+  {
+   "id": "27.2",
+   "unit": "27",
+   "seg": 27,
+   "from": 14,
+   "to": 19,
+   "he": "ובעוף השמים ובכלחיה הרמשת עלהארץ",
+   "literal": "and over the fowl of the heavens and over every living thing that creeps upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים הנה נתתי לכם אתכלעשב ",
+   "literal": "And Elokim said, Behold, I have given to you every herb",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "זרע זרע אשר עלפני כלהארץ ואתכלהעץ אשרבו",
+   "literal": "yielding seed which is upon the face of all the earth, and every tree in which",
+   "note": ""
+  },
+  {
+   "id": "28.2",
+   "unit": "28",
+   "seg": 28,
+   "from": 14,
+   "to": 20,
+   "he": "פריעץ זרע זרע לכם יהיה לאכלה",
+   "literal": "is the fruit of a tree yielding seed; to you it shall be for food.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ולכלחית הארץ ולכלעוף השמים ולכל  רומש",
+   "literal": "And to every beast of the earth and to every fowl of the heavens and to everything that creeps",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 15,
+   "he": "עלהארץ אשרבו נפש חיה אתכלירק עשב לאכלה ויהיכן",
+   "literal": "upon the earth in which there is a living soul, every green herb for food; and it was so.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אלהים אתכלאשר עשה והנהטוב מאד ויהיערב",
+   "literal": "And Elokim saw all that He had made, and behold, it was very good; and it was evening",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 11,
+   "he": "ויהיבקר יום הששי {פ}",
+   "literal": "and it was morning, the sixth day.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "ref": "Rashi on Berakhot 13a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לא שיעקר יעקב ממקומו – שהרי מצינו",
+   "literal": "Not that Yaakov is uprooted from its place – for we find",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "שקראו הקב\"ה יעקב אחר זאת ברדתו למצרים",
+   "literal": "that Hakadosh Baruch Hu called him Yaakov after this, when he went down to Egypt,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "שנאמר ויאמר אלהים לישראל ויאמר יעקב יעקב",
+   "literal": "as it says \"And God said to Yisrael... and He said, Yaakov, Yaakov,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 25,
+   "he": "ויאמר הנני (בראשית מו):",
+   "literal": "and he said, Here I am\" (Bereshit 46).",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "הנני עושה חדשה – בתר אל תזכרו ראשונות כתיב:",
+   "literal": "Behold I am doing a new thing – after \"Do not remember the former things\" it is written.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "בתחלה אב לארם – לאנשי מדינתו שמארץ",
+   "literal": "At first a father to Aram – to the people of his country, for from the land",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ארם היה שנאמר בעבר הנהר ישבו אבותיכם",
+   "literal": "of Aram he was, as it says \"Beyond the river your fathers dwelt\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "(יהושע כד) ואומר אל ארם נהרים אל",
+   "literal": "(Yehoshua 24), and it says \"To Aram Naharayim, to",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 25,
+   "he": "עיר נחור (בראשית כד):",
+   "literal": "the city of Nachor\" (Bereshit 24).",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "אב לכל העולם – אב המון גוים (שם יז):",
+   "literal": "A father to the whole world – \"a father of a multitude of nations\" (ibid. 17).",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "שרי – לשון יחיד משמע שרתי:",
+   "literal": "Sarai – a singular expression implies \"my princess.\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מסדר שבחיה – דמעיקרא אשר בחרת בו",
+   "literal": "He arranges His praises – for at first \"who chose Avram,\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "בהיות שמו אברם ושמת שמו אברהם:",
+   "literal": "when his name was Avram, \"and made his name Avraham.\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "הדרן עלך מאימתי",
+   "literal": "We will return to you, Me'eimasai.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "היה קורא בתורה – פרשת ק\"ש:",
+   "literal": "Was reading in the Torah – the parsha of Kriyas Shema.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "והגיע זמן המקרא – זמן ק\"ש:",
+   "literal": "And the time of reading arrived – the time of Kriyas Shema.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "בפרקים – בין ההפסקות ולקמן מפרש להו",
+   "literal": "In the breaks – between the pauses, and further on it explains them",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 16,
+   "he": "במתניתין בין פרשה ראשונה לשניה בין שניה לשמע כו':",
+   "literal": "in our Mishnah: between the first parsha and the second, between the second and Shema, etc.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "שואל מפני הכבוד – שואל בשלום אדם",
+   "literal": "He greets out of respect – he greets a person",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "נכבד שראוי להקדים לו שלום:",
+   "literal": "of honor whom it is fitting to greet first.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ומשיב – שלום אם הקדימו לו ובגמרא",
+   "literal": "And responds – \"shalom\" if he greeted him first; and in the Gemara",
+   "note": ""
+  },
+  {
+   "id": "16_2.1",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "פריך כיון דשואל פשיטא דמשיב:",
+   "literal": "it asks: since he greets, it is obvious that he responds.",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 6,
+   "he": "ובאמצע – באמצע הברכה או הפרשה:",
+   "literal": "And in the middle – in the middle of the berachah or the parsha.",
+   "note": ""
+  },
+  {
+   "id": "16_4.0",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "מפני היראה – אדם שהוא ירא מפניו",
+   "literal": "Out of fear – a person whom he fears",
+   "note": ""
+  },
+  {
+   "id": "16_4.1",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "שלא יהרגהו אבל מפני הכבוד לא:",
+   "literal": "lest he kill him, but out of respect, no.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "ר\"י – בגמרא מפרש פלוגתייהו:",
+   "literal": "Rabbi Yehuda – in the Gemara it explains their dispute.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "בין ויאמר לאמת ויציב לא יפסיק –",
+   "literal": "Between \"Vayomer\" and \"Emes v'yatziv\" he may not interrupt –",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 12,
+   "he": "בגמרא (ד' יד) מפרש טעמייהו:",
+   "literal": "in the Gemara (14) it explains their reason.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "והיה אם שמוע נוהג בין ביום בין",
+   "literal": "\"V'haya im shamoa\" applies both by day and",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "בלילה – דמשתעי בתלמוד תורה דכתיב (דברים",
+   "literal": "by night – for it speaks of Torah study, as it is written (Devarim",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 19,
+   "he": "י״א:י״ט) ולמדתם אותם את בניכם:",
+   "literal": "11:19) \"And you shall teach them to your children.\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אינו נוהג אלא ביום – דמשתעי",
+   "literal": "\"Vayomer\" applies only by day – for it speaks",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "בציצית שאינה נוהגת אלא ביום דכתיב וראיתם",
+   "literal": "of tzitzis, which apply only by day, as it is written \"and you shall see",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 14,
+   "to": 20,
+   "he": "אותו פרט לכסות לילה (שבת כז:):",
+   "literal": "it,\" excluding a night garment (Shabbos 27b).",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' ש\"מ מצות צריכות כוונה – שיהא",
+   "literal": "Gemara: Learn from this that mitzvos require intention – that he be",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "מתכוין לשם מצוה ותקשה לרבה דאמר במסכת",
+   "literal": "intending for the sake of the mitzvah; and this will be difficult for Rabbah who said in Maseches",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 17,
+   "he": "ראש השנה (כח.)",
+   "literal": "Rosh Hashanah (28a):",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 17,
+   "to": 20,
+   "he": "התוקע לשיר יצא:",
+   "literal": "One who blows for song has fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "כוון לקרות – אבל לצאת ידי מצוה",
+   "literal": "He intended to read – but to fulfill the mitzvah",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 15,
+   "he": "לא בעינן שיהא מתכוין אלא לקרות בתורה בעלמא:",
+   "literal": "we do not require that he intend, only to read in the Torah merely.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "הא קא קרי – הא בקורא קא",
+   "literal": "But he is reading – the Tanna is dealing with one who reads",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "עסיק תנא ואתי דקתני היה קורא בתורה:",
+   "literal": "and comes, as it teaches \"was reading in the Torah.\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "בקורא להגיה – את הספר אם יש",
+   "literal": "In one reading to proofread – the scroll, whether there is",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "בו טעות דאפילו לקריאה נמי לא מתכוין:",
+   "literal": "an error in it, for he does not even intend to read.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 4,
+   "he": "ככתבה – בלשון הקדש:",
+   "literal": "As it is written – in Lashon Hakodesh.",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "מדברים הדברים – דהוה ליה למכתב והיו",
+   "literal": "From \"devarim\" \"hadevarim\" – for it should have written \"v'hayu",
+   "note": ""
+  },
+  {
+   "id": "30_0.1",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "דברים האלה (דברים ו׳:ו׳) למדרש שיקרא הדברים",
+   "literal": "devarim ha'eileh\" (Devarim 6:6); to expound that he read the words",
+   "note": ""
+  },
+  {
+   "id": "30_0.2",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 14,
+   "to": 21,
+   "he": "כסדרן ולא למפרע כגון ובשעריך ביתך מזוזות:",
+   "literal": "in their order and not backwards, such as \"uvisharecha beisecha mezuzos.\"",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "לימא קסבר ר' וכו' – מדאיצטריך ליה",
+   "literal": "Shall we say Rebbi holds etc. – since he needed",
+   "note": ""
+  },
+  {
+   "id": "31_0.1",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 7,
+   "to": 14,
+   "he": "קרא לק\"ש שתהא ככתבה סבירא ליה בשאר",
+   "literal": "a verse for Kriyas Shema that it be as written, he holds that the rest",
+   "note": ""
+  },
+  {
+   "id": "31_0.2",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 14,
+   "to": 20,
+   "he": "כל התורה בכל לשון נאמרה לקרות:",
+   "literal": "of the whole Torah was said to be read in any language.",
+   "note": ""
+  },
+  {
+   "id": "32_0.0",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "משום דכתיב שמע – דלא תדרוש שמע",
+   "literal": "Because it is written \"Shema\" – that you should not expound \"Shema\"",
+   "note": ""
+  },
+  {
+   "id": "32_0.1",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 7,
+   "to": 12,
+   "he": "בכל לשון שאתה שומע כרבנן:",
+   "literal": "as \"in any language that you understand,\" like the Rabbanan.",
+   "note": ""
+  },
+  {
+   "id": "35_0.0",
+   "unit": "35_0",
+   "seg": 35,
+   "from": 0,
+   "to": 6,
+   "he": "עד כאן – עד על לבבך:",
+   "literal": "Until here – until \"al levavecha.\"",
+   "note": ""
+  }
+ ]
+}

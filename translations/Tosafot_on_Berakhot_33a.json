@@ -1,0 +1,94 @@
+{
+ "ref": "Tosafot on Berakhot 33a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אבל עקרב פוסק - בירושלמי קאמר דאם",
+   "literal": "But for a scorpion he interrupts - in the Yerushalmi it says that if",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "היה נחש מרתיע לבא כנגדו פוסק לפי",
+   "literal": "a snake was recoiling to come toward him, he interrupts, because",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "שבא כנגדו בכעס מתכוין להזיקו ומיהו לא",
+   "literal": "it comes toward him in anger, intending to harm him; however we have not",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "מצינו אם פסק שיחזור לראש מדלא קאמר",
+   "literal": "found whether, if he interrupted, he returns to the beginning, since it does not say",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "ואם פסק חוזר לראש אבל לתחלת ברכה",
+   "literal": "\"and if he interrupted he returns to the beginning\"; but to the start of the bracha",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "מיהא יחזור ואם טעה בג' ראשונות או",
+   "literal": "at least he returns; and if he erred in the first three or",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "בג' אחרונות חוזר לתחלת הג' באבות בראשונות",
+   "literal": "in the last three, he returns to the start of the three: to Avos in the first ones",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 57,
+   "he": "ובעבודה באחרונות כדאמרינן לקמן בפרקין (ברכות דף לד.):",
+   "literal": "and to Avodah in the last ones, as we say later in our chapter (Berakhot 34a):",
+   "note": ""
+  }
+ ]
+}

@@ -14,15 +14,15 @@
   --faint: #71717a;
   --accent: #cc0000;
   --accent-hi: #eb0000;
-  --accent-soft: rgba(204, 0, 0, .14);
+  --accent-soft: rgba(37, 99, 235, .14);
   /* paper */
   --paper: #f5eedc;
   --paper-edge: #e7dcc0;
   --ink: #1d1913;
   --ink-soft: #5a5143;
   --rule: #b8a882;
-  --hl: rgba(204, 0, 0, .13);
-  --hl-line: rgba(204, 0, 0, .55);
+  --hl: rgba(37, 99, 235, .13);
+  --hl-line: rgba(37, 99, 235, .55);
   --panel-paper: #fbf6ea;
   --font-ui: "Plus Jakarta Sans", "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-he: "Mekorot Vilna", "Frank Ruhl Libre", "Noto Serif Hebrew", serif;
@@ -34,19 +34,19 @@
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --bg: #fafafa; --surface: #ffffff; --surface-2: #f4f4f5; --line: #e4e4e7; --line-2: #d4d4d8;
-    --text: #18181b; --muted: #71717a; --faint: #a1a1aa; --accent-soft: rgba(204, 0, 0, .08);
+    --text: #18181b; --muted: #71717a; --faint: #a1a1aa; --accent-soft: rgba(37, 99, 235, .08);
     color-scheme: light;
   }
 }
 :root[data-theme="light"] {
   --bg: #fafafa; --surface: #ffffff; --surface-2: #f4f4f5; --line: #e4e4e7; --line-2: #d4d4d8;
-  --text: #18181b; --muted: #71717a; --faint: #a1a1aa; --accent-soft: rgba(204, 0, 0, .08);
+  --text: #18181b; --muted: #71717a; --faint: #a1a1aa; --accent-soft: rgba(37, 99, 235, .08);
   color-scheme: light;
 }
 /* a dark page that still reads as paper */
 :root[data-paper="dark"] {
   --paper: #23201b; --paper-edge: #1a1814; --ink: #ebe3d1; --ink-soft: #b9ae98; --rule: #5b5242;
-  --hl: rgba(255, 90, 90, .18); --panel-paper: #2b2722;
+  --hl: rgba(96, 165, 250, .18); --panel-paper: #2b2722;
 }
 
 html, body { height: 100%; }
@@ -95,7 +95,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--text); padding: 0 16px; font-size: 16px; font-family: var(--font-ui);
 }
 .goto input:focus { outline: none; border-color: var(--accent); }
-.btn-red { height: 48px; padding: 0 20px; border-radius: 14px; border: 0; background: var(--accent); color: #fff; font-weight: 700; box-shadow: 0 6px 18px rgba(204, 0, 0, .25); }
+.btn-red { height: 48px; padding: 0 20px; border-radius: 14px; border: 0; background: var(--accent); color: #fff; font-weight: 700; box-shadow: 0 6px 18px rgba(37, 99, 235, .25); }
 .btn-red:hover { background: var(--accent-hi); }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); align-items: center; }
 .chip { border: 1px solid var(--line-2); background: transparent; border-radius: 999px; padding: 5px 12px; font-size: 13px; }
@@ -443,7 +443,7 @@ details.book .ref:hover .he { color: var(--accent); }
 
 /* margin notes open their source */
 .mref { cursor: pointer; border-radius: 2px; }
-.mref:hover { background: rgba(204, 0, 0, .12); color: var(--accent); }
+.mref:hover { background: rgba(37, 99, 235, .12); color: var(--accent); }
 
 /* ===================== home ===================== */
 .home2 { gap: 26px; padding-block: 28px 60px; }
@@ -513,3 +513,52 @@ details.book .ref:hover .he { color: var(--accent); }
 .btn-ghost { border: 1px solid var(--line-2); background: transparent; color: var(--text); border-radius: 10px; }
 .linkish { border: 0; background: none; color: var(--accent); padding: 0; font: inherit; text-decoration: underline; }
 .reader.mk .sheet .item.on .he { color: var(--accent); font-weight: 700; }
+
+/* ===================== bright theme (light by default, one blue accent, no red) ===================== */
+:root, :root:not([data-theme="dark"]) {
+  --bg: #f7f8fa; --surface: #ffffff; --surface-2: #f1f3f6; --line: #e3e6eb; --line-2: #cfd4dc;
+  --text: #14171c; --muted: #5f6672; --faint: #9aa1ac;
+  --accent: #2563eb; --accent-hi: #1d4ed8; --accent-soft: rgba(37, 99, 235, .10);
+  --hl: rgba(37, 99, 235, .14); --hl-line: rgba(37, 99, 235, .55);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0b0d12; --surface: #151922; --surface-2: #1d222d; --line: #262c38; --line-2: #343b4a;
+  --text: #eef1f6; --muted: #a3abb8; --faint: #6d7584;
+  --accent: #60a5fa; --accent-hi: #93c5fd; --accent-soft: rgba(96, 165, 250, .14);
+  color-scheme: dark;
+}
+
+/* name: one color, and it is the way home */
+.brand { border: 0; background: none; padding: 0; color: var(--text); font: inherit; font-weight: 800; letter-spacing: .02em; font-size: 16px; cursor: pointer; }
+.brand .mark { background: var(--accent); color: #fff; }
+.brand .name { color: var(--text); }
+.brand .brand-he { color: var(--muted); }
+.brand:hover .name { color: var(--accent); }
+
+/* section titles sat on top of the cards */
+.section-title { margin: 0 0 10px; line-height: 1.2; }
+.home2 > section { display: block; }
+.btn-red { box-shadow: 0 6px 18px rgba(37, 99, 235, .22); }
+
+/* ===================== sugya marks: Hebrew terms, underline marks, no pills ===================== */
+.tags { gap: 2px; }
+.tags .tag-k { font-family: var(--font-he); font-weight: 700; color: var(--rd-muted); font-size: 15px; margin-inline: 6px 4px; }
+.tags .tag { display: inline-grid; justify-items: center; gap: 0; border: 0; border-radius: 6px; background: transparent; padding: 3px 9px 4px; color: var(--rd-text); position: relative; }
+.tags .tag .he { font-family: var(--font-he); font-weight: 700; font-size: 17px; line-height: 1.1; }
+.tags .tag small { font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--rd-muted); }
+.tags .tag::after { content: ""; position: absolute; left: 9px; right: 9px; bottom: 0; height: 3px; border-radius: 2px; background: var(--c); }
+.tags .tag:hover { background: var(--accent-soft); }
+.tags .tag.armed { background: color-mix(in srgb, var(--c) 14%, transparent); }
+.tags .tag.armed::after { height: 4px; }
+.tags .tag i { display: none; }
+.tags .tag.erase { font-size: 13px; color: var(--rd-muted); }
+.tags .tag.erase::after { display: none; }
+.tags .tag.erase.armed { background: var(--rd-line); color: var(--rd-text); }
+.seg-l { border: 0; background: var(--rd-line); border-radius: 8px; padding: 2px; }
+.seg-l button { border-radius: 6px; color: var(--rd-muted); }
+.seg-l button.on { background: var(--rd-card); color: var(--rd-text); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+/* on the page: marks are underlines under the words, the text keeps its ink */
+.w[data-auto] { color: inherit; text-decoration: underline; text-decoration-color: var(--tag); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.w.ut { color: inherit; background: color-mix(in srgb, var(--ut) 18%, transparent); box-shadow: inset 0 -2px 0 var(--ut); }

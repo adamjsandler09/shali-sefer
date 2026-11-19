@@ -1,0 +1,434 @@
+{
+ "ref": "Tosafot on Berakhot 49a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ברית ותורה - אין צריך להזכיר ברית",
+   "literal": "Bris and Torah - one need not mention bris",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ותורה וחיים ומזון דדי להזכיר על בריתך",
+   "literal": "and Torah and life and food; for it is enough to mention \"for Your covenant",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "שחתמת בבשרנו ועל תורתך שלמדתנו וכו' דהיינו",
+   "literal": "that You sealed in our flesh and for Your Torah that You taught us\" etc., which is",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 27,
+   "he": "ברית ותורה והגמרא לסימנא בעלמא נקטיה:",
+   "literal": "bris and Torah, and the Gemara took it merely as a mnemonic.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מאן דאמר אינה צריכה מלכות קסבר דאורייתא",
+   "literal": "The one who says it does not require malchus holds it is Torah law",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "- הקשה רש\"י הואיל והיא דאורייתא אמאי",
+   "literal": "- Rashi asked: since it is Torah law, why",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "פותחת בברוך הא סמוכה היא ותירץ דקצרה",
+   "literal": "does it open with \"Baruch\"? It is adjacent! And he answered that it is short",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "היא והויא הודאה בעלמא כברכת פירות וכברכת",
+   "literal": "and is merely a thanksgiving, like the bracha on fruits and the bracha",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "מצות ותימה אמאי שינו אותה יותר משאר",
+   "literal": "on mitzvos. And it is astonishing: why did they change it more than other",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "ברכות הסמוכות שחותמות ולא פותחות הואיל ודאורייתא",
+   "literal": "adjacent brachos, which close and do not open? Since it is Torah law,",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "היא היה לנו להאריך בה ולחתום בברוך",
+   "literal": "we should have lengthened it and closed with \"Baruch\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "ולא לשנות משאר סמוכות וי\"ל דאין ה\"נ",
+   "literal": "and not changed it from other adjacent ones. And one can say: indeed so,",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "ולמאן דאית ליה שהיא דאורייתא היה חותם",
+   "literal": "and according to the one who holds it is Torah law, he would close",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "ולא פותח וכן איתא בתוספתא [פ\"א] בהדיא",
+   "literal": "and not open, and so it is in the Tosefta (chapter 1) explicitly:",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 77,
+   "he": "ר' יוסי הגלילי היה מאריך בה וחותם",
+   "literal": "Rabbi Yosi HaGelili would lengthen it and close.",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 77,
+   "to": 84,
+   "he": "ומיהו אנן קי\"ל שהיא מדרבנן ולכך צריכה",
+   "literal": "However, we hold that it is rabbinic, and therefore it requires",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 84,
+   "to": 91,
+   "he": "מלכות כדאמר צריכה שתי מלכיות בר מדידה:",
+   "literal": "malchus, as it says it requires two kingships apart from its own.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "לומר שצריכה ב' מלכיות בר מדידה -",
+   "literal": "To say that it requires two kingships apart from its own -",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "חדא דבונה ירושלים דלאו אורח וכו' וגם",
+   "literal": "one for \"Boneh Yerushalayim\", since it is not proper etc., and also",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "בה אין יכולין לומר מלכות דהא סמוכה",
+   "literal": "in it one cannot say malchus, since it is adjacent;",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "היא ע\"כ אומרה בהטוב והמטיב והואיל ואמר",
+   "literal": "therefore he says it in \"HaTov v'HaMeitiv\". And since he said",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "בה מלכות דבונה ירושלים דלאו אורח ארעא",
+   "literal": "in it the malchus of \"Boneh Yerushalayim\", since it is not proper conduct",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "וכו' אמר נמי דברכת הארץ אע\"פ שהיא",
+   "literal": "etc., he also said that of the bracha of the land, even though it is",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "סמוכה לחברתה הואיל ולא נתקנו בזה אחר",
+   "literal": "adjacent to its fellow, since they were not instituted one after",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "זה דיהושע תקן ברכת הארץ ומשה תקן",
+   "literal": "the other, for Yehoshua instituted the bracha of the land and Moshe instituted",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 63,
+   "he": "ברכת הזן מש\"ה נקט מלכות דלא הוי",
+   "literal": "the bracha of \"HaZan\"; therefore he took malchus, since they are not",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 63,
+   "to": 70,
+   "he": "סמוכות ומיהו אנן הואיל ונתקנו על הסדר",
+   "literal": "adjacent. However we, since they were instituted in order,",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 70,
+   "to": 77,
+   "he": "אין אנו פותחין בברוך ויש שנוהגין לומר",
+   "literal": "do not open with \"Baruch\". And there are those who are accustomed to say",
+   "note": ""
+  },
+  {
+   "id": "17_0.11",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 77,
+   "to": 80,
+   "he": "בבונה ירושלים מלכות:",
+   "literal": "malchus in \"Boneh Yerushalayim\".",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ברוך שנתן שבתות למנוחה וכו' - וא\"ת",
+   "literal": "\"Blessed is He who gave Shabbosos for rest\" etc. - and if you say:",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "והא סמוכה היא וי\"ל הואיל ולא נתקנה",
+   "literal": "but it is adjacent! One can say: since it was not instituted",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "שם אלא לאומרה לפרקים כששכח רצה והחליצנו",
+   "literal": "there except to say it at times, when he forgot \"Retzei v'hachalitzeinu\",",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "אין זה קרוי סמוכה וצריך פתיחה בברוך",
+   "literal": "this is not called adjacent, and it requires opening with \"Baruch\".",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 28,
+   "to": 35,
+   "he": "ובברכות של י\"ח ברכות כולם סמוכות לברכות",
+   "literal": "And in the brachos of the eighteen brachos, all are adjacent to the brachos.",
+   "note": ""
+  },
+  {
+   "id": "18_0.5",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 35,
+   "to": 42,
+   "he": "אל חי וקים אי נמי אלהי אברהם",
+   "literal": "\"God, living and enduring\", or alternatively \"God of Avraham\"",
+   "note": ""
+  },
+  {
+   "id": "18_0.6",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 42,
+   "to": 49,
+   "he": "היינו מלכות כדאמרינן (לעיל ברכות ד' ז:)",
+   "literal": "is malchus, as we say (above, Berakhot 7b):",
+   "note": ""
+  },
+  {
+   "id": "18_0.7",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 49,
+   "to": 56,
+   "he": "משנברא העולם לא היה אדם שקראו להקב\"ה",
+   "literal": "from when the world was created there was no man who called the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "18_0.8",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 56,
+   "to": 63,
+   "he": "אדון עד שבא אברהם וקראו אדון שנא'",
+   "literal": "\"Master\" until Avraham came and called Him \"Master\", as it says:",
+   "note": ""
+  },
+  {
+   "id": "18_0.9",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 63,
+   "to": 70,
+   "he": "אדני אלהים מה תתן לי (בראשית ט״ו:ב׳)",
+   "literal": "\"My Master, Hashem Elokim, what will You give me\" (Bereshit 15:2).",
+   "note": ""
+  },
+  {
+   "id": "18_0.10",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 70,
+   "to": 77,
+   "he": "ואם הוא י\"ט כולל ואומר ברוך שנתן",
+   "literal": "And if it is Yom Tov, he includes and says \"Blessed is He who gave",
+   "note": ""
+  },
+  {
+   "id": "18_0.11",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 77,
+   "to": 84,
+   "he": "שבתות למנוחה וי\"ט לעמו ישראל לשמחה וכן",
+   "literal": "Shabbosos for rest and festivals to His people Israel for joy\", and likewise",
+   "note": ""
+  },
+  {
+   "id": "18_0.12",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 84,
+   "to": 88,
+   "he": "כי מקלע שבת ור\"ח:",
+   "literal": "when Shabbos and Rosh Chodesh coincide.",
+   "note": ""
+  }
+ ]
+}

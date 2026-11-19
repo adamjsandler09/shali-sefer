@@ -1,0 +1,444 @@
+{
+ "ref": "Rashi on Berakhot 34a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "חברותא כלפי שמיא – מנהג שנוהג אדם",
+   "literal": "Companionship toward Heaven – the manner a person behaves",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בחברו ינהג אצל המקום ולא יזהר בתפלתו:",
+   "literal": "with his fellow he behaves with the Omnipresent, and is not careful in his Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מחינן ליה – כלומר מלמדין אותו שיכוין",
+   "literal": "We strike him – that is to say, we teach him that he should have intention,",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "ומכין אותו אם ירגיל בכך:",
+   "literal": "and we strike him if he makes a habit of this:",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מרזפתא – קורנס ותשם את המקבת בידה",
+   "literal": "A smith's hammer – a mallet; \"and she placed the hammer in her hand\"",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "מתרגמינן מרזפתא (שופטים ד׳:כ״א):",
+   "literal": "we translate \"marzafta\" (Shoftim 4:21):",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' ולא יהא סרבן באותה שעה –",
+   "literal": "Mishnah. And he should not be a refuser at that time –",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "לפי ששאר יורדין לפני התיבה כשאומרים לו",
+   "literal": "because others who go down before the ark, when they say to him",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "לך רד צריך לסרב פעם אחת כלומר",
+   "literal": "\"Go, go down,\" he must refuse once, that is to say,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "איני כדאי לכך כדאמרי' לקמן בשמעתין אבל",
+   "literal": "\"I am not worthy for this,\" as we say later in our sugya; but",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "זה לא יסרב מפני שגנאי הוא שתהא",
+   "literal": "this one should not refuse because it is a disgrace that",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 39,
+   "he": "התפלה מופסקת כל כך:",
+   "literal": "the Tefillah be interrupted so much:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מתחלת הברכה שטעה זה – אם דלג",
+   "literal": "From the beginning of the bracha where this one erred – if he skipped",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "אחת מן הברכות ואמר אחרת ואינו יודע",
+   "literal": "one of the brachos and said another, and does not know",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "לשוב ולאחוז סדרו יתחיל העובר תחתיו אותה",
+   "literal": "how to return and take hold of his order, the one who passes in his place begins that",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 21,
+   "to": 27,
+   "he": "ברכה שדלג זה ואומר משם ולהלן:",
+   "literal": "bracha which this one skipped, and says from there onward:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא יענה אמן אחר הכהנים – הש\"צ",
+   "literal": "He should not answer Amen after the Kohanim – the shliach tzibbur,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "בסוף כל ברכה וברכה:",
+   "literal": "at the end of each and every bracha:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מפני הטירוף – שלא תטרף דעתו ויטעה",
+   "literal": "Because of the confusion – so that his mind not be confused and he err,",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שש\"צ הוא צריך להתחיל ברכה שניה",
+   "literal": "because the shliach tzibbur must begin the second bracha",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "ולומר לפני הכהנים כל תיבה ותיבה כדאמרינן",
+   "literal": "and say before the Kohanim each and every word, as we say",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 25,
+   "he": "במס' סוטה (דף לט:)",
+   "literal": "in Tractate Sotah (39b),",
+   "note": ""
+  },
+  {
+   "id": "2_1.4",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 25,
+   "to": 34,
+   "he": "ובענותו אמן לא יוכל לכוין מהר ולהתחיל בברכה שלאחריו:",
+   "literal": "and in his answering Amen he will not be able to concentrate quickly and begin the bracha after it:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "אם אין שם כהן אלא הוא – החזן:",
+   "literal": "If there is no Kohen there but he – the chazzan:",
+   "note": ""
+  },
+  {
+   "id": "2_3.0",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא ישא את כפיו – שמא לא",
+   "literal": "He should not lift his hands – lest he not",
+   "note": ""
+  },
+  {
+   "id": "2_3.1",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "יוכל לחזור לתפלתו לדעת לכוין להתחיל בשים",
+   "literal": "be able to return to his Tefillah, to know to concentrate to begin \"Sim",
+   "note": ""
+  },
+  {
+   "id": "2_3.2",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "שלום שדעתו מטורפת מאימת הצבור:",
+   "literal": "Shalom,\" for his mind is confused from awe of the congregation:",
+   "note": ""
+  },
+  {
+   "id": "2_4.0",
+   "unit": "2_4",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ואם הבטחתו – כלומר אם בטוח הוא",
+   "literal": "And if he is assured – that is to say, if he is sure",
+   "note": ""
+  },
+  {
+   "id": "2_4.1",
+   "unit": "2_4",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "שאין דעתו מטורפת מאימת הצבור:",
+   "literal": "that his mind is not confused from awe of the congregation:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' יסרב – כשאומרים לו לך יעשה",
+   "literal": "Gemara. He should refuse – when they say to him \"Go,\" he should make",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "עצמו כלא רוצה כלומר איני כדאי:",
+   "literal": "himself as if not wanting, that is to say, \"I am not worthy\":",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "שהקדיחתו – לשון שרפה כמו כי אש",
+   "literal": "That it burned it – an expression of burning, like \"for a fire",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "קדחה באפי (דברים ל״ב:כ״ב):",
+   "literal": "is kindled in My anger\" (Devarim 32:22):",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "מהבהב – כלומר מזמין עצמו כמו ננער לעמוד:",
+   "literal": "Hovers – that is to say, readies himself, like one who shakes himself to stand:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אין להן סדר – ואם דלג ברכה",
+   "literal": "They have no order – and if he skipped one bracha",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "אחת ואח\"כ נזכר בה אומרה אף שלא במקומה:",
+   "literal": "and afterward remembered it, he says it even not in its place:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מתחלת הברכה שטעה זה – וממילא משתמע",
+   "literal": "From the beginning of the bracha where this one erred – and by itself it is understood",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "דגומר ממנה והלאה אלמא על סדרה צריך לחזור ולאומרה:",
+   "literal": "that he finishes from it onward; evidently he must return and say it in its order:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "חדא ברכתא נינהו – ודקתני מתני' מתחלת",
+   "literal": "They are one bracha – and that which the Mishnah teaches \"from the beginning",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 13,
+   "he": "הברכה שטעה זה היינו אתה חונן:",
+   "literal": "of the bracha where this one erred,\" that is \"You graciously grant\":",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "ונפטר – נוטל רשות:",
+   "literal": "And takes leave – takes permission:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "א\"צ להזכיר שמו – של חולה:",
+   "literal": "He need not mention his name – of the sick person:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "תחלה וסוף – במודים ולך נאה להודות:",
+   "literal": "Beginning and end – in Modim and \"and to You it is fitting to give thanks\":",
+   "note": ""
+  }
+ ]
+}

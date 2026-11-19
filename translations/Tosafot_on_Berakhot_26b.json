@@ -1,0 +1,854 @@
+{
+ "ref": "Tosafot on Berakhot 26b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "טעה ולא התפלל מנחה בע\"ש וכו' טעה",
+   "literal": "He erred and did not pray Minchah on Erev Shabbos etc.; he erred",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ולא התפלל מנחה בשבת מתפלל ערבית שתים",
+   "literal": "and did not pray Minchah on Shabbos, he prays two at Maariv",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "- דהיינו של מוצאי שבת ומבדיל בראשונה",
+   "literal": "- that is, of Motzaei Shabbos, and he makes Havdalah in the first",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "וכו'. כתב רבינו יהודה אם טעה ולא",
+   "literal": "etc. Rabbeinu Yehuda wrote: if he erred and did not",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "הזכיר ר\"ח במנחה לא יתפלל עוד בלילה",
+   "literal": "mention Rosh Chodesh at Minchah, he should not pray again at night,",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "דלמה יתפלל עוד הרי כבר התפלל כל",
+   "literal": "for why should he pray again? He already prayed all",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "תפלת המנחה מבעוד יום לבד ר\"ח שלא",
+   "literal": "the Tefillah of Minchah while it was still day, except Rosh Chodesh that he did not",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "הזכיר א\"כ אין מרויח כלום אם יחזור",
+   "literal": "mention; if so, he gains nothing if he goes back",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "ויתפלל במוצאי ר\"ח הרי לא יזכיר עוד",
+   "literal": "and prays on the night after Rosh Chodesh, for he will no longer mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "תפלת ר\"ח וי\"ח כבר התפלל ולא דמי",
+   "literal": "the Tefillah of Rosh Chodesh, and Shemoneh Esrei he already prayed. And it is not comparable",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "להא דאמר הכא טעה ולא התפלל מנחה",
+   "literal": "to that which it says here: he erred and did not pray Minchah",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "בשבת דמתפלל ערבית בחול שתים פירוש של",
+   "literal": "on Shabbos, that he prays two at Maariv on a weekday, explained, of",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 91,
+   "he": "חול משום שלא התפלל כלל א\"כ ירויח",
+   "literal": "a weekday, because he did not pray at all; if so, he gains",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 91,
+   "to": 98,
+   "he": "תפלת י\"ח כשמתפלל במ\"ש אע\"פ שלא יזכיר",
+   "literal": "the Tefillah of Shemoneh Esrei when he prays on Motzaei Shabbos, even though he does not mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 98,
+   "to": 105,
+   "he": "של שבת וא\"ת והלא הוא מתפלל יותר",
+   "literal": "that of Shabbos. And if you will say, but he is praying more",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 105,
+   "to": 112,
+   "he": "ממה שהוא חייב להתפלל שלא היה לו",
+   "literal": "than what he is obligated to pray, for he only needed",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 112,
+   "to": 119,
+   "he": "להתפלל כי אם ז' ברכות והוא מתפלל",
+   "literal": "to pray seven berachos, and he prays",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 119,
+   "to": 126,
+   "he": "י\"ח בכך אין לחוש שגם בשבת היה",
+   "literal": "eighteen? In this there is no concern, for also on Shabbos it would be",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 126,
+   "to": 133,
+   "he": "דין שיתפלל כל י\"ח רק שלא הצריכוהו",
+   "literal": "the law that he pray all eighteen, only they did not require him",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 133,
+   "to": 140,
+   "he": "מפני הטורח נמצא שמרויח כל תפלתו אבל",
+   "literal": "because of the trouble; it turns out that he gains all his Tefillah. But",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 140,
+   "to": 147,
+   "he": "כשטעה ולא הזכיר של ר\"ח כבר התפלל",
+   "literal": "when he erred and did not mention Rosh Chodesh, he already prayed;",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 147,
+   "to": 154,
+   "he": "א\"כ לא ירויח כלום אם יתפלל במוצאי",
+   "literal": "if so, he gains nothing if he prays on the night after",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 154,
+   "to": 161,
+   "he": "ר\"ח (דהא) [וה\"ה] נמי אם התפלל במנחה",
+   "literal": "Rosh Chodesh. (For) [And the same is true] also if he prayed at Minchah",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 161,
+   "to": 168,
+   "he": "בשבת י\"ח שלמות ולא הזכיר של שבת",
+   "literal": "on Shabbos eighteen complete berachos and did not mention Shabbos,",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 168,
+   "to": 175,
+   "he": "נראה דלמ\"ש לא יתפלל שתים דכבר התפלל",
+   "literal": "it seems that on Motzaei Shabbos he should not pray two, for he already prayed",
+   "note": ""
+  },
+  {
+   "id": "0_0.25",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 175,
+   "to": 182,
+   "he": "י\"ח ברכות ומיהו ברב אלפס לא משמע",
+   "literal": "eighteen berachos. And however, in Rav Alfas it does not imply",
+   "note": ""
+  },
+  {
+   "id": "0_0.26",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 182,
+   "to": 189,
+   "he": "כן דאפי' היכא דאינו מרויח כלום מצריך",
+   "literal": "so, for even where he gains nothing he requires",
+   "note": ""
+  },
+  {
+   "id": "0_0.27",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 189,
+   "to": 196,
+   "he": "להתפלל פעם אחרת וזה לשונו שכתב אהא",
+   "literal": "to pray another time; and this is his language that he wrote on this,",
+   "note": ""
+  },
+  {
+   "id": "0_0.28",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 196,
+   "to": 203,
+   "he": "דקאמר שמבדיל בראשונה ואינו מבדיל בשניה ואם",
+   "literal": "where it says that he makes Havdalah in the first and does not make Havdalah in the second: and if",
+   "note": ""
+  },
+  {
+   "id": "0_0.29",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 203,
+   "to": 210,
+   "he": "לא הבדיל בראשונה והבדיל בשניה שניה עלתה",
+   "literal": "he did not make Havdalah in the first and made Havdalah in the second, the second counted",
+   "note": ""
+  },
+  {
+   "id": "0_0.30",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 210,
+   "to": 217,
+   "he": "לו ראשונה לא עלתה לו דאיבעי ליה",
+   "literal": "for him, the first did not count for him, for he should have",
+   "note": ""
+  },
+  {
+   "id": "0_0.31",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 217,
+   "to": 224,
+   "he": "לאקדומי תפלת שניה ברישא (דהכי) [דהיא] חובה",
+   "literal": "put the second Tefillah first, (for so) [for it is] the obligation;",
+   "note": ""
+  },
+  {
+   "id": "0_0.32",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 224,
+   "to": 231,
+   "he": "וכיון דלא אבדיל ברישא ואבדיל בבתרייתא גלי",
+   "literal": "and since he did not make Havdalah in the first and made Havdalah in the latter, he revealed",
+   "note": ""
+  },
+  {
+   "id": "0_0.33",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 231,
+   "to": 238,
+   "he": "דעתיה דהך בתרייתא היא חובה הלכך בעי",
+   "literal": "his mind that this latter one is the obligation; therefore he needs",
+   "note": ""
+  },
+  {
+   "id": "0_0.34",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 238,
+   "to": 245,
+   "he": "למהדר ולצלויי זימנא אחריתי כדי להקדים חובת",
+   "literal": "to go back and pray another time in order to put first the obligation",
+   "note": ""
+  },
+  {
+   "id": "0_0.35",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 245,
+   "to": 252,
+   "he": "שעתיה ברישא ואי אבדיל בתרוייהו אע\"ג דלא",
+   "literal": "of its hour. And if he made Havdalah in both, even though he should not",
+   "note": ""
+  },
+  {
+   "id": "0_0.36",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 252,
+   "to": 259,
+   "he": "מיבעי ליה למעבד הכי לא מחוייב לאהדורי",
+   "literal": "have done so, he is not obligated to go back;",
+   "note": ""
+  },
+  {
+   "id": "0_0.37",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 259,
+   "to": 266,
+   "he": "ואי לא אבדיל אפילו בחדא מנהון לא",
+   "literal": "and if he did not make Havdalah even in one of them, we do not",
+   "note": ""
+  },
+  {
+   "id": "0_0.38",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 266,
+   "to": 273,
+   "he": "מהדרינן ליה דתניא טעה ולא הזכיר הבדלה",
+   "literal": "make him go back, for it was taught: he erred and did not mention Havdalah",
+   "note": ""
+  },
+  {
+   "id": "0_0.39",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 273,
+   "to": 280,
+   "he": "בחונן הדעת אין מחזירין אותו מפני שיכול",
+   "literal": "in Chonen HaDa'as, they do not make him go back, because he can",
+   "note": ""
+  },
+  {
+   "id": "0_0.40",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 280,
+   "to": 287,
+   "he": "לאומרה על הכוס עכ\"ל אלמא דמצריך להתפלל",
+   "literal": "say it over the cup. End of his language. Evidently he requires to pray",
+   "note": ""
+  },
+  {
+   "id": "0_0.41",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 287,
+   "to": 294,
+   "he": "זימנא אחריתי אע\"ג שלא יחזור ויתפלל פעם",
+   "literal": "another time, even though he will not, going back and praying the",
+   "note": ""
+  },
+  {
+   "id": "0_0.42",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 294,
+   "to": 297,
+   "he": "שניה יותר מבראשונה.",
+   "literal": "second time, have more than in the first.",
+   "note": ""
+  },
+  {
+   "id": "0_0.43",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 297,
+   "to": 306,
+   "he": "כך היה נראה לה\"ר משה מאלאוו\"ר מתוך לשון האלפסי:",
+   "literal": "So it seemed to Rabbi Moshe of Allavur from the language of the Alfasi:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "קשיא - תימה אמאי לא משני דמיירי",
+   "literal": "It is difficult - it is astonishing, why does it not answer that it speaks",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "קודם שהעשירו דאמרינן לקמן בפרק אין עומדין",
+   "literal": "before they became rich, as we say later in Perek Ein Omdin",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 17,
+   "he": "(ברכות דף לג.)",
+   "literal": "(Berakhot 33a):",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 17,
+   "to": 24,
+   "he": "העשירו קבעוה על הכוס וי\"ל דלא אשכחן",
+   "literal": "they became rich, they fixed it over the cup? And one can say that we have not found",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 24,
+   "to": 29,
+   "he": "ברייתא דנשנית בין שתי תקנות:",
+   "literal": "a baraita that was taught between the two enactments:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "יצחק תקן תפלת המנחה - ואע\"ג דאמרינן",
+   "literal": "Yitzchak enacted the Tefillah of Minchah - and even though we say",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "(יומא כח:) צלותא דאברהם מכי שחרי כתלי",
+   "literal": "(Yoma 28b) the prayer of Avraham was from when the walls darken;",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "וי\"ל היינו אחר שתקנה יצחק:",
+   "literal": "and one can say that is after Yitzchak enacted it:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ואין שיחה אלא תפלה שנאמר תפלה לעני",
+   "literal": "And sichah is only Tefillah, as it is said \"a prayer of the poor",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כי יעטוף - תימה דבפ\"ק דע\"ז (ד'",
+   "literal": "when he is faint\" - it is astonishing, for in the first chapter of Avodah Zarah (",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "ז: וע\"ש) מוכיח דשיחה [זו] תפלה מויצא",
+   "literal": "7b, and see there) it proves that [this] sichah is Tefillah from \"and Yitzchak went out",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "יצחק לשוח בשדה י\"ל דכיוצא בו מצינו",
+   "literal": "to converse in the field.\" One can say that we find something like it",
+   "note": ""
+  },
+  {
+   "id": "5_1.4",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 28,
+   "to": 32,
+   "he": "במגילה (פ\"ק ד' יג.)",
+   "literal": "in Megillah (first chapter, 13a):",
+   "note": ""
+  },
+  {
+   "id": "5_1.5",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 32,
+   "to": 39,
+   "he": "ויהי אומן את הדסה ואין הדסים אלא",
+   "literal": "\"and he raised Hadassah,\" and hadassim are only",
+   "note": ""
+  },
+  {
+   "id": "5_1.6",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 39,
+   "to": 46,
+   "he": "צדיקים דכתיב והוא עומד בין ההדסים ובפרק",
+   "literal": "tzaddikim, as it is written \"and he was standing among the hadassim\"; and in Perek",
+   "note": ""
+  },
+  {
+   "id": "5_1.7",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 46,
+   "to": 50,
+   "he": "חלק (סנהדרין ד' צג.)",
+   "literal": "Chelek (Sanhedrin 93a)",
+   "note": ""
+  },
+  {
+   "id": "5_1.8",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 50,
+   "to": 53,
+   "he": "הוא אומר להיפך:",
+   "literal": "it says the opposite:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "יעקב תקן תפלת ערבית - תימה דאמר",
+   "literal": "Yaakov enacted the Tefillah of Maariv - it is astonishing, for it says",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "בפרק גיד הנשה (חולין ד' צא:)",
+   "literal": "in Perek Gid HaNasheh (Chullin 91b):",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 13,
+   "to": 20,
+   "he": "וילך חרנה כי מטי לחרן בעי למיהדר",
+   "literal": "\"and he went to Charan\"; when he reached Charan he wanted to go back;",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 27,
+   "he": "אמר אפשר שעברתי במקום וכו' אלמא דהתם",
+   "literal": "he said, is it possible that I passed the place etc.; evidently there",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 27,
+   "to": 34,
+   "he": "מוכח דהתפלל ערבית ביום מאחר שהתפלל כבר",
+   "literal": "it proves that he prayed Maariv by day, since he had already prayed",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 34,
+   "to": 41,
+   "he": "והוה דעתיה למהדר וקשה למתניתין דפרק קמא",
+   "literal": "and his intention was to go back; and it is difficult for the Mishnah of the first chapter,",
+   "note": ""
+  },
+  {
+   "id": "6_0.6",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 41,
+   "to": 48,
+   "he": "דקאמר שאינו זמן תפלה עד צאת הכוכבים",
+   "literal": "which says that it is not the time of Tefillah until the emergence of the stars.",
+   "note": ""
+  },
+  {
+   "id": "6_0.7",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 48,
+   "to": 55,
+   "he": "ולפי מה שפירשנו דקי\"ל כר' יהודה דאמר",
+   "literal": "And according to what we explained, that we hold like Rabbi Yehuda who said",
+   "note": ""
+  },
+  {
+   "id": "6_0.8",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 55,
+   "to": 62,
+   "he": "עד פלג המנחה ניחא ויפה מנהג שלנו",
+   "literal": "until plag haMinchah, it is well; and our custom is good,",
+   "note": ""
+  },
+  {
+   "id": "6_0.9",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 62,
+   "to": 68,
+   "he": "דאדרבה טוב להתפלל מבעוד יום קצת:",
+   "literal": "for on the contrary, it is good to pray a little while it is still day:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "עד פלג המנחה – תימה מנא ליה",
+   "literal": "Until plag haMinchah – it is astonishing, from where does he have",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "הא בשלמא עד תשע שעות ומחצה דעד",
+   "literal": "this? It is well until nine and a half hours, for until",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "אותו זמן הוי תפלת המנחה ניחא דהיינו",
+   "literal": "that time it is the Tefillah of Minchah, it is well, for that is",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "מנחה קטנה אבל הא מנא ליה וי\"ל",
+   "literal": "minchah ketanah; but this, from where does he have it? And one can say",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "דר' יהודה ס\"ל דתפלה כנגד קטרת תקנוה",
+   "literal": "that Rabbi Yehuda holds that they enacted Tefillah corresponding to the incense,",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "דכתיב תכון תפלתי קטרת לפניך (תהילים קמ״א:ב׳):",
+   "literal": "as it is written \"let my prayer be set as incense before You\" (Tehillim 141:2):",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "איבעיא להו עד ועד בכלל וכו' -",
+   "literal": "It was asked of them: \"until\" and \"until\" inclusive etc. -",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "תימה דאמר בנדה פרק הרואה כתם (נדה",
+   "literal": "it is astonishing, for it says in Niddah, Perek HaRoeh Kesem (Niddah",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "ד' נח:) כל שיעורי חכמים להחמיר חוץ",
+   "literal": "58b): all the measures of the Sages are to be stringent, except",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "מכגריס של כתמים אלמא עד ולא עד",
+   "literal": "for the size of a bean of stains; evidently \"until\" and not \"until\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "בכלל וי\"ל אי אמרי' עד ועד בכלל",
+   "literal": "inclusive. And one can say: if we say \"until\" and \"until\" inclusive,",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "יש בו גם חומרא שיתפלל ולא אמרי'",
+   "literal": "there is in it also a stringency, that he should pray and we do not say",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 48,
+   "he": "עבר זמנו בטל קרבנו ואפי' במזיד:",
+   "literal": "its time has passed, its offering is void, and even deliberately:",
+   "note": ""
+  }
+ ]
+}

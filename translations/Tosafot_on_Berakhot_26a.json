@@ -1,0 +1,454 @@
+{
+ "ref": "Tosafot on Berakhot 26a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ספר תורה עושה לו מחיצה - ודוקא",
+   "literal": "A Sefer Torah, he makes a partition for it - and specifically",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ספר תורה וגם בחומשים יש להחמיר כמו",
+   "literal": "a Sefer Torah; and also with Chumashim one should be stringent as",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 22,
+   "he": "בספר תורה אבל בשאר ספרים דיין בכסוי בעלמא:",
+   "literal": "with a Sefer Torah, but with other books a mere covering suffices for them:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך מי שמתו",
+   "literal": "We will return to you, Mi Shemeso",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "תפלת השחר עד חצות וכו' תפלת המנחה",
+   "literal": "The Tefillah of Shacharis until midday etc., the Tefillah of Minchah",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "עד הערב - וא\"ת אמאי לא קתני",
+   "literal": "until the evening - and if you will say, why does it not teach",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "גבי תפלת המנחה כל היום כמו גבי",
+   "literal": "regarding the Tefillah of Minchah \"all the day,\" as regarding",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "תפלת המוספין וי\"ל דזמן מוספין הוא כל",
+   "literal": "the Tefillah of Mussaf? And one can say that the time of Mussaf is all",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "היום אפילו משחרית שהרי קרבנות יכול להקריב",
+   "literal": "the day, even from Shacharis, for the offerings he can offer",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "מיד אחר התמיד א\"כ גם תפלת מוספין",
+   "literal": "immediately after the tamid; if so, also the Tefillah of Mussaf",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 42,
+   "to": 49,
+   "he": "יכול להתפלל מיד מן הבקר מה שאין",
+   "literal": "he can pray immediately from the morning, which is not",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 49,
+   "to": 56,
+   "he": "כן במנחה אלא משש שעות ומחצה והכי",
+   "literal": "so with Minchah, but only from six and a half hours. And so",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 56,
+   "to": 61,
+   "he": "נמי בפ\"ק דע\"ג (ד' ד:)",
+   "literal": "too in the first chapter of Avodah Zarah (4b):",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 61,
+   "to": 68,
+   "he": "לא ליצלי איניש צלותא דמוספין בתלת שעי",
+   "literal": "a person should not pray the prayer of Mussaf in the first three hours",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 68,
+   "to": 75,
+   "he": "קמייתא בריש שתא ביחיד כו' אלמא בשאר",
+   "literal": "on Rosh Hashanah as an individual etc.; evidently on the other",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 75,
+   "to": 82,
+   "he": "ימות השנה יכול להתפלל ולהכי מקדים תפלת",
+   "literal": "days of the year he can pray. And therefore it puts first the Tefillah",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 82,
+   "to": 89,
+   "he": "המנחה לתפלת המוספין משום שהיא תדירה בכל",
+   "literal": "of Minchah before the Tefillah of Mussaf, because it is frequent every",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 89,
+   "to": 94,
+   "he": "יום אע\"פ שתפלת מוספין קודמת:",
+   "literal": "day, even though the Tefillah of Mussaf comes first:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "טעה ולא התפלל ערבית מתפלל בשחרית שתים",
+   "literal": "He erred and did not pray Maariv, he prays two at Shacharis",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "- וא\"ת והאמר רב לקמן (ברכות ד'",
+   "literal": "- and if you will say, but Rav said later (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "כז ב) תפלת ערבית רשות וקי\"ל כותיה",
+   "literal": "27b) the Tefillah of Maariv is optional, and we hold like him",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "באיסורי ועוד קשה דאמר לקמן (ברכות ד'",
+   "literal": "in prohibitions. And further it is difficult, for it says later (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "ל ב) טעה ולא התפלל יעלה ויבוא",
+   "literal": "30b): he erred and did not pray Ya'aleh V'yavo",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "בלילה אין מחזירים אותו משום דאין מקדשין",
+   "literal": "at night, they do not make him go back, because they do not sanctify",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 49,
+   "he": "את החדש בלילה ולמה ליה האי טעמא",
+   "literal": "the month at night; and why does he need this reason?",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 49,
+   "to": 56,
+   "he": "תיפוק ליה דתפלת ערבית רשות וי\"ל הא",
+   "literal": "Let him derive it from the fact that the Tefillah of Maariv is optional. And one can say: that",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 56,
+   "to": 63,
+   "he": "דאמרינן דתפלת ערבית רשות היינו לגבי מצוה",
+   "literal": "which we say that the Tefillah of Maariv is optional, that is regarding a mitzvah",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 63,
+   "to": 70,
+   "he": "אחרת והיא עוברת דאז אמרינן תדחה תפלת",
+   "literal": "other and it is passing, for then we say the Tefillah",
+   "note": ""
+  },
+  {
+   "id": "14_0.10",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 70,
+   "to": 77,
+   "he": "ערבית מפניה אבל לחנם אין לו לבטלה",
+   "literal": "of Maariv is pushed aside before it; but for nothing he may not void it.",
+   "note": ""
+  },
+  {
+   "id": "14_0.11",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 77,
+   "to": 84,
+   "he": "ומיהו אם איחר עד המנחה נראה דעבר",
+   "literal": "And however, if he delayed until Minchah, it seems that its time has passed,",
+   "note": ""
+  },
+  {
+   "id": "14_0.12",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 84,
+   "to": 91,
+   "he": "זמנו בטל קרבנו כיון ששהה כל כך",
+   "literal": "its offering is void, since he waited so long;",
+   "note": ""
+  },
+  {
+   "id": "14_0.13",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 91,
+   "to": 98,
+   "he": "ולאחר ב' תפלות לא מצינו שתיקנו חכמים",
+   "literal": "and after two Tefillos we have not found that the Sages enacted",
+   "note": ""
+  },
+  {
+   "id": "14_0.14",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 98,
+   "to": 105,
+   "he": "לחזור ולהתפלל אם שכח ואפילו תפלה אחת",
+   "literal": "to go back and pray if he forgot; and even one Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "14_0.15",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 105,
+   "to": 112,
+   "he": "אם בטל במזיד לא יוכל לתקן ובסמוך",
+   "literal": "if he voided it deliberately, he cannot rectify; and shortly",
+   "note": ""
+  },
+  {
+   "id": "14_0.16",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 112,
+   "to": 118,
+   "he": "קרי ליה מעוות לא יוכל לתקון:",
+   "literal": "it calls it \"a crooked thing cannot be rectified\":",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "איבעיא להו טעה ולא התפלל תפלת מנחה",
+   "literal": "It was asked of them: he erred and did not pray the Tefillah of Minchah",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "כו' - לא בעי אם טעה ולא",
+   "literal": "etc. - it does not ask if he erred and did not",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "התפלל תפלת מוסף דהא ודאי אינו מתפלל",
+   "literal": "pray the Tefillah of Mussaf, for certainly he does not pray it",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "בערבית דהיאך יקרא את הקרבנות וכבר עבר",
+   "literal": "at Maariv, for how will he read the offerings when the time",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 28,
+   "to": 35,
+   "he": "זמן מוסף וגם לא תיקנו שבע ברכות",
+   "literal": "of Mussaf has already passed? And also they only enacted the seven berachos",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 35,
+   "to": 42,
+   "he": "של מוסף אלא משום ונשלמה פרים שפתינו",
+   "literal": "of Mussaf because of \"and we will pay bulls with our lips,\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 42,
+   "to": 49,
+   "he": "ובזה ודאי עבר זמנו בטל קרבנו אבל",
+   "literal": "and in this certainly its time has passed, its offering is void; but",
+   "note": ""
+  },
+  {
+   "id": "16_0.7",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 49,
+   "to": 56,
+   "he": "שאר תפלות דרחמי נינהו ולואי שיתפלל אדם",
+   "literal": "the other Tefillos are supplication, and would that a person would pray",
+   "note": ""
+  },
+  {
+   "id": "16_0.8",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 56,
+   "to": 65,
+   "he": "כל היום כולו ואין כאן עבר זמנו בתפלה אחרת:",
+   "literal": "all the whole day, and there is no \"its time has passed\" here with another Tefillah:",
+   "note": ""
+  }
+ ]
+}

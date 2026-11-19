@@ -1,0 +1,544 @@
+{
+ "ref": "Tosafot on Berakhot 15a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אמאן דמהדר אמיא בעידן ק\"ש - ויש",
+   "literal": "On one who goes back for water at the time of Kriyas Shema – and there are",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ספרים דגרסי הני מילי לק\"ש אבל לתפלה",
+   "literal": "books that read: these words are for Kriyas Shema, but for Tefillah",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "לא דקאמר רשב\"ל (פסחים מו.)",
+   "literal": "no, for Reish Lakish says (Pesachim 46a):",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 19,
+   "to": 26,
+   "he": "לגבל ולתפלה ד' מילין ונראה דלא גרסינן",
+   "literal": "for kneading and for Tefillah, four mil; and it appears that we do not read",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 33,
+   "he": "ליה דהוא הדין לענין צלותא נמי מטעם",
+   "literal": "it, for the same is true regarding prayer too, for the reason",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 33,
+   "to": 40,
+   "he": "שלא יעבור זמן תפלה דמאי שנא ק\"ש",
+   "literal": "that the time of Tefillah not pass, for what is the difference between Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 40,
+   "to": 47,
+   "he": "מתפלה וגם יש לקמן פרק מי שמתו",
+   "literal": "and Tefillah? And also there is below in perek Mi Shemeiso",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 47,
+   "to": 50,
+   "he": "(ברכות ד' כב.)",
+   "literal": "(Berakhot 22a):",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 50,
+   "to": 57,
+   "he": "בטלוה לנטילותא כדרב חסדא דלייט אמאן דמהדר",
+   "literal": "they abolished the washing, like Rav Chisda who cursed one who goes back",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 57,
+   "to": 64,
+   "he": "אמיא בעידן צלותא ומדלא הזכיר שם ק\"ש",
+   "literal": "for water at the time of prayer; and since it did not mention Kriyas Shema there,",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 64,
+   "to": 71,
+   "he": "משמע דבכל ענין מותר וההיא דרשב\"ל דאמר",
+   "literal": "it implies that in every case it is permitted; and that of Reish Lakish, who said",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 71,
+   "to": 79,
+   "he": "ולתפלה ד' מילין פירש רש\"י להתפלל שם במנין:",
+   "literal": "\"and for Tefillah four mil,\" Rashi explained: to pray there with a minyan.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא ר' יהודה היא - וא\"ת והלא",
+   "literal": "Perhaps it is Rabbi Yehuda – and if you will say, but",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "אין נזכר ר' יהודה ברישא.",
+   "literal": "Rabbi Yehuda is not mentioned in the first part.",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 12,
+   "to": 19,
+   "he": "וי\"ל דפשיטא מדסיפא ר' יהודה רישא נמי",
+   "literal": "And one can say it is obvious: since the end is Rabbi Yehuda, the first part too",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 19,
+   "to": 25,
+   "he": "ר' יהודה ופליגי במילתא דר' יהודה:",
+   "literal": "is Rabbi Yehuda, and they dispute about a matter of Rabbi Yehuda.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "להודיעך כחו דרבי יוסי - וא\"ת לשמעינן",
+   "literal": "To inform you of the strength of Rabbi Yosi – and if you will say, let it teach us",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "כחו דרבי יהודה דכח דהתירא עדיף.",
+   "literal": "the strength of Rabbi Yehuda, for the strength of permission is preferable.",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 13,
+   "to": 20,
+   "he": "וי\"ל כיון דרבי יהודה לא דריש השמע",
+   "literal": "And one can say, since Rabbi Yehuda does not expound \"make audible",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 20,
+   "to": 27,
+   "he": "לאזנך אין כאן שום חדוש ופשיטא דלכתחלה",
+   "literal": "to your ear,\" there is no novelty here, and it is obvious that at the outset;",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 27,
+   "to": 36,
+   "he": "ומהיכא תיתי לאוסרו אי שרי דיעבד הוא הדין לכתחלה:",
+   "literal": "and from where would it come to forbid it? If it is permitted after the fact, the same is true at the outset.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אי ר' יוסי דיעבד נמי לא -",
+   "literal": "If Rabbi Yosi, even after the fact no –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "וא\"ת לעולם אימא לך רבי יוסי היא",
+   "literal": "and if you will say, really I will tell you it is Rabbi Yosi,",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "וברכת המזון שאני דלא כתיב ביה שמע",
+   "literal": "and Birkas Hamazon is different, for \"Shema\" is not written in it;",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "דבשלמא תרומה דלעיל ומגילה דלקמן שהן מדרבנן",
+   "literal": "for granted terumah above and Megillah below, which are Rabbinic,",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "יש לדמותם לק\"ש שתקנו שצריך שישמיע לאזנו",
+   "literal": "one can compare them to Kriyas Shema, that they instituted that one must make it audible to his ear",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "כמו בק\"ש ותקנו ממש שלא יצא כמו",
+   "literal": "as in Kriyas Shema, and they instituted fully that he has not fulfilled, as",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "בק\"ש אבל בבהמ\"ז שהיא מדאורייתא כיון דלא",
+   "literal": "in Kriyas Shema; but Birkas Hamazon, which is from the Torah, since",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "כתיב ביה שמע למה יש לנו לתקן",
+   "literal": "\"Shema\" is not written in it, why should we institute",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 63,
+   "he": "שלא יצא אם לא השמיע לאזנו כיון",
+   "literal": "that he has not fulfilled if he did not make it audible to his ear, since",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 63,
+   "to": 70,
+   "he": "דמה\"ת יצא. וי\"ל כיון שתקנו שצריך להשמיע",
+   "literal": "from the Torah he has fulfilled? And one can say, since they instituted that one must make it audible",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 70,
+   "to": 77,
+   "he": "לאזנו כמו בק\"ש הואיל ומדרבנן מיהא צריך",
+   "literal": "to his ear as in Kriyas Shema, since from the Rabbanan at least one must",
+   "note": ""
+  },
+  {
+   "id": "17_0.11",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 77,
+   "to": 84,
+   "he": "להשמיע אין לחלק בין ק\"ש ובין בהמ\"ז",
+   "literal": "make it audible, there is no distinguishing between Kriyas Shema and Birkas Hamazon,",
+   "note": ""
+  },
+  {
+   "id": "17_0.12",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 84,
+   "to": 91,
+   "he": "דאפילו בדיעבד אית לן למימר שלא יצא:",
+   "literal": "so that even after the fact we have to say he has not fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי יהודה מכשיר בקטן - וא\"ת באיזה",
+   "literal": "And Rabbi Yehuda validates a minor – and if you will say, which",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "קטן מיירי אי בקטן שלא הגיע לחנוך",
+   "literal": "minor does it deal with? If a minor who has not reached chinuch,",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 21,
+   "he": "הא אמרינן בפרק ראוהו בית דין (ר\"ה",
+   "literal": "but we say in perek Ra'uhu Beis Din (Rosh Hashanah",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 21,
+   "to": 28,
+   "he": "ד' כט.) שכל שאינו מחוייב בדבר אינו",
+   "literal": "29a) that anyone who is not obligated in the matter cannot",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 28,
+   "to": 35,
+   "he": "מוציא את הרבים ומ\"ט דר' יהודה דמכשיר",
+   "literal": "fulfill for the many; and what is the reason of Rabbi Yehuda who validates?",
+   "note": ""
+  },
+  {
+   "id": "24_0.5",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 35,
+   "to": 42,
+   "he": "ואי בהגיע לחנוך מאי טעמייהו דרבנן דאסרי",
+   "literal": "And if one who reached chinuch, what is the reason of the Rabbanan who forbid?",
+   "note": ""
+  },
+  {
+   "id": "24_0.6",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 42,
+   "to": 49,
+   "he": "הרי קריאת מגילה דרבנן ואמרי' קטן שהגיע",
+   "literal": "But the reading of the Megillah is Rabbinic, and we say a minor who reached",
+   "note": ""
+  },
+  {
+   "id": "24_0.7",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 49,
+   "to": 56,
+   "he": "לחנוך מדרבנן כגדול ופוטר דרבנן כדאמר לקמן",
+   "literal": "chinuch is Rabbinically like an adult and exempts a Rabbinic obligation, as it says below",
+   "note": ""
+  },
+  {
+   "id": "24_0.8",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 56,
+   "to": 62,
+   "he": "בפ' מי שמתו (ברכות ד' כ:)",
+   "literal": "in perek Mi Shemeiso (Berakhot 20b)",
+   "note": ""
+  },
+  {
+   "id": "24_0.9",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 62,
+   "to": 69,
+   "he": "דקטן מוציא אביו שלא אכל אלא כזית",
+   "literal": "that a minor fulfills for his father who ate only a kezayis,",
+   "note": ""
+  },
+  {
+   "id": "24_0.10",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 69,
+   "to": 76,
+   "he": "דהיינו דרבנן. וי\"ל שאני ברכת המזון שהיא",
+   "literal": "which is Rabbinic. And one can say Birkas Hamazon is different, for it is",
+   "note": ""
+  },
+  {
+   "id": "24_0.11",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 76,
+   "to": 83,
+   "he": "חומרא יתירתא יותר מדאורייתא ובקל נפטרים ממנה",
+   "literal": "an extra stringency more than from the Torah, and one is exempted from it easily,",
+   "note": ""
+  },
+  {
+   "id": "24_0.12",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 83,
+   "to": 90,
+   "he": "כדאמרי' לקמן (שם) והם החמירו על עצמם",
+   "literal": "as we say below (ibid.): and they were stringent upon themselves",
+   "note": ""
+  },
+  {
+   "id": "24_0.13",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 90,
+   "to": 97,
+   "he": "או בכזית או בכביצה א\"נ התם ליכא",
+   "literal": "either with a kezayis or with a kebeitzah; or alternatively there, there is",
+   "note": ""
+  },
+  {
+   "id": "24_0.14",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 97,
+   "to": 104,
+   "he": "בקטן אלא חד דרבנן דמיירי שהקטן אכל",
+   "literal": "with the minor only one Rabbinic factor, for it deals where the minor ate",
+   "note": ""
+  },
+  {
+   "id": "24_0.15",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 104,
+   "to": 111,
+   "he": "כדי שביעה לכך אתי דרבנן ומוציא דרבנן",
+   "literal": "to satiety; therefore a Rabbinic one comes and fulfills a Rabbinic one;",
+   "note": ""
+  },
+  {
+   "id": "24_0.16",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 111,
+   "to": 118,
+   "he": "אבל הכא דגבי קטן איכא תרתי דרבנן",
+   "literal": "but here, regarding the minor, there are two Rabbinic factors,",
+   "note": ""
+  },
+  {
+   "id": "24_0.17",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 118,
+   "to": 125,
+   "he": "דהמגילה דרבנן והקטן דרבנן אינו יכול להוציא",
+   "literal": "for the Megillah is Rabbinic and the minor is Rabbinic; he cannot fulfill",
+   "note": ""
+  },
+  {
+   "id": "24_0.18",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 125,
+   "to": 130,
+   "he": "היכא דליכא אלא חד דרבנן:",
+   "literal": "where there is only one Rabbinic factor.",
+   "note": ""
+  }
+ ]
+}

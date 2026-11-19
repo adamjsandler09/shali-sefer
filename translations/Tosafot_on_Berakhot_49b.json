@@ -1,0 +1,1204 @@
+{
+ "ref": "Tosafot on Berakhot 49b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אי בעי אכיל ואי בעי לא אכיל",
+   "literal": "If he wishes he eats, and if he wishes he does not eat",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "- וא\"ת והא הוי ר\"ח מיומי דלא",
+   "literal": "- And if you say: but Rosh Chodesh is among the days not",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "להתענות בהון במגילת תענית וי\"ל דה\"פ אי",
+   "literal": "to fast on them in Megillas Taanis! One can say that this is the explanation: if",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "בעי אכיל ואי בעי לא אכיל פת",
+   "literal": "he wishes he eats, and if he wishes he does not eat bread",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "שחייבנו בברכת המזון אבל ביום טוב צריך",
+   "literal": "that obligates us in Birkas HaMazon, but on Yom Tov one must",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "לאכול פת ותימה דאמרינן בסוכה (פ\"ב דף",
+   "literal": "eat bread. And it is astonishing, for we say in Sukkah (chapter 2, page",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "כז.) אי בעי אכיל ואי בעי לא",
+   "literal": "27a): if he wishes he eats and if he wishes he does not",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "אכיל חוץ מלילה הראשונה דיליף ט\"ו ט\"ו",
+   "literal": "eat, except for the first night, since it learns \"fifteenth, fifteenth\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "מחג המצות וי\"ל דה\"פ שאינו צריך לאכול",
+   "literal": "from the festival of matzos. And one can say that this is the explanation: that he need not eat",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "בסוכה אם לא ירצה אבל בשביל יו\"ט",
+   "literal": "in the sukkah if he does not want, but because of Yom Tov",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 70,
+   "to": 77,
+   "he": "צריך לאכול וא\"ת מנ\"מ אם צריך לאכול",
+   "literal": "he must eat. And if you say: what difference is there whether he must eat",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 77,
+   "to": 84,
+   "he": "בשביל יו\"ט או בשביל סוכות ומיהו אומר",
+   "literal": "because of Yom Tov or because of Sukkos? However, says",
+   "note": ""
+  },
+  {
+   "id": "3_0.12",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 84,
+   "to": 91,
+   "he": "רבינו יהודה דנפקא מינה כגון שירדו גשמים",
+   "literal": "Rabbeinu Yehuda, that there is a difference, such as when rain fell",
+   "note": ""
+  },
+  {
+   "id": "3_0.13",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 91,
+   "to": 98,
+   "he": "ואכלו חוץ לסוכה דהשתא אם לכבוד יו\"ט",
+   "literal": "and they ate outside the sukkah; for now, if it is for the honor of Yom Tov,",
+   "note": ""
+  },
+  {
+   "id": "3_0.14",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 98,
+   "to": 105,
+   "he": "שפיר אבל אם בשביל סוכה ביו\"ט ראשון",
+   "literal": "it is fine, but if it is because of the sukkah, on the first day of Yom Tov",
+   "note": ""
+  },
+  {
+   "id": "3_0.15",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 105,
+   "to": 112,
+   "he": "צריך לחזור ולאכול בסוכה לאחר שיפסקו הגשמים",
+   "literal": "he must go back and eat in the sukkah after the rain stops,",
+   "note": ""
+  },
+  {
+   "id": "3_0.16",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 112,
+   "to": 119,
+   "he": "דילפינן ט\"ו ט\"ו מחג המצות אבל בשאר",
+   "literal": "for we learn \"fifteenth, fifteenth\" from the festival of matzos, but on other",
+   "note": ""
+  },
+  {
+   "id": "3_0.17",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 119,
+   "to": 126,
+   "he": "ימים אינו צריך והא דאמרינן בפרק אלו",
+   "literal": "days he need not. And that which we say in the chapter Eilu",
+   "note": ""
+  },
+  {
+   "id": "3_0.18",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 126,
+   "to": 130,
+   "he": "דברים (פסחים ד' סח:)",
+   "literal": "Devarim (Pesachim 68b):",
+   "note": ""
+  },
+  {
+   "id": "3_0.19",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 130,
+   "to": 137,
+   "he": "מר בריה דרבינא הוה יתיב בתעניתא כולה",
+   "literal": "Mar the son of Ravina would sit in fasting the whole",
+   "note": ""
+  },
+  {
+   "id": "3_0.20",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 137,
+   "to": 144,
+   "he": "שתא משמע שהיה מתענה ביום טוב מפרש",
+   "literal": "year – implying that he would fast on Yom Tov – explains",
+   "note": ""
+  },
+  {
+   "id": "3_0.21",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 144,
+   "to": 151,
+   "he": "ר\"י דבתענית חלום קאמר אבל בשאר תעניות",
+   "literal": "the Ri that it speaks of a dream fast, but other fasts",
+   "note": ""
+  },
+  {
+   "id": "3_0.22",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 151,
+   "to": 158,
+   "he": "אסור וסעודה שלישית של שבת היה מסופק",
+   "literal": "are forbidden. And about the third meal of Shabbos, the Ri was in doubt,",
+   "note": ""
+  },
+  {
+   "id": "3_0.23",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 158,
+   "to": 165,
+   "he": "ר\"י דשמא אי בעי לא אכיל אלא",
+   "literal": "for perhaps if he wishes he does not eat, except",
+   "note": ""
+  },
+  {
+   "id": "3_0.24",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 165,
+   "to": 172,
+   "he": "מיני תרגימא כדפי' ר\"ת כדאמרי' בסעודת סוכה",
+   "literal": "types of side dishes, as Rabbeinu Tam explained, as we say about the meal of the sukkah.",
+   "note": ""
+  },
+  {
+   "id": "3_0.25",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 172,
+   "to": 179,
+   "he": "ומיהו בכתובות פרק אע\"פ (כתובות דף סד:)",
+   "literal": "However, in Kesubos, chapter Af al pi (Kesubos 64b),",
+   "note": ""
+  },
+  {
+   "id": "3_0.26",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 179,
+   "to": 186,
+   "he": "חשיב גבי משרה אשתו על ידי שליש",
+   "literal": "it counts, regarding one who supports his wife through a third party,",
+   "note": ""
+  },
+  {
+   "id": "3_0.27",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 186,
+   "to": 193,
+   "he": "שלש סעודות משל שבת א\"כ משמע דכולן",
+   "literal": "three meals of Shabbos; if so it implies that all of them",
+   "note": ""
+  },
+  {
+   "id": "3_0.28",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 193,
+   "to": 200,
+   "he": "שוות ועוד כיון דילפינן ממן אלמא דשוות",
+   "literal": "are equal. And further, since we learn it from the mann, evidently they are equal.",
+   "note": ""
+  },
+  {
+   "id": "3_0.29",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 200,
+   "to": 207,
+   "he": "הן ומיהו אם אכל סעודה רביעית ושכח",
+   "literal": "However, if he ate a fourth meal and forgot",
+   "note": ""
+  },
+  {
+   "id": "3_0.30",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 207,
+   "to": 214,
+   "he": "של שבת לא הדר לרישא דודאי אי",
+   "literal": "that of Shabbos, he does not go back to the beginning, for certainly if",
+   "note": ""
+  },
+  {
+   "id": "3_0.31",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 214,
+   "to": 221,
+   "he": "בעי לא אכיל הך סעודה רביעית כלל:",
+   "literal": "he wishes he does not eat this fourth meal at all.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אי בעי אכיל ואי בעי לא אכיל.",
+   "literal": "If he wishes he eats, and if he wishes he does not eat.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "וא\"ת והא הוי ר\"ח מיומי דלא להתענות",
+   "literal": "And if you say: but Rosh Chodesh is among the days not to fast",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "בהון במגילת תענית וי\"ל דה\"פ אי בעי",
+   "literal": "on them in Megillas Taanis! One can say that this is the explanation: if he wishes",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "אכיל ואי בעי לא אכיל פת שחייבנו",
+   "literal": "he eats, and if he wishes he does not eat bread that obligates us",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "בברכת המזון אבל ביום טוב צריך לאכול",
+   "literal": "in Birkas HaMazon, but on Yom Tov one must eat",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "פת ותימה דאמרינן בסוכה (פ\"ב דף כז.)",
+   "literal": "bread. And it is astonishing, for we say in Sukkah (chapter 2, page 27a):",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "אי בעי אכיל ואי בעי לא אכיל",
+   "literal": "if he wishes he eats and if he wishes he does not eat,",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "חוץ מלילה הראשונה דיליף ט\"ו ט\"ו מחג",
+   "literal": "except for the first night, since it learns \"fifteenth, fifteenth\" from the festival",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "המצות וי\"ל דה\"פ שאינו צריך לאכול בסוכה",
+   "literal": "of matzos. And one can say that this is the explanation: that he need not eat in the sukkah",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "אם לא ירצה אבל בשביל יו\"ט צריך",
+   "literal": "if he does not want, but because of Yom Tov he must",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 77,
+   "he": "לאכול וא\"ת מנ\"מ אם צריך לאכול בשביל",
+   "literal": "eat. And if you say: what difference is there whether he must eat because of",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 77,
+   "to": 84,
+   "he": "יו\"ט או בשביל סוכות ומיהו אומר רבינו",
+   "literal": "Yom Tov or because of Sukkos? However, says Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 84,
+   "to": 91,
+   "he": "יהודה דנפקא מינה כגון שירדו גשמים ואכלו",
+   "literal": "Yehuda, that there is a difference, such as when rain fell and they ate",
+   "note": ""
+  },
+  {
+   "id": "4_0.13",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 91,
+   "to": 98,
+   "he": "חוץ לסוכה דהשתא אם לכבוד יו\"ט שפיר",
+   "literal": "outside the sukkah; for now, if it is for the honor of Yom Tov, it is fine,",
+   "note": ""
+  },
+  {
+   "id": "4_0.14",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 98,
+   "to": 105,
+   "he": "אבל אם בשביל סוכה ביו\"ט ראשון צריך",
+   "literal": "but if it is because of the sukkah, on the first day of Yom Tov he must",
+   "note": ""
+  },
+  {
+   "id": "4_0.15",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 105,
+   "to": 112,
+   "he": "לחזור ולאכול בסוכה לאחר שיפסקו הגשמים דילפינן",
+   "literal": "go back and eat in the sukkah after the rain stops, for we learn",
+   "note": ""
+  },
+  {
+   "id": "4_0.16",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 112,
+   "to": 119,
+   "he": "ט\"ו ט\"ו מחג המצות אבל בשאר ימים",
+   "literal": "\"fifteenth, fifteenth\" from the festival of matzos, but on other days",
+   "note": ""
+  },
+  {
+   "id": "4_0.17",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 119,
+   "to": 126,
+   "he": "אינו צריך והא דאמרינן בפרק אלו דברים",
+   "literal": "he need not. And that which we say in the chapter Eilu Devarim",
+   "note": ""
+  },
+  {
+   "id": "4_0.18",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 126,
+   "to": 129,
+   "he": "(פסחים ד' סח:)",
+   "literal": "(Pesachim 68b):",
+   "note": ""
+  },
+  {
+   "id": "4_0.19",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 129,
+   "to": 136,
+   "he": "מר בריה דרבינא הוה יתיב בתעניתא כולה",
+   "literal": "Mar the son of Ravina would sit in fasting the whole",
+   "note": ""
+  },
+  {
+   "id": "4_0.20",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 136,
+   "to": 143,
+   "he": "שתא משמע שהיה מתענה ביום טוב מפרש",
+   "literal": "year – implying that he would fast on Yom Tov – explains",
+   "note": ""
+  },
+  {
+   "id": "4_0.21",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 143,
+   "to": 150,
+   "he": "ר\"י דבתענית חלום קאמר אבל בשאר תעניות",
+   "literal": "the Ri that it speaks of a dream fast, but other fasts",
+   "note": ""
+  },
+  {
+   "id": "4_0.22",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 150,
+   "to": 157,
+   "he": "אסור וסעודה שלישית של שבת היה מסופק",
+   "literal": "are forbidden. And about the third meal of Shabbos, the Ri was in doubt,",
+   "note": ""
+  },
+  {
+   "id": "4_0.23",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 157,
+   "to": 164,
+   "he": "ר\"י דשמא אי בעי לא אכיל אלא",
+   "literal": "for perhaps if he wishes he does not eat, except",
+   "note": ""
+  },
+  {
+   "id": "4_0.24",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 164,
+   "to": 171,
+   "he": "מיני תרגימא כדפי' ר\"ת כדאמרי' בסעודת סוכה",
+   "literal": "types of side dishes, as Rabbeinu Tam explained, as we say about the meal of the sukkah.",
+   "note": ""
+  },
+  {
+   "id": "4_0.25",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 171,
+   "to": 178,
+   "he": "ומיהו בכתובות פרק אע\"פ (כתובות דף סד:)",
+   "literal": "However, in Kesubos, chapter Af al pi (Kesubos 64b),",
+   "note": ""
+  },
+  {
+   "id": "4_0.26",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 178,
+   "to": 185,
+   "he": "חשיב גבי משרה אשתו על ידי שליש",
+   "literal": "it counts, regarding one who supports his wife through a third party,",
+   "note": ""
+  },
+  {
+   "id": "4_0.27",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 185,
+   "to": 192,
+   "he": "שלש סעודות משל שבת א\"כ משמע דכולן",
+   "literal": "three meals of Shabbos; if so it implies that all of them",
+   "note": ""
+  },
+  {
+   "id": "4_0.28",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 192,
+   "to": 199,
+   "he": "שוות ועוד כיון דילפינן ממן אלמא דשוות",
+   "literal": "are equal. And further, since we learn it from the mann, evidently they are equal.",
+   "note": ""
+  },
+  {
+   "id": "4_0.29",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 199,
+   "to": 206,
+   "he": "הן ומיהו אם אכל סעודה רביעית ושכח",
+   "literal": "However, if he ate a fourth meal and forgot",
+   "note": ""
+  },
+  {
+   "id": "4_0.30",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 206,
+   "to": 213,
+   "he": "של שבת לא הדר לרישא דודאי אי",
+   "literal": "that of Shabbos, he does not go back to the beginning, for certainly if",
+   "note": ""
+  },
+  {
+   "id": "4_0.31",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 213,
+   "to": 220,
+   "he": "בעי לא אכיל הך סעודה רביעית כלל:",
+   "literal": "he wishes he does not eat this fourth meal at all.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "עד כמה מזמנין וכו'.",
+   "literal": "Until how much do they make a zimun etc.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 4,
+   "to": 11,
+   "he": "ה\"ה ברכת המזון בלא זימון אלא רבותא",
+   "literal": "The same is true of Birkas HaMazon without zimun, but it teaches us a novelty:",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 11,
+   "to": 16,
+   "he": "אשמעינן דאפילו על כזית מזמנין:",
+   "literal": "that even over a kezayis they make a zimun.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אם עבר צופים - פירש\"י בפסחים (פ\"ג",
+   "literal": "If he passed Tzofim - Rashi explained in Pesachim (chapter 3,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "ד' מט.) מקום ששמו צופים ול\"נ דא\"כ",
+   "literal": "page 49a): a place whose name is Tzofim. And it does not seem so to me, for if so",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "ה\"ל למימר וכמדתו לכל רוח כדקאמר התם",
+   "literal": "it should have said \"and like its measure in every direction\", as it says there",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "[צג:] גבי מודיעים ולפנים אלא י\"ל שאינו",
+   "literal": "(93b) regarding \"Modi'im and inward\". Rather one can say that it is not",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "מקום וצופים הוי לשון ראיה וה\"פ אם",
+   "literal": "a place, and \"Tzofim\" is an expression of seeing, and this is the explanation: if",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 35,
+   "to": 44,
+   "he": "הרחיק מירושלים כ\"כ שאינו יכול לראות ירושלים שורפו במקומו:",
+   "literal": "he went so far from Yerushalayim that he cannot see Yerushalayim, he burns it in its place.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "רבי מאיר סבר ואכלת זו אכילה ואכילה",
+   "literal": "Rabbi Meir holds: \"And you shall eat\" – this is eating, and eating",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בכזית - ואומר הר\"י דהני קראי אסמכתא",
+   "literal": "is with a kezayis - And the Ri says that these verses are a mere",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "בעלמא נינהו דמדאורייתא בעינן שביעה גמורה כדאמר",
+   "literal": "support, for by Torah law we require complete satiation, as it says",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 27,
+   "he": "פרק מי שמתו (ברכות ד' כ:)",
+   "literal": "in chapter Mi She'meiso (Berakhot 20b):",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 27,
+   "to": 34,
+   "he": "וכי לא אשא פנים לישראל וכו' וכן",
+   "literal": "\"And shall I not show favor to Israel\" etc. And likewise",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 34,
+   "to": 41,
+   "he": "אמרינן התם בן מברך לאביו ומוקים לה",
+   "literal": "we say there: a son blesses for his father, and it is established",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 41,
+   "to": 48,
+   "he": "במאן דאכיל שיעורא דרבנן ופירש\"י היינו כזית",
+   "literal": "as one who ate the rabbinic measure, and Rashi explained this is a kezayis",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 48,
+   "to": 55,
+   "he": "או כביצה ועוד אי כזית או כביצה",
+   "literal": "or a kebeitzah. And further, if a kezayis or a kebeitzah",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 55,
+   "to": 60,
+   "he": "הוי דאורייתא איזה שיעור דרבנן.",
+   "literal": "were Torah law, what is the rabbinic measure?",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 60,
+   "to": 67,
+   "he": "וקי\"ל בכזית דלפי מה שמחליף רבי יוחנן",
+   "literal": "And we hold with a kezayis, for according to how Rabbi Yochanan switches,",
+   "note": ""
+  },
+  {
+   "id": "8_0.10",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 67,
+   "to": 74,
+   "he": "קאמר רבי יהודה בכזית ור' מאיר ורבי",
+   "literal": "Rabbi Yehuda says with a kezayis, and with Rabbi Meir and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "8_0.11",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 74,
+   "to": 81,
+   "he": "יהודה הלכה כרבי יהודה וגם לאביי דלא",
+   "literal": "Yehuda the halacha is like Rabbi Yehuda. And also according to Abaye, who does not",
+   "note": ""
+  },
+  {
+   "id": "8_0.12",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 81,
+   "to": 88,
+   "he": "מחליף ור\"מ אית ליה עד כזית נראה",
+   "literal": "switch, and Rabbi Meir holds until a kezayis, it seems",
+   "note": ""
+  },
+  {
+   "id": "8_0.13",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 88,
+   "to": 95,
+   "he": "דהלכה כר\"מ בכזית אף על גב דבעלמא",
+   "literal": "that the halacha is like Rabbi Meir with a kezayis; even though generally",
+   "note": ""
+  },
+  {
+   "id": "8_0.14",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 95,
+   "to": 102,
+   "he": "ר\"מ ורבי יהודה הלכה כרבי יהודה בהא",
+   "literal": "with Rabbi Meir and Rabbi Yehuda the halacha is like Rabbi Yehuda, in this",
+   "note": ""
+  },
+  {
+   "id": "8_0.15",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 102,
+   "to": 109,
+   "he": "הלכה כר\"מ דהא קים ליה ר' יוחנן",
+   "literal": "the halacha is like Rabbi Meir, for Rabbi Yochanan holds",
+   "note": ""
+  },
+  {
+   "id": "8_0.16",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 109,
+   "to": 116,
+   "he": "בשיטתו לעיל דאינו מוציא רבים ידי חובתן",
+   "literal": "in his approach above that he does not exempt the many of their obligation",
+   "note": ""
+  },
+  {
+   "id": "8_0.17",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 116,
+   "to": 123,
+   "he": "עד שיאכל כזית וכן לעיל גבי שאכל",
+   "literal": "until he eats a kezayis, and likewise above regarding one who ate",
+   "note": ""
+  },
+  {
+   "id": "8_0.18",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 123,
+   "to": 130,
+   "he": "כזית מליח וכן פסק בה\"ג ור\"ח ושאלתות",
+   "literal": "a kezayis of salted food. And so ruled the Behag and Rabbeinu Chananel and the She'iltos.",
+   "note": ""
+  },
+  {
+   "id": "8_0.19",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 130,
+   "to": 137,
+   "he": "ולענין שתיה אומר ר\"י דיש להחמיר ולברך",
+   "literal": "And regarding drinking the Ri says that one should be stringent and bless",
+   "note": ""
+  },
+  {
+   "id": "8_0.20",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 137,
+   "to": 144,
+   "he": "עליו אפילו בפחות ממלא לוגמיו אף על",
+   "literal": "on it even with less than a cheekful; even though",
+   "note": ""
+  },
+  {
+   "id": "8_0.21",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 144,
+   "to": 151,
+   "he": "גב דלענין יום הכפורים ליתא לא ילפינן",
+   "literal": "regarding Yom Kippur it is not so, we do not learn",
+   "note": ""
+  },
+  {
+   "id": "8_0.22",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 151,
+   "to": 158,
+   "he": "מינה לענין ברכה תדע דלענין ברכת המזון",
+   "literal": "from it regarding bracha. Know, for regarding Birkas HaMazon",
+   "note": ""
+  },
+  {
+   "id": "8_0.23",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 158,
+   "to": 166,
+   "he": "בכזית ולענין יום הכפורים עד דהוי דוקא ככותבת:",
+   "literal": "it is with a kezayis, and regarding Yom Kippur only until it is specifically like a date.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "נברך אלהינו גרסינן ולא גרסינן נברך לאלהינו",
+   "literal": "\"Nevarech Elokeinu\" is our reading, and we do not read \"Nevarech l'Elokeinu\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "בלמ\"ד דדוקא גבי שיר והודאה כתיב למ\"ד",
+   "literal": "with a lamed, for only regarding song and thanks is lamed written,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "כמו שירו לה' הודו לה' גדלו לה'",
+   "literal": "like \"Sing to Hashem\", \"Give thanks to Hashem\", \"Magnify Hashem\",",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "אבל גבי ברכה לא מצינו זה הלשון",
+   "literal": "but regarding blessing we have not found this expression,",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 33,
+   "he": "וכן מפורש בסדר רב עמרם:",
+   "literal": "and so it is explained in the Seder of Rav Amram.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אמר ר\"ע מה מצינו בבית הכנסת אחד",
+   "literal": "Rabbi Akiva said: What do we find in the shul? Whether",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "עשרה וכו' - משמע דרבי יוסי הגלילי",
+   "literal": "ten etc. - this implies that Rabbi Yosi HaGelili",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "מודה בבית הכנסת מדקאמר מה מצינו וכו'",
+   "literal": "agrees about the shul, since he says \"what do we find\" etc.,",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "כלומר שאתה מודה לי ומאי שנא דפליגי",
+   "literal": "that is to say, for you agree with me. And why is it different that they argue",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "בברכת המזון ומודו בבית הכנסת ויש לומר",
+   "literal": "about Birkas HaMazon and agree about the shul? And one can say",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "דודאי לא חלקו בין עשרה למאה בתפלה",
+   "literal": "that certainly they did not distinguish between ten and a hundred in Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 49,
+   "he": "דאלו נכנסים ואלו יוצאים ולאו אדעתיה דש\"צ",
+   "literal": "for these enter and these leave, and the chazzan does not pay attention to it;",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 49,
+   "to": 56,
+   "he": "אבל בברכת המזון שהן קבועין ומעורבין שם",
+   "literal": "but in Birkas HaMazon, where they are fixed and joined there",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 56,
+   "to": 63,
+   "he": "יחד אין לטעות בזה שאין יוצאין עד",
+   "literal": "together, there is no erring in this, for they do not leave until",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 63,
+   "to": 66,
+   "he": "לאחר ברכת המזון:",
+   "literal": "after Birkas HaMazon.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לעולם אל יוציא אדם את עצמו מן",
+   "literal": "A person should never exclude himself from",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הכלל - ופריך בירושלמי מן הקורא בתורה",
+   "literal": "the group - And in the Yerushalmi it asks from the one who reads in the Torah",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "ומן החזן שאומר ברכו ומפרש כיון שאומר",
+   "literal": "and from the chazzan who says \"Barchu\", and explains: since he says",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "המבורך אין זה מוציא עצמו מן הכלל:",
+   "literal": "\"HaMevorach\", this is not excluding himself from the group.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "תנן בשלשה והוא אומר ברכו - ס\"ד",
+   "literal": "We learned: With three he says \"Barchu\" - it entered our mind",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "השתא דברכו עדיף משום דברכו היינו צווי",
+   "literal": "now that \"Barchu\" is preferable, because \"Barchu\" is a command",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 23,
+   "he": "לברך את השם אבל נברך אינו אלא נטילת רשות:",
+   "literal": "to bless the Name, but \"Nevarech\" is only asking permission.",
+   "note": ""
+  }
+ ]
+}

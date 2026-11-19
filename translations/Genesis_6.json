@@ -1,0 +1,414 @@
+{
+ "ref": "Genesis 6",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי כיהחל האדם לרב עלפני האדמה ובנות ילדו להם",
+   "literal": "And it was when the man began to multiply upon the face of the ground, and daughters were born to them,",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויראו בניהאלהים אתבנות האדם כי טבת הנה",
+   "literal": "and the sons of the powerful saw the daughters of man, that they were fair,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "ויקחו להם נשים מכל אשר בחרו",
+   "literal": "and they took for themselves wives from all whom they chose.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה לאידון רוחי באדם לעלם בשגם",
+   "literal": "And Hashem said, My spirit shall not contend with man forever, since",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הוא בשר והיו ימיו מאה ועשרים שנה",
+   "literal": "he too is flesh; and his days shall be a hundred and twenty years.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הנפלים היו בארץ בימים ההם וגם אחריכן",
+   "literal": "The Nefilim were in the earth in those days, and also after that,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "אשר יבאו בני האלהים אלבנות האדם וילדו",
+   "literal": "when the sons of the powerful would come to the daughters of man and they would bear",
+   "note": ""
+  },
+  {
+   "id": "3.2",
+   "unit": "3",
+   "seg": 3,
+   "from": 14,
+   "to": 22,
+   "he": "להם המה הגברים אשר מעולם אנשי השם {פ}",
+   "literal": "to them; they are the mighty ones who were of old, men of the name.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "וירא יהוה כי רבה רעת האדם בארץ",
+   "literal": "And Hashem saw that great was the evil of man in the earth,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "וכליצר מחשבת לבו רק רע כלהיום",
+   "literal": "and every inclination of the thoughts of his heart was only evil all the day.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וינחם יהוה כיעשה אתהאדם בארץ ויתעצב אללבו",
+   "literal": "And Hashem regretted that He had made the man in the earth, and He was grieved to His heart.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אמחה אתהאדם אשרבראתי מעל פני",
+   "literal": "And Hashem said, I will wipe out the man whom I created from upon the face of",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "האדמה מאדם עדבהמה עדרמש ועדעוף השמים כי",
+   "literal": "the ground, from man to cattle, to creeping thing, and to fowl of the heavens, for",
+   "note": ""
+  },
+  {
+   "id": "6.2",
+   "unit": "6",
+   "seg": 6,
+   "from": 14,
+   "to": 17,
+   "he": "נחמתי כי עשיתם",
+   "literal": "I regret that I made them.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "ונח מצא חן בעיני יהוה {פ}",
+   "literal": "And Noach found favor in the eyes of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אלה תולדת נח נח איש צדיק תמים",
+   "literal": "These are the generations of Noach: Noach was a righteous man, perfect",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "היה בדרתיו אתהאלהים התהלךנח",
+   "literal": "he was in his generations; with the Elokim Noach walked.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויולד נח שלשה בנים אתשם אתחם ואתיפת",
+   "literal": "And Noach begot three sons: Shem, Cham, and Yefes.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ותשחת הארץ לפני האלהים ותמלא הארץ חמס",
+   "literal": "And the earth was corrupt before the Elokim, and the earth was filled with violence.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אלהים אתהארץ והנה נשחתה כיהשחית כלבשר",
+   "literal": "And Elokim saw the earth, and behold, it was corrupt, for all flesh had corrupted",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "אתדרכו עלהארץ {ס}",
+   "literal": "its way upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים לנח קץ כלבשר בא לפני",
+   "literal": "And Elokim said to Noach, The end of all flesh has come before Me,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "כימלאה הארץ חמס מפניהם והנני משחיתם אתהארץ",
+   "literal": "for the earth is filled with violence from them; and behold, I am destroying them with the earth.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "עשה לך תבת עציגפר קנים תעשה אתהתבה",
+   "literal": "Make for yourself an ark of gofer wood; compartments you shall make the ark,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "וכפרת אתה מבית ומחוץ בכפר",
+   "literal": "and you shall cover it from inside and from outside with pitch.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וזה אשר תעשה אתה שלש מאות אמה",
+   "literal": "And this is how you shall make it: three hundred cubits",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "ארך התבה חמשים אמה רחבה ושלשים אמה קומתה",
+   "literal": "the length of the ark, fifty cubits its width, and thirty cubits its height.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "צהר  תעשה לתבה ואלאמה תכלנה מלמעלה",
+   "literal": "A light you shall make for the ark, and to a cubit you shall finish it from above,",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "ופתח התבה בצדה תשים תחתים שנים ושלשים תעשה",
+   "literal": "and the opening of the ark in its side you shall put; lower, second, and third stories you shall make it.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואני הנני מביא אתהמבול מים עלהארץ לשחת",
+   "literal": "And I, behold, I am bringing the flood, water upon the earth, to destroy",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 16,
+   "he": "כלבשר אשרבו רוח חיים מתחת השמים כל אשרבארץ יגוע",
+   "literal": "all flesh in which is the spirit of life from under the heavens; all that is in the earth shall perish.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "והקמתי אתבריתי אתך ובאת אלהתבה אתה ובניך",
+   "literal": "And I will establish My covenant with you, and you shall come into the ark, you and your sons",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "ואשתך ונשיבניך אתך",
+   "literal": "and your wife and the wives of your sons with you.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ומכלהחי מכלבשר שנים מכל תביא אלהתבה להחית",
+   "literal": "And from all the living, from all flesh, two of each you shall bring into the ark to keep alive",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 11,
+   "he": "אתך זכר ונקבה יהיו",
+   "literal": "with you; male and female they shall be.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "מהעוף למינהו ומןהבהמה למינה מכל רמש האדמה",
+   "literal": "From the fowl after its kind, and from the cattle after its kind, from every creeping thing of the ground",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "למינהו שנים מכל יבאו אליך להחיות",
+   "literal": "after its kind, two of each shall come to you to keep alive.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ואתה קחלך מכלמאכל אשר יאכל ואספת אליך",
+   "literal": "And you, take for yourself from every food that is eaten, and gather it to you,",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "והיה לך ולהם לאכלה",
+   "literal": "and it shall be for you and for them for food.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "ויעש נח ככל אשר צוה אתו אלהים כן עשה",
+   "literal": "And Noach did according to all that Elokim commanded him; so he did.",
+   "note": ""
+  }
+ ]
+}

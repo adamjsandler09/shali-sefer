@@ -1,0 +1,464 @@
+{
+ "ref": "Genesis 2",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "ויכלו השמים והארץ וכלצבאם",
+   "literal": "And the heavens and the earth were finished, and all their host.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויכל אלהים ביום השביעי מלאכתו אשר עשה",
+   "literal": "And Elokim finished on the seventh day His work which He had made,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "וישבת ביום השביעי מכלמלאכתו אשר עשה",
+   "literal": "and He rested on the seventh day from all His work which He had made.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך אלהים אתיום השביעי ויקדש אתו כי",
+   "literal": "And Elokim blessed the seventh day and sanctified it, because",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "בו שבת מכלמלאכתו אשרברא אלהים לעשות {פ}",
+   "literal": "on it He rested from all His work which Elokim created to make.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אלה תולדות השמים והארץ ב ה בראם",
+   "literal": "These are the generations of the heavens and the earth when they were created,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "ביום עשות יהוה אלהים ארץ ושמים",
+   "literal": "on the day Hashem Elokim made earth and heavens.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "וכל  שיח השדה טרם יהיה בארץ",
+   "literal": "And every shrub of the field was not yet in the earth,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "וכלעשב השדה טרם יצמח כי לא המטיר",
+   "literal": "and every herb of the field had not yet sprouted, for not had caused it to rain",
+   "note": ""
+  },
+  {
+   "id": "4.2",
+   "unit": "4",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "יהוה אלהים עלהארץ ואדם אין לעבד אתהאדמה",
+   "literal": "Hashem Elokim upon the earth, and man there was not to work the ground.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ואד יעלה מןהארץ והשקה אתכלפני האדמה",
+   "literal": "And a mist would go up from the earth and water all the face of the ground.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וייצר יהוה אלהים אתהאדם עפר מןהאדמה ויפח",
+   "literal": "And Hashem Elokim formed the man, dust from the ground, and He blew",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "באפיו נשמת חיים ויהי האדם לנפש חיה",
+   "literal": "into his nostrils the breath of life, and the man became a living soul.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויטע יהוה אלהים גןבעדן מקדם וישם שם",
+   "literal": "And Hashem Elokim planted a garden in Eden, in the east, and He placed there",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "אתהאדם אשר יצר",
+   "literal": "the man whom He had formed.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויצמח יהוה אלהים מןהאדמה כלעץ נחמד למראה",
+   "literal": "And Hashem Elokim caused to sprout from the ground every tree pleasant to the sight",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "וטוב למאכל ועץ החיים בתוך הגן ועץ",
+   "literal": "and good for food, and the tree of life in the midst of the garden, and the tree",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "הדעת טוב ורע",
+   "literal": "of the knowledge of good and evil.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ונהר יצא מעדן להשקות אתהגן ומשם יפרד",
+   "literal": "And a river went out from Eden to water the garden, and from there it would divide",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "והיה לארבעה ראשים",
+   "literal": "and become four heads.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "שם האחד פישון הוא הסבב את כלארץ",
+   "literal": "The name of the one is Pishon; it is the one that surrounds all the land",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "החוילה אשרשם הזהב",
+   "literal": "of the Chavilah, where there is the gold.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "וזהב הארץ ההוא טוב שם הבדלח ואבן השהם",
+   "literal": "And the gold of that land is good; there is the bedolach and the shoham stone.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "ושםהנהר השני גיחון הוא הסובב את כלארץ כוש",
+   "literal": "And the name of the second river is Gichon; it is the one that surrounds all the land of Kush.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ושם הנהר השלישי חדקל הוא ההלך קדמת",
+   "literal": "And the name of the third river is Chiddekel; it is the one that goes east",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "אשור והנהר הרביעי הוא פרת",
+   "literal": "of Ashur; and the fourth river, it is Perat.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "ויקח יהוה אלהים אתהאדם וינחהו בגןעדן לעבדה ולשמרה",
+   "literal": "And Hashem Elokim took the man and placed him in the garden of Eden to work it and to guard it.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "ויצו יהוה אלהים עלהאדם לאמר מכל עץהגן אכל תאכל",
+   "literal": "And Hashem Elokim commanded upon the man, saying, From every tree of the garden you may surely eat.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ומעץ הדעת טוב ורע לא תאכל ממנו",
+   "literal": "And from the tree of the knowledge of good and evil, you shall not eat from it,",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "כי ביום אכלך ממנו מות תמות",
+   "literal": "for on the day you eat from it you shall surely die.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלהים לאטוב היות האדם לבדו",
+   "literal": "And Hashem Elokim said, Not good is the man being alone;",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "אעשהלו עזר כנגדו",
+   "literal": "I will make for him a helper opposite him.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויצר יהוה אלהים מןהאדמה כלחית השדה ואת",
+   "literal": "And Hashem Elokim formed from the ground every beast of the field and",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "כלעוף השמים ויבא אלהאדם לראות מהיקראלו וכל",
+   "literal": "every fowl of the heavens, and He brought it to the man to see what he would call it, and all",
+   "note": ""
+  },
+  {
+   "id": "18.2",
+   "unit": "18",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "אשר יקראלו האדם נפש חיה הוא שמו",
+   "literal": "that the man would call it, a living soul, that is its name.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא האדם שמות לכלהבהמה ולעוף השמים ולכל",
+   "literal": "And the man called names to all the cattle and to the fowl of the heavens and to every",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "חית השדה ולאדם לאמצא עזר כנגדו",
+   "literal": "beast of the field; and for Adam he did not find a helper opposite him.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויפל יהוה אלהים  תרדמה עלהאדם ויישן",
+   "literal": "And Hashem Elokim cast a deep sleep upon the man, and he slept,",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "ויקח אחת מצלעתיו ויסגר בשר תחתנה",
+   "literal": "and He took one of his sides and closed flesh in its place.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויבן יהוה אלהים  אתהצלע אשרלקח מןהאדם",
+   "literal": "And Hashem Elokim built the side which He had taken from the man",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 10,
+   "he": "לאשה ויבאה אלהאדם",
+   "literal": "into a woman, and He brought her to the man.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר האדם זאת הפעם עצם מעצמי ובשר",
+   "literal": "And the man said, This time it is bone from my bones and flesh",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "מבשרי לזאת יקרא אשה כי מאיש לקחהזאת",
+   "literal": "from my flesh; this shall be called Ishah, for from Ish this was taken.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 9,
+   "he": "עלכן יעזבאיש אתאביו ואתאמו ודבק באשתו והיו לבשר אחד",
+   "literal": "Therefore a man shall leave his father and his mother and cleave to his wife, and they shall become one flesh.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו שניהם ערומים האדם ואשתו ולא יתבששו",
+   "literal": "And the two of them were naked, the man and his wife, and they were not ashamed.",
+   "note": ""
+  }
+ ]
+}

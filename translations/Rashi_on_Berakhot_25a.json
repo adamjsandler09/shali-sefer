@@ -1,0 +1,614 @@
+{
+ "ref": "Rashi on Berakhot 25a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לתפלה – צריך הוא להראות את",
+   "literal": "But for Tefillah – he needs to show",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "עצמו כעומד לפני המלך ולעמוד באימה אבל",
+   "literal": "himself as standing before the King and to stand in awe, but",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 19,
+   "he": "ק\"ש אינו מדבר לפני המלך:",
+   "literal": "in Kriyas Shema he is not speaking before the King:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "הדרוקן – חולי המצבה את הכרס:",
+   "literal": "Dropsy – a sickness that swells the belly:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "סילון – של מי רגלים:",
+   "literal": "A pipe – of urine:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "ירקון – חולי ששמו גלניצ\"ה:",
+   "literal": "Jaundice – a sickness whose name is glanitse:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ידיו בבית הכסא – מחיצה יש בינו",
+   "literal": "His hands in the bathroom – there is a partition between him",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 15,
+   "he": "לבין בית הכסא ופשט ידיו לפנים מן המחיצה:",
+   "literal": "and the bathroom, and he stretched his hands inside the partition:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כל הנשמה – הפה והחוטם בכלל ההילול",
+   "literal": "\"All the soul\" – the mouth and the nose are included in the praise,",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "ולא שאר אברים:",
+   "literal": "and not the other limbs:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "שיש לו עיקר – שהצואה מונחת שם",
+   "literal": "That has substance – that the excrement lies there",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "ומסרחת ושאין לו עיקר הפחת רוח:",
+   "literal": "and stinks; and that has no substance – passing of wind:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מרחיק ד' אמות – מן העיקר ואע\"פ",
+   "literal": "He distances four amos – from the substance, and even though",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 16,
+   "he": "שהריח בא אליו וכגון שהיא לאחוריו שאינו רואה אותה:",
+   "literal": "the smell comes to him, and such as where it is behind him, that he does not see it:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ממקום שפסק הריח – שהריח כלה שם:",
+   "literal": "From the place where the smell stopped – that the smell ends there:",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 15,
+   "he": "לא כנגד צואת אדם כו' ואע\"פ שאין ריח:",
+   "literal": "Not opposite human excrement etc. – and even though there is no smell:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "לא כנגד צואת אדם כו' – ואע\"פ שאין ריח:",
+   "literal": "Not opposite human excrement etc. – and even though there is no smell:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לית הלכתא כי הא מתניתא – דלעיל",
+   "literal": "The halachah is not like this baraita – above,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דאסר צואת כלבים וחזירים בשאין בהם עורות:",
+   "literal": "which forbade the excrement of dogs and pigs where there are no hides in them:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "בזמן שיש בהן עורות – אצואת כלבים",
+   "literal": "At a time that there are hides in them – it stands on the excrement of dogs",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "וחזירים קאי שדרכן לתתן בעבוד העורות אבל",
+   "literal": "and pigs, which it is the way to put in the tanning of hides; but",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "צואת אדם אפי' בלא עורות שהרי אין",
+   "literal": "human excrement, even without hides, for it is not",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 29,
+   "he": "דרכן לתתן שם הלכך ע\"כ בלא עורות קאמר:",
+   "literal": "their way to put it there; therefore perforce it speaks without hides:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "שאין לו עיקר – הפחת רוח:",
+   "literal": "That has no substance – passing of wind:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "ציפי – מחצלות של בית המדרש:",
+   "literal": "Mats – mats of the beis midrash:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "דהני גנו והני גרסי – ואע\"פ שדרך הישנים להפיח:",
+   "literal": "That these sleep and these study – and even though the way of sleepers is to pass wind:",
+   "note": ""
+  },
+  {
+   "id": "7_3.0",
+   "unit": "7_3",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "וה\"מ לגרסא – משום דלא אפשר:",
+   "literal": "And these words are for study – because it is not possible:",
+   "note": ""
+  },
+  {
+   "id": "7_4.0",
+   "unit": "7_4",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "אבל לק\"ש – יצא לחוץ ויקרא:",
+   "literal": "But for Kriyas Shema – he should go outside and read:",
+   "note": ""
+  },
+  {
+   "id": "7_5.0",
+   "unit": "7_5",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לדידיה – הפיח הוא עצמו ממתין",
+   "literal": "But for himself – if he himself passed wind, he waits",
+   "note": ""
+  },
+  {
+   "id": "7_5.1",
+   "unit": "7_5",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "עד שיכלה הריח:",
+   "literal": "until the smell is gone:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "צואה עוברת – אדם שנושאי' לפניו גרף",
+   "literal": "Passing excrement – a person before whom they carry a pot",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "של רעי להעבירו:",
+   "literal": "of feces to pass it by:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "מותר לקרות – וא\"צ להפסיק:",
+   "literal": "It is permitted to read – and he need not interrupt:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הטמא עומד תחת האילן – ולא בנושא",
+   "literal": "The tamei one stands under the tree – and it does not stand on one who carries",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "את המת קאי דמת לא שנא עומד",
+   "literal": "the dead, for with the dead, no difference standing,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "ול\"ש יושב ול\"ש הולך אהל הוא וגבי",
+   "literal": "no difference sitting, no difference walking, it is a tent; and regarding",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "מצורע קתני לה בת\"כ דגלי ביה רחמנא",
+   "literal": "a metzora it teaches it in Toras Kohanim, for the Merciful One revealed regarding him",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "ישיבה דכתיב בדד ישב מחוץ למחנה מושבו.",
+   "literal": "sitting, as it is written \"alone he shall sit, outside the camp is his dwelling\";",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "[מושבו] טמא. מכאן אמרו עומד נמי כיושב",
+   "literal": "[his dwelling] is tamei. From here they said standing too is like sitting,",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 48,
+   "he": "דמי דקביע אבל מהלך לא קביע:",
+   "literal": "for it is fixed, but walking is not fixed:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אבן המנוגעת – הרי היא כמצורע שהקישה",
+   "literal": "A stone with tzaraas – it is like a metzora, for the verse",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הכתוב זאת התורה לכל נגע הצרעת ולנתק",
+   "literal": "compared it: \"this is the law for every plague of tzaraas and for the scall",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 19,
+   "he": "ולצרעת הבגד ולבית (ויקרא י״ד:נ״ד-נ״ה):",
+   "literal": "and for the tzaraas of the garment and for the house\" (Vayikra 14:54-55):",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "פשיטא – דפי חזיר אינו בלא צואה:",
+   "literal": "It is obvious – that the mouth of a pig is not without excrement:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "בבית מותר – דאין דרך להניח צואה בבית:",
+   "literal": "In the house it is permitted – for it is not the way to leave excrement in the house:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לא אסרה תורה – במי רגלים לקרות",
+   "literal": "The Torah only forbade – with urine, to read,",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "אלא כנגד עמוד הקלוח בלבד:",
+   "literal": "except opposite the column of the stream alone:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "ויצאת שמה חוץ – ולא הצריכו כסוי וכתיב וכסית:",
+   "literal": "\"And you shall go out there outside\" – and they did not require covering, and it is written \"and you shall cover\":",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "עד כמה – ישהו על גבי קרקע ויהא אסור:",
+   "literal": "How long – will they remain on the ground and it be forbidden:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "שרא ליה מריה – מחול לו רבונו",
+   "literal": "May his Master forgive him – his Master forgive him,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "דודאי שקר העיד משמיה דרב:",
+   "literal": "for certainly he testified falsely in the name of Rav:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "היבשה נפרכת היא יותר מן הלחה:",
+   "literal": "The dry one crumbles more than the moist one:",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "קרמו – לשון קרום טיל\"א כלומר גלד מעט:",
+   "literal": "Formed a crust – a term of crust, teile, that is to say a little scab:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "איכא דאמרי – חומרא היא אף ע\"פ",
+   "literal": "Some say – it is a stringency; even though",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 16,
+   "he": "שאם זורקה נפרכת הואיל ואינה נפרכת מגלגול לחה היא:",
+   "literal": "if he throws it, it crumbles, since it does not crumble by rolling, it is moist:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אי מפלאי אפלויי – אם יש בה",
+   "literal": "If it is cracked – if there are in it",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 12,
+   "he": "סדקים סדקים יבשה היא ושרי:",
+   "literal": "cracks upon cracks, it is dry and permitted:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "מאי הוי עלה – דמי רגלים:",
+   "literal": "What came of it – of urine:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "נבלעו – בארץ:",
+   "literal": "Were absorbed – into the ground:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "יבשו – על גבי אבנים בחמה:",
+   "literal": "Dried – on stones in the sun:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "ref": "Rashi on Berakhot 3b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "בחדתי – שנפלה מחדש שהחומה שלה נפלה ועודנה בחזקתה:",
+   "literal": "Newly – that it fell recently, that its wall fell and it is still in its presumed state:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "חשד נמי ליכא – דתנן (במסכת קדושין",
+   "literal": "There is also no suspicion – for we learned (in Tractate Kiddushin",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 15,
+   "he": "דף פ:) אבל אשה מתיחדת עם שני אנשים:",
+   "literal": "80b): but a woman may be secluded with two men:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "בתרי ופריצי – דאמרינן התם לא שנו אלא בכשרים:",
+   "literal": "With two who are dissolute – for we say there: they only taught this regarding proper people:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "במקומן חיישינן – במקום שהם מצויין תדיר",
+   "literal": "In their place we are concerned – in the place where they are found regularly",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "חיישינן אפילו בתרי:",
+   "literal": "we are concerned even with two:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "בדברא – בשדה:",
+   "literal": "B'dabra – in the field:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "קדמו עיני אשמורות – אלמא חצות לילה",
+   "literal": "My eyes preceded the watches – evidently midnight,",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה דוד עומד שתי משמרות יש בהם:",
+   "literal": "when David would rise, has two watches in it:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי נתן – אמר לך האי קדמו",
+   "literal": "And Rabbi Nasan – will tell you, this \"my eyes",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "עיני אשמורות דקאמר דוד קדמו לשאר מלכים",
+   "literal": "preceded the watches\" that David says, he preceded the other kings,",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 23,
+   "he": "קאמר שדרכן לעמוד בשלש שעות ביום בתחלת שעה שלישית:",
+   "literal": "he means, whose way is to rise at three hours into the day, at the beginning of the third hour:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "שית דליליא – חצות לילה הוי שש שעות:",
+   "literal": "Six of the night – midnight is six hours:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותרתי דיממא – ששאר מלכים ישנים הוו",
+   "literal": "And two of the day – for the other kings were sleeping, it is",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "להו תרתי משמרות של שמונה שעות:",
+   "literal": "for them two watches of eight hours:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לדבר הלכה – אסור לספר לפניו",
+   "literal": "Rather, regarding a matter of halachah – it is forbidden to relate before him,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "שהכל חייבין לספר בהן והמת דומם והוה",
+   "literal": "for all are obligated to relate them, and the dead is silent, and it is",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "ליה לועג לרש חרף עושהו (משלי י״ז:ה׳):",
+   "literal": "\"one who mocks the poor blasphemes his Maker\" (Mishlei 17:5):",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אבל מילי דעלמא – שאין גנאי למחריש",
+   "literal": "But mundane matters – for there is no disgrace to one who is silent",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "בהן לית לן בה:",
+   "literal": "about them, we have no problem with it:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "מאורתא – מתחלת הלילה:",
+   "literal": "M'urta – from the beginning of the night:",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "בנשף בערב יום – בהעריב היום קרוי נשף:",
+   "literal": "\"In the neshef, in the evening of the day\" – when the day becomes evening it is called neshef:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "ה\"ק – קרא דחצות לילה:",
+   "literal": "This is what it means – the verse of midnight:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "מעולם לא עבר עלי חצות לילה בשינה",
+   "literal": "Never did midnight pass over me in sleep",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 12,
+   "he": "– שקודם לכן הייתי עומד:",
+   "literal": "– for before that I would rise:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מתנמנם כסוס – עוסק בתורה כשהוא מתנמנם.",
+   "literal": "Dozing like a horse – he occupies himself in Torah while dozing,",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 16,
+   "he": "כסוס הזה שאינו נרדם לעולם אלא מתנמנם ונעור תמיד:",
+   "literal": "like this horse which never falls into deep sleep, but dozes and wakes constantly:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "בשירות ותשבחות – והכי מפרש בההוא קרא",
+   "literal": "With songs and praises – and so it explains in that verse,",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 10,
+   "he": "להודות לך וגו':",
+   "literal": "\"to give thanks to You,\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "למחרתם – ליום מחרת של חנייתם שם:",
+   "literal": "L'mochorasam – on the day after their encampment there:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג אי הכי לכתוב מהנשף ועד הנשף",
+   "literal": "This is the reading: If so, let it write \"from the neshef until the neshef\"",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "או מהערב ועד הערב אלא אמר רב",
+   "literal": "or \"from the evening until the evening.\" Rather, said Rav",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 18,
+   "he": "אשי תרי נשפי הוו:",
+   "literal": "Ashi: there are two neshafim:",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "נשף יממא – קפץ ועלה כמו לנשוף",
+   "literal": "Neshef of the day – it jumped and rose, like \"lanshof",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 10,
+   "he": "מדוכתיה (מגילה ג.)",
+   "literal": "from its place\" (Megillah 3a),",
+   "note": ""
+  },
+  {
+   "id": "25_0.2",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 10,
+   "to": 19,
+   "he": "כמו האי בוקא דאטמא דשף מדוכתיה טרפה (חולין מב:):",
+   "literal": "like this \"the hip socket that shaf from its place is treif\" (Chullin 42b):",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ואתא איהו ואמר כחצות – לפי שלא",
+   "literal": "And he came and said \"around midnight\" – because he",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 15,
+   "he": "היה יודע לכוין השעה ולהעמיד דבריו בשעת המאורע:",
+   "literal": "did not know how to pinpoint the hour and establish his words at the time of the event:",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "כנור היה תלוי למעלה ממטתו – ונקביו",
+   "literal": "A harp was hanging above his bed – and its holes",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "לצד צפון כיון שהגיע חצות הלילה רוח",
+   "literal": "toward the north; once midnight arrived, the north wind",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "צפונית מנשבת בו דאמר מר (בב\"ב כה.)",
+   "literal": "would blow into it, for the master said (Bava Basra 25a):",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "ארבע רוחות מנשבות בכל יום ויום שש",
+   "literal": "four winds blow every single day; the first six",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 28,
+   "to": 35,
+   "he": "שעות ראשונות של יום מנשבת רוח מזרחית",
+   "literal": "hours of the day the east wind blows,",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 35,
+   "to": 42,
+   "he": "מהלוך החמה ושש אחרונות רוח דרומית ובתחלת",
+   "literal": "by the course of the sun, and the last six the south wind, and at the beginning of",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 42,
+   "to": 49,
+   "he": "הלילה רוח מערבית ובחצות הלילה רוח צפונית:",
+   "literal": "the night the west wind, and at midnight the north wind:",
+   "note": ""
+  },
+  {
+   "id": "28_1.0",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "אין הבור מתמלא מחוליתו – העוקר חוליא",
+   "literal": "A pit is not filled from its own clods – one who uproots a clod",
+   "note": ""
+  },
+  {
+   "id": "28_1.1",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "מבור כרוי וחוזר ומשליכו לתוכו אין מתמלא",
+   "literal": "from a dug pit and throws it back into it, it is not filled",
+   "note": ""
+  },
+  {
+   "id": "28_1.2",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "בכך. אף כאן אם אין אתה מכין",
+   "literal": "by this. So too here, if you do not provide",
+   "note": ""
+  },
+  {
+   "id": "28_1.3",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "לעניים שבנו מזונות ממקום אחר אין אנו",
+   "literal": "for the poor among us sustenance from another place, we are not",
+   "note": ""
+  },
+  {
+   "id": "28_1.4",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 28,
+   "to": 32,
+   "he": "יכולין לפרנסם משל עצמנו:",
+   "literal": "able to support them from our own:",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "יועצים באחיתופל – איזה הדרך ילכו והיאך",
+   "literal": "They take counsel with Achitofel – which way they should go and how",
+   "note": ""
+  },
+  {
+   "id": "29_0.1",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "יציבו מצב ומשחית וטכסיסי מארב מלחמה:",
+   "literal": "they should set up a garrison and destroyers and tactics of ambush in war:",
+   "note": ""
+  },
+  {
+   "id": "29_1.0",
+   "unit": "29_1",
+   "seg": 29,
+   "from": 0,
+   "to": 9,
+   "he": "ונמלכין בסנהדרין – נוטלין מהם רשות כדי שיתפללו עליהם:",
+   "literal": "And they consult the Sanhedrin – they take permission from them so that they pray for them:",
+   "note": ""
+  },
+  {
+   "id": "29_2.0",
+   "unit": "29_2",
+   "seg": 29,
+   "from": 0,
+   "to": 6,
+   "he": "ושואלין באורים ותומי' – אם יצליחו:",
+   "literal": "And they ask the Urim v'Tumim – whether they will succeed:",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג מאי קרא ואחרי אחיתופל בניהו בן",
+   "literal": "This is the reading: What is the verse? \"And after Achitofel was Benayahu ben",
+   "note": ""
+  },
+  {
+   "id": "30_0.1",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 7,
+   "to": 16,
+   "he": "יהוידע ואביתר ושר צבא למלך יואב אחיתופל זה יועץ:",
+   "literal": "Yehoyada and Evyasar, and the general of the king's army was Yoav.\" Achitofel – this is the adviser:",
+   "note": ""
+  }
+ ]
+}

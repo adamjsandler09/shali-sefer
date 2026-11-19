@@ -1,0 +1,554 @@
+{
+ "ref": "Genesis 5",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "זה ספר * (בספרי תימן ס פר",
+   "literal": "This is the book",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בסמ״ך גדולה) תולדת אדם ביום ברא אלהים",
+   "literal": "of the generations of Adam; on the day Elokim created",
+   "note": ""
+  },
+  {
+   "id": "0.2",
+   "unit": "0",
+   "seg": 0,
+   "from": 14,
+   "to": 19,
+   "he": "אדם בדמות אלהים עשה אתו",
+   "literal": "man, in the likeness of Elokim He made him.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "זכר ונקבה בראם ויברך אתם ויקרא אתשמם",
+   "literal": "Male and female He created them, and He blessed them, and He called their name",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "אדם ביום הבראם",
+   "literal": "Adam, on the day they were created.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי אדם שלשים ומאת שנה ויולד בדמותו",
+   "literal": "And Adam lived a hundred and thirty years, and he begot in his likeness,",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "כצלמו ויקרא אתשמו שת",
+   "literal": "according to his image, and he called his name Shes.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו ימיאדם אחרי הולידו אתשת שמנה מאת",
+   "literal": "And the days of Adam after he begot Shes were eight hundred",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "שנה ויולד בנים ובנות",
+   "literal": "years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימי אדם אשרחי תשע מאות שנה",
+   "literal": "And all the days of Adam which he lived were nine hundred years",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "ושלשים שנה וימת {ס}",
+   "literal": "and thirty years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויחישת חמש שנים ומאת שנה ויולד אתאנוש",
+   "literal": "And Shes lived five years and a hundred years, and he begot Enosh.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויחישת אחרי הולידו אתאנוש שבע שנים ושמנה",
+   "literal": "And Shes lived after he begot Enosh seven years and eight",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "מאות שנה ויולד בנים ובנות",
+   "literal": "hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימישת שתים עשרה שנה ותשע מאות",
+   "literal": "And all the days of Shes were twelve years and nine hundred",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "שנה וימת {ס}",
+   "literal": "years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ויחי אנוש תשעים שנה ויולד אתקינן",
+   "literal": "And Enosh lived ninety years, and he begot Keinan.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי אנוש אחרי הולידו אתקינן חמש עשרה",
+   "literal": "And Enosh lived after he begot Keinan fifteen",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "שנה ושמנה מאות שנה ויולד בנים ובנות",
+   "literal": "years and eight hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימי אנוש חמש שנים ותשע מאות",
+   "literal": "And all the days of Enosh were five years and nine hundred",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "שנה וימת {ס}",
+   "literal": "years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "ויחי קינן שבעים שנה ויולד אתמהללאל",
+   "literal": "And Keinan lived seventy years, and he begot Mahalalel.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי קינן אחרי הולידו אתמהללאל ארבעים שנה",
+   "literal": "And Keinan lived after he begot Mahalalel forty years",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "ושמנה מאות שנה ויולד בנים ובנות",
+   "literal": "and eight hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימי קינן עשר שנים ותשע מאות",
+   "literal": "And all the days of Keinan were ten years and nine hundred",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "שנה וימת {ס}",
+   "literal": "years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "ויחי מהללאל חמש שנים וששים שנה ויולד אתירד",
+   "literal": "And Mahalalel lived five years and sixty years, and he begot Yered.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי מהללאל אחרי הולידו אתירד שלשים שנה",
+   "literal": "And Mahalalel lived after he begot Yered thirty years",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "ושמנה מאות שנה ויולד בנים ובנות",
+   "literal": "and eight hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימי מהללאל חמש ותשעים שנה ושמנה",
+   "literal": "And all the days of Mahalalel were five and ninety years and eight",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "מאות שנה וימת {ס}",
+   "literal": "hundred years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "ויחיירד שתים וששים שנה ומאת שנה ויולד אתחנוך",
+   "literal": "And Yered lived two and sixty years and a hundred years, and he begot Chanoch.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויחיירד אחרי הולידו אתחנוך שמנה מאות שנה",
+   "literal": "And Yered lived after he begot Chanoch eight hundred years,",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 10,
+   "he": "ויולד בנים ובנות",
+   "literal": "and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימיירד שתים וששים שנה ותשע מאות",
+   "literal": "And all the days of Yered were two and sixty years and nine hundred",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "שנה וימת {ס}",
+   "literal": "years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי חנוך חמש וששים שנה ויולד אתמתושלח",
+   "literal": "And Chanoch lived five and sixty years, and he begot Mesushelach.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויתהלך חנוך אתהאלהים אחרי הולידו אתמתושלח שלש",
+   "literal": "And Chanoch walked with the Elokim after he begot Mesushelach three",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "מאות שנה ויולד בנים ובנות",
+   "literal": "hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי כלימי חנוך חמש וששים שנה ושלש מאות שנה",
+   "literal": "And all the days of Chanoch were five and sixty years and three hundred years.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 8,
+   "he": "ויתהלך חנוך אתהאלהים ואיננו כילקח אתו אלהים {ס}",
+   "literal": "And Chanoch walked with the Elokim, and he was not, for Elokim took him.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "ויחי מתושלח שבע ושמנים שנה ומאת שנה ויולד אתלמך",
+   "literal": "And Mesushelach lived seven and eighty years and a hundred years, and he begot Lemech.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי מתושלח אחרי הולידו אתלמך שתים ושמונים",
+   "literal": "And Mesushelach lived after he begot Lemech two and eighty",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "שנה ושבע מאות שנה ויולד בנים ובנות",
+   "literal": "years and seven hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו כלימי מתושלח תשע וששים שנה ותשע",
+   "literal": "And all the days of Mesushelach were nine and sixty years and nine",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 11,
+   "he": "מאות שנה וימת {ס}",
+   "literal": "hundred years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "ויחילמך שתים ושמנים שנה ומאת שנה ויולד בן",
+   "literal": "And Lemech lived two and eighty years and a hundred years, and he begot a son.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אתשמו נח לאמר זה ינחמנו ממעשנו",
+   "literal": "And he called his name Noach, saying, This one will comfort us from our work",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 13,
+   "he": "ומעצבון ידינו מןהאדמה אשר אררה יהוה",
+   "literal": "and from the pain of our hands, from the ground which Hashem has cursed.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויחילמך אחרי הולידו אתנח חמש ותשעים שנה",
+   "literal": "And Lemech lived after he begot Noach five and ninety years",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "וחמש מאת שנה ויולד בנים ובנות",
+   "literal": "and five hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כלימילמך שבע ושבעים שנה ושבע מאות",
+   "literal": "And all the days of Lemech were seven and seventy years and seven hundred",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 10,
+   "he": "שנה וימת {ס}",
+   "literal": "years, and he died.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 9,
+   "he": "ויהינח בןחמש מאות שנה ויולד נח אתשם אתחם ואתיפת",
+   "literal": "And Noach was a son of five hundred years, and Noach begot Shem, Cham, and Yefes.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "ref": "Rashi on Berakhot 14b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וה' אלהים אמת – לכך אין מפסיקין",
+   "literal": "\"And Hashem God is truth\" – therefore one does not interrupt",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "בין אני ה' אלהיכם לאמת:",
+   "literal": "between \"Ani Hashem Elokeichem\" and \"Emes.\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כל אמת אמת תפסיה להאי – ריהטא",
+   "literal": "Every \"emes\" – \"emes\" grabbed this one – the running",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "של אמת תפסתו לזה:",
+   "literal": "of \"emes\" grabbed this one.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הא שמעתתא – דרב שמואל בר יהודה",
+   "literal": "This teaching – of Rav Shmuel bar Yehuda,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "אמר אמרי במערבא וכו'.",
+   "literal": "who said: they say in the West etc.",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "ק\"ש של ערבית אין קורין בה פרשת",
+   "literal": "Kriyas Shema of Arvis, one does not read in it the parsha",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 18,
+   "to": 25,
+   "he": "ציצית כולה לפי שאין מצות ציצית בלילה",
+   "literal": "of tzitzis entirely, since there is no mitzvah of tzitzis at night,",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 25,
+   "to": 32,
+   "he": "אבל מתחילין אותה ומפסיקים בה ומדלגים ואומרים",
+   "literal": "but they begin it and interrupt in it and skip and say",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 32,
+   "to": 36,
+   "he": "אני ה' אלהיכם אמת:",
+   "literal": "\"Ani Hashem Elokeichem emes.\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "לא יתחיל – אין צריך להתחיל ויאמר ערבית:",
+   "literal": "He should not begin – he need not begin \"Vayomer\" at Arvis.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "אתחולי מתחלינן – דהא מתחלי במערבא:",
+   "literal": "We do begin – for they begin in the West.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "אמר אני ה' אלהיכם – דהיינו פרשת ציצית:",
+   "literal": "He said \"Ani Hashem Elokeichem\" – which is the parsha of tzitzis.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "צריך לומר אמת – כדכתיב וה' אלהים אמת:",
+   "literal": "He must say \"emes\" – as it is written \"And Hashem God is truth.\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "והא בעי לאדכורי יציאת מצרים – דתנן",
+   "literal": "But he needs to mention the Exodus from Egypt – for we learned",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "(לעיל ברכות ד' יב:)",
+   "literal": "(above Berakhot 12b):",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 11,
+   "to": 18,
+   "he": "מזכירין יציאת מצרים בלילות ואי לא אמר",
+   "literal": "one mentions the Exodus from Egypt at night; and if he did not say",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 18,
+   "to": 25,
+   "he": "אמת ואמונה ולא אמר פרשת ציצית היכי",
+   "literal": "\"Emes v'emunah\" and did not say the parsha of tzitzis, how",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 25,
+   "to": 28,
+   "he": "מדכר יציאת מצרים:",
+   "literal": "does he mention the Exodus from Egypt?",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ושרנו לך – מי כמכה באלים וגו'",
+   "literal": "\"And we sang to You\" – \"Who is like You among the mighty\" etc.,",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "מלכותך ראו בניך עד גאל ישראל והשכיבנו:",
+   "literal": "\"Your kingship Your children saw,\" until \"Who redeemed Yisrael,\" and \"Hashkiveinu.\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "שזה ללמוד – ודברת בם:",
+   "literal": "That this is to learn – \"and you shall speak of them.\"",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וזה ללמד – ולמדתם אותם את בניכם",
+   "literal": "And this is to teach – \"and you shall teach them to your children,\"",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "ואם לא למד תחלה היאך ילמד את בניו:",
+   "literal": "and if he did not learn first, how will he teach his children?",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "וזה לעשות – ויאמר אין בה אלא עשייה:",
+   "literal": "And this is to do – \"Vayomer\" has in it only doing.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "וקשרתם – דתפילין:",
+   "literal": "And you shall bind – of tefillin.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "וכתבתם – דמזוזה עשייה היא:",
+   "literal": "And you shall write – of mezuzah, it is doing.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "רב משי ידי – פעם אחת ראוהו שעשה כן:",
+   "literal": "Rav washed his hands – once they saw him do so.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "והיכי עביד הכי – שהקדים ק\"ש לתפילין:",
+   "literal": "And how did he do this – that he put Kriyas Shema before tefillin.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "כוך – קבר שחופרין בקירות מערה ארכו",
+   "literal": "A niche – a grave that they dig in the walls of a cave, its length",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "ד' ורחבו ז' טפחים:",
+   "literal": "four and its width seven tefachim.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "פטור מק\"ש – דהעוסק במצוה פטור מן",
+   "literal": "Exempt from Kriyas Shema – for one engaged in a mitzvah is exempt from",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "המצוה כדאמרינן בפ\"ק (ד' יא.)",
+   "literal": "the mitzvah, as we say in the first perek (11a):",
+   "note": ""
+  },
+  {
+   "id": "15_3.2",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 12,
+   "to": 17,
+   "he": "בשבתך בביתך פרט לעוסק במצוה:",
+   "literal": "\"when you sit in your house,\" excluding one engaged in a mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וסיפא בתרתי – והכי קאמר אם שנים",
+   "literal": "And the end of it is with two – and this is what it means: if they are two,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "הם מניח את חבירו חופר והוא עולה",
+   "literal": "he leaves his fellow digging and he goes up",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "ומקיים מצות ק\"ש ותפילין ותפלה וחוזר למלאכה",
+   "literal": "and fulfills the mitzvah of Kriyas Shema and tefillin and Tefillah, and returns to the work,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "וחבירו יעלה ויניח תפילין ויקרא ק\"ש ויתפלל:",
+   "literal": "and his fellow goes up and puts on tefillin and reads Kriyas Shema and prays.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 5,
+   "he": "מ\"מ – תפילין קודמים לק\"ש:",
+   "literal": "In any case – tefillin precede Kriyas Shema.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "עול מצות – דהנחת תפילין עול מצוה הוא:",
+   "literal": "The yoke of mitzvos – for putting on tefillin is the yoke of a mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "קריאה לקריאה – שמע שהוא קבלת מלכות",
+   "literal": "Reading before reading – Shema, which is acceptance of the kingdom",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 15,
+   "he": "שמים לוהיה אם שמוע שהוא קבלת עול מצות:",
+   "literal": "of Heaven, before \"V'haya im shamoa,\" which is acceptance of the yoke of mitzvos.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "ומקדים – משכים:",
+   "literal": "And he does first – he rises early.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "ומברך – על התורה:",
+   "literal": "And blesses – on the Torah.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ומתני פרקין – אלמא מקדים הוא לעסוק",
+   "literal": "And teaches our perek – evidently he does first to engage",
+   "note": ""
+  },
+  {
+   "id": "20_2.1",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "בתורה דהיינו עשייה דמצוה מקמי מלכות שמים:",
+   "literal": "in Torah, which is doing a mitzvah, before the kingdom of Heaven.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "שלוחא הוא דעוית – השליח קלקל שאיחר",
+   "literal": "It was the messenger who erred – the messenger spoiled it, for he was late",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "להביא לו תפילין מעיקרא והגיע זמן ק\"ש",
+   "literal": "to bring him tefillin at first, and the time of Kriyas Shema arrived,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "והוזקק לקרות כדי שלא יעבור הזמן וכי",
+   "literal": "and he was compelled to read so that the time not pass, and when",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 25,
+   "he": "מטי שלוחא דתפילין אנחינהו:",
+   "literal": "the messenger of the tefillin arrived he put them on.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 8,
+   "he": "כאלו מעיד עדות שקר בעצמו – לישנא מעליא:",
+   "literal": "As if he testifies false testimony about himself – a refined expression.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "כאילו הקריב עולה בלא מנחה – שחייבו",
+   "literal": "As if he offered an olah without a minchah – which",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "הכתוב להקריב עמה שנא' (במדבר כ״ח:ה׳) ועשירית",
+   "literal": "the verse obligated to offer with it, as it says (Bamidbar 28:5) \"And a tenth",
+   "note": ""
+  },
+  {
+   "id": "23_1.2",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "האיפה וגו' אף הקורא ואינו מקיים אינו",
+   "literal": "of an ephah\" etc.; so too one who reads and does not fulfill does not",
+   "note": ""
+  },
+  {
+   "id": "23_1.3",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 21,
+   "to": 24,
+   "he": "גומר את המצוה:",
+   "literal": "complete the mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "נסכים – הוא היין המתנסך על גבי",
+   "literal": "Libations – this is the wine poured upon",
+   "note": ""
+  },
+  {
+   "id": "23_2.1",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "המזבח אחר העולה והזבח כדכת' ונסכיה' חצי",
+   "literal": "the Mizbe'ach after the olah and the zevach, as it is written \"and their libations, half",
+   "note": ""
+  },
+  {
+   "id": "23_2.2",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "ההין וגו'(שם) וה\"ה דמצי למימ' כאילו הקריב",
+   "literal": "a hin\" etc. (ibid.); and the same is true that he could have said \"as if he offered",
+   "note": ""
+  },
+  {
+   "id": "23_2.3",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 21,
+   "to": 28,
+   "he": "עולה בלא מנחה ונסכים דהא עולה נמי",
+   "literal": "an olah without a minchah and libations,\" for an olah too",
+   "note": ""
+  },
+  {
+   "id": "23_2.4",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 28,
+   "to": 35,
+   "he": "טעונה נסכים אלא לישנא דקרא נקט עולה",
+   "literal": "requires libations, but it took the language of the verse: olah",
+   "note": ""
+  },
+  {
+   "id": "23_2.5",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 35,
+   "to": 38,
+   "he": "ומנחה זבח ונסכים:",
+   "literal": "and minchah, zevach and libations.",
+   "note": ""
+  }
+ ]
+}

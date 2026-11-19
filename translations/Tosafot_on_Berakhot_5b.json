@@ -1,0 +1,574 @@
+{
+ "ref": "Tosafot on Berakhot 5b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הא לן והא להו - פי' רש\"י",
+   "literal": "This is for us and this is for them – Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "לבני ארץ ישראל שצריכין שילוח חוץ לשלשה",
+   "literal": "for the people of Eretz Yisrael, who need sending outside the three",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 20,
+   "he": "מחנות לא הוו יסורין של אהבה.",
+   "literal": "camps, they are not sufferings of love.",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 27,
+   "he": "ותימא דשילוח מחנות לא היה נוהג אלא",
+   "literal": "And it is astonishing, for sending from the camps was only in practice",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 27,
+   "to": 33,
+   "he": "בזמן שהיובל נוהג ובתי ערי חומה.",
+   "literal": "at the time that the Yovel is in practice, and houses of walled cities.",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 33,
+   "to": 40,
+   "he": "ובימי האמוראין לא היה היובל נוהג כדאמרינן",
+   "literal": "And in the days of the Amoraim the Yovel was not in practice, as we say",
+   "note": ""
+  },
+  {
+   "id": "6_0.6",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 40,
+   "to": 45,
+   "he": "במסכת גיטין (פ\"ד דף לו.)",
+   "literal": "in Tractate Gittin (chapter 4, 36a),",
+   "note": ""
+  },
+  {
+   "id": "6_0.7",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 45,
+   "to": 52,
+   "he": "והיאך היה מדבר ר' יוחנן מדבר שלא",
+   "literal": "so how would Rabbi Yochanan speak of something that",
+   "note": ""
+  },
+  {
+   "id": "6_0.8",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 52,
+   "to": 55,
+   "he": "היה נוהג בימיו.",
+   "literal": "was not in practice in his days?",
+   "note": ""
+  },
+  {
+   "id": "6_0.9",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 55,
+   "to": 62,
+   "he": "וי\"מ הא לן והא להו לענין טומאה",
+   "literal": "And some explain \"this is for us and this is for them\" regarding tumah,",
+   "note": ""
+  },
+  {
+   "id": "6_0.10",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 62,
+   "to": 66,
+   "he": "שנזהרין בא\"י ולא בבבל:",
+   "literal": "for they are careful in Eretz Yisrael and not in Bavel:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "והאמר רבי יוחנן דין גרמא דעשיראה ביר",
+   "literal": "But did Rabbi Yochanan not say, \"This is the bone of my tenth son\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "- פי' רש\"י דלאדם חשוב כר' יוחנן",
+   "literal": "– Rashi explained, that for an important person like Rabbi Yochanan",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "מסתמא לא היו אלא יסורין של אהבה.",
+   "literal": "presumably they were only sufferings of love.",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ותימא דהא מסיק דהיכא דלא הוו ליה",
+   "literal": "And it is astonishing, for it concludes that where he did not have",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "בנים כלל לא הוו יסורין של אהבה",
+   "literal": "children at all, they are not sufferings of love,",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "והרי כמה צדיקים שלא היו להם בנים.",
+   "literal": "and there are many tzaddikim who did not have children.",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "ואי משום בנות ר' יוחנן נמי הוו",
+   "literal": "And if because of daughters – Rabbi Yochanan too had",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 56,
+   "he": "ליה בנות בפ' בתרא דקדושין (דף עא:)",
+   "literal": "daughters, in the last perek of Kiddushin (71b).",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 56,
+   "to": 63,
+   "he": "ונראה לפרש דהכי פריך והאמר ר' יוחנן",
+   "literal": "And it seems to explain that this is how he asks: but did Rabbi Yochanan not say,",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 63,
+   "to": 70,
+   "he": "דין גרמא וכו' אלמא מדהוה רגיל לנחם",
+   "literal": "\"This is the bone,\" etc.; evidently, since he was accustomed to console",
+   "note": ""
+  },
+  {
+   "id": "8_0.10",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 70,
+   "to": 77,
+   "he": "אחרים בכך ש\"מ דהוו יסורין של אהבה.",
+   "literal": "others with this, learn from it that they are sufferings of love.",
+   "note": ""
+  },
+  {
+   "id": "8_0.11",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 77,
+   "to": 86,
+   "he": "אבל אינו תלוי בכך שהצדיקים עצמם פעמים מעונים ביסורין:",
+   "literal": "But it does not depend on this, for tzaddikim themselves are sometimes afflicted with sufferings:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג לא כל אדם זוכה לשתי שלחנות",
+   "literal": "This is the reading: not every person merits two tables",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "- אבל אין לגרוס אין אדם זוכה",
+   "literal": "– but one should not read \"no person merits,\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "דהא כמה צדיקים זוכין לשתי שלחנות כגון",
+   "literal": "for many tzaddikim merit two tables, such as",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "רבי וכדאמרינן בפרק בתרא דהוריות (דף י:):",
+   "literal": "Rebbi, and as we say in the last perek of Horayos (10b):",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "דינא בלא דינא - הרבה צדיקים יש",
+   "literal": "A judgment without judgment – there are many tzaddikim",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "שלוקין בגופם ובממונם אלא הם היו יודעים",
+   "literal": "who are stricken in their body and their money, but they knew",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "שלא היה נותן שבישא לאריסיה והיו רוצים",
+   "literal": "that he did not give the branches to his sharecropper, and they wanted",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 26,
+   "he": "לרמוז לו שלא יעשה עוד:",
+   "literal": "to hint to him that he not do so again:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "שלא יהא דבר חוצץ בינו לבין הקיר",
+   "literal": "That there not be anything intervening between him and the wall",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "- אבל מלתא דקביעא כגון ארון ותיבה",
+   "literal": "– but a fixed thing, such as a cabinet or a chest,",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 17,
+   "he": "אין זה הפסק.",
+   "literal": "this is not an interruption.",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 17,
+   "to": 23,
+   "he": "אבל מטה נראה שאין זה קבוע:",
+   "literal": "But a bed, it seems that this is not fixed:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אימא סמוך למטתי - שלא היה",
+   "literal": "Rather, say \"near my bed\" – that he would not",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "עושה מלאכה עד שיתפלל.",
+   "literal": "do work until he prayed.",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 11,
+   "to": 18,
+   "he": "ורש\"י פירש אפילו ללמוד שאסור ללמוד קודם",
+   "literal": "And Rashi explained, even to learn, that it is forbidden to learn before",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 18,
+   "to": 23,
+   "he": "תפלה. ולא ידעתי מנא ליה.",
+   "literal": "Tefillah. And I do not know from where he has this.",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 23,
+   "to": 30,
+   "he": "אבל ראיה דשרי ללמוד קודם דלקמן בפרק",
+   "literal": "But there is a proof that it is permitted to learn before, for below in Perek",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 30,
+   "to": 37,
+   "he": "שני (ברכות דף יד ב) אמרינן דרב",
+   "literal": "Two (Berakhot 14b) we say that Rav",
+   "note": ""
+  },
+  {
+   "id": "20_1.6",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 37,
+   "to": 44,
+   "he": "מקדים ומשי ידיה ומברך ומתני פרקיה וקרי",
+   "literal": "would rise early and wash his hands and make a berachah and teach his perek, and read",
+   "note": ""
+  },
+  {
+   "id": "20_1.7",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 44,
+   "to": 50,
+   "he": "ק\"ש כי מטא זמן ק\"ש וכו':",
+   "literal": "Kriyas Shema when the time of Kriyas Shema arrived, etc.:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "כל הנותן מטתו בין צפון לדרום וכו'",
+   "literal": "Anyone who places his bed between north and south, etc.",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "- ולא בין מזרח למערב ודוקא כשישן",
+   "literal": "– and not between east and west, and specifically when he sleeps",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "עם אשתו מפני שהשכינה מצויה בין מזרח",
+   "literal": "with his wife, because the Shechinah is found between east",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "למערב והיה הדבר גנאי לשכב אצל אשתו",
+   "literal": "and west, and the matter would be disgraceful, to lie next to his wife",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 28,
+   "to": 34,
+   "he": "מפני התשמיש וכן משמע ומוכחי קראי:",
+   "literal": "for relations; and so it implies, and the verses prove:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "המתפלל ולא המתין את חבירו טורפין לו",
+   "literal": "One who prays and does not wait for his friend, they tear for him,",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "וכו' - פירש רבינו תם דזה היה",
+   "literal": "etc. – Rabbeinu Tam explained that this was",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 21,
+   "he": "להם בבתי כנסיות שלהם שהיו בשדה ולכך",
+   "literal": "for them in their shuls, which were in the field, and therefore",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 21,
+   "to": 24,
+   "he": "בלילה יש להמתין.",
+   "literal": "at night one should wait.",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 24,
+   "to": 31,
+   "he": "והר\"י היה מאחר תפלתו ומאריך עד שיצאו",
+   "literal": "And the Ri would delay his Tefillah and lengthen until they all",
+   "note": ""
+  },
+  {
+   "id": "24_0.5",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 31,
+   "to": 38,
+   "he": "כולם ואם בתוך כך היה שום אדם",
+   "literal": "went out, and if in the meantime any person",
+   "note": ""
+  },
+  {
+   "id": "24_0.6",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 38,
+   "to": 45,
+   "he": "בא בבית הכנסת היה מעיין בספר עד",
+   "literal": "came into the shul, he would look into a sefer until",
+   "note": ""
+  },
+  {
+   "id": "24_0.7",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 45,
+   "to": 51,
+   "he": "שגמרו תפלתם. ונאה להחמיר אף לנו:",
+   "literal": "they finished their Tefillah. And it is fitting to be stringent for us too:",
+   "note": ""
+  }
+ ]
+}

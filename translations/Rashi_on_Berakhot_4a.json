@@ -1,0 +1,844 @@
+{
+ "ref": "Rashi on Berakhot 4a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בניהו בן יהוידע זה סנהדרין – שהיה",
+   "literal": "Benayahu ben Yehoyada – this is the Sanhedrin – for he was",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "אב בית דין:",
+   "literal": "the Av Beis Din:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואביתר אלו אורים ותומים – שכל ימי",
+   "literal": "And Evyasar – these are the Urim v'Tumim – for all the days",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "דוד היה נשאל באביתר עד מלחמת אבשלום",
+   "literal": "of David he would inquire through Evyasar, until the war of Avshalom,",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "ששאל אביתר ולא עלתה לו ושאל צדוק",
+   "literal": "when Evyasar inquired and it did not work for him, and Tzadok inquired",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 21,
+   "to": 30,
+   "he": "ועלתה לו כדאמרי' בסדר עולם ונסתלק אז מן הכהונה:",
+   "literal": "and it worked for him, as we say in Seder Olam, and he was then removed from the kehunah:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וכן הוא אומר ובניהו בן יהוידע על",
+   "literal": "And so it says, \"And Benayahu ben Yehoyada was over",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "הכרתי ועל הפלתי – ראשון וקודם להם",
+   "literal": "the Kreisi and over the Pleisi\" – first and before them,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "שבתחילה נוטלים רשות ואח\"כ שואלים אם יצליחו:",
+   "literal": "for at first they take permission and afterward they ask whether they will succeed:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "שכורתים את דבריהם – שאומרים דברים קצובים",
+   "literal": "For they cut their words – for they say fixed",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "וגמורים שלא יפחתו ולא יוסיפו:",
+   "literal": "and complete words, that they not diminish and not add:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "שר צבא למלך יואב – להוליך אנשי המלחמה:",
+   "literal": "The general of the king's army was Yoav – to lead the men of war:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "מאי קרא – דכנור היה תלוי למעלה ממטתו ומעוררו:",
+   "literal": "What is the verse – that a harp was hanging above his bed and would wake him:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "עורה כבודי – אל תתכבדי בשינה כשאר מלכים:",
+   "literal": "Awake, my glory – do not honor yourself with sleep like other kings:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אעירה שחר – שאר מלכים השחר מעוררן",
+   "literal": "I will awaken the dawn – other kings, the dawn wakes them,",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "ואני מעורר את השחר:",
+   "literal": "and I wake the dawn:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שמא יטעו אצטגניני פרעה – אם אני",
+   "literal": "Lest Pharaoh's astrologers err – even if I",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "יודע לכוין השעה הם אינם יודעים לכוין",
+   "literal": "know how to pinpoint the hour, they do not know how to pinpoint",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "השעה וקודם שיגיע חצות יהו סבורים שהגיע",
+   "literal": "the hour, and before midnight arrives they will think it has arrived,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "ועדיין לא באה המכה ויאמרו משה בדאי",
+   "literal": "and the plague has not yet come, and they will say Moshe is a liar;",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "הוא הלכך טוב לאחוז לשון איני יודע:",
+   "literal": "therefore it is good to hold to the expression \"I do not know\":",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "דאמר מר – במסכת דרך ארץ:",
+   "literal": "For the master said – in Tractate Derech Eretz:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ותאחז – תהא נאחז ונכשל בדבריך:",
+   "literal": "And you will be caught – you will be caught and stumble in your words:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "תליסר נגהי ארבסר – ליל שעבר שלשה",
+   "literal": "The thirteenth turning into the fourteenth – the night that passed was the thirteenth,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "עשר ולמחרת יגיע ארבעה עשר:",
+   "literal": "and the next day will arrive the fourteenth:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ידי מלוכלכות בדם – שהנשים מראות לו",
+   "literal": "My hands are soiled with blood – for women show him",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "דם נדה אם טמא אם טהור שיש",
+   "literal": "blood of niddah, whether it is tamei or tahor, for there are",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 18,
+   "he": "מראות דם טהור באשה:",
+   "literal": "appearances of tahor blood in a woman:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ובשפיר – הוא עור הולד שהעצמות והגידים",
+   "literal": "And with a shefir – it is the skin of the fetus, in which the bones and sinews",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "והבשר נצורים בתוכו.",
+   "literal": "and flesh are formed.",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 10,
+   "to": 17,
+   "he": "ויש שפיר שהאשה יושבת עליו ימי טומאה",
+   "literal": "And there is a shefir over which the woman sits days of tumah",
+   "note": ""
+  },
+  {
+   "id": "8_1.3",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 17,
+   "to": 24,
+   "he": "וימי טהרה ואי זה זה המרוקם ובמס'",
+   "literal": "and days of taharah, and which is this? The formed one, and in Tractate",
+   "note": ""
+  },
+  {
+   "id": "8_1.4",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 24,
+   "to": 31,
+   "he": "נדה (דף כד ב) מפרש לה ויש",
+   "literal": "Niddah (24b) it explains it. And there is",
+   "note": ""
+  },
+  {
+   "id": "8_1.5",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 31,
+   "to": 38,
+   "he": "שפיר מלא מים ודם שאינו חשוב ולד",
+   "literal": "a shefir full of water and blood which is not considered a fetus,",
+   "note": ""
+  },
+  {
+   "id": "8_1.6",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 38,
+   "to": 44,
+   "he": "לישב עליו טומאת יולדת וימי טהרתה:",
+   "literal": "to sit over it the tumah of a woman after birth and her days of taharah:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ובשליא – דתנן (שם כו) אין שליא",
+   "literal": "And with a shilya – for we learned (there 26a): there is no shilya",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בלא ולד והוא כמין לבוש שהולד שוכב",
+   "literal": "without a fetus, and it is like a garment in which the fetus lies,",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "בתוכה וקורין ושטי\"דור בלע\"ז ותניא (שם) אין",
+   "literal": "and it is called vestidor in the vernacular. And it was taught (there): no",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "שליא פחותה מטפח ותחלתה כחוט של ערב",
+   "literal": "shilya is less than a tefach, and its beginning is like a thread of the woof",
+   "note": ""
+  },
+  {
+   "id": "8_2.4",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "וסופה כתורמוס והיו מביאין אותה לפניו לראות",
+   "literal": "and its end like a lupine, and they would bring it before him to see",
+   "note": ""
+  },
+  {
+   "id": "8_2.5",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "אם יש בה כשיעור ואם עשויה כדת",
+   "literal": "whether it has the measure and whether it is made according to the law",
+   "note": ""
+  },
+  {
+   "id": "8_2.6",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "שליא שנחזיקנה שהיה ולד בתוכה ונמוח ותשב",
+   "literal": "of a shilya, that we presume there was a fetus in it and it dissolved, and she sits",
+   "note": ""
+  },
+  {
+   "id": "8_2.7",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 49,
+   "to": 55,
+   "he": "עליו ימי טומאה וטהרה אם לאו:",
+   "literal": "over it days of tumah and taharah, or not:",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "זכיתי וחייבתי – שייך בדיני ממונות ודיני נפשו':",
+   "literal": "I acquitted and I convicted – pertains to monetary cases and capital cases:",
+   "note": ""
+  },
+  {
+   "id": "8_4.0",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "טמאתי וטהרתי – בהלכות טומאה וטהרה:",
+   "literal": "I declared tamei and I declared tahor – in the laws of tumah and taharah:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מפיבושת – [מפי בושת] בדברי הלכה היוצאין",
+   "literal": "Mefiboshes – [mipi boshes] in words of halachah that came out",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "מפיו היה בושת לדוד שפעמים שהיה טועה",
+   "literal": "of his mouth there was shame to David, for sometimes he would err",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 18,
+   "he": "והוא אומר לו טעית:",
+   "literal": "and he would tell him, \"You erred\":",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לפיכך – בזכות שהיה דוד מקטין עצמו",
+   "literal": "Therefore – in the merit that David would make himself small",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "זכה ויצא ממנו כלאב:",
+   "literal": "he merited and Kilav came out of him:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אלא דניאל שמו – במקום אחד אומר",
+   "literal": "Rather, Daniel was his name – in one place it says",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "(שמואל ב ג׳:ג׳) ומשנהו כלאב לאביגיל אשת",
+   "literal": "(Shmuel II 3:3) \"and his second was Kilav, of Avigayil the wife of",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "נבל וגו' ובמקום אחר אומר והשני דניאל",
+   "literal": "Naval,\" etc., and in another place it says \"and the second Daniel,",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 26,
+   "he": "לאביגיל בדברי הימים (א ג):",
+   "literal": "of Avigayil,\" in Divrei HaYamim (I 3):",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "שהיה מכלים פני מפיבושת – כל אב",
+   "literal": "For he would shame the face of Mefiboshes – kol av –",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "מכלים את הרב שהיה אב בהוראות:",
+   "literal": "he would shame the rav who was an av in rulings:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לולא האמנתי לראות בטוב ה' – כבר",
+   "literal": "Had I not believed I would see the goodness of Hashem – already",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "טרדוני מיראתך כמו שנאמר כי גרשוני היום",
+   "literal": "they would have driven me from fear of You, as it says, \"for they have driven me out today",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "מהסתפח בנחלת ה' לאמר לך עבוד וגו'",
+   "literal": "from attaching to the inheritance of Hashem, saying, go serve,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 24,
+   "he": "(שמואל א כ״ו:י״ט):",
+   "literal": "(Shmuel I 26:19):",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "נקוד על לולא – לדרוש את הנקודה",
+   "literal": "There are dots on \"lulei\" – to expound the dotting,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "שהיא ממעטת את משמעות הכתוב לומר שלא",
+   "literal": "that it diminishes the meaning of the verse, to say that it was not",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "דבר ברור היה לו לראות בטוב ה'.",
+   "literal": "a clear thing to him that he would see the goodness of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "לולא לשון אם לא כמו לולי אלהי",
+   "literal": "\"Lulei\" is an expression of \"if not,\" like \"lulei the God",
+   "note": ""
+  },
+  {
+   "id": "13_1.4",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 28,
+   "to": 34,
+   "he": "אבי וגו' היה לי (בראשית ל״א:מ״ב):",
+   "literal": "of my father,\" etc., \"had been with me\" (Bereshit 31:42):",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "שמא יגרום החטא – תירוצא הוא לעולם",
+   "literal": "Lest sin cause – it is an answer: really",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "מוחזק בידו שהוא חסיד וזה שספק בידו",
+   "literal": "it was held by him that he is a chassid, and this that he was in doubt",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "אם יראה בטוב ה' לפי שהיה ירא",
+   "literal": "whether he would see the goodness of Hashem was because he was afraid",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 27,
+   "he": "שמא יחטא ויגרום החטא מלראות בטוב:",
+   "literal": "lest he sin and the sin cause him not to see the goodness:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויירא יעקב – שמא אחר הבטחה חטאתי",
+   "literal": "And Yaakov feared – perhaps after the promise I sinned,",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "וכדתניא שהחטא גורם שאין ההבטחה מתקיימת:",
+   "literal": "and as it was taught, that sin causes that the promise is not fulfilled:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "ביאה ראשונה – שבאו בימי יהושע:",
+   "literal": "The first coming – when they came in the days of Yehoshua:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "ביאה שנייה – כשעלו מגלות בבל בימי עזרא:",
+   "literal": "The second coming – when they went up from the exile of Bavel in the days of Ezra:",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "ראויים היו ליעשות להם נס – לבוא ביד רמה:",
+   "literal": "They were fit to have a miracle done for them – to come with an upraised hand:",
+   "note": ""
+  },
+  {
+   "id": "17_3.0",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אלא שגרם החטא – ולא הלכו אלא",
+   "literal": "But sin caused – and they went only",
+   "note": ""
+  },
+  {
+   "id": "17_3.1",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "ברשות כורש וכל ימי מלכי פרס נשתעבדו",
+   "literal": "with the permission of Koresh, and all the days of the kings of Persia they were subjugated",
+   "note": ""
+  },
+  {
+   "id": "17_3.2",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 14,
+   "to": 19,
+   "he": "להם לכורש ולאחשורוש ולדריוש האחרון:",
+   "literal": "to them, to Koresh and to Achashverosh and to the last Daryavesh:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "חכמים כמאן סבירא להו – במשמעות בשכבך האמור בתורה:",
+   "literal": "The Chachamim, like whom do they hold – in the meaning of \"when you lie down\" stated in the Torah:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אי כר' אליעזר סבירא להו – דאית",
+   "literal": "If they hold like Rabbi Eliezer – who holds",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "ליה בשכבך כל זמן שבני אדם עוסקין",
+   "literal": "\"when you lie down\" is all the time that people are occupied",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 14,
+   "to": 20,
+   "he": "לילך ולשכב זה מקדים וזה מאחר:",
+   "literal": "going to lie down, this one early and that one late:",
+   "note": ""
+  },
+  {
+   "id": "18_2.0",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "לימרו כר' אליעזר – דאמר סוף האשמורה",
+   "literal": "Let them say like Rabbi Eliezer – who said the end of the first",
+   "note": ""
+  },
+  {
+   "id": "18_2.1",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 7,
+   "to": 15,
+   "he": "הראשונה דודאי כל שדעתו לישן כבר שכב וישן:",
+   "literal": "watch, for certainly anyone who intends to sleep has already lain down and is sleeping:",
+   "note": ""
+  }
+ ]
+}

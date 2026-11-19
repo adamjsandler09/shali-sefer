@@ -1,0 +1,654 @@
+{
+ "ref": "Rashi on Berakhot 6b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וכולהו כתיבי באדרעיה – כל הכתובים הללו",
+   "literal": "And all of them are written on His arm – all these verses",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "כתובים בזרוע בבית אחד שאותן של יד",
+   "literal": "are written in the arm tefillin, in one compartment, for those of the hand",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "אינן אלא בית אחד כדאמרינן במנחות (דף",
+   "literal": "are only one compartment, as we say in Menachos (",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 26,
+   "he": "לד:) וכל הפרשיות כתובות בו:",
+   "literal": "34b), and all the parshiyos are written in it:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "משאיל בו – מה טיבו של פלוני",
+   "literal": "He inquires about him – what is the matter with so-and-so,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "למה לא בא:",
+   "literal": "why did he not come:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "ירא את ה' – שהיה רגיל לבא אליו:",
+   "literal": "Who fears Hashem – who was accustomed to come to Him:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אשר הלך חשכים ואין נוגה לו –",
+   "literal": "Who walked in darkness and has no light –",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "אשר עתה הלך למקום חשך אשר ימנע",
+   "literal": "who now went to a place of darkness, that he withholds",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "עצמו מלהשכים לפתחי:",
+   "literal": "himself from coming early to My doors:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "ואין עונה – שיעור שיוכלו לענות דבר קדושה:",
+   "literal": "And there is none who answers – the amount that they could answer a matter of kedushah:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "אלהי אברהם – שקבע מקום לתפלתו:",
+   "literal": "The God of Avraham – who fixed a place for his Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "בעזרו – כדרך שהיה עוזר לאברהם:",
+   "literal": "Is his help – in the way that He would help Avraham:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אל יפסיע פסיעה גסה – לפי שמראה",
+   "literal": "One should not take a large stride – because he shows",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בעצמו שעכוב בית הכנסת דומה עליו כמשוי:",
+   "literal": "about himself that staying in the shul is like a burden on him:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "נרדפה – לשון מרוצה משמע שהרודף רץ:",
+   "literal": "Let us pursue – an expression of running it implies, for the pursuer runs:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "לפרקא – לשמוע הדרשה:",
+   "literal": "To the pirka – to hear the derashah:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מחליין רבנן שבתא – דאמר מר (שבת",
+   "literal": "The Rabbanan desecrate Shabbos – for the master said (Shabbos",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ד' קיג:) אסור לפסוע פסיעה גסה בשבת",
+   "literal": "113b): it is forbidden to take a large stride on Shabbos,",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 19,
+   "he": "שנאמר אם תשיב משבת רגלך:",
+   "literal": "as it says, \"If you restrain your foot because of Shabbos\":",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אגרא דפרקא – עיקר קבול שכר הבריות",
+   "literal": "The reward of the pirka – the main receiving of reward of the people",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "הרצים לשמוע דרשה מפי חכם היא שכר",
+   "literal": "who run to hear a derashah from the mouth of a chacham is the reward",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "המרוצה שהרי רובם אינם מבינים להעמיד גרסא",
+   "literal": "of the running, for most of them do not understand to establish the text",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 30,
+   "he": "ולומר שמועה מפי רבן לאחר זמן שיקבלו שכר למוד:",
+   "literal": "and to say a teaching from the mouth of their rav after time, that they should receive reward of learning:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אגרא דכלה – שבת שלפני הרגל שהכל",
+   "literal": "The reward of the kallah – the Shabbos before the festival, when all",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "נאספין לשמוע הלכות הרגל:",
+   "literal": "gather to hear the laws of the festival:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אגרא דשמעתא סברא – שהוא יגע וטורח",
+   "literal": "The reward of a shemaata is the reasoning – that he toils and exerts himself",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "ומחשב להבין טעמו של דבר:",
+   "literal": "and thinks to understand the reason of the matter:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אגרא דתעניתא צדקתא – שנותנין צדקה לערב",
+   "literal": "The reward of a fast is the tzedakah – that they give tzedakah in the evening",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "לפרנסת העניים שהתענו היום:",
+   "literal": "for the sustenance of the poor who fasted today:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "דלויי – להרים קול בלשון נהי ועגמת",
+   "literal": "Dalluyei – to raise the voice in an expression of lament and grief",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "נפש שיבכו השומעים:",
+   "literal": "of soul, so that the listeners cry:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "מילי – לשמח החתן בדברים:",
+   "literal": "Words – to gladden the chassan with words:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אחורי בית הכנסת – כל פתחי בית",
+   "literal": "Behind the shul – all the doors of the",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "הכנסת היו במזרח והכי תניא בתוספתא דמגילה",
+   "literal": "shul were in the east, and so it was taught in the Tosefta of Megillah",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "(פרק ג) מעין מקדש ומשכן פניהם למערב",
+   "literal": "(chapter 3): like the Mikdash and Mishkan, their faces to the west",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "ואחוריהם למזרח והמתפלל אחורי בית הכנסת ואינו",
+   "literal": "and their backs to the east; and one who prays behind the shul and does not",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "מחזיר פניו לבית הכנסת נראה ככופר במי",
+   "literal": "turn his face to the shul appears like one who denies the One",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "שהצבור מתפללין לפניו והא דרב הונא מוקי",
+   "literal": "before whom the congregation prays. And that of Rav Huna, Abaye establishes",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "לה לאביי בדלא מהדר אפיה לבי כנישתא:",
+   "literal": "it where he does not turn his face to the shul:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "חלף ההוא טייעא – סוחר ערבי:",
+   "literal": "That Arab passed by – an Arab merchant:",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "כדו בר – כדו שתי בר רשות",
+   "literal": "Kedu bar – like two; bar is reshus,",
+   "note": ""
+  },
+  {
+   "id": "19_1.1",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "כי האי דאמרינן בסוכה (ד' מה:)",
+   "literal": "like this that we say in Sukkah (45b):",
+   "note": ""
+  },
+  {
+   "id": "19_1.2",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 13,
+   "to": 16,
+   "he": "הא דעיילי בבר:",
+   "literal": "those who enter with bar:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "כרום זלות – סיפיה דקרא דלעיל:",
+   "literal": "When baseness is exalted – the end of the verse above:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "דברים שעומדים ברומו של עולם – כגון",
+   "literal": "Things that stand at the height of the world – such as",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 10,
+   "he": "תפלה שעולה למעלה:",
+   "literal": "Tefillah, which goes up above:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "כיון שנצטרך אדם לבריות – הוא זל בעיניהם:",
+   "literal": "Once a person needs people – he is base in their eyes:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "לראשנו – להיות נושה בנו דמתרגמינן כנושה",
+   "literal": "Over our heads – to be a creditor over us, for we translate \"as a creditor\"",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 10,
+   "he": "(שמות כב) כרשיא:",
+   "literal": "(Shemos 22) as \"k'rashya\":",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "עובר בחמשה קולות – מזלזל בחמשה קולות",
+   "literal": "He transgresses five voices – he belittles the five voices",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 12,
+   "he": "שבירך בהן הקב\"ה את ישראל:",
+   "literal": "with which Hakadosh Baruch Hu blessed Israel:",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "אותן קולות דקודם מתן תורה הוו –",
+   "literal": "Those voices were before the giving of the Torah –",
+   "note": ""
+  },
+  {
+   "id": "31_0.1",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 7,
+   "to": 14,
+   "he": "הנך קולות בתראי היינו הנך דאיירי בהו",
+   "literal": "these last voices are those that were discussed",
+   "note": ""
+  },
+  {
+   "id": "31_0.2",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 14,
+   "to": 21,
+   "he": "לעיל וקאמר דנראין היו ואע\"פ שהקול אינו",
+   "literal": "above, and it says that they were seen, and even though a voice is not",
+   "note": ""
+  },
+  {
+   "id": "31_0.3",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 21,
+   "to": 24,
+   "he": "נראה זה נראה:",
+   "literal": "seen, this was seen:",
+   "note": ""
+  },
+  {
+   "id": "32_0.0",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "מביאים תודה בית ה' – כי אשיב",
+   "literal": "They bring a todah to the house of Hashem – \"for I will return",
+   "note": ""
+  },
+  {
+   "id": "32_0.1",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 7,
+   "to": 10,
+   "he": "את שבות וגו'.",
+   "literal": "the captivity,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "32_0.2",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 10,
+   "to": 16,
+   "he": "סיפיה דקרא דחמשה קולות דלעיל הוא:",
+   "literal": "It is the end of the verse of the five voices above:",
+   "note": ""
+  },
+  {
+   "id": "34_0.0",
+   "unit": "34_0",
+   "seg": 34,
+   "from": 0,
+   "to": 5,
+   "he": "בשביל זה – שיברא זה:",
+   "literal": "For the sake of this – to create this one:",
+   "note": ""
+  },
+  {
+   "id": "35_0.0",
+   "unit": "35_0",
+   "seg": 35,
+   "from": 0,
+   "to": 4,
+   "he": "לצוות – של\"ווץ בלע\"ז:",
+   "literal": "L'tzavos – shlevetz in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "36_0.0",
+   "unit": "36_0",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "גזלת העני – והלא אף גזלת העשיר",
+   "literal": "The robbery of the poor – but is not robbery of the rich also",
+   "note": ""
+  },
+  {
+   "id": "36_0.1",
+   "unit": "36_0",
+   "seg": 36,
+   "from": 7,
+   "to": 14,
+   "he": "גזלה היא אלא גזלת העני שאין לו",
+   "literal": "robbery? Rather, the robbery of the poor, who has",
+   "note": ""
+  },
+  {
+   "id": "36_0.2",
+   "unit": "36_0",
+   "seg": 36,
+   "from": 14,
+   "to": 22,
+   "he": "כלום לגזול ממנו אלא שלא להשיב על שלומו:",
+   "literal": "nothing to rob from him, but rather not returning his greeting:",
+   "note": ""
+  }
+ ]
+}

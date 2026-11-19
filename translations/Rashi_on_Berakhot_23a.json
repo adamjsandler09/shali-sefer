@@ -1,0 +1,634 @@
+{
+ "ref": "Rashi on Berakhot 23a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דמר סבר – כל המפסיק בתפלתו אם",
+   "literal": "For one master holds – anyone who interrupts in his Tefillah, if",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "שהה כדי לגמור כולה חוזר לראש.",
+   "literal": "he waited long enough to finish all of it, goes back to the beginning.",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 13,
+   "to": 20,
+   "he": "כדאמרינן גבי ק\"ש לקמן בפירקין (ברכות דף",
+   "literal": "As we say regarding Kriyas Shema later in our chapter (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 20,
+   "to": 25,
+   "he": "כד:) ובשהה קא מיפלגי הכא:",
+   "literal": "24b), and here they disagree about where he waited:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "האי אם שהה אם לא שהה מיבעי",
+   "literal": "This \"if he waited, if he did not wait\" he needs",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ליה – במילתא דרב חסדא ורב המנונא",
+   "literal": "it – in the statement of Rav Chisda and Rav Hamnuna",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "מיבעי ליה לאפלוגי בין שהה ללא שהה",
+   "literal": "he should have distinguished between waited and not waited,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 29,
+   "he": "ומדלא אפליג שמע מינה אפילו בדלא שהה קאמר:",
+   "literal": "and since he did not distinguish, learn from it that he said it even where he did not wait:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "גברא דחויא הוא – כשהתחיל להתפלל והיה",
+   "literal": "He is a rejected man – when he began to pray and he",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "צריך לנקביו דחוי הוא מלהתפלל הלכך מה",
+   "literal": "needed to relieve himself, he is rejected from praying; therefore what",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "שהתפלל אינה תפלה וחוזר לראש:",
+   "literal": "he prayed is not a Tefillah and he goes back to the beginning:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ומר סבר גברא חזיא – אע\"פ שאינו",
+   "literal": "And the other master holds he is a fit man – even though he is not",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "יכול להמתין עד שיסיים תפלתו תפלה ראויה",
+   "literal": "able to wait until he finishes his Tefillah, it is a fit Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "היא מה שהתפלל קודם שתיתה:",
+   "literal": "what he prayed before the waiting:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ועד כמה – יכול להעמיד עצמו מנקביו",
+   "literal": "And how long – can he hold himself back from relieving himself",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "שיהא מותר להתחיל בתפלה:",
+   "literal": "so that it is permitted to begin the Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "איכא דמתני – להאי במה דברים אמורים",
+   "literal": "Some teach it – this \"in what case are these words said\"",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "במתניתא גופא ולא משמעתא דרב זביד ורב",
+   "literal": "on the baraita itself, and not on the teaching of Rav Zevid and Rav",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "יהודה וכי איירי אינהו בשיעורא הוא דאיירי:",
+   "literal": "Yehuda, and when they spoke, it was about the measure that they spoke:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שמור עצמך שלא תחטא – ותצטרך רגלך",
+   "literal": "Guard yourself so that you do not sin – and your foot will need",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "ללכת אל בית האלהים להביא חטאת:",
+   "literal": "to go to the house of God to bring a chatas:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הוי קרוב לשמוע – תשובה בהבאת קרבנך",
+   "literal": "Be near to hear – repentance in bringing your offering,",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "מתת אותו ככסילים בלא תשובה:",
+   "literal": "than to give it like the fools without repentance:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שמור נקביך – מבין רגליך כמו להסך",
+   "literal": "Guard your orifices – between your legs, like \"to cover",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "את רגליו (שמואל א כ״ד:ד׳) שמור נקביך שלא יפיחו:",
+   "literal": "his feet\" (Shmuel I 24:4); guard your orifices that they not pass wind:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בית הכסא קבוע – שיש בו צואה",
+   "literal": "A fixed bathroom – that has excrement in it,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "וכל בתי כסאות שבגמרא על פני השדה",
+   "literal": "and all bathrooms in the Gemara are on the face of the field;",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "הם בלא חפירה:",
+   "literal": "they are without digging:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "עראי – שזה מתחיל עכשיו לעשותו בית הכסא:",
+   "literal": "Temporary – that this one is beginning now to make it a bathroom:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "חולץ ונפנה לאלתר – ויאחז תפילין בידו",
+   "literal": "He removes them and relieves himself immediately – and he holds the tefillin in his hand",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "כדאמרינן לקמן ובקבוע נמי אוחזן בידו אלא",
+   "literal": "as we say later; and in the fixed one too he holds them in his hand, except",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "שצריך לחלצן ברחוק ד' אמות שבזמן שהם",
+   "literal": "that he must remove them at a distance of four amos, since when they are",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 21,
+   "to": 26,
+   "he": "בראשו הם בגלוי וגנאי הדבר:",
+   "literal": "on his head they are exposed, and the matter is disgraceful:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מהו שיכנס בתפיליו – כשהן בראשו קאמר:",
+   "literal": "What is the law that he enter with his tefillin – when they are on his head, he says:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 5,
+   "he": "שמא יפנה בהן – גדולים:",
+   "literal": "Perhaps he will relieve himself in them – the major kind:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "בחורים הסמוכים לבית הכסא – לפנים מן",
+   "literal": "In the holes near the bathroom – inside",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "הגדר בשדה שהוא נפנה בה נותנן בחורים שבכותל:",
+   "literal": "the fence in the field where he relieves himself, he puts them in the holes in the wall:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "בחורים הסמוכים לרשות הרבים – חורי כותלי",
+   "literal": "In the holes near the public domain – the holes of the walls",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "מחיצות השדה שאין עכברים מצוין במקום הילוך",
+   "literal": "of the partitions of the field, for mice are not found in the place where",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "בני אדם והוא יכנס לאחורי הגדר לפנות:",
+   "literal": "people walk, and he goes in behind the fence to relieve himself:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "גוללן – ברצועות שלהן:",
+   "literal": "He rolls them up – in their straps:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "ואוחזן בימינו – שלא בבגדו כדי שלא יפלו:",
+   "literal": "And holds them in his right hand – not in his garment, so that they not fall:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שלא תצא רצועה – שיש בה קדושה",
+   "literal": "That the strap not go out – for there is holiness in it,",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "שהרי בהן הוא קושרן ובקשר נראה בעשייתו",
+   "literal": "since with them he ties them, and in the knot it appears in its making",
+   "note": ""
+  },
+  {
+   "id": "15_2.2",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "כמין דל\"ת על שם אחת מאותיות של",
+   "literal": "like a kind of dalet, for one of the letters of",
+   "note": ""
+  },
+  {
+   "id": "15_2.3",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "שדי והשי\"ן עשוי' בכותלי הקציצה החיצונה והיו\"ד",
+   "literal": "Shaddai; and the shin is made on the walls of the outer box, and the yud",
+   "note": ""
+  },
+  {
+   "id": "15_2.4",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "עשויה בראש רצועת תפילין של יד ורצועה",
+   "literal": "is made at the head of the strap of the hand tefillin, and it is a strap,",
+   "note": ""
+  },
+  {
+   "id": "15_2.5",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "קטנה מאד כפוף ראשה ונראית כמין יו\"ד:",
+   "literal": "very small, its end bent, and it appears like a kind of yud:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ביום – כשהוא חולצן בשביל בית הכסא",
+   "literal": "By day – when he removes them for the sake of the bathroom,",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "גוללן כמין ספר כדאמרן:",
+   "literal": "he rolls them up like a kind of scroll, as we said:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ובלילה – כשהוא חולצן בביתו על מנת",
+   "literal": "And at night – when he removes them in his house in order",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "להצניע עד הבקר:",
+   "literal": "to put them away until the morning:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "עושה להם כיס טפח – דחללו טפח",
+   "literal": "He makes for them a pouch of a tefach – whose space is a tefach,",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "דחשיב הכלי אהל להפסיק בינם לקרקע:",
+   "literal": "for the vessel is considered a tent to separate between them and the ground:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "לא שנו – דבעי טפח אלא בכלי",
+   "literal": "They only taught – that a tefach is needed, except with a vessel",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא כליין. כיס העשוי לצרכן דכליין קרוב",
+   "literal": "that is their vessel; a pouch made for their need, since their vessel is close",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "להיות בטל אצלם הילכך בעינן דבר הניכר",
+   "literal": "to being nullified to them, therefore we need a noticeable thing",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 24,
+   "he": "שיהא חוצץ בפניהם:",
+   "literal": "that will separate before them:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "שהרי פכין קטנים מצילין – בהיקף צמיד",
+   "literal": "For small jugs save – with a surrounding tightly-bound",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "פתיל באהל המת ואף על גב דלא",
+   "literal": "cover in the tent of the dead, and even though they",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 17,
+   "he": "הוו טפח חייצי:",
+   "literal": "are not a tefach, they separate:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "אמר הואיל ושרונהו רבנן – לאוחזן בידו משום שמירתן:",
+   "literal": "He said, since the Rabbanan permitted them – to hold them in his hand because of guarding them:",
+   "note": ""
+  }
+ ]
+}

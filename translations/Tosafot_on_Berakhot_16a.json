@@ -1,0 +1,334 @@
+{
+ "ref": "Tosafot on Berakhot 16a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אהלים לנחלים - פי' הקונטרס דכתיב כנחלים",
+   "literal": "Tents to streams – Rashi explained, for it is written \"like streams",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "נטיו כאהלים נטע.",
+   "literal": "they stretch out, like tents He planted.\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 10,
+   "to": 17,
+   "he": "ולי נראה דאהלים דהאי קרא לאו לשון",
+   "literal": "And to me it appears that \"ahalim\" of this verse is not an expression",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 17,
+   "to": 24,
+   "he": "אהל אלא לשון בשמים אלא נראה מדסמיך",
+   "literal": "of tent but an expression of spices; rather it appears from the juxtaposition",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 24,
+   "to": 29,
+   "he": "מה טובו אוהליך לכנחלים נטיו:",
+   "literal": "of \"How goodly are your tents\" to \"like streams they stretch out.\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הקורא את שמע ואינו יודע להיכן טעה",
+   "literal": "One who reads Shema and does not know where he erred",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "חוזר לראש - פי' מטעם שאינו יודע",
+   "literal": "goes back to the beginning – explained: for the reason that he does not know",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "מהיכן טעה אבל אם היה יודע מהיכן",
+   "literal": "from where he erred; but if he knew from where",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "טעה שדלג תיבה או פסוק אינו צריך",
+   "literal": "he erred, that he skipped a word or a verse, he need not",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 36,
+   "he": "לחזור אלא מאותו פסוק ואילך וכן בהלל ומגילה:",
+   "literal": "go back except from that verse onward; and so in Hallel and Megillah.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מעשה בר\"ג שנשא אשה וקרא ק\"ש בלילה",
+   "literal": "An incident with Rabban Gamliel, who married a woman and read Kriyas Shema on the first",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "ראשונה - לאו מעשה לסתור הוא דקמ\"ל",
+   "literal": "night – it is not an incident to contradict; it teaches us",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אם גדול הוא ובוטח בעצמו שיוכל להתכוין",
+   "literal": "that if he is great and trusts himself that he can concentrate,",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "והוא ראוי ליטול את השם הרשות בידו:",
+   "literal": "and he is fit to take the name, the permission is in his hand.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לפי שאין דעתו מיושבת עליו - ואם",
+   "literal": "Because his mind is not settled on him – and if",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "תאמר תיפוק ליה משום דאמרינן לעיל (ברכות",
+   "literal": "you will say, derive it from that we said above (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "דף י:) לא יעמוד אדם במקום גבוה",
+   "literal": "10b): a person should not stand in a high place",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ויתפלל. ויש לומר דהתם מיירי על גבי",
+   "literal": "and pray. And one can say that there it deals with on top of",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "כסא או ספסל אבל באילן שעלה שם",
+   "literal": "a chair or bench, but a tree that he climbed there",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 40,
+   "he": "לעשות מלאכתו הוי כמו עלייה:",
+   "literal": "to do his work is like an upper story.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "הא בפרק ראשון - לאו דוקא נקט",
+   "literal": "But in the first perek – it did not take specifically",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "פרק א'. דהיינו אליבא דרבא ורבא אמר",
+   "literal": "the first perek, for this is according to Rava, and Rava said",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "לעיל (ברכות יג:)",
+   "literal": "above (Berakhot 13b):",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 17,
+   "to": 22,
+   "he": "פסוק ראשון לבד והכי הלכתא:",
+   "literal": "the first verse alone, and so is the halachah.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אפי' כל אדם נמי - וא\"ת הא",
+   "literal": "Even any person too – and if you will say, but",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "שאר כל אדם רשות ופועלים חובה.",
+   "literal": "for any other person it is optional, and for workers it is obligatory.",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 13,
+   "to": 20,
+   "he": "וי\"ל דפשיטא ליה כיון שיכול לומר מעין",
+   "literal": "And one can say it is obvious to him: since he can say an abridged",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 20,
+   "to": 27,
+   "he": "י\"ח אין זה שום חדוש אם הפועלים",
+   "literal": "eighteen, there is no novelty in this if the workers",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 27,
+   "to": 30,
+   "he": "אומרים אפילו לכתחלה:",
+   "literal": "say it even at the outset.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וחותם בברכת הארץ - אע\"ג דמדאורייתא הם.",
+   "literal": "And he concludes with the berachah of the land – even though they are from the Torah,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "יש כח ביד חכמים לעקור דבר מן",
+   "literal": "there is power in the hand of the Chachamim to uproot a thing from",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 20,
+   "he": "התורה הואיל וטרודים במלאכת בעל הבית:",
+   "literal": "the Torah, since they are busy with the work of the householder.",
+   "note": ""
+  }
+ ]
+}

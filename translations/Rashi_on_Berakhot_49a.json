@@ -1,0 +1,654 @@
+{
+ "ref": "Rashi on Berakhot 49a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מילה נתנה בי\"ג בריתות – בפרשת מילה",
+   "literal": "Circumcision was given with thirteen covenants – in the section of circumcision",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "שנתנה לאברהם אבינו הם כתובים:",
+   "literal": "that was given to Avraham our father they are written.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "תחלה וסוף – נודה ה' אלהינו ועל",
+   "literal": "Beginning and end – \"We thank You, Hashem our God,\" and \"For",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "כולם ה' אלהינו אנו מודים לך:",
+   "literal": "all of them, Hashem our God, we thank You.\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מ\"ד צריכה מלכות קסבר דרבנן – הלכך",
+   "literal": "The one who says it requires malchus holds it is rabbinic – therefore",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 15,
+   "he": "לאו ברכה הסמוכה לחברתה היא שאינה מברכת הארץ:",
+   "literal": "it is not a bracha adjacent to its fellow, since it is not part of the bracha of the land.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ומ\"ד אינה צריכה מלכות קסבר דאורייתא היא",
+   "literal": "And the one who says it does not require malchus holds it is Torah law",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "– ומברכת הארץ היא כדאמר לעיל (ברכות",
+   "literal": "– and it is part of the bracha of the land, as was said above (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "ד' מח:) אשר נתן לך זה הטוב",
+   "literal": "48b): \"which He gave you\" – this is \"HaTov",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "והמטיב והויא לה ברכה הסמוכה לחברתה ומיהו",
+   "literal": "v'HaMeitiv\", and it is a bracha adjacent to its fellow; however",
+   "note": ""
+  },
+  {
+   "id": "4_1.4",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "פותח בה בברוך לפי שפתיחתה היא חתימתה",
+   "literal": "he opens it with \"Baruch\", since its opening is its closing,",
+   "note": ""
+  },
+  {
+   "id": "4_1.5",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "שכולה הודאה אחת היא ואינה הפסקה ודומה",
+   "literal": "for all of it is one thanksgiving, and it is not an interruption, and it resembles",
+   "note": ""
+  },
+  {
+   "id": "4_1.6",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 42,
+   "to": 45,
+   "he": "לברכת הפירות והמצות:",
+   "literal": "the bracha on fruits and on mitzvos.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "בונה ירושלים לא – בתמיה אם חתם",
+   "literal": "\"Boneh Yerushalayim\" not? – in astonishment: if he closed",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "בונה ירושלים לאו חתימה היא הלא עיקר",
+   "literal": "\"Boneh Yerushalayim\", is that not a closing? Is not the essence",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "ברכה דירושלים היא:",
+   "literal": "of the bracha about Yerushalayim?",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אימא אף מושיע – אם בא",
+   "literal": "Rather say: even \"Moshia\" – if he came",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לחתום מושיע ישראל ולא חתם בונה ירושלים",
+   "literal": "to close \"Moshia Yisrael\" and did not close \"Boneh Yerushalayim\",",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "יצא שתשועת ישראל היא בנין ירושלים:",
+   "literal": "he has fulfilled, for the salvation of Israel is the building of Yerushalayim.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "פתח בחדא – כשהתחיל בברכה לא אמר",
+   "literal": "He opened with one – when he began the bracha he did not say",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "רחם ה' על ישראל עמך ועל ירושלים",
+   "literal": "\"Have mercy, Hashem, on Israel Your people and on Yerushalayim",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "עירך אלא אחת מהן וכשחתם חתם בשתים",
+   "literal": "Your city\", but only one of them, and when he closed he closed with two:",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 25,
+   "he": "מושיע ישראל ובונה ירושלים:",
+   "literal": "\"Moshia Yisrael\" and \"Boneh Yerushalayim\".",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אין חותמין בשתים – שדומין לעושין מצות",
+   "literal": "One does not close with two – for they resemble those who do mitzvos",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "חבילות כי היכי דאמר (פסחים קב:)",
+   "literal": "in bundles, just as it says (Pesachim 102b):",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 13,
+   "to": 20,
+   "he": "אין אומר ב' קדושות על כוס אחד:",
+   "literal": "one does not say two kedushos over one cup.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מקדש השבת וישראל והזמנים – והכא ליכא",
+   "literal": "\"Who sanctifies the Shabbos and Israel and the festivals\" – and here there is no",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "למימר ישראל מקדשי לשבת וזמנים דאילו זמנים",
+   "literal": "saying that Israel sanctify Shabbos and festivals; for the festivals",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "תלויין בב\"ד לקדש חדשים ע\"פ הראייה אבל",
+   "literal": "depend on the Beis Din, to sanctify the months by sighting, but",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 24,
+   "he": "שבת קדישא וקיימא:",
+   "literal": "Shabbos is sanctified and established.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "חוץ מזו ומ\"ש הכא חדא היא –",
+   "literal": "Except for this one, and what is different here? It is one –",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אין כאן אלא ברכת מקדש שמברך להקב\"ה",
+   "literal": "there is here only the bracha of \"Mekadesh\", that he blesses the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "שמקדש השבת והזמנים אבל מושיע ישראל ובונה",
+   "literal": "who sanctifies the Shabbos and the festivals; but \"Moshia Yisrael\" and \"Boneh",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "ירושלים תרתי מילי נינהו ואין כוללים ב'",
+   "literal": "Yerushalayim\" are two matters, and one does not include two",
+   "note": ""
+  },
+  {
+   "id": "9_1.4",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "דברים בברכה אחת ולא גרס הא בהא",
+   "literal": "matters in one bracha. And he does not have the reading \"this one",
+   "note": ""
+  },
+  {
+   "id": "9_1.5",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "תליא ובה\"ג גרס הכי חוץ מזו ומ\"ש",
+   "literal": "depends on that one\". And the Behag has this reading: \"Except for this one, and what is different?",
+   "note": ""
+  },
+  {
+   "id": "9_1.6",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "הני תרתי קדושי נינהו ומודה רבי דחתמינן",
+   "literal": "These are two sanctities, and Rebbi agrees that we close",
+   "note": ""
+  },
+  {
+   "id": "9_1.7",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 49,
+   "to": 56,
+   "he": "בהו בשתים אבל נחמה חדא מילתא היא",
+   "literal": "them with two, but consolation is one matter",
+   "note": ""
+  },
+  {
+   "id": "9_1.8",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 56,
+   "to": 63,
+   "he": "ובחדא בעי למחתם ואינו נ\"ל דא\"כ אית",
+   "literal": "and one must close with one.\" And it does not seem so to me, for if so, Rebbi would",
+   "note": ""
+  },
+  {
+   "id": "9_1.9",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 63,
+   "to": 70,
+   "he": "ליה לרבי חותמין בשתים והכא ה\"ט דהא",
+   "literal": "hold one closes with two, and here this is the reason, since this one",
+   "note": ""
+  },
+  {
+   "id": "9_1.10",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 70,
+   "to": 77,
+   "he": "בהא תליא ולא היה לו לכלול ולומר",
+   "literal": "depends on that one; and he should not have generalized and said",
+   "note": ""
+  },
+  {
+   "id": "9_1.11",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 77,
+   "to": 84,
+   "he": "אין חותמין בשתים ועוד רבי כי אמרה",
+   "literal": "\"one does not close with two\". And further, when Rebbi said it,",
+   "note": ""
+  },
+  {
+   "id": "9_1.12",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 84,
+   "to": 87,
+   "he": "לאו אנחמה אמרה:",
+   "literal": "he did not say it about consolation.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "פתח בעל עמך ישראל כו' – דבעינן",
+   "literal": "He opened with \"Al amcha Yisrael\" etc. – since we require",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "חתימה מעין פתיחה:",
+   "literal": "the closing to be similar to the opening.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ור\"נ כו' – בונה ירושלים תשועת ישראל",
+   "literal": "And Rav Nachman etc. – the building of Yerushalayim is the salvation of Israel,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "היא דכתיב (תהילים קמ״ז:ב׳) בונה ירושלים ה'",
+   "literal": "as it is written (Tehillim 147:2): \"Hashem builds Yerushalayim,\"",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 18,
+   "he": "ואז נדחי ישראל יכנס:",
+   "literal": "and then \"the dispersed of Israel He will gather in.\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "לאו אורח ארעא דלא אמר מלכות שמים",
+   "literal": "It is not proper conduct that he did not say the kingship of Heaven",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "– בבונה ירושלים הלכך מהדר לה בהטוב",
+   "literal": "– in \"Boneh Yerushalayim\"; therefore he goes back to it in \"HaTov",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 20,
+   "he": "והמטיב (ואומר מלך העולם הטוב והמטיב):",
+   "literal": "v'HaMeitiv\" (and says \"King of the universe, HaTov v'HaMeitiv\").",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "שתי מלכיות – כגון אבינו מלכנו אדירנו",
+   "literal": "Two kingships – such as \"our Father, our King, our Mighty One,",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "בוראנו גואלנו קדושנו קדוש יעקב רוענו רועה",
+   "literal": "our Creator, our Redeemer, our Holy One, the Holy One of Yaakov, our Shepherd, the Shepherd",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 20,
+   "he": "ישראל המלך הטוב והמטיב לכל וכו':",
+   "literal": "of Israel, the King who is good and does good to all\" etc.",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "לבר מדידה – שפותחת ברוך אתה ה'",
+   "literal": "Apart from its own – that it opens \"Baruch atah Hashem",
+   "note": ""
+  },
+  {
+   "id": "17_2.1",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "אלהינו מלך העולם וכו':",
+   "literal": "Elokeinu Melech ha'olam\" etc.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויתיב רב גידל וקאמר טעה כו' א\"ל",
+   "literal": "And Rav Giddel sat and said: If one erred etc. He said to him",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "– רב הונא לרב גידל מאן אמרה:",
+   "literal": "– Rav Huna to Rav Giddel: Who said it?",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ולא ידענא – רבי זירא קאמר לה",
+   "literal": "And I do not know – Rabbi Zeira says it:",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "לא ידענא אי אמר רב גידל לזכרון",
+   "literal": "I do not know whether Rav Giddel said \"for remembrance",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "ולשמחה אי לא אמר לשמחה ואי אמרה",
+   "literal": "and for joy\" or did not say \"for joy\", and whether he said it",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 21,
+   "to": 26,
+   "he": "משמיה דרב אי לא אמרה:",
+   "literal": "in the name of Rav or did not say it.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אי חתים בה – מקדש ישראל וראשי",
+   "literal": "Whether he closes in it – \"Who sanctifies Israel and the New",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "חדשים אי לא חתים:",
+   "literal": "Moons\", or does not close.",
+   "note": ""
+  }
+ ]
+}

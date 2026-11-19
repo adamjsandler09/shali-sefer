@@ -1,0 +1,514 @@
+{
+ "ref": "Rashi on Berakhot 4b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואי כרבן גמליאל סבירא להו – דמשמע",
+   "literal": "And if they hold like Rabban Gamliel – for it implies",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ליה בשכבך כל זמן שבני אדם שוכבים",
+   "literal": "to him \"when you lie down\" is all the time that people are lying down,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 19,
+   "he": "ויש בכלל הזה כל הלילה:",
+   "literal": "and included in this is the whole night:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "לימרו כר\"ג – עד עמוד השחר:",
+   "literal": "Let them say like Rabban Gamliel – until dawn:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מן העבירה – שמא יסמוך על שהות",
+   "literal": "From transgression – lest he rely on the time",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "שיש לו כדתניא:",
+   "literal": "that he has, as it was taught:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "קימעא – מעט:",
+   "literal": "Kim'a – a little:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "משום אונס שינה – התוקפתו לעבור על",
+   "literal": "Because of the compulsion of sleep – which overpowers him to transgress",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "דברי חכמים הוזקקו להזהירו יותר:",
+   "literal": "the words of the Chachamim, they needed to warn him more:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ממאן דאמר – לקמן בפ' תפלת השחר",
+   "literal": "Than the one who says – below in Perek Tefillas HaShachar",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "(ברכות דף כז:):",
+   "literal": "(Berakhot 27b):",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אמר מר קורא ק\"ש – של ערבית",
+   "literal": "The master said: he reads Kriyas Shema – of Maariv",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "תחלה ואח\"כ מתפלל:",
+   "literal": "first, and afterward prays:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מסייע ליה לר' יוחנן – דאמר ערבית",
+   "literal": "It supports Rabbi Yochanan – who said that at Maariv",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "נמי ק\"ש ואחר כך תפלה כדי שיסמוך",
+   "literal": "too, Kriyas Shema and afterward Tefillah, in order to juxtapose",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "גאולה לתפלה. ודלא כר' יהושע בן לוי",
+   "literal": "geulah to Tefillah. And not like Rabbi Yehoshua ben Levi,",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 26,
+   "he": "דאמר תפלה ואחר כך ק\"ש:",
+   "literal": "who said Tefillah and afterward Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "זה הסומך – וכל שכן דשחרית דעיקר",
+   "literal": "This is one who juxtaposes – and all the more so at Shacharis, for the main",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "גאולת מצרים בשחרית הוה כדכתיב ממחרת הפסח",
+   "literal": "redemption from Egypt was in the morning, as it is written, \"On the day after the Pesach",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "יצאו בני ישראל (במדבר ל״ג:ג׳) וסמיכת גאולה",
+   "literal": "the Children of Israel went out\" (Bamidbar 33:3). And juxtaposing geulah",
+   "note": ""
+  },
+  {
+   "id": "5_2.3",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "לתפלה רמזה דוד בספר תהלים דכתיב ה'",
+   "literal": "to Tefillah, David hinted to it in the book of Tehillim, as it is written, \"Hashem,",
+   "note": ""
+  },
+  {
+   "id": "5_2.4",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "צורי וגואלי (תהילים י״ט:ט״ו) וסמיך ליה יענך",
+   "literal": "my Rock and my Redeemer\" (Tehillim 19:15), and next to it, \"May Hashem answer you",
+   "note": ""
+  },
+  {
+   "id": "5_2.5",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "ה' ביום צרה (שם כ) ואמרי' בברכות",
+   "literal": "on the day of trouble\" (there 20). And we say in the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "5_2.6",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "ירושלמי (פ\"א) מי שאינו סומך גאולה לתפלה",
+   "literal": "Berakhot (chapter 1): one who does not juxtapose geulah to Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "5_2.7",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "למה הוא דומה לאוהבו של מלך שבא",
+   "literal": "to what is he similar? To a friend of the king who came",
+   "note": ""
+  },
+  {
+   "id": "5_2.8",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "ודפק על פתחו של מלך יצא המלך",
+   "literal": "and knocked on the king's door; the king came out",
+   "note": ""
+  },
+  {
+   "id": "5_2.9",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 63,
+   "to": 70,
+   "he": "ומצאו שהפליג אף הוא הפליג אלא יהיה",
+   "literal": "and found that he had gone away, so he too went away. Rather, a",
+   "note": ""
+  },
+  {
+   "id": "5_2.10",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 70,
+   "to": 77,
+   "he": "אדם מקרב להקב\"ה אליו ומרצהו בתשבחות וקלוסין",
+   "literal": "person should bring Hakadosh Baruch Hu close to him and appease Him with praises and acclaims",
+   "note": ""
+  },
+  {
+   "id": "5_2.11",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 77,
+   "to": 84,
+   "he": "של יציאת מצרים והוא מתקרב אליו ובעודו",
+   "literal": "of the Exodus from Egypt, and He draws close to him, and while He is",
+   "note": ""
+  },
+  {
+   "id": "5_2.12",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 84,
+   "to": 90,
+   "he": "קרוב אליו יש לו לתבוע צרכיו:",
+   "literal": "close to him he should request his needs:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "באמצע תקנום – בין שני ק\"ש תקנו",
+   "literal": "In the middle they instituted them – between the two Kriyas Shema they instituted",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כל תפלות של יום דקא סבר תפלת",
+   "literal": "all the Tefillos of the day, for he holds that the Tefillah",
+   "note": ""
+  },
+  {
+   "id": "5_3.2",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "ערבית קודמת לק\"ש:",
+   "literal": "of Maariv precedes Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "גאולה מאורתא לא הוי – הילכך גאולה",
+   "literal": "Geulah of the evening is not – therefore geulah",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "דאורתא לא חשיבא לאהדורי עלה סמיכת תפלה:",
+   "literal": "of the evening is not significant enough to seek to juxtapose Tefillah to it:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מה קימה ק\"ש ואח\"כ תפלה – דבשחרית",
+   "literal": "Just as rising is Kriyas Shema and afterward Tefillah – for at Shacharis",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "כולהו מודו דבעי מסמך:",
+   "literal": "all agree that one must juxtapose:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "שלש פעמים – כנגד שלש תפלות:",
+   "literal": "Three times – corresponding to the three Tefillos:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "דאית ביה תרתי – דאתי באל\"ף בי\"ת",
+   "literal": "For it has two – for it comes in aleph-beis order",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ויש בו שבח הכנת מזון לכל חי:",
+   "literal": "and it has the praise of providing food for all living:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אפילו הכי – אף על פי שהפסיק",
+   "literal": "Even so – even though he left out",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "נו\"ן מפני נפילה שבה ולא אבה לרמזה",
+   "literal": "the nun because of the falling in it, and did not want to hint to it,",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 20,
+   "he": "חזר ורמז סמיכת הנפילה תכף לה:",
+   "literal": "he went back and hinted the support of the falling right after it:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "ויעף אלי – בפריחה אחת ולא הרגיע בינתים:",
+   "literal": "And he flew to me – in one flight, and did not rest in between:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "מועף ביעף – שתי פריחות:",
+   "literal": "Mu'af biy'af – two flights:",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "באחת – בפריחה אחת:",
+   "literal": "In one – in one flight:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "אמרו בלבבכם – אמרו מה שכתוב על",
+   "literal": "Say in your heart – say what is written about",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 10,
+   "he": "לבבך (דברים ו):",
+   "literal": "\"your heart\" (Devarim 6):",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 6,
+   "he": "על משכבכם – שנאמר בשכבך (שם):",
+   "literal": "On your bed – as it says \"when you lie down\" (there):",
+   "note": ""
+  },
+  {
+   "id": "26_2.0",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "ודומו – בשינה אחרי כן:",
+   "literal": "And be silent – in sleep afterward:",
+   "note": ""
+  }
+ ]
+}

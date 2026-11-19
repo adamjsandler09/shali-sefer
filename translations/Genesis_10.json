@@ -1,0 +1,394 @@
+{
+ "ref": "Genesis 10",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה תולדת בנינח שם חם ויפת ויולדו",
+   "literal": "And these are the generations of the sons of Noach, Shem, Cham, and Yefes; and there were born",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "להם בנים אחר המבול",
+   "literal": "to them sons after the flood.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "בני יפת גמר ומגוג ומדי ויון ותבל ומשך ותירס",
+   "literal": "The sons of Yefes: Gomer and Magog and Madai and Yavan and Tuval and Meshech and Tiras.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "ובני גמר אשכנז וריפת ותגרמה",
+   "literal": "And the sons of Gomer: Ashkenaz and Rifas and Togarmah.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "ובני יון אלישה ותרשיש כתים ודדנים",
+   "literal": "And the sons of Yavan: Elishah and Tarshish, Kittim and Dodanim.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "מאלה נפרדו איי הגוים בארצתם איש ללשנו למשפחתם בגויהם",
+   "literal": "From these the islands of the nations were separated in their lands, each by his tongue, by their families, in their nations.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ובני חם כוש ומצרים ופוט וכנען",
+   "literal": "And the sons of Cham: Kush and Mitzrayim and Put and Canaan.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ובני כוש סבא וחוילה וסבתה ורעמה וסבתכא",
+   "literal": "And the sons of Kush: Seva and Chavilah and Savtah and Raamah and Savtecha;",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "ובני רעמה שבא ודדן",
+   "literal": "and the sons of Raamah: Sheva and Dedan.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "וכוש ילד אתנמרד הוא החל להיות גבר בארץ",
+   "literal": "And Kush begot Nimrod; he began to be a mighty one in the earth.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "הואהיה גברציד לפני יהוה עלכן יאמר כנמרד",
+   "literal": "He was a mighty hunter before Hashem; therefore it is said, Like Nimrod,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "גבור ציד לפני יהוה",
+   "literal": "a mighty hunter before Hashem.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ותהי ראשית ממלכתו בבל וארך ואכד וכלנה בארץ שנער",
+   "literal": "And the beginning of his kingdom was Bavel and Erech and Akkad and Kalneh, in the land of Shinar.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "מןהארץ ההוא יצא אשור ויבן אתנינוה ואתרחבת עיר ואתכלח",
+   "literal": "From that land went out Ashur, and he built Nineveh and Rechovos Ir and Kalach,",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "ואתרסן בין נינוה ובין כלח הוא העיר הגדלה",
+   "literal": "and Resen between Nineveh and between Kalach; that is the great city.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "ומצרים ילד אתלודים ואתענמים ואתלהבים ואתנפתחים",
+   "literal": "And Mitzrayim begot Ludim and Anamim and Lehavim and Naftuchim,",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 8,
+   "he": "ואתפתרסים ואתכסלחים אשר יצאו משם פלשתים ואתכפתרים {ס}",
+   "literal": "and Pasrusim and Kasluchim, from whom went out the Pelishtim, and Kaftorim.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "וכנען ילד אתצידן בכרו ואתחת",
+   "literal": "And Canaan begot Tzidon his firstborn, and Ches,",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "ואתהיבוסי ואתהאמרי ואת הגרגשי",
+   "literal": "and the Yevusi and the Emori and the Girgashi,",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "ואתהחוי ואתהערקי ואתהסיני",
+   "literal": "and the Chivi and the Arki and the Sini,",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ואתהארודי ואתהצמרי ואתהחמתי ואחר נפצו משפחות הכנעני",
+   "literal": "and the Arvadi and the Tzemari and the Chamasi; and afterwards the families of the Canaani spread out.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי גבול הכנעני מצידן באכה גררה עדעזה",
+   "literal": "And the border of the Canaani was from Tzidon, as you come toward Gerar, until Azzah;",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "באכה סדמה ועמרה ואדמה וצבים עדלשע",
+   "literal": "as you come toward Sedom and Amorah and Admah and Tzevoyim, until Lasha.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "אלה בניחם למשפחתם ללשנתם בארצתם בגויהם {ס}",
+   "literal": "These are the sons of Cham by their families, by their tongues, in their lands, in their nations.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "ולשם ילד גםהוא אבי כלבניעבר אחי יפת הגדול",
+   "literal": "And to Shem were born, also to him, the father of all the sons of Ever, the brother of Yefes the elder.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "בני שם עילם ואשור וארפכשד ולוד וארם",
+   "literal": "The sons of Shem: Eilam and Ashur and Arpachshad and Lud and Aram.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "ובני ארם עוץ וחול וגתר ומש",
+   "literal": "And the sons of Aram: Utz and Chul and Gesher and Mash.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 6,
+   "he": "וארפכשד ילד אתשלח ושלח ילד אתעבר",
+   "literal": "And Arpachshad begot Shelach, and Shelach begot Ever.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ולעבר ילד שני בנים שם האחד פלג",
+   "literal": "And to Ever were born two sons; the name of the one was Peleg,",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "כי בימיו נפלגה הארץ ושם אחיו יקטן",
+   "literal": "for in his days the earth was divided; and the name of his brother was Yoktan.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 6,
+   "he": "ויקטן ילד אתאלמודד ואתשלף ואתחצרמות ואתירח",
+   "literal": "And Yoktan begot Almodad and Shelef and Chatzarmaves and Yerach,",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 3,
+   "he": "ואתהדורם ואתאוזל ואתדקלה",
+   "literal": "and Hadoram and Uzal and Diklah,",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 3,
+   "he": "ואתעובל ואתאבימאל ואתשבא",
+   "literal": "and Oval and Avimael and Sheva,",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 6,
+   "he": "ואתאופר ואתחוילה ואתיובב כלאלה בני יקטן",
+   "literal": "and Ofir and Chavilah and Yovav; all these were the sons of Yoktan.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי מושבם ממשא באכה ספרה הר הקדם",
+   "literal": "And their dwelling was from Mesha, as you come toward Sefar, the mountain of the east.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 6,
+   "he": "אלה בנישם למשפחתם ללשנתם בארצתם לגויהם",
+   "literal": "These are the sons of Shem by their families, by their tongues, in their lands, by their nations.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "אלה משפחת בנינח לתולדתם בגויהם ומאלה נפרדו",
+   "literal": "These are the families of the sons of Noach by their generations, in their nations; and from these were separated",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 12,
+   "he": "הגוים בארץ אחר המבול {פ}",
+   "literal": "the nations in the earth after the flood.",
+   "note": ""
+  }
+ ]
+}

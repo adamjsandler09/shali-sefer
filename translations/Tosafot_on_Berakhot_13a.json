@@ -1,0 +1,634 @@
+{
+ "ref": "Tosafot on Berakhot 13a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "היה קורא אם כוון לבו יצא -",
+   "literal": "Was reading – if he directed his heart he has fulfilled –",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "בירושלמי אמרינן ברכות אינן מעכבות דאע\"פ שלא",
+   "literal": "in the Yerushalmi we say the berachos do not hold back, for even though he did not",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "אמר שתים לפניה ושתים לאחריה יצא דאם",
+   "literal": "say two before it and two after it he has fulfilled, for if",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "לא כן תקשי מאי מהני אם כוון",
+   "literal": "not so, it would be difficult: what does it help if he directed",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 33,
+   "he": "לבו הרי לא בירך תחלה.",
+   "literal": "his heart, he did not bless first.",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 33,
+   "to": 40,
+   "he": "וא\"ת הא בפ\"ק (יב א) מסקינן סדר",
+   "literal": "And if you will say, in the first perek (12a) we concluded: the order",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 40,
+   "to": 46,
+   "he": "ברכות אין מעכבות הא ברכות מעכבות.",
+   "literal": "of the berachos does not hold back, implying the berachos do hold back.",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 46,
+   "to": 50,
+   "he": "וי\"ל דהתם איירי בצבור.",
+   "literal": "And one can say that there it is dealing with the tzibbur.",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 50,
+   "to": 56,
+   "he": "דיקא נמי דקתני אמר להם הממונה:",
+   "literal": "It is precise too, for it teaches \"the appointee said to them.\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ובאמצע שואל מפני וכו' - ופסק רבינו",
+   "literal": "And in the middle he greets out of etc. – and our teacher",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "שמעיה דבמקום שאסור לספר אסור לדבר אפילו",
+   "literal": "Shemayah ruled that in a place where it is forbidden to converse, it is forbidden to speak even",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 20,
+   "he": "בלשון הקודש וכן משמע מתוך מתניתין.",
+   "literal": "in Lashon Hakodesh, and so it is implied from our Mishnah.",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 20,
+   "to": 27,
+   "he": "ובירושלמי קאמר אפילו באמצע הפסוק רב הונא",
+   "literal": "And in the Yerushalmi it says: even in the middle of the verse; Rav Huna",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 27,
+   "to": 34,
+   "he": "בשם רב יוסף אמר ודברת בם מכאן",
+   "literal": "in the name of Rav Yosef said: \"and you shall speak of them\" – from here",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 34,
+   "to": 39,
+   "he": "שיש לך רשות לדבר בם.",
+   "literal": "that you have permission to speak in them.",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 39,
+   "to": 46,
+   "he": "והיינו נמי דאמרי' בפ\"ק דיומא (דף יט:)",
+   "literal": "And this is also what we say in the first perek of Yoma (19b):",
+   "note": ""
+  },
+  {
+   "id": "16_0.7",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 46,
+   "to": 53,
+   "he": "ודברת בם ולא בתפלה פירוש שאין משיבין",
+   "literal": "\"And you shall speak of them\" and not in Tefillah, explained: that one does not respond",
+   "note": ""
+  },
+  {
+   "id": "16_0.8",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 53,
+   "to": 56,
+   "he": "בה מפני הכבוד:",
+   "literal": "in it out of respect.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "למה קדמה פרשת שמע לוהיה אם שמוע",
+   "literal": "Why does the parsha of Shema precede \"V'haya im shamoa\"",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "- וא\"ת תיפוק ליה דקדמה בתורה וי\"ל",
+   "literal": "– and if you will say, derive it from that it precedes in the Torah; and one can say",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "דהכי קאמר למה קדמה אף לפרשת ציצית",
+   "literal": "that this is what it means: why does it precede even the parsha of tzitzis,",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 21,
+   "to": 28,
+   "he": "דקדמה לכולן אלא ודאי אין אנו חוששין",
+   "literal": "which precedes all of them; rather certainly we are not concerned",
+   "note": ""
+  },
+  {
+   "id": "20_0.4",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 28,
+   "to": 35,
+   "he": "לזה שהיא קודמת בתורה משום דאמרינן אין",
+   "literal": "with this that it precedes in the Torah, because we say there is no",
+   "note": ""
+  },
+  {
+   "id": "20_0.5",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 35,
+   "to": 42,
+   "he": "מוקדם ומאוחר וא\"כ היה לנו להקדים והיה",
+   "literal": "earlier and later, and if so we should have put first \"V'haya,\"",
+   "note": ""
+  },
+  {
+   "id": "20_0.6",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 42,
+   "to": 46,
+   "he": "שהיא מדברת בלשון רבים:",
+   "literal": "which speaks in the plural.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אינה נוהגת אלא ביום - מכאן",
+   "literal": "\"Vayomer\" applies only by day – from here",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "משמע כר' שמעון דאמר בפ' התכלת (מנחות",
+   "literal": "it is implied like Rabbi Shimon, who said in perek Hatecheles (Menachos",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "ד' מג.) דציצי' מ\"ע שהזמן גרמא וכן",
+   "literal": "43a) that tzitzis is a positive mitzvah caused by time, and so",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 21,
+   "to": 26,
+   "he": "איתא בקדושין (פ\"ק ד' לג:)",
+   "literal": "it is in Kiddushin (first perek, 33b),",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 26,
+   "to": 33,
+   "he": "דקאמר ציצית מצות עשה שהזמן גרמא וא\"ת",
+   "literal": "that it says tzitzis is a positive mitzvah caused by time. And if you will say,",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 33,
+   "to": 37,
+   "he": "א\"כ למ\"ד (מנחות מא.)",
+   "literal": "if so, according to the one who says (Menachos 41a)",
+   "note": ""
+  },
+  {
+   "id": "20_1.6",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 37,
+   "to": 44,
+   "he": "ציצית חובת טלית הוא ואפילו מונחת בקופסא",
+   "literal": "tzitzis is an obligation of the garment, and even if it lies in a box",
+   "note": ""
+  },
+  {
+   "id": "20_1.7",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 44,
+   "to": 51,
+   "he": "אפ\"ה חייבת בציצית היכי אשכחן שיהא הזמן",
+   "literal": "even so it is obligated in tzitzis, how do we find that it is caused by",
+   "note": ""
+  },
+  {
+   "id": "20_1.8",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 51,
+   "to": 58,
+   "he": "גרמא. וי\"ל דאם היה כסות המיוחד ללילה",
+   "literal": "time? And one can say that if it was a garment designated for night",
+   "note": ""
+  },
+  {
+   "id": "20_1.9",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 58,
+   "to": 65,
+   "he": "פטור והכי איתא בירושלמי דקדושין אמר להם",
+   "literal": "it is exempt; and so it is in the Yerushalmi of Kiddushin: Rabbi Shimon said to them,",
+   "note": ""
+  },
+  {
+   "id": "20_1.10",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 65,
+   "to": 72,
+   "he": "ר\"ש אי אתם מודים לי דציצית מ\"ע",
+   "literal": "do you not concede to me that tzitzis is a positive mitzvah",
+   "note": ""
+  },
+  {
+   "id": "20_1.11",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 72,
+   "to": 79,
+   "he": "שהזמן גרמא שהרי כסות לילה פטור מן",
+   "literal": "caused by time, for a night garment is exempt from",
+   "note": ""
+  },
+  {
+   "id": "20_1.12",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 79,
+   "to": 86,
+   "he": "הציצית א\"ר אילא טעמא דרבנן שאם היה",
+   "literal": "tzitzis? Rabbi Ila said: the reason of the Rabbanan is that if it was",
+   "note": ""
+  },
+  {
+   "id": "20_1.13",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 86,
+   "to": 91,
+   "he": "מיוחד ליום ולילה שחייב בציצית:",
+   "literal": "designated for day and night it is obligated in tzitzis.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "בקורא להגיה - פירש בקונטרס שאין מתכוין",
+   "literal": "In one reading to proofread – Rashi explained that he does not intend",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 13,
+   "he": "לקרות. תימה אכתי הא קא קרי.",
+   "literal": "to read. It is astonishing: still, he is reading!",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 13,
+   "to": 20,
+   "he": "ע\"כ נראה בקורא להגיה שאינו קורא התיבות",
+   "literal": "Therefore it appears: in one reading to proofread, who does not read the words",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 20,
+   "to": 27,
+   "he": "כהלכתן וכנקודתן אלא ככתיבתן קרי כדי להבין",
+   "literal": "according to their law and their vocalization, but reads them as written, in order to understand",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 27,
+   "to": 34,
+   "he": "בחסרות וביתרות כמו לטטפת ומזוזת ואם כוון",
+   "literal": "the missing and extra letters, like \"letotafos\" and \"mezuzos\"; and \"if he directed",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 34,
+   "to": 43,
+   "he": "לבו לאו דוקא אלא כלומר לקרות כדין כנקודתן וכהלכתן:",
+   "literal": "his heart\" is not precise, but rather to read properly, by their vocalization and their law.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "וחכמים אומרים בכל לשון – אומר הר\"י",
+   "literal": "And the Chachamim say in any language – the Ri says",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "דהלכה כחכמים דהלכה כרבי מחבירו ולא מחביריו",
+   "literal": "that the halachah is like the Chachamim, for the halachah is like Rebbi against his colleague but not against his colleagues",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 21,
+   "he": "(ערובין מו ב) ועוד דרבנן סבירא להו",
+   "literal": "(Eruvin 46b); and furthermore, the Rabbanan hold",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 21,
+   "to": 28,
+   "he": "כמאן דאמר לא השמיע לאזנו יצא וכותיה",
+   "literal": "like the one who says if he did not make it audible to his ear he has fulfilled, and like him",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 28,
+   "to": 33,
+   "he": "פסקינן לקמן (ברכות דף טו:):",
+   "literal": "we rule below (Berakhot 15b).",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "בלשון הקדש נאמרה - פירש רש\"י פרק",
+   "literal": "Was said in Lashon Hakodesh – Rashi explained in the second",
+   "note": ""
+  },
+  {
+   "id": "31_0.1",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 7,
+   "to": 11,
+   "he": "שני דמגילה (ד' יז:",
+   "literal": "perek of Megillah (17b",
+   "note": ""
+  },
+  {
+   "id": "31_0.2",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 11,
+   "to": 14,
+   "he": "ושם) לקרות בתורה.",
+   "literal": "and there): to read in the Torah.",
+   "note": ""
+  },
+  {
+   "id": "31_0.3",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 14,
+   "to": 21,
+   "he": "ולא נהירא דהא עזרא תיקן קריאת התורה",
+   "literal": "And this is not clear, for Ezra instituted the reading of the Torah,",
+   "note": ""
+  },
+  {
+   "id": "31_0.4",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 21,
+   "to": 27,
+   "he": "ומקמי דאתא עזרא והיו למה לי.",
+   "literal": "and before Ezra came, why do I need \"v'hayu\"?",
+   "note": ""
+  },
+  {
+   "id": "31_0.5",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 27,
+   "to": 34,
+   "he": "וי\"ל דמיירי בפרשיות המחוייבין לקרות דאורייתא כמו",
+   "literal": "And one can say it deals with the parshiyos one is obligated to read from the Torah, like",
+   "note": ""
+  },
+  {
+   "id": "31_0.6",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 34,
+   "to": 41,
+   "he": "פרשת זכור אי נמי מקרא בכורים וודוי",
+   "literal": "parshas Zachor, or alternatively mikra bikkurim and viduy",
+   "note": ""
+  },
+  {
+   "id": "31_0.7",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 41,
+   "to": 48,
+   "he": "מעשר ופרשת חליצה שמצוה בתורה לקרותן אעפ\"כ",
+   "literal": "maaser and parshas chalitzah, which the Torah commands to read; even so",
+   "note": ""
+  },
+  {
+   "id": "31_0.8",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 48,
+   "to": 55,
+   "he": "בכל לשון נאמרה בסיני שכל דבור ודבור",
+   "literal": "it was said at Sinai in any language, for each and every utterance",
+   "note": ""
+  },
+  {
+   "id": "31_0.9",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 55,
+   "to": 63,
+   "he": "שהיה יוצא מפי הקב\"ה היה מתחלק לשבעים לשון:",
+   "literal": "that came out of the mouth of Hakadosh Baruch Hu was divided into seventy languages.",
+   "note": ""
+  },
+  {
+   "id": "35_0.0",
+   "unit": "35_0",
+   "seg": 35,
+   "from": 0,
+   "to": 7,
+   "he": "עד כאן מצות כוונה - עד בכל",
+   "literal": "Until here is the mitzvah of intention – until \"b'chol",
+   "note": ""
+  },
+  {
+   "id": "35_0.1",
+   "unit": "35_0",
+   "seg": 35,
+   "from": 7,
+   "to": 16,
+   "he": "מאדך ששני פסוקים אלו מדברים ביחוד ה' באהבתו וביראתו:",
+   "literal": "me'odecha,\" for these two verses speak of the unity of Hashem, His love and His fear.",
+   "note": ""
+  }
+ ]
+}

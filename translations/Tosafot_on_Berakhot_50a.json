@@ -1,0 +1,324 @@
+{
+ "ref": "Tosafot on Berakhot 50a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אלא ש\"מ נברך עדיף - לאו דוקא",
+   "literal": "Rather learn from this that \"Nevarech\" is preferable - not precisely",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "עדיף אלא כי הדדי נינהו ועדיף היינו",
+   "literal": "preferable, but they are equal to each other, and \"preferable\" means",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "חשוב כמו הקישא עדיף וג\"ש עדיף פ'",
+   "literal": "significant, like \"a hekesh is preferable\" and \"a gezeirah shavah is preferable\" in the chapter",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 26,
+   "he": "איזהו מקומן (זבחים ד' מח.)",
+   "literal": "Eizehu Mekoman (Zevachim 48a),",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 26,
+   "to": 33,
+   "he": "ר\"ל דההיקש חשוב ואין לבטלו מפני הג\"ש",
+   "literal": "meaning that the hekesh is significant and one does not nullify it because of the gezeirah shavah;",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 33,
+   "to": 40,
+   "he": "וה\"נ קאמר נברך חשוב כמו ברכו ולפיכך",
+   "literal": "and so too here it says \"Nevarech\" is significant like \"Barchu\", and therefore",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 40,
+   "to": 47,
+   "he": "לא יוציא עצמו מן הכלל והקונטרס מוחק",
+   "literal": "he should not exclude himself from the group. And Rashi erases",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 47,
+   "to": 53,
+   "he": "עדיף ומיהו אתי שפיר עדיף כדפי':",
+   "literal": "\"preferable\"; however \"preferable\" works well, as I explained.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שמש מצרפן לזמון - וה\"ה בשני בתים",
+   "literal": "The attendant joins them for zimun - and the same is true in two houses",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ובני אדם עומדים ומשמשין מזו לזו מצטרפין",
+   "literal": "with people standing and serving from this to that, they join;",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "וכן איתא בירושלמי ובלבד שישמעו ברכת המזון",
+   "literal": "and so it is in the Yerushalmi, provided that they hear Birkas HaMazon",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "מפי המברך והא דנקט במתני' בית [אחד]",
+   "literal": "from the mouth of the one blessing. And that the Mishnah took \"one house\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "משום חדוש דסיפא דאפילו בבית אחד אם",
+   "literal": "is because of the novelty of the latter clause, that even in one house, if",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "לאו אין מזמנין וכן בבית חתנים כשאוכלים",
+   "literal": "not, they do not make a zimun. And likewise at a wedding house, when they eat",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "בחופה בב' בתים ובני אדם משמשין מזו",
+   "literal": "under the chuppah in two houses and people serve from this",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 57,
+   "he": "לזו מצטרפין ובלבד שישמעו ברכת המזון מפי המברך:",
+   "literal": "to that, they join, provided that they hear Birkas HaMazon from the mouth of the one blessing.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "על המזון הרי זה בור - דמשמע",
+   "literal": "\"For the food\" – this one is ignorant - for it implies",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דמברך לבעל הבית המאכילו דאי לרחמנא למה",
+   "literal": "that he blesses the householder who feeds him; for if the Merciful One, why",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 22,
+   "he": "הוא מזכיר מזון בלא מזון יש הרבה לברכו:",
+   "literal": "does he mention food? Without food there is much to bless Him for.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רבא הלכה כר\"ע - פירש ר\"ח",
+   "literal": "Rava said: The halacha is like Rabbi Akiva - Rabbeinu Chananel explained",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "דהכי קיי\"ל והלכך בין בעשרה בין במאה",
+   "literal": "that so we hold, and therefore whether with ten or with a hundred",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "בין ברבוא אומר נברך אלהינו על המזון",
+   "literal": "or with a myriad he says \"Nevarech Elokeinu for the food",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "שאכלנו אבל בג' לא יזכיר על המזון",
+   "literal": "that we have eaten\"; but with three he should not mention \"for the food\",",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "כדאמר לעיל וגם בעשרה אם אינו רוצה",
+   "literal": "as it says above. And also with ten, if he does not want",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 43,
+   "he": "להזכיר על המזון הרשות בידו ואומר ובטובו חיינו:",
+   "literal": "to mention \"for the food\", he has permission, and says \"and by His goodness we live\".",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "שלשה שישבו לאכול כאחד - אף על",
+   "literal": "Three who sat to eat as one - even though",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "פי שהיו חלוקין בככר שכל אחד ואחד",
+   "literal": "they were divided in loaves, that each and every one",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "אוכל מככרו אינן רשאין ליחלק כלומר אף",
+   "literal": "eats from his own loaf, they are not permitted to divide; that is to say, even",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 21,
+   "to": 28,
+   "he": "על פי שהן חלוקין בככרות וס\"ד אין",
+   "literal": "though they are divided in loaves, and it would enter our mind that",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 28,
+   "to": 35,
+   "he": "זה צרוף ולא חל עליהם חובת זימון",
+   "literal": "this is not joining and the obligation of zimun did not fall on them,",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 35,
+   "to": 39,
+   "he": "אפ\"ה אינן רשאין ליחלק:",
+   "literal": "even so they are not permitted to divide.",
+   "note": ""
+  }
+ ]
+}

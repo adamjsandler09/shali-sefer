@@ -1,0 +1,764 @@
+{
+ "ref": "Rashi on Berakhot 16a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אהלים לנחלים – כנחלים נטיו כאהלים נטע:",
+   "literal": "Tents to streams – \"like streams they stretch out, like tents He planted.\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "אף [אהלים] – בתי מדרשות.",
+   "literal": "So too [tents] – study halls.",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 5,
+   "to": 12,
+   "he": "אהלים לשון נטיעה נופלת בהם שנאמר ויטע",
+   "literal": "\"Tents\" – an expression of planting applies to them, as it says \"And he will plant",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 12,
+   "to": 16,
+   "he": "אהלי אפדנו (דניאל יא):",
+   "literal": "the tents of his palace\" (Daniel 11).",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "קטרין ליה גננא – קושרין לו חופה להשיאו אשה:",
+   "literal": "They tie a canopy for him – they tie a chuppah for him to marry him to a wife.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "יחזור לראש – כגון שהיה יודע שבפרק",
+   "literal": "He goes back to the beginning – such as he knew that in this perek",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "זה טעה ודלג אבל אינו יודע באיזה",
+   "literal": "he erred and skipped, but he does not know in which",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 17,
+   "he": "מקום בו טעה:",
+   "literal": "place in it he erred.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בין פרק לפרק – שיודע שגמר הפרשה",
+   "literal": "Between perek and perek – that he knows he finished the parsha",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 15,
+   "he": "וצריך להתחיל פרשה אחרת ואינו יודע באיזה מהן:",
+   "literal": "and must begin another parsha, and he does not know which of them.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "יחזור לפרק ראשון – להפסק ראשון והיה אם שמוע:",
+   "literal": "He goes back to the first perek – to the first break, \"V'haya im shamoa.\"",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בין כתיבה לכתיבה – שיודע שצריך לומר",
+   "literal": "Between writing and writing – that he knows he must say",
+   "note": ""
+  },
+  {
+   "id": "3_3.1",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "וכתבתם ואינו יודע אם ראשון אם שני:",
+   "literal": "\"uchesavtam\" and does not know whether the first or the second.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "וא\"ר יוחנן – לתנא וכו':",
+   "literal": "And Rabbi Yochanan said – to the Tanna etc.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "סרכיה נקט – אין לטעות מכאן עד",
+   "literal": "He took up his routine – there is no erring from here until",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 16,
+   "he": "אמת ויציב וא\"צ לחזור אלא לאמת שהפרשה שגורה בפיו:",
+   "literal": "Emes v'yatziv, and he need not go back except to \"emes,\" for the parsha is fluent in his mouth.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' האומנין – שהם עסוקים במלאכתן בראש",
+   "literal": "Mishnah: The craftsmen – who are engaged in their work on top of",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "האילן או בראש הנדבך והגיע זמן ק\"ש",
+   "literal": "the tree or on top of the course, and the time of Kriyas Shema arrived,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 17,
+   "he": "קורין לשם מיד:",
+   "literal": "read there immediately.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "נדבך – בנין של אבנים כמו נדבכין",
+   "literal": "A course – a building of stones, like \"courses",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "די אבן גלל (עזרא ו׳:ד׳):",
+   "literal": "of great stone\" (Ezra 6:4).",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מה שאינן רשאין לעשות כן בתפלה –",
+   "literal": "What they are not permitted to do so in Tefillah –",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דצלותא רחמי היא ובעי כוונה הלכך אין",
+   "literal": "for prayer is supplication and requires intention; therefore one does not",
+   "note": ""
+  },
+  {
+   "id": "6_2.2",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "מתפללין בראש האילן ובראש הנדבך דמסתפי דילמא",
+   "literal": "pray on top of the tree or on top of the course, for they are afraid lest",
+   "note": ""
+  },
+  {
+   "id": "6_2.3",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "נפלי דאין יכולין לעמוד שם אלא על",
+   "literal": "they fall, for they cannot stand there except",
+   "note": ""
+  },
+  {
+   "id": "6_2.4",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "ידי הדחק ומחמת בעתותא לא מצי מכווני:",
+   "literal": "with difficulty, and because of fear they cannot concentrate.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "תנן האומנין קורין בראש האילן – אפי'",
+   "literal": "We learned: the craftsmen read on top of the tree – even",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "בזמן שהן עסוקין אלמא לא בעי כוונה:",
+   "literal": "at the time that they are engaged; evidently it does not require intention.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' ומתפללין בראש הזית ובראש התאנה –",
+   "literal": "Gemara: And they pray on top of the olive tree and on top of the fig tree –",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בזמן שעוסקין בהן מפני שענפיהם מרובים ויכולין",
+   "literal": "at the time that they are engaged in them, because their branches are many and they can",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "לעמוד שם שלא בדוחק ואין שם פחד",
+   "literal": "stand there without difficulty, and there is no fear there",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 30,
+   "he": "ליפול לפיכך מתפללין בראשם אבל בשאר אילנות אין מתפללין:",
+   "literal": "of falling; therefore they pray on top of them, but in other trees they do not pray.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בין כך ובין כך – כלומר בין",
+   "literal": "Whether this way or that way – that is to say, whether",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "מתאנה בין משאר אילנות:",
+   "literal": "from a fig tree or from other trees.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "יורד ומתפלל – דהא אינו משועבד למלאכה",
+   "literal": "He goes down and prays – for he is not bound to work,",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "שהוא ברשות עצמו:",
+   "literal": "since he is in his own domain.",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לפי שאין דעתו מיושבת עליו – מבעתותו",
+   "literal": "Because his mind is not settled on him – from his fear;",
+   "note": ""
+  },
+  {
+   "id": "8_3.1",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "ואם הקלו אצל פועלים מפני בטול מלאכה",
+   "literal": "and if they were lenient with workers because of loss of work,",
+   "note": ""
+  },
+  {
+   "id": "8_3.2",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "לא הקלו אצל בעל הבית:",
+   "literal": "they were not lenient with the householder.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ברה דבת שמואל – בכמה מקומות קרי",
+   "literal": "The son of the daughter of Shmuel – in several places they call",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ליה בר רחל ובת שמואל היתה ונשבית",
+   "literal": "him bar Rachel; and she was the daughter of Shmuel and was taken captive",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 20,
+   "he": "לבין העמים כדאמר בכתובות (דף כג.)",
+   "literal": "among the nations, as it says in Kesubos (23a),",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 20,
+   "to": 27,
+   "he": "ובא עליה אחד ונתעברה הימנו ואח\"כ נתגייר",
+   "literal": "and one came upon her and she became pregnant from him, and afterward he converted,",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 27,
+   "to": 33,
+   "he": "ושמיה איסור כדאמרי' בב\"ב (דף קמט.)",
+   "literal": "and his name was Issur, as we say in Bava Basra (149a):",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 33,
+   "to": 40,
+   "he": "רב מרי בריה הורתו שלא בקדושה הוה",
+   "literal": "Rav Mari his son, his conception was not in holiness;",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 40,
+   "to": 47,
+   "he": "לכך לא היה נקרא על שם אביו:",
+   "literal": "therefore he was not called by the name of his father.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "תנן האומנין קורין בראש האילן – אפ'",
+   "literal": "We learned: the craftsmen read on top of the tree – even",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "בזמן שהן עסוקין אלמא לא בעי כוונה:",
+   "literal": "at the time that they are engaged; evidently it does not require intention.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "שבטלין ממלאכתן וקורין – כדי שיהו קורין",
+   "literal": "That they stop their work and read – so that they read",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "בכוונה רשאין להיבטל ממלאכתן:",
+   "literal": "with intention they are permitted to stop their work.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "פרק ראשון – פרשת שמע בעי כוונה:",
+   "literal": "The first perek – the parsha of Shema requires intention.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "קורין את שמע ומברכין לפניה ולאחריה –",
+   "literal": "They read Shema and bless before it and after it –",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "כתקונה וכן בזמן תפלה:",
+   "literal": "as it is instituted, and so at the time of Tefillah.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אבל אין יורדין לפני התיבה – אינן",
+   "literal": "But they do not go down before the ark – they are not",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "רשאין ליבטל ממלאכתן ולירד לפני התיבה לעשות",
+   "literal": "permitted to stop their work and go down before the ark to serve as",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "שליח צבור שיש שם בטול מלאכה יותר מדאי:",
+   "literal": "shaliach tzibbur, for there is too much loss of work there.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "מעין שמונה עשרה – הביננו לדעת דרכיך",
+   "literal": "An abridged Shemoneh Esrei – \"Havineinu, Hashem, to know Your ways\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "כו' שכולל י\"א ברכות בברכה אחת וג'",
+   "literal": "etc., which includes eleven berachos in one berachah, and the three",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "ראשונות וג' אחרונות כהלכתן:",
+   "literal": "first and three last according to their law.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "הא ר\"ג הא רבי יהושע – דתנן",
+   "literal": "This is Rabban Gamliel, that is Rabbi Yehoshua – for we learned",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "בפרק תפלת השחר (ברכות דף כח:)",
+   "literal": "in perek Tefillas Hashachar (Berakhot 28b):",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 13,
+   "to": 20,
+   "he": "ר\"ג אומר בכל יום ויום מתפלל אדם",
+   "literal": "Rabban Gamliel says, each and every day a person prays",
+   "note": ""
+  },
+  {
+   "id": "14_1.3",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 20,
+   "to": 27,
+   "he": "י\"ח ברכות רבי יהושע אומר מעין י\"ח:",
+   "literal": "eighteen berachos; Rabbi Yehoshua says, an abridged eighteen.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "עושין בשכרן – שנוטלין שכר פעולתן לבד",
+   "literal": "They work for their wages – that they take the wages of their work besides",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "סעודתן צריכין למהר המלאכה ומתפללין מעין י\"ח:",
+   "literal": "their meal; they must hurry the work, and they pray an abridged eighteen.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "והתניא – בניחותא דיש חלוק בין עושין",
+   "literal": "And it was taught – in a statement, that there is a difference between those who work",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "בשכרן לעושין בסעודתן:",
+   "literal": "for their wages and those who work for their meal.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ואין מברכין לפניה – שאינה מן התורה:",
+   "literal": "And they do not bless before it – for it is not from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אבל מברכין לאחריה – שהיא מן התורה",
+   "literal": "But they bless after it – for it is from the Torah,",
+   "note": ""
+  },
+  {
+   "id": "17_2.1",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 7,
+   "to": 15,
+   "he": "דכתיב ואכלת ושבעת וברכת (לקמן ברכות דף מח:):",
+   "literal": "as it is written \"And you shall eat and be satisfied and bless\" (below Berakhot 48b).",
+   "note": ""
+  },
+  {
+   "id": "17_3.0",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וכוללין – שני ברכות באחת שברכת הארץ",
+   "literal": "And they include – two berachos in one, for the berachah of the land",
+   "note": ""
+  },
+  {
+   "id": "17_3.1",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "ובנין ירושלים דומות:",
+   "literal": "and the building of Yerushalayim are similar.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "אבל עושין בסעודתן – בשביל האכילה לבדה מתפללין י\"ח:",
+   "literal": "But those who work for their meal – for the eating alone, they pray eighteen.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "בשבתך בביתך פרט לעוסק במצוה – כבר",
+   "literal": "\"When you sit in your house,\" excluding one engaged in a mitzvah – I already",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 12,
+   "he": "פירשתיה בפרק ראשון (דף יא.):",
+   "literal": "explained it in the first perek (11a).",
+   "note": ""
+  }
+ ]
+}

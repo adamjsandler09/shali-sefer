@@ -1,0 +1,444 @@
+{
+ "ref": "Genesis 7",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה לנח באאתה וכלביתך אלהתבה כיאתך",
+   "literal": "And Hashem said to Noach, Come, you and all your house, into the ark, for you",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "ראיתי צדיק לפני בדור הזה",
+   "literal": "I have seen righteous before Me in this generation.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מכל  הבהמה הטהורה תקחלך שבעה שבעה",
+   "literal": "From every clean animal you shall take for yourself seven seven,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "איש ואשתו ומןהבהמה אשר לא טהרה הוא",
+   "literal": "a man and his wife; and from the animal which is not clean,",
+   "note": ""
+  },
+  {
+   "id": "1.2",
+   "unit": "1",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "שנים איש ואשתו",
+   "literal": "two, a man and his wife.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "גם מעוף השמים שבעה שבעה זכר ונקבה",
+   "literal": "Also from the fowl of the heavens seven seven, male and female,",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "לחיות זרע עלפני כלהארץ",
+   "literal": "to keep seed alive upon the face of all the earth.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כי לימים עוד שבעה אנכי ממטיר עלהארץ",
+   "literal": "For in yet seven days I am causing rain upon the earth",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ארבעים יום וארבעים לילה ומחיתי אתכלהיקום אשר",
+   "literal": "forty days and forty nights, and I will wipe out every living substance which",
+   "note": ""
+  },
+  {
+   "id": "3.2",
+   "unit": "3",
+   "seg": 3,
+   "from": 14,
+   "to": 18,
+   "he": "עשיתי מעל פני האדמה",
+   "literal": "I have made from upon the face of the ground.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ויעש נח ככל אשרצוהו יהוה",
+   "literal": "And Noach did according to all that Hashem commanded him.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ונח בןשש מאות שנה והמבול היה מים עלהארץ",
+   "literal": "And Noach was a son of six hundred years, and the flood was, water upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא נח ובניו ואשתו ונשיבניו אתו אלהתבה",
+   "literal": "And Noach came, and his sons and his wife and the wives of his sons with him, into the ark,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "מפני מי המבול",
+   "literal": "from before the waters of the flood.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מןהבהמה הטהורה ומןהבהמה אשר איננה טהרה ומןהעוף",
+   "literal": "From the clean animal and from the animal which is not clean and from the fowl",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "וכל אשררמש עלהאדמה",
+   "literal": "and everything that creeps upon the ground,",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שנים שנים באו אלנח אלהתבה זכר ונקבה",
+   "literal": "two two they came to Noach into the ark, male and female,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "כאשר צוה אלהים אתנח",
+   "literal": "as Elokim commanded Noach.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי לשבעת הימים ומי המבול היו עלהארץ",
+   "literal": "And it was after the seven days, and the waters of the flood were upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "בשנת ששמאות שנה לחיינח בחדש השני בשבעהעשר",
+   "literal": "In the year of six hundred years of the life of Noach, in the second month, on the seventeenth",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "יום לחדש ביום הזה נבקעו כלמעינת *",
+   "literal": "day of the month, on this day were split open all the fountains",
+   "note": ""
+  },
+  {
+   "id": "10.2",
+   "unit": "10",
+   "seg": 10,
+   "from": 14,
+   "to": 23,
+   "he": "(בספרי ספרד ואשכנז מעינות) תהום רבה וארבת השמים נפתחו",
+   "literal": "of the great deep, and the windows of the heavens were opened.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי הגשם עלהארץ ארבעים יום וארבעים לילה",
+   "literal": "And the rain was upon the earth forty days and forty nights.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "בעצם היום הזה בא נח ושםוחם ויפת",
+   "literal": "In the essence of this very day came Noach, and Shem and Cham and Yefes,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בנינח ואשת נח ושלשת נשיבניו אתם אלהתבה",
+   "literal": "the sons of Noach, and the wife of Noach, and the three wives of his sons with them, into the ark;",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "המה וכלהחיה למינה וכלהבהמה למינה וכלהרמש הרמש",
+   "literal": "they, and every beast after its kind, and every animal after its kind, and every creeping thing that creeps",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "עלהארץ למינהו וכלהעוף למינהו כל צפור כלכנף",
+   "literal": "upon the earth after its kind, and every fowl after its kind, every bird, every wing.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "ויבאו אלנח אלהתבה שנים שנים מכלהבשר אשרבו רוח חיים",
+   "literal": "And they came to Noach into the ark, two two of all flesh in which is the spirit of life.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "והבאים זכר ונקבה מכלבשר באו כאשר צוה",
+   "literal": "And those that came, male and female of all flesh they came, as commanded",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "אתו אלהים ויסגר יהוה בעדו",
+   "literal": "him Elokim; and Hashem closed it for him.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי המבול ארבעים יום עלהארץ וירבו המים",
+   "literal": "And the flood was forty days upon the earth, and the waters increased",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "וישאו אתהתבה ותרם מעל הארץ",
+   "literal": "and lifted the ark, and it rose up from upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "ויגברו המים וירבו מאד עלהארץ ותלך התבה עלפני המים",
+   "literal": "And the waters grew mighty and increased very much upon the earth, and the ark went upon the face of the waters.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "והמים גברו מאד מאד עלהארץ ויכסו כלההרים",
+   "literal": "And the waters grew mighty very very much upon the earth, and all the mountains were covered,",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 10,
+   "he": "הגבהים אשרתחת כלהשמים",
+   "literal": "the high ones, which are under all the heavens.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "חמש עשרה אמה מלמעלה גברו המים ויכסו ההרים",
+   "literal": "Fifteen cubits above the waters grew mighty, and the mountains were covered.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויגוע כלבשר  הרמש עלהארץ בעוף ובבהמה",
+   "literal": "And all flesh that creeps upon the earth perished, among the fowl and among the cattle",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "ובחיה ובכלהשרץ השרץ עלהארץ וכל האדם",
+   "literal": "and among the beasts and among every swarming thing that swarms upon the earth, and all mankind.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "כל אשר נשמתרוח חיים באפיו מכל אשר בחרבה מתו",
+   "literal": "All in whose nostrils was the breath of the spirit of life, of all that was in the dry land, died.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "וימח אתכלהיקום  אשר  עלפני האדמה",
+   "literal": "And He wiped out every living substance that was upon the face of the ground,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "מאדם עדבהמה עדרמש ועדעוף השמים וימחו מןהארץ",
+   "literal": "from man to cattle, to creeping thing, and to fowl of the heavens, and they were wiped out from the earth;",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 19,
+   "he": "וישאר אךנח ואשר אתו בתבה",
+   "literal": "and there remained only Noach and those that were with him in the ark.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 6,
+   "he": "ויגברו המים עלהארץ חמשים ומאת יום",
+   "literal": "And the waters grew mighty upon the earth a hundred and fifty days.",
+   "note": ""
+  }
+ ]
+}

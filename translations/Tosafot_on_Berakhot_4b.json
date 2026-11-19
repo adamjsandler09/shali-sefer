@@ -1,0 +1,304 @@
+{
+ "ref": "Tosafot on Berakhot 4b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וקורא קריאת שמע ומתפלל - מכאן משמע",
+   "literal": "And he reads Kriyas Shema and prays – from here it implies",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "שמשעה שהגיע זמן קריאת שמע של לילה",
+   "literal": "that from the time that the time of Kriyas Shema of the night has arrived,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 23,
+   "he": "שאין לו לאכול סעודה עד שיקרא ק\"ש ויתפלל ערבית:",
+   "literal": "he may not eat a meal until he reads Kriyas Shema and prays Maariv:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דאמר רבי יוחנן איזהו בן העוה\"ב וכו'",
+   "literal": "For Rabbi Yochanan said: who is one destined for the World to Come, etc.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "- ואנו שאומרים יראו עינינו ופסוקים אחרים",
+   "literal": "– and we, who say \"Yiru Eineinu\" and other verses",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "אחר השכיבנו. נראה הואיל ותקינו להו רבנן",
+   "literal": "after Hashkiveinu? It seems, since the Rabbanan instituted them,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "ה\"ל כגאולה אריכתא דתקינו לומר זה שבתוך",
+   "literal": "it is like an extended geulah, for they instituted saying this so that in the meantime",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "כך יתפלל חבירו גם הוא ולא ילך",
+   "literal": "his friend too will pray and not leave",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 41,
+   "he": "מבהכ\"נ עד שיגמור כל אחד תפלתו.",
+   "literal": "the shul until each one finishes his Tefillah.",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 41,
+   "to": 48,
+   "he": "וגם יש באותם פסוקים י\"ח אזכרות כנגד",
+   "literal": "And also there are in those verses eighteen mentions of the Name, corresponding",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 48,
+   "to": 55,
+   "he": "י\"ח ברכות דשמנה עשרה ואגב שתקנו לומר",
+   "literal": "to the eighteen berachos of Shemoneh Esrei, and since they instituted to say",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 55,
+   "to": 62,
+   "he": "אותם פסוקים תקנו לומר חתימה של יראו",
+   "literal": "those verses, they instituted to say the closing of \"Yiru",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 62,
+   "to": 69,
+   "he": "עינינו. והלכה כר' יוחנן דברייתא מסייע ליה",
+   "literal": "Eineinu.\" And the halachah is like Rabbi Yochanan, for a baraita supports him,",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 69,
+   "to": 72,
+   "he": "וכן פסק ה\"ג.",
+   "literal": "and so ruled the Halachos Gedolos.",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 72,
+   "to": 79,
+   "he": "ואם כן יש ליזהר שלא לספר בין",
+   "literal": "And if so, one must be careful not to speak between",
+   "note": ""
+  },
+  {
+   "id": "5_0.12",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 79,
+   "to": 83,
+   "he": "גאולה דערבית לשמנה עשרה.",
+   "literal": "the geulah of Maariv and Shemoneh Esrei.",
+   "note": ""
+  },
+  {
+   "id": "5_0.13",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 83,
+   "to": 90,
+   "he": "ומיהו בסדר רב עמרם פי' מה שאנו",
+   "literal": "However, in the Seder of Rav Amram he explained that what we",
+   "note": ""
+  },
+  {
+   "id": "5_0.14",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 90,
+   "to": 97,
+   "he": "אומרים קדיש בין גאולה לתפלת ערבית לאשמעינן",
+   "literal": "say Kaddish between geulah and the Tefillah of Maariv is to teach us",
+   "note": ""
+  },
+  {
+   "id": "5_0.15",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 97,
+   "to": 104,
+   "he": "דלא בעינן מסמך גאולה דערבית לתפלה משום",
+   "literal": "that we do not need to juxtapose the geulah of Maariv to Tefillah, because",
+   "note": ""
+  },
+  {
+   "id": "5_0.16",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 104,
+   "to": 107,
+   "he": "דתפלת ערבית רשות.",
+   "literal": "the Tefillah of Maariv is optional.",
+   "note": ""
+  },
+  {
+   "id": "5_0.17",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 107,
+   "to": 114,
+   "he": "ולא נהירא [דאם כן] ר' יוחנן סבירא",
+   "literal": "And this is not clear, [for if so] Rabbi Yochanan holds",
+   "note": ""
+  },
+  {
+   "id": "5_0.18",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 114,
+   "to": 121,
+   "he": "ליה תפלת ערבית חובה דפלוגתא היא דרב",
+   "literal": "the Tefillah of Maariv is obligatory, for it is a dispute of Rav",
+   "note": ""
+  },
+  {
+   "id": "5_0.19",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 121,
+   "to": 126,
+   "he": "ור' יוחנן והלכה כר' יוחנן.",
+   "literal": "and Rabbi Yochanan, and the halachah is like Rabbi Yochanan.",
+   "note": ""
+  },
+  {
+   "id": "5_0.20",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 126,
+   "to": 133,
+   "he": "ונכון להחמיר ולהזהר מלספר בינתים ואי תימא",
+   "literal": "And it is proper to be stringent and be careful not to speak in between. And if you will say,",
+   "note": ""
+  },
+  {
+   "id": "5_0.21",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 133,
+   "to": 140,
+   "he": "קשיא הלכתא אהלכתא דקיימא לן תפלת ערבית",
+   "literal": "a halachah contradicts a halachah, for we hold the Tefillah of Maariv",
+   "note": ""
+  },
+  {
+   "id": "5_0.22",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 140,
+   "to": 147,
+   "he": "רשות והכא פסקינן כרבי יוחנן צריך לומר",
+   "literal": "is optional, and here we rule like Rabbi Yochanan – one must say",
+   "note": ""
+  },
+  {
+   "id": "5_0.23",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 147,
+   "to": 154,
+   "he": "דאפילו אי סובר רבי יוחנן כרב דאמר",
+   "literal": "that even if Rabbi Yochanan holds like Rav, who said",
+   "note": ""
+  },
+  {
+   "id": "5_0.24",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 154,
+   "to": 160,
+   "he": "רשות היא מכל מקום מחייב לסמוך.",
+   "literal": "it is optional, nevertheless he obligates to juxtapose.",
+   "note": ""
+  },
+  {
+   "id": "5_0.25",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 160,
+   "to": 166,
+   "he": "אם כן גם לנו יש לסמוך:",
+   "literal": "If so, we too must juxtapose:",
+   "note": ""
+  }
+ ]
+}

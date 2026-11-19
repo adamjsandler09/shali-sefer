@@ -1,0 +1,474 @@
+{
+ "ref": "Genesis 4",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והאדם ידע אתחוה אשתו ותהר ותלד אתקין",
+   "literal": "And the man knew Chavah his wife, and she conceived and bore Kayin,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "ותאמר קניתי איש אתיהוה",
+   "literal": "and she said, I have acquired a man with Hashem.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ותסף ללדת אתאחיו אתהבל ויהיהבל רעה צאן",
+   "literal": "And she continued to bear his brother Hevel; and Hevel was a shepherd of flock,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "וקין היה עבד אדמה",
+   "literal": "and Kayin was a worker of the ground.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי מקץ ימים ויבא קין מפרי האדמה מנחה ליהוה",
+   "literal": "And it was at the end of days, and Kayin brought from the fruit of the ground an offering to Hashem.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והבל הביא גםהוא מבכרות צאנו ומחלבהן וישע",
+   "literal": "And Hevel brought, he also, from the firstborn of his flock and from their fats; and turned",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "יהוה אלהבל ואלמנחתו",
+   "literal": "Hashem to Hevel and to his offering.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "ואלקין ואלמנחתו לא שעה ויחר לקין מאד ויפלו פניו",
+   "literal": "And to Kayin and to his offering He did not turn; and it was very hot to Kayin, and his face fell.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר יהוה אלקין למה חרה לך ולמה נפלו פניך",
+   "literal": "And Hashem said to Kayin, Why is it hot to you, and why has your face fallen?",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הלוא אםתיטיב שאת ואם לא תיטיב לפתח",
+   "literal": "Is it not, if you do good, there is lifting up; and if you do not do good, at the opening",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "חטאת רבץ ואליך תשוקתו ואתה תמשלבו",
+   "literal": "sin crouches, and to you is its desire, and you may rule over it.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר קין אלהבל אחיו ויהי בהיותם בשדה",
+   "literal": "And Kayin said to Hevel his brother; and it was when they were in the field,",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "ויקם קין אלהבל אחיו ויהרגהו",
+   "literal": "and Kayin rose up against Hevel his brother and killed him.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלקין אי הבל אחיך ויאמר",
+   "literal": "And Hashem said to Kayin, Where is Hevel your brother? And he said,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "לא ידעתי השמר אחי אנכי",
+   "literal": "I do not know; am I the keeper of my brother?",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר מה עשית קול דמי אחיך צעקים אלי מןהאדמה",
+   "literal": "And He said, What have you done? The voice of the bloods of your brother cries to Me from the ground.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ועתה ארור אתה מןהאדמה אשר פצתה אתפיה",
+   "literal": "And now, cursed are you from the ground which opened its mouth",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "לקחת אתדמי אחיך מידך",
+   "literal": "to take the bloods of your brother from your hand.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "כי תעבד אתהאדמה לאתסף תתכחה לך נע",
+   "literal": "When you work the ground, it shall not continue to give its strength to you; a wanderer",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "ונד תהיה בארץ",
+   "literal": "and a drifter you shall be in the earth.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר קין אליהוה גדול עוני מנשא *",
+   "literal": "And Kayin said to Hashem, Greater is my sin than can be borne.",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "(בספרי ספרד ואשכנז מנשוא) ",
+   "literal": "In Sefardi and Ashkenazi scrolls it is written minso.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הן גרשת אתי היום מעל פני האדמה",
+   "literal": "Behold, You have driven me today from upon the face of the ground,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 16,
+   "he": "ומפניך אסתר והייתי נע ונד בארץ והיה כלמצאי יהרגני",
+   "literal": "and from Your face I shall be hidden, and I will be a wanderer and a drifter in the earth, and it will be, anyone who finds me will kill me.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לו יהוה לכן כלהרג קין שבעתים",
+   "literal": "And Hashem said to him, Therefore, anyone who kills Kayin, sevenfold",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "יקם וישם יהוה לקין אות לבלתי הכותאתו כלמצאו",
+   "literal": "he shall be avenged; and Hashem placed for Kayin a sign, so that anyone who finds him would not strike him.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא קין מלפני יהוה וישב בארץנוד קדמתעדן",
+   "literal": "And Kayin went out from before Hashem and dwelt in the land of Nod, east of Eden.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וידע קין אתאשתו ותהר ותלד אתחנוך ויהי",
+   "literal": "And Kayin knew his wife, and she conceived and bore Chanoch; and he was",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "בנה עיר ויקרא שם העיר כשם בנו חנוך",
+   "literal": "building a city, and he called the name of the city like the name of his son, Chanoch.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויולד לחנוך אתעירד ועירד ילד אתמחויאל ומחייאל",
+   "literal": "And to Chanoch was born Irad, and Irad begot Mechuyael, and Mechiyael",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "ילד אתמתושאל ומתושאל ילד אתלמך",
+   "literal": "begot Mesushael, and Mesushael begot Lemech.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויקחלו למך שתי נשים שם האחת עדה",
+   "literal": "And Lemech took for himself two wives; the name of the one was Adah",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 10,
+   "he": "ושם השנית צלה",
+   "literal": "and the name of the second was Tzillah.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "ותלד עדה אתיבל הוא היה אבי ישב אהל ומקנה",
+   "literal": "And Adah bore Yaval; he was the father of those who dwell in tents and have cattle.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "ושם אחיו יובל הוא היה אבי כלתפש כנור ועוגב",
+   "literal": "And the name of his brother was Yuval; he was the father of all who handle the harp and the flute.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "וצלה גםהוא ילדה אתתובל קין לטש כלחרש",
+   "literal": "And Tzillah, she also bore Tuval Kayin, a sharpener of every cutting tool",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "נחשת וברזל ואחות תובלקין נעמה",
+   "literal": "of copper and iron; and the sister of Tuval Kayin was Naamah.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר למך לנשיו עדה וצלה שמען קולי",
+   "literal": "And Lemech said to his wives, Adah and Tzillah, hear my voice,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "נשי למך האזנה אמרתי כי איש הרגתי",
+   "literal": "wives of Lemech, give ear to my saying; for a man have I killed",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "לפצעי וילד לחברתי",
+   "literal": "for my wound, and a child for my bruise?",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 6,
+   "he": "כי שבעתים יקםקין ולמך שבעים ושבעה",
+   "literal": "For sevenfold Kayin shall be avenged, and Lemech seventy and seven.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "וידע אדם עוד אתאשתו ותלד בן ותקרא",
+   "literal": "And Adam knew again his wife, and she bore a son, and she called",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "אתשמו שת כי שתלי אלהים זרע אחר",
+   "literal": "his name Shes, for Elokim has set for me another seed",
+   "note": ""
+  },
+  {
+   "id": "24.2",
+   "unit": "24",
+   "seg": 24,
+   "from": 14,
+   "to": 19,
+   "he": "תחת הבל כי הרגו קין",
+   "literal": "in place of Hevel, for Kayin killed him.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ולשת גםהוא ילדבן ויקרא אתשמו אנוש אז",
+   "literal": "And to Shes also, to him was born a son, and he called his name Enosh; then",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 12,
+   "he": "הוחל לקרא בשם יהוה {ס}",
+   "literal": "it was begun to call in the name of Hashem.",
+   "note": ""
+  }
+ ]
+}

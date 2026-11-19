@@ -1,0 +1,474 @@
+{
+ "ref": "Genesis 9",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך אלהים אתנח ואתבניו ויאמר להם פרו",
+   "literal": "And Elokim blessed Noach and his sons, and He said to them, Be fruitful",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "ורבו ומלאו אתהארץ",
+   "literal": "and multiply and fill the earth.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ומוראכם וחתכם יהיה על כלחית הארץ ועל",
+   "literal": "And the fear of you and the dread of you shall be upon every beast of the earth and upon",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "כלעוף השמים בכל אשר תרמש האדמה ובכלדגי",
+   "literal": "every fowl of the heavens, in all with which the ground creeps, and in all the fish of",
+   "note": ""
+  },
+  {
+   "id": "1.2",
+   "unit": "1",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "הים בידכם נתנו",
+   "literal": "the sea; into your hand they are given.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כלרמש אשר הואחי לכם יהיה לאכלה כירק",
+   "literal": "Every creeping thing that is alive, to you it shall be for food; like the green",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "עשב נתתי לכם אתכל",
+   "literal": "herb I have given to you everything.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "אךבשר בנפשו דמו לא תאכלו",
+   "literal": "But flesh with its soul, its blood, you shall not eat.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ואך אתדמכם לנפשתיכם אדרש מיד כלחיה אדרשנו",
+   "literal": "And surely your blood of your souls I will demand; from the hand of every beast I will demand it,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 15,
+   "he": "ומיד האדם מיד איש אחיו אדרש אתנפש האדם",
+   "literal": "and from the hand of man, from the hand of a man his brother, I will demand the soul of man.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שפך דם האדם באדם דמו ישפך כי",
+   "literal": "One who spills the blood of man, by man his blood shall be spilled, for",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "בצלם אלהים עשה אתהאדם",
+   "literal": "in the image of Elokim He made the man.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ואתם פרו ורבו שרצו בארץ ורבובה {ס}",
+   "literal": "And you, be fruitful and multiply, swarm in the earth and multiply in it.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "ויאמר אלהים אלנח ואלבניו אתו לאמר",
+   "literal": "And Elokim said to Noach and to his sons with him, saying,",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואני הנני מקים אתבריתי אתכם ואתזרעכם אחריכם",
+   "literal": "And I, behold, I establish My covenant with you and with your seed after you,",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ואת כלנפש החיה אשר אתכם בעוף בבהמה",
+   "literal": "and with every living soul that is with you, among the fowl, among the cattle,",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "ובכלחית הארץ אתכם מכל יצאי התבה לכל חית הארץ",
+   "literal": "and among every beast of the earth with you, of all those who went out of the ark, to every beast of the earth.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "והקמתי אתבריתי אתכם ולאיכרת כלבשר עוד ממי",
+   "literal": "And I will establish My covenant with you, and all flesh shall not be cut off again by the waters",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "המבול ולאיהיה עוד מבול לשחת הארץ",
+   "literal": "of the flood, and there shall not be again a flood to destroy the earth.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים זאת אותהברית אשראני נתן ביני",
+   "literal": "And Elokim said, This is the sign of the covenant which I give between Me",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "וביניכם ובין כלנפש חיה אשר אתכם לדרת עולם",
+   "literal": "and between you and between every living soul that is with you, for generations of the world.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "אתקשתי נתתי בענן והיתה לאות ברית ביני ובין הארץ",
+   "literal": "My bow I have placed in the cloud, and it shall be for a sign of a covenant between Me and between the earth.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "והיה בענני ענן עלהארץ ונראתה הקשת בענן",
+   "literal": "And it shall be, when I bring clouds of cloud upon the earth, and the bow will be seen in the cloud,",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וזכרתי אתבריתי אשר ביני וביניכם ובין כלנפש",
+   "literal": "and I will remember My covenant which is between Me and between you and between every",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "חיה בכלבשר ולאיהיה עוד המים למבול לשחת כלבשר",
+   "literal": "living soul among all flesh, and the waters shall not again become a flood to destroy all flesh.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "והיתה הקשת בענן וראיתיה לזכר ברית עולם",
+   "literal": "And the bow shall be in the cloud, and I will see it to remember the covenant of the world",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "בין אלהים ובין כלנפש חיה בכלבשר אשר עלהארץ",
+   "literal": "between Elokim and between every living soul among all flesh which is upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אלנח זאת אותהברית אשר הקמתי",
+   "literal": "And Elokim said to Noach, This is the sign of the covenant which I have established",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "ביני ובין כלבשר אשר עלהארץ {פ}",
+   "literal": "between Me and between all flesh which is upon the earth.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו בנינח היצאים מןהתבה שם וחם ויפת",
+   "literal": "And the sons of Noach who went out from the ark were Shem and Cham and Yefes;",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "וחם הוא אבי כנען",
+   "literal": "and Cham, he is the father of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "שלשה אלה בנינח ומאלה נפצה כלהארץ",
+   "literal": "These three are the sons of Noach, and from these all the earth was spread out.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "ויחל נח איש האדמה ויטע כרם",
+   "literal": "And Noach, the man of the ground, began, and he planted a vineyard.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "וישת מןהיין וישכר ויתגל בתוך אהלה",
+   "literal": "And he drank from the wine and became drunk, and he uncovered himself in the midst of his tent.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "וירא חם אבי כנען את ערות אביו",
+   "literal": "And Cham the father of Canaan saw the nakedness of his father,",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 10,
+   "he": "ויגד לשניאחיו בחוץ",
+   "literal": "and he told his two brothers outside.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח שם ויפת אתהשמלה וישימו עלשכם שניהם",
+   "literal": "And Shem and Yefes took the garment and placed it upon the shoulder of the two of them,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "וילכו אחרנית ויכסו את ערות אביהם ופניהם",
+   "literal": "and they went backwards and covered the nakedness of their father, and their faces",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 19,
+   "he": "אחרנית וערות אביהם לא ראו",
+   "literal": "were backwards, and the nakedness of their father they did not see.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 9,
+   "he": "וייקץ נח מיינו וידע את אשרעשה לו בנו הקטן",
+   "literal": "And Noach awoke from his wine, and he knew what his small son had done to him.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר ארור כנען עבד עבדים יהיה לאחיו",
+   "literal": "And he said, Cursed is Canaan; a servant of servants he shall be to his brothers.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר ברוך יהוה אלהי שם ויהי כנען עבד למו",
+   "literal": "And he said, Blessed is Hashem, the Elokim of Shem, and Canaan shall be a servant to them.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 9,
+   "he": "יפת אלהים ליפת וישכן באהלישם ויהי כנען עבד למו",
+   "literal": "May Elokim enlarge Yefes, and may he dwell in the tents of Shem, and Canaan shall be a servant to them.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "ויחינח אחר המבול שלש מאות שנה וחמשים שנה",
+   "literal": "And Noach lived after the flood three hundred years and fifty years.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו * (בספרי ספרד ואשכנז ויהי) כלימינח",
+   "literal": "And all the days of Noach were",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "תשע מאות שנה וחמשים שנה וימת {פ}",
+   "literal": "nine hundred years and fifty years, and he died.",
+   "note": ""
+  }
+ ]
+}
