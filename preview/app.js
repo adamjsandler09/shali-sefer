@@ -499,7 +499,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -951,6 +951,7 @@
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
         <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
+        <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
         <button class="mk-ic" data-act="paper" title="Light or dark page">${ICON.moon}</button>
@@ -992,7 +993,6 @@
         <div class="mk-foot">
           <button class="link-s" data-act="coms">${comCount} ${page.kind === "daf" ? "Connections" : "Commentaries"}</button>
           <button class="chev" data-act="settings" aria-label="Reading settings">${state.settings ? ICON.down : ICON.up}</button>
-          <button class="link-s" data-act="translate">${state.translate ? "Hide translation" : "Show translation"}</button>
         </div>
         <div class="mk-settings" ${state.settings ? "" : "hidden"}>
           <div><div class="st">Page Display</div><div class="sb"><button data-act="zoom-out">−</button><button data-act="zoom-in">+</button></div></div>
@@ -1005,6 +1005,9 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
+      const rm = e.target.closest("[data-rmode]");
+      if (rm) { state.mode = rm.dataset.rmode; state.translate = state.mode !== "he"; store.set("mode", state.mode); store.set("translate", state.translate); rerender(); return; }
+      const ep = e.target.closest(".enp"); if (ep) { state.stream = ep.dataset.s; state.idx = +ep.dataset.i; showPhrase(); return; }
       if (e.target.closest("[data-edit]")) { suggestEdit(); return; }
       const md = e.target.closest("[data-mode]"); if (md) { state.tagMode = md.dataset.mode; state.pendingTag = null; store.set("tagMode", state.tagMode); rerender(); return; }
       const tg = e.target.closest("button[data-tag]");
@@ -1068,7 +1071,8 @@
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
-      if (page.kind === "daf") renderDaf(inner, page);
+      if (state.mode === "en") inner.innerHTML = englishHtml(page);
+      else if (page.kind === "daf") renderDaf(inner, page);
       else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units)) + (page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : "");
       bindText(inner);
       paintTags(inner, page);
@@ -1078,7 +1082,7 @@
       ink.attach($("canvas", leaf), page.id);
       showPhrase();
     };
-    if (page.kind === "daf") dafRendererReady.then(go); else go();
+    if (page.kind === "daf" && state.mode !== "en") dafRendererReady.then(go); else go();
     let sx = null, sy = null;
     area.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch") { sx = e.clientX; sy = e.clientY; } });
     area.addEventListener("pointerup", (e) => {
@@ -1233,12 +1237,28 @@
     },
   };
 
+  // ---------- English mode: the page as running literal English, phrase by phrase ----------
+  const STREAM_NAME = { gemara: "Gemara", rashi: "Rashi", tosafot: "Tosafot", pasuk: "Pasuk", onkelos: "Onkelos", other: "Ramban · Ibn Ezra · Sforno", main: "" };
+  function englishHtml(page) {
+    const order = ["gemara", "pasuk", "main", "onkelos", "rashi", "tosafot", "other"].filter((k) => page.streams[k]?.length);
+    return `<div class="en-page"><div class="en-head">${esc(page.sub || "")}</div>${order.map((k) => {
+      const paras = []; let cur = null;
+      page.streams[k].forEach((p, i) => {
+        if (!cur || cur.key !== p.key) paras.push(cur = { key: p.key, src: p.src, items: [] });
+        const t = p.literal || stripTags(p.html || "");
+        cur.items.push(`<span class="enp" data-s="${k}" data-i="${i}">${t ? esc(t) : `<span class="g">${esc(p.he)}</span>`}</span>`);
+      });
+      return `<section class="en-sec">${STREAM_NAME[k] ? `<h4>${STREAM_NAME[k]}</h4>` : ""}${paras.map((x) => `<p>${k === "other" && x.src ? `<b>${esc(x.src)}.</b> ` : ""}${x.items.join(" ")}</p>`).join("")}</section>`;
+    }).join("")}</div>`;
+  }
+
   // ---------- the one-phrase translation bar ----------
   function showPhrase() {
     const list = currentStream();
     const leaf = document.querySelector(".leaf:not(.turning)");
     if (!leaf) return;
     leaf.querySelectorAll(".hl").forEach((w) => w.classList.remove("hl"));
+    leaf.querySelector(`.enp[data-s="${state.stream}"][data-i="${state.idx}"]`)?.classList.add("hl");
     state.word = null;
     const p = list[state.idx];
     let first = null;
@@ -1249,6 +1269,7 @@
       const gap = w.nextElementSibling;
       if (i < p.to - 1 && gap?.classList.contains("gap")) gap.classList.add("hl");
     }
+    const enp = leaf.querySelector(".enp.hl"); if (enp) enp.scrollIntoView({ block: "nearest", behavior: "smooth" });
     if (first) {
       const sc = document.querySelector(".leaf-scroll"), r = first.getBoundingClientRect(), sr = sc.getBoundingClientRect();
       if (r.top < sr.top + 20 || r.bottom > sr.bottom - 20) sc.scrollBy({ top: r.top - sr.top - sr.height * 0.35, behavior: "smooth" });
