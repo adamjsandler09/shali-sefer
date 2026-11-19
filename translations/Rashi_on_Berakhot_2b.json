@@ -1,0 +1,574 @@
+{
+ "ref": "Rashi on Berakhot 2b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא ביאת אורו – שיאור השמש ביום",
+   "literal": "Perhaps \"the coming of his light\" – that the sun shines by day",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "השמיני ויטהר האיש עצמו בהבאת קרבנותיו ואחר יאכל:",
+   "literal": "the eighth, and the man purifies himself by bringing his offerings, and afterward he eats.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אם כן – דהאי קרא וטהר לשון",
+   "literal": "If so – that this verse \"v'taher\" is an expression",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "צווי הוא נימא קרא ויטהר מאי וטהר:",
+   "literal": "of command, let the verse say \"v'yit'har\"; what is \"v'taher\"?",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "אדכי – לשון עבר נתפנה מן העולם השמש:",
+   "literal": "\"Adakhei\" – past tense: the sun has cleared away from the world.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מברייתא – דקתני לקמן בשמעתין משעה שהכהנים",
+   "literal": "From a baraita – that it teaches below in our sugya: \"from the time that the kohanim",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "נכנסין לאכול בתרומתן וראיה לדבר צאת הכוכבים",
+   "literal": "enter to eat their terumah, and a proof to the matter is the coming out of the stars\";",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "שמע מינה אין כפרתן מעכבתן:",
+   "literal": "learn from it: their atonement does not hold them back.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "משהעני – שאין לו נר להדליק בסעודתו:",
+   "literal": "From when the poor man – who has no lamp to light at his meal.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "סיפא ודאי פליגא אמתני' – דקתני הכא",
+   "literal": "The latter part certainly argues with our Mishnah – for it teaches here",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "עד שעה שעומד ליפטר מתוך הסעודה והיינו",
+   "literal": "\"until the time that he stands to take leave from the meal,\" and that is",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "לא כרבי אליעזר ולא כרבנן ולא כרבן",
+   "literal": "not like Rabbi Eliezer, and not like the Rabbanan, and not like Rabban",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "גמליאל. דדריש ובשכבך תחלת זמן שכיבה ובמתני'",
+   "literal": "Gamliel. For he expounds \"and when you lie down\" as the start of lying-down time, and in the Mishnah",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 33,
+   "he": "תנן עד סוף האשמורה הראשונה:",
+   "literal": "we learned \"until the end of the first watch.\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "עני וכהן – עני כל לילותיו וכהן",
+   "literal": "Poor man and kohen – a poor man all his nights, and a kohen",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "טמא לאכול בתרומה:",
+   "literal": "who was impure, to eat terumah.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "חד שעורא הוא– צאת הכוכבים:",
+   "literal": "It is one measure – the coming out of the stars.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "בערבי שבתות – ממהרין לסעודה שהכל מוכן:",
+   "literal": "On Shabbos eves – they hurry to the meal, since everything is ready.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שאין ראיה לדבר – שהיום כלה בצאת",
+   "literal": "For there is no proof to the matter – that the day ends at the coming out",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "הכוכבים זכר לדבר איכא:",
+   "literal": "of the stars; a hint to the matter there is.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "דמחשכי – ועושין מלאכה בלילה משקיעת החמה",
+   "literal": "That they stay late into the dark – and do work at night, from sunset",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "עד צאת הכוכבים:",
+   "literal": "until the coming out of the stars.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ומקדמי – ומשכימין קודם היום דאימא יום",
+   "literal": "And they come early – and rise before the day; for you might say day",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "לא הוי עד הנץ החמה והם מקדימין",
+   "literal": "is not until sunrise, and they come early",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 23,
+   "he": "מעלות השחר דהוי כמו מהלך ה' מילין (פסחים צג:):",
+   "literal": "from dawn, which is like the walk of five mil (Pesachim 93b).",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "תא שמע והיה לנו הלילה משמר –",
+   "literal": "Come hear: \"and the night will be a guard for us\" –",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "מדקאמר והיום מלאכה אלמא האי דעבר מעלות",
+   "literal": "since it says \"and the day for work,\" evidently this that passes from dawn",
+   "note": ""
+  },
+  {
+   "id": "9_2.2",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 14,
+   "to": 20,
+   "he": "השחר עד צאת הכוכבים יממא הוא.",
+   "literal": "until the coming out of the stars is day.",
+   "note": ""
+  },
+  {
+   "id": "9_2.3",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 20,
+   "to": 29,
+   "he": "וזכר לדבר איכא דכל עת מלאכה קורא הכתוב יום:",
+   "literal": "And a hint to the matter there is, for every time of work the verse calls day.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "קס\"ד – רוב בני אדם היינו עניים",
+   "literal": "It entered our mind – \"most people\" are the poor,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "כלומר בני אדם בערבי שבתות ועניים בימות",
+   "literal": "that is to say, people on Shabbos eves and the poor on weekdays",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 18,
+   "he": "החול חד שעורא הוא:",
+   "literal": "are one measure.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "משעה שקדש היום בערבי שבתות – היינו",
+   "literal": "From the time that the day became holy on Shabbos eves – that is",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בין השמשות ספק יום ספק לילה וכיון",
+   "literal": "bein hashmashos, doubtful day, doubtful night, and since",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 19,
+   "he": "דספק הוא קדש היום מספק:",
+   "literal": "it is a doubt, the day became holy out of doubt.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "משעה שהכהנים טובלים – היינו קודם בין",
+   "literal": "From the time that the kohanim immerse – that is before bein",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "השמשות כדי שיהא להם קודם בין השמשות",
+   "literal": "hashmashos, so that they will have, before bein hashmashos,",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "הערב שמש והכי אמרינן בבמה מדליקין (שבת",
+   "literal": "sunset; and so we say in \"Bameh Madlikin\" (Shabbos",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "לה.) דזמן הטבילה קודם בין השמשות מעט:",
+   "literal": "35a) that the time of immersion is a little before bein hashmashos.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "והלא כהנים מבעוד יום הם טובלים –",
+   "literal": "But do not kohanim immerse while it is still day? –",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "רבי יהודה לטעמיה דאמר בבמה מדליקין בין",
+   "literal": "Rabbi Yehuda follows his reasoning, for he says in \"Bameh Madlikin\" that bein",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "השמשות כדי מהלך חצי מיל קודם צאת",
+   "literal": "hashmashos is the walk of half a mil before the coming out",
+   "note": ""
+  },
+  {
+   "id": "12_2.3",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "הכוכבים קרוי בין השמשות והוי ספק הלכך",
+   "literal": "of the stars, called bein hashmashos, and it is a doubt; therefore",
+   "note": ""
+  },
+  {
+   "id": "12_2.4",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "טבילה דמקמי הכי מבעוד יום הוא ולאו",
+   "literal": "an immersion before that is while it is still day, and it is not",
+   "note": ""
+  },
+  {
+   "id": "12_2.5",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "זמן שכיבה הוא ולקמן מפרש מאי אהדר",
+   "literal": "time of lying down; and below it explains what Rabbi Meir answered",
+   "note": ""
+  },
+  {
+   "id": "12_2.6",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 42,
+   "to": 45,
+   "he": "ליה רבי מאיר:",
+   "literal": "him.",
+   "note": ""
+  },
+  {
+   "id": "12_3.0",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "נכנסין להסב – אית דאמרי בימות החול",
+   "literal": "They enter to recline – some say on weekdays,",
+   "note": ""
+  },
+  {
+   "id": "12_3.1",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "ואית דאמרי בשבתות מכל מקום מאוחר הוא (לכולם):",
+   "literal": "and some say on Shabbos; in any case it is later (than all of them).",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "והי מינייהו מאוחר – (לכולם) דעני או דכהן:",
+   "literal": "And which of them is later – (than all of them): the poor man's or the kohen's.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג אי ס\"ד דעני קודם רבי חנינא",
+   "literal": "This is the reading: If it enters your mind that the poor man is earlier, Rabbi Chanina",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "היינו רבי אליעזר:",
+   "literal": "is the same as Rabbi Eliezer.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "בין השמשות דרבי יהודה מהלך חצי מיל",
+   "literal": "Bein hashmashos of Rabbi Yehuda is the walk of half a mil",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "לפני צאת הכוכבים ודרבי יוסי כהרף עין",
+   "literal": "before the coming out of the stars, and of Rabbi Yose like the blink of an eye",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "לפני צאת הכוכבים ורבי מאיר כרבי יוסי",
+   "literal": "before the coming out of the stars; and Rabbi Meir holds like Rabbi Yose,",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "סבר ליה וכי טביל מקמי הכי סמוך",
+   "literal": "and when he immerses before that, it is close",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 28,
+   "to": 34,
+   "he": "לחשכה הוא וזמן שכיבה קרינן ביה:",
+   "literal": "to dark, and we call it time of lying down.",
+   "note": ""
+  }
+ ]
+}

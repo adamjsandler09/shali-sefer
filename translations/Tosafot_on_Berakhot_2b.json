@@ -1,0 +1,554 @@
+{
+ "ref": "Tosafot on Berakhot 2b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא ביאת אורו הוא - פי' רש\"י",
+   "literal": "Perhaps it is the coming of his light – Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "עד שיזרח אורו של יום השמיני ומאי",
+   "literal": "until the light of the eighth day shines, and what is",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "וטהר טהר גברא שיטהר האיש בהבאת קרבנותיו.",
+   "literal": "\"v'taher\"? the man becomes pure, that the man purifies himself by bringing his offerings.",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "ותימא לפירושו לפרוך אההיא דהערל (דף עד:)",
+   "literal": "And it is astonishing by his explanation: let it challenge from that of \"HaArel\" (daf 74b)",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "דהעריב שמשו אוכל בתרומה וכו' מנלן דביאת",
+   "literal": "\"his sun has set, he eats terumah\" etc.: from where do we know that it is the setting",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "שמשו הוא. ועוד היכי מצי למימר דמיירי",
+   "literal": "of his sun? And further, how can it say that it speaks",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "בזריחה דאי בזריחה הוא הוה מצי למכתב",
+   "literal": "of the rising? For if it is of the rising, it could have written",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "בקרא וזרח השמש וטהר כמו ממזרח השמש",
+   "literal": "in the verse \"and the sun rose and he is pure,\" like \"from the rising of the sun\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "(במדבר כ״א:י״א) או לשון יציאה כמו השמש",
+   "literal": "(Bamidbar 21:11), or an expression of going out, like \"the sun",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "יצא על הארץ (בראשית י״ט:כ״ג) ונקט בקרא",
+   "literal": "went out upon the land\" (Bereshit 19:23); yet the verse took",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 76,
+   "he": "ובא השמש אלמא דהיינו שקיעת החמה.",
+   "literal": "\"and the sun came,\" evidently that this is the setting of the sun.",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 76,
+   "to": 83,
+   "he": "ועוד דבסמוך קא מבעיא ליה האי ובא",
+   "literal": "And further, for right below it asks about this \"and the sun came,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 83,
+   "to": 90,
+   "he": "השמש אי ביאת אורו הוא ופשיט מברייתא",
+   "literal": "whether it is the coming of its light, and resolves it from a baraita",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 90,
+   "to": 97,
+   "he": "זכר לדבר וכו' תפשוט ממתניתין (דנגעים פי\"ד)",
+   "literal": "\"a hint to the matter\" etc.; let it resolve from the Mishnah (of Negaim ch. 14):",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 97,
+   "to": 104,
+   "he": "העריב שמשו אוכל בתרומה אלמא דהיינו ביאת",
+   "literal": "\"his sun has set, he eats terumah,\" evidently that this is the setting",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 104,
+   "to": 111,
+   "he": "שמש. וי\"ל דה\"פ ממאי דהאי ובא השמש",
+   "literal": "of the sun. And one can say that this is the explanation: from where that this \"and the sun came",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 111,
+   "to": 118,
+   "he": "וטהר ביאת שמש הוא ממש ומאי וטהר",
+   "literal": "and he is pure\" is the actual setting of the sun, and what is \"v'taher\"?",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 118,
+   "to": 125,
+   "he": "טהר יומא דהיינו צאת הכוכבים דילמא ביאת",
+   "literal": "the day is clear, which is the coming out of the stars; perhaps it is the coming",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 125,
+   "to": 132,
+   "he": "אורו הוא דהיינו תחלתה של שקיעת החמה",
+   "literal": "of its light, which is the start of the setting of the sun,",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 132,
+   "to": 139,
+   "he": "והוא תחלת הכנסתה ברקיע ועדיין יש שהות",
+   "literal": "and that is the start of its entering into the sky, and there is still time",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 139,
+   "to": 146,
+   "he": "ביום חמש מילין עד צאת הכוכבים ומאי",
+   "literal": "in the day of five mil until the coming out of the stars, and what is",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 146,
+   "to": 153,
+   "he": "וטהר טהר גברא והשתא למתניתין דהערל לא",
+   "literal": "\"v'taher\"? the man becomes pure. And now, the Mishnah of \"HaArel\" does not",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 153,
+   "to": 160,
+   "he": "קשה מידי דמצי למימר העריב שמשו דהתם",
+   "literal": "pose any difficulty, for one can say \"his sun has set\" there",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 160,
+   "to": 167,
+   "he": "היינו ביאת אורו ואף מהתם לא תפשוט",
+   "literal": "is the coming of its light; and also from there you cannot resolve",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 167,
+   "to": 170,
+   "he": "דהיינו צאת הכוכבים.",
+   "literal": "that it is the coming out of the stars.",
+   "note": ""
+  },
+  {
+   "id": "0_0.25",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 170,
+   "to": 178,
+   "he": "משום הכי איצטריך לאתויי הכא הברייתא דצאת הכוכבים:",
+   "literal": "Because of this it needed to bring here the baraita of the coming out of the stars.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אם כן לימא קרא ויטהר - אף",
+   "literal": "If so, let the verse say \"v'yit'har\" – even",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "על גב דבכמה מקומות כתיב וטהר.",
+   "literal": "though in several places it is written \"v'taher,\"",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 13,
+   "to": 20,
+   "he": "התם ליכא למיטעי אבל הכא דאיכא למיטעי",
+   "literal": "there one cannot err; but here, where one can err,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 20,
+   "to": 24,
+   "he": "הוה ליה למכתב ויטהר:",
+   "literal": "it should have written \"v'yit'har.\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "משעה שהעני נכנס לאכול פתו במלח -",
+   "literal": "From the time that the poor man enters to eat his bread with salt –",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "תימא עני גופיה מתי יתפלל דהא אמרת",
+   "literal": "it is astonishing: the poor man himself, when will he pray? For you said",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "זמן אכילתו היינו זמן ק\"ש וכיון שבא",
+   "literal": "the time of his eating is the time of Kriyas Shema, and once",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "זמן ק\"ש אסור להתחיל בסעודה עד שיתפלל",
+   "literal": "the time of Kriyas Shema came, it is forbidden to begin a meal until he prays",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 34,
+   "he": "ברישא כדתניא לקמן (ברכות דף ד:)",
+   "literal": "first, as it is taught below (Berakhot 4b):",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 34,
+   "to": 41,
+   "he": "וקורא ק\"ש ומתפלל ואוכל פתו ומברך וכל",
+   "literal": "\"and he reads Kriyas Shema and prays and eats his bread and blesses, and anyone",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 41,
+   "to": 48,
+   "he": "העובר על דברי חכמים חייב מיתה ויש",
+   "literal": "who transgresses the words of the Sages is liable to death.\" And one can",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 48,
+   "to": 55,
+   "he": "לומר דזמן תפלה הוי קודם לזמן סעודה",
+   "literal": "say that the time of prayer is before the time of the meal,",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 55,
+   "to": 62,
+   "he": "דלאו דוקא משעני נכנס לאכול אלא פורתא",
+   "literal": "for it is not exactly \"from when the poor man enters to eat,\" but a little",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 62,
+   "to": 70,
+   "he": "מעיקרא קאמר שעד שיכינו לו סעודתו יקרא ויתפלל:",
+   "literal": "before it says, that until they prepare his meal for him he will read and pray.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אע\"פ שאין ראיה לדבר - ראיה גמורה",
+   "literal": "Even though there is no proof to the matter – a complete proof",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אינה דהא לא מיירי התם לענין ק\"ש:",
+   "literal": "it is not, for there it does not speak about Kriyas Shema.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ואי ס\"ד דעני קדים רבי חנינא היינו",
+   "literal": "And if it enters your mind that the poor man is earlier, Rabbi Chanina is the same as",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ר' אליעזר - ולא מצי למימר דעני",
+   "literal": "Rabbi Eliezer – and it cannot say that the poor man",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "קדים לקדוש היום או קדוש היום קדים",
+   "literal": "is earlier than the sanctifying of the day, or the sanctifying of the day is earlier",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "לשעורא דעני. דלא מסתברא לחלק כל כך",
+   "literal": "than the poor man's measure; for it is not reasonable to divide so much",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 36,
+   "he": "בשעורי זמן שכיבה דכל זמנים הללו אית ביה:",
+   "literal": "in the measures of lying-down time, that all these times are in it.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אמר ליה ר' יהודה והלא כהנים מבעוד",
+   "literal": "Rabbi Yehuda said to him: but do not kohanim immerse while it is still",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "יום הם טובלים - תימא תיקשי ליה",
+   "literal": "day? – it is astonishing: let it be difficult for him",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "לנפשיה שהרי פלג המנחה מבעוד יום היא",
+   "literal": "himself, for plag hamincha is while it is still day,",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 27,
+   "he": "והוא אומר (לקמן ברכות דף כז.)",
+   "literal": "and he says (below, Berakhot 27a)",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 27,
+   "to": 34,
+   "he": "מיד כשיעבור פלג המנחה הוי זמן ערבית.",
+   "literal": "immediately when plag hamincha passes it is the time of Maariv.",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 34,
+   "to": 41,
+   "he": "ויש לומר דלדידיה לא קשיא דלא דריש",
+   "literal": "And one can say that for him it is not difficult, for he does not expound",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 41,
+   "to": 50,
+   "he": "בשכבך ובקומך אבל לרבנן דדרשי קשיא דאינו זמן שכיבה:",
+   "literal": "\"when you lie down and when you rise\"; but for the Rabbanan, who expound it, it is difficult, for it is not lying-down time.",
+   "note": ""
+  }
+ ]
+}

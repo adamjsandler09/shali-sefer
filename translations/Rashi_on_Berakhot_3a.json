@@ -1,0 +1,524 @@
+{
+ "ref": "Rashi on Berakhot 3a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "קשיא דרבי מאיר אדרבי מאיר – לעיל",
+   "literal": "A difficulty of Rabbi Meir against Rabbi Meir – above",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אמר משעה שבני אדם נכנסין לאכול פתן",
+   "literal": "he said \"from the time that people enter to eat their bread",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "בערבי שבתות והוא שעור מאוחר משל כהן.",
+   "literal": "on Shabbos eves,\" and that is a measure later than that of the kohen;",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 29,
+   "he": "והכא אמר משעת טבילה שהיא קודם בין השמשות:",
+   "literal": "and here he said \"from the time of immersion,\" which is before bein hashmashos.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "קשיא דרבי אליעזר – דברייתא אדר' אליעזר דמתנתי':",
+   "literal": "A difficulty of Rabbi Eliezer – of the baraita against Rabbi Eliezer of our Mishnah.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "ואיבעית אימא רישא – דמתנתי':",
+   "literal": "And if you want, say the first part – of our Mishnah.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לאו ר' אליעזר היא – והא דקתני",
+   "literal": "It is not Rabbi Eliezer – and that which it teaches",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "דברי ר' אליעזר אסוף הזמן קאי דקאמר",
+   "literal": "\"the words of Rabbi Eliezer\" stands on the end of the time, for he says",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "עד סוף האשמורה הראשונה ופליגי רבנן עליה",
+   "literal": "\"until the end of the first watch,\" and the Rabbanan argue with him",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 24,
+   "he": "ואמרי עד חצות.",
+   "literal": "and say \"until midnight.\"",
+   "note": ""
+  },
+  {
+   "id": "2_1.4",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 24,
+   "to": 31,
+   "he": "דרבי אליעזר דריש בשכבך זמן התחלת שכיבה",
+   "literal": "For Rabbi Eliezer expounds \"when you lie down\" as the time of starting to lie down,",
+   "note": ""
+  },
+  {
+   "id": "2_1.5",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 31,
+   "to": 38,
+   "he": "שבני אדם הולכים לשכב זה קודם וזה",
+   "literal": "that people go to lie down, this one earlier and that one",
+   "note": ""
+  },
+  {
+   "id": "2_1.6",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 38,
+   "to": 45,
+   "he": "מאוחר. ורבנן דרשי כל זמן שכיבה דהיינו",
+   "literal": "later. And the Rabbanan expound: all the time of lying down, which is",
+   "note": ""
+  },
+  {
+   "id": "2_1.7",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 45,
+   "to": 52,
+   "he": "כל הלילה אלא שעשו סייג לדבר ואמרו",
+   "literal": "all the night, except that they made a fence for the matter and said",
+   "note": ""
+  },
+  {
+   "id": "2_1.8",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 52,
+   "to": 60,
+   "he": "עד חצות. ורבן גמליאל לית ליה ההוא סייג:",
+   "literal": "\"until midnight.\" And Rabban Gamliel does not hold of that fence.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "מאי קסבר כו' – הוה ליה לומר זמן הניכר:",
+   "literal": "What does he hold etc. – he should have said a recognizable time.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אי קסבר – דפליגי תנאי לקמן בהא",
+   "literal": "If he holds – for Tannaim argue below in this",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "מלתא איכא מאן דאמר ג' משמרות הוי",
+   "literal": "matter: there is one who says the night is three watches,",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "הלילה במשמרות עבודת המלאכים ושיר שלהם נחלק",
+   "literal": "in watches of the angels' service, and their song is divided",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "לשלש חלקים ראשונה לכת אחת שניה לכת",
+   "literal": "into three parts: the first for one group, the second for another",
+   "note": ""
+  },
+  {
+   "id": "4_1.4",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 28,
+   "to": 32,
+   "he": "אחרת שלישית לכת שלישית.",
+   "literal": "group, the third for a third group.",
+   "note": ""
+  },
+  {
+   "id": "4_1.5",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 32,
+   "to": 39,
+   "he": "ואיכא מאן דאמר ארבע משמרות הוי הלילה:",
+   "literal": "And there is one who says the night is four watches.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והא קא משמע לן – כשנתן לך",
+   "literal": "And this it teaches us – when it gave you",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "סימן זמן הקריאה בסוף האשמורה ולא פי'",
+   "literal": "a sign of the time of reading at the end of the watch, and did not explain",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "לך סימן מפורש למדך שיש היכר לכל",
+   "literal": "to you an explicit sign, it taught you that there is a recognizable mark for every",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 27,
+   "he": "אדם בדבר כי היכי דאיכא ברקיע:",
+   "literal": "person in the matter, just as there is in the sky.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ישאג שאוג ישאג – הרי ג':",
+   "literal": "\"He roars, roaring he roars\" – here are three.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ואשה מספרת עם בעלה – כבר הגיע",
+   "literal": "And a wife talks with her husband – it has already come",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "קרוב ליום ובני אדם מתעוררים משינתן והשוכבים",
+   "literal": "close to day, and people wake from their sleep, and those who lie",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 19,
+   "he": "יחד מספרים זה עם זה:",
+   "literal": "together talk with each other.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מאי קא חשיב – סימנים הללו שנתן",
+   "literal": "What does it count – these signs that it gave",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "למשמרות הארץ היכן נתנו.",
+   "literal": "for the watches of the earth, where did it give them:",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 11,
+   "to": 15,
+   "he": "בתחלת האשמורות או בסופן:",
+   "literal": "at the start of the watches or at their end?",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "אורתא הוא – צאת הכוכבים:",
+   "literal": "It is evening – the coming out of the stars.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ושמר – והמתין כמו לא יאמר אדם",
+   "literal": "\"V'shamar\" – and waited, like \"a person should not say",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "לחבירו שמור לי בצד ע\"ג פלוני (סנהדרין",
+   "literal": "to his fellow: wait for me beside such-and-such idol\" (Sanhedrin",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "סג:) ובב\"ק בפ' החובל (בבא קמא דף",
+   "literal": "63b), and in Bava Kamma in perek \"HaChovel\" (Bava Kamma",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 27,
+   "he": "צ':) שמרה עומדת על פתח חצרה.",
+   "literal": "90b): \"she waited, standing at the opening of her courtyard.\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 27,
+   "to": 34,
+   "he": "וכן ואביו שמר את הדבר (בראשית ל״ז:י״א);",
+   "literal": "And so \"and his father waited for the matter\" (Bereshit 37:11);",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 34,
+   "to": 38,
+   "he": "שומר אמונים (ישעיה כו):",
+   "literal": "\"who waits for faithfulness\" (Yeshayahu 26).",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "תפלה קצרה – [הביננו] ולקמן מפרש לה",
+   "literal": "A short prayer – [Havineinu], and below it explains it",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "בפ' תפלת השחר (ברכות דף כ\"ט.):",
+   "literal": "in perek \"Tefillas HaShachar\" (Berakhot 29a).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אשרי המלך שמקלסין אותו בביתו כך –",
+   "literal": "Fortunate is the king whom they praise in his house thus –",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 15,
+   "he": "אשרי כל זמן שהיה קלוס זה בתוך בהמ\"ק:",
+   "literal": "fortunate, all the time that this praise was inside the Beis HaMikdash.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "מפני חשד – שלא יאמרו זונה מוכנת לו שם:",
+   "literal": "Because of suspicion – that they not say a harlot is ready for him there.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ומפני המפולת – שחומת החורבה רעועה ומסוכן",
+   "literal": "And because of the collapse – that the wall of the ruin is shaky, and it is dangerous,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "הוא פן תפול החומה עליו:",
+   "literal": "lest the wall fall on him.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "תיפוק ליה – כלומר למה לנו ג'",
+   "literal": "Let him derive it – that is to say, why do we need three",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "טעמים לדבר א' הרי די באחת מהן",
+   "literal": "reasons for one matter? One of them is enough,",
+   "note": ""
+  },
+  {
+   "id": "14_2.2",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "אם לא בא ללמדך שיש שעות שאין",
+   "literal": "unless it comes to teach you that there are times that",
+   "note": ""
+  },
+  {
+   "id": "14_2.3",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 21,
+   "to": 27,
+   "he": "הטעם הזה וצריך להניח בשביל זה:",
+   "literal": "this reason is absent, and one needs to leave because of that.",
+   "note": ""
+  }
+ ]
+}
