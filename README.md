@@ -1,4 +1,4 @@
-# The Shali Sefer — Torah study app
+# Otzar Shalhevet (אוצר שלהבת): Torah study app
 
 A Torah study app for Apple devices (iPad, iPhone and Mac) that reads like a printed sefer:
 a real Vilna daf, Mikraos Gedolos for Chumash, Merkava-style phrase-by-phrase literal translation,
@@ -58,3 +58,14 @@ Each saved file records the Hebrew edition and its license, the model, and the d
 - Only the first word of a perek is large, framed and alone at the top of the Gemara.
 - Each page shows the next page's first word at its foot (catchword), as in a printed sefer.
 - Credit Sefaria and show the license of every text and translation.
+
+## Run it with our translations and edits
+
+```
+.venv/bin/python tools/serve.py
+```
+
+Then open http://localhost:8767/preview/dist/index.html.
+
+- **Our own literal translations:** start the server with `ANTHROPIC_API_KEY` set. Any line without our translation is translated the first time someone opens it, and the result is cached in `translations/cache/`.
+- **Suggested edits:** readers tap **Edit** on the translation strip. Each edit waits in `translations/edits.json` until an admin approves it at *Review edits* on the home page (or `#admin`). The admin token is printed when the server starts and kept in `translations/.admin-token`, which is not committed.

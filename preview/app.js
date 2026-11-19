@@ -23,9 +23,16 @@
   };
 
   /** English HTML → words, each flagged bold / italic, in order. */
+  // translators' footnotes are not part of the translation
+  function dropNotes(html) {
+    if (!/footnote/.test(html || "")) return String(html || "");
+    const t = document.createElement("template"); t.innerHTML = html;
+    t.content.querySelectorAll(".footnote, .footnote-marker, sup").forEach((n) => n.remove());
+    return t.innerHTML;
+  }
   function enWords(html) {
     const out = []; let b = 0, i = 0;
-    for (const part of String(html || "").replace(/<br\s*\/?>/gi, " ").split(/(<[^>]+>)/)) {
+    for (const part of dropNotes(html).replace(/<br\s*\/?>/gi, " ").split(/(<[^>]+>)/)) {
       if (part.startsWith("<")) {
         const m = /^<(\/?)(\w+)/.exec(part); if (!m) continue;
         const d = m[1] ? -1 : 1;
@@ -153,7 +160,7 @@
         if (dp[a][b] >= INF) continue;
         const dev = cH[i] / H - cE[j] / E;
         const heLen = cH[i] - cH[a], enLen = cE[j] - cE[b];
-        const cost = dp[a][b] + 40 * dev * dev + 0.05 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
+        const cost = dp[a][b] + 40 * dev * dev + 0.25 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
           + (heLen < 3 && i < n ? 0.08 : 0);
         if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
       }
@@ -179,9 +186,15 @@
    * Phrases for one segment. `heTokens` are the punctuated (vocalized) words, one per
    * word shown on the page. Returns [{from,to,html,text,lead}] in Hebrew word indices.
    */
+  function splitLines(tokens, longest = 7) {
+    const out = []; let a = 0;
+    tokens.forEach((t, i) => { const n = i - a + 1; if ((HE_END.test(t) && n >= 3) || n >= longest) { out.push([a, i + 1]); a = i + 1; } });
+    if (a < tokens.length) { if (out.length && tokens.length - a <= 2) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
+    return out.length ? out : [[0, tokens.length]];
+  }
   function buildPhrases(heTokens, enHtml, opts = {}) {
     const ew = enWords(enHtml);
-    const hc = clauses(heTokens, (t) => HE_END.test(t));
+    const hc = splitLines(heTokens, Math.max(6, opts.maxHe || 7));
     if (!ew.length) return hc.map(([a, b]) => ({ from: a, to: b, html: "", text: "" }));
     const anyBold = ew.some((t) => t.b);
     // English clauses; explanation-only clauses (no literal words) join the clause before them
@@ -269,7 +282,7 @@
       id: `${D.book}-${daf}`.toLowerCase().replace(/\s+/g, "-"), kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
       ref: `${D.book} ${daf}`,
       title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: daf,
-      head: { c: `${D.perekHe ? D.perekHe + " " : ""}${D.heBook}`, daf: hebNum(n) },
+      head: { mas: D.heBook, ord: D.perek?.ord || "", name: D.perek?.name || "", daf: hebNum(n) + (daf.endsWith("a") ? "." : ":") },
       mainHtml, innerHtml, outerHtml, streams, links2: D.links2 || {}, conntext: D.conntext || {}, pesukim: D.pesukim || {},
       license: [D.gem.heLic, D.gem.enLic].filter(Boolean).join(" · "),
     };
@@ -320,10 +333,18 @@
   // =====================================================================
   // Rendering
   // =====================================================================
+  // The Vilna running head: the daf number in the outer corner, then the masechta,
+  // "perek N" and the perek's name toward the spine; no rule under it.
+  function vilnaHead(page) {
+    const h = page.head, b = page.amud === "b";
+    const parts = [`<span class="vh-daf">${esc(h.daf)}</span>`, `<span class="vh-mas">${esc(h.mas)}</span>`, `<span class="vh-ord">${esc(h.ord)}</span>`, `<span class="vh-name">${esc(h.name)}</span>`];
+    // amud b is a right-hand page: outer corner on the right, so read in order; amud a mirrors it
+    return `<div class="vilna-head ${b ? "vh-b" : "vh-a"}">${(b ? parts : parts.reverse()).join("")}</div>`;
+  }
   let dafRendererReady = null;
   function renderDaf(leafInner, page) {
     leafInner.innerHTML = `
-      <div class="running-head"><span class="r">${page.amud === "b" ? page.head.daf : ""}</span><span class="c">${page.head.c}</span><span class="l">${page.amud === "a" ? page.head.daf : ""}</span></div>
+      ${vilnaHead(page)}
       <div class="margin-notes" style="${page.amud === "a" ? "right:12px" : "left:12px"}">${marginNotes(page, "inner")}</div>
       <div class="margin-notes" style="${page.amud === "a" ? "left:12px" : "right:12px"}">${marginNotes(page, "outer")}</div>
       <div class="daf-host"><div class="daf-mount"></div></div>
@@ -401,19 +422,19 @@
         // Vilna order: Rambam, Smag, Tur and Shulchan Aruch
         const order = (l) => (/^Mishneh/.test(l.t) ? 0 : /Mitzvot/.test(l.t) ? 1 : /^Tur/.test(l.t) ? 2 : 3);
         c.sort((a, b) => order(a) - order(b));
-        return `<div class="em"><b>${hebNum(++n)}</b> ${c.map(formatCode).join(" ")}</div>`;
+        return `<div class="em"><b>${hebNum(++n)}</b> ${c.map((l) => `<span class="mref" data-src-ref="${esc(l.ref)}">${formatCode(l)}</span>`).join(" ")}</div>`;
       }).join("");
       return `<div class="t">עין משפט<br>נר מצוה</div>${notes}`;
     }
     const mes = segs.map(([, ls]) => {
       const seen = new Set();
-      const t = ls.filter((l) => l.cat === "Talmud" && /^[א-ת]/.test(l.heRef) && !seen.has(l.ref) && seen.add(l.ref)).map((l) => formatDaf(l.heRef));
+      const t = ls.filter((l) => l.cat === "Talmud" && /^[א-ת]/.test(l.heRef) && !seen.has(l.ref) && seen.add(l.ref)).map((l) => `<span class="mref" data-src-ref="${esc(l.ref)}">${formatDaf(l.heRef)}</span>`);
       return t.length ? `<div>${t.join(", ")}</div>` : "";
     }).join("");
     let k = 0;
     const toh = segs.map(([, ls]) => {
       const seen = new Set();
-      return ls.filter((l) => l.cat === "Tanakh" && !seen.has(l.ref) && seen.add(l.ref)).map((l) => `<div><b>${hebNum(++k)})</b> ${formatPasuk(l, page)}</div>`).join("");
+      return ls.filter((l) => l.cat === "Tanakh" && !seen.has(l.ref) && seen.add(l.ref)).map((l) => `<div><b>${hebNum(++k)})</b> <span class="mref" data-src-ref="${esc(l.ref)}">${formatPasuk(l, page)}</span></div>`).join("");
     }).join("");
     return `<div class="t">מסורת הש״ס</div>${mes}${toh ? `<div class="t" style="margin-top:8px">תורה אור</div>${toh}` : ""}`;
   }
@@ -478,7 +499,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -523,6 +544,21 @@
     return out;
   }
 
+  // which perek a daf falls in (the index's chapter ranges), for the running head
+  async function perekOf(book, daf) {
+    try {
+      const idx = await sget(`/api/index/${encodeURIComponent(book)}`);
+      const toI = (d) => (parseInt(d, 10) - 1) * 2 + (/b/.test(d) ? 1 : 0), at = toI(daf);
+      const nodes = idx.alts?.Chapters?.nodes || [];
+      const i = nodes.findIndex((n) => {
+        const m = /(\d+[ab])(?::\d+)?(?:-(\d+[ab]))?/.exec(n.wholeRef || "");
+        return m && at >= toI(m[1]) && at <= toI(m[2] || m[1]);
+      });
+      if (i < 0) return null;
+      return { name: (nodes[i].heTitle || "").replace(/^פרק\s+/, ""), ord: `פרק ${ORD[i + 1] || hebNum(i + 1)}` };
+    } catch { return null; }
+  }
+
   async function loadDaf(book, daf) {
     const ref = `${book} ${daf}`;
     try {
@@ -531,10 +567,9 @@
         opt(stext("Rashi on " + ref)), opt(stext("Tosafot on " + ref)), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
         ourTranslation(ref), ourTranslation("Rashi on " + ref), ourTranslation("Tosafot on " + ref),
       ]);
-      const alt = g.alts.find((a) => a?.he?.length) || {};
-      const num = parseInt(/Chapter (\d+)/.exec(alt.en?.[0] || "")?.[1] || "0", 10);
+      const pk = await perekOf(g.book || book, daf);
       return {
-        book: g.book || book, daf, heBook: g.heBook, perekHe: alt.he?.[0] ? `${alt.he[0]} פרק ${ORD[num] || hebNum(num)}` : "",
+        book: g.book || book, daf, heBook: g.heBook, perek: pk, perekHe: pk ? `${pk.name} ${pk.ord}` : "",
         gem: { he: g.he, en: g.en, heLic: g.heLic, enLic: g.enLic }, voc: v?.he?.length ? v.he : g.he,
         rashi: r && { he: r.he, en: r.en }, tosafot: t && { he: t.he, en: t.en }, links2: linksBySeg(links),
         pipeline: { gemara: pg, rashi: pr, tosafot: pt }, next: g.next, prev: g.prev,
@@ -547,7 +582,7 @@
   function embeddedDaf(daf) {
     const v = (k, l) => ver(k, l)?.text || [];
     return {
-      book: "Berakhot", daf, heBook: "ברכות", perekHe: "מאימתי פרק ראשון",
+      book: "Berakhot", daf, heBook: "ברכות", perek: { name: "מאימתי", ord: "פרק ראשון" }, perekHe: "מאימתי פרק ראשון",
       gem: { he: v("gemara_" + daf, "he"), en: v("gemara_" + daf, "en") }, voc: DATA["gemara_" + daf].voc,
       rashi: { he: v("rashi_" + daf, "he"), en: v("rashi_" + daf, "en") }, tosafot: { he: v("tosafot_" + daf, "he"), en: v("tosafot_" + daf, "en") },
       links2: (DATA.links2 || {})[daf] || {}, conntext: DATA.conntext, pesukim: DATA.pesukim, literal: (DATA.literal || {})[daf] || {},
@@ -666,6 +701,8 @@
     }
     linkCatchwords(state.book.pages);
     const pg = state.book.pages[state.book.page];
+    const recent = store.get("recent", []).filter((x) => x.ref !== ref);
+    store.set("recent", [{ ref, title: pg.title, sub: pg.sub }, ...recent].slice(0, 8));
     state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
     state.idx = 0; state.explain = false; state.view = "reader";
     render();
@@ -717,8 +754,8 @@
     const root = $("#app");
     root.innerHTML = "";
     const bar = h(`<header class="bar">
-      <div class="brand"><span class="mark">ש</span><span class="name">THE SHALI <span class="red">SEFER</span></span></div>
-      <span class="pill">PREVIEW</span><span class="sp"></span>
+      <div class="brand"><span class="mark">ש</span><span class="name">OTZAR <span class="red">SHALHEVET</span></span><span class="brand-he">אוצר שלהבת</span></div>
+      <span class="sp"></span>
       ${state.view !== "home" ? `<button class="icon-btn" data-act="home">${ICON.home}<span class="lbl">Home</span></button>` : ""}
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
@@ -730,6 +767,7 @@
     if (state.view === "home") view.appendChild(homeView());
     else if (state.view === "library") view.appendChild(libraryView());
     else if (state.view === "toc") view.appendChild(tocView());
+    else if (state.view === "admin") view.appendChild(adminView());
     else view.appendChild(readerView());
     bar.addEventListener("click", (e) => {
       const a = e.target.closest("[data-act]")?.dataset.act;
@@ -741,62 +779,37 @@
   }
 
   function homeView() {
-    const cal = Object.fromEntries((DATA.calendar || []).map((c) => [c.title.en, c]));
-    const now = new Date();
     let heDate = "";
-    try { heDate = new Intl.DateTimeFormat("he-u-ca-hebrew", { day: "numeric", month: "long", year: "numeric" }).format(now); } catch { /* old browser */ }
-    const hour = now.getHours();
-    const greet = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
-    const shelfHe = { Tanakh: "תנ״ך", Mishnah: "משנה", Talmud: "תלמוד", Midrash: "מדרש", Halakhah: "הלכה", Kabbalah: "קבלה", Liturgy: "תפילה", "Jewish Thought": "מחשבה", Tosefta: "תוספתא", Chasidut: "חסידות", Musar: "מוסר", Responsa: "שו״ת", "Second Temple": "בית שני", Reference: "עזר" };
-    const el = h(`<div class="home"><div class="home-in">
-      <div class="greet">
-        <h1>${greet}</h1>
-        <p><span class="heb-date" dir="rtl">${esc(heDate)}</span> · ${now.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}</p>
-      </div>
-      <form class="goto" id="goto">
-        <input id="goto-in" aria-label="Go to a reference" placeholder="Go to… Berakhot 2a · Bereshit 28:10 · ברכות ב" autocomplete="off">
-        <button class="btn-red" type="submit">Open</button>
-      </form>
-      <div class="chips">Try: ${["Berakhot 2a", "Bereshit 28:10", "Mishnah Berakhot 1", "Mishneh Torah, Repentance 3", "Shulchan Arukh, Orach Chayim 1", "Bava Metzia 21a"].map((r) => `<button class="chip" data-ref="${esc(r)}">${esc(r)}</button>`).join("")}</div>
-
-      <div class="grid">
-        <div class="card">
-          <div class="card-h"><span class="label">This week's parasha</span><button class="link" data-ref="${esc((cal["Parashat Hashavua"]?.url || "Genesis.28.10").replace(/-.*$/, ""))}">Open →</button></div>
-          <div class="big-he">פרשת ויצא</div>
-          <div class="sub">${esc(cal["Parashat Hashavua"]?.displayValue.en || "Vayetzei")} · Bereshit 28:10 – 32:3</div>
-          <div class="sub">Haftarah: ${esc(cal["Haftarah"]?.displayValue.en || "")}</div>
-        </div>
-        <div class="card">
-          <div class="card-h"><span class="label">Today's Daf Yomi</span><button class="link" data-ref="${esc(cal["Daf Yomi"]?.url || "Berakhot.2a")}">Open →</button></div>
-          <div class="big-he">${esc(cal["Daf Yomi"]?.displayValue.he || "")}</div>
-          <div class="sub">${esc(cal["Daf Yomi"]?.displayValue.en || "")}</div>
-          <div class="sub">Mishnah Yomis: ${esc(cal["Daily Mishnah"]?.displayValue.en || "")}</div>
-        </div>
-        <div class="card">
-          <div class="card-h"><span class="label">Continue learning</span><span class="example">EXAMPLE</span></div>
-          <div class="list">
-            <button class="row" data-ref="Berakhot 2a" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Berakhot 2a<span class="he">ברכות ב.</span></button>
-            <button class="row" data-ref="Genesis 28:10" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Bereshit 28<span class="he">בראשית כח</span></button>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-h"><span class="label">My notes &amp; source sheets</span><span class="example">EXAMPLE</span></div>
-          <div class="list">
-            <div class="row">Dvar Torah: Yaakov's dream<span class="sub" style="margin-inline-start:auto">6 sources</span></div>
-            <div class="row">Zman Krias Shema chart<span class="sub" style="margin-inline-start:auto">graph paper</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="section-title">The library</div>
-      <div class="shelves">${(DATA.shelves || []).map((s) => `<button class="shelf" data-shelf="${esc(s.cat)}"><span class="he">${shelfHe[s.cat] || ""}</span><strong>${esc(s.cat)}</strong><span class="n">${s.count.toLocaleString()} sefarim</span></button>`).join("")}</div>
-      <p class="footnote">Texts from Sefaria, each under its own license. Without an internet connection, Berakhot 2a–2b and Parashas Vayetzei still open.</p>
+    try { heDate = new Intl.DateTimeFormat("he-u-ca-hebrew", { day: "numeric", month: "long", year: "numeric" }).format(new Date()); } catch { /* old browser */ }
+    const recent = store.get("recent", []);
+    const shelves = DATA.shelves || [];
+    const el = h(`<div class="home"><div class="home-in home2">
+      <section class="find">
+        <div class="find-top"><span class="label">Open a sefer</span><span class="heb-date" dir="rtl">${esc(heDate)}</span></div>
+        <form class="goto" id="goto">
+          <input id="goto-in" aria-label="Go to a reference" placeholder="ברכות ב · Bava Metzia 21a · Bereshit 28:10 · Mishneh Torah, Teshuvah 3" autocomplete="off">
+          <button class="btn-red" type="submit">Open</button>
+        </form>
+      </section>
+      <section>
+        <div class="section-title">Today</div>
+        <div class="today" id="today">${todayTiles(DATA.calendar || [])}</div>
+      </section>
+      ${recent.length ? `<section><div class="section-title">Recently opened</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
+      <section>
+        <div class="section-title">Library</div>
+        <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span><span class="n">${s.count.toLocaleString()}</span></button>`).join("")}</div>
+      </section>
+      <p class="footnote">Texts from Sefaria, each under its own license. Our own literal translations are reviewed by an admin. <button class="linkish" data-admin>Review edits</button></p>
     </div></div>`);
+    // today's calendar, live when online
+    sget("/api/calendars").then((c) => { const t = $("#today", el); if (t) t.innerHTML = todayTiles(c.calendar_items || []); }).catch(() => {});
     el.addEventListener("click", (e) => {
       const o = e.target.closest("[data-ref]");
       if (o) openRef(o.dataset.ref);
       const sh = e.target.closest("[data-shelf]");
       if (sh) { state.view = "library"; state.libPath = [sh.dataset.shelf]; render(); }
+      if (e.target.closest("[data-admin]")) { state.view = "admin"; render(); }
     });
     $("#goto", el).addEventListener("submit", (e) => {
       e.preventDefault();
@@ -804,6 +817,13 @@
       if (q) goTo(q);
     });
     return el;
+  }
+  function todayTiles(items) {
+    const want = [["Daf Yomi", "Daf Yomi"], ["Parashat Hashavua", "Parasha"], ["Daily Mishnah", "Mishnah Yomis"], ["Daily Rambam", "Rambam"]];
+    return want.map(([k, label]) => {
+      const c = items.find((x) => x.title.en === k); if (!c) return "";
+      return `<button class="tile" data-ref="${esc(c.url.replace(/-.*$/, ""))}"><span class="label">${label}</span><span class="he">${esc(c.displayValue.he)}</span><span class="t">${esc(c.displayValue.en)}</span></button>`;
+    }).join("");
   }
 
   // ---------- go to any reference (English or Hebrew) ----------
@@ -928,15 +948,22 @@
         </div>
       </div>
       <div class="mk-dock">
-        <div class="tbar" ${state.translate ? "" : "hidden"}>
-          <button class="tnav" data-step="-1" aria-label="Previous phrase">${ICON.left}</button>
-          <div class="ttext" dir="ltr"></div>
-          <button class="tnav" data-step="1" aria-label="Next phrase">${ICON.right}</button>
+        <div class="gloss" ${state.translate ? "" : "hidden"}>
+          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button></div>
+          <div class="gl-row">
+            <div class="gl-nav">
+              <button class="gl-next" data-step="1" aria-label="Next phrase" title="Next phrase (←)">${ICON.left}</button>
+              <button class="gl-prev" data-step="-1" aria-label="Previous phrase" title="Previous phrase (→)">${ICON.right}</button>
+            </div>
+            <div class="ttext" dir="ltr"></div>
+            <div class="gl-he he" dir="rtl"></div>
+          </div>
         </div>
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
-          <div class="seg-l">${["All", "Single", "Multiple"].map((m, i) => `<button class="${i === 1 ? "on" : ""}">${m}</button>`).join("")}</div>
+          <div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
           <span class="sp"></span>
-          ${TAGS.map(([t, c]) => `<button class="tag" data-tag="${c}" style="--c:${c}">${t}</button>`).join("")}
+          ${TAGS.map(([t, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}"><i></i>${t}</button>`).join("")}
+          <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
           <span class="sp"></span>
           <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Shakla v'Tarya ${state.autoTags ? "on" : "off"}</button>
         </div>
@@ -956,7 +983,19 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
-      const tg = e.target.closest("button[data-tag]"); if (tg) { tagPhrase(tg.dataset.tag); return; }
+      if (e.target.closest("[data-edit]")) { suggestEdit(); return; }
+      const md = e.target.closest("[data-mode]"); if (md) { state.tagMode = md.dataset.mode; state.pendingTag = null; store.set("tagMode", state.tagMode); rerender(); return; }
+      const tg = e.target.closest("button[data-tag]");
+      if (tg) {
+        if (state.tagMode === "all") tagPhrase(tg.dataset.tag);
+        else {
+          // Word / Range: arm the tag, then tap a word or drag across words on the page
+          state.pendingTag = state.pendingTag === tg.dataset.tag ? null : tg.dataset.tag;
+          el.querySelectorAll("button[data-tag]").forEach((b) => b.classList.toggle("armed", b.dataset.tag === state.pendingTag));
+          if (state.pendingTag !== null) toast(state.tagMode === "single" ? "Tap a word to tag it." : "Drag across the words to tag.", 1600);
+        }
+        return;
+      }
       const lv = e.target.closest("[data-level]"); if (lv) { state.level = +lv.dataset.level; store.set("level", state.level); rerender(); return; }
       const rf = e.target.closest("[data-src-ref]"); if (rf) { openSource(rf.dataset.srcRef); return; }
       const t = e.target.closest("[data-act],[data-tool],[data-color]");
@@ -1011,6 +1050,9 @@
       else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units)) + (page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : "");
       bindText(inner);
       paintTags(inner, page);
+      paintUserTags(inner);
+      translator.request();
+      edits.apply();
       ink.attach($("canvas", leaf), page.id);
       showPhrase();
     };
@@ -1031,7 +1073,8 @@
     const word = w.textContent.trim();
     const g = (DATA.gloss || {})[word] || (DATA.gloss || {})[word.replace(/[״"]/g, "")];
     const t = document.querySelector(".ttext"); if (!t) return;
-    t.innerHTML = `<span class="he" dir="rtl">${esc(word)}</span> <span class="g">—</span> ${g ? (g.ctx ? esc(g.def) : `<span class="tsrc">Jastrow:</span> ${esc(g.hw)} <span class="g">${esc(g.def)}</span>`) : `<span class="g">No dictionary entry for this word yet.</span>`}`;
+    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = word;
+    t.innerHTML = `${g ? (g.ctx ? esc(g.def) : `<span class="tsrc">Jastrow:</span> ${esc(g.hw)} <span class="g">${esc(g.def)}</span>`) : `<span class="g">No dictionary entry for this word yet.</span>`}`;
   }
   function bindText(inner) {
     inner.addEventListener("dblclick", (e) => {
@@ -1039,9 +1082,18 @@
       window.getSelection()?.removeAllRanges();
       showWord(w);
     });
+    inner.addEventListener("mouseup", () => {
+      if (state.tagMode !== "multiple" || state.pendingTag == null) return;
+      const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+      const range = sel.getRangeAt(0);
+      const words = [...inner.querySelectorAll(".w[data-w]")].filter((w) => range.intersectsNode(w));
+      sel.removeAllRanges();
+      if (words.length) setTag(words, state.pendingTag);
+    });
     inner.addEventListener("click", (e) => {
       const w = e.target.closest(".w[data-w]");
       if (!w) return;
+      if (state.tagMode === "single" && state.pendingTag != null) { setTag([w], state.pendingTag); return; }
       const [key, i] = w.dataset.w.split(":");
       const page = state.book.pages[state.book.page];
       for (const [name, list] of Object.entries(page.streams)) {
@@ -1084,6 +1136,81 @@
     });
   }
 
+  // ---------- our own translations (tools/serve.py translates and saves them) ----------
+  const lineId = (p) => `${p.key}:${p.from}-${p.to}`;
+  // approved user edits for this page (from the local server); they override any other English
+  const edits = {
+    on: /^https?:$/.test(location.protocol), done: new Set(),
+    async apply() {
+      const b = state.book; if (!b || !this.on) return;
+      const page = b.pages[b.page], ref = page.ref || page.sub; if (this.done.has(page.id)) return;
+      this.done.add(page.id);
+      try {
+        const r = await fetch(`/api/edits/approved?ref=${encodeURIComponent(ref)}`);
+        if (!r.ok) { this.on = false; return; }
+        const by = new Map((await r.json()).edits.map((e) => [e.he, e.literal]));
+        if (!by.size) return;
+        Object.values(page.streams).flat().forEach((p) => { const t = by.get((p.he || "").replace(NIKUD, "")); if (t) { p.literal = t; p.html = esc(t); p.ws = null; p.ours = true; p.edited = true; } });
+        if (state.view === "reader") showPhrase();
+      } catch { this.on = false; }
+    },
+  };
+  function suggestEdit() {
+    const b = state.book, page = b.pages[b.page], p = currentStream()[state.idx];
+    if (!p) return;
+    if (!edits.on) return toast("Editing needs the local server (tools/serve.py).", 3500);
+    document.querySelector(".sheet")?.remove();
+    const cur = p.literal || stripTags(p.html || "");
+    const sheet = h(`<aside class="sheet edit" aria-label="Suggest a translation">
+      <div class="sheet-h"><h3>Suggest a translation</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <form class="sheet-b ed-form">
+        <div class="conn-line he">${esc(p.he)}</div>
+        <label>Now<div class="ed-old">${esc(cur) || "<i>no translation yet</i>"}</div></label>
+        <label>Your literal translation<textarea name="literal" rows="3" required maxlength="600">${esc(cur)}</textarea></label>
+        <label>Why (optional)<input name="note" maxlength="400" placeholder="e.g. ‘amar’ is ‘said’, not ‘taught’"></label>
+        <label>Your name (optional)<input name="by" maxlength="60" value="${esc(store.get("editor", ""))}"></label>
+        <p class="sub">An admin reviews every edit before anyone sees it.</p>
+        <button class="btn-red" type="submit">Send for review</button>
+      </form></aside>`);
+    sheet.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) sheet.remove(); });
+    $("form", sheet).addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = new FormData(e.target), lit = String(f.get("literal")).trim();
+      if (!lit || lit === cur) return toast("Change the translation first.");
+      store.set("editor", String(f.get("by") || ""));
+      try {
+        const r = await fetch("/api/edits", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: page.ref || page.sub, he: p.he.replace(NIKUD, ""), old: cur, literal: lit, note: f.get("note"), by: f.get("by") }) });
+        if (!r.ok) throw 0;
+        sheet.remove(); toast("Sent. It shows up once an admin approves it.");
+      } catch { toast("Couldn't send the edit; is the server running?"); }
+    });
+    document.querySelector(".mk-stage").appendChild(sheet);
+  }
+
+  const translator = {
+    pending: false, done: new Set(), off: !/^https?:$/.test(location.protocol),
+    async request() {
+      const b = state.book; if (!b || this.off || this.pending) return;
+      const page = b.pages[b.page]; if (this.done.has(page.id)) return;
+      const all = Object.values(page.streams).flat();
+      const lines = all.filter((p) => !p.ours && p.he).map((p) => ({ id: lineId(p), he: p.he.replace(NIKUD, "") }));
+      if (!lines.length) { this.done.add(page.id); return; }
+      this.pending = true;
+      try {
+        const r = await fetch("/api/translate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: page.ref || page.sub, lines }) });
+        if (!r.ok) {
+          const data = await r.json().catch(() => ({}));
+          this.off = true;
+          if (data.error === "no_key") toast("Our own translations need an Anthropic API key on this Mac (see README).", 4500);
+          return;
+        }
+        const data = await r.json();
+        all.forEach((p) => { const t = data.translations?.[lineId(p)]; if (t) { p.literal = t; p.html = esc(t); p.ws = null; p.ours = true; } });
+        this.done.add(page.id);
+      } catch { this.off = true; } finally { this.pending = false; if (state.view === "reader") showPhrase(); }
+    },
+  };
+
   // ---------- the one-phrase translation bar ----------
   function showPhrase() {
     const list = currentStream();
@@ -1106,9 +1233,15 @@
     }
     const t = document.querySelector(".ttext");
     if (!t) return;
-    t.style.fontSize = 19 * state.tSize + "px";
+    t.style.fontSize = 20 * state.tSize + "px";
+    const heBox = document.querySelector(".gl-he"), src = document.querySelector(".gl-src"), pos = document.querySelector(".gl-pos");
+    if (heBox) heBox.textContent = p ? p.he : "";
+    if (src) src.textContent = p ? ({ Gemara: "Gemara", Pasuk: "Pasuk", Text: "" }[p.src] ?? p.src) : "";
+    if (pos) pos.textContent = p ? `${state.idx + 1} / ${list.length}` : "";
+    const ed = document.querySelector(".gl-ed"); if (ed) ed.hidden = !p?.edited;
+    if (state.connScope === "line" && document.querySelector(".sheet.conn")) showCommentaries("line");
     if (!p) { t.innerHTML = ""; return; }
-    const label = ["Gemara", "Pasuk", "Text"].includes(p.src) ? "" : `<span class="tsrc">${esc(p.src)}:</span> `;
+    const label = "";
     let body;
     if (state.tLang === "he") body = `<span class="he" dir="rtl">${esc(p.he)}</span>`;
     else if (state.level === 0) body = "";
@@ -1119,14 +1252,31 @@
       body = phraseHtml(runs.filter((r) => r.b || r.ws.length <= 4).flatMap((r) => r.ws));
     } else body = p.html || "";
     t.classList.remove("open");
-    t.innerHTML = body ? `${label}${body}` : state.level === 0 ? `<span class="g">Translation off</span>` : "";
+    t.innerHTML = body ? `${label}${body}` : state.level === 0 ? `<span class="g">Translation off</span>` : `<span class="g">${translator.pending ? "Translating…" : ""}</span>`;
+    if (!body && state.level !== 0) translator.request();
     t.onclick = () => t.classList.toggle("open");
   }
 
+  // tags are kept per page in this browser: { "key:index": color }
+  const tagKey = () => "tags:" + state.book.pages[state.book.page].id;
+  function setTag(words, color) {
+    const tags = store.get(tagKey(), {});
+    const allSame = words.every((w) => tags[w.dataset.w] === color);
+    words.forEach((w) => { if (!color || allSame) delete tags[w.dataset.w]; else tags[w.dataset.w] = color; });
+    store.set(tagKey(), tags);
+    paintUserTags(document.querySelector(".leaf:not(.turning)"));
+  }
+  function paintUserTags(root) {
+    if (!root) return;
+    const tags = store.get(tagKey(), {});
+    root.querySelectorAll(".w[data-w]").forEach((w) => { w.style.color = tags[w.dataset.w] || ""; });
+  }
   function tagPhrase(color) {
     const p = currentStream()[state.idx]; if (!p) return;
     const leaf = document.querySelector(".leaf:not(.turning)");
-    for (let i = p.from; i < p.to; i++) { const w = leaf.querySelector(`.w[data-w="${p.key}:${i}"]`); if (w) w.style.color = w.style.color ? "" : color; }
+    const words = [];
+    for (let i = p.from; i < p.to; i++) { const w = leaf.querySelector(`.w[data-w="${p.key}:${i}"]`); if (w) words.push(w); }
+    setTag(words, color);
   }
 
   function step(d) {
@@ -1193,6 +1343,7 @@
     const p = currentStream()[state.idx];
     if (page.kind !== "daf") return showMeforshim(page);
     const whole = scope === "amud" || !p;
+    state.connScope = whole ? "amud" : "line";
     const by = connectionsFor(page, whole ? null : p.seg);
     const total = Object.values(by).reduce((a, g) => a + Object.values(g).reduce((b, x) => b + x.refs.length, 0), 0);
     const sheet = h(`<aside class="sheet conn" aria-label="Connections">
@@ -1213,7 +1364,7 @@
       </div></aside>`);
     sheet.addEventListener("click", (e) => {
       const rf = e.target.closest("[data-src-ref]"); if (rf) { openSource(rf.dataset.srcRef); return; }
-      if (e.target.closest("[data-close]")) showCommentaries("close");
+      if (e.target.closest("[data-close]")) { state.connScope = null; showCommentaries("close"); }
       const sc = e.target.closest("[data-scope]"); if (sc) showCommentaries(sc.dataset.scope);
     });
     document.querySelector(".mk-stage").appendChild(sheet);
@@ -1338,6 +1489,47 @@
     return { attach, undo };
   })();
 
+  // ---------- admin: review suggested translations ----------
+  function adminView() {
+    const el = h(`<div class="home"><div class="home-in admin">
+      <div class="find-top"><h2>Translation edits</h2><span class="sp"></span>
+        <div class="seg-a">${["pending", "approved", "rejected"].map((s) => `<button data-st="${s}" class="${(state.adminSt || "pending") === s ? "on" : ""}">${s[0].toUpperCase() + s.slice(1)}</button>`).join("")}</div></div>
+      <form class="goto adm-key" ${store.get("adminToken", "") ? "hidden" : ""}><input name="tok" type="password" placeholder="Admin token (printed when the server starts)" autocomplete="off"><button class="btn-red">Sign in</button></form>
+      <div class="adm-list"><p class="sub">Loading…</p></div>
+    </div></div>`);
+    const list = $(".adm-list", el);
+    const api = (path, opts = {}) => fetch(path, { ...opts, headers: { "Content-Type": "application/json", "X-Admin-Token": store.get("adminToken", ""), ...(opts.headers || {}) } });
+    async function load() {
+      if (!store.get("adminToken", "")) { list.innerHTML = `<p class="sub">Sign in to review edits.</p>`; return; }
+      try {
+        const r = await api(`/api/edits?status=${state.adminSt || "pending"}`);
+        if (r.status === 403) { store.set("adminToken", ""); $(".adm-key", el).hidden = false; list.innerHTML = `<p class="sub">That token didn't work.</p>`; return; }
+        const es = (await r.json()).edits.sort((a, b) => b.at - a.at);
+        list.innerHTML = es.length ? es.map((e) => `<div class="adm-card" data-id="${e.id}">
+          <div class="adm-top"><button class="adm-ref" data-ref="${esc(e.ref)}">${esc(e.ref)}</button><span class="t">${esc(e.by)} · ${new Date(e.at * 1000).toLocaleString()}</span></div>
+          <div class="he adm-he" dir="rtl">${esc(e.he)}</div>
+          <div class="adm-old"><span class="label">Was</span> ${esc(e.old) || "<i>none</i>"}</div>
+          ${e.status === "pending" ? `<textarea rows="2">${esc(e.literal)}</textarea>` : `<div class="adm-new"><span class="label">Now</span> ${esc(e.literal)}</div>`}
+          ${e.note ? `<div class="adm-note">“${esc(e.note)}”</div>` : ""}
+          ${e.status === "pending" ? `<div class="adm-acts"><button class="btn-ghost" data-do="reject">Reject</button><button class="btn-red" data-do="approve">Approve</button></div>` : ""}
+        </div>`).join("") : `<p class="sub">Nothing ${state.adminSt || "pending"}.</p>`;
+      } catch { list.innerHTML = `<p class="sub">Couldn't reach the server (tools/serve.py).</p>`; }
+    }
+    $(".adm-key", el).addEventListener("submit", (e) => { e.preventDefault(); store.set("adminToken", e.target.tok.value.trim()); e.target.hidden = true; load(); });
+    el.addEventListener("click", async (e) => {
+      const st = e.target.closest("[data-st]");
+      if (st) { state.adminSt = st.dataset.st; render(); return; }
+      const ref = e.target.closest("[data-ref]");
+      if (ref) return openRef(ref.dataset.ref);
+      const d = e.target.closest("[data-do]"); if (!d) return;
+      const card = d.closest(".adm-card"), lit = $("textarea", card)?.value.trim();
+      const r = await api(`/api/edits/${card.dataset.id}/${d.dataset.do}`, { method: "POST", body: JSON.stringify({ literal: lit }) });
+      if (r.ok) { card.remove(); edits.done.clear(); toast(d.dataset.do === "approve" ? "Approved; readers see it now." : "Rejected."); } else toast("That didn't go through.");
+    });
+    load();
+    return el;
+  }
+
   // ---------- small UI ----------
   function toast(msg, ms = 2600) {
     const t = h(`<div role="status" style="position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--surface);border:1px solid var(--line-2);color:var(--text);padding:10px 16px;border-radius:12px;z-index:60;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)">${esc(msg)}</div>`);
@@ -1360,8 +1552,9 @@
   // keyboard: arrows step phrases, page keys turn pages
   document.addEventListener("keydown", (e) => {
     if (state.view !== "reader" || e.target.closest?.("input")) return;
-    if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); step(1); }
-    if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); step(-1); }
+    // a Hebrew book reads right to left: ← is the next phrase, → the previous one
+    if (e.key === "ArrowLeft" || e.key === "ArrowDown") { e.preventDefault(); step(1); }
+    if (e.key === "ArrowRight" || e.key === "ArrowUp") { e.preventDefault(); step(-1); }
     if (e.key === "PageDown") turnPage(1);
     if (e.key === "PageUp") turnPage(-1);
     if (e.key === "Escape") document.querySelector(".sheet")?.remove();
@@ -1372,5 +1565,6 @@
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
   dafRendererReady = (document.fonts ? document.fonts.ready : Promise.resolve()).then(() =>
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
+  if (location.hash === "#admin") state.view = "admin";
   render();
 })();

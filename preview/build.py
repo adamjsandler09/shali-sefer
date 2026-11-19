@@ -1,4 +1,4 @@
-"""Build the clickable preview into dist/shali-sefer-preview.html (one self-contained page).
+"""Build the clickable preview into dist/shali-sefer-preview.html for Otzar Shalhevet (one self-contained page).
 
 Run:  python3 preview/build.py      then open preview/dist/index.html in a browser.
 """
@@ -15,7 +15,7 @@ fonts_css = (
 )
 data = open(p("data", "sefaria-data.json"), encoding="utf-8").read().replace("</", "<\\/")
 body = "".join([
-    '<title>Shali Sefer Preview</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style>\n',
+    '<title>Otzar Shalhevet</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style>\n',
     open(p("app.css"), encoding="utf-8").read(), fonts_css,
     '\n</style>\n<div id="app" class="app"></div>\n',
     '<script src="https://cdn.jsdelivr.net/npm/daf-renderer@1.1.4/dist/daf-renderer.umd.js"></script>\n',

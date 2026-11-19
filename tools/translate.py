@@ -54,7 +54,7 @@ def sefaria(path: str):
     for attempt in range(4):
         try:
             req = urllib.request.Request("https://www.sefaria.org" + path,
-                                         headers={"User-Agent": "ShaliSefer/0.1 (Torah study app; translation tool)"})
+                                         headers={"User-Agent": "OtzarShalhevet/0.1 (Torah study app; translation tool)"})
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
