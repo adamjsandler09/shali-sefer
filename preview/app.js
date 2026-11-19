@@ -603,8 +603,9 @@
         opt(stext(isTorah ? `Onkelos ${ref}` : `Targum Jonathan on ${ref}`)),
         ...set.map(([n]) => opt(stext(`${n} on ${ref}`))),
       ]);
+      const ours = (await Promise.all([ref, isTorah ? `Onkelos ${ref}` : `Targum Jonathan on ${ref}`, ...set.map(([n]) => `${n} on ${ref}`)].map(ourTranslation))).filter(Boolean);
       return {
-        book: g.book || book, heBook: g.heBook, chapter, he: g.he, en: g.en, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "),
+        ours, book: g.book || book, heBook: g.heBook, chapter, he: g.he, en: g.en, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "),
         targum: targ && { he: targ.he, en: targ.en, name: isTorah ? "Onkelos" : "Targum Yonasan" },
         coms: coms.map((c, i) => c && { key: set[i][0].toLowerCase().replace(/\W/g, ""), name: set[i][0], he: set[i][1], place: set[i][2] || "other", heT: c.he, enT: c.en }).filter(Boolean),
         next: g.next, prev: g.prev,
@@ -628,7 +629,8 @@
   async function loadSection(ref) {
     const g = await stext(ref);
     const he = flat(g.he), en = flat(g.en);
-    return { ref: g.ref, he, en, head: g.heRef, label: g.indexTitle || g.book, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "), next: g.next, prev: g.prev, categories: g.categories };
+    const ours = [await ourTranslation(g.ref)].filter(Boolean);
+    return { ours, ref: g.ref, he, en, head: g.heRef, label: g.indexTitle || g.book, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "), next: g.next, prev: g.prev, categories: g.categories };
   }
 
   // ---------- turning loaded text into pages ----------
@@ -649,7 +651,27 @@
       const vs = units.map((u) => u.v);
       return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}–${Math.max(...vs) + 1}`, short: `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
     });
+    applyOurs(pages, D.ours);
     return { pages, next: D.next, prev: D.prev };
+  }
+  // Our own literal lines (translations/*.json) win over Sefaria's English: each phrase on the
+  // page is found word-for-word in our files and takes the English of the lines it covers.
+  function applyOurs(pages, docs) {
+    if (!docs?.length) return;
+    const norm = (t) => String(t || "").replace(NIKUD, "").replace(/[^\u05D0-\u05EA\s]/g, " ").split(/\s+/).filter(Boolean);
+    const W = [], O = [], lits = [], at = new Map();
+    docs.flat().forEach((ln) => {
+      const k = lits.push(ln.literal) - 1;
+      norm(ln.he).forEach((w) => { (at.get(w) || at.set(w, []).get(w)).push(W.length); W.push(w); O.push(k); });
+    });
+    pages.forEach((pg) => Object.values(pg.streams).flat().forEach((p) => {
+      const P = norm(p.he); if (!P.length) return;
+      const start = (at.get(P[0]) || []).find((i) => P.every((w, j) => W[i + j] === w));
+      if (start == null) return;
+      const ks = [...new Set(O.slice(start, start + P.length))];
+      const t = ks.map((k) => lits[k]).join(" ");
+      if (t) { p.literal = t; p.html = esc(t); p.ws = null; p.ours = true; }
+    }));
   }
   function sectionPages(D) {
     const unitsPages = paginateChumash(buildSeferUnits(D), seferHtml);
@@ -657,6 +679,7 @@
       id: `${D.ref}-p${i}`.toLowerCase().replace(/\W+/g, "-"), kind: "sefer", units, streams: { main: units.flatMap((u) => u.stream) },
       title: D.head, sub: D.ref, short: `${i + 1}`, license: D.lic,
     }));
+    applyOurs(pages, D.ours);
     return { pages, next: D.next, prev: D.prev };
   }
   function linkCatchwords(pages) {
