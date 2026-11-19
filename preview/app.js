@@ -205,8 +205,14 @@
     const merged = [];
     ec.forEach((c) => { if (c.lit === 0 && merged.length) { merged[merged.length - 1].b = c.b; } else merged.push({ ...c }); });
     const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), opts);
+    // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
+    const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
+    const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
+    for (let k = 0; k < cuts.length - 1; k++) {
+      while (cuts[k][1] - cuts[k][0] > 1 && JOIN.test((ew[cuts[k][1] - 1].w || "").replace(/[^A-Za-z]/g, ""))) { cuts[k][1]--; cuts[k + 1][0]--; }
+    }
     return steps.map((s, k) => {
-      const ws = ew.slice(merged[s.e[0]].a, merged[s.e[1] - 1].b);
+      const ws = ew.slice(cuts[k][0], cuts[k][1]);
       return {
         from: hc[s.h[0]][0], to: hc[s.h[1] - 1][1],
         html: phraseHtml(ws), literal: ws.filter((t) => t.b).map((t) => t.w).join(" "), ws,
