@@ -1,0 +1,364 @@
+{
+ "ref": "Genesis 20",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויסע משם אברהם ארצה הנגב וישב ביןקדש",
+   "literal": "And Avraham traveled from there toward the land of the south, and he dwelt between Kadesh",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "ובין שור ויגר בגרר",
+   "literal": "and between Shur, and he sojourned in Gerar.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם אלשרה אשתו אחתי הוא וישלח",
+   "literal": "And Avraham said of Sarah his wife, She is my sister; and sent",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "אבימלך מלך גרר ויקח אתשרה",
+   "literal": "Avimelech king of Gerar and took Sarah.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא אלהים אלאבימלך בחלום הלילה ויאמר לו",
+   "literal": "And Elokim came to Avimelech in a dream of the night and said to him,",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הנך מת עלהאשה אשרלקחת והוא בעלת בעל",
+   "literal": "Behold, you are dead on account of the woman whom you have taken, for she is married to a husband.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "ואבימלך לא קרב אליה ויאמר אדני הגוי גםצדיק תהרג",
+   "literal": "And Avimelech had not come near to her; and he said, My L-rd, will You kill a nation even if righteous?",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הלא הוא אמרלי אחתי הוא והיאגםהוא אמרה",
+   "literal": "Did he not say to me, She is my sister? And she, she too, said,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אחי הוא בתםלבבי ובנקין כפי עשיתי זאת",
+   "literal": "He is my brother. With the innocence of my heart and with the cleanness of my hands I have done this.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו האלהים בחלם גם אנכי ידעתי",
+   "literal": "And the Elokim said to him in the dream, Also I know",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כי בתםלבבך עשית זאת ואחשך גםאנכי אותך",
+   "literal": "that with the innocence of your heart you have done this, and I also held you back",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "מחטולי עלכן לאנתתיך לנגע אליה",
+   "literal": "from sinning against Me; therefore I did not let you touch her.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ועתה השב אשתהאיש כינביא הוא ויתפלל בעדך",
+   "literal": "And now, return the wife of the man, for he is a prophet, and he will pray for you,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "וחיה ואםאינך משיב דע כימות תמות אתה וכלאשרלך",
+   "literal": "and live; and if you do not return her, know that you shall surely die, you and all that is yours.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וישכם אבימלך בבקר ויקרא לכלעבדיו וידבר אתכלהדברים",
+   "literal": "And Avimelech rose early in the morning, and he called to all his servants and spoke all these",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "האלה באזניהם וייראו האנשים מאד",
+   "literal": "things in their ears; and the men feared very much.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אבימלך לאברהם ויאמר לו מהעשית לנו",
+   "literal": "And Avimelech called to Avraham and said to him, What have you done to us,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "ומהחטאתי לך כיהבאת עלי ועלממלכתי חטאה גדלה",
+   "literal": "and what have I sinned against you, that you have brought upon me and upon my kingdom a great sin?",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "מעשים אשר לאיעשו עשית עמדי",
+   "literal": "Deeds which are not done you have done with me.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר אבימלך אלאברהם מה ראית כי עשית אתהדבר הזה",
+   "literal": "And Avimelech said to Avraham, What did you see that you have done this thing?",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם כי אמרתי רק איןיראת אלהים",
+   "literal": "And Avraham said, Because I said, Only there is no fear of Elokim",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "במקום הזה והרגוני עלדבר אשתי",
+   "literal": "in this place, and they will kill me on account of my wife.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "וגםאמנה אחתי בתאבי הוא אך לא בתאמי ותהילי לאשה",
+   "literal": "And also, truly she is my sister, the daughter of my father, only not the daughter of my mother; and she became my wife.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כאשר התעו אתי אלהים מבית אבי",
+   "literal": "And it was when Elokim caused me to wander from the house of my father,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "ואמר לה זה חסדך אשר תעשי עמדי",
+   "literal": "and I said to her, This is your kindness which you shall do with me:",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 22,
+   "he": "אל כלהמקום אשר נבוא שמה אמרילי אחי הוא",
+   "literal": "to every place where we shall come there, say of me, He is my brother.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח אבימלך צאן ובקר ועבדים ושפחת ויתן",
+   "literal": "And Avimelech took flock and cattle and servants and maidservants, and he gave",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "לאברהם וישב לו את שרה אשתו",
+   "literal": "to Avraham, and he returned to him Sarah his wife.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "ויאמר אבימלך הנה ארצי לפניך בטוב בעיניך שב",
+   "literal": "And Avimelech said, Behold, my land is before you; where it is good in your eyes, dwell.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ולשרה אמר הנה נתתי אלף כסף לאחיך",
+   "literal": "And to Sarah he said, Behold, I have given a thousand of silver to your brother;",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הנה הואלך כסות עינים לכל אשר אתך",
+   "literal": "behold, it is to you a covering of the eyes for all who are with you,",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "ואת כל ונכחת",
+   "literal": "and with all, and you are vindicated.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "ויתפלל אברהם אלהאלהים וירפא אלהים אתאבימלך ואתאשתו ואמהתיו וילדו",
+   "literal": "And Avraham prayed to the Elokim, and Elokim healed Avimelech and his wife and his maidservants, and they bore.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "כיעצר עצר יהוה בעד כלרחם לבית אבימלך",
+   "literal": "For Hashem had surely restrained every womb of the house of Avimelech",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "עלדבר שרה אשת אברהם {ס}",
+   "literal": "on account of Sarah the wife of Avraham.",
+   "note": ""
+  }
+ ]
+}

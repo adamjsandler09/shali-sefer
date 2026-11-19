@@ -1,0 +1,534 @@
+{
+ "ref": "Rashi on Berakhot 55a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מעיין בה – אומר בלבו שתיעשה בקשתו",
+   "literal": "Gazes into it – says in his heart that his request will be done,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לפי שהתפלל בכונה:",
+   "literal": "because he prayed with intent.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "כאב לב – שאין בקשתו נעשית:",
+   "literal": "Heartache – that his request is not done.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "תוחלת – לשון תפלה כמו ויחל משה (שמות לב):",
+   "literal": "Hope – an expression of prayer, like \"Vayechal Moshe\" (Shemos 32).",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מזכירין עונותיו – שעל ידיהן מפשפשים למעלה",
+   "literal": "They mention his sins – for through them they examine above",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "במעשיו לומר בוטח זה בזכיותיו נראה מה הם:",
+   "literal": "his deeds, to say: this one trusts in his merits; let us see what they are.",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "קיר נטוי – מקום סכנה:",
+   "literal": "A leaning wall – a place of danger.",
+   "note": ""
+  },
+  {
+   "id": "0_5.0",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מוסר דין – בוטח הוא בזכיותיו שחברו",
+   "literal": "Hands over judgment – he trusts in his merits, that his fellow",
+   "note": ""
+  },
+  {
+   "id": "0_5.1",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "יהיה נענש על ידו:",
+   "literal": "will be punished through him.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "ה\"ג הא דמעיין הא דלא מעיין:",
+   "literal": "This is the reading: This is where he gazes, that is where he does not gaze.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "לולבי גפנים – וידלי\"ש בלע\"ז:",
+   "literal": "Shoots of vines – \"vedilles\" in the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מוריגי בהמה – כל בשר שבבהמה שאינו",
+   "literal": "The threshing-boards of an animal – all meat in an animal that is not",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "חלק אלא דומה למורג חרוץ שאינו חלק",
+   "literal": "smooth but resembles a grooved threshing-board, which is not smooth,",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "כמו החיך והלשון והכרס הפנימי ובית הכוסות:",
+   "literal": "like the palate and the tongue and the inner stomach and the reticulum.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "התולה – שאינו יושב אלא על ברכיו",
+   "literal": "One who hangs – who does not sit but on his knees,",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "שמתוך כך נקביו נפתחין יותר מדאי:",
+   "literal": "for through this his openings open too much.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "הכי גרסינן הא דמאריך ותלי הא דמאריך ולא תלי:",
+   "literal": "So is our reading: This is where he lengthens and hangs, that is where he lengthens and does not hang.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "למגדלי חזירים ומלוי ברבית – שכרן מרובה",
+   "literal": "For pig raisers and lenders with interest – their profit is great",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "בלא טורח ושמחים בחלקם לכך פניהם צהובים:",
+   "literal": "without effort and they are happy with their portion; therefore their faces are glowing.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "הימנותא – לשון שבועה כלומר באמונה שתיהן אסורות לי:",
+   "literal": "Heimnusa – an expression of oath; that is to say, in faith both are forbidden to me.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ואברכה מברכיך – והמברך ברכת המזון מברך לבעל הבית:",
+   "literal": "\"And I will bless those who bless you\" – and the one who blesses Birkas HaMazon blesses the householder.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "יוסף מת קודם לאחיו – דכתיב וימת",
+   "literal": "Yosef died before his brothers – as it is written \"And Yosef",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "יוסף וכל אחיו (שמות א׳:ו׳):",
+   "literal": "died, and all his brothers\" (Shemos 1:6).",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "צריכים רחמים – צריכים לבקש רחמים שיבאו",
+   "literal": "Require mercy – one needs to ask for mercy that they come,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שהם בידו של הקב\"ה ואין להם",
+   "literal": "because they are in the hand of the Holy One, blessed be He, and they have no",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 18,
+   "he": "רשות לבא אלא ברשותו:",
+   "literal": "permission to come except with His permission.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ראה קראתי בשם – ראה משמע היש",
+   "literal": "\"See, I have called by name\" – \"see\" implies: is it",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "בלבך תן עיניך בדבר:",
+   "literal": "in your heart? Put your eyes on the matter.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "לך אמור לו לבצלאל עשה משכן ארון",
+   "literal": "Go say to Betzalel: make a Mishkan, an Aron",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "וכלים – שכן הם סדורים בפרשת כי",
+   "literal": "and vessels – for so they are arranged in the section of Ki",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "תשא ראה קראתי בשם וגו' את אהל",
+   "literal": "Sisa: \"See, I have called by name\" etc., \"the Ohel",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "מועד ואת הארון לעדות וכל הפרשה ומשה",
+   "literal": "Moed and the Aron for the testimony\" and the whole section; and Moshe",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "אמר לו עשה ארון וכלים כגון שלחן",
+   "literal": "said to him: make an Aron and vessels, such as the Shulchan",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 42,
+   "he": "ומנורה ואחר כך משכן דס\"ל לר\"י שכסדר",
+   "literal": "and the Menorah, and afterward a Mishkan; for Rabbi Yochanan holds that in the order",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 42,
+   "to": 49,
+   "he": "שהם סדורים בויקחו לי תרומה אמר לו:",
+   "literal": "in which they are arranged in \"Vayikchu li terumah\" he said to him.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אותיות שנבראו בהן שמים וארץ – על",
+   "literal": "The letters with which heaven and earth were created – through",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "ידי צירופן ובספר יצירה תני להו:",
+   "literal": "their combination, and in Sefer Yetzirah he teaches them.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "כל חלום ולא טוות – כל חלומות",
+   "literal": "Any dream, but not fasting – all dreams",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "יראה אדם ולא יראה אחד מאותן שהוא",
+   "literal": "let a person see, but let him not see one of those where he is",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "שרוי בתענית שאינו טוב טוות לשון תענית",
+   "literal": "in a state of fasting, for it is not good; \"tavas\" is an expression of fasting,",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "כמו ובת טוות האמור בדריוש (דניאל ו׳:י״ט):",
+   "literal": "like \"and spent the night fasting\" said about Daryavesh (Daniel 6:19).",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "דלא מפשר – שלא פתרוהו:",
+   "literal": "That is not interpreted – that they did not interpret it.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "כאגרתא דלא מקריא – לא טוב ולא",
+   "literal": "Like a letter that is not read – it is not good and not",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "רע הוא שכל החלומות הולכין אחר הפתרון:",
+   "literal": "bad, for all dreams follow the interpretation.",
+   "note": ""
+  },
+  {
+   "id": "14_3.0",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "עדיף מחלמא טבא – שמביא את האדם לידי תשובה:",
+   "literal": "Better than a good dream – for it brings a person to repentance.",
+   "note": ""
+  },
+  {
+   "id": "14_4.0",
+   "unit": "14_4",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עציבותיה מסתייה – דיו עצבונו מה שאדם",
+   "literal": "Its sadness suffices for it – his sadness is enough for it; that which a person",
+   "note": ""
+  },
+  {
+   "id": "14_4.1",
+   "unit": "14_4",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "מתעצב עליו מבטל את החלום:",
+   "literal": "is saddened over it nullifies the dream.",
+   "note": ""
+  },
+  {
+   "id": "14_5.0",
+   "unit": "14_5",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "אפילו לדידי – שאני מאור עינים:",
+   "literal": "Even for me – who am of bright eyes.",
+   "note": ""
+  },
+  {
+   "id": "14_6.0",
+   "unit": "14_6",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "בדיחותיה מפכחא ליה – מבטליה:",
+   "literal": "Its joy diffuses it – nullifies it.",
+   "note": ""
+  },
+  {
+   "id": "14_7.0",
+   "unit": "14_7",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "מנגדא – ממלקות קשה לגוף האדם יותר",
+   "literal": "Than lashes – than lashes; it is harder for a person's body than",
+   "note": ""
+  },
+  {
+   "id": "14_7.1",
+   "unit": "14_7",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "ממלקות לפי שדואג ממנו:",
+   "literal": "lashes, because he worries over it.",
+   "note": ""
+  },
+  {
+   "id": "14_8.0",
+   "unit": "14_8",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "זה חלום רע – מיראתו ישוב ויכנע:",
+   "literal": "This is a bad dream – out of his fear he will repent and be humbled.",
+   "note": ""
+  }
+ ]
+}

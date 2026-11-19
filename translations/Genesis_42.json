@@ -1,0 +1,754 @@
+{
+ "ref": "Genesis 42",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וירא יעקב כי יששבר במצרים ויאמר יעקב",
+   "literal": "And Yaakov saw that there was grain for sale in Mitzrayim, and Yaakov said",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לבניו למה תתראו",
+   "literal": "to his sons, Why do you look at one another?",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הנה שמעתי כי יששבר במצרים רדושמה",
+   "literal": "And he said, Behold, I have heard that there is grain for sale in Mitzrayim; go down there",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "ושברולנו משם ונחיה ולא נמות",
+   "literal": "and buy for us from there, and we will live and not die.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "וירדו אחייוסף עשרה לשבר בר ממצרים",
+   "literal": "And the brothers of Yosef went down, ten, to buy grain from Mitzrayim.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ואתבנימין אחי יוסף לאשלח יעקב אתאחיו כי",
+   "literal": "And Binyamin the brother of Yosef, Yaakov did not send with his brothers, for",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "אמר פןיקראנו אסון",
+   "literal": "he said, Lest disaster befall him.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויבאו בני ישראל לשבר בתוך הבאים כיהיה",
+   "literal": "And the sons of Yisrael came to buy in the midst of those who came, for the famine was",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "הרעב בארץ כנען",
+   "literal": "in the land of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויוסף הוא השליט עלהארץ הוא המשביר לכלעם",
+   "literal": "And Yosef, he was the ruler over the land; he was the one who sold to all the people",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "הארץ ויבאו אחי יוסף וישתחוולו אפים ארצה",
+   "literal": "of the land; and the brothers of Yosef came and bowed down to him, face to the ground.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וירא יוסף אתאחיו ויכרם ויתנכר אליהם וידבר",
+   "literal": "And Yosef saw his brothers and recognized them, and he made himself a stranger to them, and he spoke",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אתם קשות ויאמר אלהם מאין באתם ויאמרו",
+   "literal": "with them harshly, and he said to them, From where have you come? And they said,",
+   "note": ""
+  },
+  {
+   "id": "6.2",
+   "unit": "6",
+   "seg": 6,
+   "from": 14,
+   "to": 17,
+   "he": "מארץ כנען לשבראכל",
+   "literal": "From the land of Canaan, to buy food.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "ויכר יוסף אתאחיו והם לא הכרהו",
+   "literal": "And Yosef recognized his brothers, and they did not recognize him.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויזכר יוסף את החלמות אשר חלם להם",
+   "literal": "And Yosef remembered the dreams which he had dreamed about them,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "ויאמר אלהם מרגלים אתם לראות אתערות הארץ באתם",
+   "literal": "and he said to them, Spies are you; to see the nakedness of the land you have come.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו אליו לא אדני ועבדיך באו לשבראכל",
+   "literal": "And they said to him, No, my lord, but your servants have come to buy food.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "כלנו בני אישאחד נחנו כנים אנחנו לאהיו עבדיך מרגלים",
+   "literal": "All of us are sons of one man; we are honest; your servants have not been spies.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם לא כיערות הארץ באתם לראות",
+   "literal": "And he said to them, No, but the nakedness of the land you have come to see.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו שנים עשר עבדיך אחים  אנחנו",
+   "literal": "And they said, Twelve are your servants, brothers are we,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בני אישאחד בארץ כנען והנה הקטן אתאבינו",
+   "literal": "the sons of one man in the land of Canaan; and behold, the youngest is with our father",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "היום והאחד איננו",
+   "literal": "today, and the one is not.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם יוסף הוא אשר דברתי אלכם",
+   "literal": "And Yosef said to them, It is as I have spoken to you,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "לאמר מרגלים אתם",
+   "literal": "saying, Spies are you.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "בזאת תבחנו חי פרעה אםתצאו מזה כי",
+   "literal": "By this you shall be tested: by the life of Paroh, you shall not go out from here, unless",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "אםבבוא אחיכם הקטן הנה",
+   "literal": "your youngest brother comes here.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שלחו מכם אחד ויקח אתאחיכם ואתם האסרו",
+   "literal": "Send from you one, and let him take your brother, and you shall be imprisoned,",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ויבחנו דבריכם האמת אתכם ואםלא חי פרעה",
+   "literal": "and your words shall be tested, whether the truth is with you; and if not, by the life of Paroh,",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "כי מרגלים אתם",
+   "literal": "surely spies are you.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "ויאסף אתם אלמשמר שלשת ימים",
+   "literal": "And he gathered them into custody three days.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם יוסף ביום השלישי זאת עשו",
+   "literal": "And Yosef said to them on the third day, This do,",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "וחיו אתהאלהים אני ירא",
+   "literal": "and live; the Elokim I fear.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אםכנים אתם אחיכם אחד יאסר בבית משמרכם",
+   "literal": "If you are honest, one of your brothers shall be imprisoned in the house of your custody,",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "ואתם לכו הביאו שבר רעבון בתיכם",
+   "literal": "and you, go, bring grain for the hunger of your houses.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "ואתאחיכם הקטן תביאו אלי ויאמנו דבריכם ולא תמותו ויעשוכן",
+   "literal": "And your youngest brother you shall bring to me, and your words shall be verified, and you shall not die; and they did so.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו איש אלאחיו אבל אשמים  אנחנו",
+   "literal": "And they said, each man to his brother, Indeed, guilty are we",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "עלאחינו אשר ראינו צרת נפשו בהתחננו אלינו",
+   "literal": "concerning our brother, in that we saw the distress of his soul when he pleaded with us,",
+   "note": ""
+  },
+  {
+   "id": "20.2",
+   "unit": "20",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "ולא שמענו עלכן באה אלינו הצרה הזאת",
+   "literal": "and we did not listen; therefore this distress has come upon us.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויען ראובן אתם לאמר הלוא אמרתי אליכם",
+   "literal": "And Reuven answered them, saying, Did I not say to you,",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 16,
+   "he": " לאמר אלתחטאו בילד ולא שמעתם וגםדמו הנה נדרש",
+   "literal": "saying, Do not sin against the child, and you did not listen? And also his blood, behold, it is demanded.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "והם לא ידעו כי שמע יוסף כי המליץ בינתם",
+   "literal": "And they did not know that Yosef understood, for the interpreter was between them.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויסב מעליהם ויבך וישב אלהם וידבר אלהם",
+   "literal": "And he turned from upon them and wept; and he returned to them and spoke to them,",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 13,
+   "he": "ויקח מאתם אתשמעון ויאסר אתו לעיניהם",
+   "literal": "and he took from them Shimon, and he imprisoned him before their eyes.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויצו יוסף וימלאו אתכליהם בר ולהשיב כספיהם",
+   "literal": "And Yosef commanded, and they filled their vessels with grain, and to return their silver,",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 16,
+   "he": "איש אלשקו ולתת להם צדה לדרך ויעש להם כן",
+   "literal": "each man into his sack, and to give them provisions for the way; and he did so for them.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 5,
+   "he": "וישאו אתשברם עלחמריהם וילכו משם",
+   "literal": "And they lifted their grain upon their donkeys, and they went from there.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויפתח האחד אתשקו לתת מספוא לחמרו במלון",
+   "literal": "And the one opened his sack to give fodder to his donkey at the lodging place,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 12,
+   "he": "וירא אתכספו והנההוא בפי אמתחתו",
+   "literal": "and he saw his silver, and behold, it was in the mouth of his bag.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלאחיו הושב כספי וגם הנה באמתחתי",
+   "literal": "And he said to his brothers, My silver has been returned, and also behold, it is in my bag;",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "ויצא לבם ויחרדו איש אלאחיו לאמר מהזאת",
+   "literal": "and their heart went out, and they trembled, each man to his brother, saying, What is this",
+   "note": ""
+  },
+  {
+   "id": "27.2",
+   "unit": "27",
+   "seg": 27,
+   "from": 14,
+   "to": 17,
+   "he": "עשה אלהים לנו",
+   "literal": "that Elokim has done to us?",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויבאו אליעקב אביהם ארצה כנען ויגידו לו",
+   "literal": "And they came to Yaakov their father, to the land of Canaan, and they told him",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 11,
+   "he": "את כלהקרת אתם לאמר",
+   "literal": "all that had happened to them, saying,",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "דבר האיש אדני הארץ אתנו קשות ויתן",
+   "literal": "The man, the lord of the land, spoke with us harshly, and he took",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 10,
+   "he": "אתנו כמרגלים אתהארץ",
+   "literal": "us for spies of the land.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ונאמר אליו כנים אנחנו לא היינו מרגלים",
+   "literal": "And we said to him, We are honest; we have not been spies.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "שניםעשר אנחנו אחים בני אבינו האחד איננו",
+   "literal": "Twelve are we, brothers, sons of our father; the one is not,",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 12,
+   "he": "והקטן היום אתאבינו בארץ כנען",
+   "literal": "and the youngest is today with our father in the land of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלינו האיש אדני הארץ בזאת אדע",
+   "literal": "And the man, the lord of the land, said to us, By this I will know",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 14,
+   "he": "כי כנים אתם אחיכם האחד הניחו אתי",
+   "literal": "that you are honest: your one brother leave with me,",
+   "note": ""
+  },
+  {
+   "id": "32.2",
+   "unit": "32",
+   "seg": 32,
+   "from": 14,
+   "to": 18,
+   "he": "ואתרעבון בתיכם קחו ולכו",
+   "literal": "and for the hunger of your houses take and go.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "והביאו אתאחיכם הקטן אלי ואדעה כי לא",
+   "literal": "And bring your youngest brother to me, and I will know that not",
+   "note": ""
+  },
+  {
+   "id": "33.1",
+   "unit": "33",
+   "seg": 33,
+   "from": 7,
+   "to": 14,
+   "he": "מרגלים אתם כי כנים אתם אתאחיכם אתן",
+   "literal": "spies are you, that you are honest; your brother I will give",
+   "note": ""
+  },
+  {
+   "id": "33.2",
+   "unit": "33",
+   "seg": 33,
+   "from": 14,
+   "to": 17,
+   "he": "לכם ואתהארץ תסחרו",
+   "literal": "to you, and the land you may trade in.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי הם מריקים שקיהם והנהאיש צרורכספו בשקו",
+   "literal": "And it was, they were emptying their sacks, and behold, each man's bundle of silver was in his sack;",
+   "note": ""
+  },
+  {
+   "id": "34.1",
+   "unit": "34",
+   "seg": 34,
+   "from": 7,
+   "to": 13,
+   "he": "ויראו אתצררות כספיהם המה ואביהם וייראו",
+   "literal": "and they saw the bundles of their silver, they and their father, and they feared.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם יעקב אביהם אתי שכלתם יוסף",
+   "literal": "And Yaakov their father said to them, Me you have bereaved; Yosef",
+   "note": ""
+  },
+  {
+   "id": "35.1",
+   "unit": "35",
+   "seg": 35,
+   "from": 7,
+   "to": 15,
+   "he": "איננו ושמעון איננו ואתבנימן תקחו עלי היו כלנה",
+   "literal": "is not, and Shimon is not, and Binyamin you would take; upon me are all of them.",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר ראובן אלאביו לאמר אתשני בני תמית",
+   "literal": "And Reuven said to his father, saying, My two sons you may put to death",
+   "note": ""
+  },
+  {
+   "id": "36.1",
+   "unit": "36",
+   "seg": 36,
+   "from": 7,
+   "to": 16,
+   "he": "אםלא אביאנו אליך תנה אתו עלידי ואני אשיבנו אליך",
+   "literal": "if I do not bring him to you; give him into my hand, and I will return him to you.",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לאירד בני עמכם כיאחיו מת והוא",
+   "literal": "And he said, My son shall not go down with you, for his brother is dead, and he",
+   "note": ""
+  },
+  {
+   "id": "37.1",
+   "unit": "37",
+   "seg": 37,
+   "from": 7,
+   "to": 14,
+   "he": "לבדו נשאר וקראהו אסון בדרך אשר תלכובה",
+   "literal": "alone is left; and should disaster befall him on the way on which you go,",
+   "note": ""
+  },
+  {
+   "id": "37.2",
+   "unit": "37",
+   "seg": 37,
+   "from": 14,
+   "to": 18,
+   "he": "והורדתם אתשיבתי ביגון שאולה",
+   "literal": "you will bring down my old age in sorrow to the grave.",
+   "note": ""
+  }
+ ]
+}

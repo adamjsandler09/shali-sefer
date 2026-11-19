@@ -1,0 +1,514 @@
+{
+ "ref": "Rashi on Berakhot 29a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והשקיף – חשב לזכור אותה לשון סוכה",
+   "literal": "And he looked down – he intended to remember it; an expression of seeing,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "כדמתרגמינן וישקף ואסתכי (בראשית יט):",
+   "literal": "as we translate \"and he looked down\" as \"and he gazed\" (Bereshit 19):",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "רשע מעיקרו – ושב מרשעתו פעמים שחוזר ונעשה רשע:",
+   "literal": "Wicked from the start – and if he repents from his wickedness, sometimes he goes back and becomes wicked:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הוא ינאי – ששנינו בקידושין (פ\"ג דף",
+   "literal": "That is Yannai – as we learned in Kiddushin (ch. 3,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "סו.) שהרג חכמי ישראל:",
+   "literal": "66a) that he killed the Sages of Yisrael:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "ינאי רשע מעיקרו – ונעשה צדיק וחזר לרשעתו:",
+   "literal": "Yannai was wicked from the start – and he became a tzaddik and went back to his wickedness:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דאתחיל בה – התחיל לאומרה וטעה באמצעיתה:",
+   "literal": "That he began in it – he began to say it and erred in its middle:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "לא שנו – הא דאמר רב יהודה מעלין אותו:",
+   "literal": "They only taught – this that Rav Yehuda said, they bring him up:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שבעה קולות – במזמור קול ה' על",
+   "literal": "Seven voices – in the psalm \"the voice of Hashem upon",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "המים (תהילים כ״ט:ג׳):",
+   "literal": "the waters\" (Tehillim 29:3):",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "שאמרה חנה – בפרשת עלץ לבי (שמואל א ב):",
+   "literal": "That Chanah said – in the passage \"my heart rejoices\" (Shmuel I 2):",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "כ\"ד רננות – בפרשת ויעמוד שלמה (מלכים",
+   "literal": "Twenty-four renanos – in the passage \"and Shlomo stood\" (Melachim",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "א ח׳:כ״ב) רנה תפלה תחנה כלהון כ\"ד איכא:",
+   "literal": "I 8:22): rinah, tefillah, techinah, all of them, there are twenty-four:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ביומא דרחמי – שהוצרך לבקש רחמים שדבקו",
+   "literal": "On the day of mercy – that he needed to request mercy, for",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "שערים זה בזה ולא היו מניחין להכניס",
+   "literal": "the gates stuck to each other and did not allow bringing in",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 23,
+   "he": "ארון לבית קדשי הקדשים כדאמרי' במועד קטן (דף ט.):",
+   "literal": "the Aron to the Holy of Holies, as we say in Moed Katan (9a):",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "מעין כל ברכה – אומר בקוצר ומברך",
+   "literal": "An abridgment of each berachah – he says in brief and blesses",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "על כל אחת ואחת:",
+   "literal": "on each and every one:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "הביננו – ואינו מברך אלא שומע תפלה",
+   "literal": "Havineinu – and he only blesses Shomea Tefillah;",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בכל הברכות שבין שלש ראשונות לשלש אחרונות",
+   "literal": "of all the berachos that are between the first three and the last three,",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "הביננו כנגד אתה חונן ומול את לבבנו",
+   "literal": "\"give us understanding\" corresponds to Atah Chonen, and \"circumcise our hearts\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "כנגד השיבנו לסלוח לנו כנגד סלח לנו",
+   "literal": "corresponds to Hashiveinu, \"to forgive us\" corresponds to Selach Lanu,",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 28,
+   "to": 34,
+   "he": "להיות גאולים כנגד גאולה וכן כולם:",
+   "literal": "\"to be redeemed\" corresponds to Geulah, and so all of them:",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "בנאות ארצך – לשון נוה כמו בנאות",
+   "literal": "In the pastures of Your land – an expression of pasture, like \"in the pastures",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "דשא ירביצני (תהילים כ״ג:ב׳) והוא כנגד ברכת השנים:",
+   "literal": "of grass He makes me lie down\" (Tehillim 23:2), and it corresponds to the berachah of the years:",
+   "note": ""
+  },
+  {
+   "id": "12_3.0",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "והתועים על דעתך – העוברים על דבריך:",
+   "literal": "And those who stray from Your mind – those who transgress Your words:",
+   "note": ""
+  },
+  {
+   "id": "12_4.0",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "ישפטו – כנגד צדקה ומשפט.",
+   "literal": "Will be judged – corresponds to Tzedakah U'Mishpat.",
+   "note": ""
+  },
+  {
+   "id": "12_4.1",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 5,
+   "to": 12,
+   "he": "לשון אחר והתועים במשפט על דעתך ישפטו",
+   "literal": "Another explanation: and those who stray in judgment, according to Your mind they shall judge;",
+   "note": ""
+  },
+  {
+   "id": "12_4.2",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 12,
+   "to": 19,
+   "he": "השיבם ללמדם לשפוט כדבריך וכן עיקר נראה",
+   "literal": "return them to teach them to judge according to Your words; and so it seems the main one",
+   "note": ""
+  },
+  {
+   "id": "12_4.3",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 19,
+   "to": 22,
+   "he": "לי וכן בה\"ג:",
+   "literal": "to me, and so in the Behag:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לייט עלה אביי – לפי שמדלג הברכות",
+   "literal": "Abaye cursed about it – because he skips the berachos",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "וכוללן בברכה אחת:",
+   "literal": "and includes them in one berachah:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "כל השנה מי עבדינן כר' עקיבא –",
+   "literal": "All the year, do we act like Rabbi Akiva –",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "כלומר כשאנו מתפללין י\"ח שלמות מי עבדינן",
+   "literal": "that is to say, when we pray the full eighteen, do we act",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "כר' עקיבא לומר ברכה רביעית בפני עצמה",
+   "literal": "like Rabbi Akiva, to say the fourth berachah by itself,",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 26,
+   "he": "דהשתא כשמתפללין הביננו נעביד כותיה:",
+   "literal": "that now when we pray Havineinu we should act like him:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "שבע תקון – שלש ראשונות ושלש אחרונות והביננו:",
+   "literal": "They enacted seven – the first three and the last three and Havineinu:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "ונכללה – להבדלה:",
+   "literal": "And let us include it – the Havdalah:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "מכלל – בתוך הביננו כדרך שהוא כוללה",
+   "literal": "Include – inside Havineinu, in the way that he includes it",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "בחונן הדעת ויאמר הביננו ה' אלהינו המבדיל",
+   "literal": "in Chonen HaDa'as, and he will say: give us understanding, Hashem our God, Who separates",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 19,
+   "he": "בין קדש לחול לדעת דרכיך:",
+   "literal": "between holy and weekday, to know Your ways:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 3,
+   "he": "לאטרודי – לטעות:",
+   "literal": "To confuse – to err:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "בתחלת – התפלה יכול אדם לכוין דעתו",
+   "literal": "At the beginning – of the Tefillah a person can direct his mind",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "יותר מן האמצע:",
+   "literal": "more than in the middle:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "גבורות גשמים – הזכרה בעלמא היא לפיכך",
+   "literal": "The might of the rains – it is a mere mention, therefore",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 15,
+   "he": "מחזירין אותו שאינה תפלה שיכול לאומרה בשומע תפלה:",
+   "literal": "they make him go back, for it is not a request that he can say in Shomea Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 4,
+   "he": "ביחיד – מחזירין אותו:",
+   "literal": "As an individual – they make him go back:",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 6,
+   "he": "בצבור – יחיד המתפלל עם הצבור:",
+   "literal": "In a congregation – an individual who prays with the congregation:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "דאדכר קודם ש\"ת – אין מחזירין אותו",
+   "literal": "That he remembered before Shomea Tefillah – they do not make him go back,",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 11,
+   "he": "שיכול לאומרה בשומע תפלה:",
+   "literal": "for he can say it in Shomea Tefillah:",
+   "note": ""
+  }
+ ]
+}

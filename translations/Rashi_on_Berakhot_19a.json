@@ -1,0 +1,754 @@
+{
+ "ref": "Rashi on Berakhot 19a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואי ס\"ד דלא ידעי – אין מבינין",
+   "literal": "And if it entered your mind that they do not know – they do not understand",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "כלום אלא צערא דגופא:",
+   "literal": "anything except the pain of the body.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "המספר אחר המת – בגנותו של מת אחר מיתתו:",
+   "literal": "One who speaks after the dead – in disparagement of the dead after his death.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "קניא מטללא – קנה גדול וכבד נפל מן הגג:",
+   "literal": "A roofing reed – a large and heavy reed fell from the roof.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "טללא – גג:",
+   "literal": "Roofing – a roof.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ארנקא דמוחיה – כיס שהמוח מונח בו:",
+   "literal": "The pouch of his brain – the sac in which the brain lies.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "והמטים עקלקלותם – לעיל מיניה כתיב הטיבה",
+   "literal": "\"And those who turn aside to their crooked ways\" – above it is written \"Do good,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ה' לטובים וסמיך ליה והמטים עקלקלותם והמכריעים",
+   "literal": "Hashem, to the good,\" and adjacent to it \"And those who turn aside to their crooked ways,\" and those who tip",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 22,
+   "he": "את חובותם יותר על זכיותם להטותם לכף חובה:",
+   "literal": "their liabilities over their merits, to tip them to the side of liability.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "יוליכם ה' את פועלי האון – לגיהנם:",
+   "literal": "\"Hashem will lead them with the workers of iniquity\" – to Gehinnom.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "בכ\"ד מקומות – השתא משמע מצינו שנדו",
+   "literal": "In twenty-four places – now it is implied: we find that the Chachamim",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "חכמים בני אדם בכ\"ד מקומות לכבוד הרב",
+   "literal": "excommunicated people in twenty-four places for the honor of the teacher,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 19,
+   "he": "לפי שלא נשאו כבוד לרבם:",
+   "literal": "because they did not show honor to their teacher.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "הוא היה אומר – עקביא בן מהללאל במסכת עדיות:",
+   "literal": "He would say – Akavya ben Mahalalel, in Maseches Eduyos.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "אין משקין – אם קינא לה בעלה ונסתרה:",
+   "literal": "One does not give to drink – if her husband warned her and she secluded herself.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לא את הגיורת – דבני ישראל אמור",
+   "literal": "Not the convert – for \"the children of Yisrael\" is said",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "בפרשה (במדבר ה) פרט לאשת גר ועבד משוחרר:",
+   "literal": "in the parsha (Bamidbar 5), excluding the wife of a convert and a freed slave.",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "בכרכמית – כך שמה או על שם מקומה:",
+   "literal": "Karkemis – so was her name, or on account of her place.",
+   "note": ""
+  },
+  {
+   "id": "8_4.0",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דוגמא השקוה – על שהיו דומים להם",
+   "literal": "Their likes gave her to drink – because they were similar to them,",
+   "note": ""
+  },
+  {
+   "id": "8_4.1",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "הם השקוה שהיו שמעיה ואבטליון מבני בניו",
+   "literal": "they gave her to drink, for Shemayah and Avtalyon were from the descendants",
+   "note": ""
+  },
+  {
+   "id": "8_4.2",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 14,
+   "to": 23,
+   "he": "של סנחריב כדאמרינן בגיטין בפרק הנזקין (גיטין דף נז:):",
+   "literal": "of Sancheriv, as we say in Gittin in perek Hanizakin (Gittin 57b).",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ר' יהודה – פליג אדלעיל דקתני שנדו את עקביא:",
+   "literal": "Rabbi Yehuda – disputes the above, which teaches that they excommunicated Akavya.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שאין עזרה ננעלת – בפרק ה' דפסחים",
+   "literal": "For the Azarah is not locked – in the fifth perek of Pesachim",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "(דף סד:) שהיו שערי העזרה ננעלים כששוחטין",
+   "literal": "(64b), for the gates of the Azarah would be locked when they slaughtered",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 23,
+   "he": "פסחים של כל כת וכת שהפסח נשחט בג' כתות:",
+   "literal": "the Pesach offerings of each and every group, for the Pesach is slaughtered in three groups.",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "על כל אדם בישראל – כלומר כשהיתה",
+   "literal": "On any person in Yisrael – that is to say, when it was",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "ננעלת עליהם והיינו כשנתמלאה פה לפה לא",
+   "literal": "locked upon them, and this is when it was filled from end to end, there was not",
+   "note": ""
+  },
+  {
+   "id": "9_2.2",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 14,
+   "to": 22,
+   "he": "היה בכולם אדם חשוב בחכמה ויראת חטא כעקביא:",
+   "literal": "among all of them a person as important in wisdom and fear of sin as Akavya.",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אלעזר בן חנוך שפקפק – זילזל והיינו",
+   "literal": "Elazar ben Chanoch, who cast doubt – disparaged, and this is",
+   "note": ""
+  },
+  {
+   "id": "9_3.1",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 7,
+   "to": 15,
+   "he": "נמי לכבוד הרב שעבר ע\"פ הגוזרים על הידים:",
+   "literal": "also for the honor of the teacher, for he transgressed the words of those who decreed on hands.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "אלמלא חוני אתה – שיצא שמך בגדולה ובחשיבות:",
+   "literal": "Were you not Choni – that your name has gone out with greatness and importance.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "צריך אתה להתנדות – לפי שהטריח לפני",
+   "literal": "You would need to be excommunicated – because he troubled before",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "המקום על עסק גשמים לא כך שאלתי",
+   "literal": "the Omnipresent about the matter of rain, \"not so did I ask,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "כמה פעמים וכבוד המקום כבוד הרב הוא:",
+   "literal": "several times; and the honor of the Omnipresent is the honor of the teacher.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מתחטא – לשון חוטא נקל בלבו לחטוא",
+   "literal": "He acts like a spoiled child – an expression of \"sinner\": it is easy in his heart to sin",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "לאביו ולהטריחו על תאותו:",
+   "literal": "against his father and trouble him for his desire.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מקולסים – צלויים כשהן שלמין ותולין כרעיהן",
+   "literal": "Helmeted – roasted when they are whole, and they hang their legs",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "וקרסוליהן וקרביהם סביבותן בשפוד ועל שם כך",
+   "literal": "and ankles and innards around them on the spit, and on account of this",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "קורהו מקולס שהוא לשון מזויין כדמתרגם וכובע",
+   "literal": "he calls it \"mekulas,\" which is an expression of armed, as it translates \"And a helmet",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 29,
+   "he": "נחושת על ראשו (שמואל א י״ז:ה׳) וקולסא דנחשא:",
+   "literal": "of copper on his head\" (Shmuel I 17:5) \"and a kulsa of copper.\"",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "בלילי פסחים – זכר לפסח שצולהו שלם",
+   "literal": "On the nights of Pesach – a remembrance of the Pesach, which he roasts whole,",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "שנאמר בו על כרעיו ועל קרבו (שמות",
+   "literal": "as it says about it \"on its legs and on its innards\" (Shemos",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 20,
+   "he": "י״ב:ט׳) כלומר עם כרעיו ועם קרבו:",
+   "literal": "12:9), that is to say, with its legs and with its innards.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "גוזרני עליך נדוי – והיינו נמי לכבוד",
+   "literal": "I decree excommunication upon you – and this is also for the honor",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "הרב שאסרו חכמים את הדבר לפי שהוא",
+   "literal": "of the teacher, for the Chachamim forbade the matter, since it is",
+   "note": ""
+  },
+  {
+   "id": "11_2.2",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "קרוב להאכיל את ישראל קדשים בחוץ שהרואה",
+   "literal": "close to feeding Yisrael sanctified things outside, for one who sees",
+   "note": ""
+  },
+  {
+   "id": "11_2.3",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 21,
+   "to": 25,
+   "he": "סבור שהקדישו לשם פסח:",
+   "literal": "thinks that he sanctified it for the sake of the Pesach.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "חתכו חוליות – תנור של חרס שהוא",
+   "literal": "He cut it into rings – an earthenware oven which is",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "עשוי ככלי ומטלטל ותחלת ברייתו מן הטיט",
+   "literal": "made like a vessel and is movable, and its beginning of formation is from clay,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "ומצרפו בכבשן כשאר קדרות ואם נטמא הצריכו",
+   "literal": "and he fires it in the kiln like other pots; and if it became tamei, the verse",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "הכתוב נתיצה ואם נתצו בענין זה שחתכו",
+   "literal": "requires it to be broken; and if he broke it in this manner, that he cut it",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "סביב סביב כחוליות עגולות וחזר וחיברו בטיט",
+   "literal": "all around like round rings and joined it again with mortar",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "של חול בין חוליא לחוליא רבי אליעזר",
+   "literal": "of sand between ring and ring, Rabbi Eliezer",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "מטהר עולמית שאינו עוד ככלי חרס שלא",
+   "literal": "declares it tahor forever, for it is no longer like an earthenware vessel, since it was not",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 49,
+   "to": 53,
+   "he": "נשרף בכבשן וחכמים מטמאין:",
+   "literal": "burned in the kiln, and the Chachamim declare it tamei.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כעכנאי – כנחש זה שכורך עצמו בעגולה:",
+   "literal": "Like Achnai – like this snake that wraps itself in a circle.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "כל טהרות – שנעשו בתנור זה או",
+   "literal": "All the taharos – that were made in this oven or",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "שנגעו באוירו והיה רבי אליעזר מטהרן והם שרפום:",
+   "literal": "that touched its airspace, and Rabbi Eliezer would declare them tahor, and they burned them.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וברכוהו – לפי שהרבה מאד לחלוק בדבר",
+   "literal": "And they \"blessed\" him – because he went very far in disputing in this matter,",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "זה כדאמרינן בבבא מציעא בפרק הזהב (בבא",
+   "literal": "as we say in Bava Metzia in perek Hazahav (Bava",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "מציעא דף נט:):",
+   "literal": "Metzia 59b).",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "נדוי במתני' לא תנן – הא דברכוהו",
+   "literal": "Excommunication we did not learn in a Mishnah – this that they \"blessed\" him,",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "בברייתא הוא דתני לה:",
+   "literal": "in a baraita it is taught.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "מדמה מילתא למילתא – כל מקום שראה",
+   "literal": "He compares a matter to a matter – every place that he saw",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "במתניתין שנחלק היחיד על הרבים מחלוקת גדולה",
+   "literal": "in the Mishnah that the individual disputed the many with a great dispute,",
+   "note": ""
+  },
+  {
+   "id": "16_1.2",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "או אחד מן החכמים שמדבר קשה כנגד",
+   "literal": "or one of the Chachamim who speaks harshly against",
+   "note": ""
+  },
+  {
+   "id": "16_1.3",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "גדול הימנו אומר ראוי היה כאן נדוי:",
+   "literal": "one greater than him, he says: excommunication was fitting here.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "אין מוציאין את המת – לקברו:",
+   "literal": "One does not take out the dead – to bury it.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "סמוך לקריאת שמע – לפי שמתבטלין מן הקריאה:",
+   "literal": "Close to Kriyas Shema – because they become idle from the reading.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אין המת מוטל לפניהם – שהמת בבית",
+   "literal": "The dead is not lying before them – for the dead is in another",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "אחר והם מספידין אותו כאן ויש מפרשין",
+   "literal": "house and they eulogize him here; and some explain",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 17,
+   "he": "שנתון לצד אחר:",
+   "literal": "that it is placed to another side.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 5,
+   "he": "והוא יושב ודומם – האבל:",
+   "literal": "And he sits silent – the mourner.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "למימר הכי – לא נפרעת ממני דמשמע הפרע:",
+   "literal": "To say so – \"You have not exacted payment from me,\" which implies \"exact payment.\"",
+   "note": ""
+  }
+ ]
+}

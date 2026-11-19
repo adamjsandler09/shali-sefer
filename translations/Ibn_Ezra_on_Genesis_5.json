@@ -1,0 +1,474 @@
+{
+ "ref": "Ibn Ezra on Genesis 5",
+ "hebrew_source": {
+  "version": "Piotrkow, 1907-1911",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "זה ספר תולדות אדם.",
+   "literal": "This is the book of the generations of Adam.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 4,
+   "to": 8,
+   "he": "הבנים ובני בנים שהוליד,",
+   "literal": "The sons and sons of sons that he begot;",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 8,
+   "to": 15,
+   "he": "רק הוא לא הולידוהו אב ואם ,",
+   "literal": "only he, no father and mother begot him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 15,
+   "to": 19,
+   "he": "רק בדמות אלהים נעשה",
+   "literal": "only in the likeness of God he was made.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "ומה טעם להזכיר ויולד בדמותו כצלמו,",
+   "literal": "And what is the meaning of mentioning \"and he begot in his likeness, after his image\"?",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 6,
+   "to": 13,
+   "he": "שנתן בו השם כח תולדות להוציא דמותו",
+   "literal": "That Hashem gave in him a power of generation to bring out his likeness,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 13,
+   "to": 20,
+   "he": "עד שידמה מעשהו לעליון ולא הזכיר כן",
+   "literal": "until his deed resembles the Upper One; and it did not mention so",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 20,
+   "to": 24,
+   "he": "על קין והבל ,",
+   "literal": "about Kayin and Hevel.",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 24,
+   "to": 31,
+   "he": "גם לא הזכיר כמה שנים היה קין",
+   "literal": "Also it did not mention how many years Kayin was,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 31,
+   "to": 38,
+   "he": "וכן כמה שנים היה כשהוליד בנו חנוך",
+   "literal": "and so how many years he was when he begot his son Chanoch,",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 38,
+   "to": 45,
+   "he": "בעבור שנמחה שם הבל גם קין במבול",
+   "literal": "because the name of Hevel, also Kayin, was wiped out in the flood;",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 45,
+   "to": 51,
+   "he": "והזכיר הריגת קין להראות צדקת השם,",
+   "literal": "and it mentioned the killing of Kayin to show the righteousness of Hashem,",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 51,
+   "to": 58,
+   "he": "ואם האריך אפו הענישו בסוף כטעם ונקה",
+   "literal": "that if He was long-suffering, He punished him at the end, like the meaning of \"and clear",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 58,
+   "to": 64,
+   "he": "לא ינקה (שמות לד ז) :",
+   "literal": "He will not clear\" (Shemot 34:7).",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 3,
+   "he": "חנוך בן ירד.",
+   "literal": "Chanoch son of Yered.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 3,
+   "to": 10,
+   "he": "נכתב עליו \"ויתהלך חנוך את האלהים\" כטעם",
+   "literal": "It is written about him \"and Chanoch walked with God,\" like the meaning of",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 10,
+   "to": 17,
+   "he": "\"אחרי ד' אלהיכם תלכו\" (דבר' יג ה)",
+   "literal": "\"after Hashem your God you shall walk\" (Devarim 13:5),",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 17,
+   "to": 24,
+   "he": ", וכן כתוב על נח \"את האלהים",
+   "literal": "and so it is written about Noach \"with God",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 24,
+   "to": 31,
+   "he": "התהלך נח\" (בראשית ו ט) וי\"מ \"התהלך",
+   "literal": "Noach walked\" (Bereshit 6:9); and some explain \"hit'halech",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 31,
+   "to": 35,
+   "he": "נח\" כמו הרגיל :",
+   "literal": "Noach\" like the habitual.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 5,
+   "he": "ואיננו. כי לקח אותו אלהים.",
+   "literal": "And he was not, for God took him.",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 5,
+   "to": 12,
+   "he": "מת וכן \"קח נא את נפשי\" (יונה",
+   "literal": "He died, and so \"take, please, my soul\" (Yonah",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 12,
+   "to": 19,
+   "he": "ד ג) \"הנני לוקח ממך את מחמד",
+   "literal": "4:3), \"behold I take from you the delight of",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 19,
+   "to": 26,
+   "he": "עיניך\" (יחז' כד טז) ואח\"כ פי' מה",
+   "literal": "your eyes\" (Yechezkel 24:16), and afterward it explained what",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 26,
+   "to": 33,
+   "he": "היה \"ותמת אשתו\" וזאת הלקיחה על חנוך",
+   "literal": "it was: \"and his wife died.\" And in this taking about Chanoch",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 33,
+   "to": 38,
+   "he": "אין שם זכר מגפה ,",
+   "literal": "there is no mention there of plague,",
+   "note": ""
+  },
+  {
+   "id": "23_0.6",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 38,
+   "to": 41,
+   "he": "ולא וימת ,",
+   "literal": "and not \"and he died,\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.7",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 41,
+   "to": 48,
+   "he": "והטעם אשר כתוב בדברי אסף (תהלים עג",
+   "literal": "and the meaning is what is written in the words of Asaf (Tehillim 73:",
+   "note": ""
+  },
+  {
+   "id": "23_0.8",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 48,
+   "to": 55,
+   "he": "כד) \"ואחר כבוד תקחני\" וכן במזמור בני",
+   "literal": "24): \"and after glory You will take me,\" and so in the psalm of the sons of",
+   "note": ""
+  },
+  {
+   "id": "23_0.9",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 55,
+   "to": 62,
+   "he": "קרח (שם מט טז) \"אך אלהים יפדה",
+   "literal": "Korach (ibid. 49:16): \"but God will redeem",
+   "note": ""
+  },
+  {
+   "id": "23_0.10",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 62,
+   "to": 71,
+   "he": "נפשי מיד שאול כי יקחני סלה\" והמשכיל יבין :",
+   "literal": "my soul from the hand of She'ol, for He will take me, Selah\"; and the understanding one will understand.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 4,
+   "he": "וטעם זה ינחמנו ממעשינו.",
+   "literal": "And the meaning of \"this one will comfort us from our deeds\":",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 4,
+   "to": 11,
+   "he": "שידע על ידי אדם כי נביא היה",
+   "literal": "that he knew through Adam, for he was a prophet,",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 11,
+   "to": 18,
+   "he": "כי על יד זה הנולד תחיה האדמה",
+   "literal": "that by the hand of this one born the ground will live;",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 18,
+   "to": 23,
+   "he": "או ראו זה בדרך חכמה,",
+   "literal": "or they saw this by way of wisdom,",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 23,
+   "to": 30,
+   "he": "וכן היה כי על ידו נתקיים העולם",
+   "literal": "and so it was, for by his hand the world was sustained;",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 30,
+   "to": 37,
+   "he": "גם הוא היה איש האדמה כי כן",
+   "literal": "also he was a man of the ground, for so",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 37,
+   "to": 44,
+   "he": "כתוב , גם יתכן שנקרא שמו נח",
+   "literal": "it is written. Also it is possible that his name was called Noach",
+   "note": ""
+  },
+  {
+   "id": "28_0.7",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 44,
+   "to": 51,
+   "he": "כמו ירובעל אחר שעבד האדמה והצליחה ונח",
+   "literal": "like Yerubaal, after he worked the ground and it succeeded; and nach",
+   "note": ""
+  },
+  {
+   "id": "28_0.8",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 51,
+   "to": 58,
+   "he": "הפך העצבון \"והטעם זה ינחמנו וננוח מעצבון",
+   "literal": "is the opposite of the pain, and the meaning: \"this one will comfort us and we will rest from the pain",
+   "note": ""
+  },
+  {
+   "id": "28_0.9",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 58,
+   "to": 65,
+   "he": "ידינו\" , גם נחמה מנוחה מעצבון הלב",
+   "literal": "of our hands\"; also comfort is rest from the pain of the heart,",
+   "note": ""
+  },
+  {
+   "id": "28_0.10",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 65,
+   "to": 72,
+   "he": ", כי העברים ישמרו הטעמים ולא המלות",
+   "literal": "for the Hebrews keep the meanings and not the words,",
+   "note": ""
+  },
+  {
+   "id": "28_0.11",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 72,
+   "to": 77,
+   "he": ", והעד ירבשת וירבעל ,",
+   "literal": "and the witness: Yerubeshet and Yerubaal.",
+   "note": ""
+  },
+  {
+   "id": "28_0.12",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 77,
+   "to": 83,
+   "he": "והשואלים מי היה אשת קין ושת,",
+   "literal": "And those who ask who was the wife of Kayin and Shet,",
+   "note": ""
+  },
+  {
+   "id": "28_0.13",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 83,
+   "to": 87,
+   "he": "מה טעם לשאלה הזאת,",
+   "literal": "what is the reason for this question?",
+   "note": ""
+  },
+  {
+   "id": "28_0.14",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 87,
+   "to": 96,
+   "he": "כי כתוב באדם ויולד בנים ובנות וכן כולם :",
+   "literal": "For it is written about Adam \"and he begot sons and daughters,\" and so all of them.",
+   "note": ""
+  }
+ ]
+}

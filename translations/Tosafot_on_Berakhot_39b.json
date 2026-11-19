@@ -1,0 +1,1374 @@
+{
+ "ref": "Tosafot on Berakhot 39b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא כרבא דמברך ואח\"כ בוצע - פי'",
+   "literal": "And the halacha is like Rava, that he blesses and afterward breaks - explained:",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "שלא יפריש הפרוסה מן הפת עד אחר",
+   "literal": "that he should not separate the piece from the bread until after",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "הברכה ויש שנוהגין לברך ברכת המוציא קודם",
+   "literal": "the bracha. And there are some who are accustomed to bless the bracha of HaMotzi before",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "שיחתוך כדי שתהא הפת שלמה בשעת ברכה",
+   "literal": "he cuts, so that the bread will be whole at the time of the bracha,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "ואין המנהג נכון לעשות דהוי היסח הדעת",
+   "literal": "and the custom is not proper to do, for it is a diversion of the mind",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "בין הברכה לאכילה ומיהו בשבת נכון להחמיר",
+   "literal": "between the bracha and the eating. However on Shabbos it is proper to be stringent",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "ולברך קודם שיחתוך שלא תשמט ידו לבצוע",
+   "literal": "and bless before he cuts, so that his hand not slip to break",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "קודם שתכלה הברכה שאז לא יהיה לו",
+   "literal": "before the bracha finishes, for then he would not have",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 63,
+   "he": "לחם משנה ובפרק שלשה שאכלו (לקמן ברכות",
+   "literal": "lechem mishneh. And in chapter Shelosha She'achlu (later Berakhot",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 63,
+   "to": 70,
+   "he": "מז.) מסקינן דבעינן עד שתכלה אמן מפי",
+   "literal": "47a) we conclude that we require until the Amen finishes from the mouth of",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 70,
+   "to": 77,
+   "he": "העונין שלא יבצע קודם ויש שמביאים ראיה",
+   "literal": "those answering, that he not break before. And there are some who bring a proof",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 77,
+   "to": 84,
+   "he": "שצריך לסיים הברכה קודם שיבצע מדתני רבי",
+   "literal": "that he must finish the bracha before he breaks, from what Rabbi",
+   "note": ""
+  },
+  {
+   "id": "1_0.12",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 84,
+   "to": 91,
+   "he": "חייא בירושלמי אין מברכין על הפת אלא",
+   "literal": "Chiya teaches in the Yerushalmi: one blesses over bread only",
+   "note": ""
+  },
+  {
+   "id": "1_0.13",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 91,
+   "to": 98,
+   "he": "בשעה שהוא פורס והיינו משום שאם יפרוס",
+   "literal": "at the time that he slices; and that is because if he slices",
+   "note": ""
+  },
+  {
+   "id": "1_0.14",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 98,
+   "to": 105,
+   "he": "קודם הברכה שמא תפול הפרוסה מידו ולא",
+   "literal": "before the bracha, perhaps the piece will fall from his hand and he will not",
+   "note": ""
+  },
+  {
+   "id": "1_0.15",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 105,
+   "to": 112,
+   "he": "יוכל לאכול פרוסה אחרת שיבצע בלא ברכה",
+   "literal": "be able to eat another piece that he breaks without a bracha,",
+   "note": ""
+  },
+  {
+   "id": "1_0.16",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 112,
+   "to": 119,
+   "he": "אלא יצטרך לחזור ולברך ויש כאן ברכה",
+   "literal": "but he will need to go back and bless, and there is here a bracha",
+   "note": ""
+  },
+  {
+   "id": "1_0.17",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 119,
+   "to": 126,
+   "he": "לבטלה אבל אם (לא) היה צריך לברך",
+   "literal": "in vain; but if he (did not) need to bless",
+   "note": ""
+  },
+  {
+   "id": "1_0.18",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 126,
+   "to": 133,
+   "he": "על כל הפת ולא יוכל לפרוס קודם",
+   "literal": "over the whole bread and could not slice before",
+   "note": ""
+  },
+  {
+   "id": "1_0.19",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 133,
+   "to": 140,
+   "he": "הברכה אז אם תפול הפרוסה אינו מברך",
+   "literal": "the bracha, then if the piece falls he does not bless",
+   "note": ""
+  },
+  {
+   "id": "1_0.20",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 140,
+   "to": 146,
+   "he": "על פרוסה אחרת ויפטר בברכה ראשונ':",
+   "literal": "over another piece, and he is exempted with the first bracha:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מברך על הפתיתין ופוטר את השלמין -",
+   "literal": "He blesses over the pieces and exempts the whole ones -",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "פירש\"י אם הפתיתין והשלמין שוין יברך על",
+   "literal": "Rashi explained: if the pieces and the whole ones are equal, he blesses over",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "איזה שירצה ואם הפתיתין גדולים צריך לברך",
+   "literal": "whichever he wishes, and if the pieces are larger he must bless",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "על הפתיתין לפטור את השלמין ור' יוחנן",
+   "literal": "over the pieces to exempt the whole ones; and Rabbi Yochanan",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "אומר על השלמין מצוה מן המובחר אפי'",
+   "literal": "says: over the whole ones is the choicest mitzvah, even",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "אם הפתיתין גדולי' טפי ותימה א\"כ סברא",
+   "literal": "if the pieces are larger. And it is astonishing: if so, the logic is",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "הפוכה דלרב הונא פתיתין שהם גדולים עדיפי",
+   "literal": "reversed, for according to Rav Huna pieces that are larger are preferred,",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "ולר' יוחנן שלמין עדיפי ואין סברא לומר",
+   "literal": "and according to Rabbi Yochanan whole ones are preferred, and there is no logic to say",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 56,
+   "to": 63,
+   "he": "דפליגי בהפוך סברות ועוד תימה אמאי שינה",
+   "literal": "that they dispute with reversed logics. And further it is astonishing: why did he change",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 63,
+   "to": 70,
+   "he": "בסמוך לשונו דנקט לשון פרוסה של חטין",
+   "literal": "shortly his language, that he took the language \"a piece of wheat\"?",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 70,
+   "to": 77,
+   "he": "ע\"כ פירש רבינו תם דמיירי בפתיתין גדולים",
+   "literal": "Therefore Rabbeinu Tam explained that it speaks of large pieces",
+   "note": ""
+  },
+  {
+   "id": "2_0.11",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 77,
+   "to": 84,
+   "he": "ושלמים קטנים וה\"פ אמר רב הונא מברך",
+   "literal": "and small whole ones, and this is the explanation: Rav Huna said he blesses",
+   "note": ""
+  },
+  {
+   "id": "2_0.12",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 84,
+   "to": 91,
+   "he": "על הפתיתין כלומר אם ירצה והוא הדין",
+   "literal": "over the pieces, that is to say if he wishes, and the same is true",
+   "note": ""
+  },
+  {
+   "id": "2_0.13",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 91,
+   "to": 98,
+   "he": "על השלמין אם ירצה ורבי יוחנן אמר",
+   "literal": "over the whole ones if he wishes; and Rabbi Yochanan said",
+   "note": ""
+  },
+  {
+   "id": "2_0.14",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 98,
+   "to": 105,
+   "he": "שלמין עיקר וכן הלכה כרבי יוחנן דהא",
+   "literal": "the whole ones are primary. And so the halacha is like Rabbi Yochanan, for",
+   "note": ""
+  },
+  {
+   "id": "2_0.15",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 105,
+   "to": 112,
+   "he": "רב ורבי יוחנן הלכה כר' יוחנן וכל",
+   "literal": "between Rav and Rabbi Yochanan the halacha is like Rabbi Yochanan, and all",
+   "note": ""
+  },
+  {
+   "id": "2_0.16",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 112,
+   "to": 119,
+   "he": "שכן לגבי רב הונא שהלכה כמותו שהיה",
+   "literal": "the more so regarding Rav Huna, that the halacha is like him, for he was",
+   "note": ""
+  },
+  {
+   "id": "2_0.17",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 119,
+   "to": 128,
+   "he": "תלמידו של רב דדוקא באמוראי בתראי אמרינן הלכה כבתראי:",
+   "literal": "a student of Rav; for specifically among the later Amoraim we say the halacha is like the later ones:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אבל פרוסה של חטין ושלמה מן השעורים",
+   "literal": "But a piece of wheat and a whole one of barley,",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ד\"ה מברך על הפרוסה של חטין -",
+   "literal": "all agree that he blesses over the piece of wheat -",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "דחיטי עדיפי משום דאקדמיה קרא אבל פתיתין",
+   "literal": "for wheat is preferred because the verse put it first; but pieces",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "ושלמין ממין אחד אפילו יהיו הפתיתין מפת",
+   "literal": "and whole ones of one kind, even if the pieces are from",
+   "note": ""
+  },
+  {
+   "id": "2_1.4",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "נקיה והשלמין מפת קיבר מברך על השלמין",
+   "literal": "fine bread and the whole ones from coarse bread, he blesses over the whole ones,",
+   "note": ""
+  },
+  {
+   "id": "2_1.5",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "כדאיתא בתוספתא (פרק ד) שלמין דגלוסקאות ושלמין",
+   "literal": "as it is in the Tosefta (chapter 4): whole ones of rolls and whole ones",
+   "note": ""
+  },
+  {
+   "id": "2_1.6",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "דבעל הבית מברך על השלמין דגלוסקאות פרוסה",
+   "literal": "of the householder, he blesses over the whole ones of rolls; a piece",
+   "note": ""
+  },
+  {
+   "id": "2_1.7",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "דגלוסקאות ושלמין דבעל הבית מברך על השלמין",
+   "literal": "of rolls and whole ones of the householder, he blesses over the whole ones",
+   "note": ""
+  },
+  {
+   "id": "2_1.8",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 56,
+   "to": 63,
+   "he": "דבעל הבית פת כשר ופת של נכרי",
+   "literal": "of the householder; kosher bread and bread of a gentile,",
+   "note": ""
+  },
+  {
+   "id": "2_1.9",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 63,
+   "to": 70,
+   "he": "מברך על הכשר (תחלה) וכן אמרינן בירושלמי",
+   "literal": "he blesses over the kosher (first); and so we say in the Yerushalmi:",
+   "note": ""
+  },
+  {
+   "id": "2_1.10",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 70,
+   "to": 77,
+   "he": "פת טהור ופת טמא מברך על הטהור",
+   "literal": "pure bread and impure bread, he blesses over the pure.",
+   "note": ""
+  },
+  {
+   "id": "2_1.11",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 77,
+   "to": 84,
+   "he": "אבל אם פת של נכרי חביב ונקי",
+   "literal": "But if the bread of the gentile is dear and fine",
+   "note": ""
+  },
+  {
+   "id": "2_1.12",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 84,
+   "to": 91,
+   "he": "ופת של ישראל אינו חביב מברך לאיזה",
+   "literal": "and the bread of the Jew is not dear, he blesses on whichever",
+   "note": ""
+  },
+  {
+   "id": "2_1.13",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 91,
+   "to": 98,
+   "he": "שירצה כדאיתא בירושלמי פת נקי טמא ופת",
+   "literal": "he wishes, as it is in the Yerushalmi: fine impure bread and coarse",
+   "note": ""
+  },
+  {
+   "id": "2_1.14",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 98,
+   "to": 105,
+   "he": "קיבר טהור מברך לאיזה שירצה אבל רבינו",
+   "literal": "pure bread, he blesses on whichever he wishes. But Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "2_1.15",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 105,
+   "to": 112,
+   "he": "שמשון צוה לסלק הפת לבן של נכרי",
+   "literal": "Shimshon instructed to remove the white bread of the gentile",
+   "note": ""
+  },
+  {
+   "id": "2_1.16",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 112,
+   "to": 118,
+   "he": "מעל השלחן עד לאחר ברכת המוציא.",
+   "literal": "from upon the table until after the bracha of HaMotzi.",
+   "note": ""
+  },
+  {
+   "id": "2_1.17",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 118,
+   "to": 125,
+   "he": "שני שלמין ממין אחד אם אחד יותר",
+   "literal": "Two whole ones of one kind, if one is more",
+   "note": ""
+  },
+  {
+   "id": "2_1.18",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 125,
+   "to": 132,
+   "he": "נקי מברך על הנקי דחביב ליה טפי:",
+   "literal": "fine, he blesses over the fine one, for it is dearer to him:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כתנאי כו' - פירש רש\"י חצי בצל",
+   "literal": "Like Tannaim etc. - Rashi explained: half of a large onion",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "גדול קרי חשוב לפי שיש בו יותר",
+   "literal": "he calls important because there is in it more",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "מבצל קטן שלם ולא נראה דהא לכאורה",
+   "literal": "than a small whole onion. And it does not seem so, for apparently",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "משמע דלהכי נקט חצי בצל גדול משום",
+   "literal": "it implies that it took half of a large onion because",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "דיש בחצי בצל גדול כמו בקטן שלם",
+   "literal": "in half of a large onion there is as much as in a small whole one",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "ולא יותר ועוד דאם כן לא הוי",
+   "literal": "and not more; and further, for if so it would not be",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "דומיא דחשוב דגבי פרוסה של חטין דקאי",
+   "literal": "similar to \"important\" regarding the piece of wheat, to which it refers,",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "עלה דהתם שוין ויש לפרש דכהדדי שוין",
+   "literal": "for there they are equal. And one can explain that they are equal to each other,",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "הם אבל דגדול טוב יותר לאכילה מן",
+   "literal": "but that of the large one is better for eating than",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "הקטן ועוד פירש רש\"י דמייתי תנאי אסיפא",
+   "literal": "the small one. And further Rashi explained that it brings the Tannaim on the end part,",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 70,
+   "to": 77,
+   "he": "דמברך על הפרוסה של חטין ופוטר את",
+   "literal": "that he blesses over the piece of wheat and exempts",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 77,
+   "to": 84,
+   "he": "השלמה של שעורים ומר סבר חשוב עדיף",
+   "literal": "the whole one of barley; and one master holds the important one is preferred,",
+   "note": ""
+  },
+  {
+   "id": "3_0.12",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 84,
+   "to": 91,
+   "he": "ומר סבר חטין דמקדמי בקרא עדיפי אבל",
+   "literal": "and one master holds wheat, which comes first in the verse, is preferred. But",
+   "note": ""
+  },
+  {
+   "id": "3_0.13",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 91,
+   "to": 98,
+   "he": "א\"א לפרש דחטין עדיפי משום שפת של",
+   "literal": "it is impossible to explain that wheat is preferred because bread of",
+   "note": ""
+  },
+  {
+   "id": "3_0.14",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 98,
+   "to": 105,
+   "he": "חטין חשוב מפת של שעורים דהא פי'",
+   "literal": "wheat is more important than bread of barley, for he explained",
+   "note": ""
+  },
+  {
+   "id": "3_0.15",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 105,
+   "to": 113,
+   "he": "דבמין אחד פת נקיה ופת קיבר השלם עדיף:",
+   "literal": "that in one kind, fine bread and coarse bread, the whole one is preferred:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ומר סבר שלם עדיף - וא\"ת מנא",
+   "literal": "And one master holds the whole one is preferred - and if you will say: from where",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ליה הא אימא דחטין חשיבי טפי משום",
+   "literal": "does he have this? Say that wheat is more important because",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "דאקדמיה קרא ויש לומר דהכי מדמה דהתם",
+   "literal": "the verse put it first. And one can say that thus he compares: that there,",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "אע\"ג דמסברא חשוב לכהן עדיף דכתיב (במדבר",
+   "literal": "even though by logic the important one is preferred for the Kohen, as it is written (Bamidbar",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "י״ח:ל׳) בהרימכם את חלבו ממנו ואפי' הכי",
+   "literal": "18:30) \"when you separate its best from it,\" and even so",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "קאמר דשלם עדיף ה\"נ נימא שלם עדיף",
+   "literal": "he says the whole one is preferred; so too let us say the whole one is preferred",
+   "note": ""
+  },
+  {
+   "id": "3_1.6",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "מפתיתין של חטין אע\"ג דאקדמיה קרא והדין",
+   "literal": "over pieces of wheat even though the verse put it first. And the law",
+   "note": ""
+  },
+  {
+   "id": "3_1.7",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "עם רש\"י שלא רצה לפרש כתנאי אפלוגתייהו",
+   "literal": "is with Rashi, who did not want to explain \"like Tannaim\" on the dispute",
+   "note": ""
+  },
+  {
+   "id": "3_1.8",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "דרבי יוחנן ורב הונא שהרי למאי דמפרש",
+   "literal": "of Rabbi Yochanan and Rav Huna, for according to how he explains",
+   "note": ""
+  },
+  {
+   "id": "3_1.9",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "לרב הונא כשהן שוין מברך על איזו",
+   "literal": "Rav Huna, when they are equal he blesses over whichever",
+   "note": ""
+  },
+  {
+   "id": "3_1.10",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 70,
+   "to": 77,
+   "he": "שירצה א\"כ לא קפיד אחשיבות ולא אשלמות",
+   "literal": "he wishes; if so he is not particular about importance nor about wholeness,",
+   "note": ""
+  },
+  {
+   "id": "3_1.11",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 77,
+   "to": 84,
+   "he": "וא\"כ מאי כתנאי איכא ולפר\"ת נמי דפי'",
+   "literal": "and if so what \"like Tannaim\" is there? And according to Rabbeinu Tam also, who explained",
+   "note": ""
+  },
+  {
+   "id": "3_1.12",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 84,
+   "to": 91,
+   "he": "דמברך על הפתיתין גדולים אם ירצה ואי",
+   "literal": "that he blesses over the large pieces if he wishes, and if",
+   "note": ""
+  },
+  {
+   "id": "3_1.13",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 91,
+   "to": 98,
+   "he": "בעי בריך על השלמים קטנים אלמא לא",
+   "literal": "he wishes he blesses over the small whole ones, evidently he does not",
+   "note": ""
+  },
+  {
+   "id": "3_1.14",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 98,
+   "to": 105,
+   "he": "חשיב ליה עדיף אלא כי הדדי נינהו",
+   "literal": "consider it preferred, but they are equal",
+   "note": ""
+  },
+  {
+   "id": "3_1.15",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 105,
+   "to": 114,
+   "he": "לרב הונא וא\"כ לא מצי קאי כתנאי אפלוגתא דפתיתין:",
+   "literal": "according to Rav Huna; and if so \"like Tannaim\" cannot stand on the dispute about pieces:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כל היכא דאיכא כהן כ\"ע לא פליגי",
+   "literal": "Wherever there is a Kohen, all do not dispute",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "דחשיב עדיף - ונהי דלעיל קאמר פתיתין",
+   "literal": "that the important one is preferred - and granted that above it says large pieces",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "גדולים ושלמים קטנים דמברך על השלמים היינו",
+   "literal": "and small whole ones, that he blesses over the whole ones, that is",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "דוקא לברכה דלא איכפת ליה שיברך בגדול",
+   "literal": "specifically for a bracha, for he does not care to bless on the large one,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "דלמה יברך בגדול הואיל ואינו נקי מזה",
+   "literal": "for why should he bless on the large one, since it is not finer than this;",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "אבל גבי נתינה לכהן איכא נפקותא דיתן",
+   "literal": "but regarding giving to the Kohen there is a practical difference, that he should give",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 48,
+   "he": "לו הגדול החשוב טפי דניחא ליה:",
+   "literal": "him the large one, which is more important, which pleases him:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מניח פרוסה בתוך השלמה ובוצע - פירש",
+   "literal": "He places the piece within the whole one and breaks - Rashi",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "רש\"י ובוצע לשתיהן או בוצע לשלמה בלבד",
+   "literal": "explained: and breaks for both of them, or breaks for the whole one alone,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "והיינו ע\"י שניהן דכיון שהניח הפרוסה תחת",
+   "literal": "and that is by means of both of them, for since he placed the piece under",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "השלמה נראה כמו שבוצע נמי אפרוסה ודוקא",
+   "literal": "the whole one, it appears as if he breaks also on the piece; and specifically",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "בוצע לשלמה אבל לא רצה לפרש ובוצע",
+   "literal": "he breaks the whole one; but he did not want to explain \"and breaks",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "לאיזה מהן שירצה או לפרוסה או לשלמה",
+   "literal": "whichever of them he wishes, either the piece or the whole one,\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "דמדקאמר לתוך השלמה משמע דהשלמה עיקר ולפי'",
+   "literal": "for since it says \"within the whole one\" it implies that the whole one is primary. And according to the explanation of",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "רש\"י ה\"פ ירא שמים יוצא ידי שניהם",
+   "literal": "Rashi, this is the explanation: a God-fearing person fulfills both of them,",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "כדרב הונא וכדר' יוחנן בפתיתין ושלמה ולפי'",
+   "literal": "like Rav Huna and like Rabbi Yochanan, regarding pieces and a whole one. And according to the explanation of",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 63,
+   "to": 70,
+   "he": "ר\"ת לא מצינו לפרש הכי דקאי אפתיתין",
+   "literal": "Rabbeinu Tam, we cannot explain so, that it refers to pieces,",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 70,
+   "to": 77,
+   "he": "שהרי אינו צריך לעשות כן אלא יברך",
+   "literal": "for he does not need to do so, but he should bless",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 77,
+   "to": 84,
+   "he": "על השלמה ודי בכך לכ\"ע דאפילו רב",
+   "literal": "over the whole one and that suffices according to all, for even Rav",
+   "note": ""
+  },
+  {
+   "id": "5_0.12",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 84,
+   "to": 91,
+   "he": "הונא לא קאמר אלא על הפרוסה אם",
+   "literal": "Huna said only \"over the piece if",
+   "note": ""
+  },
+  {
+   "id": "5_0.13",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 91,
+   "to": 98,
+   "he": "ירצה אבל פשיטא אם בירך על השלמה",
+   "literal": "he wishes,\" but it is obvious that if he blessed over the whole one",
+   "note": ""
+  },
+  {
+   "id": "5_0.14",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 98,
+   "to": 105,
+   "he": "יצא ונראה לפירוש ר\"ת שניהם קאי אשני",
+   "literal": "he fulfilled; and it seems according to the explanation of Rabbeinu Tam that \"both of them\" refers to two",
+   "note": ""
+  },
+  {
+   "id": "5_0.15",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 105,
+   "to": 112,
+   "he": "לחמים אפרוסה של חטים ושלמה של שעורים:",
+   "literal": "breads: a piece of wheat and a whole one of barley:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הכל מודים בפסח שמניח הפרוסה בתוך השלמה",
+   "literal": "All agree on Pesach that he places the piece within the whole one",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "ובוצע מאי טעמא לחם עוני כתיב -",
+   "literal": "and breaks; what is the reason? \"Bread of affliction\" is written -",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "משום דכתיב לחם עוני מניח הפרוסה תחת",
+   "literal": "because \"bread of affliction\" is written, he places the piece under",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "השלמה ונראה כבוצע על הפרוסה ומ\"מ אין",
+   "literal": "the whole one, and it appears as breaking over the piece; and in any case one should not",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "לבצוע כי אם על השלמה ועל הפרוסה",
+   "literal": "break except over the whole one, and over the piece",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "יברך על אכילת מצה וכורכים ואוכלים משתיהן",
+   "literal": "he blesses \"al achilas matzah,\" and they wrap and eat from both of them",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "יחד כדי שיהא נראה כבוצע על הפרוסה",
+   "literal": "together so that it should appear as breaking over the piece;",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "וכן המנהג אבל אין לעשות המוציא וגם",
+   "literal": "and so is the custom; but one should not make HaMotzi and also",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "על אכילת מצה מן הפרוסה דהוי כעושה",
+   "literal": "\"al achilas matzah\" from the piece, for it is like doing",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "מצות חבילות חבילות ונראה לי דהא הוי",
+   "literal": "mitzvos in bundles. And it seems to me that this is",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "ברכה של נהנין ואינם נקראים חבילות חבילות",
+   "literal": "a bracha of enjoyment, and they are not called bundles,",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "דהא אקידוש מברכים קידוש וברכת היין ורבינו",
+   "literal": "for over Kiddush we bless Kiddush and the bracha of the wine. And Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 84,
+   "to": 91,
+   "he": "מנחם מווינ\"א היה רגיל לעשות הכל על",
+   "literal": "Menachem of Vienna was accustomed to do everything over",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 91,
+   "to": 98,
+   "he": "הפרוסה ואין השלמה באה כי אם בשביל",
+   "literal": "the piece, and the whole one comes only for the sake of",
+   "note": ""
+  },
+  {
+   "id": "7_0.14",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 98,
+   "to": 105,
+   "he": "לחם משנה והר\"י היה רגיל לברך תחלה",
+   "literal": "lechem mishneh. And the Ri was accustomed to bless first",
+   "note": ""
+  },
+  {
+   "id": "7_0.15",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 105,
+   "to": 112,
+   "he": "ברכת המוציא על שתיהן קודם שיבצע ואחר",
+   "literal": "the bracha of HaMotzi over both of them before he breaks, and after",
+   "note": ""
+  },
+  {
+   "id": "7_0.16",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 112,
+   "to": 119,
+   "he": "כך מברך על אכילת מצה ובוצע משתיהן",
+   "literal": "that he blesses \"al achilas matzah,\" and breaks from both of them",
+   "note": ""
+  },
+  {
+   "id": "7_0.17",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 119,
+   "to": 126,
+   "he": "אחר כך ואין זה חבילות מאחר שהיה",
+   "literal": "afterward; and this is not bundles since he was",
+   "note": ""
+  },
+  {
+   "id": "7_0.18",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 126,
+   "to": 133,
+   "he": "עושה על שתיהן ופעמים מפיק הר\"י נפשיה",
+   "literal": "doing it over both of them. And sometimes the Ri removed himself",
+   "note": ""
+  },
+  {
+   "id": "7_0.19",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 133,
+   "to": 140,
+   "he": "מפלוגתא ולא היה רוצה לשנות המנהג והיה",
+   "literal": "from the dispute, and did not want to change the custom, and he would",
+   "note": ""
+  },
+  {
+   "id": "7_0.20",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 140,
+   "to": 147,
+   "he": "מברך על השלמה תחלה המוציא והיה בוצע",
+   "literal": "bless over the whole one first HaMotzi, and would break",
+   "note": ""
+  },
+  {
+   "id": "7_0.21",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 147,
+   "to": 154,
+   "he": "קצת ולא היה מפרידה עד שיברך על",
+   "literal": "a little and would not separate it until he blessed over",
+   "note": ""
+  },
+  {
+   "id": "7_0.22",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 154,
+   "to": 161,
+   "he": "הפרוסה על אכילת מצה ובוצע משתיהן יחד:",
+   "literal": "the piece \"al achilas matzah,\" and broke from both of them together:",
+   "note": ""
+  }
+ ]
+}

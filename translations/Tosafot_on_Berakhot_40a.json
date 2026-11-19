@@ -1,0 +1,424 @@
+{
+ "ref": "Tosafot on Berakhot 40a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הבא מלח כו' צריך לברך - דהוי",
+   "literal": "Bring salt etc., he must bless - for it is",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "היסח הדעת והכי אמרי' בפ\"ג דמנחות (דף",
+   "literal": "a diversion of the mind; and so we say in chapter 3 of Menachos (36a):",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "לו.) סח בין תפילין לתפילין צריך לברך",
+   "literal": "one who spoke between tefillin and tefillin must bless.",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "וכן הלכה אם סח בין ברכת המוציא",
+   "literal": "And so is the halacha: if he spoke between the bracha of HaMotzi",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "לאכילה ובין ברכת קידוש לשתיה צריך לחזור",
+   "literal": "and eating, or between the bracha of Kiddush and drinking, he must go back",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "ולברך אי לאו מילתא דשייכא לסעודה כמו",
+   "literal": "and bless, if it is not a matter that pertains to the meal, like",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "טול ברוך וכן בשחיטה צריך לחזור ולברך",
+   "literal": "\"Take, blessed\"; and so with slaughtering he must go back and bless",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "אי לאו ממילתא דשחיטה כמו העוד יותר",
+   "literal": "if it is not from the matter of slaughtering; like \"Are there more",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "בהמות ותרנגולים לשחוט או שיאמר אחוז היטב",
+   "literal": "animals and chickens to slaughter?\" or that he says \"Hold well",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "שלא ישמט לך שלא תפסל השחיטה אין",
+   "literal": "so that it not slip from you, so that the slaughtering not be invalidated\" – this is",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "זו הפסקה ואנו אין אנו רגילים להביא",
+   "literal": "not an interruption. And we are not accustomed to bring",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "על השלחן לא מלח ולא לפתן משום",
+   "literal": "onto the table either salt or relish, because",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 91,
+   "he": "דפת שלנו חשוב והרי הוא כי הא",
+   "literal": "our bread is important, and it is like that",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 91,
+   "to": 98,
+   "he": "דאמר בסמוך לית דין צריך בשש מיהו",
+   "literal": "which it says shortly, \"this one does not need delay.\" However",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 98,
+   "to": 105,
+   "he": "רבי מנחם היה מדקדק מאד להביא מלח",
+   "literal": "Rabbi Menachem was very precise to bring salt",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 105,
+   "to": 112,
+   "he": "על השלחן כדאיתא במדרש כשישראל יושבין על",
+   "literal": "onto the table, as it is in the Midrash: when Israel sits at",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 112,
+   "to": 119,
+   "he": "השלחן וממתינין זה את זה עד שיטלו",
+   "literal": "the table and they wait for each other until they wash",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 119,
+   "to": 126,
+   "he": "ידיהם והן בלא מצות השטן מקטרג עליהם",
+   "literal": "their hands, and they are without mitzvos, the Satan accuses them,",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 126,
+   "to": 130,
+   "he": "וברית מלח מגין עליהם:",
+   "literal": "and the covenant of salt protects them:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "רבי יהודה היא דתנן יבש המעין וכו'",
+   "literal": "It is Rabbi Yehuda, as we learned: the spring dried up etc.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "-ונראה דהלכה כרבי יהודה דסתם לן תנא",
+   "literal": "- and it seems that the halacha is like Rabbi Yehuda, for the Tanna taught us anonymously",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "כוותיה ואם ברך על פירות האילן בורא",
+   "literal": "like him; and if he blessed over the fruits of the tree \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 24,
+   "he": "פרי האדמה יצא:",
+   "literal": "the fruit of the ground,\" he fulfilled:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "יבש המעין כו'.",
+   "literal": "The spring dried up etc.",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "יש מפרשים לכך מביא ואינו קורא מפני",
+   "literal": "Some explain: therefore he brings and does not recite, because",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 10,
+   "to": 17,
+   "he": "שאינו נראה כמשבח להקב\"ה אלא כקובל על",
+   "literal": "he does not appear as praising the Holy One, Blessed is He, but as complaining about",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 17,
+   "to": 24,
+   "he": "מה שנתן לו אדמה שאינה ראויה לפירות:",
+   "literal": "that He gave him land that is not fit for fruits:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "איתיה לגווזא והדר אתי - מהכא נראה",
+   "literal": "The branch is there and it comes again - from here it seems",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "דתותים ופריזיי\"ש ובונטונ\"ש וכיוצא בהן צריכין לברך",
+   "literal": "that mulberries and fraises and bontons and the like, one needs to bless",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "עליהם בורא פרי העץ שהרי דרך העץ",
+   "literal": "over them \"Who creates the fruit of the tree,\" for the way of the tree is",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "להתקיים ימים רבים וכי שקיל הפרי בשנה",
+   "literal": "to last many days, and when he takes the fruit this year",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "זו הדר אתי פרי באותו העץ עצמו",
+   "literal": "fruit comes again on that same tree.",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "מיהו הרב רבי מנחם הביא ראיה מירושלמי",
+   "literal": "However the Rav Rabbi Menachem brought a proof from the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 49,
+   "he": "דמסכת כלאים דמברכין על כל מיני דאטד",
+   "literal": "of Tractate Kilayim that we bless over all kinds of bramble",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 49,
+   "to": 56,
+   "he": "בורא פרי האדמה דקאמר התם ההגין ואטדין",
+   "literal": "\"Who creates the fruit of the ground,\" for it says there: the hagin and the brambles",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 56,
+   "to": 63,
+   "he": "מין אילן הם ואינן כלאים בכרם ופריך",
+   "literal": "are a kind of tree and are not kilayim in a vineyard; and it asks:",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 63,
+   "to": 70,
+   "he": "והתניא אלו הן מיני דשאים הקונדס והאטד",
+   "literal": "but it is taught, these are kinds of herbs: the kundas and the bramble?",
+   "note": ""
+  },
+  {
+   "id": "14_0.10",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 70,
+   "to": 77,
+   "he": "ומשני תמן לברכה והכא לכלאים אלמא לענין",
+   "literal": "And it answers: there for bracha and here for kilayim; evidently regarding",
+   "note": ""
+  },
+  {
+   "id": "14_0.11",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 77,
+   "to": 84,
+   "he": "ברכה מיני דשאין ומיהו לדברי הכל פריזיי\"ש",
+   "literal": "bracha they are kinds of herbs. However according to all, fraises",
+   "note": ""
+  },
+  {
+   "id": "14_0.12",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 84,
+   "to": 91,
+   "he": "צריך לברך עליהם בפה\"ע דאינו גדל על",
+   "literal": "one must bless over them \"Who creates the fruit of the tree,\" for it does not grow on",
+   "note": ""
+  },
+  {
+   "id": "14_0.13",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 91,
+   "to": 96,
+   "he": "אטדין ועצו מתקיים משנה לשנה:",
+   "literal": "brambles and its wood lasts from year to year:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "ref": "Tosafot on Berakhot 12b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כרע כחיזרא - ולקמן (ברכות ד' כח:)",
+   "literal": "He bowed like a stick – and below (Berakhot 28b)",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אמרינן עד שיראה איסר וכו' לא סגי",
+   "literal": "we say: until an issar is seen, etc.; it is not enough",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "בכריעה לבד וראשו זקוף אלא בעי נמי",
+   "literal": "with bowing alone while his head is upright, but it also requires",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "שיכוף הראש וכן איתא בירושלמי דפרקין ובלבד",
+   "literal": "that he bend the head; and so it is in the Yerushalmi of our perek: provided",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 32,
+   "he": "שלא ישוח יותר מדאי.",
+   "literal": "that he not bend down too much.",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 32,
+   "to": 39,
+   "he": "אמר רבי ירמיה ובלבד שלא יעשה כהדין",
+   "literal": "Rabbi Yirmiyah said: provided that he not do like this",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 39,
+   "to": 46,
+   "he": "חרדונא והיינו תרגום ירושלמי של צב (ויקרא",
+   "literal": "chardona, which is the Targum Yerushalmi of tzav (Vayikra",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 46,
+   "to": 52,
+   "he": "יא) והצב כשהוא שוחה ראשו זקוף.",
+   "literal": "11), and the tzav, when it bends down, its head is upright.",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 52,
+   "to": 59,
+   "he": "ובר\"ה וי\"כ שאנו שוחין כל שעה בתפלה",
+   "literal": "And on Rosh Hashanah and Yom Kippur, when we bow all the time in Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 59,
+   "to": 66,
+   "he": "צריך ליזהר שיגביה קודם שיסיים הברכה רק",
+   "literal": "one needs to be careful to raise himself before he finishes the berachah, only",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 66,
+   "to": 73,
+   "he": "שיכרע בברוך ושיגביה מיד דאמרינן לקמן סוף",
+   "literal": "that he bow at \"Baruch\" and raise himself immediately, for we say below, at the end of",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 73,
+   "to": 77,
+   "he": "אין עומדין (ברכות לד.)",
+   "literal": "Ein Omdin (Berakhot 34a):",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "אם בא לשחות תחלת כל ברכה וסוף",
+   "literal": "if he comes to bow at the beginning of every berachah and the end",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 90,
+   "he": "כל ברכה מלמדין אותו שלא ישחה:",
+   "literal": "of every berachah, they teach him not to bow:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא כותיה דרבה - דצריך לחתום המלך",
+   "literal": "And the halachah is like Rabbah – that one needs to close \"HaMelech",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "הקדוש והמלך המשפט ואם לא אמר מחזירין",
+   "literal": "HaKadosh\" and \"HaMelech HaMishpat,\" and if he did not say it they make him go",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אותו. וכן זכרנו ומי כמוך וכתוב לחיים",
+   "literal": "back. And so \"Zochreinu\" and \"Mi Chamocha\" and \"U'chesov l'chaim\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "ובספר חיים מחזירים אותו אם לא אמר.",
+   "literal": "and \"B'sefer chaim,\" they make him go back if he did not say it,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "דכל המשנה ממטבע שטבעו חכמים אינו יוצא",
+   "literal": "for anyone who changes from the formula that the Chachamim formulated does not fulfill",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "ידי חובתו וכך פסק רבינו יהודה אם",
+   "literal": "his obligation. And so ruled Rabbeinu Yehuda: if",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "ספק לו אם אמר אם לא אמר",
+   "literal": "he is in doubt whether he said it or did not say it,",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "מחזירים אותו כדאיתא בירושלמי דתענית פ\"ק (א",
+   "literal": "they make him go back, as it is in the Yerushalmi of Taanis, first perek (1:",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "א) היה מתפלל ואינו יודע אם הזכיר",
+   "literal": "1): if he was praying and does not know whether he mentioned",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "טל ומטר ואם לאו כל שלשים יום",
+   "literal": "dew and rain or not, all thirty days",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 73,
+   "he": "בחזקת שלא למוד.",
+   "literal": "he is presumed to be not used to it.",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 73,
+   "to": 80,
+   "he": "פירוש שלא אמר אלא כמו שהוא למוד",
+   "literal": "Meaning, that he did not say it, but rather as he is used to",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 80,
+   "to": 85,
+   "he": "עד עתה שלא אמר כן.",
+   "literal": "until now, that he did not say so.",
+   "note": ""
+  },
+  {
+   "id": "4_0.13",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 85,
+   "to": 92,
+   "he": "אחר כן בחזקת שהזכיר והוא הדין לכל",
+   "literal": "After that, he is presumed to have mentioned it; and the same is true for all",
+   "note": ""
+  },
+  {
+   "id": "4_0.14",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 92,
+   "to": 97,
+   "he": "הדברים שצריך להזכיר כך הדין.",
+   "literal": "the things that one needs to mention, so is the law.",
+   "note": ""
+  },
+  {
+   "id": "4_0.15",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 97,
+   "to": 104,
+   "he": "ואם כן בעשרת ימי תשובה דליכא שלשים",
+   "literal": "And if so, in the Ten Days of Teshuvah, where there are not thirty",
+   "note": ""
+  },
+  {
+   "id": "4_0.16",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 104,
+   "to": 107,
+   "he": "יום צריך לחזור.",
+   "literal": "days, one needs to go back.",
+   "note": ""
+  },
+  {
+   "id": "4_0.17",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 107,
+   "to": 114,
+   "he": "ור\"ח כתב דאין מחזירין אותו מכל אותן",
+   "literal": "And Rabbeinu Chananel wrote that they do not make him go back for any of those",
+   "note": ""
+  },
+  {
+   "id": "4_0.18",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 114,
+   "to": 122,
+   "he": "דברים דלא פסק בספר בפירוש והביא ראיה לדבריו:",
+   "literal": "things, since it was not ruled in the book explicitly, and he brought a proof for his words:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "בקשו לקבוע פרשת בלק בפרשת ק\"ש ומפני",
+   "literal": "They sought to fix the parshah of Balak in the parshah of Kriyas Shema, and for",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "מה לא קבעוה וכו' – איתא בירושלמי",
+   "literal": "what reason did they not fix it, etc. – it is in the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "(ברכות א ה) דאותן ג' פרשיות שתקנו",
+   "literal": "(Berakhot 1:5) that those three parshiyos were instituted",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "בקרית שמע לפי שבהן עשרת הדברות ועיין",
+   "literal": "in Kriyas Shema because the Ten Commandments are in them; and look",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 31,
+   "he": "בו ותמצא הכל:",
+   "literal": "into it and you will find everything:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "הדרן עלך מאימתי",
+   "literal": "We will return to you, Me'eimasai",
+   "note": ""
+  }
+ ]
+}

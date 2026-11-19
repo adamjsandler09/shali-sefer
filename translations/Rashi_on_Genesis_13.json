@@ -1,0 +1,754 @@
+{
+ "ref": "Rashi on Genesis 13",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "ויעל אברם וגו' הנגבה.",
+   "literal": "And Avram went up etc. to the south.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 4,
+   "to": 9,
+   "he": "לבא לדרומה של ארץ ישראל,",
+   "literal": "To come to the south of the land of Israel,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 9,
+   "to": 15,
+   "he": "כמו שאמר למעלה הלוך ונסוע הנגבה,",
+   "literal": "as it said above: \"going and journeying to the south,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 15,
+   "to": 22,
+   "he": "להר המוריה; ומכל מקום כשהוא הולך ממצרים",
+   "literal": "to Mount Moriah; and in any case, when he goes from Mitzrayim",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 22,
+   "to": 28,
+   "he": "לארץ כנען, מדרום לצפון הוא מהלך,",
+   "literal": "to the land of Kenaan, he goes from south to north,",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "שארץ מצרים בדרומה של ארץ ישראל כמו",
+   "literal": "for the land of Mitzrayim is to the south of the land of Israel, as",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 39,
+   "he": "שמוכיח במסעות ובגבולי הארץ:",
+   "literal": "is proven in the journeys and in the borders of the land.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "כבד מאד. טעון משאות:",
+   "literal": "Very heavy. Laden with loads.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "וילך למסעיו. כשחזר ממצרים לארץ כנען היה",
+   "literal": "And he went on his journeys. When he returned from Mitzrayim to the land of Kenaan, he",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הולך ולן באכסניות שלן בהם בהליכתו למצרים,",
+   "literal": "went and lodged in the inns in which he had lodged on his going to Mitzrayim;",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 17,
+   "he": "למדך דרך ארץ,",
+   "literal": "it taught you proper conduct,",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 17,
+   "to": 22,
+   "he": "שלא ישנה אדם מאכסניא שלו.",
+   "literal": "that a person should not change from his inn.",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 22,
+   "to": 29,
+   "he": "דבר אחר בחזרתו פרע הקפותיו (בראשית רבה):",
+   "literal": "Another explanation: on his return he paid his debts (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מנגב. ארץ מצרים בדרומה של ארץ כנען:",
+   "literal": "From the south. The land of Mitzrayim is to the south of the land of Kenaan.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "אשר עשה שם בראשנה.",
+   "literal": "That he had made there at first.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 11,
+   "he": "ואשר קרא שם אברם בשם ה' וגם",
+   "literal": "\"And where Avram called there in the name of Hashem,\" and also",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "יש לומר ויקרא שם עכשו בשם ה':",
+   "literal": "one may say: and he called there now in the name of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "ההלך את אברם.",
+   "literal": "Who went with Avram.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 3,
+   "to": 8,
+   "he": "מי גרם שהיה לו זאת?",
+   "literal": "Who caused that he should have this?",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 8,
+   "to": 11,
+   "he": "הליכתו עם אברם:",
+   "literal": "His going with Avram.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ולא נשא אתם.",
+   "literal": "And it did not bear them.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 3,
+   "to": 9,
+   "he": "לא היתה יכולה להספיק מרעה למקניהם,",
+   "literal": "It was not able to supply pasture for their cattle;",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 9,
+   "to": 12,
+   "he": "ולשון קצר הוא,",
+   "literal": "and it is a short expression,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 12,
+   "to": 15,
+   "he": "וצריך להוסיף עליו,",
+   "literal": "and one needs to add to it,",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 15,
+   "to": 21,
+   "he": "כמו ולא נשא אותם מרעה הארץ,",
+   "literal": "like \"and the pasture of the land did not bear them\";",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 27,
+   "he": "לפיכך כתב ולא נשא בלשון זכר:",
+   "literal": "therefore it wrote \"and it did not bear\" in the masculine.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי ריב. לפי שהיו רועים של לוט",
+   "literal": "And there was a quarrel. Because the shepherds of Lot were",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "רשעים ומרעים בהמתם בשדות אחרים,",
+   "literal": "wicked and grazed their animals in other fields,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 12,
+   "to": 18,
+   "he": "ורועי אברם מוכיחים אותם על הגזל,",
+   "literal": "and the shepherds of Avram rebuked them about the robbery,",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 18,
+   "to": 23,
+   "he": "והם אומרים נתנה הארץ לאברם,",
+   "literal": "and they say: The land was given to Avram,",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 23,
+   "to": 26,
+   "he": "ולו אין יורש,",
+   "literal": "and he has no heir,",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 26,
+   "to": 31,
+   "he": "ולוט יורשו, ואין זה גזל,",
+   "literal": "and Lot is his heir, and this is not robbery;",
+   "note": ""
+  },
+  {
+   "id": "6_0.6",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 31,
+   "to": 38,
+   "he": "והכתוב אומר והכנעני והפרזי אז ישב בארץ,",
+   "literal": "and the verse says: \"And the Kenaani and the Perizzi were then dwelling in the land,\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.7",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 38,
+   "to": 44,
+   "he": "ולא זכה בה אברם עדין (ב\"):",
+   "literal": "and Avram had not yet acquired it (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "אנשים אחים. קרובים,",
+   "literal": "Men, brothers. Relatives;",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 3,
+   "to": 8,
+   "he": "ומדרש אגדה דומין בקלסתר פנים:",
+   "literal": "and the Midrash Aggadah: alike in facial features.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "אם השמאל ואימנה.",
+   "literal": "If the left, then I will go right.",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 3,
+   "to": 6,
+   "he": "בכל אשר תשב,",
+   "literal": "In whatever place you dwell,",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 6,
+   "to": 13,
+   "he": "לא אתרחק ממך ואעמד לך למגן ולעזר,",
+   "literal": "I will not distance myself from you, and I will stand for you as a shield and a help;",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 13,
+   "to": 17,
+   "he": "וסוף דבר הצרך לו,",
+   "literal": "and in the end he needed him,",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 17,
+   "to": 24,
+   "he": "שנאמר וישמע אברם כי נשבה אחיו וגו':",
+   "literal": "as it is said: \"And Avram heard that his brother was captured etc.\"",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "ואימנה. אימין את עצמי,",
+   "literal": "Ve'eimenah. I will turn myself right,",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 4,
+   "to": 9,
+   "he": "כמו ואשמאילה אשמאיל את עצמי.",
+   "literal": "like \"ve'asme'ilah,\" I will turn myself left.",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 9,
+   "to": 15,
+   "he": "ואם תאמר היה לו לנקד ואימינה,",
+   "literal": "And if you say it should have been pointed \"ve'eiminah,\"",
+   "note": ""
+  },
+  {
+   "id": "8_1.3",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 15,
+   "to": 22,
+   "he": "כך מצינו במקום אחר אם יש להמין",
+   "literal": "so we find in another place: \"if one can turn right\"",
+   "note": ""
+  },
+  {
+   "id": "8_1.4",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 22,
+   "to": 28,
+   "he": "(שמואל ב י\"ד) ואין נקוד להימין:",
+   "literal": "(Shmuel II 14), and it is not pointed \"lehimin.\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "כי כלה משקה.",
+   "literal": "That all of it was watered.",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 3,
+   "to": 6,
+   "he": "ארץ נחלי מים:",
+   "literal": "A land of streams of water.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "לפני שחת ה' את סדום ואת עמרה.",
+   "literal": "Before Hashem destroyed Sedom and Amorah.",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "היה אותו מישור:",
+   "literal": "That plain was.",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "כגן ה'. לאילנות:",
+   "literal": "Like the garden of Hashem. For trees.",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 5,
+   "he": "כארץ מצרים. לזרעים (בראשית רבה):",
+   "literal": "Like the land of Mitzrayim. For seeds (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "9_4.0",
+   "unit": "9_4",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "באכה צער. עד צער.",
+   "literal": "As you come to Tzoar. Until Tzoar.",
+   "note": ""
+  },
+  {
+   "id": "9_4.1",
+   "unit": "9_4",
+   "seg": 9,
+   "from": 4,
+   "to": 8,
+   "he": "ומדרש אגדה דורשה לגנאי,",
+   "literal": "And the Midrash Aggadah expounds it in disparagement:",
+   "note": ""
+  },
+  {
+   "id": "9_4.2",
+   "unit": "9_4",
+   "seg": 9,
+   "from": 8,
+   "to": 16,
+   "he": "על שהיו שטופי זמה בחר לו לוט בשכונתם:",
+   "literal": "because they were steeped in lewdness, Lot chose for himself their neighborhood.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "ככר. מישור, כתרגומו:",
+   "literal": "Kikar. A plain, as its Targum.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מקדם. נסע מאצל אברם והלך לו למערבו",
+   "literal": "From the east. He journeyed from beside Avram and went to the west",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "של אברם; נמצא נוסע ממזרח למערב.",
+   "literal": "of Avram; it turns out he journeys from east to west.",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 13,
+   "to": 20,
+   "he": "ומדרש אגדה הסיע עצמו מקדמונו של עולם;",
+   "literal": "And the Midrash Aggadah: he removed himself from the Ancient One of the world;",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 20,
+   "to": 27,
+   "he": "אמר אי אפשי לא באברם ולא באלהיו:",
+   "literal": "he said: I want neither Avram nor his God.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאהל. נטה אהלים לרועיו ולמקנהו עד סדום:",
+   "literal": "And he pitched tents. He pitched tents for his shepherds and for his cattle as far as Sedom.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "ואנשי סדום רעים.",
+   "literal": "And the people of Sedom were bad.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "ואף על פי כן לא נמנע לוט",
+   "literal": "And even so Lot did not refrain",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 10,
+   "to": 17,
+   "he": "מלשכן עמהם. ורבותינו למדו מכאן (יומא ל\"ח)",
+   "literal": "from dwelling with them. And our Rabbis learned from here (Yoma 38):",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 17,
+   "to": 22,
+   "he": "ושם רשעים ירקב (משלי י'):",
+   "literal": "\"And the name of the wicked shall rot\" (Mishlei 10).",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 2,
+   "he": "רעים. בגופם:",
+   "literal": "Bad. With their bodies.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "וחטאים. בממונם (סנה' ק\"ט):",
+   "literal": "And sinners. With their money (Sanhedrin 109).",
+   "note": ""
+  },
+  {
+   "id": "12_3.0",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "לה' מאד. יודעים רבונם,",
+   "literal": "Against Hashem exceedingly. They know their Master,",
+   "note": ""
+  },
+  {
+   "id": "12_3.1",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 4,
+   "to": 7,
+   "he": "ומתכונים למרד בו:",
+   "literal": "and intend to rebel against Him.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "אחרי הפרד לוט.",
+   "literal": "After Lot parted.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 3,
+   "to": 11,
+   "he": "כל זמן שהרשע עמו היה הדבור פורש ממנו:",
+   "literal": "All the time the wicked one was with him, the Divine speech was withdrawn from him.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "אשר אם יוכל איש.",
+   "literal": "That if a man can.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 4,
+   "to": 13,
+   "he": "כשם שאי אפשר לעפר להמנות כך זרעך לא ימנה:",
+   "literal": "Just as it is impossible for the dust to be counted, so your seed shall not be counted.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "ממרא. שם אדם:",
+   "literal": "Mamre. The name of a man.",
+   "note": ""
+  }
+ ]
+}

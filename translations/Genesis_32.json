@@ -1,0 +1,624 @@
+{
+ "ref": "Genesis 32",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וישכם לבן בבקר וינשק לבניו ולבנותיו ויברך",
+   "literal": "And Lavan rose early in the morning, and he kissed his sons and his daughters, and he blessed",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "אתהם וילך וישב לבן למקמו",
+   "literal": "them; and Lavan went and returned to his place.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "ויעקב הלך לדרכו ויפגעובו מלאכי אלהים",
+   "literal": "And Yaakov went on his way, and angels of Elokim encountered him.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב כאשר ראם מחנה אלהים זה",
+   "literal": "And Yaakov said when he saw them, This is the camp of Elokim;",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "ויקרא שםהמקום ההוא מחנים {פ}",
+   "literal": "and he called the name of that place Machanayim.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וישלח יעקב מלאכים לפניו אלעשו אחיו ארצה",
+   "literal": "And Yaakov sent messengers before him to Esav his brother, to the land",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "שעיר שדה אדום",
+   "literal": "of Seir, the field of Edom.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויצו אתם לאמר כה תאמרון לאדני לעשו",
+   "literal": "And he commanded them, saying, Thus you shall say to my lord, to Esav:",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 15,
+   "he": "כה אמר עבדך יעקב עםלבן גרתי ואחר עדעתה",
+   "literal": "Thus says your servant Yaakov: With Lavan I have sojourned, and I have tarried until now.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויהילי שור וחמור צאן ועבד ושפחה ואשלחה",
+   "literal": "And I have ox and donkey, sheep and servant and maidservant; and I have sent",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "להגיד לאדני למצאחן בעיניך",
+   "literal": "to tell my lord, to find favor in your eyes.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וישבו המלאכים אליעקב לאמר באנו אלאחיך אלעשו",
+   "literal": "And the messengers returned to Yaakov, saying, We came to your brother, to Esav,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "וגם הלך לקראתך וארבעמאות איש עמו",
+   "literal": "and also he is going toward you, and four hundred men with him.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויירא יעקב מאד ויצר לו ויחץ אתהעם",
+   "literal": "And Yaakov feared very much, and it distressed him; and he divided the people",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "אשראתו ואתהצאן ואתהבקר והגמלים לשני מחנות",
+   "literal": "that were with him, and the sheep and the cattle and the camels, into two camps.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אםיבוא עשו אלהמחנה האחת והכהו והיה",
+   "literal": "And he said, If Esav comes to the one camp and strikes it, then will be",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "המחנה הנשאר לפליטה",
+   "literal": "the remaining camp for escape.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב אלהי אבי אברהם ואלהי אבי",
+   "literal": "And Yaakov said, Elokim of my father Avraham and Elokim of my father",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "יצחק יהוה האמר אלי שוב לארצך ולמולדתך ואיטיבה עמך",
+   "literal": "Yitzchak, Hashem who said to me, Return to your land and to your birthplace, and I will do good with you,",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "קטנתי מכל החסדים ומכלהאמת אשר עשית אתעבדך",
+   "literal": "I have become small from all the kindnesses and from all the truth which You have done with Your servant;",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 16,
+   "he": "כי במקלי עברתי אתהירדן הזה ועתה הייתי לשני מחנות",
+   "literal": "for with my staff I crossed this Yarden, and now I have become two camps.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "הצילני נא מיד אחי מיד עשו כיירא",
+   "literal": "Rescue me, please, from the hand of my brother, from the hand of Esav; for I fear",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "אנכי אתו פןיבוא והכני אם עלבנים",
+   "literal": "him, lest he come and strike me, mother upon children.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואתה אמרת היטב איטיב עמך ושמתי אתזרעך",
+   "literal": "And You said, I will surely do good with you, and I will make your seed",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "כחול הים אשר לאיספר מרב",
+   "literal": "like the sand of the sea which cannot be counted from abundance.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וילן שם בלילה ההוא ויקח מןהבא בידו",
+   "literal": "And he lodged there on that night, and he took from that which came into his hand",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "מנחה לעשו אחיו",
+   "literal": "an offering for Esav his brother:",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "עזים מאתים ותישים עשרים רחלים מאתים ואילים עשרים",
+   "literal": "she-goats two hundred and he-goats twenty, ewes two hundred and rams twenty,",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "גמלים מיניקות ובניהם שלשים פרות ארבעים ופרים",
+   "literal": "nursing camels and their young thirty, cows forty and bulls",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "עשרה אתנת עשרים ועירם עשרה",
+   "literal": "ten, she-donkeys twenty and foals ten.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויתן בידעבדיו עדר עדר לבדו ויאמר אלעבדיו",
+   "literal": "And he gave into the hand of his servants, each flock by itself, and he said to his servants,",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "עברו לפני ורוח תשימו בין עדר ובין עדר",
+   "literal": "Pass on before me, and a space you shall put between flock and between flock.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויצו אתהראשון לאמר כי יפגשך עשו אחי",
+   "literal": "And he commanded the first, saying, When Esav my brother meets you",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 15,
+   "he": "ושאלך לאמר למיאתה ואנה תלך ולמי אלה לפניך",
+   "literal": "and asks you, saying, To whom are you, and where are you going, and to whom are these before you?",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ואמרת לעבדך ליעקב מנחה הוא שלוחה לאדני",
+   "literal": "then you shall say, Your servant Yaakov's; it is an offering sent to my lord,",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 11,
+   "he": "לעשו והנה גםהוא אחרינו",
+   "literal": "to Esav, and behold, also he is behind us.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויצו גם אתהשני גם אתהשלישי גם אתכלההלכים",
+   "literal": "And he commanded also the second, also the third, also all those who went",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 16,
+   "he": "אחרי העדרים לאמר כדבר הזה תדברון אלעשו במצאכם אתו",
+   "literal": "after the flocks, saying, According to this word you shall speak to Esav when you find him.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ואמרתם גם הנה עבדך יעקב אחרינו כיאמר",
+   "literal": "And you shall say, Also, behold, your servant Yaakov is behind us; for he said,",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "אכפרה פניו במנחה ההלכת לפני ואחריכן אראה",
+   "literal": "I will appease his face with the offering that goes before me, and afterwards I will see",
+   "note": ""
+  },
+  {
+   "id": "20.2",
+   "unit": "20",
+   "seg": 20,
+   "from": 14,
+   "to": 18,
+   "he": "פניו אולי ישא פני",
+   "literal": "his face; perhaps he will lift my face.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ותעבר המנחה עלפניו והוא לן בלילהההוא במחנה",
+   "literal": "And the offering passed on before him, and he lodged on that night in the camp.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויקם  בלילה הוא ויקח אתשתי נשיו",
+   "literal": "And he rose up on that night, and he took his two wives",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 16,
+   "he": "ואתשתי שפחתיו ואתאחד עשר ילדיו ויעבר את מעבר יבק",
+   "literal": "and his two maidservants and his eleven children, and he crossed the ford of Yabok.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 5,
+   "he": "ויקחם ויעברם אתהנחל ויעבר אתאשרלו",
+   "literal": "And he took them and brought them across the stream, and he brought across that which he had.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "ויותר יעקב לבדו ויאבק איש עמו עד עלות השחר",
+   "literal": "And Yaakov was left alone, and a man wrestled with him until the rising of the dawn.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "וירא כי לא יכל לו ויגע בכףירכו",
+   "literal": "And he saw that he could not prevail against him, and he touched the socket of his thigh,",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 12,
+   "he": "ותקע כףירך יעקב בהאבקו עמו",
+   "literal": "and the socket of the thigh of Yaakov was dislocated in his wrestling with him.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר שלחני כי עלה השחר ויאמר לא",
+   "literal": "And he said, Send me, for the dawn has risen. And he said, I will not",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 10,
+   "he": "אשלחך כי אםברכתני",
+   "literal": "send you unless you have blessed me.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר אליו מהשמך ויאמר יעקב",
+   "literal": "And he said to him, What is your name? And he said, Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לא יעקב יאמר עוד שמך כי",
+   "literal": "And he said, Not Yaakov shall your name be said anymore, but",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 12,
+   "he": "אםישראל כישרית עםאלהים ועםאנשים ותוכל",
+   "literal": "rather Yisrael, for you have striven with Elokim and with men, and you have prevailed.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "וישאל יעקב ויאמר הגידהנא שמך ויאמר למה",
+   "literal": "And Yaakov asked and said, Tell, please, your name. And he said, Why",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "זה תשאל לשמי ויברך אתו שם",
+   "literal": "is this that you ask for my name? And he blessed him there.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא יעקב שם המקום פניאל כיראיתי אלהים",
+   "literal": "And Yaakov called the name of the place Peniel, for I have seen Elokim",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 11,
+   "he": "פנים אלפנים ותנצל נפשי",
+   "literal": "face to face, and my soul was rescued.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 8,
+   "he": "ויזרחלו השמש כאשר עבר אתפנואל והוא צלע עלירכו",
+   "literal": "And the sun shone for him as he passed Penuel, and he was limping upon his thigh.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "עלכן לאיאכלו בניישראל אתגיד הנשה אשר עלכף",
+   "literal": "Therefore the sons of Yisrael do not eat the sinew of the displacement which is upon the socket",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 14,
+   "he": "הירך עד היום הזה כי נגע בכףירך",
+   "literal": "of the thigh, until this day, for he touched the socket of the thigh of",
+   "note": ""
+  },
+  {
+   "id": "32.2",
+   "unit": "32",
+   "seg": 32,
+   "from": 14,
+   "to": 17,
+   "he": "יעקב בגיד הנשה",
+   "literal": "Yaakov, in the sinew of the displacement.",
+   "note": ""
+  }
+ ]
+}

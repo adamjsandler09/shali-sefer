@@ -1,0 +1,664 @@
+{
+ "ref": "Rashi on Berakhot 20b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ומן התפלין – משום דסתם קטן אינו",
+   "literal": "And from tefillin – because an ordinary minor does not",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "יודע לשמור גופו שלא יפיח בהן:",
+   "literal": "know to guard his body that he not pass wind in them.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וחייבין בתפלה – דתפלה רחמי היא ומדרבנן",
+   "literal": "And they are obligated in Tefillah – for Tefillah is supplication and it is Rabbinic,",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "היא ותקנוה אף לנשים ולחנוך קטנים:",
+   "literal": "and they instituted it even for women and for training minors.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ובמזוזה ובברכת המזון – מזוזה מצות עשה",
+   "literal": "And in mezuzah and in Birkas Hamazon – mezuzah is a positive mitzvah",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "שלא הזמן גרמא ובגמרא פריך פשיטא:",
+   "literal": "not caused by time, and in the Gemara it asks: it is obvious!",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ברכת המזון – בגמרא בעי לה דאורייתא או דרבנן:",
+   "literal": "Birkas Hamazon – in the Gemara it asks whether it is from the Torah or Rabbinic.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' מהו דתימא נקיש תפלין למזוזה –",
+   "literal": "Gemara: You might have said, let us compare tefillin to mezuzah –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "דכתיב וקשרתם וכתבתם מה מזוזה נשים חייבות",
+   "literal": "for it is written \"and you shall bind\" and \"and you shall write\"; just as mezuzah, women are obligated,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 20,
+   "he": "אף תפילין נשים חייבות קמשמע לן:",
+   "literal": "so too tefillin, women are obligated; it teaches us.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הכי גרסינן תפלה דרחמי נינהו – ולא",
+   "literal": "This is the reading: Tefillah, for it is supplication – and we do not",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "גרס פשיטא דהא לאו דאורייתא היא:",
+   "literal": "read \"it is obvious,\" for it is not from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "נקיש מזוזה לתלמוד תורה – דכתיב (דברים",
+   "literal": "Let us compare mezuzah to Torah study – for it is written (Devarim",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "יא) ולמדתם אותם את בניכם וסמיך ליה",
+   "literal": "11) \"and you shall teach them to your children,\" and adjacent to it",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "וכתבתם מה תלמוד תורה נשים פטורות ואע\"ג",
+   "literal": "\"and you shall write\"; just as Torah study, women are exempt, and even though",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "דאין הזמן גרמא רחמנא פטרינהו דכתיב את",
+   "literal": "it is not caused by time the Merciful One exempted them, as it is written \"your",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "בניכם ולא בנותיכם אף מזוזה נשים פטורות",
+   "literal": "sons\" and not your daughters, so too mezuzah, women are exempt;",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "קמ\"ל דנשים חייבות דכתיב למען ירבו ימיכם",
+   "literal": "it teaches us that women are obligated, as it is written \"in order that your days be lengthened\":",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 50,
+   "he": "גברי בעו חיי נשי לא בעי חיי בתמיה:",
+   "literal": "do men need life and women do not need life?! In astonishment.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "קדוש היום מ\"ע שהזמן גרמא הוא –",
+   "literal": "Kiddush of the day is a positive mitzvah caused by time –",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "זכור את יום השבת לקדשו (שמות כ)",
+   "literal": "\"Remember the day of Shabbos to sanctify it\" (Shemos 20):",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "זכרהו על היין:",
+   "literal": "remember it over wine.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "בשמירה – דלא תעשה מלאכה (שם):",
+   "literal": "In guarding – that \"you shall not do work\" (ibid.).",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "והני נשי איתנהו בשמירה – דתנן (קדושין",
+   "literal": "And these women are included in guarding – for we learned (Kiddushin",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "דף כט.) כל מצות לא תעשה בין",
+   "literal": "29a): all negative mitzvos, whether",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "שהזמן גרמא בין שאין הזמן גרמא נשים",
+   "literal": "caused by time or not caused by time, women",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 21,
+   "to": 29,
+   "he": "חייבות דהשוה הכתוב אשה לאיש לכל עונשים שבתורה:",
+   "literal": "are obligated, for the verse equated woman to man for all punishments in the Torah.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "נשים בברכת המזון דאורייתא – דכתיב ואכלת",
+   "literal": "Women in Birkas Hamazon, from the Torah – for it is written \"And you shall eat",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ושבעת (דברים ח׳:י׳) והוה ליה מצות עשה",
+   "literal": "and be satisfied\" (Devarim 8:10), and it is a positive mitzvah",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 17,
+   "he": "שאין הזמן גרמא:",
+   "literal": "not caused by time.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "או דרבנן – דכתיב על הארץ הטובה",
+   "literal": "Or Rabbinic – for it is written \"for the good land",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "אשר נתן לך (שם) והארץ לא נתנה",
+   "literal": "that He gave you\" (ibid.), and the land was not given",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "לנקבות להתחלק ואי משום בנות צלפחד חלק",
+   "literal": "to females to be divided; and if because of the daughters of Tzelofchad, the portion",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 27,
+   "he": "אביהם הם דנטלו שהיה מיוצאי מצרים:",
+   "literal": "of their father is what they took, for he was among those who left Egypt.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "בן – קטן:",
+   "literal": "A son – a minor.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מברך – ברכת המזון לאביו אם אין",
+   "literal": "Blesses – Birkas Hamazon for his father, if",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "אביו יודע לברך:",
+   "literal": "his father does not know to bless.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "שיעורא דרבנן – כגון כזית לר\"מ וכביצה",
+   "literal": "A Rabbinic measure – such as a kezayis according to Rabbi Meir and a kebeitzah",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "לרבי יהודה דמדאורייתא ואכלת ושבעת וברכת כתיב",
+   "literal": "according to Rabbi Yehuda, for from the Torah \"and you shall eat and be satisfied and bless\" is written,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "אבל בשיעור כי האי לא מחייב אלא",
+   "literal": "but with a measure like this he is not obligated except",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "מדרבנן והלכך אתי קטן דרבנן ומפיק גדול:",
+   "literal": "Rabbinically, and therefore a minor, Rabbinic, comes and fulfills for an adult.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עד כזית עד כביצה – עד כזית",
+   "literal": "Up to a kezayis, up to a kebeitzah – up to a kezayis",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "לר\"מ עד כביצה לר' יהודה דתנן (לקמן",
+   "literal": "according to Rabbi Meir, up to a kebeitzah according to Rabbi Yehuda, for we learned (below",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 17,
+   "he": "ברכות דף מה.)",
+   "literal": "Berakhot 45a):",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 17,
+   "to": 24,
+   "he": "עד כמה מזמנין ר\"מ אומר עד כזית",
+   "literal": "up to how much does one make a zimun? Rabbi Meir says up to a kezayis,",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 24,
+   "to": 29,
+   "he": "ר' יהודה אומר עד כביצה:",
+   "literal": "Rabbi Yehuda says up to a kebeitzah.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' בעל קרי – מתקנת עזרא ואילך",
+   "literal": "Mishnah: A baal keri – from the decree of Ezra onward,",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "שתקן טבילה לבעלי קריין לעסוק בתורה כדאמרינן",
+   "literal": "who instituted immersion for baalei keri to engage in Torah, as we say",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "בב\"ק בפרק מרובה (בבא קמא דף פב:):",
+   "literal": "in Bava Kamma in perek Merubah (Bava Kamma 82b).",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מהרהר – ק\"ש בלבו כשמגיע זמן המקרא:",
+   "literal": "Thinks – Kriyas Shema in his heart when the time of the reading arrives.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 5,
+   "he": "ואינו מברך – אפילו בהרהור:",
+   "literal": "And he does not bless – even in thought.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לא לפניה ולא לאחריה – כיון דברכות",
+   "literal": "Neither before it nor after it – since the berachos",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "לאו מדאורייתא מחייב לא אצרכוהו רבנן:",
+   "literal": "are not obligated from the Torah, the Rabbanan did not require him.",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "ועל המזון מברך לאחריו – דחיובא דאורייתא הוא:",
+   "literal": "And on food he blesses after it – for the obligation is from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "15_5.0",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ואינו מברך לפניו – דלאו דאורייתא הוא:",
+   "literal": "And he does not bless before it – for it is not from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "15_6.0",
+   "unit": "15_6",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "רבי יהודה אומר וכו' – בגמרא מפרש לה:",
+   "literal": "Rabbi Yehuda says etc. – in the Gemara it explains it.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' כדבור דמי – וכל אדם נמי",
+   "literal": "Gemara: It is like speech – and every person too",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "יוצא ידי חובתו בהרהור:",
+   "literal": "fulfills his obligation with thought.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "למה מהרהר – מה מועיל:",
+   "literal": "Why does he think – what does it help?",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "כדאשכחן בסיני – שהפרישן מאשה דכתיב אל",
+   "literal": "As we find at Sinai – that He separated them from women, as it is written \"Do not",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "תגשו אל אשה (שמות י״ט:ט״ו) ועל פרישה",
+   "literal": "approach a woman\" (Shemos 19:15); and on this separation",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "זו סמך עזרא לתקן טבילה לבעלי קריין",
+   "literal": "Ezra relied to institute immersion for baalei keri",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "קודם שיעסקו בתורה דכתיב (דברים ד׳:י׳) והודעתם",
+   "literal": "before they engage in Torah, as it is written (Devarim 4:10) \"And you shall make them known",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 28,
+   "to": 35,
+   "he": "לבניך וסמיך ליה יום אשר עמדת לפני",
+   "literal": "to your children,\" and adjacent to it \"the day that you stood before",
+   "note": ""
+  },
+  {
+   "id": "18_0.5",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 35,
+   "to": 44,
+   "he": "ה' אלהיך בחורב כדאמרינן לקמן בפרקין (ברכות דף כא:):",
+   "literal": "Hashem your God at Chorev,\" as we say below in our perek (Berakhot 21b).",
+   "note": ""
+  }
+ ]
+}

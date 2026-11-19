@@ -1,0 +1,734 @@
+{
+ "ref": "Rashi on Berakhot 37b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ולא מין דגן – שבמין דגן יש",
+   "literal": "And not a species of grain – for in a species of grain there is",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "חילוק שאם עשאו פת הכל מודים שצריך",
+   "literal": "a distinction: that if he made it into bread, all agree that he needs",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "לאחריו ג' ברכות:",
+   "literal": "after it three brachos:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "או – אף אם מין דגן הוא",
+   "literal": "Or – even if it is a species of grain",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "אלא שלא עשאו פת בשתים אלו נחלקו ר\"ג וחכמים:",
+   "literal": "but he did not make it into bread; in these two Rabban Gamliel and the Sages disputed:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "במאי אוקימתא – לההוא דלעיל דקתני ולבסוף",
+   "literal": "How did you establish it – that one above which teaches \"and at the end",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "ברכה אחת מעין שלש:",
+   "literal": "one bracha abridged from three\":",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "כר\"ג אימא סיפא דרישא – דההיא מתני'",
+   "literal": "Like Rabban Gamliel? Say the end of the first part – for that baraita",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "דמתני גבי הכוסס את החטה דההיא רישא",
+   "literal": "which teaches regarding one who chews the wheat kernel, that is its first part,",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "דידה וקתני סיפא אין הפרוסות קיימות כו':",
+   "literal": "and it teaches at its end \"the pieces do not remain\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "השתא – אפילו אדייסא אמר ר\"ג במתניתין",
+   "literal": "Now – even regarding daysa Rabban Gamliel said in the",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "בתרייתא או מין דגן ולא עשאו פת",
+   "literal": "latter Mishnah, \"or a species of grain and he did not make it into bread,",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 18,
+   "he": "מברך אחריו ג' ברכות:",
+   "literal": "he blesses after it three brachos\":",
+   "note": ""
+  },
+  {
+   "id": "1_3.0",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "אין הפרוסות קיימות – שבתחלתו פת ממש היה:",
+   "literal": "The pieces do not remain – for at its beginning it was actual bread:",
+   "note": ""
+  },
+  {
+   "id": "1_4.0",
+   "unit": "1_4",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "מיבעיא – וכשנמוח מי גרע מדייסא:",
+   "literal": "Is it necessary – and when it dissolved, is it worse than daysa:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לאו רבנן היא – דאמרי גבי",
+   "literal": "Rather is it not the Rabbanan – who say regarding",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "דייסא ברכה אחת והאי נמי משנמוח לאו",
+   "literal": "daysa one bracha; and this too, once it dissolved, is not",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 18,
+   "he": "פת הוא והוי כדייסא:",
+   "literal": "bread, and it is like daysa:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "והלכתא לא גרסינן:",
+   "literal": "\"And the halacha\" we do not have in the reading:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "ריהטא – הוא חביץ קדרה:",
+   "literal": "Rihata – it is pot-pudding:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "דחקלאי – בני כפר:",
+   "literal": "Of farmers – villagers:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "דמפשי ביה קמחא – שמרבים בו קמח:",
+   "literal": "That they put more flour in it – that they put much flour in it:",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "דמחוזא – בני כרך:",
+   "literal": "Of Mechoza – city people:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "חביצא – כעין שלניי\"קוק שמפררין בתוך האלפס לחם:",
+   "literal": "Chavitza – like shlaniykuk, that they crumble bread into the pan:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "מנא אמינא לה – דאפרורין כזית מברכין המוציא:",
+   "literal": "From where do I say it – that over crumbs of an olive's volume one blesses HaMotzi:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "היה – ישראל עומד:",
+   "literal": "He was – a Yisrael standing:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ומקריב מנחות – ונתנה לכהן להקריבה:",
+   "literal": "And offering menachos – and giving it to the Kohen to offer it:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אומר ברוך שהחיינו – אם לא הביא",
+   "literal": "He says \"Blessed... Who has kept us alive\" – if he had not brought",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "מנחות זה ימים רבים:",
+   "literal": "menachos for many days:",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "נטלן לאכלן – הכהן:",
+   "literal": "He took them to eat them – the Kohen:",
+   "note": ""
+  },
+  {
+   "id": "5_5.0",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ותני עלה – כלומר ותנן על המנחות",
+   "literal": "And it teaches about it – that is to say, and we learned about the menachos,",
+   "note": ""
+  },
+  {
+   "id": "5_5.1",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "מנחת מחבת ומנחת מרחשת הקריבות כשהן אפויות:",
+   "literal": "the pan offering and the deep-pan offering, which are offered when they are baked:",
+   "note": ""
+  },
+  {
+   "id": "5_6.0",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וכולן פותתן – כלומר בוצען קודם קמיצה",
+   "literal": "And all of them he breaks – that is to say, he breaks them before the kemitzah",
+   "note": ""
+  },
+  {
+   "id": "5_6.1",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ועושה אותן פתיתין כזיתים כדכתיב פתות אותה",
+   "literal": "and makes them pieces like olives, as it is written \"break it",
+   "note": ""
+  },
+  {
+   "id": "5_6.2",
+   "unit": "5_6",
+   "seg": 5,
+   "from": 14,
+   "to": 23,
+   "he": "פתים (ויקרא ב׳:ו׳) אלמא פתיתין כזיתים מברך עליהן המוציא:",
+   "literal": "into pieces\" (Vayikra 2:6); evidently over pieces like olives one blesses HaMotzi:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "פורכן – למנחות האפויות על המחבת ועל",
+   "literal": "He crumbles them – the menachos baked on the pan and on",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "המרחשת קודם קמיצה עד שמחזירן לסלתן:",
+   "literal": "the deep pan, before the kemitzah, until he returns them to their fine flour:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "הכי נמי – דפליג אהא דקתני מברך המוציא:",
+   "literal": "So too – that he disputes this that it teaches \"he blesses HaMotzi\":",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "והתניא לקט מכולן – פתיתי המנחות:",
+   "literal": "But it is taught, \"He gathered from all of them\" – the pieces of the menachos:",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כזית כו' – ומדקאמר יוצא בו ידי",
+   "literal": "An olive's volume etc. – and since it says he fulfills with it his",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "חובתו בפסח משום אכילת מצה דמצות עשה",
+   "literal": "obligation on Pesach for eating matzah, which is a positive mitzvah,",
+   "note": ""
+  },
+  {
+   "id": "6_3.2",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "היא דכתיב בערב תאכלו מצות והתם לחם",
+   "literal": "as it is written \"in the evening you shall eat matzos,\" and there we require",
+   "note": ""
+  },
+  {
+   "id": "6_3.3",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "בעינן דכתיב בה לחם עוני אלמא לחם",
+   "literal": "bread, as it is written about it \"bread of affliction,\" evidently it is bread",
+   "note": ""
+  },
+  {
+   "id": "6_3.4",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "הוי ומברך המוציא והא מתניתין על כרחך",
+   "literal": "and he blesses HaMotzi; and this baraita perforce",
+   "note": ""
+  },
+  {
+   "id": "6_3.5",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 35,
+   "to": 42,
+   "he": "רבי ישמעאל היא דהא קתני לקט מכולן",
+   "literal": "is Rabbi Yishmael, for it teaches \"he gathered from all of them",
+   "note": ""
+  },
+  {
+   "id": "6_3.6",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 42,
+   "to": 48,
+   "he": "כזית אלמא בפתיתין פחותין מכזית קאי:",
+   "literal": "an olive's volume,\" evidently it stands regarding pieces less than an olive's volume:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "בשערסן – כשחזר וגבלן יחד וחזר ואפאן.",
+   "literal": "When he rekneaded them – when he went back and kneaded them together and went back and baked them.",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "ערסן לשון עריסותיכם:",
+   "literal": "\"Arsan\" is an expression of \"your doughs\":",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "והוא שאכלן בכדי אכילת פרס – שלא",
+   "literal": "And provided that he ate them within the time of eating a peras – that he not",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "ישהה משהתחיל לאכול שיעור כזית עד שגמר",
+   "literal": "delay, from when he began to eat the measure of an olive until he finished",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אכילת השיעור יותר מכדי אכילת חצי ככר",
+   "literal": "eating the measure, more than the time of eating half a loaf",
+   "note": ""
+  },
+  {
+   "id": "7_1.3",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "של שמנה ביצים דהוי חציו ארבעה ביצים",
+   "literal": "of eight eggs, whose half is four eggs,",
+   "note": ""
+  },
+  {
+   "id": "7_1.4",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "שזהו צירוף שיעור אכילה ואם שהה יותר",
+   "literal": "for this is the combining of the measure of eating; and if he delayed more,",
+   "note": ""
+  },
+  {
+   "id": "7_1.5",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "אין האכילה מצטרפת והוה ליה כאוכל חצי",
+   "literal": "the eating does not combine, and it is like one who eats half",
+   "note": ""
+  },
+  {
+   "id": "7_1.6",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "זית היום וחצי זית למחר ואין בו",
+   "literal": "an olive today and half an olive tomorrow, and there is not in it",
+   "note": ""
+  },
+  {
+   "id": "7_1.7",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 49,
+   "to": 54,
+   "he": "חיוב כרת אם חמץ הוא:",
+   "literal": "the liability of kares if it is chametz:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ואי בשערסן והוא שאכלו – לשון יחיד מיבעי ליה:",
+   "literal": "And if when he rekneaded them, \"and provided that he ate it\" – it should have said in singular language:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "הב\"ע – ובשלא ערסן היא וכדקאמרת והא",
+   "literal": "Here we are dealing – and it is when he did not reknead them, and as you said; and that",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "דקתני דחשיב למיהוי לחם בבא מלחם גדול",
+   "literal": "which it teaches that it is significant to be bread, is when it comes from a large bread",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "ונשאר מן הלחם שלא נפרס כולו אבל",
+   "literal": "and the remainder of the bread was not entirely broken; but",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "אם נפרס כולו לא חשיבי פתיתין הפחותי'",
+   "literal": "if it was entirely broken, pieces less than an olive's volume are not significant,",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "מכזית ולא מברכינן המוציא ואין יוצא בהן",
+   "literal": "and we do not bless HaMotzi, and one does not fulfill with them",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 39,
+   "he": "ידי חובת מצה בפסח:",
+   "literal": "the obligation of matzah on Pesach:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "תוריתא דנהמ' – תואר מראית הלחם:",
+   "literal": "The form of bread – the shape of the appearance of bread:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כובא דארעא – עושה מקום חלל בכירה",
+   "literal": "A hollow in the ground – he makes a hollow place in the stove",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ונותן בתוכו מים וקמח כמו שעושין באלפס:",
+   "literal": "and puts into it water and flour, as they do in a pan:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "גביל מרתח – נותנים קמח ומים בכלי",
+   "literal": "Batter poured – they put flour and water in a vessel",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "ובוחשין בכף ושופכי' על הכירה כשהיא נסקת:",
+   "literal": "and stir with a spoon and pour it on the stove when it is heated:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "נהמא דהנדקא – בצק שאופין בשפוד ומושחים",
+   "literal": "Bread of the hindka – dough that they bake on a spit and smear",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "אותו תמיד בשמן או במי ביצים ושמן:",
+   "literal": "it constantly with oil or with egg water and oil:",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "לחם העשוי לכותח – אין אופין אותו",
+   "literal": "Bread made for kutach – they do not bake it",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "בתנור אלא בחמה:",
+   "literal": "in an oven but in the sun:",
+   "note": ""
+  }
+ ]
+}

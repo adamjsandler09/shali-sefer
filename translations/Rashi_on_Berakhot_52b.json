@@ -1,0 +1,534 @@
+{
+ "ref": "Rashi on Berakhot 52b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "תוכו ואוגנו ואזנו וידיו טהורין – דכיון",
+   "literal": "Its inside and its rim and its ear and its handles are tahor – for since",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "דטומאה זו דרבנן היא עבדו בה היכרא",
+   "literal": "this tumah is rabbinic, they made a distinction with it,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "דלידעו דמדרבנן היא כי היכי דלא לשרוף",
+   "literal": "so that they will know that it is rabbinic, so that they not burn",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "עלה תרומה וקדשים והקילו בה וכן מפורש",
+   "literal": "terumah and kodashim because of it, and they were lenient with it; and so it is explained",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 31,
+   "he": "(בבכורות דף לח.)",
+   "literal": "(in Bechoros 38a).",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 31,
+   "to": 38,
+   "he": "אוגנו שפתו הכפולה לצד חוץ הראוי לתשמיש",
+   "literal": "Its rim – its doubled lip on the outside, which is fit for use;",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 38,
+   "to": 45,
+   "he": "אזנו כמו אזן החבית שקורין אנש\"א בלע\"ז",
+   "literal": "its ear – like the ear of a barrel, which is called \"ansa\" in the vernacular;",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 45,
+   "to": 52,
+   "he": "וידיו כלי שיש לו יד כגון מחבת:",
+   "literal": "and its handles – a vessel that has a handle, such as a pan.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "גזרה משום ניצוצות – שמא יתזו ניצוצות",
+   "literal": "A decree because of drops – lest drops splash",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "מתוכה על אחוריו ויטמאו משקין שמאחוריו מחמת",
+   "literal": "from its inside onto its back and make tamei the liquids on its back because of",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "אחורים ויטמאו את הידים הלכך נוטלים לידים",
+   "literal": "the back, and they make the hands tamei; therefore one washes the hands",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "תחלה שלא יטמאו את אחורי הכוס ולמאי",
+   "literal": "first, so that they do not make the back of the cup tamei. And for what",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "דחיישי ב\"ה מחמת אחוריו לאו חששא הוא",
+   "literal": "Beis Hillel are concerned because of its back, it is not a concern,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 39,
+   "he": "דהא אסור לאשתמושי ביה:",
+   "literal": "for it is forbidden to use it.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וב\"ה סברי מותר להשתמש בו – הלכך",
+   "literal": "And Beis Hillel hold it is permitted to use it – therefore",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "לחששא דידן איכא למיחש אבל לחששא דידכו",
+   "literal": "for our concern there is reason to be concerned, but for your concern",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 22,
+   "he": "ליכא למיחש דלא איכפת לן אם יטמאו אחוריו:",
+   "literal": "there is no reason to be concerned, for we do not care if its back becomes tamei.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הא עדיפא – למזוג הכוס תחלה ואח\"כ",
+   "literal": "This is preferable – to mix the cup first and afterward",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "נט\"י תכף לסעודה ולא אתיא חששא דניצוצות",
+   "literal": "the washing of the hands immediately before the meal; and the concern of drops does not arise,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "ומפקעה הלכתא וזו מהלכות סעודה היא:",
+   "literal": "and it removes the halacha, and this is one of the laws of the meal.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "משקין שבמפה – שמא יהא משקה טופח",
+   "literal": "The liquids in the cloth – lest there be liquid moist",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "עליה מחמת נגוב הידים ויחזרו ויטמאו את",
+   "literal": "on it from the drying of the hands, and they will in turn make",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "הידים כשיקנח בה תמיד בתוך הסעודה:",
+   "literal": "the hands tamei when he wipes with it constantly during the meal.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ונטמייה כסת למפה – בלא משקים:",
+   "literal": "But let the pillow make the cloth tamei – without liquids.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אין כלי – שאינו אב הטומאה מטמא",
+   "literal": "A vessel does not – that is not an av hatumah make tamei",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "כלים ולא אדם והוא יזהר שלא יגעו",
+   "literal": "vessels nor a person; and he should be careful that his hands not touch",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "ידיו בכסת אם ראשונה היא לטומאה:",
+   "literal": "the pillow, if it is first degree of tumah.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מחמת שלחן – כדמפרש לקמיה דסברי ב\"ה",
+   "literal": "Because of the table – as it explains below, that Beis Hillel hold",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "מותר להשתמש בשלחן שני:",
+   "literal": "it is permitted to use a table of second degree.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "משום אוכלי תרומה – שהשני פוסל את התרומה:",
+   "literal": "Because of those who eat terumah – for the second disqualifies terumah.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אפילו הכי הא עדיפא – לחוש שמא",
+   "literal": "Even so, this is preferable – to be concerned lest",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אירע מקרה שישתמשו בשלחן שני ולא יניחנה",
+   "literal": "it happen that they use a table of second degree, and he not place it",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "על גבי השלחן שלא תטמא את האוכלין",
+   "literal": "on the table, so that it not make the foods tamei",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "מחמת משקין שבה מלחוש שלא תטמא מחמת",
+   "literal": "because of the liquids in it, than to be concerned that it not become tamei because of",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 33,
+   "he": "כסת ותחזור ותטמא את הידים:",
+   "literal": "the pillow and in turn make the hands tamei.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "מפסיד את האוכלין – שמים אחרונים נתזין עליהם ונמאסים:",
+   "literal": "He wastes the food – for the last waters splash onto them and they become repulsive.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג בתוספתא בה\"א אם שמש ת\"ח הוא",
+   "literal": "This is the reading in the Tosefta: Beis Hillel say: if the attendant is a Torah scholar,",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "נוטל פירורין שיש בהן כזית ומניח פירורין",
+   "literal": "he takes crumbs that have a kezayis and leaves crumbs",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 17,
+   "he": "שאין בהם כזית:",
+   "literal": "that do not have a kezayis.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מתני איפכא – מפיך בהך סיפא דב\"ש",
+   "literal": "The Mishnah teaches the reverse – he reverses in this latter clause that of Beis Shammai",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 15,
+   "he": "לב\"ה ודב\"ה לב\"ש וקבע בהא נמי הלכה כב\"ה:",
+   "literal": "to Beis Hillel and that of Beis Hillel to Beis Shammai, and established in this too the halacha like Beis Hillel.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "וא\"ר יוחנן – גרסי':",
+   "literal": "And Rabbi Yochanan said – is our reading.",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "דברא משמע – לשעבר ויפה לאומרו שעל",
+   "literal": "\"Bara\" implies – the past, and it is proper to say it, for over",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "בריית האור שברא בששת ימי בראשית משבחין",
+   "literal": "the creation of the light that He created in the six days of creation we praise",
+   "note": ""
+  },
+  {
+   "id": "27_0.2",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 14,
+   "to": 23,
+   "he": "אותו לפי שבמו\"ש נברא כדאמרינן בפסחים (פ\"ד דף נד.):",
+   "literal": "Him, since it was created on Motzaei Shabbos, as we say in Pesachim (chapter 4, page 54a).",
+   "note": ""
+  },
+  {
+   "id": "27_1.0",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "בורא – דבר שהוא בורא תמיד והא",
+   "literal": "\"Borei\" – a thing that He creates constantly, and this",
+   "note": ""
+  },
+  {
+   "id": "27_1.1",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 7,
+   "to": 13,
+   "he": "לא שייכא הכא שהרי כבר נברא:",
+   "literal": "does not apply here, for it was already created.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "הרבה מאורות – שלהבת אדומה לבנה וירקרקת:",
+   "literal": "Many lights – flame red, white and greenish.",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "משום דלא שבת – ממלאכת עבירה שהעובד",
+   "literal": "Because it did not rest – from work of transgression, for the idolater",
+   "note": ""
+  },
+  {
+   "id": "29_0.1",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "כוכבים עושה מלאכה לאורו ותניא לקמן אור",
+   "literal": "does work by its light; and it was taught below: a light",
+   "note": ""
+  },
+  {
+   "id": "29_0.2",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 14,
+   "to": 23,
+   "he": "שלא שבת אין מברכין עליו הואיל ונעבדה בו עבירה:",
+   "literal": "that did not rest one does not bless over it, since a transgression was done with it.",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 6,
+   "he": "במסבת עובדי כוכבים – לאכילה לסעודה:",
+   "literal": "At a gathering of idolaters – for eating, for a meal.",
+   "note": ""
+  }
+ ]
+}

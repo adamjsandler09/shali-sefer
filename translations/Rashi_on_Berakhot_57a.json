@@ -1,0 +1,634 @@
+{
+ "ref": "Rashi on Berakhot 57a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "דמסרג – שיש לו אוכף על גביו יפה:",
+   "literal": "That is saddled – that has a nice saddle on its back.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "נס נעשה לו – נו\"ן כנגד נו\"ן",
+   "literal": "A miracle (nes) was done for him – nun corresponding to nun,",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "וכגון שראה השם כתוב:",
+   "literal": "and where he saw the name written.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "חנינא – נוני\"ן הרבה נסים רבים:",
+   "literal": "Chanina – many nuns, many miracles.",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והני מילי בכתבא – אכולהו קאי שראה",
+   "literal": "And these words are in writing – it refers to all of them: that he saw",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "הונא או חנינא או תיבה זו של",
+   "literal": "\"Huna\" or \"Chanina\" or this word of",
+   "note": ""
+  },
+  {
+   "id": "0_3.2",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "הספד כתובה דמשמע חסו עליו ופדאוהו:",
+   "literal": "\"hesped\" written, which implies \"they had pity on him and redeemed him\".",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דלא סיים – שנעור משנתו קודם שנסתלק",
+   "literal": "That he did not finish – that he woke from his sleep before he departed;",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "סימן הוא שסמוך אצל הקב\"ה:",
+   "literal": "it is a sign that he is near to the Holy One, blessed be He.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מובטח לו שהוא בן העולם הבא –",
+   "literal": "He is assured that he is a son of the World to Come –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 16,
+   "he": "ונוטל חלקו וחלק חברו בגן עדן דדמי לאשת איש:",
+   "literal": "and takes his portion and the portion of his fellow in Gan Eden, for it is similar to a married woman.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "פלגי – רמונים שנחלקו:",
+   "literal": "Halves – pomegranates that were split.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "יצפה לתורה – שנאמר אשקך מיין הרקח היינו תורה:",
+   "literal": "He should await Torah – as it says \"I would give you to drink of spiced wine\", that is Torah.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "מעסיס רמוני – הנמצץ מן הרמונים:",
+   "literal": "\"From the juice of my pomegranates\" – what is squeezed from the pomegranates.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "נכסיו מצליחין – כהדס זה שעליו משולשים",
+   "literal": "His property succeeds – like this myrtle whose leaves are in threes,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "זה על זה כמין קליעה:",
+   "literal": "this over this, like a kind of braid.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "בכנייהו – על כנם במקומם במחובר:",
+   "literal": "On their stands – on their base, in their place, attached.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הוי ראש ישיבה – שמכריז ומצוה לרבים:",
+   "literal": "He will be a Rosh Yeshivah – who announces and commands to the many.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אני ראיתיה וכו' – ועל כן נעשיתי",
+   "literal": "I saw it etc. – and therefore I became",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "ראש ישיבה במתא מחסיא:",
+   "literal": "Rosh Yeshivah in Masa Mechasya.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "תרביצא – גינה א\"נ בהמ\"ד תרביצא נאה",
+   "literal": "Tarbitza – a garden; alternatively a fine beis midrash, a tarbitza;",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "וגילה נוטריקון של תרנגול:",
+   "literal": "and \"gilah\" is an acronym of \"tarnegol\".",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "תלויה בקשתו – בספק כביצים הללו שהאוכל סתום בם:",
+   "literal": "His request is suspended – in doubt, like these eggs in which the food is closed.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "נשתברו – נתגלה האוכל:",
+   "literal": "They broke – the food was revealed.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "וינחם אל מחוז – היינו כרך:",
+   "literal": "\"And He led them to the desired haven (machoz)\" – that is a city.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "חפצם – סימן הוא להיות חפציו נעשים:",
+   "literal": "Their desire – it is a sign that his desires will be done.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "המגלח – סימן גדולה ותפארת היא לו",
+   "literal": "One who shaves – it is a sign of greatness and glory for him,",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "כמו ויגלח ויחלף וגו' (בראשית מא):",
+   "literal": "like \"and he shaved and changed\" etc. (Bereshit 41).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "בעריבה – בספינה:",
+   "literal": "In a trough – in a ship.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "דמדלי – שהולכת בגובה של ים:",
+   "literal": "That rises – that goes on the height of the sea.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "הנפנה – סימן הוא שסרחונו וגנותו נפרש ויוצא מעליו:",
+   "literal": "One who relieves himself – it is a sign that his stench and his disgrace separate and leave him.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "והוא דלא קנח – שלא המאיס ידיו:",
+   "literal": "And that is where he did not wipe – that he did not soil his hands.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "בבבל עומד בלא חטא – לפי שחו\"ל",
+   "literal": "In Bavel, standing without sin – since outside the land",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אין לה זכיות אלא עון יש בישיבתה",
+   "literal": "has no merits, but there is sin in dwelling in it,",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 20,
+   "he": "וזה עומד ערום בלא אותם עונות:",
+   "literal": "and this one stands naked without those sins.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "בא\"י – שהרבה מצות תלויות בה וזה",
+   "literal": "In Eretz Yisrael – for many mitzvos depend on it, and this",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "העומד ערום סימן שהוא ערום ממצותיה:",
+   "literal": "one standing naked is a sign that he is naked of its mitzvos.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "הנתפש לסרדיוט – שומרין אותו שלא יברח",
+   "literal": "One who is seized by a soldier – they guard him so that he not flee;",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "אלמא סימן שמירה הוא ששומרים אותו מידי היזק:",
+   "literal": "evidently it is a sign of guarding, that they guard him from any harm.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אגם – שיש בו קנים גדולים וקטנים",
+   "literal": "A marsh – that has large and small reeds",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "וסמוכים זה לזה סימן לראש ישיבה שהגדולים",
+   "literal": "and close to each other; a sign of a Rosh Yeshivah, that the great",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 23,
+   "he": "והקטנים מתקבצים יחד קבוץ גדול ובאים לשמוע דרשה מפיו:",
+   "literal": "and the small gather together in a great gathering and come to hear a derashah from his mouth.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "יער – אילנות גדולים ואינן סמוכים זה",
+   "literal": "A forest – large trees, and they are not close to each other;",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "לזה אף זה סימן לראש לתלמידי הרב",
+   "literal": "this too is a sign of a head for the students of the Rav,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "והוא ראש לבני כלה שמפרש לתלמידים שמועתם",
+   "literal": "and he is a head for the members of the kallah, who explains to the students their teaching",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "אחר שעמד הרב והם מחזרין על שמועתם",
+   "literal": "after the Rav stood up, and they review their teaching;",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "ויש תלמידים שלא יבינו בדברי הרב ככל",
+   "literal": "and there are students who will not understand the words of the Rav as much",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 35,
+   "to": 39,
+   "he": "הצורך וזה מבינה להם:",
+   "literal": "as needed, and this one makes them understand it.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "תלי טבלא – נראה לו שהיה זוג",
+   "literal": "A bell hung – it appeared to him that there was a bell",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "וענבל תלוי בצוארו ומשמיע קול והוא סימן",
+   "literal": "and clapper hung on his neck and making a sound, and it is a sign",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 19,
+   "he": "לראש ישיבה שמשמיע קול לרבים:",
+   "literal": "of a Rosh Yeshivah, who makes his voice heard to the many.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ונבחי בה נבוחי – קשקשתי בה בקול:",
+   "literal": "And I barked with it barks – I rang it with a sound.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "עונותיו מחולין לו – לפי שהעונות קרויין",
+   "literal": "His sins are forgiven him – since sins are called",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אדומים שנאמר אם יאדימו כתולע (ישעיהו א׳:י״ח)",
+   "literal": "red, as it says \"if they are red like crimson\" (Yeshayahu 1:18),",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 23,
+   "he": "ואומר נכתם עונך (ירמיהו ב׳:כ״ב) וסימן הוא שפורשין ממנו:",
+   "literal": "and it says \"your sin is stained\" (Yirmeyahu 2:22), and it is a sign that they separate from him.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "פרנסתו מזומנת – כנחש שעפר לחמו ומצוי",
+   "literal": "His livelihood is ready – like the snake, whose bread is dust and it is available",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "לו בכל מקום:",
+   "literal": "to it in every place.",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 3,
+   "he": "הרגו – לנחש:",
+   "literal": "He killed it – the snake.",
+   "note": ""
+  },
+  {
+   "id": "19_2.0",
+   "unit": "19_2",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "כל שכן שנכפלה לו – שהרי נתגבר עליו:",
+   "literal": "All the more so that it was doubled for him – for he overpowered it.",
+   "note": ""
+  },
+  {
+   "id": "19_3.0",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ולא היא – אלא רב ששת דורש",
+   "literal": "But it is not so – rather Rav Sheshes expounded",
+   "note": ""
+  },
+  {
+   "id": "19_3.1",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 7,
+   "to": 11,
+   "he": "להנאתו לפתור חלומו לטובה:",
+   "literal": "for his own benefit, to interpret his dream for good.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "יש שותהו כו' – לפיכך אין לעמוד על פתרונו:",
+   "literal": "There is one who drinks it etc. – therefore one cannot determine its interpretation.",
+   "note": ""
+  }
+ ]
+}

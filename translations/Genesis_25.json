@@ -1,0 +1,574 @@
+{
+ "ref": "Genesis 25",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "ויסף אברהם ויקח אשה ושמה קטורה",
+   "literal": "And Avraham continued, and he took a wife, and her name was Keturah.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "ותלד לו אתזמרן ואתיקשן ואתמדן ואתמדין ואתישבק ואתשוח",
+   "literal": "And she bore to him Zimran and Yokshan and Medan and Midyan and Yishbak and Shuach.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויקשן ילד אתשבא ואתדדן ובני דדן היו",
+   "literal": "And Yokshan begot Sheva and Dedan; and the sons of Dedan were",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "אשורם ולטושם ולאמים",
+   "literal": "Ashurim and Letushim and Leumim.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ובני מדין עיפה ועפר וחנך ואבידע ואלדעה",
+   "literal": "And the sons of Midyan: Eifah and Efer and Chanoch and Avida and Eldaah;",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "כלאלה בני קטורה",
+   "literal": "all these were the sons of Keturah.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 4,
+   "he": "ויתן אברהם אתכלאשרלו ליצחק",
+   "literal": "And Avraham gave all that he had to Yitzchak.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ולבני הפילגשים אשר לאברהם נתן אברהם מתנת",
+   "literal": "And to the sons of the concubines that Avraham had, Avraham gave gifts,",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "וישלחם מעל יצחק בנו בעודנו חי קדמה אלארץ קדם",
+   "literal": "and he sent them away from upon Yitzchak his son, while he was still alive, eastward to the land of the east.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה ימי שניחיי אברהם אשרחי מאת שנה",
+   "literal": "And these are the days of the years of the life of Avraham which he lived: a hundred years",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "ושבעים שנה וחמש שנים",
+   "literal": "and seventy years and five years.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ויגוע וימת אברהם בשיבה טובה זקן ושבע ויאסף אלעמיו",
+   "literal": "And Avraham expired and died in a good old age, old and satisfied, and he was gathered to his people.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויקברו אתו יצחק וישמעאל בניו אלמערת המכפלה",
+   "literal": "And Yitzchak and Yishmael his sons buried him in the cave of the Machpelah,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "אלשדה עפרן בןצחר החתי אשר עלפני ממרא",
+   "literal": "in the field of Efron the son of Tzochar the Chitti, which is before Mamre,",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "השדה אשרקנה אברהם מאת בניחת שמה קבר",
+   "literal": "the field which Avraham bought from the sons of Ches; there was buried",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "אברהם ושרה אשתו",
+   "literal": "Avraham, and Sarah his wife.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי אחרי מות אברהם ויברך אלהים אתיצחק",
+   "literal": "And it was after the death of Avraham, and Elokim blessed Yitzchak",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "בנו וישב יצחק עםבאר לחי ראי {פ}",
+   "literal": "his son; and Yitzchak dwelt by Be'er Lachai Ro'i.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה תלדת ישמעאל בןאברהם אשר ילדה הגר",
+   "literal": "And these are the generations of Yishmael the son of Avraham, whom bore Hagar",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "המצרית שפחת שרה לאברהם",
+   "literal": "the Mitzri, the maidservant of Sarah, to Avraham.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה שמות בני ישמעאל בשמתם לתולדתם בכר",
+   "literal": "And these are the names of the sons of Yishmael, by their names, by their generations: the firstborn",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "ישמעאל נבית וקדר ואדבאל ומבשם",
+   "literal": "of Yishmael, Nevayos, and Kedar and Adbe'el and Mivsam,",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "ומשמע ודומה ומשא",
+   "literal": "and Mishma and Dumah and Massa,",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "חדד ותימא יטור נפיש וקדמה",
+   "literal": "Chadad and Teima, Yetur, Nafish, and Kedmah.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אלה הם בני ישמעאל ואלה שמתם בחצריהם",
+   "literal": "These are the sons of Yishmael, and these are their names, in their open towns",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "ובטירתם שניםעשר נשיאם לאמתם",
+   "literal": "and in their fortresses, twelve princes of their nations.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה שני חיי ישמעאל מאת שנה ושלשים",
+   "literal": "And these are the years of the life of Yishmael: a hundred years and thirty",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "שנה ושבע שנים ויגוע וימת ויאסף אלעמיו",
+   "literal": "years and seven years; and he expired and died, and he was gathered to his people.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וישכנו מחוילה עדשור אשר עלפני מצרים באכה",
+   "literal": "And they dwelt from Chavilah until Shur, which is before Mitzrayim, as you come",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "אשורה עלפני כלאחיו נפל {פ}",
+   "literal": "toward Ashur; upon the face of all his brothers he fell.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה תולדת יצחק בןאברהם אברהם הוליד אתיצחק",
+   "literal": "And these are the generations of Yitzchak the son of Avraham: Avraham begot Yitzchak.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי יצחק בןארבעים שנה בקחתו אתרבקה בתבתואל",
+   "literal": "And Yitzchak was a son of forty years when he took Rivkah, the daughter of Besuel",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 15,
+   "he": "הארמי מפדן ארם אחות לבן הארמי לו לאשה",
+   "literal": "the Arami, from Paddan Aram, the sister of Lavan the Arami, to him for a wife.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויעתר יצחק ליהוה לנכח אשתו כי עקרה",
+   "literal": "And Yitzchak entreated Hashem opposite his wife, because barren",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "הוא ויעתר לו יהוה ותהר רבקה אשתו",
+   "literal": "she was; and Hashem was entreated by him, and Rivkah his wife conceived.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויתרצצו הבנים בקרבה ותאמר אםכן למה זה",
+   "literal": "And the children struggled within her, and she said, If so, why is this",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 11,
+   "he": "אנכי ותלך לדרש אתיהוה",
+   "literal": "I? And she went to inquire of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה לה שני (גיים) [גוים] בבטנך",
+   "literal": "And Hashem said to her, Two nations are in your womb,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "ושני לאמים ממעיך יפרדו ולאם מלאם יאמץ",
+   "literal": "and two peoples from your innards shall be separated; and people than people shall be stronger,",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "ורב יעבד צעיר",
+   "literal": "and the elder shall serve the younger.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 6,
+   "he": "וימלאו ימיה ללדת והנה תומם בבטנה",
+   "literal": "And her days to give birth were filled, and behold, twins were in her womb.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "ויצא הראשון אדמוני כלו כאדרת שער ויקראו שמו עשו",
+   "literal": "And the first came out ruddy, all of him like a cloak of hair; and they called his name Esav.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ואחריכן יצא אחיו וידו אחזת בעקב עשו",
+   "literal": "And afterwards his brother came out, and his hand was holding the heel of Esav;",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 15,
+   "he": "ויקרא שמו יעקב ויצחק בןששים שנה בלדת אתם",
+   "literal": "and he called his name Yaakov; and Yitzchak was a son of sixty years when she bore them.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויגדלו הנערים ויהי עשו איש ידע ציד",
+   "literal": "And the lads grew up, and Esav was a man who knew hunting,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "איש שדה ויעקב איש תם ישב אהלים",
+   "literal": "a man of the field; and Yaakov was a wholesome man, dwelling in tents.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "ויאהב יצחק אתעשו כיציד בפיו ורבקה אהבת אתיעקב",
+   "literal": "And Yitzchak loved Esav, for game was in his mouth; and Rivkah loved Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 8,
+   "he": "ויזד יעקב נזיד ויבא עשו מןהשדה והוא עיף",
+   "literal": "And Yaakov cooked a stew, and Esav came from the field, and he was tired.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר עשו אליעקב הלעיטני נא מןהאדם האדם",
+   "literal": "And Esav said to Yaakov, Let me gulp, please, from the red, the red,",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "הזה כי עיף אנכי עלכן קראשמו אדום",
+   "literal": "this, for I am tired; therefore his name was called Edom.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 6,
+   "he": "ויאמר יעקב מכרה כיום אתבכרתך לי",
+   "literal": "And Yaakov said, Sell, as of today, your birthright to me.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר עשו הנה אנכי הולך למות ולמהזה לי בכרה",
+   "literal": "And Esav said, Behold, I am going to die, and what is this birthright to me?",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב השבעה לי כיום וישבע לו",
+   "literal": "And Yaakov said, Swear to me as of today; and he swore to him,",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 10,
+   "he": "וימכר אתבכרתו ליעקב",
+   "literal": "and he sold his birthright to Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "ויעקב נתן לעשו לחם ונזיד עדשים ויאכל",
+   "literal": "And Yaakov gave to Esav bread and a stew of lentils, and he ate",
+   "note": ""
+  },
+  {
+   "id": "33.1",
+   "unit": "33",
+   "seg": 33,
+   "from": 7,
+   "to": 14,
+   "he": "וישת ויקם וילך ויבז עשו אתהבכרה {פ}",
+   "literal": "and drank and rose and went; and Esav despised the birthright.",
+   "note": ""
+  }
+ ]
+}

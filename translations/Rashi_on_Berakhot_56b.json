@@ -1,0 +1,454 @@
+{
+ "ref": "Rashi on Berakhot 56b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "שיראי דמלכא – מעילים של מלך:",
+   "literal": "The silks of the king – the robes of the king.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דאצטליק – נחלק לב' ודוגמתו בהעור והרוטב",
+   "literal": "That split – divided into two; and its example is in HaOr v'HaRotev",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "(דף קכד.) דצלקי מצלק:",
+   "literal": "(page 124a): \"tzalkei metzalek\".",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "יעצו עליך רעה – והם הלחיים פה",
+   "literal": "They will advise evil against you – and these are the cheeks, the mouth",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "שיעץ עליך רעה:",
+   "literal": "that advises evil against you.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "חרון אף – ניכר בחוטם שמתחמם ומוציא",
+   "literal": "Burning anger (charon af) – is recognizable in the nose, which heats up and emits",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הבל על כן הוא קרוי חרון אף:",
+   "literal": "breath; therefore it is called charon af.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "לא תצטרך למעשה ידיך – שתתעשר:",
+   "literal": "You will not need the work of your hands – for you will become rich.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "באדרותא מיתת – בכבוד ובהדר תמות:",
+   "literal": "In glory you will die – with honor and with splendor you will die.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אמו בעל – דומיא דשמן שהוא בתוך",
+   "literal": "He had relations with his mother – similar to the oil that is inside",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "הזית השקה את אמו:",
+   "literal": "the olive: he watered its mother.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "קטיף לי כוכבא – עקרתי כוכב בחלום:",
+   "literal": "I plucked a star – I uprooted a star in a dream.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "גנבת – שנמשלו לכוכבים:",
+   "literal": "You stole – for they are compared to stars.",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "טונא דאסא – טולא דאסא:",
+   "literal": "The shade of a myrtle – the shade of a myrtle.",
+   "note": ""
+  },
+  {
+   "id": "3_4.0",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "נערה המאורסה – היו רגילין לעשות לה",
+   "literal": "An arusah maiden – they were accustomed to make for her",
+   "note": ""
+  },
+  {
+   "id": "3_4.1",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "חופה של הדס בכניסתה לחופה וקורין לה",
+   "literal": "a canopy of myrtle at her entering to the chuppah, and they call it",
+   "note": ""
+  },
+  {
+   "id": "3_4.2",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "הינומא כדאמרינן בכתובות (דף טו:)",
+   "literal": "\"hinuma\", as we say in Kesubos (page 15b):",
+   "note": ""
+  },
+  {
+   "id": "3_4.3",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 19,
+   "to": 23,
+   "he": "שיצאתה בהינומא וראשה פרוע:",
+   "literal": "that she went out with a hinuma and her head uncovered.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "שכבי משלחת – מתים הפשטת:",
+   "literal": "You stripped the dead – you stripped the dead.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אם כן – דלית לך התם נכסי",
+   "literal": "If so – that you have no property there,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "ואבוך לא שכיב התם:",
+   "literal": "and your father did not die there.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "קפא – דאמרי לך היא כשורא שבלשון",
+   "literal": "Kapa – that they told you is a beam, for in the language of",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "פרס ויון קורין לכשורא קפא:",
+   "literal": "Persia and Greece they call a beam \"kapa\".",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דיקא – הוא עשרה שבלשון יוני קורין",
+   "literal": "Deka – is ten, for in the Greek language they call",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לעשרה דיקא והכי אמרי לך יש לך",
+   "literal": "ten \"deka\"; and so they told you: you have",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "ממון בקורה עשירית:",
+   "literal": "money in the tenth beam.",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "דריש עשרה – קורה שבראש עשרה:",
+   "literal": "At the head of ten – the beam that is at the head of ten.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "שלש שלומות הם – שלש חלומות המבשרים שלום:",
+   "literal": "There are three shaloms – three dreams that announce peace.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ופרשו כאשר בסיר – אלמא פורענותא היא:",
+   "literal": "\"And they split it as in a pot\" – evidently it is punishment.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ובכל קנינך – לשון מרובה הוא אף",
+   "literal": "\"And with all your acquisitions (kinyancha)\" – it is an expression of much: even",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "קנים הרבה קנה של בינה הוא:",
+   "literal": "many reeds (kanim); it is the reed of understanding.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "קרא קורא קירא קניא – קרא דלעת",
+   "literal": "Kara, kora, kira, kanya – kara is a gourd,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "כדאמרינן לקמן הרואה דלועין בחלום ירא שמים",
+   "literal": "as we say below: one who sees gourds in a dream is God-fearing;",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "הוא לשון דלו עיני למרום (ישעיהו ל״ח:י״ד):",
+   "literal": "it is an expression of \"my eyes are lifted (dalu) on high\" (Yeshayahu 38:14).",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "קורא – רך הגדל בענפי הדקל בכל",
+   "literal": "Kora – the soft part that grows in the branches of the palm every",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "שנה כדרך שאר אילנות ולשנה שניה הוא",
+   "literal": "year, in the manner of other trees, and in the second year it",
+   "note": ""
+  },
+  {
+   "id": "13_2.2",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 14,
+   "to": 17,
+   "he": "מתקשה ונעשה עץ:",
+   "literal": "hardens and becomes wood.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "קירא – שעוה:",
+   "literal": "Kira – wax.",
+   "note": ""
+  },
+  {
+   "id": "13_4.0",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "קניא – קנה:",
+   "literal": "Kanya – a reed.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "האוכל מבשרו – בחלום:",
+   "literal": "One who eats of his own flesh – in a dream.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "בין ברדוף – כשהוא רץ:",
+   "literal": "Whether in chasing – when he runs.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "גם עלה – קרוב לנוטריקון של גמל:",
+   "literal": "\"Also bring up (gam aloh)\" – it is close to an acronym of \"gamal\".",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "פלא נעשה לו – כמו שנעשה לפינחס",
+   "literal": "A wonder was done for him – as was done for Pinchas,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 11,
+   "he": "כדאמרינן בסנהדרין (דף פב:):",
+   "literal": "as we say in Sanhedrin (page 82b).",
+   "note": ""
+  }
+ ]
+}

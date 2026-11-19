@@ -1,0 +1,514 @@
+{
+ "ref": "Tosafot on Berakhot 11b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ורבנן אמרי אהבת עולם וכו' - הלכך",
+   "literal": "And the Rabbanan say Ahavas Olam, etc. – therefore",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "תקינו לומר בשחרית אהבה רבה ובערבית אהבת עולם:",
+   "literal": "they instituted to say at Shacharis Ahavah Rabbah and at Maariv Ahavas Olam:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שכבר נפטר באהבה רבה - עד הלכך",
+   "literal": "For he was already exempted with Ahavah Rabbah – until \"therefore",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "נימרינהו לכולהו. בירושלמי יש הא דאמרי' שכבר",
+   "literal": "let us say all of them.\" In the Yerushalmi there is: that which we say, that he was already",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "נפטר באהבה רבה והוא ששנה על אתר",
+   "literal": "exempted with Ahavah Rabbah, that is where he learned on the spot,",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 27,
+   "he": "פירוש לאלתר שלמד מיד באותו מקום.",
+   "literal": "meaning immediately, that he learned right away in that place.",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 27,
+   "to": 34,
+   "he": "ונשאל להרב ר' יצחק כגון אנו שאין",
+   "literal": "And the Rav, Rabbi Yitzchak, was asked: such as us, who do not",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 34,
+   "to": 41,
+   "he": "אנו לומדין מיד לאחר תפלת השחר שאנו",
+   "literal": "learn immediately after the Tefillah of Shacharis, for we are",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 41,
+   "to": 48,
+   "he": "טרודין והולכים כך בלא למוד עד אמצע",
+   "literal": "busy and go on thus without learning until the middle",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 48,
+   "to": 55,
+   "he": "היום או יותר אמאי אין אנו מברכין",
+   "literal": "of the day or more, why do we not make",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 55,
+   "to": 62,
+   "he": "ברכת התורה פעם אחרת כשאנו מתחילין ללמוד.",
+   "literal": "the berachah of the Torah another time when we begin to learn?",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 62,
+   "to": 69,
+   "he": "והשיב ר\"י דלא קיימא לן כאותו ירושלמי",
+   "literal": "And the Ri answered that we do not hold like that Yerushalmi,",
+   "note": ""
+  },
+  {
+   "id": "9_0.10",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 69,
+   "to": 76,
+   "he": "הואיל וגמר' שלנו לא אמרו ואין צריך",
+   "literal": "since our Gemara did not say it, and one does not need",
+   "note": ""
+  },
+  {
+   "id": "9_0.11",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 76,
+   "to": 83,
+   "he": "לאלתר ללמוד. ועוד אפי' לפי הירושלמי דוקא",
+   "literal": "to learn immediately. And furthermore, even according to the Yerushalmi, specifically",
+   "note": ""
+  },
+  {
+   "id": "9_0.12",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 83,
+   "to": 90,
+   "he": "אהבה רבה דלא הוי עיקר ברכה לברכת",
+   "literal": "Ahavah Rabbah, which is not the main berachah for the berachah",
+   "note": ""
+  },
+  {
+   "id": "9_0.13",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 90,
+   "to": 97,
+   "he": "התורה דעיקר אהבה רבה לק\"ש נתקן ובשביל",
+   "literal": "of the Torah, for Ahavah Rabbah was mainly instituted for Kriyas Shema, and through",
+   "note": ""
+  },
+  {
+   "id": "9_0.14",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 97,
+   "to": 104,
+   "he": "היא אינו נפטר מברכת התורה אלא אם",
+   "literal": "it he is not exempted from the berachah of the Torah unless",
+   "note": ""
+  },
+  {
+   "id": "9_0.15",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 104,
+   "to": 111,
+   "he": "ילמוד מיד וגם לא יעשה היסח הדעת.",
+   "literal": "he learns immediately and also does not divert his mind.",
+   "note": ""
+  },
+  {
+   "id": "9_0.16",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 111,
+   "to": 118,
+   "he": "אבל ברכת אשר בחר בנו וברכת לעסוק",
+   "literal": "But the berachah of Asher Bachar Banu and the berachah of La'asok",
+   "note": ""
+  },
+  {
+   "id": "9_0.17",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 118,
+   "to": 125,
+   "he": "בדברי תורה שהן עיקר לברכת התורה פוטרת",
+   "literal": "B'Divrei Torah, which are the main ones for the berachah of the Torah, exempt",
+   "note": ""
+  },
+  {
+   "id": "9_0.18",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 125,
+   "to": 132,
+   "he": "כל היום. וא\"ת מאי שנא מסוכה שצריך",
+   "literal": "the whole day. And if you will say, how is it different from sukkah, that one needs",
+   "note": ""
+  },
+  {
+   "id": "9_0.19",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 132,
+   "to": 139,
+   "he": "לברך על כל סעודה וסעודה לישב בסוכה.",
+   "literal": "to make the berachah \"to sit in the sukkah\" at each and every meal?",
+   "note": ""
+  },
+  {
+   "id": "9_0.20",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 139,
+   "to": 146,
+   "he": "וי\"ל דשאני תורה שאינו מייאש דעתו דכל",
+   "literal": "And one can say, Torah is different, for he does not give up his mind, for every",
+   "note": ""
+  },
+  {
+   "id": "9_0.21",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 146,
+   "to": 153,
+   "he": "שעה אדם מחוייב ללמוד דכתיב והגית בו",
+   "literal": "hour a person is obligated to learn, as it is written, \"and you shall meditate in it",
+   "note": ""
+  },
+  {
+   "id": "9_0.22",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 153,
+   "to": 160,
+   "he": "יומם ולילה והוי כמו יושב כל היום",
+   "literal": "day and night,\" and it is like one who sits the whole day",
+   "note": ""
+  },
+  {
+   "id": "9_0.23",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 160,
+   "to": 167,
+   "he": "בלא הפסק. אבל אכילה בסוכה יש שעה",
+   "literal": "without interruption. But eating in the sukkah has a fixed",
+   "note": ""
+  },
+  {
+   "id": "9_0.24",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 167,
+   "to": 174,
+   "he": "קבועה. וא\"ת מפני מה אין אנו מברכין",
+   "literal": "time. And if you will say, for what reason do we not make a berachah",
+   "note": ""
+  },
+  {
+   "id": "9_0.25",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 174,
+   "to": 181,
+   "he": "לישן בסוכה. וי\"ל דברכה דאכילה שמברכין לישב",
+   "literal": "to sleep in the sukkah? And one can say, the berachah of eating, that they bless \"to sit,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.26",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 181,
+   "to": 188,
+   "he": "פוטרתו. א\"נ משום שמא לא יישן והוי",
+   "literal": "exempts it. Alternatively, because perhaps he will not sleep, and it will be",
+   "note": ""
+  },
+  {
+   "id": "9_0.27",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 188,
+   "to": 195,
+   "he": "ברכה לבטלה שהרי אין בידו לישן כל",
+   "literal": "a berachah in vain, for it is not in his hand to sleep whenever",
+   "note": ""
+  },
+  {
+   "id": "9_0.28",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 195,
+   "to": 202,
+   "he": "שעה שירצה. והיה אומר ר\"ת כשאדם עומד",
+   "literal": "he wants. And Rabbeinu Tam would say, when a person gets up",
+   "note": ""
+  },
+  {
+   "id": "9_0.29",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 202,
+   "to": 209,
+   "he": "ממטתו בלילה (בשחרית) ללמוד שא\"צ לברך ברכת",
+   "literal": "from his bed at night (in the morning) to learn, that he does not need to make the berachah",
+   "note": ""
+  },
+  {
+   "id": "9_0.30",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 209,
+   "to": 216,
+   "he": "התורה מפני שברכת התורה של אתמול שחרית",
+   "literal": "of the Torah, because the berachah of the Torah of yesterday morning",
+   "note": ""
+  },
+  {
+   "id": "9_0.31",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 216,
+   "to": 222,
+   "he": "פוטרת עד שחרית אחרת ולא נהירא.",
+   "literal": "exempts until the next morning; and this is not clear.",
+   "note": ""
+  },
+  {
+   "id": "9_0.32",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 222,
+   "to": 229,
+   "he": "והצרפתים נהגו לומר פסוקים וברכת כהנים וגם",
+   "literal": "And the French were accustomed to say verses and Birkas Kohanim, and also",
+   "note": ""
+  },
+  {
+   "id": "9_0.33",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 229,
+   "to": 236,
+   "he": "אלו דברים שאין להם שיעור שהיא משנה",
+   "literal": "\"Eilu devarim she'ein lahem shiur,\" which is a Mishnah",
+   "note": ""
+  },
+  {
+   "id": "9_0.34",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 236,
+   "to": 243,
+   "he": "(פ\"א דפאה) ואלו דברים שאדם אוכל פירותיהן",
+   "literal": "(chapter 1 of Pe'ah), and \"Eilu devarim she'adam ochel peiroseihem,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.35",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 243,
+   "to": 249,
+   "he": "כו' שהיא ברייתא (מס' שבת קכז.)",
+   "literal": "etc., which is a baraita (Tractate Shabbos 127a),",
+   "note": ""
+  },
+  {
+   "id": "9_0.36",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 249,
+   "to": 255,
+   "he": "מפני הירושלמי דבעי שילמוד על אתר.",
+   "literal": "because of the Yerushalmi, which requires that he learn on the spot.",
+   "note": ""
+  },
+  {
+   "id": "9_0.37",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 255,
+   "to": 260,
+   "he": "אבל א\"צ כמו שכתבתי כבר:",
+   "literal": "But it is not necessary, as I have already written:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג ברוך אתה ה' המלמד תורה לעמו",
+   "literal": "This is the reading: Blessed are You, Hashem, who teaches Torah to His people",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "ישראל - אבל לא גרס למדני חקיך",
+   "literal": "Israel – but he does not read \"teach me Your statutes,\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "שאין זו ברכה אלא בקשה שאמר דוד:",
+   "literal": "for this is not a berachah but a request that David said:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "וברכת כהנים - ואין זה דוכן שהרי",
+   "literal": "And Birkas Kohanim – and this is not the duchan, for",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "לא היו עומדים לדוכן עד לאחר הקטרת",
+   "literal": "they would not stand on the duchan until after the burning",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 20,
+   "he": "אמורים דאמרי' בתענית (פ\"ד ד' כו:)",
+   "literal": "of the emurim, as we say in Taanis (chapter 4, 26b):",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 20,
+   "to": 27,
+   "he": "שלשה פעמים ביום הכהנים נושאין כפיהם וכו'",
+   "literal": "three times a day the kohanim lift their hands, etc.,",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 27,
+   "to": 34,
+   "he": "וא\"כ הוה ליה למתני ד' פעמים אחד",
+   "literal": "and if so, it should have taught four times, one",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 34,
+   "to": 41,
+   "he": "לפני הקטרה ואחד לאחר הקטרה אלא בלא",
+   "literal": "before the burning and one after the burning. Rather, without",
+   "note": ""
+  },
+  {
+   "id": "19_0.6",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 41,
+   "to": 49,
+   "he": "נשיאות כפים אמרו ברכת כהנים כמו שאנו אומרים:",
+   "literal": "lifting of the hands they said Birkas Kohanim, as we say it:",
+   "note": ""
+  }
+ ]
+}

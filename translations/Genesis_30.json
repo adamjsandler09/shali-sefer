@@ -1,0 +1,774 @@
+{
+ "ref": "Genesis 30",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ותרא רחל כי לא ילדה ליעקב ותקנא",
+   "literal": "And Rachel saw that she had not borne to Yaakov, and envied",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "רחל באחתה ותאמר אליעקב הבהלי בנים ואםאין מתה אנכי",
+   "literal": "Rachel her sister; and she said to Yaakov, Give me children, and if not, I am dead.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויחראף יעקב ברחל ויאמר התחת אלהים אנכי",
+   "literal": "And the anger of Yaakov was hot against Rachel, and he said, Am I in place of Elokim,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "אשרמנע ממך פריבטן",
+   "literal": "who has withheld from you fruit of the womb?",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר הנה אמתי בלהה בא אליה ותלד",
+   "literal": "And she said, Behold my maidservant Bilhah; come to her, and she will bear",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "עלברכי ואבנה גםאנכי ממנה",
+   "literal": "upon my knees, and I will be built, also I, from her.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ותתןלו אתבלהה שפחתה לאשה ויבא אליה יעקב",
+   "literal": "And she gave him Bilhah her maidservant for a wife, and Yaakov came to her.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ותהר בלהה ותלד ליעקב בן",
+   "literal": "And Bilhah conceived and bore to Yaakov a son.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר רחל דנני אלהים וגם שמע בקלי",
+   "literal": "And Rachel said, Elokim has judged me, and also He has heard my voice",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "ויתןלי בן עלכן קראה שמו דן",
+   "literal": "and has given me a son; therefore she called his name Dan.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "ותהר עוד ותלד בלהה שפחת רחל בן שני ליעקב",
+   "literal": "And she conceived again, and Bilhah the maidservant of Rachel bore a second son to Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר רחל נפתולי אלהים  נפתלתי עםאחתי",
+   "literal": "And Rachel said, Bonds of Elokim I have been bound with my sister;",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "גםיכלתי ותקרא שמו נפתלי",
+   "literal": "also I have prevailed; and she called his name Naftali.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ותרא לאה כי עמדה מלדת ותקח אתזלפה",
+   "literal": "And Leah saw that she had stood still from bearing, and she took Zilpah",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "שפחתה ותתן אתה ליעקב לאשה",
+   "literal": "her maidservant and gave her to Yaakov for a wife.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "ותלד זלפה שפחת לאה ליעקב בן",
+   "literal": "And Zilpah the maidservant of Leah bore to Yaakov a son.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "ותאמר לאה (בגד) [בא גד] ותקרא אתשמו גד",
+   "literal": "And Leah said, Good fortune has come; and she called his name Gad.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ותלד זלפה שפחת לאה בן שני ליעקב",
+   "literal": "And Zilpah the maidservant of Leah bore a second son to Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "ותאמר לאה באשרי כי אשרוני בנות ותקרא אתשמו אשר",
+   "literal": "And Leah said, In my happiness, for daughters will call me happy; and she called his name Asher.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וילך ראובן בימי קצירחטים וימצא דודאים בשדה",
+   "literal": "And Reuven went in the days of the wheat harvest, and he found dudaim in the field,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ויבא אתם אללאה אמו ותאמר רחל אללאה",
+   "literal": "and he brought them to Leah his mother; and Rachel said to Leah,",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 18,
+   "he": "תנינא לי מדודאי בנך",
+   "literal": "Give, please, to me from the dudaim of your son.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר לה המעט קחתך אתאישי ולקחת גם",
+   "literal": "And she said to her, Is it a small thing, your taking my husband, and to take also",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אתדודאי בני ותאמר רחל לכן ישכב עמך",
+   "literal": "the dudaim of my son? And Rachel said, Therefore he shall lie with you",
+   "note": ""
+  },
+  {
+   "id": "14.2",
+   "unit": "14",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "הלילה תחת דודאי בנך",
+   "literal": "tonight in exchange for the dudaim of your son.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא יעקב מןהשדה בערב ותצא לאה לקראתו",
+   "literal": "And Yaakov came from the field in the evening, and Leah went out toward him",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ותאמר אלי תבוא כי שכר שכרתיך בדודאי",
+   "literal": "and said, To me you shall come, for I have surely hired you with the dudaim",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 19,
+   "he": "בני וישכב עמה בלילה הוא",
+   "literal": "of my son; and he lay with her on that night.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "וישמע אלהים אללאה ותהר ותלד ליעקב בן חמישי",
+   "literal": "And Elokim listened to Leah, and she conceived and bore to Yaakov a fifth son.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר לאה נתן אלהים שכרי אשרנתתי שפחתי",
+   "literal": "And Leah said, Elokim has given my wage, because I gave my maidservant",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "לאישי ותקרא שמו יששכר",
+   "literal": "to my husband; and she called his name Yissachar.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "ותהר עוד לאה ותלד בןששי ליעקב",
+   "literal": "And Leah conceived again and bore a sixth son to Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר לאה זבדני אלהים  אתי זבד",
+   "literal": "And Leah said, Elokim has endowed me, me, a good",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "טוב הפעם יזבלני אישי כיילדתי לו ששה",
+   "literal": "endowment; this time my husband will dwell with me, for I have borne to him six",
+   "note": ""
+  },
+  {
+   "id": "19.2",
+   "unit": "19",
+   "seg": 19,
+   "from": 14,
+   "to": 18,
+   "he": "בנים ותקרא אתשמו זבלון",
+   "literal": "sons; and she called his name Zevulun.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "ואחר ילדה בת ותקרא אתשמה דינה",
+   "literal": "And afterwards she bore a daughter, and she called her name Dinah.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 8,
+   "he": "ויזכר אלהים אתרחל וישמע אליה אלהים ויפתח אתרחמה",
+   "literal": "And Elokim remembered Rachel, and Elokim listened to her, and He opened her womb.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ותהר ותלד בן ותאמר אסף אלהים אתחרפתי",
+   "literal": "And she conceived and bore a son, and she said, Elokim has gathered away my disgrace.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 9,
+   "he": "ותקרא אתשמו יוסף לאמר יסף יהוה לי בן אחר",
+   "literal": "And she called his name Yosef, saying, May Hashem add to me another son.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כאשר ילדה רחל אתיוסף ויאמר יעקב",
+   "literal": "And it was when Rachel had borne Yosef, and Yaakov said",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 12,
+   "he": "אללבן שלחני ואלכה אלמקומי ולארצי",
+   "literal": "to Lavan, Send me, and I will go to my place and to my land.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "תנה אתנשי ואתילדי אשר עבדתי אתך בהן",
+   "literal": "Give my wives and my children, for whom I have served you,",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "ואלכה כי אתה ידעת אתעבדתי אשר עבדתיך",
+   "literal": "and I will go; for you know my service with which I have served you.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו לבן אםנא מצאתי חן בעיניך",
+   "literal": "And Lavan said to him, If, please, I have found favor in your eyes,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 11,
+   "he": "נחשתי ויברכני יהוה בגללך",
+   "literal": "I have divined, and Hashem has blessed me because of you.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר נקבה שכרך עלי ואתנה",
+   "literal": "And he said, Specify your wage upon me, and I will give it.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו אתה ידעת את אשר עבדתיך",
+   "literal": "And he said to him, You know how I have served you,",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 11,
+   "he": "ואת אשרהיה מקנך אתי",
+   "literal": "and how your cattle have been with me.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "כי מעט אשרהיה לך לפני ויפרץ לרב",
+   "literal": "For little that you had before me, and it has burst forth into abundance,",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 16,
+   "he": "ויברך יהוה אתך לרגלי ועתה מתי אעשה גםאנכי לביתי",
+   "literal": "and Hashem has blessed you at my foot; and now, when shall I make, also I, for my house?",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר מה אתןלך ויאמר יעקב לאתתןלי מאומה",
+   "literal": "And he said, What shall I give you? And Yaakov said, You shall not give me anything;",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "אםתעשהלי הדבר הזה אשובה ארעה צאנך אשמר",
+   "literal": "if you will do for me this thing, I will return, I will pasture your sheep, I will guard.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "אעבר בכלצאנך היום הסר משם כלשה ",
+   "literal": "I will pass through all your sheep today, removing from there every lamb",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 16,
+   "he": "נקד וטלוא וכלשהחום בכשבים וטלוא ונקד בעזים והיה שכרי",
+   "literal": "speckled and spotted, and every brown lamb among the sheep, and spotted and speckled among the goats; and it shall be my wage.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "וענתהבי צדקתי ביום מחר כיתבוא עלשכרי לפניך",
+   "literal": "And my righteousness shall answer for me on a day tomorrow, when you come concerning my wage before you;",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 14,
+   "he": "כל אשראיננו נקד וטלוא בעזים וחום בכשבים",
+   "literal": "all that is not speckled and spotted among the goats and brown among the sheep,",
+   "note": ""
+  },
+  {
+   "id": "32.2",
+   "unit": "32",
+   "seg": 32,
+   "from": 14,
+   "to": 17,
+   "he": "גנוב הוא אתי",
+   "literal": "it is stolen with me.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 6,
+   "he": "ויאמר לבן הן לו יהי כדברך",
+   "literal": "And Lavan said, Behold, would that it be according to your word.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 7,
+   "he": "ויסר ביום ההוא אתהתישים העקדים והטלאים ואת",
+   "literal": "And he removed on that day the he-goats that were streaked and spotted, and",
+   "note": ""
+  },
+  {
+   "id": "34.1",
+   "unit": "34",
+   "seg": 34,
+   "from": 7,
+   "to": 14,
+   "he": "כלהעזים הנקדות והטלאת כל אשרלבן בו וכלחום",
+   "literal": "all the she-goats that were speckled and spotted, all that had white in it, and every brown one",
+   "note": ""
+  },
+  {
+   "id": "34.2",
+   "unit": "34",
+   "seg": 34,
+   "from": 14,
+   "to": 17,
+   "he": "בכשבים ויתן בידבניו",
+   "literal": "among the sheep, and he gave them into the hand of his sons.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 7,
+   "he": "וישם דרך שלשת ימים בינו ובין יעקב",
+   "literal": "And he set a way of three days between him and between Yaakov;",
+   "note": ""
+  },
+  {
+   "id": "35.1",
+   "unit": "35",
+   "seg": 35,
+   "from": 7,
+   "to": 12,
+   "he": "ויעקב רעה אתצאן לבן הנותרת",
+   "literal": "and Yaakov was pasturing the sheep of Lavan that remained.",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "ויקחלו יעקב מקל לבנה לח ולוז וערמון",
+   "literal": "And Yaakov took for himself a rod of fresh poplar, and almond, and plane tree,",
+   "note": ""
+  },
+  {
+   "id": "36.1",
+   "unit": "36",
+   "seg": 36,
+   "from": 7,
+   "to": 15,
+   "he": "ויפצל בהן פצלות לבנות מחשף הלבן אשר עלהמקלות",
+   "literal": "and he peeled in them white peelings, exposing the white which was on the rods.",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "ויצג אתהמקלות אשר פצל ברהטים בשקתות המים",
+   "literal": "And he set up the rods which he had peeled in the troughs, in the watering channels,",
+   "note": ""
+  },
+  {
+   "id": "37.1",
+   "unit": "37",
+   "seg": 37,
+   "from": 7,
+   "to": 16,
+   "he": "אשר תבאן הצאן לשתות לנכח הצאן ויחמנה בבאן לשתות",
+   "literal": "where the sheep would come to drink, opposite the sheep; and they would become heated when they came to drink.",
+   "note": ""
+  },
+  {
+   "id": "38.0",
+   "unit": "38",
+   "seg": 38,
+   "from": 0,
+   "to": 8,
+   "he": "ויחמו הצאן אלהמקלות ותלדן הצאן עקדים נקדים וטלאים",
+   "literal": "And the sheep became heated at the rods, and the sheep bore streaked, speckled, and spotted.",
+   "note": ""
+  },
+  {
+   "id": "39.0",
+   "unit": "39",
+   "seg": 39,
+   "from": 0,
+   "to": 7,
+   "he": "והכשבים הפריד יעקב ויתן פני הצאן אלעקד",
+   "literal": "And the lambs Yaakov separated, and he set the faces of the sheep toward the streaked",
+   "note": ""
+  },
+  {
+   "id": "39.1",
+   "unit": "39",
+   "seg": 39,
+   "from": 7,
+   "to": 14,
+   "he": "וכלחום בצאן לבן וישתלו עדרים לבדו ולא",
+   "literal": "and every brown one among the sheep of Lavan; and he set for himself flocks by himself, and did not",
+   "note": ""
+  },
+  {
+   "id": "39.2",
+   "unit": "39",
+   "seg": 39,
+   "from": 14,
+   "to": 17,
+   "he": "שתם עלצאן לבן",
+   "literal": "set them with the sheep of Lavan.",
+   "note": ""
+  },
+  {
+   "id": "40.0",
+   "unit": "40",
+   "seg": 40,
+   "from": 0,
+   "to": 7,
+   "he": "והיה בכליחם הצאן המקשרות ושם יעקב אתהמקלות",
+   "literal": "And it was, at every heating of the sheep, the early-bearing ones, and Yaakov would place the rods",
+   "note": ""
+  },
+  {
+   "id": "40.1",
+   "unit": "40",
+   "seg": 40,
+   "from": 7,
+   "to": 12,
+   "he": "לעיני הצאן ברהטים ליחמנה במקלות",
+   "literal": "before the eyes of the sheep in the troughs, to make them heated at the rods.",
+   "note": ""
+  },
+  {
+   "id": "41.0",
+   "unit": "41",
+   "seg": 41,
+   "from": 0,
+   "to": 9,
+   "he": "ובהעטיף הצאן לא ישים והיה העטפים ללבן והקשרים ליעקב",
+   "literal": "And when the sheep were feeble he would not place them; and the feeble ones were Lavan's, and the early-bearing ones Yaakov's.",
+   "note": ""
+  },
+  {
+   "id": "42.0",
+   "unit": "42",
+   "seg": 42,
+   "from": 0,
+   "to": 7,
+   "he": "ויפרץ האיש מאד מאד ויהילו צאן רבות",
+   "literal": "And the man burst forth very very much, and he had many sheep,",
+   "note": ""
+  },
+  {
+   "id": "42.1",
+   "unit": "42",
+   "seg": 42,
+   "from": 7,
+   "to": 11,
+   "he": "ושפחות ועבדים וגמלים וחמרים",
+   "literal": "and maidservants and servants and camels and donkeys.",
+   "note": ""
+  }
+ ]
+}

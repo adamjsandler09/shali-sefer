@@ -1,0 +1,784 @@
+{
+ "ref": "Rashi on Berakhot 54a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הרואה מקום שנעשו בו נסים לישראל –",
+   "literal": "One who sees a place where miracles were done for Israel –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "כגון הנך דקתני לקמן מעברות הים והירדן",
+   "literal": "such as those that it teaches below: the crossings of the sea and the Yarden",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "ונחלי ארנון כו':",
+   "literal": "and the streams of Arnon etc.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "זיקין וזועות ורעמים – מפרש בגמרא:",
+   "literal": "Zikin and quakes and thunders – explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "מלא עולם – לפי שאלו נראין או נשמעין למרחוק:",
+   "literal": "Fills the world – because these are seen or heard from afar.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ברוך עושה בראשית – ובגמרא (ד' נט.)",
+   "literal": "\"Blessed is He who makes the work of creation\" – and in the Gemara (page 59a)",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "פריך אטו הנך דלעיל לאו מעשה בראשית נינהו:",
+   "literal": "it asks: are those above not the work of creation?",
+   "note": ""
+  },
+  {
+   "id": "1_3.0",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "לפרקים – מפרש בגמרא (שם ע\"ב) ולפי",
+   "literal": "At intervals – explained in the Gemara (there, 59b); and because",
+   "note": ""
+  },
+  {
+   "id": "1_3.1",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא חשוב וגדול מכולן קבע ליה רבי",
+   "literal": "it is important and greater than all of them, Rabbi",
+   "note": ""
+  },
+  {
+   "id": "1_3.2",
+   "unit": "1_3",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "יהודה ברכה לעצמו:",
+   "literal": "Yehuda fixed a bracha for it by itself.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "מברך על הרעה מעין על הטובה – דיין האמת:",
+   "literal": "He blesses on the bad similar to on the good – \"Dayan HaEmes\".",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ועל הטובה מעין על הרעה – הטוב",
+   "literal": "And on the good similar to on the bad – \"HaTov",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "והמטיב ובגמרא מפרש היכי דמי:",
+   "literal": "v'HaMeitiv\"; and in the Gemara it explains what the case is.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הנכנס לכרך – המהלך בדרך וצריך לעבור",
+   "literal": "One who enters a city – one who travels on the road and needs to pass",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "כרך ושם מצויים מושלים רעים ומחפשים עלילות:",
+   "literal": "a city, and there are found wicked rulers who seek pretexts.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "אחת בכניסתו – מתפלל שיכנס לשלום:",
+   "literal": "One on his entering – he prays that he enter in peace.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ביציאתו – מתפלל שיצא לשלום:",
+   "literal": "On his leaving – he prays that he leave in peace.",
+   "note": ""
+  },
+  {
+   "id": "4_3.0",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ארבע – כדמפרש נותן הודאה על שעבר",
+   "literal": "Four – as it explains: he gives thanks for the past",
+   "note": ""
+  },
+  {
+   "id": "4_3.1",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "וצועק על העתיד נמצאו ארבע כדמפרש בגמרא:",
+   "literal": "and cries out about the future; it turns out there are four, as it explains in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "חייב אדם לברך על הרעה כו' – מפרש בגמרא:",
+   "literal": "A person is obligated to bless on the bad etc. – explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דבר אחר בכל מאדך – מדות מדודות",
+   "literal": "Another thing: \"with all your might (me'odecha)\" – measures measured out",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לך בין מדה טובה בין מדת פורענות:",
+   "literal": "to you, whether a good measure or a measure of punishment.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "לא יקל ראשו – לא ינהג קלות ראש:",
+   "literal": "He should not lighten his head – he should not conduct himself with levity.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כנגד שער מזרחי – חוץ להר הבית",
+   "literal": "Opposite the eastern gate – outside the Temple Mount,",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אשר בחומה הנמוכה אשר לרגלי הבית במזרח",
+   "literal": "which is in the low wall at the foot of the House in the east,",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "לפי שכל השערים מכוונים זה כנגד זה",
+   "literal": "because all the gates are aligned this opposite that:",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "שער מזרח שער עזרת נשים ושער עזרת",
+   "literal": "the eastern gate, the gate of the women's courtyard and the gate of the courtyard",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "ישראל ופתח האולם וההיכל ובית קדשי הקדשים",
+   "literal": "of Israel, and the entrance of the Ulam and the Heichal and the Holy of Holies,",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 35,
+   "to": 41,
+   "he": "בימי מקדש ראשון כשהיה אמה טרקסין:",
+   "literal": "in the days of the First Temple, when there was the amah traksin.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "בפונדתו – חגור חלול ונותנין בו מעות:",
+   "literal": "With his money belt – a hollow belt in which they put coins.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "מק\"ו – בגמרא מפרש ליה:",
+   "literal": "From a kal vachomer – in the Gemara it explains it.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "כל חותמי ברכות שבמקדש היו אומרים עד",
+   "literal": "All the endings of brachos in the Mikdash, they would say \"until",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "העולם – במסכת תענית (פ\"ב דף טז:)",
+   "literal": "the world\" – in Maseches Taanis (chapter 2, page 16b)",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אמרינן אין עונין אמן במקדש המברך אומר",
+   "literal": "we say one does not answer Amen in the Mikdash; the one blessing says",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "בסוף כל ברכה ברוך אתה ה' אלהי",
+   "literal": "at the end of every bracha: \"Blessed are You, Hashem, God of",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "ישראל מן העולם ועד העולם ברוך חונן",
+   "literal": "Israel, from the world and until the world, blessed is He who graces",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "הדעת וכן בכולם והעונין אומרים ברוך שם",
+   "literal": "knowledge\", and likewise in all of them; and those answering say \"Blessed is the Name",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "כבוד מלכותו לעולם ועד וילפינן לה מקרא",
+   "literal": "of the glory of His kingdom forever and ever\", and we learn it from the verse",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "דתפלת עזרא וסיעתו ואשמעינן הכא דבמקדש ראשון",
+   "literal": "of the prayer of Ezra and his company. And it teaches us here that in the First Temple",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "לא היו אומרים אלא ברוך ה' אלהי",
+   "literal": "they would only say \"Blessed is Hashem, God of",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 67,
+   "he": "ישראל עד מן העולם:",
+   "literal": "Israel, until from the world\".",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "משקלקלו הצדוקים – ואמרו אין עולם אלא זה:",
+   "literal": "Once the Tzedokim corrupted – and said there is no world but this one.",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "התקינו – עזרא וסיעתו שיהו אומרים מן",
+   "literal": "They instituted – Ezra and his company, that they should say \"from",
+   "note": ""
+  },
+  {
+   "id": "7_2.1",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "העולם ועד העולם לומר ששני עולמות יש",
+   "literal": "the world and until the world\", to say that there are two worlds,",
+   "note": ""
+  },
+  {
+   "id": "7_2.2",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "להוציא מלב הצדוקים הכופרים בתחיית המתים:",
+   "literal": "to remove from the heart of the Tzedokim who deny the resurrection of the dead.",
+   "note": ""
+  },
+  {
+   "id": "7_3.0",
+   "unit": "7_3",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שיהו אומרים מן העולם ועד העולם –",
+   "literal": "That they should say \"from the world and until the world\" –",
+   "note": ""
+  },
+  {
+   "id": "7_3.1",
+   "unit": "7_3",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "לומר ששני עולמות יש להוציא מלב הכופרים בתחיית המתים:",
+   "literal": "to say that there are two worlds, to remove from the heart of the deniers of the resurrection of the dead.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שיהא אדם שואל לשלום חבירו בשם –",
+   "literal": "That a person should ask after the welfare of his fellow with the Name –",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בשמו של הקב\"ה ולא אמרינן מזלזל הוא",
+   "literal": "with the Name of the Holy One, blessed be He; and we do not say he is belittling",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "בכבודו של מקום בשביל כבוד הבריות להוציא",
+   "literal": "the honor of the Omnipresent for the sake of the honor of people, in bringing out",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "שם שמים עליו ולמדו מבעז שאמר ה'",
+   "literal": "the Name of Heaven upon him; and they learned from Boaz, who said \"Hashem",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 37,
+   "he": "עמכם ומן המלאך שאמר לגדעון ה' עמך גבור החיל:",
+   "literal": "is with you\", and from the angel who said to Gidon \"Hashem is with you, mighty warrior\".",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואומר אל תבוז כי זקנה אמך –",
+   "literal": "And it says: \"Do not scorn when your mother is old\" –",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "למוד מדברי זקני אומתך לעשות מה שראית",
+   "literal": "learn from the words of the elders of your nation, to do what you saw",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "שעשו הם ובגמר' מפרש מאי ואומר:",
+   "literal": "that they did; and in the Gemara it explains what is \"and it says\".",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואומר עת לעשות לה' הפרו תורתך –",
+   "literal": "And it says: \"It is a time to act for Hashem, they have voided Your Torah\" –",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "פעמים שמבטלים דברי תורה כדי לעשות לה'",
+   "literal": "sometimes they nullify words of Torah in order to act for Hashem;",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "אף זה המתכוין לשאול לשלום חברו זהו",
+   "literal": "so too this one, who intends to ask after the welfare of his fellow, this is",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "רצונו של מקום שנאמ' בקש שלום ורדפהו",
+   "literal": "the will of the Omnipresent, as it says \"seek peace and pursue it\";",
+   "note": ""
+  },
+  {
+   "id": "8_2.4",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "מותר להפר תורה ולעשות דבר הנראה אסור:",
+   "literal": "it is permitted to void Torah and do something that appears forbidden.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' ה\"ג מנלן דמברכינן אניסא אמר רבי",
+   "literal": "Gemara: This is the reading: From where do we know that we bless on a miracle? Rabbi",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "יוחנן דאמר קרא ויאמר יתרו ברוך ה'",
+   "literal": "Yochanan said: for the verse says: \"And Yisro said: Blessed is Hashem",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 18,
+   "he": "אשר הציל אתכם וגו':",
+   "literal": "who saved you\" etc.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "בעבר ימינא – שם מדינה בדרומו של פרת:",
+   "literal": "In Ever Yamina – the name of a province south of the Perat.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "בפקתא – בקעה:",
+   "literal": "In a pakta – a valley.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "ערבות – שם מקום:",
+   "literal": "Aravos – the name of a place.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "וצחא למיא – צמא למים:",
+   "literal": "And was thirsty for water – thirsty for water.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "ברסתקא – בשוק:",
+   "literal": "In a rastaka – in the market.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "גמלא פריצא – גמל משוגע שעסקיו רעים:",
+   "literal": "A wild camel – a crazed camel whose dealings are bad.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אתפרקא ליה אשיתא – נפלה חומת בית",
+   "literal": "A wall broke open for him – the wall of a house",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "שהיה סמוך לו ונכנס לתוך הבית מפני הגמל:",
+   "literal": "that was near him fell, and he entered into the house because of the camel.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 8,
+   "he": "מעברות הים – מקום שעברו ישראל בים סוף:",
+   "literal": "The crossings of the sea – the place where Israel crossed in the Yam Suf.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "ומעברות הירדן – בימי יהושע:",
+   "literal": "And the crossings of the Yarden – in the days of Yehoshua.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 8,
+   "he": "מעברות נחלי ארנון – לקמן מפרש מאי ניסא:",
+   "literal": "The crossings of the streams of Arnon – below it explains what the miracle is.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "במורד בית חורון – בימי יהושע היה בספר יהושע:",
+   "literal": "At the descent of Beis Choron – in the days of Yehoshua; it is in the book of Yehoshua.",
+   "note": ""
+  },
+  {
+   "id": "13_4.0",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "ואבן שזרק עוג – לקמן מפרש:",
+   "literal": "And the stone that Og threw – below it explains.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "ומעברות נחלי ארנון – לקמן מפרש מאי ניסא:",
+   "literal": "And the crossings of the streams of Arnon – below it explains what the miracle is.",
+   "note": ""
+  }
+ ]
+}

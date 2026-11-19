@@ -1,0 +1,794 @@
+{
+ "ref": "Rashi on Berakhot 41a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בשלמא למ\"ד – נובלות דדמאי תמרי דזיקא",
+   "literal": "It works well for the one who says – novlos of demai are wind dates,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ונובלות דמתני' אוקימנא בבושלי כמרא היינו דהכא",
+   "literal": "and the novlos of our Mishnah we established as ripened by heat; that is why here",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "קרי להו נובלות תמרה ובמתני' תנן (ד'",
+   "literal": "it calls them \"novlos of the date,\" and in the Mishnah we learned (40b)",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 24,
+   "he": "מ) נובלות סתמא:",
+   "literal": "\"novlos\" unqualified:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "בשברכותיהן שוות – כגון זיתים ותפוחים דתרווייהו",
+   "literal": "When their brachos are equal – for example olives and apples, both of which",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "ב\"פ העץ ובא לפטור את שתיהן בברכה אחת:",
+   "literal": "are \"Who creates the fruit of the tree,\" and he comes to exempt both of them with one bracha:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "חביב עדיף – איזה שירצה דמתניתין את",
+   "literal": "The dear one is preferred – whichever he wishes, for the Mishnah \"the",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "החביב עליו משמע:",
+   "literal": "one dear to him\" implies:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אבל בשאין ברכותיהן שוות ד\"ה – אין",
+   "literal": "But when their brachos are not equal, all agree – that one",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ברכה אחת פוטרתן ושוב אין כאן מחלוקת",
+   "literal": "bracha does not exempt them, and then there is no dispute here;",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 20,
+   "he": "ואע\"ג דתנן (לעיל ברכות דף מ.)",
+   "literal": "and even though we learned (above Berakhot 40a),",
+   "note": ""
+  },
+  {
+   "id": "1_2.3",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 20,
+   "to": 27,
+   "he": "בירך על פירות האילן ב\"פ האדמה יצא",
+   "literal": "\"he blessed over the fruits of the tree 'Who creates the fruit of the ground,' he fulfilled,\"",
+   "note": ""
+  },
+  {
+   "id": "1_2.4",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 27,
+   "to": 34,
+   "he": "ה\"מ בחד מינא וטעה ובירך עליה ב\"פ",
+   "literal": "these words apply with one kind, and he erred and blessed over it \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "1_2.5",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 34,
+   "to": 41,
+   "he": "האדמה אבל צנון וזית ובירך על הצנון",
+   "literal": "of the ground\"; but a radish and an olive, and he blessed over the radish –",
+   "note": ""
+  },
+  {
+   "id": "1_2.6",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 41,
+   "to": 44,
+   "he": "לא נפטר זית:",
+   "literal": "the olive is not exempted:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "פשיטא לא גרסינן עד מיתיבי חדא שאין",
+   "literal": "\"It is obvious\" we do not have in the reading, until \"They raised an objection\" – one, that this is not",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "זו שיטת הגמ' מעיקרא קשיא ליה פשיטא",
+   "literal": "the approach of the Gemara: at first it is difficult for it that it is obvious,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "דלא איצטריך למימרא והדר קשיא היכי מצי",
+   "literal": "that it does not need to be said, and then it is difficult how it can",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "למימרא ועוד דלא פשיטא היא אי לאו",
+   "literal": "be said; and further, that it is not obvious: were it not",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "דאשמעינן עולא ה\"א צנון פוטר את הזית",
+   "literal": "that Ulla taught us, I would say the radish exempts the olive,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 43,
+   "he": "דהתנן בירך על פירות האילן ב\"פ האדמה יצא:",
+   "literal": "for we learned \"he blessed over the fruits of the tree 'Who creates the fruit of the ground,' he fulfilled\":",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שהיה צנון עיקר – שבשבילו התחיל האכילה",
+   "literal": "That the radish was primary – that because of it he began the eating,",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ולא אכל זית אלא להפיג חורפו של",
+   "literal": "and he ate the olive only to soften the sharpness of",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "צנון דהוה ליה זית טפל ותנן (דף",
+   "literal": "the radish, so that the olive is secondary; and we learned (",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "מד.) כל שהוא עיקר ועמו טפלה מברך",
+   "literal": "44a): anything that is primary and with it a secondary, he blesses",
+   "note": ""
+  },
+  {
+   "id": "2_1.4",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 28,
+   "to": 33,
+   "he": "על העיקר ופוטר את הטפלה:",
+   "literal": "over the primary and exempts the secondary:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "מברך על זה כו' – וכאן לא נחלקו:",
+   "literal": "He blesses over this etc. – and here they did not dispute:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ושני מינים בעלמא – כגון זית ותפוח",
+   "literal": "And merely two kinds – for example an olive and an apple,",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "שברכותיהן שוות והאחד ממין שבעה בזה נחלקו:",
+   "literal": "whose brachos are equal and one is of the seven species; in this they disputed:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "חד אמר מחלוקת בשברכותיהן שוות – וכדאמרן:",
+   "literal": "One said the dispute is when their brachos are equal – and as we said:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג וחד אמר אף בשאין ברכותיהן שוות",
+   "literal": "This is the reading: \"And one said even when their brachos are not equal",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "נמי מחלוקת – ומפרש לה ואזיל:",
+   "literal": "there is also a dispute\" – and it goes on to explain it:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "במאי פליגי – הא ודאי לא מפטרי בחדא ברכה:",
+   "literal": "In what do they dispute – for certainly they are not exempted with one bracha:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אמר ר' ירמיה בלהקדים פליגי – ולא",
+   "literal": "Rabbi Yirmiyah said: they dispute regarding putting first – and",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "גרסי' אבל בשברכותיהן שוות מברך על אחד",
+   "literal": "we do not have the reading \"but when their brachos are equal he blesses over whichever one",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "מהן שירצה דהשתא בשאינן שוות מקפיד ר'",
+   "literal": "of them he wishes,\" for now, when they are not equal, Rabbi",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "יהודה על הקדמתן ואמר מין שבעה עדיף",
+   "literal": "Yehuda is particular about their order and says the species of the seven is preferred;",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 28,
+   "to": 34,
+   "he": "כשבא לפטור זו בזו לא כ\"ש:",
+   "literal": "when he comes to exempt this with this, not all the more so:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "דאמר ר' יצחק כו' – אלמא קפדינן",
+   "literal": "For Rabbi Yitzchak said etc. – evidently we are particular",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אהקדמה ור' יהודה אית ליה דר' יצחק",
+   "literal": "about putting first; and Rabbi Yehuda holds that of Rabbi Yitzchak,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "הלכך כל שכן היכא דחד לאו ממין",
+   "literal": "therefore all the more so where one is not of the",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "שבעה דמין שבעה עדיף ורבנן לית להו",
+   "literal": "seven species, the species of the seven is preferred; and the Rabbanan do not hold",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 34,
+   "he": "דר' יצחק במקום חביב דחביב עדיף:",
+   "literal": "that of Rabbi Yitzchak in a place of the dear one, for the dear one is preferred:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ופליגא דרבי חנן – הא דר' יצחק",
+   "literal": "And it disputes Rabbi Chanan – this of Rabbi Yitzchak,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "דאמר המוקדם קודם לברכה אלמא קרא לשבח",
+   "literal": "who said what is put first comes first for the bracha; evidently the verse came for the praise of",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "א\"י בא שיש בה פירות החשובים הללו",
+   "literal": "Eretz Yisrael, that there are in it these important fruits,",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ומנאן כסדר חשיבותם ופליג אדר' חנן דאמר",
+   "literal": "and it counted them in the order of their importance; and it disputes Rabbi Chanan, who says",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "לא בא הכתוב להודיע שבח חשיבות הפירות",
+   "literal": "the verse did not come to make known the praise of the importance of the fruits",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "בטעם שלהם אלא שבחה של א\"י שיש",
+   "literal": "in their taste, but the praise of Eretz Yisrael, that there are",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "בה פירות ששיעורי תורה נתלין בהן וכיון",
+   "literal": "in it fruits on which the measures of the Torah depend; and since",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 56,
+   "he": "דהכי הוא לא הקפיד הכתוב על סדרן",
+   "literal": "it is so, the verse was not particular about their order,",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 56,
+   "to": 60,
+   "he": "שהרי בזו כולן שוין:",
+   "literal": "for in this they are all equal:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "בבית המנוגע – כתיב והבא אל הבית",
+   "literal": "In a house afflicted with tzaraas – it is written \"And one who enters the house",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "יטמא עד הערב (ויקרא י״ד:מ״ז) ולא כתיב",
+   "literal": "shall be impure until evening\" (Vayikra 14:46), and washing",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "כבוס בגדים והאוכל בבית יכבס את בגדיו",
+   "literal": "clothes is not written; \"and one who eats in the house shall wash his clothes\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "(שם) בשוהא שיעור אכילה ואפילו לא יאכל",
+   "literal": "(there 14:47) – when he stays the measure of eating, even if he does not eat,",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "מדכתיב בסיפיה והשוכב בבית יכבס את בגדיו",
+   "literal": "since it is written at its end \"and one who lies in the house shall wash his clothes\";",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "הלכך הנכנס בו ונושא את בגדיו עמו",
+   "literal": "therefore one who enters it and carries his clothes with him",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "שלא כדרך מלבושו אין אלו בגדיו וטמאים",
+   "literal": "not in the way of his wearing, these are not \"his clothes,\" and they are impure",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 49,
+   "to": 56,
+   "he": "מיד שאף בהן אני קורא והבא אל",
+   "literal": "immediately, for about them too I read \"and one who enters",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 56,
+   "to": 62,
+   "he": "הבית וכשהוא לבוש בהן בעי שהייה:",
+   "literal": "the house\"; and when he is wearing them, it requires staying:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אכילת פרס – חצי ככר ששיערו בו",
+   "literal": "Eating a peras – half a loaf, with which the Sages",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "חכמים את העירוב שהוא כולו מזון שתי",
+   "literal": "measured the eruv, which in all is food of two",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 19,
+   "he": "סעודות וחציו מזון סעודה אחת:",
+   "literal": "meals, and its half is food of one meal:",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 5,
+   "he": "פת חטין – נאכלת מהר:",
+   "literal": "Wheat bread – is eaten quickly:",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מיסב – דרך הסבה שהיא נאכלת מהר",
+   "literal": "Reclining – the manner of reclining, in which it is eaten quickly,",
+   "note": ""
+  },
+  {
+   "id": "9_3.1",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "שאינו פונה אנה ואנה:",
+   "literal": "for he does not turn here and there:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "ואינו מטמא באהל – הלכה למשה מסיני הוא:",
+   "literal": "And it does not impart impurity in a tent – it is a halacha to Moshe from Sinai:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "כדי רביעית יין לנזיר – אכל חרצנים",
+   "literal": "The volume of a revi'is of wine for a nazir – if he ate pits",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "וזגים ולולבין כשיעור רביעית יין חייב ואין",
+   "literal": "and skins and shoots of the measure of a revi'is of wine he is liable; and",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "שיעור רביעית יין ורביעית מים שוין לפי",
+   "literal": "the measure of a revi'is of wine and a revi'is of water are not equal, because",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "שהיין עב והמים קלושין ויש ברביעית יין",
+   "literal": "the wine is thick and the water thin, and there is in a revi'is of wine",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "יותר ממה שיש ברביעית מים כדאמרינן (במנחות",
+   "literal": "more than there is in a revi'is of water, as we say (in Menachos",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 42,
+   "he": "קז.) [בשבת (דף עז.)] גבי רביעית דם",
+   "literal": "107a) [in Shabbos (77a)] regarding a revi'is of blood,",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 42,
+   "to": 49,
+   "he": "שיכול לקרוש ולעמוד על כזית משום דסמיך",
+   "literal": "that it can congeal and stand on an olive's volume because it is thick;",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 49,
+   "to": 57,
+   "he": "אבל מידי דקליש לא הוה רביעית דידיה כזית:",
+   "literal": "but something that is thin, its revi'is is not an olive's volume:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "להוצאת שבת – דתנן המוציא אוכלין כגרוגרת",
+   "literal": "For carrying out on Shabbos – as we learned: one who carries out foods the size of a dried fig",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "(שבת עו:) והיא תאנה יבשה:",
+   "literal": "(Shabbos 76b), and it is a dry fig:",
+   "note": ""
+  }
+ ]
+}

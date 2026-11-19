@@ -1,0 +1,494 @@
+{
+ "ref": "Tosafot on Berakhot 60b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אשר יצר את האדם בחכמה - בתנחומא",
+   "literal": "\"Who formed man with wisdom\" - in the Tanchuma:",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ויברא אלהים את האדם א\"ר בון בחכמה",
+   "literal": "\"And God created man\" – Rabbi Bun said: with wisdom,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "שהתקין מזונותיו ואח\"כ בראו היינו דאמר בסנהדרין",
+   "literal": "that He prepared his food and afterward created him; this is what it says in Sanhedrin",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "בס\"פ אחד דיני ממונות (סנהדרין דף לח.)",
+   "literal": "at the end of the chapter Echad Dinei Mamonos (Sanhedrin 38a):",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "לכך נברא בערב שבת כדי שיכנס לסעודה",
+   "literal": "therefore he was created on Erev Shabbos, so that he would enter the meal",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 43,
+   "he": "מיד וע\"כ יסדו אשר יצר את האדם בחכמה:",
+   "literal": "immediately; and therefore they established \"who formed man with wisdom\".",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מפליא לעשות - משום דאמרינן בב\"ר כי",
+   "literal": "\"And does wonders\" - because we say in Bereshit Rabbah: \"For",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "גדול אתה ועושה נפלאות אתה אלהים לבדך",
+   "literal": "You are great and do wonders, You are God alone\":",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "אדם עושה נאד אפילו יש בו נקב",
+   "literal": "a person makes a flask; even if there is in it one hole",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "אחד מלא מחט סדקית הרוח יוצא ואינו",
+   "literal": "the size of a sewing needle, the air goes out and he is not",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "יכול לשמור בו יין והקב\"ה ברא נקבים",
+   "literal": "able to keep wine in it; and the Holy One, blessed be He, created many",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "נקבים באדם ושומר הרוח שאינו יוצא ממנו:",
+   "literal": "orifices in man, and keeps the air so that it does not go out of him.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כי שמע קול תרנגולא אומר ברוך שנתן",
+   "literal": "When he hears the sound of the rooster he says \"Blessed is He who gave",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "לשכוי בינה להבחין - והוא הדין אפילו",
+   "literal": "the sechvi understanding to distinguish\" - and the same is true even",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "כי לא שמע דאין ברכה זו אלא",
+   "literal": "when he did not hear, for this bracha is only",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "להבחנה על הנאת האורה שתרנגול מבחין והוא",
+   "literal": "about distinguishing, about the benefit of the light, for the rooster distinguishes and he",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 31,
+   "he": "נהנה מן האור:",
+   "literal": "benefits from the light.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כי פריס סודרא על רישיה - וה\"ה",
+   "literal": "When he spreads a cloth on his head - and the same is true",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "לכל כובע ולכל כסוי ודוקא כשנהנה אבל",
+   "literal": "of any hat and any covering; and only when he benefits; but",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אם אינו נהנה כגון שהוא שוכב על",
+   "literal": "if he does not benefit, such as when he is lying on",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "מטתו לא יברך לא זו ולא מלביש",
+   "literal": "his bed, he should not bless, neither this nor \"Who clothes",
+   "note": ""
+  },
+  {
+   "id": "4_1.4",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "ערומים ולא ברכות כיוצא בהן כיון שלא",
+   "literal": "the naked\", nor brachos similar to them, since he did not",
+   "note": ""
+  },
+  {
+   "id": "4_1.5",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "נהנה כדמשמע בפרק שלישי דמגילה (דף כד:)",
+   "literal": "benefit, as is implied in the third chapter of Megillah (page 24b)",
+   "note": ""
+  },
+  {
+   "id": "4_1.6",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "גבי מי שלא ראה מאורות מימיו דכולי",
+   "literal": "regarding one who never saw lights in his days, that everyone",
+   "note": ""
+  },
+  {
+   "id": "4_1.7",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 49,
+   "to": 54,
+   "he": "עלמא בעי שיהנה מן האורה:",
+   "literal": "requires that he benefit from the light.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אשר קדשנו במצותיו וצונו להניח תפילין -",
+   "literal": "\"Who sanctified us with His mitzvos and commanded us to put on tefillin\" -",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כיון דתחלת הנחתו בזרועו יש לברך להניח",
+   "literal": "since the start of putting them on is on his arm, one should bless \"to put on\";",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "אבל בשל ראש מברך על מצות ולא",
+   "literal": "but on that of the head he blesses \"al mitzvas\" and not",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "להניח שכבר התחיל והניח אחד מהם ובפ'",
+   "literal": "\"to put on\", for he already began and put on one of them. And in the chapter",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 31,
+   "he": "הקומץ (מנחות לו.",
+   "literal": "HaKometz (Menachos 36a,",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 31,
+   "to": 38,
+   "he": "ושם) אמר לא סח מברך אחת סח",
+   "literal": "and there) it says: if he did not talk, he blesses one; if he talked,",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 38,
+   "to": 45,
+   "he": "מברך שתים פ\"ה דעל שתי התפילין קאמר",
+   "literal": "he blesses two. Rashi explained that it speaks of the two tefillin,",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 45,
+   "to": 52,
+   "he": "דמברך ברכה אחת על שתיהן בלא סח",
+   "literal": "that he blesses one bracha on both of them without talking",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 52,
+   "to": 59,
+   "he": "בינתים ודוחק לומר דלא הוצרכו שתי ברכות",
+   "literal": "in between; and it is forced to say that two brachos,",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 59,
+   "to": 66,
+   "he": "דלהניח ועל מצות אלא כשסח ועבר עבירה.",
+   "literal": "\"to put on\" and \"al mitzvas\", were only needed when he talked and committed a transgression.",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 66,
+   "to": 73,
+   "he": "לכן פר\"ת דעל של ראש שהיא גמר",
+   "literal": "Therefore Rabbeinu Tam explained that on that of the head, which is the completion",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 73,
+   "to": 80,
+   "he": "מצוה ועיקר דיש בה ד' בתים ושי\"ן",
+   "literal": "of the mitzvah and the main part, for it has four compartments and a shin,",
+   "note": ""
+  },
+  {
+   "id": "5_0.12",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 80,
+   "to": 87,
+   "he": "מברך על מצות אבל סח חוזר ומברך",
+   "literal": "he blesses \"al mitzvas\"; but if he talked, he goes back and blesses",
+   "note": ""
+  },
+  {
+   "id": "5_0.13",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 87,
+   "to": 94,
+   "he": "שתים על של ראש וכן בשימושא רבא",
+   "literal": "two on that of the head; and so it is in the Shimusha Rabba",
+   "note": ""
+  },
+  {
+   "id": "5_0.14",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 94,
+   "to": 101,
+   "he": "דגאונים ולפר\"ת גבי סח מברך שתים אם",
+   "literal": "of the Geonim. And according to Rabbeinu Tam, regarding \"if he talked he blesses two\", if",
+   "note": ""
+  },
+  {
+   "id": "5_0.15",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 101,
+   "to": 108,
+   "he": "יניח של ראש לבד דאין מעכבין זה",
+   "literal": "he puts on that of the head alone, since they do not hold up this one",
+   "note": ""
+  },
+  {
+   "id": "5_0.16",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 108,
+   "to": 115,
+   "he": "את זה מברך שתים על של ראש",
+   "literal": "and that one, he blesses two on that of the head",
+   "note": ""
+  },
+  {
+   "id": "5_0.17",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 115,
+   "to": 122,
+   "he": "בלבד ומה שלא הזכיר הגמ' על של",
+   "literal": "alone. And that the Gemara did not mention that on that of",
+   "note": ""
+  },
+  {
+   "id": "5_0.18",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 122,
+   "to": 129,
+   "he": "ראש בלבד מברך שתים לפי שאין רגילות",
+   "literal": "the head alone he blesses two, it is because it is not common",
+   "note": ""
+  },
+  {
+   "id": "5_0.19",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 129,
+   "to": 136,
+   "he": "כלל להניח זה בלא זה דתפילין בי",
+   "literal": "at all to put on this without that, for tefillin of",
+   "note": ""
+  },
+  {
+   "id": "5_0.20",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 136,
+   "to": 142,
+   "he": "בר חבו שכיחי (ב\"מ ד' כט:)",
+   "literal": "a person found together are common (Bava Metzia 29b).",
+   "note": ""
+  },
+  {
+   "id": "5_0.21",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 142,
+   "to": 149,
+   "he": "וכן פי' רבינו תם בתשובותיו וכן רבינו",
+   "literal": "And so Rabbeinu Tam explained in his responsa, and so Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "5_0.22",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 149,
+   "to": 156,
+   "he": "אלחנן בסדר תקון תפלה שלו כתב כן:",
+   "literal": "Elchanan wrote so in his Seder Tikkun Tefillah.",
+   "note": ""
+  }
+ ]
+}

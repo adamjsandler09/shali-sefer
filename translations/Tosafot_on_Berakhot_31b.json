@@ -1,0 +1,224 @@
+{
+ "ref": "Tosafot on Berakhot 31b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דבר שאינו הגון - פירוש אע\"ג דליכא",
+   "literal": "A thing that is not proper - explained, even though there is no",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "איסורא דאורייתא דאי איכא איסורא דאורייתא פשיטא",
+   "literal": "Torah prohibition, for if there is a Torah prohibition, it is obvious:",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 19,
+   "he": "הוכח תוכיח כתיב (ויקרא י״ט:י״ז):",
+   "literal": "\"you shall surely rebuke\" is written (Vayikra 19:17):",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "גברא בגוברין - פי' אדם שיהא חשוב",
+   "literal": "A man among men - explained, a person who will be important",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "לימנות בין אנשים:",
+   "literal": "to be counted among men:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "[עמכה] - עמך משמע בתוך ארבע אמות",
+   "literal": "[With you] - \"with you\" implies within four amos;",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "משום דכתיב עמכה מלא בה\"א כלומר שלא",
+   "literal": "because \"imchah\" is written full with a heh, that is to say, that he",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 23,
+   "he": "היה יושב בתוך ארבע אמות שלה כי אם בחמישית:",
+   "literal": "was not sitting within her four amos but in the fifth:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מכאן שאסור לישב בד' אמות של תפלה",
+   "literal": "From here that it is forbidden to sit within four amos of Tefillah",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "- בין מלפניו (בין מלאחריו) ובין מן",
+   "literal": "- whether in front of him (whether behind him) or on",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "הצדדין ופירשו תשובת הגאונים דוקא ביושב ובטל",
+   "literal": "the sides; and the responsum of the Geonim explained: specifically sitting idle,",
+   "note": ""
+  },
+  {
+   "id": "18_1.3",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "אבל אם היה עוסק בק\"ש ובברכותיה וכיוצא",
+   "literal": "but if he was engaged in Kriyas Shema and its berachos and the like",
+   "note": ""
+  },
+  {
+   "id": "18_1.4",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 28,
+   "to": 33,
+   "he": "בהם אפילו יושב שפיר דמי:",
+   "literal": "of them, even sitting is fine:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מורה הלכה בפני רבך את - ואף",
+   "literal": "You are ruling halachah before your teacher - and even",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "ע\"פ שלא למד עדיין בפניו מ\"מ גדול",
+   "literal": "though he had not yet learned before him, in any case he was the great one",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 19,
+   "he": "הדור היה ובא ללמוד לפניו:",
+   "literal": "of the generation and he came to learn before him:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "כל היושב בתענית בשבת - פירש ר\"ח",
+   "literal": "Anyone who sits in a fast on Shabbos - Rabbeinu Chananel explained:",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "בתענית חלום וכן איתא במדרש תהלים וכשיושב",
+   "literal": "in a fast for a dream, and so it is in Midrash Tehillim. And when he sits",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "בתענית חלום בשבת פי' בה\"ג שאומר עננו",
+   "literal": "in a fast for a dream on Shabbos, the Behag explained that he says Aneinu",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 21,
+   "to": 28,
+   "he": "באלהי נצור ואפילו קובע ברכה לעצמו כיון",
+   "literal": "in Elokai Netzor, and even fixes a berachah for itself, since",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 28,
+   "to": 31,
+   "he": "שאינו בתוך י\"ח:",
+   "literal": "it is not within the eighteen:",
+   "note": ""
+  }
+ ]
+}

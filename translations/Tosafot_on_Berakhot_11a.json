@@ -1,0 +1,524 @@
+{
+ "ref": "Tosafot on Berakhot 11a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שנאמר בהם פאר - פרש\"י ואבל מעולל",
+   "literal": "For \"glory\" is said about them – Rashi explained: and a mourner, \"I rolled",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "בעפר קרנו ואין נאה לתת פאר תחת",
+   "literal": "my horn in the dust,\" and it is not fitting to put glory instead of",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "אפר. וא\"ת ולמה לי האי טעמא תיפוק",
+   "literal": "ashes. And if you will say, why do I need this reason? Derive it",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "ליה מדאמר ליחזקאל פארך חבוש עליך מכלל",
+   "literal": "from that He said to Yechezkel, \"your glory, bind it upon you,\" implying",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 31,
+   "he": "דלכולי עלמא אסור.",
+   "literal": "that for everyone else it is forbidden.",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 31,
+   "to": 38,
+   "he": "ותירץ השר מקוצי דצריך טעמא של רש\"י",
+   "literal": "And the Sar of Coucy answered that Rashi's reason is needed",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 38,
+   "to": 45,
+   "he": "כי היכי דלא נילף שאר מצות מתפילין",
+   "literal": "so that we not learn other mitzvos from tefillin",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 45,
+   "to": 52,
+   "he": "מקל וחומר. א\"נ צריך טעמא דרש\"י לחייבו",
+   "literal": "by a kal vachomer. Alternatively, Rashi's reason is needed to obligate him",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 52,
+   "to": 59,
+   "he": "בתפילין לאחר יום ראשון דלא שייך מעולל",
+   "literal": "in tefillin after the first day, for \"I rolled",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 59,
+   "to": 65,
+   "he": "בעפר קרנו אלא ביום ראשון דוקא:",
+   "literal": "my horn in the dust\" applies only on the first day specifically:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "תני רב יחזקאל עשה כבית שמאי עשה",
+   "literal": "Rav Yechezkel taught: one who did like Beis Shammai did it;",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ורב יוסף אמר עשה כב\"ש לא עשה",
+   "literal": "and Rav Yosef said: one who did like Beis Shammai did not do",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "ולא כלום - וא\"ת פשיטא דאין הלכה",
+   "literal": "anything – and if you will say, it is obvious that the halachah is not",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 28,
+   "he": "כמותן. וי\"ל הואיל וב\"ש מחמירים על האדם",
+   "literal": "like them. And one can say, since Beis Shammai are stricter on a person",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 28,
+   "to": 34,
+   "he": "טפי מב\"ה לא שייך לומר פשיטא.",
+   "literal": "than Beis Hillel, it is not appropriate to say \"it is obvious.\"",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 34,
+   "to": 41,
+   "he": "דהא דעשה כב\"ש לא עשה ולא כלום",
+   "literal": "For that which one who did like Beis Shammai did nothing,",
+   "note": ""
+  },
+  {
+   "id": "19_0.6",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 41,
+   "to": 48,
+   "he": "היינו היכא דב\"ש מקילין וב\"ה מחמירין אבל",
+   "literal": "that is where Beis Shammai are lenient and Beis Hillel are strict, but",
+   "note": ""
+  },
+  {
+   "id": "19_0.7",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 48,
+   "to": 55,
+   "he": "הכא בק\"ש לא פסלי ב\"ה דברי ב\"ש.",
+   "literal": "here, in Kriyas Shema, Beis Hillel do not invalidate the words of Beis Shammai.",
+   "note": ""
+  },
+  {
+   "id": "19_0.8",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 55,
+   "to": 62,
+   "he": "אבל תימא א\"כ מה מייתי מסוכה כו'",
+   "literal": "But it is astonishing: if so, what does he bring from sukkah, etc.:",
+   "note": ""
+  },
+  {
+   "id": "19_0.9",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 62,
+   "to": 69,
+   "he": "לא קיימת מצות סוכה כו' ופירש\"י דכי",
+   "literal": "\"you did not fulfill the mitzvah of sukkah,\" etc.? And Rashi explained that just",
+   "note": ""
+  },
+  {
+   "id": "19_0.10",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 69,
+   "to": 76,
+   "he": "היכי דמי שעשה כב\"ה לא עשה ולא",
+   "literal": "as one who did like Beis Hillel did nothing",
+   "note": ""
+  },
+  {
+   "id": "19_0.11",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 76,
+   "to": 83,
+   "he": "כלום לב\"ש אף העושה כב\"ש לא עשה",
+   "literal": "according to Beis Shammai, so too one who does like Beis Shammai did",
+   "note": ""
+  },
+  {
+   "id": "19_0.12",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 83,
+   "to": 90,
+   "he": "ולא כלום לב\"ה ומאי קא מדמה התם",
+   "literal": "nothing according to Beis Hillel. But what is he comparing? There,",
+   "note": ""
+  },
+  {
+   "id": "19_0.13",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 90,
+   "to": 96,
+   "he": "פסלי ב\"ש לגמרי מה דמכשרי ב\"ה.",
+   "literal": "Beis Shammai completely invalidate what Beis Hillel validate.",
+   "note": ""
+  },
+  {
+   "id": "19_0.14",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 96,
+   "to": 103,
+   "he": "אבל הכא קרא קרית שמע כב\"ש אליבא",
+   "literal": "But here, if he read Kriyas Shema like Beis Shammai, according",
+   "note": ""
+  },
+  {
+   "id": "19_0.15",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 103,
+   "to": 110,
+   "he": "דב\"ה יצא. ע\"כ פירש הר\"ר שמעיה דקא",
+   "literal": "to Beis Hillel he fulfilled. Therefore Rabbeinu Shemayah explained that he",
+   "note": ""
+  },
+  {
+   "id": "19_0.16",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 110,
+   "to": 117,
+   "he": "מדמה הכי מדקאמר לא קיימת אע\"ג דמן",
+   "literal": "compares thus: since he says \"you did not fulfill,\" even though by",
+   "note": ""
+  },
+  {
+   "id": "19_0.17",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 117,
+   "to": 124,
+   "he": "הדין יצא שהרי בראשו ורובו בסוכה אינו",
+   "literal": "the law he fulfilled, for with his head and most of him in the sukkah it is not",
+   "note": ""
+  },
+  {
+   "id": "19_0.18",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 124,
+   "to": 131,
+   "he": "אסור אלא גזירה שמא ימשך אחר שלחנו.",
+   "literal": "forbidden except as a decree lest he be drawn after his table.",
+   "note": ""
+  },
+  {
+   "id": "19_0.19",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 131,
+   "to": 138,
+   "he": "כה\"ג גבי ק\"ש אע\"ג דמן הדין יצא",
+   "literal": "Similarly regarding Kriyas Shema, even though by the law he fulfilled",
+   "note": ""
+  },
+  {
+   "id": "19_0.20",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 138,
+   "to": 145,
+   "he": "בדיעבד כיון דלב\"ה אין נכון כדאיתא במתניתין",
+   "literal": "after the fact, since according to Beis Hillel it is not proper, as it is in the Mishnah:",
+   "note": ""
+  },
+  {
+   "id": "19_0.21",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 145,
+   "to": 149,
+   "he": "כדאי היית לחוב בעצמך.",
+   "literal": "\"you were deserving to be liable for your life.\"",
+   "note": ""
+  },
+  {
+   "id": "19_0.22",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 149,
+   "to": 156,
+   "he": "אם עשה כב\"ש לב\"ה לא עשה ולא",
+   "literal": "If he did like Beis Shammai, according to Beis Hillel he did",
+   "note": ""
+  },
+  {
+   "id": "19_0.23",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 156,
+   "to": 163,
+   "he": "כלום [וע' תוספות סוכה ג. ד\"ה דאמר]:",
+   "literal": "nothing [and see Tosafot Sukkah 3a, s.v. d'amar]:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "אחת ארוכה ואחת קצרה - פירש רש\"י",
+   "literal": "One long and one short – Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 10,
+   "he": "ארוכה אמת ואמונה.",
+   "literal": "the long is Emes V'Emunah,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 10,
+   "to": 17,
+   "he": "קצרה השכיבנו. ותימה דהשכיבנו נמי ארוכה הרבה",
+   "literal": "the short is Hashkiveinu. And it is astonishing, for Hashkiveinu is also very long,",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 17,
+   "to": 24,
+   "he": "ותדע מדלא קא חשיב לה בתוספתא בהדי",
+   "literal": "and know it, since it is not counted in the Tosefta with",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 24,
+   "to": 31,
+   "he": "הקצרות. ועוד פעמים שמאריכין הרבה בתוספת כמו",
+   "literal": "the short ones. And furthermore, sometimes they lengthen it much with additions, like",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 31,
+   "to": 34,
+   "he": "אור יום הנף.",
+   "literal": "\"Or Yom Hanef.\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.6",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 34,
+   "to": 41,
+   "he": "ועוד אמת ואמונה פעמים שמקצרין בה מאד",
+   "literal": "And furthermore, Emes V'Emunah sometimes they shorten very much,",
+   "note": ""
+  },
+  {
+   "id": "23_0.7",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 41,
+   "to": 48,
+   "he": "כדאמרינן לקמן למ\"ד אין אומרים פרשת ציצית",
+   "literal": "as we say below, according to the one who says one does not say the parshah of tzitzis",
+   "note": ""
+  },
+  {
+   "id": "23_0.8",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 48,
+   "to": 55,
+   "he": "בלילה הוא קא מסיים מודים אנחנו לך",
+   "literal": "at night, he closes, \"We thank You",
+   "note": ""
+  },
+  {
+   "id": "23_0.9",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 55,
+   "to": 62,
+   "he": "שהוצאתנו ממצרים וכו' בפרק היה קורא (לקמן",
+   "literal": "that You took us out of Egypt,\" etc., in Perek Hayah Korei (below,",
+   "note": ""
+  },
+  {
+   "id": "23_0.10",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 62,
+   "to": 69,
+   "he": "ברכות ד' יד ע\"ב) ונראה לר\"ת דהכל",
+   "literal": "Berakhot 14b). And it seems to Rabbeinu Tam that it all",
+   "note": ""
+  },
+  {
+   "id": "23_0.11",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 69,
+   "to": 76,
+   "he": "קאי באמת ואמונה אחת ארוכה ואחת קצרה",
+   "literal": "refers to Emes V'Emunah: \"one long and one short,\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.12",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 76,
+   "to": 83,
+   "he": "כלומר בין יאריך בה בין יקצר בה",
+   "literal": "that is, whether he lengthens it or whether he shortens it,",
+   "note": ""
+  },
+  {
+   "id": "23_0.13",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 83,
+   "to": 90,
+   "he": "כדלקמן. וכן אשכחנא התם (יבמות ד' מא.)",
+   "literal": "as below. And so we find there (Yevamos 41a):",
+   "note": ""
+  },
+  {
+   "id": "23_0.14",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 90,
+   "to": 98,
+   "he": "אחת ארוסות ואחת נשואות אחת בתולות ואחת בעולות:",
+   "literal": "\"one betrothed and one married, one virgins and one non-virgins\":",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "מקום שאמרו לקצר - כגון בברכת פירות",
+   "literal": "A place where they said to shorten – such as in the berachah on fruits",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 12,
+   "he": "ובברכת המצות אין לו להאריך:",
+   "literal": "and in the berachah on mitzvos, he may not lengthen:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "ref": "Rashi on Berakhot 22a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לא תימא – במתני' מברך אלא מהרהר:",
+   "literal": "Do not say – in our Mishnah \"blesses,\" but \"thinks.\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "עשאן ר' יהודה – לברכת המזון:",
+   "literal": "Rabbi Yehuda made them – for Birkas Hamazon.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "כהלכות ד\"א – שמותר לשנותה בעל קרי כדבריו:",
+   "literal": "Like the laws of derech eretz – which a baal keri is permitted to learn, according to his words.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מה להלן באימה – דכתיב וירא העם",
+   "literal": "Just as there with awe – for it is written \"And the people saw",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "וינועו וגו' (שמות כ):",
+   "literal": "and trembled\" etc. (Shemos 20).",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מכאן אמרו – כל הטמאים מותרים בתורה",
+   "literal": "From here they said – all tamei people are permitted in Torah,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "שאף הם יכולים להיות באימה וברתת אבל",
+   "literal": "for they too can be in awe and trembling; but",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 23,
+   "he": "בעל קרי אינו אלא מתוך קלות ראש וזחות הדעת:",
+   "literal": "a baal keri is only out of levity and haughtiness of mind.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ובועלי נדות – אם טבלו לקריין לדברי",
+   "literal": "And those who have relations with niddos – if they immersed for their keri for words of",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "תורה הטבילה אינה עולה להם לטהרם מטומאת",
+   "literal": "Torah, the immersion does not count for them to purify them from the tumah",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "בועל נדה שהיא שבעת ימים אבל לתקנת",
+   "literal": "of one who has relations with a niddah, which is seven days; but for the decree",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "עזרא עולה להם כדתנן במתניתין זב שראה",
+   "literal": "of Ezra it counts for them, as we learned in our Mishnah: a zav who saw",
+   "note": ""
+  },
+  {
+   "id": "4_1.4",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 28,
+   "to": 33,
+   "he": "קרי ונדה כו' צריכין טבילה:",
+   "literal": "keri and a niddah etc. require immersion.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ברגיליות – במשניות השגורות בפיו שהוא מוציאן",
+   "literal": "In the familiar ones – in the Mishnahs fluent in his mouth, which he brings out",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "מפיו במרוצה ואין צריך להאריך בהן:",
+   "literal": "of his mouth quickly and need not lengthen in them.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "שלא יציע – בטעמי פירושיהן:",
+   "literal": "That he not expound – in the reasons of their explanations.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ואינו מציע את המדרש גרסינן – מפני",
+   "literal": "\"And he does not expound the midrash\" we read – because",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "שצריך הוא תמיד להזכיר בו את הפסוקים שהוא דורש:",
+   "literal": "he must always mention in it the verses that he expounds.",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "אזכרות – שבמקראות הנדרשים:",
+   "literal": "Mentions of the Name – that are in the verses being expounded.",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לא יכנס למדרש כל עיקר – לא",
+   "literal": "He should not enter the midrash at all – not",
+   "note": ""
+  },
+  {
+   "id": "5_4.1",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "להציע ולא לשנות אבל לבית המדרש הוא נכנס ושותק:",
+   "literal": "to expound and not to learn, but into the beis midrash he enters and is silent.",
+   "note": ""
+  },
+  {
+   "id": "5_5.0",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הלכות דרך ארץ – כגון דרכן של",
+   "literal": "The laws of derech eretz – such as Derech of",
+   "note": ""
+  },
+  {
+   "id": "5_5.1",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ת\"ח שהיא ברייתא ופרק בן עזאי הנותן",
+   "literal": "Talmidei Chachamim, which is a baraita, and perek Ben Azai: one who sets",
+   "note": ""
+  },
+  {
+   "id": "5_5.2",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "ארבעה דברים אל לבו:",
+   "literal": "four things to his heart.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "מגמגם וקורא – בעל קרי היה:",
+   "literal": "He stammers and reads – he was a baal keri.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "נראה בעיני דה\"ג א\"ר אלעאי הלכה כו'",
+   "literal": "It appears in my eyes that this is the reading: Rabbi Ela'i said the halachah etc.",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "– ולא גרסינן מסייע ליה:",
+   "literal": "– and we do not read \"supports him.\"",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "משום רבינו – רב:",
+   "literal": "In the name of our teacher – Rav.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כי הנך תלת סבי – וכולהו לקולא:",
+   "literal": "Like these three elders – and all of them to be lenient.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אינו נוהג אלא בארץ – בשחיטת חולין",
+   "literal": "It applies only in the land – in the slaughter of chullin",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "יליף טעמא בפרק הזרוע:",
+   "literal": "he derives the reason, in perek Hazero'a.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "חטה ושעורה וחרצן – שלשתן במפולת יד",
+   "literal": "Wheat and barley and a grape seed – the three of them with one cast of the hand,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "דהוו להו כלאי זרעים וכלאי הכרם כאחת:",
+   "literal": "for they are kilayim of seeds and kilayim of the vineyard together.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "לטבילותא – דבעלי קריין:",
+   "literal": "For the immersion – of baalei keri.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "חד תני – בבן עזאי לחשה לתלמידים:",
+   "literal": "One taught – about Ben Azai: he whispered it to the students.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "משום בטול פריה ורביה – שהיו נמנעים",
+   "literal": "Because of neglect of pru u'rvu – for they would refrain",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "מתשמיש מפני טורח הטבילה:",
+   "literal": "from relations because of the trouble of the immersion.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "שמקילין בה – במרחצאות או בנתינת תשעה קבין:",
+   "literal": "That are lenient in it – with baths or with pouring nine kav.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "שמחמירין בה – בארבעים סאה:",
+   "literal": "That are stringent in it – with forty se'ah.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "של טובלי שחרין – בעלי קריין הטובלין שחרית:",
+   "literal": "Of those who immerse in the morning – baalei keri who immerse in the morning.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "והא איהו אמר כו' – לעיל בריש שמעתין:",
+   "literal": "But he said etc. – above at the beginning of our teaching.",
+   "note": ""
+  },
+  {
+   "id": "18_2.0",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אפשר בנתינה – תשעה קבין ואף על",
+   "literal": "It is possible with pouring – nine kav; and even though",
+   "note": ""
+  },
+  {
+   "id": "18_2.1",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "גב דלא תנא לקמן אלא בחולה סתם",
+   "literal": "it did not teach below except about a sick person, ordinarily",
+   "note": ""
+  },
+  {
+   "id": "18_2.2",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "תלמידי חכמים חולים הם כדאמר במסכת נדרים",
+   "literal": "Talmidei Chachamim are sick, as it says in Maseches Nedarim",
+   "note": ""
+  },
+  {
+   "id": "18_2.3",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "(דף מט:) כמאן מצלינן אקצירי ואמריעי כרבי",
+   "literal": "(49b): like whom do we pray for the \"sick and the weak\"? Like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "18_2.4",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 28,
+   "to": 33,
+   "he": "יוסי. קצירי חולין מריעי רבנן:",
+   "literal": "Yosi. \"Sick\" – the sick, \"weak\" – the Rabbanan.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "גדר גדול גדרו – במה שהצריכו בארבעים סאה:",
+   "literal": "A great fence they fenced – in that they required forty se'ah.",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "שתבע אשה – אותה אשה פנויה היתה",
+   "literal": "Who propositioned a woman – that woman was unmarried,",
+   "note": ""
+  },
+  {
+   "id": "19_1.1",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "וחכמים גזרו על היחוד אף על הפנויה:",
+   "literal": "and the Chachamim decreed on seclusion even with an unmarried woman.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "אתם מזלזלים – לנהוג כרבי יהודה בן בתירא:",
+   "literal": "You are being lax – to conduct like Rabbi Yehuda ben Beseira.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "אפשר במרחצאות – חמין:",
+   "literal": "It is possible with baths – hot ones.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "קאי כוותך – דבעי טבילה זו במקוה כשאר טבילות:",
+   "literal": "Stands like you – that this immersion requires a mikveh like other immersions.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "באגנא דמיא – גיגית:",
+   "literal": "In a basin of water – a tub.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "תקן חצבא – ליתן מים לתלמידים עליהם",
+   "literal": "He prepared a jug – to pour water on the students",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 11,
+   "he": "שחרית קודם קריאת התורה:",
+   "literal": "in the morning before the reading of the Torah.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "לא שנו – דסגי בנתינה אלא בחולה",
+   "literal": "They taught only – that pouring suffices, but with a sick person",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 10,
+   "he": "שראה קרי לאונסו:",
+   "literal": "who saw keri by accident.",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 8,
+   "he": "המרגיל – וממשיך את הקרי עליו שמשמש מטתו:",
+   "literal": "One who accustoms – and draws the keri upon himself, that he has marital relations.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "אתבר חצביה – אינו צריך לנו דחולה",
+   "literal": "His jug broke – we do not need it, for a sick person",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 10,
+   "he": "לאונסו לא שכיח:",
+   "literal": "by accident is not common.",
+   "note": ""
+  }
+ ]
+}

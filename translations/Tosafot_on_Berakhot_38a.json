@@ -1,0 +1,394 @@
+{
+ "ref": "Tosafot on Berakhot 38a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מר זוטרא קבע סעודתיה עלויה - וכן",
+   "literal": "Mar Zutra established his meal on it - and so",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ניל\"ש אי קבע סעודתיה עליה מברכין עליה",
+   "literal": "nieles, if he established his meal on it, we bless over it",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "המוציא וכן צוה הר\"מ בפורים שקובעין סעודתן",
+   "literal": "HaMotzi; and so the Rabbeinu Meir instructed on Purim, when they establish their meal",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "עליהן לברך המוציא בפת תחלה כדי לפוטרן",
+   "literal": "on them, to bless HaMotzi on bread first in order to exempt them",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 37,
+   "he": "מברכה שהיה מסופק אי הוה קביעותייהו קביעות או לא:",
+   "literal": "from a bracha, for he was in doubt whether their establishing was an establishing or not:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "האי דובשא דתמרי מברכין עלויה שהכל -",
+   "literal": "This date honey, we bless over it \"shehakol\" -",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "וכן משקין מכל מיני פירות בר מתירוש",
+   "literal": "and so liquids from all kinds of fruits, except wine",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "ויצהר כדאמרינן גבי ערלה ולאפוקי מה\"ג שפירש",
+   "literal": "and oil, as we say regarding orlah; and to exclude the Halachos Gedolos, who explained",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "דמיירי שנתן לתוכן מים ושכר דידן אע\"ג",
+   "literal": "that it speaks where he put water into them. And our beer, even though",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "דשמא יש בהן כזית בכדי אכילת פרס",
+   "literal": "perhaps there is in it an olive's volume within the time of eating a peras,",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "לא מברכין עליו בורא מיני מזונות אלא",
+   "literal": "we do not bless over it \"Who creates kinds of nourishment\" but",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "שהכל ואפי' לרב ושמואל דאמרי כל שיש",
+   "literal": "\"shehakol\"; and even according to Rav and Shmuel, who say anything that has",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "בו מחמשת המינין מברכין עליו בורא מיני",
+   "literal": "in it of the five species we bless over it \"Who creates kinds of",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "מזונות הכא לא הוי בהו ממש שעורים",
+   "literal": "nourishment,\" here there is not in them the substance of barley,",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "ואין שכר אלא טעמא בעלמא ועוד משום",
+   "literal": "and the beer is only a mere taste; and further because",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 70,
+   "to": 79,
+   "he": "שיש בו עלויה אחרינא בפת ועוד בשתיה אומר שהכל:",
+   "literal": "there is another improvement for it in bread; and further, in drinking one says \"shehakol\":",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ושוין שבוחשין - רבי ור' יוסי פליגי",
+   "literal": "And they agree that they stir - Rebbi and Rabbi Yosi dispute",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "גבי נותן מים לתוך המורסן ובקלישה מיירי",
+   "literal": "regarding one who puts water into the bran, and it speaks of a thin mixture,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 23,
+   "he": "מדקתני ובוחשין ולא קתני לשון גבול והכי דייקינן התם:",
+   "literal": "since it teaches \"and they stir\" and does not teach the language of kneading; and so we infer there:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ואי ס\"ד לרפואה עבדי ליה רפואה בשבת",
+   "literal": "And if it enters your mind that they make it for healing, is healing on Shabbos",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "מי שרי - דסובר דכיון דכל שעקרו",
+   "literal": "permitted - for he holds that since anything whose main purpose",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 23,
+   "he": "לרפואה ואין רגילות לעשותו לצורך אכילה אסור בשבת וכו':",
+   "literal": "is for healing and it is not common to make it for the need of eating is forbidden on Shabbos etc.:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "והא תנן כל האוכלין וכו' - דמשמע",
+   "literal": "But we learned, \"All foods\" etc. - for it implies,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "מדנקט כל האוכלין דאפי' כל שעקרו לרפואה",
+   "literal": "since it took \"all foods,\" that even anything whose main purpose is healing,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "כיון שראוי לאכילה שפיר דמי מדנקט כל",
+   "literal": "since it is fit for eating, is fine, since it took \"all\";",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "ומסיק הגמרא וצריכא דרב ושמואל דפשיטא דמתניתין",
+   "literal": "and the Gemara concludes \"and it was necessary for Rav and Shmuel,\" for it is obvious that the Mishnah",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "שריא אף על פי שעומד לרפואה אבל",
+   "literal": "permits it even though it stands for healing, but",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "דרב ושמואל אשמעינן דלא נימא כיון דעקרו",
+   "literal": "Rav and Shmuel teach us that we should not say since its main purpose",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 42,
+   "to": 49,
+   "he": "לרפואה לא לבריך עליה כלל קא משמע",
+   "literal": "is healing he should not bless over it at all; it teaches",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 49,
+   "to": 56,
+   "he": "לן כיון דמתהני מיניה בעי ברוכי ומכל",
+   "literal": "us that since he benefits from it, he needs to bless; and in any",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 56,
+   "to": 63,
+   "he": "מקום לא יברך אלא שהכל כיון שאינו",
+   "literal": "case he blesses only \"shehakol,\" since it is not",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 63,
+   "to": 70,
+   "he": "עשוי לסעוד כי אם לשתות ואם כן",
+   "literal": "made to sustain but to drink; and if so,",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 70,
+   "to": 77,
+   "he": "כל דבר שיש בו מחמשת המינין ואינו",
+   "literal": "anything that has in it of the five species and is not",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 77,
+   "to": 84,
+   "he": "עשוי לסעוד כי אם לשתות כגון שכר",
+   "literal": "made to sustain but to drink, for example beer",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 84,
+   "to": 91,
+   "he": "וכיוצא בו מברך שהכל וכהאי גוונא פסק",
+   "literal": "and the like, he blesses \"shehakol\"; and in this way ruled",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 91,
+   "to": 98,
+   "he": "בה\"ג והלכתא שתיתא עבה מברך בורא מיני",
+   "literal": "the Halachos Gedolos: and the halacha, thick shesisa, he blesses \"Who creates kinds of",
+   "note": ""
+  },
+  {
+   "id": "10_0.14",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 98,
+   "to": 105,
+   "he": "מזונות קלישתא מברך שהכל ואף על פי",
+   "literal": "nourishment\"; thin, he blesses \"shehakol\"; and even though",
+   "note": ""
+  },
+  {
+   "id": "10_0.15",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 105,
+   "to": 113,
+   "he": "שלרפואה נעשית היכא דאית ליה הנאה מיניה מברך:",
+   "literal": "it is made for healing, where he has benefit from it he blesses:",
+   "note": ""
+  }
+ ]
+}

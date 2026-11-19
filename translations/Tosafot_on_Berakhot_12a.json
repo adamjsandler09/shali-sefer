@@ -1,0 +1,474 @@
+{
+ "ref": "Tosafot on Berakhot 12a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "משום דלא מטא זמן יוצר אור -",
+   "literal": "Because the time of Yotzer Or had not arrived –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "דנהי דשחיטת התמיד משיעלה עמוד השחר פי'",
+   "literal": "for granted that the slaughter of the tamid is from when dawn rises, Rashi",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "רש\"י מיהו לא הוה שעה לומר יוצר",
+   "literal": "explained, however it was not the time to say Yotzer",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 29,
+   "he": "אור כדאמרי' הקורא כו' ויכול לסבור הברייתא כותיקין:",
+   "literal": "Or, as we say, \"one who reads,\" etc. And the baraita can hold like the vasikin:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ברכה אחת למשמר היוצא וכו' - תימא",
+   "literal": "One berachah for the outgoing mishmar, etc. – it is somewhat",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "קצת מאי היא הואיל ולית בה לא",
+   "literal": "astonishing, what is it, since it has neither",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "שם ולא מלכות:",
+   "literal": "the Name nor kingship:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "פתח ואמר בא\"י אלהינו מלך העולם והיה",
+   "literal": "He opened and said \"Blessed are You, Hashem our God, King of the world,\" and he",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "סבור שהיה יין והבין שהיה שכר ואחר",
+   "literal": "thought that it was wine, and he understood that it was beer, and after",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "שהבין שהיה שכר סיים שהכל:",
+   "literal": "he understood that it was beer, he closed with shehakol:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "לא לאתויי נהמא - ופירש רב אלפס",
+   "literal": "No, to include bread – and Rav Alfas explained:",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "השתא דלא אפשיטא בעיין אזלינן לקולא ואפילו",
+   "literal": "now that our question was not resolved, we go leniently, and even",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 19,
+   "he": "פתח בחמרא וסיים בשכרא יצא.",
+   "literal": "if he opened with wine and closed with beer he fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 19,
+   "to": 26,
+   "he": "ור\"י הי' אומר לחומרא דצריך לברך פעם",
+   "literal": "And the Ri would say stringently, that he needs to make the berachah another",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 26,
+   "to": 33,
+   "he": "אחרת. ומיהו היה אומר ר\"ח אם היה",
+   "literal": "time. However, Rabbeinu Chananel would say, if he",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 33,
+   "to": 40,
+   "he": "יודע בבירור שטעה בדבורו שאמר בורא פרי",
+   "literal": "knows clearly that he erred in his speech, that he said borei pri",
+   "note": ""
+  },
+  {
+   "id": "19_0.6",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 40,
+   "to": 47,
+   "he": "העץ תחת (בורא) פרי הגפן דבתוך כדי",
+   "literal": "ha'etz instead of (borei) pri hagafen, that within the time of",
+   "note": ""
+  },
+  {
+   "id": "19_0.7",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 47,
+   "to": 51,
+   "he": "דבור יכול לחזור בו.",
+   "literal": "speech he can retract.",
+   "note": ""
+  },
+  {
+   "id": "19_0.8",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 51,
+   "to": 58,
+   "he": "וכן בי\"ט בחתימה של יום טוב אם",
+   "literal": "And so on Yom Tov, in the closing of Yom Tov, if",
+   "note": ""
+  },
+  {
+   "id": "19_0.9",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 58,
+   "to": 65,
+   "he": "טעה בין מקדש ישראל והזמנים ואמר מקדש",
+   "literal": "he erred between \"Mekadesh Yisrael v'hazmanim\" and said \"Mekadesh",
+   "note": ""
+  },
+  {
+   "id": "19_0.10",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 65,
+   "to": 72,
+   "he": "השבת וחזר בתוך כדי דבור יצא אחרי",
+   "literal": "HaShabbos,\" and retracted within the time of speech, he fulfilled, since",
+   "note": ""
+  },
+  {
+   "id": "19_0.11",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 72,
+   "to": 76,
+   "he": "שהוא יודע שהוא י\"ט.",
+   "literal": "he knows that it is Yom Tov.",
+   "note": ""
+  },
+  {
+   "id": "19_0.12",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 76,
+   "to": 83,
+   "he": "והקשה הר\"ר יעקב מקינון מאי קא מבעיא",
+   "literal": "And Rabbi Yaakov of Chinon asked: what is his question?",
+   "note": ""
+  },
+  {
+   "id": "19_0.13",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 83,
+   "to": 90,
+   "he": "ליה והא ודאי מצות אינן צריכות כוונה.",
+   "literal": "But certainly mitzvos do not require intent.",
+   "note": ""
+  },
+  {
+   "id": "19_0.14",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 90,
+   "to": 97,
+   "he": "והיה אומר הר\"י דהיינו בשומע תפלה אחורי",
+   "literal": "And the Ri would say that this is with one who hears Tefillah behind",
+   "note": ""
+  },
+  {
+   "id": "19_0.15",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 97,
+   "to": 102,
+   "he": "בית הכנסת ולא נתכוין לצאת.",
+   "literal": "the shul and did not intend to fulfill.",
+   "note": ""
+  },
+  {
+   "id": "19_0.16",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 102,
+   "to": 109,
+   "he": "אבל היכא דנתכוין לברך על היין ונמצא",
+   "literal": "But where he intended to make the berachah on wine and it turned out",
+   "note": ""
+  },
+  {
+   "id": "19_0.17",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 109,
+   "to": 112,
+   "he": "שכר לא מהני:",
+   "literal": "to be beer, it does not help:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "אמת ויציב וכו' - לא קאי על",
+   "literal": "Emes V'Yatziv, etc. – it does not refer to",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 13,
+   "he": "השכינה אלא קאי אהדבר הזה וכו'.",
+   "literal": "the Shechinah, but refers to \"this thing,\" etc.",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 13,
+   "to": 16,
+   "he": "וכן איתא בהר\"ם.",
+   "literal": "And so it is in the Rambam.",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 16,
+   "to": 23,
+   "he": "ואיתא בירושלמי האי מרגניתא דלית ביה טימא",
+   "literal": "And it is in the Yerushalmi: this pearl that has no value,",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 23,
+   "to": 30,
+   "he": "פירוש שאין לה שומא כל מה שמשבח",
+   "literal": "meaning, that has no appraisal; whatever one praises",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 30,
+   "to": 37,
+   "he": "מתגני לה כדאמר לקמן (ברכות ד' לג",
+   "literal": "disgraces it, as it says below (Berakhot 33",
+   "note": ""
+  },
+  {
+   "id": "22_0.6",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 37,
+   "to": 44,
+   "he": "ב) בחד דפתח ואמר האל הגדול הגבור",
+   "literal": "b) about one who opened and said, \"the great, the mighty,",
+   "note": ""
+  },
+  {
+   "id": "22_0.7",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 44,
+   "to": 51,
+   "he": "והנורא והיה מאריך הרבה וא\"ל ר' חנינא",
+   "literal": "and the awesome God,\" and was lengthening much, and Rabbi Chanina said to him,",
+   "note": ""
+  },
+  {
+   "id": "22_0.8",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 51,
+   "to": 58,
+   "he": "סיימת לשבחי דמרך כי כל פה לא",
+   "literal": "\"Have you finished the praises of your Master?\" For every mouth",
+   "note": ""
+  },
+  {
+   "id": "22_0.9",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 58,
+   "to": 61,
+   "he": "יוכל לספר שבחו:",
+   "literal": "cannot relate His praise:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "להגיד בבקר חסדך - חסד שהקדוש ב\"ה",
+   "literal": "To tell Your kindness in the morning – the kindness that Hakadosh Baruch Hu",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "עשה לנו במצרים.",
+   "literal": "did for us in Egypt.",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 10,
+   "to": 17,
+   "he": "ואמונתך פי' מדבר על העתיד שאנו מצפים",
+   "literal": "\"And Your faithfulness\" – meaning, it speaks about the future, that we hope",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 17,
+   "to": 24,
+   "he": "שישמור הבטחתו ואמונתו ויגאלנו מיד המלכים ובסוף",
+   "literal": "that He will keep His promise and His faithfulness and redeem us from the hand of kings, and at the end",
+   "note": ""
+  },
+  {
+   "id": "22_1.4",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 24,
+   "to": 31,
+   "he": "ברכה חוזר לגאולה דפרעה כדי לסמוך לגאל",
+   "literal": "of the berachah it returns to the redemption from Pharaoh, in order to juxtapose to \"Ga'al",
+   "note": ""
+  },
+  {
+   "id": "22_1.5",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 31,
+   "to": 38,
+   "he": "ישראל. א\"נ ע\"ד המדר' (רבה איכה ג)",
+   "literal": "Yisrael.\" Alternatively, by way of the Midrash (Rabbah Eichah 3):",
+   "note": ""
+  },
+  {
+   "id": "22_1.6",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 38,
+   "to": 45,
+   "he": "חדשים לבקרים רבה אמונתך שאדם מאמין ומפקיד",
+   "literal": "\"new every morning, great is Your faithfulness,\" that a person trusts and deposits",
+   "note": ""
+  },
+  {
+   "id": "22_1.7",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 45,
+   "to": 50,
+   "he": "רוחו בידו ומחזירה בלא יגיעה:",
+   "literal": "his spirit in His hand and He returns it without toil:",
+   "note": ""
+  }
+ ]
+}

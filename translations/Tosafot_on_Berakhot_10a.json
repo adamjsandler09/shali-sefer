@@ -1,0 +1,94 @@
+{
+ "ref": "Tosafot on Berakhot 10a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כל פרשה שהיתה חביבה על דוד כו'",
+   "literal": "Every parshah that was dear to David, etc.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "– וא\"ת מאי כל הפרשיות והא לא",
+   "literal": "– and if you will say, what is \"every parshah\"? But we do not",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "אשכחן שום פרשה אחרת שמתחלת באשרי ומסיימת",
+   "literal": "find any other parshah that begins with \"ashrei\" and ends",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 24,
+   "he": "באשרי אלא היא.",
+   "literal": "with \"ashrei\" except this one.",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 24,
+   "to": 31,
+   "he": "וי\"ל דלאו דוקא פתח באשרי וסיים באשרי.",
+   "literal": "And one can say, it is not specifically \"opened with ashrei and closed with ashrei,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 31,
+   "to": 38,
+   "he": "אלא חתימה מעין פתיחה כמו תהלה שפתח",
+   "literal": "but a closing similar to the opening, like Tehillah, which opened",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 38,
+   "to": 45,
+   "he": "בתהלה וסיים בתהלה תהלת ה' ידבר פי",
+   "literal": "with \"tehillah\" and closed with \"tehillah\": \"the praise of Hashem my mouth will speak,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 45,
+   "to": 52,
+   "he": "וכן הרבה פרשיות שמתחילות בהללויה ומסיימות בהללויה:",
+   "literal": "and so too many parshiyos that begin with Halleluyah and end with Halleluyah:",
+   "note": ""
+  }
+ ]
+}

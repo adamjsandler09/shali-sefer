@@ -1,0 +1,544 @@
+{
+ "ref": "Rashi on Berakhot 60a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דקנה וחזר וקנה דברי הכל אין צריך",
+   "literal": "Where he bought and then bought again, all agree one need not",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "לברך – דהא רבי יוחנן לא אמר",
+   "literal": "bless – for Rabbi Yochanan only said",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 22,
+   "he": "צריך לברך אלא משום דלענין קנייה חדש הוא:",
+   "literal": "one must bless because regarding acquisition it is new.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ואיכא דאמרי כו' מכלל דכי יש לו",
+   "literal": "And some say etc.: by implication, when he has",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "וקנה דברי הכל צריך לברך – דהא",
+   "literal": "and bought, all agree one must bless – for",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "רב הונא לא אמר אין צריך לברך",
+   "literal": "Rav Huna only said one need not bless",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "אלא דקנה וחזר וקנה דליכא חדוש כלל",
+   "literal": "where he bought and then bought again, where there is no novelty at all;",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 37,
+   "he": "אבל יש לו וקנה דאיכא חדוש מודה הוא דצריך:",
+   "literal": "but where he has and bought, where there is novelty, he agrees that one must.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "בין כך ובין כך – בין שיש",
+   "literal": "Whether this way or that way – whether he has",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "לו בין שאין לו הואיל ולא קנה",
+   "literal": "or does not have; since he did not buy",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "הראשונים ועכשיו קנה צריך לברך:",
+   "literal": "the first ones and now he bought, he must bless.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "לא כרבי מאיר ולא כרבי יהודה –",
+   "literal": "Not like Rabbi Meir and not like Rabbi Yehuda –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "דאפילו רבי יהודה לא פליג אלא ביש",
+   "literal": "for even Rabbi Yehuda only argues where he has",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "לו וקנה אבל בקנה וחזר וקנה לא:",
+   "literal": "and bought, but where he bought and then bought again, no.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "דמסקא ארעא שרטון – לימ\"ץ מחמת המים",
+   "literal": "That the land brings up silt – \"limon\", because of the water,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "והוה ליה לזבל:",
+   "literal": "and it becomes fertilizer.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "השתא מיהא רעה היא – שמחבלת תבואה",
+   "literal": "Now at least it is bad – for it ruins the grain",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "של שנה זו ומברך ברוך דיין האמת:",
+   "literal": "of this year, and he blesses \"Blessed is the true Judge\".",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "ועל הטוב שהיא מעין הרעה – יברך הטוב והמטיב:",
+   "literal": "And on the good that is similar to the bad – let him bless \"HaTov v'HaMeitiv\".",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "מאי היא – כגון דאשכח מציאה:",
+   "literal": "What is it – such as where he found a found object.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שלא יסריח – הזרע אלא יקלוט ויהיה",
+   "literal": "That it not putrefy – the seed, but rather take hold and become",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "ולד ולאחר שלשה ימים אם לא קלט",
+   "literal": "a child; and after three days, if it did not take hold,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 19,
+   "he": "כבר הסריח ואין תפלה מועלת:",
+   "literal": "it already putrefied and prayer does not help.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שלא יהא סנדל – שלא תתעבר אשתו",
+   "literal": "That it not be a sandal – that his wife not conceive",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "ולד אחר ויהיה פוחת צורתו של ראשון",
+   "literal": "another child and it deform the shape of the first,",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "ודומה לדג של ים ששמו סנדל הכי",
+   "literal": "and it resemble the sea fish whose name is sandal; so",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 21,
+   "to": 26,
+   "he": "אמרינן במס' נדה (דף כה:)",
+   "literal": "we say in Maseches Niddah (page 25b):",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 26,
+   "to": 33,
+   "he": "סנדל דומה לסנדל של ים ומתחלתו ולד",
+   "literal": "a sandal resembles the sandal of the sea, and from its start it was",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 33,
+   "to": 40,
+   "he": "היה אלא שנרצף משל לאדם שסטר את",
+   "literal": "a child, but it was crushed; a parable to a person who slapped",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 40,
+   "to": 44,
+   "he": "חבירו והחזיר צורתו לאחוריו:",
+   "literal": "his fellow and turned his face backward.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ומי מהני – תפלה לזכר אפילו בתוך",
+   "literal": "And does it help – prayer for a male even within",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ארבעים יום והלא הדבר תלוי בהזרעה תחלה:",
+   "literal": "forty days? But the matter depends on who emits seed first!",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הכי גרסינן משכחת לה דמהניא כגון שהזריעו",
+   "literal": "So is our reading: you find that it helps, such as where they",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "שניהם בבת אחת:",
+   "literal": "both emitted seed at once.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "כל היכי דדרשת ליה להאי קרא –",
+   "literal": "However you expound this verse –",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "מדריש לחדא משמעות:",
+   "literal": "it is expounded with one meaning.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מסיפיה לרישיה מדריש – מי שנכון לבו",
+   "literal": "It is expounded from its end to its beginning – one whose heart is firm,",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "בטוח ביי' משמועה רעה לא יירא:",
+   "literal": "trusting in Hashem, will not fear an evil report.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "בדברי תורה כתיב – אשרי אדם מפחד",
+   "literal": "It is written about words of Torah – \"Fortunate is the man who fears",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "תמיד שמא תשתכח ממנו שמתוך כך הוא",
+   "literal": "always\", lest it be forgotten from him, for through this he",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 17,
+   "he": "מחזיר לשנותם תמיד:",
+   "literal": "reviews to learn them always.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "תנו רבנן – בן עזאי אמרה דאמר",
+   "literal": "The Rabbanan taught – Ben Azzai said it, who said",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 11,
+   "he": "שתים בכניסתו ושתים ביציאתו:",
+   "literal": "two on his entering and two on his leaving.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "לית לן בה – יזהר בעצמו שלא",
+   "literal": "We have no concern with it – let him be careful himself that he not",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 16,
+   "he": "יפשע או אם פשע כבר אל יכנס במקום סכנה:",
+   "literal": "be negligent, or if he was already negligent, let him not enter a place of danger.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "בי בני – בית המרחץ:",
+   "literal": "Bei bani – the bathhouse.",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "מתותיה – חפירה שהמים נופלים לתוכה ובני",
+   "literal": "Under it – a pit into which the water falls, and people",
+   "note": ""
+  },
+  {
+   "id": "26_1.1",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "אדם רוחצים על גבי תקרה שעל גבה:",
+   "literal": "bathe on top of the ceiling that is over it.",
+   "note": ""
+  },
+  {
+   "id": "26_2.0",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "בחד אבריה – בזרועו החזיק אחד או",
+   "literal": "With one of his limbs – with his arm he held one or",
+   "note": ""
+  },
+  {
+   "id": "26_2.1",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "שנים וזה בזה החזיקו עד מאה ואחד:",
+   "literal": "two, and this one held that one, up to one hundred and one.",
+   "note": ""
+  },
+  {
+   "id": "26_3.0",
+   "unit": "26_3",
+   "seg": 26,
+   "from": 0,
+   "to": 8,
+   "he": "היינו דרבי אחא – דבעי אודויי שהוצאתני לשלום:",
+   "literal": "This is that of Rabbi Acha – who requires giving thanks \"that You took me out in peace\".",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "שאין דרכן של בני אדם וכו' –",
+   "literal": "For it is not the way of people etc. –",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 16,
+   "he": "כלומר לא היה להם לעסוק ברפואות אלא לבקש רחמים:",
+   "literal": "that is to say, they should not have engaged in remedies, but should have asked for mercy.",
+   "note": ""
+  }
+ ]
+}

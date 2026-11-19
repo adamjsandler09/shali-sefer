@@ -1,0 +1,1534 @@
+{
+ "ref": "Sforno on Genesis 2",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "ויכלו. בהשגת התכלית למציאות בכללו:",
+   "literal": "And were finished. With the attaining of the purpose for existence in its whole.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "ויכל אלהים ביום השביעי.",
+   "literal": "And God finished on the seventh day.",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 4,
+   "to": 7,
+   "he": "בתחלת היום השביעי,",
+   "literal": "At the start of the seventh day,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "שהוא הרגע בלתי מתחלק אשר הוא ראשית",
+   "literal": "which is the indivisible instant that is the beginning",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "לזמן העתיד ואינו חלק ממנו,",
+   "literal": "of the future time and is not a part of it,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 19,
+   "to": 26,
+   "he": "כאמרם זכרונם לברכה (בראשית רבה י:ט) נכנס",
+   "literal": "as they said, of blessed memory (Bereshit Rabbah 10:9): He entered",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 26,
+   "to": 29,
+   "he": "בו כחוט השערה.",
+   "literal": "into it like a hair's breadth.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "וישבת ביום השביעי.",
+   "literal": "And He rested on the seventh day.",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 3,
+   "to": 12,
+   "he": "כל אותו היום נבדל מששת הימים הראשונים בענין השביתה.",
+   "literal": "All that day was separated from the first six days in the matter of rest.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "ויברך אלהים את יום השביעי.",
+   "literal": "And God blessed the seventh day.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 5,
+   "to": 10,
+   "he": "כל יום שביעי העתיד ברכו,",
+   "literal": "Every future seventh day He blessed,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 10,
+   "to": 17,
+   "he": "שיהיה יותר מוכן משאר הימים בנפש יתרה",
+   "literal": "that it be more prepared than the other days with an additional soul,",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 17,
+   "to": 22,
+   "he": "לאור באור החיים (איוב לג:ל),",
+   "literal": "to be lit with the light of life (Iyov 33:30),",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 22,
+   "to": 31,
+   "he": "כאמרם כיון ששבת וי אבדה נפש יתרה (ביצה טז.).",
+   "literal": "as they said: once he has rested, woe, the additional soul is lost (Beitzah 16a).",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "אלה תולדות השמים והארץ בהבראם.",
+   "literal": "These are the generations of the heavens and the earth when they were created.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 5,
+   "to": 12,
+   "he": "אלה הצמחים ובעלי חיים שאמרנו היו תולדות",
+   "literal": "These plants and living creatures that we said were the generations",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 12,
+   "to": 19,
+   "he": "השמים והארץ בכח שנמצא בהם משעה שנבראו,",
+   "literal": "of the heavens and the earth by the power that was found in them from the hour they were created,",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 19,
+   "to": 26,
+   "he": "כי מאז נמצאו בהם כחות פועלות ומתפעלות",
+   "literal": "for from then there were found in them active and acted-upon powers",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 29,
+   "he": "להויות ההווים ונפסדים,",
+   "literal": "for the comings-to-be of the things that come to be and are destroyed,",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 29,
+   "to": 36,
+   "he": "כאמרם \"את השמים\" לרבות תולדותיהם \"ואת הארץ\"",
+   "literal": "as they said: \"et the heavens\" to include their generations, \"and et the earth\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 36,
+   "to": 41,
+   "he": "לרבות תולדותיה, אמנם יצאו לפועל.",
+   "literal": "to include its generations; however, they went out to act",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "ביום עשות ה' אלהים ארץ ושמים.",
+   "literal": "on the day Hashem God made earth and heavens.",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 6,
+   "to": 13,
+   "he": "ביום שסדר הנהגת הארץ ותולדותיה מן השמים",
+   "literal": "On the day that He arranged the conduct of the earth and its generations from the heavens",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 13,
+   "to": 16,
+   "he": "על סדר מתמיד,",
+   "literal": "in a constant order,",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 16,
+   "to": 21,
+   "he": "וזה אחר ששת ימי בראשית,",
+   "literal": "and this is after the six days of creation,",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "ואז נקרא ה' אלהים שבסדרו התמיד ההויה:",
+   "literal": "and then He is called Hashem God, who in His constant order is the coming-to-be.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "טרם יהיה בארץ.",
+   "literal": "Before it was in the earth.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 3,
+   "to": 10,
+   "he": "אמנם הטעם שבהבראם נמצאו בכח ולא בפעל,",
+   "literal": "However, the meaning is that when they were created they were found in potential and not in act,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 10,
+   "to": 17,
+   "he": "באפן ש כל שיח השדה עדין לא",
+   "literal": "in a manner that every shrub of the field was still not",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 17,
+   "to": 24,
+   "he": "היה בארץ, ו כן כל עשב השדה",
+   "literal": "in the earth, and so every herb of the field",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 24,
+   "to": 27,
+   "he": "עדין לא צמח:",
+   "literal": "still had not sprouted.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "כי לא המטיר.",
+   "literal": "For He had not made it rain.",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 3,
+   "to": 10,
+   "he": "באפן שלא היה החמר מוכן לזה בשלמות",
+   "literal": "In a manner that the matter was not prepared for this in completeness,",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 10,
+   "to": 14,
+   "he": "מחסרון מטר ועבודת הארץ:",
+   "literal": "from the lack of rain and the working of the earth.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "ואד יעלה מן הארץ והשקה.",
+   "literal": "And a mist went up from the earth and watered.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 5,
+   "to": 11,
+   "he": "וביום עשות, כשסדרן על סדר מתמיד,",
+   "literal": "And on the day of making, when He arranged them in a constant order,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 11,
+   "to": 18,
+   "he": "עלה אד מן הארץ שהיה טל לברכה,",
+   "literal": "a mist went up from the earth, which was dew for blessing,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 18,
+   "to": 27,
+   "he": "שהרוה את הארץ והולידה והצמיחה בלתי מטר ועבודת אדמה:",
+   "literal": "which saturated the earth and made it bring forth and sprout without rain and working of the ground.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "וייצר ה' אלהים.",
+   "literal": "And Hashem God formed.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 10,
+   "he": "אמנם להוית בעלי חיים לא הספיק זה,",
+   "literal": "However, for the coming-to-be of living creatures this did not suffice,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 10,
+   "to": 17,
+   "he": "אבל היתה יצירת היוצר יתברך על אופנים",
+   "literal": "but the forming of the Former, may He be blessed, was in",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 17,
+   "to": 24,
+   "he": "מתחלפים, וזה כי ליצירת האדם ברר עפר",
+   "literal": "changing manners; and this, for the forming of man He selected dust",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 24,
+   "to": 29,
+   "he": "מן האדמה חלק נכבד ממנה:",
+   "literal": "from the ground, an honored part of it.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "ויפח באפיו נשמת חיים.",
+   "literal": "And He blew into his nostrils the breath of life.",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 4,
+   "to": 10,
+   "he": "נפש חיונית מוכנת לקבל צלם אלהים,",
+   "literal": "A vital soul prepared to receive the image of God,",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 10,
+   "to": 16,
+   "he": "כאמרו \"ונשמת שדי תבינם\" (איוב לב:ח).",
+   "literal": "as it says \"and the breath of Shaddai gives them understanding\" (Iyov 32:8).",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 16,
+   "to": 23,
+   "he": "מכל מקום ויהי האדם לנפש חיה –",
+   "literal": "In any case, and the man became a living soul —",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 23,
+   "to": 30,
+   "he": "היה עם כל זה חיה בלבד בלתי",
+   "literal": "he was with all this a beast only, not",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 30,
+   "to": 35,
+   "he": "מדברת עד שנברא בצלם ודמות.",
+   "literal": "speaking, until he was created in image and likeness.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אשר יצר. אחר שיצרו באותו האופן הנכבד",
+   "literal": "Whom He had formed. After He formed him in that honored manner",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "שהזכיר, הניחו שם להיותו מקום מוכן לקבלת",
+   "literal": "that it mentioned, He placed him there, for it is a place prepared for receiving",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "צלם אלהים ולפעלותיו השכליות באויר ובמזונות:",
+   "literal": "the image of God and for its intellectual actions, in the air and in the foods.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "ויצמח. מזונותיו שלא בצער:",
+   "literal": "And He made sprout. His foods, without pain.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "נחמד למראה. משמח ומרחיב הלב להכינו לקבלת",
+   "literal": "Pleasant to the sight. Gladdening and widening the heart, to prepare him for receiving",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "השפע השכלי, כאמרו \"והיה כנגן המנגן ותהי",
+   "literal": "the intellectual flow, as it says \"and it was, as the player played, and there was",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "עליו יד ה'\" (מלכים ב ג:טו).",
+   "literal": "upon him the hand of Hashem\" (II Melachim 3:15).",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "עץ הדעת. משיא לתת לב אל הטוב",
+   "literal": "The tree of knowledge. Leading to give heart to the good",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "והרע, ומזה \"והאדם ידע\" (בראשית ד:א) –",
+   "literal": "and the evil; and from this \"and the man knew\" (Bereshit 4:1) —",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "נתן לב עליה,",
+   "literal": "gave heart to her,",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 17,
+   "to": 21,
+   "he": "ומזה נקרא הקרוב מודע,",
+   "literal": "and from this the relative is called moda,",
+   "note": ""
+  },
+  {
+   "id": "8_2.4",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 21,
+   "to": 26,
+   "he": "כאמרו \"מודע לאישה\" (רות ב:א),",
+   "literal": "as it says \"a relative of her husband\" (Rut 2:1),",
+   "note": ""
+  },
+  {
+   "id": "8_2.5",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 26,
+   "to": 31,
+   "he": "שדרכו לתת לב לצרכי קרובו,",
+   "literal": "whose way is to give heart to the needs of his relative,",
+   "note": ""
+  },
+  {
+   "id": "8_2.6",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 31,
+   "to": 37,
+   "he": "כאמרו \"ואח לצרה יולד\" (משלי יז:יז).",
+   "literal": "as it says \"and a brother is born for trouble\" (Mishlei 17:17).",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "טוב ורע. לבחור הערב אף על פי",
+   "literal": "Good and evil. To choose the pleasant even though",
+   "note": ""
+  },
+  {
+   "id": "8_3.1",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 7,
+   "to": 13,
+   "he": "שיזיק, ולמאוס הבלתי ערב אףעלפי שיועיל.",
+   "literal": "it harms, and to despise the unpleasant even though it benefits.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "ונהר יצא מעדן.",
+   "literal": "And a river went out from Eden.",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 3,
+   "to": 8,
+   "he": "בלתי צער גשמים ועבודת אדם:",
+   "literal": "Without the pain of rains and the work of man.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "שם האחד פישון.",
+   "literal": "The name of the one is Pishon.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 3,
+   "to": 10,
+   "he": "הודיע שבח הנהר המשקה את הגן הבלתי",
+   "literal": "It made known the praise of the river that waters the garden, which is not",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 10,
+   "to": 17,
+   "he": "נודע לנו, בהודיעו הנהרות המסתעפים ממנו הנודעים",
+   "literal": "known to us, by making known the rivers branching from it, which are known",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 17,
+   "to": 24,
+   "he": "אצלנו לשבח בגדלם וטוב מימיהם וטוב פרים.",
+   "literal": "among us for praise in their greatness and the goodness of their waters and the goodness of their fruit.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "לעבדה. לעבוד את נשמת חיים,",
+   "literal": "To work it. To serve the breath of life,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 5,
+   "to": 12,
+   "he": "כאמרו \"ויפח באפיו נשמת חיים\" (בראשית ב:ז).",
+   "literal": "as it says \"and He blew into his nostrils the breath of life\" (Bereshit 2:7).",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ולשמרה. שלא תפסד בהתכת הלחות השרשי הנתך",
+   "literal": "And to keep it. That it not be destroyed by the melting of the root moisture, which melts",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "בחום הטבעי, וזה כי אותם הפרות הנכבדים",
+   "literal": "by the natural heat; and this, for those honored fruits",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 14,
+   "to": 22,
+   "he": "היו מולידים תמיד תמורת מה שנתך בלתי עפוש:",
+   "literal": "were always producing in exchange for what melted, without decay.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "מכל עץ הגן.",
+   "literal": "From every tree of the garden.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 3,
+   "to": 8,
+   "he": "כפי חלוף הזמנים במבטי הכוכבים,",
+   "literal": "According to the change of the times in the aspects of the stars,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 8,
+   "to": 13,
+   "he": "כאמרו \"לחדשיו יבכר\" (יחזקאל מז:יב).",
+   "literal": "as it says \"by its months it will bear first fruit\" (Yechezkel 47:12).",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ומעץ וכו'. אשר בתוך הגן קרוב לעץ",
+   "literal": "And from the tree etc. Which is in the midst of the garden, near to the tree",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "החיים שהזכיר למעלה,",
+   "literal": "of life that it mentioned above,",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 10,
+   "to": 16,
+   "he": "כאמרו ועץ החיים בתוך הגן ,",
+   "literal": "as it says \"and the tree of life in the midst of the garden,\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 16,
+   "to": 24,
+   "he": "על דרך \"החיים והמות נתתי לפניך\" (דברים ל:יט).",
+   "literal": "in the way of \"the life and the death I have set before you\" (Devarim 30:19).",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "לא טוב היות האדם לבדו.",
+   "literal": "It is not good, the man being alone.",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 5,
+   "to": 12,
+   "he": "לא ישג טוב התכלית המכון בדמותו ובצלמו,",
+   "literal": "He will not attain the good of the purpose intended in his likeness and in his image,",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 12,
+   "to": 19,
+   "he": "אם יצטרך להתעסק הוא עצמו בצרכי חייו:",
+   "literal": "if he needs to busy himself with the needs of his life.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "עזר כנגדו. עזר שיהיה כמו שוה לו",
+   "literal": "A help corresponding to him. A help that will be as equal to him",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "בצלם ודמות, כי זה הכרחי לו בידיעת",
+   "literal": "in image and likeness, for this is necessary for him in knowing",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 17,
+   "he": "צרכיו והמציאם במועדם.",
+   "literal": "his needs and providing them in their time.",
+   "note": ""
+  },
+  {
+   "id": "17_1.3",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 17,
+   "to": 24,
+   "he": "ואמר כנגדו, כי הנכנס לכף נגד דבר",
+   "literal": "And it said \"kenegdo,\" for what enters the pan against another",
+   "note": ""
+  },
+  {
+   "id": "17_1.4",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 24,
+   "to": 29,
+   "he": "אחר כשיהיה שוה לו בשקל,",
+   "literal": "thing, when it is equal to it in weight,",
+   "note": ""
+  },
+  {
+   "id": "17_1.5",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 29,
+   "to": 33,
+   "he": "יהיה נגדו בקו ישר,",
+   "literal": "will be opposite it in a straight line;",
+   "note": ""
+  },
+  {
+   "id": "17_1.6",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 33,
+   "to": 39,
+   "he": "אבל כשלא יהיו שוים שני הנשקלים,",
+   "literal": "but when the two things weighed are not equal,",
+   "note": ""
+  },
+  {
+   "id": "17_1.7",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 39,
+   "to": 46,
+   "he": "יהיה זה עולה וזה יורד ולא יהיו",
+   "literal": "this will be rising and this descending, and they will not be",
+   "note": ""
+  },
+  {
+   "id": "17_1.8",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 46,
+   "to": 51,
+   "he": "זה נגד זה בקו ישר.",
+   "literal": "this opposite this in a straight line.",
+   "note": ""
+  },
+  {
+   "id": "17_1.9",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 51,
+   "to": 58,
+   "he": "ובזה האופן אמרו רבותינו זכרונם לברכה שקול",
+   "literal": "And in this manner our Rabbis of blessed memory said: weighed was",
+   "note": ""
+  },
+  {
+   "id": "17_1.10",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 58,
+   "to": 65,
+   "he": "משה כנגד כל ישראל (מכילתא יתרו א),",
+   "literal": "Moshe against all Yisrael (Mechilta Yitro 1).",
+   "note": ""
+  },
+  {
+   "id": "17_1.11",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 65,
+   "to": 72,
+   "he": "אמנם לא היה ראוי שיהיה העזר שוה",
+   "literal": "However, it was not fitting that the help be equal",
+   "note": ""
+  },
+  {
+   "id": "17_1.12",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 72,
+   "to": 79,
+   "he": "לו לגמרי, כי אז לא היה ראוי",
+   "literal": "to him completely, for then it would not be fitting",
+   "note": ""
+  },
+  {
+   "id": "17_1.13",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 79,
+   "to": 84,
+   "he": "שיעבד וישרת אחד מהם לחברו.",
+   "literal": "that one of them serve and minister to his fellow.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויצר ה' אלהים מן האדמה כל חית",
+   "literal": "And Hashem God formed from the ground every beast of",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "השדה. נתן להם שלמות צורה מרגשת,",
+   "literal": "the field. He gave them perfection of a sensing form,",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 13,
+   "to": 20,
+   "he": "אשר לזה לא היה מספיק אז הכח",
+   "literal": "for which the heavenly power did not then suffice",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 20,
+   "to": 25,
+   "he": "השמימי בלתי כח זרעי שיעזרהו.",
+   "literal": "without a seed power that would help it.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "ויבא אל האדם.",
+   "literal": "And He brought to the man.",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 3,
+   "to": 9,
+   "he": "למען יכיר שהיה צריך לנמצא חדש,",
+   "literal": "So that he would recognize that he needed a new being,",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 9,
+   "to": 17,
+   "he": "מבלי אין בין בעלי חיים דבר נאות לעבדו.",
+   "literal": "since there is not among the living creatures a thing fitting to serve him.",
+   "note": ""
+  },
+  {
+   "id": "18_2.0",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "לראות מה יקרא לו.",
+   "literal": "To see what he would call it.",
+   "note": ""
+  },
+  {
+   "id": "18_2.1",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 4,
+   "to": 11,
+   "he": "כדי שיראה ויתבונן איזה שם ראוי לכל",
+   "literal": "In order that he would see and contemplate which name is fitting for each",
+   "note": ""
+  },
+  {
+   "id": "18_2.2",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 11,
+   "to": 17,
+   "he": "אחד מהם כפי הפעלה המיחדת לצורתו:",
+   "literal": "one of them, according to the action specific to its form.",
+   "note": ""
+  },
+  {
+   "id": "18_3.0",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "נפש חיה הוא שמו.",
+   "literal": "A living soul, that is its name.",
+   "note": ""
+  },
+  {
+   "id": "18_3.1",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 4,
+   "to": 11,
+   "he": "הנה שמו הורה על צורת הבעלי חיים",
+   "literal": "Behold its name taught about the form of the living creature",
+   "note": ""
+  },
+  {
+   "id": "18_3.2",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 11,
+   "to": 14,
+   "he": "הנקרא בשם ההוא,",
+   "literal": "called by that name,",
+   "note": ""
+  },
+  {
+   "id": "18_3.3",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "שהיא נפשו אשר בה הוא נמצא בפעל.",
+   "literal": "which is its soul, by which it exists in act.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "ויפל ה' אלהים תרדמה על האדם.",
+   "literal": "And Hashem God cast a deep sleep upon the man.",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 6,
+   "to": 10,
+   "he": "שלא יפחד ולא יצטער:",
+   "literal": "That he not fear and not be pained.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "ויקח אחת מצלעותיו.",
+   "literal": "And He took one of his sides.",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 3,
+   "to": 10,
+   "he": "מפני שכבר צבר עפרו ובחר מבחר כל",
+   "literal": "Because He had already gathered his dust and chosen the choicest of all",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 10,
+   "to": 15,
+   "he": "הראוי להיות חמר לצורתו החיונית,",
+   "literal": "that was fitting to be matter for his vital form,",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 15,
+   "to": 22,
+   "he": "לפיכך כאשר רצה לצור צורת הנקבה שהיא",
+   "literal": "therefore, when He wanted to form the form of the female, which is",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 22,
+   "to": 25,
+   "he": "כמעט דומה אליו,",
+   "literal": "almost like him,",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 25,
+   "to": 33,
+   "he": "היה ראוי לקחת קצת חמרו והוא אחת מצלעותיו:",
+   "literal": "it was fitting to take some of his matter, and that is one of his sides.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "ויבן ה' אלהים את הצלע לאשה.",
+   "literal": "And Hashem God built the side into a woman.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 6,
+   "to": 11,
+   "he": "להיות לה צורת האיש וסגלותיו,",
+   "literal": "That she have the form of the man and his properties,",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 11,
+   "to": 17,
+   "he": "ושתהיה נבדלת ממנו בכלים גשמיים בלבד,",
+   "literal": "and that she be distinguished from him in bodily organs only,",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 17,
+   "to": 26,
+   "he": "אשר בם יהיה הבדל ביניהם באפשרות השלמות ברב ובמעט.",
+   "literal": "by which there will be a difference between them in the possibility of perfection, in more and in less.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "זאת. הנקבה הזאת:",
+   "literal": "This. This female.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "הפעם. בפעם הזאת היא עצם מעצמי ובשר",
+   "literal": "This time. At this time she is bone of my bones and flesh",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 16,
+   "he": "מבשרי , שלא תהיה כן כל נקבת האדם לעתיד.",
+   "literal": "of my flesh; for not so will every female of man be in the future.",
+   "note": ""
+  },
+  {
+   "id": "22_2.0",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "לזאת. לכל נקבת האדם לעתיד:",
+   "literal": "To this. To every female of man in the future.",
+   "note": ""
+  },
+  {
+   "id": "22_3.0",
+   "unit": "22_3",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "יקרא אשה. אף על פי שלא תהיה חלק איש:",
+   "literal": "Shall be called woman. Even though she will not be a part of a man.",
+   "note": ""
+  },
+  {
+   "id": "22_4.0",
+   "unit": "22_4",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "כי מאיש לקחה זאת. הראשונה לכלן:",
+   "literal": "For from man this one was taken. The first of them all.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "על כן. מאחר שבזאת הראשונה כון האל",
+   "literal": "Therefore. Since with this first one God, may He be blessed,",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 13,
+   "he": "יתברך שתהיה דומה לאיש כפי האפשר,",
+   "literal": "intended that she be like the man as much as possible,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 13,
+   "to": 17,
+   "he": "עד שיצר אותה מגויתו:",
+   "literal": "until He formed her from his body.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "יעזב איש את אביו ואת אמו ודבק",
+   "literal": "A man shall leave his father and his mother and cleave",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "באשתו. ראוי שישתדל האדם לשא אשה הוגנת",
+   "literal": "to his wife. It is fitting that a man strive to marry a woman suited",
+   "note": ""
+  },
+  {
+   "id": "23_1.2",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 14,
+   "to": 18,
+   "he": "לו וראויה לדבק בו,",
+   "literal": "to him and fitting to cleave to him,",
+   "note": ""
+  },
+  {
+   "id": "23_1.3",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 18,
+   "to": 25,
+   "he": "גם שיצטרך לעזב את אביו ואת אמו,",
+   "literal": "even if he needs to leave his father and his mother,",
+   "note": ""
+  },
+  {
+   "id": "23_1.4",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 25,
+   "to": 32,
+   "he": "כי לא יהיה דבוק אמתי בבלתי דומים,",
+   "literal": "for there will be no true cleaving among the unlike,",
+   "note": ""
+  },
+  {
+   "id": "23_1.5",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 32,
+   "to": 36,
+   "he": "אבל יהיה בדומים בלבד,",
+   "literal": "but only among the alike,",
+   "note": ""
+  },
+  {
+   "id": "23_1.6",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 36,
+   "to": 41,
+   "he": "כי אז יכונו לדעת אחד.",
+   "literal": "for then they will be directed to one mind.",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 3,
+   "he": "והיו לבשר אחד.",
+   "literal": "And they shall be one flesh.",
+   "note": ""
+  },
+  {
+   "id": "23_2.1",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 3,
+   "to": 10,
+   "he": "מכון בכל הפעלות להשיג השלמות המכון ביצירת",
+   "literal": "Directed in all actions to attain the perfection intended in the forming of",
+   "note": ""
+  },
+  {
+   "id": "23_2.2",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 10,
+   "to": 16,
+   "he": "האדם, כאלו שניהם נמצא אחד בלבד.",
+   "literal": "man, as if the two of them are found one only.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 3,
+   "he": "ערומים ולא יתבוששו.",
+   "literal": "Naked, and they were not ashamed.",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 3,
+   "to": 10,
+   "he": "כי אז היו כל פעלותיהם וכל איבריהם",
+   "literal": "For then all their actions and all their limbs were",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 10,
+   "to": 14,
+   "he": "לעשות רצון קונם בלבד,",
+   "literal": "to do the will of their Owner only,",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 19,
+   "he": "לא להשיג תענוגות נפסדות כלל,",
+   "literal": "not to attain perishable pleasures at all,",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 19,
+   "to": 26,
+   "he": "באפן שהיתה פעלת הזווג אצלם כפעלת האכילה",
+   "literal": "in a manner that the act of coupling was for them like the act of eating",
+   "note": ""
+  },
+  {
+   "id": "24_0.5",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 26,
+   "to": 33,
+   "he": "והשתיה המספקת, ובכן היה ענין איברים ההם",
+   "literal": "and drinking that suffices; and so the matter of those limbs was",
+   "note": ""
+  },
+  {
+   "id": "24_0.6",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 33,
+   "to": 40,
+   "he": "אצלם כמו ענין הפה והפנים והידים אצלנו.",
+   "literal": "for them like the matter of the mouth and the face and the hands for us.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+ "ref": "Tosafot on Berakhot 42a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "לחמניות - פרש\"י אובליא\"ש ולא נהירא דא\"כ",
+   "literal": "Lachmaniyos - Rashi explained: oublies; and this is not clear, for if so,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "אפילו לא קבע נמי לבריך המוציא שהרי",
+   "literal": "even if he did not establish, let him bless HaMotzi, for",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "הוא לחם גמור שהרי סופו עיסה ונראה",
+   "literal": "it is complete bread, for its end is dough. And it seems",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "לפרש דהיינו נילי\"ש מיהו כי קבע סעודתיה",
+   "literal": "to explain that this is nieles; however when he established his meal",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "עליה מברך עליו המוציא כמו בפורים מיהו",
+   "literal": "on it he blesses over it HaMotzi, as on Purim. However",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "רבינו שמשון פירש דאין לברך עליו המוציא",
+   "literal": "Rabbeinu Shimshon explained that one should not bless over it HaMotzi,",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 45,
+   "he": "דהוי כמו דייסא:",
+   "literal": "for it is like daysa:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "סלק אתמר - משמע שדרכן היה לסלק",
+   "literal": "\"Removed\" was stated - it implies that their way was to remove",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "השלחן קודם בהמ\"ז ולכאורה קשה למנהג שלנו",
+   "literal": "the table before Birkas HaMazon; and apparently it is difficult for our custom,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "שאנו מקפידים שלא לסלק הלחם קודם ושמא",
+   "literal": "for we are particular not to remove the bread before. And perhaps",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "בימיהם נמי לא היו מסלקין השלחן מקמי",
+   "literal": "in their days too they did not remove the table from before",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "המברך כי אם מלפני שאר המסובין לפי",
+   "literal": "the one who blesses, but only from before the other diners, because",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "שהיו להן שלחנות קטנים וכל אחד לפני",
+   "literal": "they had small tables and each one before",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "עצמו אוכל על שלחנו אבל אנו שרגילים",
+   "literal": "himself eats on his table; but we, who are accustomed",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "לאכול כולנו על שלחן אחד אין נאה",
+   "literal": "to eat all of us on one table, it is not proper",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 62,
+   "he": "לסלק השלחן עד לאחר ברכת המזון:",
+   "literal": "to remove the table until after Birkas HaMazon:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "רבי זירא לא אכל - תימה לפי",
+   "literal": "Rabbi Zeira did not eat - it is astonishing, according to",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "מה שמפרשים העולם הב לן ונבריך אסור",
+   "literal": "what the world explains: \"Give us and let us bless,\" it is forbidden",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "למשתי בלא ברכה שלפניו אמאי לא אכל",
+   "literal": "to drink without the bracha before it; why did he not eat?",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "לבריך עליה וליכול ושמא היה תבשיל שהיה",
+   "literal": "Let him bless over it and eat. And perhaps it was a dish that had",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "בו פת והיה צריך ברכת המוציא ונט\"י",
+   "literal": "bread in it, and it needed the bracha of HaMotzi and washing of hands,",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 40,
+   "he": "וטורח היה לעשות כל כך:",
+   "literal": "and it was a bother to do so much:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אתכא דריש גלותא סמכינן - מי ששכח",
+   "literal": "On the table of the Reish Galusa we rely - one who forgot",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לאכול אפיקומן ואמר הב לן ונבריך אינו",
+   "literal": "to eat the afikoman and said \"Give us and let us bless,\" it is not",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "היסח הדעת דאנן אתכא דרחמנא סמכינן ואם",
+   "literal": "a diversion of the mind, for we rely on the table of the Merciful One; and if",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "שכח וברך ולא אכל אפיקומן א\"צ לחזור",
+   "literal": "he forgot and blessed and did not eat the afikoman, he need not go back,",
+   "note": ""
+  },
+  {
+   "id": "5_1.4",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "דכל מצות לשם מצוה עשויות והא דאמרינן",
+   "literal": "for all mitzvos are done for the sake of the mitzvah. And that which we say,",
+   "note": ""
+  },
+  {
+   "id": "5_1.5",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "כי אמר הב לן ונבריך אסור למשתי",
+   "literal": "when he said \"Give us and let us bless,\" it is forbidden to drink,",
+   "note": ""
+  },
+  {
+   "id": "5_1.6",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "וכן אסורים כולן היינו דוקא כי אמר",
+   "literal": "and so they are all forbidden, that is specifically when the householder",
+   "note": ""
+  },
+  {
+   "id": "5_1.7",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "בעל הבית אבל לא אורח (וכי אסורים",
+   "literal": "said it, but not a guest (and when they are all forbidden,",
+   "note": ""
+  },
+  {
+   "id": "5_1.8",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "כולן היינו כי אמר בעה\"ב אבל בשביל",
+   "literal": "that is when the householder said it, but because of",
+   "note": ""
+  },
+  {
+   "id": "5_1.9",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 63,
+   "to": 70,
+   "he": "אורח אינן נאסרין) ואף איהו גופא יכול",
+   "literal": "a guest they are not forbidden); and even he himself can",
+   "note": ""
+  },
+  {
+   "id": "5_1.10",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 70,
+   "to": 74,
+   "he": "לחזור ולאכול עם בעה\"ב:",
+   "literal": "go back and eat with the householder:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אתכא דריש גלותא סמכינן – וכשרגיל לאכול",
+   "literal": "On the table of the Reish Galusa we rely – and when he is accustomed to eat",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "מיני פירות ומביאין להם בזה אחר זה",
+   "literal": "kinds of fruits and they bring them to them one after another,",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "יש אומר שצריך לברך אכל חד וחד",
+   "literal": "there is one who says that he must bless over each one,",
+   "note": ""
+  },
+  {
+   "id": "5_2.3",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "לפי שאינן יודעים אם יתן להם בעה\"ב",
+   "literal": "because they do not know whether the householder will give them",
+   "note": ""
+  },
+  {
+   "id": "5_2.4",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "יותר ונראה שאין צריך לברך לפי שסומכין",
+   "literal": "more; and it seems that he need not bless, because they rely",
+   "note": ""
+  },
+  {
+   "id": "5_2.5",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "על שלחן בעה\"ב והיינו דבי ריש גלותא:",
+   "literal": "on the table of the householder, and that is the case of the house of the Reish Galusa:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "תכף לנטילת ידים ברכה – והלכך כיון",
+   "literal": "Immediately after washing of hands, the bracha – and therefore, since",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "שנטל ידיו באחרונה לאחר סעודה אסור לאכול",
+   "literal": "he washed his hands at the end after the meal, it is forbidden to eat",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "עד שיברך והוא הדין אם אמר הב",
+   "literal": "until he blesses; and the same is true if he said \"Give",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 26,
+   "he": "לן ונבריך אפי' בלא נטילה:",
+   "literal": "us and let us bless,\" even without washing:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ברך על הפת פטר את הפרפרת –",
+   "literal": "He blessed over the bread, he exempted the parperes –",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "נראה דמיירי בפרפרת שבתוך הסעודה דאי בפרפרת",
+   "literal": "it seems that it speaks of a parperes in the middle of the meal, for if of a parperes",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "שלאחר הסעודה הא פסק רב פפא דברים",
+   "literal": "after the meal, but Rav Pappa ruled that things",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "הבאים לאחר סעודה טעונין ברכה לפניהם ולאחריהם",
+   "literal": "that come after a meal require a bracha before them and after them.",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "ורש\"י פירש פרפרת מיני דגים ופרגיות וקצת",
+   "literal": "And Rashi explained parperes as kinds of fish and fowl; and it is a little",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "קשה א\"כ מאי קמ\"ל דברך על הפרפרת",
+   "literal": "difficult: if so, what does it teach us, that he blessed over the parperes",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "דלא פטר את הפת ונראה כפירוש ר\"ח",
+   "literal": "and did not exempt the bread? And it seems like the explanation of Rabbeinu Chananel,",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 56,
+   "he": "דפירש דפרפרת פת צנומה בקערה דלית בה",
+   "literal": "who explained that parperes is dried bread in a bowl that does not have",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 56,
+   "to": 63,
+   "he": "תוריתא דנהמא דמברכין עליה בורא מיני מזונות",
+   "literal": "the form of bread, that we bless over it \"Who creates kinds of nourishment\";",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 63,
+   "to": 70,
+   "he": "והשתא ניחא דאצטריך לאשמעינן ברך על הפרפרת",
+   "literal": "and now it works well that it needed to teach us: he blessed over the parperes,",
+   "note": ""
+  },
+  {
+   "id": "8_0.10",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 70,
+   "to": 77,
+   "he": "לא פטר את הפת אע\"ג דהוא מין",
+   "literal": "he did not exempt the bread, even though it is a kind of",
+   "note": ""
+  },
+  {
+   "id": "8_0.11",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 77,
+   "to": 84,
+   "he": "פת וכן משמע בגמרא דחשיב פרפרת מעשה",
+   "literal": "bread; and so it is implied in the Gemara, that it counts the parperes as a cooked",
+   "note": ""
+  },
+  {
+   "id": "8_0.12",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 84,
+   "to": 91,
+   "he": "קדרה ומעשה קדרה היינו חלקא טרגיס וטיסני",
+   "literal": "dish, and a cooked dish is chilka, tragis and tisni,",
+   "note": ""
+  },
+  {
+   "id": "8_0.13",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 91,
+   "to": 95,
+   "he": "כדאמרינן לעיל (ברכות לז.):",
+   "literal": "as we say above (Berakhot 37a):",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הסבו אחד מברך לכלן - ואנו אין",
+   "literal": "They reclined, one blesses for all of them - and we do not",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "לנו הסבה אלא בפת בלבד ופת מהני",
+   "literal": "have reclining except with bread alone, and bread is effective",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "אפי' בלא הסבה דדוקא לדידהו שהיו אוכלים",
+   "literal": "even without reclining, for specifically for them, who would eat",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "בהסבה היו צריכים הסבה אלא ישיבה שלנו",
+   "literal": "reclining, they needed reclining; but our sitting",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "הוי קביעות לנו כהסבה דידהו שהם היו",
+   "literal": "is a fixing for us like their reclining, for they were",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "רגילים כל אחד להסב על מטתו ועל",
+   "literal": "accustomed each one to recline on his couch and at",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "שלחנו אבל עכשיו כולנו אוכלים על שלחן",
+   "literal": "his table; but now we all eat at one table,",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 49,
+   "to": 56,
+   "he": "אחד וכשאנו אוכלין יחד היינו קביעותינו והכא",
+   "literal": "and when we eat together that is our fixing. And here,",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 56,
+   "to": 63,
+   "he": "דקאמר היו יושבין וכו' בגמרא משמע דמיירי",
+   "literal": "that it says \"they were sitting\" etc., in the Gemara it is implied that it speaks",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 63,
+   "to": 70,
+   "he": "בין בברכת המוציא בין בברכת המזון בבהמ\"ז",
+   "literal": "both of the bracha of HaMotzi and of Birkas HaMazon: of Birkas HaMazon,",
+   "note": ""
+  },
+  {
+   "id": "9_0.10",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 70,
+   "to": 77,
+   "he": "כעובדא דתלמידי דרב בברכת המוציא מההיא דפליגי",
+   "literal": "like the incident of Rav's students; of the bracha of HaMotzi, from that where they dispute",
+   "note": ""
+  },
+  {
+   "id": "9_0.11",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 77,
+   "to": 84,
+   "he": "ביין אי בעי הסבה ומיהו בני אדם",
+   "literal": "about wine, whether it requires reclining. However people",
+   "note": ""
+  },
+  {
+   "id": "9_0.12",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 84,
+   "to": 91,
+   "he": "האוכלים בדרך והולכים ולא ישבו כל אחד",
+   "literal": "who eat on the road while walking and did not sit, each one",
+   "note": ""
+  },
+  {
+   "id": "9_0.13",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 91,
+   "to": 98,
+   "he": "מברך לעצמו וא\"ת מאי שנא דבמוגמר אפילו",
+   "literal": "blesses for himself. And if you will say: why is it different that with incense, even",
+   "note": ""
+  },
+  {
+   "id": "9_0.14",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 98,
+   "to": 105,
+   "he": "לא הסבו אחד מברך לכולם בירושלמי פריך",
+   "literal": "if they did not recline, one blesses for all of them? In the Yerushalmi it asks",
+   "note": ""
+  },
+  {
+   "id": "9_0.15",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 105,
+   "to": 112,
+   "he": "ומשני משום דבמוגמר כולם נהנים ביחד אבל",
+   "literal": "and answers: because with incense they all benefit together, but",
+   "note": ""
+  },
+  {
+   "id": "9_0.16",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 112,
+   "to": 120,
+   "he": "אכילה ושתיה אינה באה אלא לזה אחר זה:",
+   "literal": "eating and drinking come only to this one after that one:",
+   "note": ""
+  }
+ ]
+}

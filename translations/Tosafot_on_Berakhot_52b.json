@@ -1,0 +1,414 @@
+{
+ "ref": "Tosafot on Berakhot 52b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "תכף לנטילת ידים סעודה - והאי דלא",
+   "literal": "Immediately after washing the hands, the meal - and that it did not",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "חשיב ליה לעיל בפ' כ\"מ (ברכות דף",
+   "literal": "count it above in the chapter Keitzad Mevarchin (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "מב.) בהדי אידך תכיפות משום דשנויה במשנה",
+   "literal": "42a) with the other immediacies, it is because it is taught in a Mishnah;",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 24,
+   "he": "לא חש למתנייה:",
+   "literal": "he did not bother to teach it.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דבר אחר אין נטילת ידים לחולין מן",
+   "literal": "Another thing: washing the hands for chullin is not from",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "התורה וכו' - יש ספרים שכתוב בהן",
+   "literal": "the Torah etc. - there are books in which it is written:",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "הכי קאמרי להו ב\"ש לבית הלל אפילו",
+   "literal": "so Beis Shammai say to Beis Hillel: even",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "לדידכו דאמריתו אסור להשתמש בשלחן שני משום",
+   "literal": "according to you, who say it is forbidden to use a table of second degree because of",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "אוכלי תרומה הא עדיפא דאין נטילת ידים",
+   "literal": "those who eat terumah, this is preferable, for washing the hands",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "לחולין מן התורה מוטב וכו' ואל יטמא",
+   "literal": "for chullin is not from the Torah; it is better etc., and let not become tamei",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 49,
+   "he": "וכו' ול\"נ דהא קאמרי ב\"ש דאסור להשתמש",
+   "literal": "etc. And it does not seem so to me, for Beis Shammai say it is forbidden to use",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 49,
+   "to": 56,
+   "he": "בשלחן שני ודוחק לומר כמו שפירש רש\"י",
+   "literal": "a table of second degree, and it is forced to say as Rashi explained,",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 56,
+   "to": 63,
+   "he": "שמא במקרה בעלמא ישתמש אלא נראה כספרים",
+   "literal": "that perhaps by mere chance he will use it. Rather it seems like the books",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 63,
+   "to": 70,
+   "he": "שכתוב בהן מאי דבר אחר הכי קאמרי",
+   "literal": "in which it is written: what is \"another thing\"? So say",
+   "note": ""
+  },
+  {
+   "id": "14_0.10",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 70,
+   "to": 77,
+   "he": "להו ב\"ה לב\"ש וכ\"ת מ\"ש גבי אוכלין",
+   "literal": "Beis Hillel to Beis Shammai: and if you say, what is different regarding food,",
+   "note": ""
+  },
+  {
+   "id": "14_0.11",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 77,
+   "to": 84,
+   "he": "דחיישינן ומ\"ש גבי ידים דלא חיישינן וכו'",
+   "literal": "that we are concerned, and what is different regarding hands, that we are not concerned etc.",
+   "note": ""
+  },
+  {
+   "id": "14_0.12",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 84,
+   "to": 91,
+   "he": "והשתא לא הוי האי דבר אחר כי",
+   "literal": "And now this \"another thing\" is not like",
+   "note": ""
+  },
+  {
+   "id": "14_0.13",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 91,
+   "to": 98,
+   "he": "ההיא דלעיל שאינו צריך לטעם ראשון אבל",
+   "literal": "that one above, which does not need the first reason; but",
+   "note": ""
+  },
+  {
+   "id": "14_0.14",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 98,
+   "to": 105,
+   "he": "הכא האי ד\"א לא בא אלא לפרש",
+   "literal": "here this \"another thing\" comes only to explain;",
+   "note": ""
+  },
+  {
+   "id": "14_0.15",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 105,
+   "to": 110,
+   "he": "טעמא דב\"ה קאמר וליישב דבריהם:",
+   "literal": "it states the reason of Beis Hillel and settles their words.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "פירורין דלית בהו כזית מותר לאבדן ביד",
+   "literal": "Crumbs that do not have a kezayis, it is permitted to destroy them by hand",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "- מיהו קשה לעניותא כדאמרינן בפרק כל",
+   "literal": "- however it is harmful for poverty, as we say in the chapter Kol",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 18,
+   "he": "הבשר (חולין דף קה:):",
+   "literal": "HaBasar (Chullin 105b).",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "בכוליה פירקין הלכה כב\"ה לבר מהא -",
+   "literal": "In the whole chapter the halacha is like Beis Hillel except for this -",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "וא\"ת והא בההוא דיחזור למקומו ויברך משמע",
+   "literal": "and if you say: but in that one, \"he returns to his place and blesses\", it implies",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 20,
+   "he": "דהלכה כב\"ש לקמן (ברכות דף נג:)",
+   "literal": "that the halacha is like Beis Shammai, below (Berakhot 53b)",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 20,
+   "to": 24,
+   "he": "בשמעתין מדעבדי אמוראי בתרייהו.",
+   "literal": "in our sugya, since the Amoraim acted according to them.",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 24,
+   "to": 31,
+   "he": "י\"ל דלא חשיב לה משום דהתם אפי'",
+   "literal": "One can say that it does not count it, because there even",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 31,
+   "to": 38,
+   "he": "ב\"ה מודו לב\"ש אלא שלא הטריחוהו לכך:",
+   "literal": "Beis Hillel agree with Beis Shammai, only that they did not trouble him for this.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "נהגו העם כב\"ה אליבא דרבי יהודה -",
+   "literal": "The people were accustomed like Beis Hillel according to Rabbi Yehuda -",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "תימא דאנן אפילו לכתחלה נוהגין כן ובפרק",
+   "literal": "it is astonishing, for we, even initially, are accustomed so; and in the chapter",
+   "note": ""
+  },
+  {
+   "id": "25_0.2",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 14,
+   "to": 18,
+   "he": "הדר (עירובין דף סב:)",
+   "literal": "HaDar (Eruvin 62b)",
+   "note": ""
+  },
+  {
+   "id": "25_0.3",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 18,
+   "to": 25,
+   "he": "אומר נהגו אורויי לא מורינן ואי עבד",
+   "literal": "it says: \"they were accustomed\" – to instruct we do not instruct, and if he did",
+   "note": ""
+  },
+  {
+   "id": "25_0.4",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 25,
+   "to": 32,
+   "he": "הכי לא מהדרינן ליה וי\"ל דהתם איכא",
+   "literal": "so we do not make him go back. And one can say that there there are",
+   "note": ""
+  },
+  {
+   "id": "25_0.5",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 32,
+   "to": 39,
+   "he": "אמוראי דפליגי חד אמר הלכה והוה פירוש",
+   "literal": "Amoraim who argue: one says \"the halacha\", and the meaning of",
+   "note": ""
+  },
+  {
+   "id": "25_0.6",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 39,
+   "to": 46,
+   "he": "הלכה לכתחלה ומורינן הכי א\"כ נהגו דקאמר",
+   "literal": "\"halacha\" is initially and we instruct so; if so, \"they were accustomed\" that",
+   "note": ""
+  },
+  {
+   "id": "25_0.7",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 46,
+   "to": 53,
+   "he": "אידך הוי דיעבד אבל הכא יכול להיות",
+   "literal": "the other says is after the fact. But here it can be",
+   "note": ""
+  },
+  {
+   "id": "25_0.8",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 53,
+   "to": 58,
+   "he": "דאין כאן אלא נהגו גרידא:",
+   "literal": "that there is here only \"they were accustomed\" alone.",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "בברא כ\"ע ל\"פ - וא\"ת הואיל ול\"פ",
+   "literal": "With \"bara\" everyone does not argue - and if you say: since they do not argue",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 16,
+   "he": "בלשון ברא אמאי אמר בורא וי\"ל דלשון קרא עדיף:",
+   "literal": "about the expression \"bara\", why does he say \"borei\"? And one can say that the expression of the verse is preferable.",
+   "note": ""
+  }
+ ]
+}

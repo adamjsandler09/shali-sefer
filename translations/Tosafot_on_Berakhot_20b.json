@@ -1,0 +1,574 @@
+{
+ "ref": "Tosafot on Berakhot 20b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בתפילה פשיטא כיון דכתיב ערב ובקר וצהרים",
+   "literal": "In Tefillah it is obvious! Since it is written \"Evening and morning and afternoon",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "אשיחה ואהמה כמצות עשה שהזמן גרמא הוי",
+   "literal": "I will speak and moan,\" it is like a positive mitzvah caused by time;",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "קמ\"ל דרחמי נינהו - ורש\"י לא גריס",
+   "literal": "it teaches us that it is supplication – and Rashi does not read",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "ליה שהרי תפלה דרבנן היא ומאי מ\"ע",
+   "literal": "it, for Tefillah is Rabbinic, and what positive mitzvah",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "שייכי ביה. ומ\"מ יש ליישב דהא הלל",
+   "literal": "pertains to it? And nevertheless one can settle it, for Hallel",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "דרבנן ונשים פטורות מהאי טעמא דמצות עשה",
+   "literal": "is Rabbinic, and women are exempt for this reason, that it is a positive mitzvah",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "שהזמן גרמא הוא כדאמרינן בסוכה (דף לח.)",
+   "literal": "caused by time, as we say in Sukkah (38a):",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "מי שהיה עבד ואשה או קטן מקרין",
+   "literal": "one for whom a slave, a woman or a minor were reading",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "אותו עונה אחריהן מה שהם אומרים דאין",
+   "literal": "it, he answers after them what they say, for",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 69,
+   "he": "השומע פטור מקריאתן כיון שהם פטורים:",
+   "literal": "the listener is not exempted by their reading, since they are exempt.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "אית דגרסי בברכת המזון פשיטא.",
+   "literal": "There are those who read: in Birkas Hamazon it is obvious!",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 5,
+   "to": 12,
+   "he": "ומשני כיון דכתיב בתת ה' לכם בערב",
+   "literal": "And it answers: since it is written \"When Hashem gives you in the evening",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 12,
+   "to": 19,
+   "he": "בשר לאכול ולחם בבקר לשבוע כמ\"ע שהזמן",
+   "literal": "meat to eat and bread in the morning to be satisfied,\" it is like a positive mitzvah caused",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 19,
+   "to": 22,
+   "he": "גרמא הוא קמ\"ל:",
+   "literal": "by time; it teaches us.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "נשים בברכת המזון דאורייתא או דרבנן -",
+   "literal": "Women in Birkas Hamazon, from the Torah or Rabbinic –",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "פי' הקונטרס דסלקא דעתך דלא מחייבי מדאורייתא",
+   "literal": "Rashi explained that it entered your mind that they are not obligated from the Torah",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "משום דכתיב על הארץ הטובה ונשים לא",
+   "literal": "because it is written \"for the good land,\" and women did not",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "נטלו חלק בארץ ומה שנטלו בנות צלפחד",
+   "literal": "take a portion in the land, and what the daughters of Tzelofchad took,",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 31,
+   "he": "חלק אביהם נטלו.",
+   "literal": "the portion of their father they took.",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 31,
+   "to": 38,
+   "he": "ותימה כהנים ולוים נמי תבעי שהרי לא",
+   "literal": "And it is astonishing: about kohanim and Levi'im too let him ask, for they did not",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 38,
+   "to": 45,
+   "he": "נטלו חלק בארץ וא\"כ לא יוציאו אחרים",
+   "literal": "take a portion in the land, and if so they could not fulfill for others",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 45,
+   "to": 52,
+   "he": "ידי חובתן בברכת המזון אלא י\"ל דטעמא",
+   "literal": "their obligation in Birkas Hamazon! Rather one can say that the reason",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 52,
+   "to": 59,
+   "he": "משום דכתיב על בריתך שחתמת בבשרנו ועל",
+   "literal": "is because it is written \"for Your covenant that You sealed in our flesh, and for",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 59,
+   "to": 66,
+   "he": "תורתך שלמדתנו ונשים ליתנהו לא בברית ולא",
+   "literal": "Your Torah that You taught us,\" and women are included neither in the covenant nor",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 66,
+   "to": 72,
+   "he": "בתורה ואמרינן לקמן (ברכות דף מט.)",
+   "literal": "in the Torah; and we say below (Berakhot 49a):",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 72,
+   "to": 79,
+   "he": "מי שלא אמר ברית ותורה בברכת המזון",
+   "literal": "whoever did not say covenant and Torah in Birkas Hamazon",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 79,
+   "to": 86,
+   "he": "לא יצא ידי חובתו והשתא קא מבעיא",
+   "literal": "has not fulfilled his obligation; and now he asks:",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 86,
+   "to": 93,
+   "he": "ליה כיון דלא מצו למימר ברית ותורה",
+   "literal": "since they cannot say covenant and Torah,",
+   "note": ""
+  },
+  {
+   "id": "10_0.14",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 93,
+   "to": 100,
+   "he": "לא הוו אלא מדרבנן או דלמא כיון",
+   "literal": "are they only Rabbinic, or perhaps, since",
+   "note": ""
+  },
+  {
+   "id": "10_0.15",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 100,
+   "to": 107,
+   "he": "דלא שייך בהו הוי שפיר דאורייתא והא",
+   "literal": "it does not pertain to them, it is properly from the Torah, and that",
+   "note": ""
+  },
+  {
+   "id": "10_0.16",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 107,
+   "to": 113,
+   "he": "דלקמן מיירי באנשים דשייכי בברית ותורה:",
+   "literal": "below deals with men, to whom covenant and Torah pertain.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בעל קרי מהרהר בלבו ואינו מברך לא",
+   "literal": "A baal keri thinks in his heart and does not bless, neither",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "לפניה ולא לאחריה - פי' אפילו בהרהור",
+   "literal": "before it nor after it – explained: even in thought,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "כדמשמע בגמ' והיינו טעמא דשרינא טפי בק\"ש",
+   "literal": "as is implied in the Gemara; and this is the reason that it is more permitted in Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "מברכות משום דק\"ש דאורייתא וברכות דרבנן ואפי'",
+   "literal": "than berachos, because Kriyas Shema is from the Torah and berachos Rabbinic; and even",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "למ\"ד ק\"ש דרבנן היינו היכא דהזכיר יציאת",
+   "literal": "according to the one who says Kriyas Shema is Rabbinic, this is where he mentioned the Exodus",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "מצרים אבל מתניתין שלא הזכיר יציאת מצרים",
+   "literal": "from Egypt; but our Mishnah is where he did not mention the Exodus from Egypt,",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "שלא התירו לו לומר אמת ויציב והוי",
+   "literal": "for they did not permit him to say Emes v'yatziv; and",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 49,
+   "to": 56,
+   "he": "ק\"ש דאורייתא ואמת ויציב דרבנן שהרי הזכיר",
+   "literal": "Kriyas Shema is from the Torah and Emes v'yatziv Rabbinic, for he mentioned",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 63,
+   "he": "יציאת מצרים בק\"ש ואין להקשות נתקן דלימא",
+   "literal": "the Exodus from Egypt in Kriyas Shema. And one cannot ask: let us institute that he say",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 63,
+   "to": 70,
+   "he": "אמת ויציב ולא לימא ק\"ש דהא עדיף",
+   "literal": "Emes v'yatziv and not say Kriyas Shema, for it is preferable",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 70,
+   "to": 77,
+   "he": "דלימא ק\"ש דאית ביה נמי מלכות שמים:",
+   "literal": "that he say Kriyas Shema, which also has in it the kingdom of Heaven.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "יוציא בשפתיו - כיון דשרית ליה הרהור",
+   "literal": "Let him bring it out with his lips – since you permitted him thought,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אע\"פ שהוא כדבור לענין לצאת ידי ק\"ש",
+   "literal": "even though it is like speech regarding fulfilling Kriyas Shema,",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "כמו כן מקרי דבור לענין דמקרי עוסק",
+   "literal": "likewise it is called speech regarding being called engaged",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "בתורה ומדשרית ליה להרהר אע\"פ שהוא בעל",
+   "literal": "in Torah; and since you permitted him to think even though he is a baal",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 33,
+   "he": "קרי תתיר לו גם דבור:",
+   "literal": "keri, permit him speech too.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "כדאשכחן בסיני - פירוש אף ע\"ג דכדבור",
+   "literal": "As we find at Sinai – explained: even though it is like speech",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "דמי לענין שיצא מ\"מ לאו כדבור דמי",
+   "literal": "regarding that he fulfilled, nevertheless it is not like speech",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "לענין שיהא בעל קרי אסור להרהר כדאשכחן",
+   "literal": "regarding that a baal keri should be forbidden to think, as we find",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "בסיני דהיה שם דבור והיו צריכין לטבול",
+   "literal": "at Sinai, that there was speech there and they needed to immerse,",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 28,
+   "to": 35,
+   "he": "ואע\"פ שהיו שותקין שומע כעונה [סוכה לח:]:",
+   "literal": "and even though they were silent, one who hears is like one who answers [Sukkah 38b].",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ורב חסדא אמר לאו כדבור דמי -",
+   "literal": "And Rav Chisda said: it is not like speech –",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ר\"ח פירש דהלכה כרב חסדא מדתרצי רב",
+   "literal": "Rabbeinu Chananel explained that the halachah is like Rav Chisda, since Rav",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "אדא ורבי אלעזר למלתיה שמע מיניה כותיה",
+   "literal": "Ada and Rabbi Elazar answered for his statement; learn from this that like him",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 27,
+   "he": "קיימי ולא יצא בקריאת שמע בהרהור:",
+   "literal": "they hold, and he has not fulfilled Kriyas Shema with thought.",
+   "note": ""
+  }
+ ]
+}

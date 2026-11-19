@@ -1,0 +1,694 @@
+{
+ "ref": "Genesis 36",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "ואלה תלדות עשו הוא אדום",
+   "literal": "And these are the generations of Esav, that is Edom.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "עשו לקח אתנשיו מבנות כנען אתעדה בתאילון",
+   "literal": "Esav took his wives from the daughters of Canaan: Adah the daughter of Eilon",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "החתי ואתאהליבמה בתענה בתצבעון החוי",
+   "literal": "the Chitti, and Oholivamah the daughter of Anah, the daughter of Tzivon the Chivi,",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 4,
+   "he": "ואתבשמת בתישמעאל אחות נביות",
+   "literal": "and Basemas the daughter of Yishmael, the sister of Nevayos.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ותלד עדה לעשו אתאליפז ובשמת ילדה אתרעואל",
+   "literal": "And Adah bore to Esav Elifaz, and Basemas bore Reuel.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ואהליבמה ילדה את [יעוש] (יעיש) ואתיעלם ואתקרח",
+   "literal": "And Oholivamah bore Yeush and Yalam and Korach;",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אלה בני עשו אשר ילדולו בארץ כנען",
+   "literal": "these are the sons of Esav who were born to him in the land of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח עשו אתנשיו ואתבניו ואתבנתיו ואתכלנפשות ביתו",
+   "literal": "And Esav took his wives and his sons and his daughters and all the souls of his house,",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ואתמקנהו ואתכלבהמתו ואת כלקנינו אשר רכש בארץ",
+   "literal": "and his cattle and all his animals and all his possessions which he had acquired in the land",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "כנען וילך אלארץ מפני יעקב אחיו",
+   "literal": "of Canaan, and he went to a land from before Yaakov his brother.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כיהיה רכושם רב משבת יחדו ולא יכלה",
+   "literal": "For their possessions were too great to dwell together, and was not able",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "ארץ מגוריהם לשאת אתם מפני מקניהם",
+   "literal": "the land of their sojournings to bear them because of their cattle.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וישב עשו בהר שעיר עשו הוא אדום",
+   "literal": "And Esav dwelt in the mountain of Seir; Esav, that is Edom.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה תלדות עשו אבי אדום בהר שעיר",
+   "literal": "And these are the generations of Esav, the father of Edom, in the mountain of Seir.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אלה שמות בניעשו אליפז בןעדה אשת עשו",
+   "literal": "These are the names of the sons of Esav: Elifaz the son of Adah the wife of Esav,",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "רעואל בןבשמת אשת עשו",
+   "literal": "Reuel the son of Basemas the wife of Esav.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "ויהיו בני אליפז תימן אומר צפו וגעתם וקנז",
+   "literal": "And the sons of Elifaz were Teiman, Omar, Tzefo, and Gatam and Kenaz.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ותמנע  היתה פילגש לאליפז בןעשו ותלד",
+   "literal": "And Timna was a concubine to Elifaz the son of Esav, and she bore",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "לאליפז אתעמלק אלה בני עדה אשת עשו",
+   "literal": "to Elifaz Amalek; these are the sons of Adah the wife of Esav.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה בני רעואל נחת וזרח שמה ומזה",
+   "literal": "And these are the sons of Reuel: Nachas and Zerach, Shammah and Mizzah;",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "אלה היו בני בשמת אשת עשו",
+   "literal": "these were the sons of Basemas the wife of Esav.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה היו בני אהליבמה בתענה בתצבעון אשת",
+   "literal": "And these were the sons of Oholivamah the daughter of Anah, the daughter of Tzivon, the wife",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 15,
+   "he": "עשו ותלד לעשו את [יעוש] (יעיש) ואתיעלם ואתקרח",
+   "literal": "of Esav; and she bore to Esav Yeush and Yalam and Korach.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אלה אלופי בניעשו בני אליפז בכור עשו",
+   "literal": "These are the chiefs of the sons of Esav: the sons of Elifaz the firstborn of Esav:",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "אלוף תימן אלוף אומר אלוף צפו אלוף קנז",
+   "literal": "chief Teiman, chief Omar, chief Tzefo, chief Kenaz,",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אלוףקרח אלוף געתם אלוף עמלק אלה אלופי",
+   "literal": "chief Korach, chief Gatam, chief Amalek; these are the chiefs",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "אליפז בארץ אדום אלה בני עדה",
+   "literal": "of Elifaz in the land of Edom; these are the sons of Adah.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה בני רעואל בןעשו אלוף נחת אלוף",
+   "literal": "And these are the sons of Reuel the son of Esav: chief Nachas, chief",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "זרח אלוף שמה אלוף מזה אלה אלופי",
+   "literal": "Zerach, chief Shammah, chief Mizzah; these are the chiefs",
+   "note": ""
+  },
+  {
+   "id": "16.2",
+   "unit": "16",
+   "seg": 16,
+   "from": 14,
+   "to": 22,
+   "he": "רעואל בארץ אדום אלה בני בשמת אשת עשו",
+   "literal": "of Reuel in the land of Edom; these are the sons of Basemas the wife of Esav.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה בני אהליבמה אשת עשו אלוף יעוש",
+   "literal": "And these are the sons of Oholivamah the wife of Esav: chief Yeush,",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אלוף יעלם אלוף קרח אלה אלופי אהליבמה",
+   "literal": "chief Yalam, chief Korach; these are the chiefs of Oholivamah",
+   "note": ""
+  },
+  {
+   "id": "17.2",
+   "unit": "17",
+   "seg": 17,
+   "from": 14,
+   "to": 17,
+   "he": "בתענה אשת עשו",
+   "literal": "the daughter of Anah, the wife of Esav.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אלה בניעשו ואלה אלופיהם הוא אדום {ס}",
+   "literal": "These are the sons of Esav, and these are their chiefs; that is Edom.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "אלה בנישעיר החרי ישבי הארץ לוטן ושובל וצבעון וענה",
+   "literal": "These are the sons of Seir the Chori, the inhabitants of the land: Lotan and Shoval and Tzivon and Anah,",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ודשון ואצר ודישן אלה אלופי החרי בני",
+   "literal": "and Dishon and Etzer and Dishan; these are the chiefs of the Chori, the sons",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "שעיר בארץ אדום",
+   "literal": "of Seir, in the land of Edom.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו בנילוטן חרי והימם ואחות לוטן תמנע",
+   "literal": "And the sons of Lotan were Chori and Heimam; and the sister of Lotan was Timna.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "ואלה בני שובל עלון ומנחת ועיבל שפו ואונם",
+   "literal": "And these are the sons of Shoval: Alvan and Manachas and Eival, Shefo and Onam.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה בניצבעון ואיה וענה הוא ענה אשר",
+   "literal": "And these are the sons of Tzivon: and Ayah and Anah; that is the Anah who",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "מצא אתהימם במדבר ברעתו אתהחמרים לצבעון אביו",
+   "literal": "found the mules in the wilderness when he pastured the donkeys of Tzivon his father.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 5,
+   "he": "ואלה בניענה דשן ואהליבמה בתענה",
+   "literal": "And these are the sons of Anah: Dishon, and Oholivamah the daughter of Anah.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה בני דישן חמדן ואשבן ויתרן וכרן",
+   "literal": "And these are the sons of Dishan: Chemdan and Eshban and Yisran and Cheran.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "אלה בניאצר בלהן וזעון ועקן",
+   "literal": "These are the sons of Etzer: Bilhan and Zaavan and Akan.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 4,
+   "he": "אלה בנידישן עוץ וארן",
+   "literal": "These are the sons of Dishan: Utz and Aran.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "אלה אלופי החרי אלוף לוטן אלוף שובל",
+   "literal": "These are the chiefs of the Chori: chief Lotan, chief Shoval,",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 11,
+   "he": "אלוף צבעון אלוף ענה",
+   "literal": "chief Tzivon, chief Anah,",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "אלוף דשן אלוף אצר אלוף דישן אלה",
+   "literal": "chief Dishon, chief Etzer, chief Dishan; these are",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "אלופי החרי לאלפיהם בארץ שעיר {פ}",
+   "literal": "the chiefs of the Chori by their chiefs, in the land of Seir.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה המלכים אשר מלכו בארץ אדום לפני",
+   "literal": "And these are the kings who reigned in the land of Edom before",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 10,
+   "he": "מלךמלך לבני ישראל",
+   "literal": "a king reigned over the sons of Yisrael.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "וימלך באדום בלע בןבעור ושם עירו דנהבה",
+   "literal": "And Bela the son of Beor reigned in Edom, and the name of his city was Dinhavah.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "וימת בלע וימלך תחתיו יובב בןזרח מבצרה",
+   "literal": "And Bela died, and in his place reigned Yovav the son of Zerach from Botzrah.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "וימת יובב וימלך תחתיו חשם מארץ התימני",
+   "literal": "And Yovav died, and in his place reigned Chusham from the land of the Teimani.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 7,
+   "he": "וימת חשם וימלך תחתיו הדד בןבדד המכה",
+   "literal": "And Chusham died, and in his place reigned Hadad the son of Bedad, who struck",
+   "note": ""
+  },
+  {
+   "id": "34.1",
+   "unit": "34",
+   "seg": 34,
+   "from": 7,
+   "to": 13,
+   "he": "אתמדין בשדה מואב ושם עירו עוית",
+   "literal": "Midyan in the field of Moav; and the name of his city was Avis.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 6,
+   "he": "וימת הדד וימלך תחתיו שמלה ממשרקה",
+   "literal": "And Hadad died, and in his place reigned Samlah from Masrekah.",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "וימת שמלה וימלך תחתיו שאול מרחבות הנהר",
+   "literal": "And Samlah died, and in his place reigned Shaul from Rechovos of the river.",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "וימת שאול וימלך תחתיו בעל חנן בןעכבור",
+   "literal": "And Shaul died, and in his place reigned Baal Chanan the son of Achbor.",
+   "note": ""
+  },
+  {
+   "id": "38.0",
+   "unit": "38",
+   "seg": 38,
+   "from": 0,
+   "to": 7,
+   "he": "וימת בעל חנן בןעכבור וימלך תחתיו הדר",
+   "literal": "And Baal Chanan the son of Achbor died, and in his place reigned Hadar,",
+   "note": ""
+  },
+  {
+   "id": "38.1",
+   "unit": "38",
+   "seg": 38,
+   "from": 7,
+   "to": 14,
+   "he": "ושם עירו פעו ושם אשתו מהיטבאל בתמטרד",
+   "literal": "and the name of his city was Pau, and the name of his wife was Meheitavel the daughter of Matred,",
+   "note": ""
+  },
+  {
+   "id": "38.2",
+   "unit": "38",
+   "seg": 38,
+   "from": 14,
+   "to": 17,
+   "he": "בת מי זהב",
+   "literal": "the daughter of Mei Zahav.",
+   "note": ""
+  },
+  {
+   "id": "39.0",
+   "unit": "39",
+   "seg": 39,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה שמות אלופי עשו למשפחתם למקמתם בשמתם",
+   "literal": "And these are the names of the chiefs of Esav, by their families, by their places, by their names:",
+   "note": ""
+  },
+  {
+   "id": "39.1",
+   "unit": "39",
+   "seg": 39,
+   "from": 7,
+   "to": 13,
+   "he": "אלוף תמנע אלוף עלוה אלוף יתת",
+   "literal": "chief Timna, chief Alvah, chief Yeses,",
+   "note": ""
+  },
+  {
+   "id": "40.0",
+   "unit": "40",
+   "seg": 40,
+   "from": 0,
+   "to": 6,
+   "he": "אלוף אהליבמה אלוף אלה אלוף פינן",
+   "literal": "chief Oholivamah, chief Elah, chief Pinon,",
+   "note": ""
+  },
+  {
+   "id": "41.0",
+   "unit": "41",
+   "seg": 41,
+   "from": 0,
+   "to": 6,
+   "he": "אלוף קנז אלוף תימן אלוף מבצר",
+   "literal": "chief Kenaz, chief Teiman, chief Mivtzar,",
+   "note": ""
+  },
+  {
+   "id": "42.0",
+   "unit": "42",
+   "seg": 42,
+   "from": 0,
+   "to": 7,
+   "he": "אלוף מגדיאל אלוף עירם אלה  אלופי",
+   "literal": "chief Magdiel, chief Iram; these are the chiefs",
+   "note": ""
+  },
+  {
+   "id": "42.1",
+   "unit": "42",
+   "seg": 42,
+   "from": 7,
+   "to": 16,
+   "he": "אדום למשבתם בארץ אחזתם הוא עשו אבי אדום {פ}",
+   "literal": "of Edom by their dwellings in the land of their possession; that is Esav, the father of Edom.",
+   "note": ""
+  }
+ ]
+}

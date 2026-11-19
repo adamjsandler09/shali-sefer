@@ -1,0 +1,94 @@
+{
+ "ref": "Tosafot on Berakhot 58b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הרואה חבירו אחר שלשים יום אומר שהחיינו",
+   "literal": "One who sees his fellow after thirty days says \"Shehecheyanu\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "- אומר ר\"י דוקא חבירו החביב עליו",
+   "literal": "- the Ri says: specifically his fellow who is dear to him,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "אבל בענין אחר לא:",
+   "literal": "but in another case, no.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "וילון הוא דמקרע ומחזי נהורא ברקיע -",
+   "literal": "It is the Vilon that tears and shows light in the sky -",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "לפי הענין משמע דבא רב הונא לתרץ",
+   "literal": "according to the context it implies that Rav Huna comes to resolve",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "דלא עבר כסלא ולא קאי אמתניתין לפרושי",
+   "literal": "that it does not pass Kesil, and he does not refer to the Mishnah to explain",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "מאי זיקין דהא רב אשי דבתריה קאי",
+   "literal": "what zikin are; for Rav Ashi, who comes after him, refers",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "אשנויא דלא עבר כסלא ודלא כפירוש רש\"י:",
+   "literal": "to the answer that it does not pass Kesil; and not like Rashi's explanation.",
+   "note": ""
+  }
+ ]
+}

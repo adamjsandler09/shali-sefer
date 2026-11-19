@@ -1,0 +1,384 @@
+{
+ "ref": "Genesis 23",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו חיי שרה מאה שנה ועשרים שנה",
+   "literal": "And the life of Sarah was a hundred years and twenty years",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "ושבע שנים שני חיי שרה",
+   "literal": "and seven years, the years of the life of Sarah.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ותמת שרה בקרית ארבע הוא חברון בארץ",
+   "literal": "And Sarah died in Kiryas Arba, which is Chevron, in the land",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "כנען ויבא אברהם לספד לשרה ולב כ תה",
+   "literal": "of Canaan; and Avraham came to eulogize Sarah and to weep for her.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "ויקם אברהם מעל פני מתו וידבר אלבניחת לאמר",
+   "literal": "And Avraham rose from upon the face of his dead, and he spoke to the sons of Ches, saying,",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גרותושב אנכי עמכם תנו לי אחזתקבר עמכם",
+   "literal": "A stranger and a resident am I with you; give me a possession of a grave with you,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "ואקברה מתי מלפני",
+   "literal": "and I will bury my dead from before me.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ויענו בניחת אתאברהם לאמר לו",
+   "literal": "And the sons of Ches answered Avraham, saying to him,",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שמענו  אדני נשיא אלהים אתה בתוכנו",
+   "literal": "Hear us, my lord: a prince of Elokim are you in our midst;",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "במבחר קברינו קבר אתמתך איש ממנו אתקברו",
+   "literal": "in the choicest of our graves bury your dead; no man of us his grave",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "לאיכלה ממך מקבר מתך",
+   "literal": "will withhold from you, from burying your dead.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "ויקם אברהם וישתחו לעםהארץ לבניחת",
+   "literal": "And Avraham rose and bowed to the people of the land, to the sons of Ches.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וידבר אתם לאמר אםיש אתנפשכם לקבר אתמתי",
+   "literal": "And he spoke with them, saying, If it is with your soul to bury my dead",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "מלפני שמעוני ופגעולי בעפרון בןצחר",
+   "literal": "from before me, hear me and entreat for me with Efron the son of Tzochar,",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויתןלי אתמערת המכפלה אשרלו אשר בקצה שדהו",
+   "literal": "and let him give me the cave of the Machpelah which is his, which is at the end of his field;",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 13,
+   "he": "בכסף מלא יתננה לי בתוככם לאחזתקבר",
+   "literal": "for full silver let him give it to me in your midst for a possession of a grave.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ועפרון ישב בתוך בניחת ויען עפרון החתי",
+   "literal": "And Efron was sitting in the midst of the sons of Ches; and Efron the Chitti answered",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אתאברהם באזני בניחת לכל באי שערעירו לאמר",
+   "literal": "Avraham in the ears of the sons of Ches, to all who came in the gate of his city, saying,",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לאאדני שמעני השדה נתתי לך והמערה אשרבו",
+   "literal": "No, my lord, hear me: the field I have given to you, and the cave which is in it,",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 15,
+   "he": "לך נתתיה לעיני בניעמי נתתיה לך קבר מתך",
+   "literal": "to you I have given it; to the eyes of the sons of my people I have given it to you; bury your dead.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "וישתחו אברהם לפני עם הארץ",
+   "literal": "And Avraham bowed before the people of the land.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וידבר אלעפרון באזני עםהארץ לאמר אך אםאתה",
+   "literal": "And he spoke to Efron in the ears of the people of the land, saying, But if you,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "לו שמעני נתתי כסף השדה קח ממני",
+   "literal": "would that you hear me: I have given the silver of the field; take from me,",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "ואקברה אתמתי שמה",
+   "literal": "and I will bury my dead there.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "ויען עפרון אתאברהם לאמר לו",
+   "literal": "And Efron answered Avraham, saying to him,",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אדני שמעני ארץ ארבע מאת שקלכסף ביני",
+   "literal": "My lord, hear me: land of four hundred shekels of silver, between me",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "ובינך מההוא ואתמתך קבר",
+   "literal": "and between you, what is it? And your dead, bury.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וישמע אברהם אלעפרון וישקל אברהם לעפרן אתהכסף",
+   "literal": "And Avraham listened to Efron, and Avraham weighed out to Efron the silver",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אשר דבר באזני בניחת ארבע מאות שקל",
+   "literal": "of which he had spoken in the ears of the sons of Ches, four hundred shekels",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "כסף עבר לסחר",
+   "literal": "of silver, passing to the merchant.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויקם  שדה עפרון אשר במכפלה אשר",
+   "literal": "And there was established the field of Efron which is in the Machpelah, which is",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "לפני ממרא השדה והמערה אשרבו וכלהעץ אשר",
+   "literal": "before Mamre, the field and the cave which is in it, and every tree which",
+   "note": ""
+  },
+  {
+   "id": "16.2",
+   "unit": "16",
+   "seg": 16,
+   "from": 14,
+   "to": 18,
+   "he": "בשדה אשר בכלגבלו סביב",
+   "literal": "is in the field, which is in all its border around,",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "לאברהם למקנה לעיני בניחת בכל באי שערעירו",
+   "literal": "to Avraham for a purchase, to the eyes of the sons of Ches, among all who came in the gate of his city.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ואחריכן קבר אברהם אתשרה אשתו אלמערת שדה",
+   "literal": "And afterwards Avraham buried Sarah his wife in the cave of the field",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "המכפלה עלפני ממרא הוא חברון בארץ כנען",
+   "literal": "of the Machpelah, before Mamre, which is Chevron, in the land of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "ויקם השדה והמערה אשרבו לאברהם לאחזתקבר מאת בניחת {ס}",
+   "literal": "And there was established the field and the cave which is in it to Avraham for a possession of a grave, from the sons of Ches.",
+   "note": ""
+  }
+ ]
+}

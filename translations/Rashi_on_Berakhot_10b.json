@@ -1,0 +1,484 @@
+{
+ "ref": "Rashi on Berakhot 10b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אבי אבא שחפה את ההיכל – שלמה:",
+   "literal": "My father's father, who plated the Heichal – Shlomo:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "שגנז ספר רפואות – כדי שיבקשו רחמים:",
+   "literal": "That he hid away the book of remedies – so that they would ask for mercy:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "גירר עצמות אביו – לפי שהיה רשע",
+   "literal": "He dragged the bones of his father – because he was a rasha",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "בזהו ולא נהג בו כבוד בקבורתו להוציאו",
+   "literal": "he disgraced him and did not treat him with honor at his burial, to carry him out",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 18,
+   "he": "כהוגן במטות זהב וכסף:",
+   "literal": "properly on beds of gold and silver:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "סתם מי גיחון – מי שלוח בדברי",
+   "literal": "He stopped up the waters of Gichon – the waters of Shiloach, in Divrei",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "הימים (ב לב) ולמה כדי שלא יבאו",
+   "literal": "HaYamim (II 32); and why? So that the kings of Ashur",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "מלכי אשור וימצאו מים לשתות ולא זהו",
+   "literal": "would not come and find water to drink. And this is not",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "גיחון הנהר הגדול דההוא לאו בא\"י הוא",
+   "literal": "Gichon the great river, for that one is not in Eretz Yisrael,",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "אלא מעין קטן הוא סמוך לירושלים שנאמר",
+   "literal": "but it is a small spring near Yerushalayim, as it says,",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "והורדתם אותו אל גיחון (מלכים א א׳:ל״ג)",
+   "literal": "\"and bring him down to Gichon\" (Melachim I 1:33),",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 46,
+   "he": "ומתרגמינן ותחתון יתיה לשילוחא:",
+   "literal": "and we translate it, \"and bring him down to Shiloach\":",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "עבר ניסן בניסן – קס\"ד משנתקדש החדש",
+   "literal": "He intercalated Nissan in Nissan – it entered our mind: after the month was sanctified",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "לשם ניסן נמלך לעבר את השנה ועשאו",
+   "literal": "as Nissan, he decided to intercalate the year and made it",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אדר כמו שנאמר בדברי הימים (ב ל)",
+   "literal": "Adar, as it says in Divrei HaYamim (II 30):",
+   "note": ""
+  },
+  {
+   "id": "7_1.3",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "ויועץ המלך (חזקיהו) לעשות הפסח בחדש השני:",
+   "literal": "\"and the king (Chizkiyahu) took counsel to make the Pesach in the second month\":",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ביום שלשים של אדר – ואע\"פ שלא",
+   "literal": "On the thirtieth day of Adar – even though",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 13,
+   "he": "נתקדש החדש שעדיין לא באו עדים:",
+   "literal": "the month was not sanctified, for witnesses had not yet come:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "התולה בזכות עצמו – שאומר בתפלתו עשה",
+   "literal": "One who depends on his own merit – who says in his Tefillah, do",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "לי בזכותי כגון חזקיהו שאמר זכר נא",
+   "literal": "for me in my merit, such as Chizkiyahu, who said, \"Remember please",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "את אשר התהלכתי לפניך וגו':",
+   "literal": "that I walked before You,\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "פרועה – מגולה שניטלה תקרה שלה:",
+   "literal": "Pru'ah – uncovered, that its roof was taken off:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "הרוצה להנות – משל אחרים:",
+   "literal": "One who wants to benefit – from others:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "יהנה – ואין איסור בדבר:",
+   "literal": "May benefit – and there is no prohibition in the matter:",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "כאלישע – כמו שמצינו באלישע שנהנה:",
+   "literal": "Like Elisha – as we find with Elisha, that he benefited:",
+   "note": ""
+  },
+  {
+   "id": "20_3.0",
+   "unit": "20_3",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "והרוצה שלא להנות – משל אחרים:",
+   "literal": "And one who wants not to benefit – from others:",
+   "note": ""
+  },
+  {
+   "id": "20_4.0",
+   "unit": "20_4",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אל יהנה – ואין בדבר לא משום",
+   "literal": "Should not benefit – and there is nothing in the matter, neither because",
+   "note": ""
+  },
+  {
+   "id": "20_4.1",
+   "unit": "20_4",
+   "seg": 20,
+   "from": 7,
+   "to": 12,
+   "he": "גסות רוח ולא משום שנאה:",
+   "literal": "of haughtiness nor because of hatred:",
+   "note": ""
+  },
+  {
+   "id": "20_5.0",
+   "unit": "20_5",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "כשמואל הרמתי – כמו שמצינו בשמואל הרמתי",
+   "literal": "Like Shmuel HaRamasi – as we find with Shmuel HaRamasi,",
+   "note": ""
+  },
+  {
+   "id": "20_5.1",
+   "unit": "20_5",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "שלא רצה להנות:",
+   "literal": "that he did not want to benefit:",
+   "note": ""
+  },
+  {
+   "id": "20_6.0",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "כי שם ביתו – לעיל מיניה כתיב",
+   "literal": "For there was his house – above it is written,",
+   "note": ""
+  },
+  {
+   "id": "20_6.1",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "והיה מדי שנה בשנה וסבב בית אל",
+   "literal": "\"and he would go year by year and circle Beis El",
+   "note": ""
+  },
+  {
+   "id": "20_6.2",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "והמצפה ושפט את ישראל וסמיך ליה ותשובתו",
+   "literal": "and HaMitzpah, and judge Israel,\" and next to it, \"and his return",
+   "note": ""
+  },
+  {
+   "id": "20_6.3",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 21,
+   "to": 28,
+   "he": "הרמתה כי שם ביתו וכי איני יודע",
+   "literal": "was to Ramah, for there was his house.\" And do I not know",
+   "note": ""
+  },
+  {
+   "id": "20_6.4",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 28,
+   "to": 35,
+   "he": "ששם ביתו אלא אכולהו מקומות דקרא דלעיל",
+   "literal": "that there was his house? Rather, it refers to all the places of the verse above",
+   "note": ""
+  },
+  {
+   "id": "20_6.5",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 35,
+   "to": 42,
+   "he": "מיניה קאי שכל מקום שהיה הולך שם",
+   "literal": "it, that in every place he would go there,",
+   "note": ""
+  },
+  {
+   "id": "20_6.6",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 42,
+   "to": 49,
+   "he": "היה נושא כל כלי תשמישי בית עמו",
+   "literal": "he would carry all his household utensils with him,",
+   "note": ""
+  },
+  {
+   "id": "20_6.7",
+   "unit": "20_6",
+   "seg": 20,
+   "from": 49,
+   "to": 55,
+   "he": "ואהל חנייתו שלא להנות מן אחרים:",
+   "literal": "and his tent of encampment, so as not to benefit from others:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 4,
+   "he": "בהוד יפיה – בדדיה:",
+   "literal": "In the glory of her beauty – in her breasts:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "תפלה לעני – דרך עניות:",
+   "literal": "A prayer for the poor – in the manner of poverty:",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "יכוין את רגליו – זו אצל זו:",
+   "literal": "He should align his feet – one next to the other:",
+   "note": ""
+  },
+  {
+   "id": "27_1.0",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ורגליהם רגל ישרה – נראין כרגל אחד:",
+   "literal": "And their feet were a straight foot – they appear like one foot:",
+   "note": ""
+  },
+  {
+   "id": "36_0.0",
+   "unit": "36_0",
+   "seg": 36,
+   "from": 0,
+   "to": 5,
+   "he": "מתני' יטה – על צדו:",
+   "literal": "Mishnah: He should recline – on his side:",
+   "note": ""
+  },
+  {
+   "id": "36_1.0",
+   "unit": "36_1",
+   "seg": 36,
+   "from": 0,
+   "to": 4,
+   "he": "יעמוד – דכתיב ובקומך:",
+   "literal": "He should stand – as it is written, \"and when you rise\":",
+   "note": ""
+  },
+  {
+   "id": "36_2.0",
+   "unit": "36_2",
+   "seg": 36,
+   "from": 0,
+   "to": 4,
+   "he": "בשכבך – דרך שכיבה:",
+   "literal": "When you lie down – in the manner of lying down:",
+   "note": ""
+  },
+  {
+   "id": "37_0.0",
+   "unit": "37_0",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "כדרכו – או בקימה או בשכיבה או",
+   "literal": "In his way – either standing, or lying down, or",
+   "note": ""
+  },
+  {
+   "id": "37_0.1",
+   "unit": "37_0",
+   "seg": 37,
+   "from": 7,
+   "to": 10,
+   "he": "בישיבה או מהלך:",
+   "literal": "sitting, or walking:",
+   "note": ""
+  }
+ ]
+}

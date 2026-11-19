@@ -1,0 +1,1334 @@
+{
+ "ref": "Tosafot on Berakhot 19b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מדלגין היינו על גבי ארונות – תימה",
+   "literal": "We would leap, that is, over coffins – it is astonishing",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לפ\"ה דפי' גולל כיסוי של ארון דתני'",
+   "literal": "according to Rashi's explanation, who explained golel as the cover of the coffin, for it was taught:",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "כל אשר יגע על פני השדה לרבות",
+   "literal": "\"whoever touches on the face of the field\" – to include",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "גולל ודופק וא\"כ גם הגולל מטמא באהל",
+   "literal": "golel and dofek; and if so the golel too makes tamei by tent,",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "והיאך היו מדלגין עליו וי\"ל דלא קשה",
+   "literal": "and how would they leap over it? And one can say that it is not difficult,",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "דהא תני' בשמחות (פ\"ד הלכה כא) כל",
+   "literal": "for it is taught in Semachos (fourth perek, halachah 21): any",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "טומאה שאין הנזיר מגלח עליה אין כהן",
+   "literal": "tumah for which the nazir does not shave, a kohen is not",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "מוזהר עליה וגולל ודופק אין נזיר מגלח",
+   "literal": "warned about it; and golel and dofek, the nazir does not shave",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "עליהן כדתנן במס' נזיר פרק כהן גדול",
+   "literal": "for them, as we learned in Maseches Nazir, perek Kohen Gadol",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 63,
+   "to": 66,
+   "he": "(נזיר דף נד.)",
+   "literal": "(Nazir 54a).",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 66,
+   "to": 73,
+   "he": "והיה אומר ר\"ת דליתי' להני כללי דהא",
+   "literal": "And Rabbeinu Tam would say that these rules do not hold, for",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 73,
+   "to": 80,
+   "he": "אמר התם רביעית דם אין הנזיר מגלח",
+   "literal": "it says there: a revi'is of blood, the nazir does not shave",
+   "note": ""
+  },
+  {
+   "id": "5_0.12",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 80,
+   "to": 87,
+   "he": "עליו עד שיהא חצי לוג ואפילו הכי",
+   "literal": "for it until it is half a log; and even so",
+   "note": ""
+  },
+  {
+   "id": "5_0.13",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 87,
+   "to": 94,
+   "he": "כהן מוזהר עליו כדאמרינן בפרק בהמה המקשה",
+   "literal": "a kohen is warned about it, as we say in perek Behemah Hamakshah",
+   "note": ""
+  },
+  {
+   "id": "5_0.14",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 94,
+   "to": 97,
+   "he": "(חולין דף עב.)",
+   "literal": "(Chullin 72a),",
+   "note": ""
+  },
+  {
+   "id": "5_0.15",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 97,
+   "to": 104,
+   "he": "דרביעית דם הבא מב' מתים טמא ומפקינן",
+   "literal": "that a revi'is of blood that comes from two dead is tamei, and we derive",
+   "note": ""
+  },
+  {
+   "id": "5_0.16",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 104,
+   "to": 111,
+   "he": "ליה מעל כל נפשות מת לא יבא",
+   "literal": "it from \"for all souls of the dead he shall not come.\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.17",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 111,
+   "to": 118,
+   "he": "וי\"ל דהתם מכל מקום הוי שם טומאה",
+   "literal": "And one can say that there in any case there is the name of a tumah",
+   "note": ""
+  },
+  {
+   "id": "5_0.18",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 118,
+   "to": 125,
+   "he": "שהנזיר מגלח עליה אבל גולל ודופק אינו",
+   "literal": "for which the nazir shaves, but golel and dofek are not",
+   "note": ""
+  },
+  {
+   "id": "5_0.19",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 125,
+   "to": 132,
+   "he": "כלל בנזיר ולכך אין כהן מוזהר עליו",
+   "literal": "at all in nazir, and therefore a kohen is not warned about it;",
+   "note": ""
+  },
+  {
+   "id": "5_0.20",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 132,
+   "to": 139,
+   "he": "אי נמי הא ברייתא סברה כזקנים הראשונים",
+   "literal": "or alternatively, this baraita holds like the early elders",
+   "note": ""
+  },
+  {
+   "id": "5_0.21",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 139,
+   "to": 146,
+   "he": "[נזיר נג.] שהיו אומרי' רביעית דם גם",
+   "literal": "[Nazir 53a], who would say a revi'is of blood also",
+   "note": ""
+  },
+  {
+   "id": "5_0.22",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 146,
+   "to": 153,
+   "he": "בתגלחת נזיר ומיהו תימא אמאי אין המת",
+   "literal": "in the shaving of the nazir. However, it is astonishing: why does the dead not",
+   "note": ""
+  },
+  {
+   "id": "5_0.23",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 153,
+   "to": 160,
+   "he": "מטמא באהל כיון שהכסוי עצמו מקבל טומאה",
+   "literal": "make tamei by tent, since the cover itself receives tumah,",
+   "note": ""
+  },
+  {
+   "id": "5_0.24",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 160,
+   "to": 167,
+   "he": "דכל דבר המקבל טומאה אינו חוצץ בפני",
+   "literal": "and anything that receives tumah does not interpose before",
+   "note": ""
+  },
+  {
+   "id": "5_0.25",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 167,
+   "to": 174,
+   "he": "הטומאה אם כן מטמא באהל וי\"ל דאין",
+   "literal": "the tumah; if so it makes tamei by tent. And one can say that it does not",
+   "note": ""
+  },
+  {
+   "id": "5_0.26",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 174,
+   "to": 181,
+   "he": "מטמא אלא צד חיצון שבו אבל צד",
+   "literal": "make tamei except its outer side, but the inner side",
+   "note": ""
+  },
+  {
+   "id": "5_0.27",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 181,
+   "to": 188,
+   "he": "פנימי טהור כדתנן במסכת אהלות בפט\"ו (משנה",
+   "literal": "is tahor, as we learned in Maseches Ohalos in the fifteenth perek (Mishnah",
+   "note": ""
+  },
+  {
+   "id": "5_0.28",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 188,
+   "to": 195,
+   "he": "ט) חבית שהיא מלאה משקין טהורים ומוקפת",
+   "literal": "9): a barrel that is full of tahor liquids and is surrounded",
+   "note": ""
+  },
+  {
+   "id": "5_0.29",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 195,
+   "to": 202,
+   "he": "צמיד פתיל ועשאה גולל לקבר הנוגע בה",
+   "literal": "with a sealed lid, and he made it a golel for a grave, one who touches it",
+   "note": ""
+  },
+  {
+   "id": "5_0.30",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 202,
+   "to": 209,
+   "he": "מטמא טומאת שבעה והחבית והמשקין טהורין לפי",
+   "literal": "becomes tamei with seven-day tumah, and the barrel and the liquids are tahor, since",
+   "note": ""
+  },
+  {
+   "id": "5_0.31",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 209,
+   "to": 216,
+   "he": "שצד פנימי כולו טהור ומיהו תימה לפ\"ה",
+   "literal": "the inner side is entirely tahor. However, it is astonishing according to Rashi's explanation,",
+   "note": ""
+  },
+  {
+   "id": "5_0.32",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 216,
+   "to": 223,
+   "he": "דפירש בפ\"ק דערובין (דף טו) גבי אין",
+   "literal": "for he explained in the first perek of Eruvin (15) regarding: one does not",
+   "note": ""
+  },
+  {
+   "id": "5_0.33",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 223,
+   "to": 230,
+   "he": "עושין מבעלי חיים גולל ודופק לקבר ואי",
+   "literal": "make from living creatures a golel and dofek for a grave; and if",
+   "note": ""
+  },
+  {
+   "id": "5_0.34",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 230,
+   "to": 237,
+   "he": "גולל היינו כסוי הארון וכי עושין מבעלי",
+   "literal": "golel is the cover of the coffin, would one make from living",
+   "note": ""
+  },
+  {
+   "id": "5_0.35",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 237,
+   "to": 244,
+   "he": "חיים כסוי לארון ע\"כ פר\"ת דגולל היינו",
+   "literal": "creatures a cover for the coffin? Therefore Rabbeinu Tam explained that golel is",
+   "note": ""
+  },
+  {
+   "id": "5_0.36",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 244,
+   "to": 251,
+   "he": "מצבה וכן דרך בני אדם ליתן בהמה",
+   "literal": "a gravestone, and so is the way of people to put an animal",
+   "note": ""
+  },
+  {
+   "id": "5_0.37",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 251,
+   "to": 258,
+   "he": "על הקבר לסימן עד שיתנו עליו מצבה:",
+   "literal": "on the grave as a sign until they put a gravestone on it.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "רוב ארונות יש להם חלל טפח -",
+   "literal": "Most coffins have a hollow of a tefach –",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "וצ\"ל שראש הארון פתוח שאם היה סתום",
+   "literal": "and one must say that the top of the coffin is open, for if it were closed,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "אדרבה כי יש בו פותח טפח מטמא",
+   "literal": "on the contrary, when there is in it an opening of a tefach it makes tamei",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "ואפילו בצד הריקן שבו כדאמרינן במסכת אהלות",
+   "literal": "even on its empty side, as we say in Maseches Ohalos",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "בפ\"ז (מ\"א) נפש אטומה הנוגע בה מן",
+   "literal": "in the seventh perek (Mishnah 1): a sealed soul, one who touches it from",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "הצדדין טהור פי' בצד הריקן מפני שטומאה",
+   "literal": "the sides is tahor, explained: on the empty side, because tumah",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "בוקעת ועולה בוקעת ויורדת ואם היה מקום",
+   "literal": "splits through and rises, splits through and descends; and if the place",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "הטומאה טפח ע\"ט על רום טפח הנוגע",
+   "literal": "of the tumah was a tefach by a tefach at a height of a tefach, one who touches",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "בה מכל מקום טמא מפני שהוא כקבר",
+   "literal": "it from any place is tamei, because it is like a sealed",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "סתום אלמא בקבר סתום אינו מטמא כל",
+   "literal": "grave. Evidently with a sealed grave it does not make tamei all",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "סביביו אלא כשיש עליו טפח אבל בטומאה",
+   "literal": "around it except when there is above it a tefach, but with tumah",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "רצוצה אינו מטמא אלא כנגד הטומאה ולא",
+   "literal": "that is compressed it does not make tamei except opposite the tumah, and not",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 84,
+   "to": 91,
+   "he": "מצד הריקן ובפרק המוכר פירות (ב\"ב דף",
+   "literal": "from the empty side; and in perek Hamocher Peiros (Bava Basra",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 91,
+   "to": 94,
+   "he": "ק:) יש להאריך:",
+   "literal": "100b) there is more to elaborate.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ולאחותו מה ת\"ל - גבי נזיר כתיב",
+   "literal": "\"And for his sister,\" what does it teach – regarding a nazir it is written",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "על (כל נפשות) [נפש] מת לא יבא",
+   "literal": "\"to (all souls) [a soul] of the dead he shall not come,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "וכתיב בתריה לאביו ולאמו לאחיו ולאחותו לא",
+   "literal": "and it is written after it \"for his father and for his mother, for his brother and for his sister he shall not",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "יטמא וכולהו יתירי נינהו דמנפש מת נפקא",
+   "literal": "become tamei,\" and all of them are extra, for it is derived from \"a dead soul\";",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "ודרשינן לאביו מה תלמוד לומר לגופיה לא",
+   "literal": "and we expound: \"for his father,\" what does it teach? For itself it is not",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "איצטריך דהא מנפש מת נפקא כולהו ולא",
+   "literal": "needed, for all of them are derived from \"a dead soul,\" and it",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "בא אלא להוציא מת מצוה שמותר לטמא",
+   "literal": "comes only to exclude a mes mitzvah, that it is permitted to become tamei",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 49,
+   "to": 56,
+   "he": "בו לאמו מה תלמוד לומר לגופיה לא",
+   "literal": "for it; \"for his mother,\" what does it teach? For itself it is not",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 63,
+   "he": "איצטריך ולהתיר מת מצוה דמלאביו נפקא אלא",
+   "literal": "needed, and to permit a mes mitzvah, for it is derived from \"for his father\"; rather",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 63,
+   "to": 70,
+   "he": "להביא שאם היה נזיר וכהן שיש עליו",
+   "literal": "to include that if he was a nazir and a kohen, who has upon him",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 70,
+   "to": 77,
+   "he": "שתי קדושות אין הכתוב מזהירו מלטמא אלא",
+   "literal": "two holinesses, the verse does not warn him from becoming tamei except",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 77,
+   "to": 84,
+   "he": "לאמו אבל מטמא הוא למת מצוה לאחיו",
+   "literal": "for his mother, but he becomes tamei for a mes mitzvah; \"for his brother,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.12",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 84,
+   "to": 91,
+   "he": "מה תלמוד לומר שאם היה כהן גדול",
+   "literal": "what does it teach? That if he was a Kohen Gadol",
+   "note": ""
+  },
+  {
+   "id": "15_0.13",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 91,
+   "to": 98,
+   "he": "ונזיר דקדושתו חמור דגם בלא נזירות אסור",
+   "literal": "and a nazir, whose holiness is severe, for even without nezirus it is forbidden",
+   "note": ""
+  },
+  {
+   "id": "15_0.14",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 98,
+   "to": 105,
+   "he": "לטמא לקרוביו אעפ\"כ לאחיו הוא דאינו מטמא",
+   "literal": "to become tamei for his relatives, even so for his brother is it that he does not become tamei,",
+   "note": ""
+  },
+  {
+   "id": "15_0.15",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 105,
+   "to": 112,
+   "he": "אבל מטמא הוא למת מצוה ואם אינו",
+   "literal": "but he becomes tamei for a mes mitzvah; and if it is not",
+   "note": ""
+  },
+  {
+   "id": "15_0.16",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 112,
+   "to": 119,
+   "he": "ענין לנזיר גרידא ולא לכהן הדיוט נזיר",
+   "literal": "relevant to a plain nazir and not to an ordinary kohen who is a nazir,",
+   "note": ""
+  },
+  {
+   "id": "15_0.17",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 119,
+   "to": 126,
+   "he": "תנהו ענין לכ\"ג נזיר ולאחותו מה תלמוד",
+   "literal": "give it relevance to a Kohen Gadol who is a nazir; \"and for his sister,\" what does it",
+   "note": ""
+  },
+  {
+   "id": "15_0.18",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 126,
+   "to": 133,
+   "he": "לומר הרי שאם היה כ\"ג ונזיר והלך",
+   "literal": "teach? Behold, if he was a Kohen Gadol and a nazir and he went",
+   "note": ""
+  },
+  {
+   "id": "15_0.19",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 133,
+   "to": 140,
+   "he": "לשחוט פסחו ולמול את בנו דאיכא מצות",
+   "literal": "to slaughter his Pesach and to circumcise his son, where there are many",
+   "note": ""
+  },
+  {
+   "id": "15_0.20",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 140,
+   "to": 147,
+   "he": "טובא אפ\"ה לאחותו הוא דאינו מטמא אבל",
+   "literal": "mitzvos, even so for his sister is it that he does not become tamei, but",
+   "note": ""
+  },
+  {
+   "id": "15_0.21",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 147,
+   "to": 150,
+   "he": "מטמא למת מצוה:",
+   "literal": "he becomes tamei for a mes mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אמרת לא יטמא - מפני שקאי על",
+   "literal": "You say he may not become tamei – since it refers to",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אדם שהוא נזיר וכהן גדול ועושה פסח",
+   "literal": "a person who is a nazir and a Kohen Gadol and makes the Pesach,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "משמע דעושה פסח גרידא רשאי לטמא לקרובים",
+   "literal": "it implies that one who merely makes the Pesach is permitted to become tamei for relatives.",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 26,
+   "he": "ותימה דבזבחים (פי\"ב דף ק.)",
+   "literal": "And it is astonishing, for in Zevachim (twelfth perek, 100a),",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 26,
+   "to": 33,
+   "he": "גבי מעשה דיוסף הכהן שמתה אשתו בערב",
+   "literal": "regarding the incident of Yosef the Kohen, whose wife died on Erev",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 33,
+   "to": 40,
+   "he": "פסח וטמאוהו אחיו בע\"כ ופריך מהא ברייתא",
+   "literal": "Pesach and his brothers made him tamei against his will, and it asks from this baraita",
+   "note": ""
+  },
+  {
+   "id": "15_1.6",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 40,
+   "to": 47,
+   "he": "דהכא דקאמר לא יטמא ומאי פריך דילמא",
+   "literal": "here, which says he may not become tamei; and what does it ask? Perhaps",
+   "note": ""
+  },
+  {
+   "id": "15_1.7",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 47,
+   "to": 54,
+   "he": "שאני הכא דמיירי דכל קדושות האלו בו",
+   "literal": "it is different here, for it deals where all these holinesses are in him,",
+   "note": ""
+  },
+  {
+   "id": "15_1.8",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 54,
+   "to": 61,
+   "he": "כדפרישי' אבל עושה פסחו גרידא אימא רשאי",
+   "literal": "as we explained; but one who merely makes his Pesach, I would say he is permitted",
+   "note": ""
+  },
+  {
+   "id": "15_1.9",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 61,
+   "to": 68,
+   "he": "לטמא על כן נראה לפרש אמרת לא",
+   "literal": "to become tamei. Therefore it appears to explain: \"you say he may not",
+   "note": ""
+  },
+  {
+   "id": "15_1.10",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 68,
+   "to": 75,
+   "he": "יטמא אפי' עושה פסחו גרידא וא\"ת מהיכא",
+   "literal": "become tamei\" even one who merely makes his Pesach. And if you will say, from where",
+   "note": ""
+  },
+  {
+   "id": "15_1.11",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 75,
+   "to": 82,
+   "he": "פשיטא ליה אמרת לא יטמא וי\"ל כדפירש\"י",
+   "literal": "is it obvious to him \"you say he may not become tamei\"? And one can say as Rashi explained,",
+   "note": ""
+  },
+  {
+   "id": "15_1.12",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 82,
+   "to": 89,
+   "he": "דלא אתי עשה שאין בו כרת כטומאת",
+   "literal": "that a positive commandment that has no kares, like the tumah of",
+   "note": ""
+  },
+  {
+   "id": "15_1.13",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 89,
+   "to": 96,
+   "he": "קרובים וידחה עשה שיש בו כרת כגון",
+   "literal": "relatives, cannot come and push aside a positive commandment that has kares, such as",
+   "note": ""
+  },
+  {
+   "id": "15_1.14",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 96,
+   "to": 103,
+   "he": "עושה פסח וגם מילה שייך בה כרת",
+   "literal": "one who makes the Pesach, and also circumcision has kares in it.",
+   "note": ""
+  },
+  {
+   "id": "15_1.15",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 103,
+   "to": 110,
+   "he": "וא\"ת התם דפריך על מעשה דיוסף הכהן",
+   "literal": "And if you will say, there where it asks on the incident of Yosef the Kohen,",
+   "note": ""
+  },
+  {
+   "id": "15_1.16",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 110,
+   "to": 117,
+   "he": "מנ\"ל [לתלמודא] דהכא מיירי בעושה פסחו לחוד",
+   "literal": "from where does [the Talmud] know that here it deals with one who makes his Pesach alone?",
+   "note": ""
+  },
+  {
+   "id": "15_1.17",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 117,
+   "to": 124,
+   "he": "וי\"ל מדלא כייל גבי עושה פסחו כמו",
+   "literal": "And one can say: since it did not include regarding one who makes his Pesach as",
+   "note": ""
+  },
+  {
+   "id": "15_1.18",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 124,
+   "to": 131,
+   "he": "גבי אחרים מי שהיה נזיר וכהן הדיוט",
+   "literal": "regarding the others, \"one who was a nazir and an ordinary kohen,\"",
+   "note": ""
+  },
+  {
+   "id": "15_1.19",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 131,
+   "to": 138,
+   "he": "דמעיקרא נקט נזיר לחוד ואח\"כ נזיר וכהן",
+   "literal": "for at first it took nazir alone and afterward nazir and ordinary",
+   "note": ""
+  },
+  {
+   "id": "15_1.20",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 138,
+   "to": 145,
+   "he": "הדיוט וכו' וא\"ת מנא ליה (לתלמודא) דהאי",
+   "literal": "kohen etc. And if you will say, from where does (the Talmud) know that this",
+   "note": ""
+  },
+  {
+   "id": "15_1.21",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 145,
+   "to": 152,
+   "he": "קרא בעושה פסחו ולמול את בנו הא",
+   "literal": "verse is about one who makes his Pesach and circumcises his son? But",
+   "note": ""
+  },
+  {
+   "id": "15_1.22",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 152,
+   "to": 159,
+   "he": "קרא כתיב בנזיר וי\"ל אם אינו ענין",
+   "literal": "the verse is written about a nazir. And one can say: if it is not relevant",
+   "note": ""
+  },
+  {
+   "id": "15_1.23",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 159,
+   "to": 166,
+   "he": "בנזיר דהא כתיבי פסוקים אחרים דמטמא במת",
+   "literal": "to a nazir, for other verses are written that he becomes tamei for a mes",
+   "note": ""
+  },
+  {
+   "id": "15_1.24",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 166,
+   "to": 173,
+   "he": "מצוה תנהו ענין להולך לשחוט פסחו וכו'.",
+   "literal": "mitzvah, give it relevance to one who goes to slaughter his Pesach etc.",
+   "note": ""
+  },
+  {
+   "id": "15_1.25",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 173,
+   "to": 180,
+   "he": "והשר מקוצי מיישב פירש\"י דמיירי הכא דיש",
+   "literal": "And the Sar of Coucy settles Rashi's explanation, that it deals here where there are",
+   "note": ""
+  },
+  {
+   "id": "15_1.26",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 180,
+   "to": 187,
+   "he": "בו כל הקדושות הללו כו' ומ\"מ פריך",
+   "literal": "in him all these holinesses etc., and nevertheless it asks",
+   "note": ""
+  },
+  {
+   "id": "15_1.27",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 187,
+   "to": 194,
+   "he": "התם גבי יוסף הכהן דע\"כ אף בעושה",
+   "literal": "there regarding Yosef the Kohen, for perforce even one who",
+   "note": ""
+  },
+  {
+   "id": "15_1.28",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 194,
+   "to": 201,
+   "he": "פסח גרידא אינו רשאי לטמא דאי ס\"ד",
+   "literal": "merely makes the Pesach is not permitted to become tamei; for if it entered your mind",
+   "note": ""
+  },
+  {
+   "id": "15_1.29",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 201,
+   "to": 205,
+   "he": "עושה פסח מטמא לקרובים.",
+   "literal": "that one who makes the Pesach becomes tamei for relatives,",
+   "note": ""
+  },
+  {
+   "id": "15_1.30",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 205,
+   "to": 212,
+   "he": "ולאחותו למה לי למימר דמטמא למת מצוה",
+   "literal": "\"and for his sister,\" why do I need to say that he becomes tamei for a mes mitzvah,",
+   "note": ""
+  },
+  {
+   "id": "15_1.31",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 212,
+   "to": 219,
+   "he": "כיון דמטמא לקרובים אלמא עושה פסחו אינו",
+   "literal": "since he becomes tamei for relatives? Evidently making his Pesach does not",
+   "note": ""
+  },
+  {
+   "id": "15_1.32",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 219,
+   "to": 226,
+   "he": "מעלה עליו שום חומרא טפי א\"כ פשיטא",
+   "literal": "add to him any further stringency; if so it is obvious",
+   "note": ""
+  },
+  {
+   "id": "15_1.33",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 226,
+   "to": 233,
+   "he": "דמטמא למת מצוה וכי תימא מכל מקום",
+   "literal": "that he becomes tamei for a mes mitzvah. And if you will say, in any case",
+   "note": ""
+  },
+  {
+   "id": "15_1.34",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 233,
+   "to": 240,
+   "he": "צריך קרא דמטמא למת מצוה מפני שיש",
+   "literal": "a verse is needed that he becomes tamei for a mes mitzvah, because there are",
+   "note": ""
+  },
+  {
+   "id": "15_1.35",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 240,
+   "to": 247,
+   "he": "בו ג' קדושות נזיר וכהן ועושה פסח",
+   "literal": "in him three holinesses, nazir and kohen and one who makes the Pesach,",
+   "note": ""
+  },
+  {
+   "id": "15_1.36",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 247,
+   "to": 254,
+   "he": "ולעולם אימא לך דעושה פסח גרידא מטמא",
+   "literal": "and really I will tell you that one who merely makes the Pesach becomes tamei",
+   "note": ""
+  },
+  {
+   "id": "15_1.37",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 254,
+   "to": 261,
+   "he": "לקרובים לא היא דהא כבר שמעינן מלאביו",
+   "literal": "for relatives – it is not so, for we already heard from \"for his father\"",
+   "note": ""
+  },
+  {
+   "id": "15_1.38",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 261,
+   "to": 268,
+   "he": "ולאמו ולאחיו דנזיר וכ\"ג לא מהני מידי",
+   "literal": "and \"for his mother\" and \"for his brother\" that nazir and Kohen Gadol do not help at all",
+   "note": ""
+  },
+  {
+   "id": "15_1.39",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 268,
+   "to": 275,
+   "he": "למת מצוה א\"כ ע\"כ קראי לא אצטריכו",
+   "literal": "regarding a mes mitzvah; if so perforce the verses are needed only",
+   "note": ""
+  },
+  {
+   "id": "15_1.40",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 275,
+   "to": 282,
+   "he": "אלא למעלה דפסח ולמה לי פשיטא דאי",
+   "literal": "for the elevation of the Pesach; and why do I need it? It is obvious, for if",
+   "note": ""
+  },
+  {
+   "id": "15_1.41",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 282,
+   "to": 289,
+   "he": "מטמא לקרובים כ\"ש למת מצוה ואע\"ג דאצטריך",
+   "literal": "he becomes tamei for relatives, all the more so for a mes mitzvah. And even though the verse",
+   "note": ""
+  },
+  {
+   "id": "15_1.42",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 289,
+   "to": 296,
+   "he": "קרא דלאמו לכהן הדיוט ונזיר דמטמא למת",
+   "literal": "\"for his mother\" was needed for an ordinary kohen and nazir, that he becomes tamei for a mes",
+   "note": ""
+  },
+  {
+   "id": "15_1.43",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 296,
+   "to": 303,
+   "he": "מצוה אע\"ג דכתב קרא דמטמא לקרובים ואצטריך",
+   "literal": "mitzvah, even though the verse wrote that he becomes tamei for relatives, and the verse",
+   "note": ""
+  },
+  {
+   "id": "15_1.44",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 303,
+   "to": 310,
+   "he": "קרא שהן ב' קדושות אע\"ג דשמעינן כבר",
+   "literal": "was needed because they are two holinesses, even though we already heard",
+   "note": ""
+  },
+  {
+   "id": "15_1.45",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 310,
+   "to": 317,
+   "he": "דמעלה דנזיר לא מהני מידי למת מצוה",
+   "literal": "that the elevation of nazir does not help at all regarding a mes mitzvah",
+   "note": ""
+  },
+  {
+   "id": "15_1.46",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 317,
+   "to": 324,
+   "he": "מלאביו ה\"מ כהן דקדושתו קדושת עולם ומשום",
+   "literal": "from \"for his father\" – these words are with a kohen, whose holiness is an eternal holiness, and because",
+   "note": ""
+  },
+  {
+   "id": "15_1.47",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 324,
+   "to": 331,
+   "he": "הכי יש לנו לומר כי יש לו",
+   "literal": "of this we have to say that since he has",
+   "note": ""
+  },
+  {
+   "id": "15_1.48",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 331,
+   "to": 338,
+   "he": "שתי קדושות דטפי קדושה ולכך אצטריך קרא",
+   "literal": "two holinesses there is more holiness, and therefore a verse was needed;",
+   "note": ""
+  },
+  {
+   "id": "15_1.49",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 338,
+   "to": 345,
+   "he": "אבל עושה פסח שקדושתו לפי שעה אם",
+   "literal": "but one who makes the Pesach, whose holiness is temporary, if",
+   "note": ""
+  },
+  {
+   "id": "15_1.50",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 345,
+   "to": 352,
+   "he": "אתה מתיר לו לקרובים ה\"ה למת מצוה",
+   "literal": "you permit him for relatives, the same is true for a mes mitzvah,",
+   "note": ""
+  },
+  {
+   "id": "15_1.51",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 352,
+   "to": 359,
+   "he": "מכ\"ש דמאי חזית ליתן לו קדושה טפי",
+   "literal": "all the more so; for what did you see to give him more holiness",
+   "note": ""
+  },
+  {
+   "id": "15_1.52",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 359,
+   "to": 365,
+   "he": "גבי מת מצוה יותר מן הקרובים.",
+   "literal": "regarding a mes mitzvah than regarding relatives?",
+   "note": ""
+  },
+  {
+   "id": "15_1.53",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 365,
+   "to": 372,
+   "he": "א\"נ יש לפרש בקוצר הברייתא מדתניא גרידא",
+   "literal": "Or alternatively one can explain from the brevity of the baraita, since it taught plainly",
+   "note": ""
+  },
+  {
+   "id": "15_1.54",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 372,
+   "to": 379,
+   "he": "על ישראל נזיר ואח\"כ נזיר וכהן הדיוט",
+   "literal": "about a Yisrael nazir, and afterward nazir and ordinary kohen,",
+   "note": ""
+  },
+  {
+   "id": "15_1.55",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 379,
+   "to": 386,
+   "he": "ואח\"כ נזיר וכ\"ג וא\"כ מסברא יש לנו",
+   "literal": "and afterward nazir and Kohen Gadol; and if so from reasoning we have",
+   "note": ""
+  },
+  {
+   "id": "15_1.56",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 386,
+   "to": 393,
+   "he": "לומר (כי יש) דאינו מטמא לקרובים כמו",
+   "literal": "to say (that there is) that he does not become tamei for relatives, like",
+   "note": ""
+  },
+  {
+   "id": "15_1.57",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 393,
+   "to": 398,
+   "he": "נזיר וכלהו אינך ודוק מעצמך:",
+   "literal": "a nazir and all those others; and be precise on your own.",
+   "note": ""
+  }
+ ]
+}

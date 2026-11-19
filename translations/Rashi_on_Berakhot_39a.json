@@ -1,0 +1,524 @@
+{
+ "ref": "Rashi on Berakhot 39a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בצר ליה שיעורא – וגבי ברכת פירות",
+   "literal": "It lacks the measure – and regarding the bracha of the fruits",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "הארץ אכילה כתיבה ואכילה בכזית:",
+   "literal": "of the Land, eating is written, and eating is with an olive's volume:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כזית שאמרו – לענין שיעור כל אכילות:",
+   "literal": "The olive's volume that they said – regarding the measure of all eatings:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אגור בתוכו – מזומן לצאת ממנו שאינו",
+   "literal": "Gathered within it – ready to come out from it, that it is not",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 16,
+   "he": "נבלע בפרי כמשקה תפוחים ותותים אלא אגור כמשקה ענבים:",
+   "literal": "absorbed in the fruit like the juice of apples and mulberries, but gathered like the juice of grapes:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "דורמסקין – אף הן שלקות מעשב שקורין",
+   "literal": "Dormaskin – these too are cooked foods from a herb that they call",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "אקדלשי\"ט בלע\"ז כך ראיתי בפירוש בבא קמא",
+   "literal": "akdelshit in the vernacular; so I saw in the commentary on Bava Kamma",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "של רבינו יצחק ברבי יהודה אבל כאן",
+   "literal": "of Rabbeinu Yitzchak son of Rabbi Yehuda; but here",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "פירש פרונ\"ש וכן שמעתי אני כאן ובבבא",
+   "literal": "he explained prunes, and so I heard here and in Bava",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 32,
+   "he": "קמא (פ\"י דף קטז:)",
+   "literal": "Kamma (chapter 10, 116b)",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 32,
+   "to": 39,
+   "he": "פרונ\"ש ואי אפשר להעמידה דא\"כ הרי ברכתו",
+   "literal": "prunes; and it is impossible to establish it so, for if so its bracha is",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 39,
+   "to": 46,
+   "he": "ב\"פ העץ והאיך קדם וברך על הפרגיות",
+   "literal": "\"Who creates the fruit of the tree,\" and how did he first bless over the fowl,",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 46,
+   "to": 53,
+   "he": "שברכתן שהכל ואינם כדברים חשובים כדמפרש ואזיל:",
+   "literal": "whose bracha is \"shehakol,\" and they are not as important things, as it goes on to explain:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "פרגיות – בשר עוף שקורין פרדרי\"א:",
+   "literal": "Fowl – meat of a bird that they call perdrix:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "שלא טעם טעם בשר – ונעשה הבשר חביב עליו:",
+   "literal": "That he had not tasted the taste of meat – and the meat became dear to him:",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "זקנה אין כאן – הלא זקן אני",
+   "literal": "There is no old age here – am I not old?",
+   "note": ""
+  },
+  {
+   "id": "3_3.1",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "והיה לו לשאלני על איזה מהן יברך",
+   "literal": "And he should have asked me over which of them he should bless",
+   "note": ""
+  },
+  {
+   "id": "3_3.2",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "לפטור את שאר המינין ודברים הללו אינן",
+   "literal": "to exempt the other kinds; and these things do not",
+   "note": ""
+  },
+  {
+   "id": "3_3.3",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "באין ללפת את הפת אלא שלא מחמת",
+   "literal": "come to accompany the bread, but they come not because",
+   "note": ""
+  },
+  {
+   "id": "3_3.4",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "הסעודה הן באין ואמרינן לקמן (ברכות דף",
+   "literal": "of the meal, and we say later (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "3_3.5",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "מא:) דטעונין ברכה לפניהם ואין הפת פוטרתן:",
+   "literal": "41b) that they require a bracha before them and the bread does not exempt them:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דמברך סבר שלקות – דכרוב ודורמסקין שהכל",
+   "literal": "For the one who blesses holds cooked foods – of cabbage and dormaskin, \"shehakol\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ברכתן כפרגיות דעל דבר שאין גדולו מן",
+   "literal": "is their bracha, like the fowl, for over a thing whose growth is not from",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "הארץ כגון בשר ביצים ודגים תנא במתניתין",
+   "literal": "the ground, for example meat, eggs and fish, the Mishnah teaches",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 27,
+   "he": "שהכל וכיון דברכותיהם שוות חביב עדיף:",
+   "literal": "\"shehakol\"; and since their brachos are equal, the dear one is preferred:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ומלגלג סבר שלקות בורא פרי האדמה –",
+   "literal": "And the one who mocks holds cooked foods are \"Who creates the fruit of the ground\" –",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "שהיא ברכה חשובה לעצמה לדברים חשובים והיה לו להקדימו:",
+   "literal": "which is an important bracha by itself for important things, and he should have put it first:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כרוב עדיף דזיין – דתניא לקמן (ברכות",
+   "literal": "Cabbage is preferred, for it nourishes – as it is taught later (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "דף מד:) כרוב למזון ותרדין לרפואה:",
+   "literal": "44b): cabbage for food and beets for healing:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "גרגלידי דלפתא – ראשי לפתות:",
+   "literal": "Turnip stalks – heads of turnips:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "פרמינהו – מנושיי\"ר בלע\"ז לשון קניבת ירק:",
+   "literal": "He cut them up – menuisier in the vernacular, an expression of chopping vegetables:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "פרימא זוטא – גריעותא היא ובשאכלו חי קאי:",
+   "literal": "A small cutting – it is a worsening, and it stands as when he ate it raw:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אבי תפי – על מקום שפיתת הקדירה:",
+   "literal": "On the stove – on the place of the pot's cooking surface:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ועביד תוך תוך – כלומר ששלוק ונמחה",
+   "literal": "And it makes \"tukh tukh\" – that is to say, that it is cooked and dissolved",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "מאד וקול רתיחתו נשמעת כקול תוך תוך:",
+   "literal": "greatly, and the sound of its boiling is heard like the sound \"tukh tukh\":",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "מיא דסלקא – תבשיל של תרדין:",
+   "literal": "Beet water – a dish of beets:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "כסלקא – לענין ברכה:",
+   "literal": "Like beets – regarding bracha:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "דשיבתא – ירק שנותנין מעט בקדרה למתק",
+   "literal": "Of dill – a vegetable that they put a little in the pot merely to sweeten,",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "בעלמא ולא לאכלו אני\"ט בלע\"ז:",
+   "literal": "and not to eat it; anet in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "10_3.0",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "למתוקי טעמא עביד – ומברכין על מימי",
+   "literal": "It is made to sweeten the taste – and we bless over the water",
+   "note": ""
+  },
+  {
+   "id": "10_3.1",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "תבשילו ב\"פ האדמה:",
+   "literal": "of its dish \"Who creates the fruit of the ground\":",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "השבת אין בה – בבד שלה משנתנוה",
+   "literal": "The dill has not in it – its stalk, once they put it",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "בקדרה והוציאוה אין בה שוב משום איסור",
+   "literal": "in the pot and took it out, there is no longer in it the prohibition of",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "תרומה דהוה ליה כעץ בעלמא מדקתני משנתנה",
+   "literal": "terumah, for it is like mere wood; since it teaches \"once it gave",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 26,
+   "he": "טעם שמע מינה לטעמא עבידא:",
+   "literal": "taste,\" learn from it that it is made for taste:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "פת צנומה – יבשה שנתנה בקערה לשרות",
+   "literal": "Dried bread – dry, that he put in a bowl to soak,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 10,
+   "he": "וכן צנומות דקות:",
+   "literal": "and so \"thin dried ears\":",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "צריך שתכלה – ברכת המוציא עם פריסת",
+   "literal": "It must finish – the bracha of HaMotzi with the cutting",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "הפרוסה מן הפת והאי פרוס ועומד הוא:",
+   "literal": "of the piece from the bread; and this one is cut and standing:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אפרוסה (כליא) – כיון דאמרת עם פריסת",
+   "literal": "On the piece (it finishes) – since you said with the cutting",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "הפרוסה תכלה מאי חשיבותא ומאי אהניתא:",
+   "literal": "of the piece it should finish, what is the importance and what does it help:",
+   "note": ""
+  }
+ ]
+}

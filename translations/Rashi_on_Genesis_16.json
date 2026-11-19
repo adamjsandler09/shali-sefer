@@ -1,0 +1,844 @@
+{
+ "ref": "Rashi on Genesis 16",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "שפחה מצרית. בת פרעה היתה,",
+   "literal": "An Egyptian maidservant. She was the daughter of Pharaoh;",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 5,
+   "to": 10,
+   "he": "כשראה נסים שנעשו לשרה אמר:",
+   "literal": "when he saw the miracles that were done for Sarah, he said:",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 10,
+   "to": 17,
+   "he": "מוטב שתהא בתי שפחה בבית זה ולא",
+   "literal": "It is better that my daughter be a maidservant in this house and not",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 17,
+   "to": 20,
+   "he": "גבירה בבית אחר:",
+   "literal": "a mistress in another house.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "אולי אבנה ממנה.",
+   "literal": "Perhaps I will be built from her.",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 3,
+   "to": 10,
+   "he": "למד על מי שאין לו בנים שאינו",
+   "literal": "It teaches about one who has no children, that he is not",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 10,
+   "to": 13,
+   "he": "בנוי אלא הרוס:",
+   "literal": "built but destroyed.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אבנה ממנה. בזכות שאכניס צרתי לתוך ביתי:",
+   "literal": "I will be built from her. By the merit that I bring my rival into my house.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "לקול שרי. לרוח הקדש שבה (בראשית רבה):",
+   "literal": "To the voice of Sarai. To the holy spirit that was in her (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 4,
+   "he": "ותקח שרי. לקחתה בדברים,",
+   "literal": "And Sarai took. She took her with words:",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 4,
+   "to": 12,
+   "he": "אשריך שזכית לדבק בגוף קדוש כזה (בראשית רבה):",
+   "literal": "Fortunate are you, that you have merited to cling to a holy body such as this (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "מקץ עשר שנים.",
+   "literal": "At the end of ten years.",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 3,
+   "to": 10,
+   "he": "מועד הקבוע לאשה ששהתה עשר שנים ולא",
+   "literal": "The set time for a woman who waited ten years and did not",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 10,
+   "to": 15,
+   "he": "ילדה לבעלה, חיב לשא אחרת:",
+   "literal": "bear for her husband: he is obligated to marry another.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "לשבת אברם וגו'.",
+   "literal": "Of Avram's dwelling etc.",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 3,
+   "to": 10,
+   "he": "מגיד שאין ישיבת חוצה לארץ עולה לו",
+   "literal": "It tells that dwelling outside the land does not count for him",
+   "note": ""
+  },
+  {
+   "id": "2_2.2",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 10,
+   "to": 14,
+   "he": "מן המנין (יב' ס\"ד),",
+   "literal": "in the reckoning (Yevamot 64),",
+   "note": ""
+  },
+  {
+   "id": "2_2.3",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "לפי שלא נאמר לו ואעשך לגוי גדול,",
+   "literal": "because \"and I will make you into a great nation\" was not said to him",
+   "note": ""
+  },
+  {
+   "id": "2_2.4",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 21,
+   "to": 25,
+   "he": "עד שיבא לארץ ישראל:",
+   "literal": "until he comes to the land of Israel.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "ויבא אל הגר ותהר.",
+   "literal": "And he came to Hagar and she conceived.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 8,
+   "he": "מביאה ראשונה (בראשית רבה):",
+   "literal": "From the first intercourse (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 3,
+   "he": "ותקל גברתה בעיניה.",
+   "literal": "And her mistress was lightened in her eyes.",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 3,
+   "to": 10,
+   "he": "אמרה שרי זו אין סתרה כגלויה מראה",
+   "literal": "She said: This Sarai, her hidden self is not like her revealed; she shows",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 10,
+   "to": 16,
+   "he": "עצמה כאלו היא צדקת ואינה צדקת,",
+   "literal": "herself as if she is righteous, and she is not righteous,",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 16,
+   "to": 22,
+   "he": "שלא זכתה להריון כל השנים הללו,",
+   "literal": "for she has not merited pregnancy all these years,",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 22,
+   "to": 28,
+   "he": "ואני נתעברתי מביאה ראשונה (בראשית רבה):",
+   "literal": "and I became pregnant from the first intercourse (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "חמסי עליך. חמס העשוי לי,",
+   "literal": "My wrong is upon you. The wrong done to me,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 5,
+   "to": 9,
+   "he": "עליך אני מטיל הענש;",
+   "literal": "upon you I place the punishment;",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 9,
+   "to": 16,
+   "he": "כשהתפללת להקב\"ה מה תתן לי ואנכי הולך",
+   "literal": "when you prayed to the Holy One, blessed be He, \"What will You give me, and I go",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 16,
+   "to": 21,
+   "he": "ערירי, לא התפללת אלא עליך,",
+   "literal": "childless,\" you prayed only for yourself,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 26,
+   "he": "והיה לך להתפלל על שנינו,",
+   "literal": "and you should have prayed for both of us,",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 26,
+   "to": 30,
+   "he": "והייתי אני נפקדת עמך,",
+   "literal": "and I would have been remembered with you;",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 30,
+   "to": 35,
+   "he": "ועוד דבריך אתה חומס ממני,",
+   "literal": "and further, you withhold your words from me,",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 41,
+   "he": "שאתה שומע בזיוני ושותק (בראשית רבה):",
+   "literal": "for you hear my disgrace and are silent (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "אנכי נתתי שפחתי וגו' ביני וביניך.",
+   "literal": "I gave my maidservant etc. between me and between you.",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 6,
+   "to": 10,
+   "he": "כל ביניך שבמקרא חסר,",
+   "literal": "Every \"beinecha\" in Scripture is lacking,",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 10,
+   "to": 15,
+   "he": "וזה מלא, קרי ביה ובניך,",
+   "literal": "and this one is full; read in it \"uvanecha,\"",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 15,
+   "to": 22,
+   "he": "שהכניסה עין הרע בעבורה של הגר והפילה",
+   "literal": "for she cast an evil eye on the pregnancy of Hagar and she miscarried",
+   "note": ""
+  },
+  {
+   "id": "4_1.4",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 22,
+   "to": 29,
+   "he": "עברה; הוא שהמלאך אומר להגר הנך הרה,",
+   "literal": "her fetus; this is why the angel says to Hagar \"behold you will conceive,\"",
+   "note": ""
+  },
+  {
+   "id": "4_1.5",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 29,
+   "to": 32,
+   "he": "והלא כבר הרתה,",
+   "literal": "but had she not already conceived,",
+   "note": ""
+  },
+  {
+   "id": "4_1.6",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 32,
+   "to": 36,
+   "he": "והוא מבשר לה שתהר?",
+   "literal": "and he tells her that she will conceive?",
+   "note": ""
+  },
+  {
+   "id": "4_1.7",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 36,
+   "to": 41,
+   "he": "אלא מלמד שהפילה הריון הראשון:",
+   "literal": "But it teaches that she miscarried the first pregnancy.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ותענה שרי. היתה משעבדת בה בקשי (בראשית רבה):",
+   "literal": "And Sarai afflicted her. She would subjugate her harshly (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 4,
+   "he": "מזה באת. מהיכן באת?",
+   "literal": "From here you have come. From where have you come?",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 4,
+   "to": 11,
+   "he": "יודע היה, אלא לתן לה פתח לכנס",
+   "literal": "He knew, but it was to give her an opening to enter",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 11,
+   "to": 16,
+   "he": "עמה בדברים. ולשון אי מזה:",
+   "literal": "with her into words. And the term \"ei mizeh\":",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 16,
+   "to": 23,
+   "he": "איה המקום שתאמר עליו מזה אני באה?",
+   "literal": "where is the place of which you would say, From here I come?",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "ויאמר לה מלאך וגו'.",
+   "literal": "And the angel said to her etc.",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 4,
+   "to": 11,
+   "he": "על כל אמירה היה שלוח לה מלאך",
+   "literal": "For each saying another angel was sent",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 11,
+   "to": 18,
+   "he": "אחר, לכך נאמר מלאך בכל אמירה ואמירה:",
+   "literal": "to her; therefore \"angel\" is said in each and every saying.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "הנך הרה. כשתשובי תהרי,",
+   "literal": "Behold you will conceive. When you return, you will conceive,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 4,
+   "to": 9,
+   "he": "כמו הנך הרה דאשת מנוח:",
+   "literal": "like \"behold you will conceive\" of the wife of Manoach.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "וילדת בן. כמו ויולדת,",
+   "literal": "And you will bear a son. Like \"veyoledet,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 4,
+   "to": 12,
+   "he": "ודומה לו ישבת בלבנון מקננתי בארזים (ירמיה כ\"ב):",
+   "literal": "and similar to it: \"who dwells in the Levanon, nested in the cedars\" (Yirmiyahu 22).",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "וקראת שמו. צווי הוא,",
+   "literal": "And you shall call his name. It is a command,",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 4,
+   "to": 13,
+   "he": "כמו שאומר לזכר וקראת את שמו יצחק (בר' י\"ז):",
+   "literal": "as it says to the male: \"And you shall call his name Yitzchak\" (Bereishit 17).",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "פרא אדם. אוהב מדברות לצוד חיות,",
+   "literal": "A wild man. Loving wildernesses, to hunt beasts,",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 6,
+   "to": 15,
+   "he": "כמו שכתוב וישב במדבר ויהי רבה קשת (בראשית כ\"א):",
+   "literal": "as it is written: \"And he dwelt in the wilderness and became an archer\" (Bereishit 21).",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "ידו בכל. לסטים:",
+   "literal": "His hand against all. A robber.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "ויד כל בו.",
+   "literal": "And the hand of all against him.",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 3,
+   "to": 8,
+   "he": "הכל שונאין אותו ומתגרין בו:",
+   "literal": "All hate him and provoke him.",
+   "note": ""
+  },
+  {
+   "id": "11_3.0",
+   "unit": "11_3",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "ועל פני כל אחיו ישכון.",
+   "literal": "And in the face of all his brothers he shall dwell.",
+   "note": ""
+  },
+  {
+   "id": "11_3.1",
+   "unit": "11_3",
+   "seg": 11,
+   "from": 5,
+   "to": 10,
+   "he": "שיהיה זרעו גדול (בראשית רבה):",
+   "literal": "That his seed will be great (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "אתה אל ראי.",
+   "literal": "You are El Ro'i.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 3,
+   "to": 6,
+   "he": "נקוד חטף קמץ,",
+   "literal": "Pointed with chataf kamatz,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 6,
+   "to": 10,
+   "he": "מפני שהוא שם דבר,",
+   "literal": "because it is a noun:",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 10,
+   "to": 16,
+   "he": "אלוה הראיה, שרואה בעלבון של עלובין:",
+   "literal": "God of seeing, who sees the humiliation of the humiliated.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "הגם הלם. לשון תמה;",
+   "literal": "Have I even here. A term of astonishment:",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 4,
+   "to": 11,
+   "he": "וכי סבורה הייתי שאף הלום במדברות ראיתי",
+   "literal": "and did I think that even here in the wildernesses I would see",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 11,
+   "to": 18,
+   "he": "שלוחו של מקום אחרי ראי אותם בביתו",
+   "literal": "the messenger of the Omnipresent, after seeing them in the house",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 18,
+   "to": 25,
+   "he": "של אברהם ששם הייתי רגילה לראות מלאכים?",
+   "literal": "of Avraham, where I was accustomed to see angels?",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 25,
+   "to": 29,
+   "he": "ותדע שהיתה רגילה לראותם,",
+   "literal": "And know that she was accustomed to see them,",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 29,
+   "to": 36,
+   "he": "שהרי מנוח ראה את המלאך פעם אחת",
+   "literal": "for behold Manoach saw the angel one time",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 36,
+   "to": 41,
+   "he": "ואמר מות נמות (שופ' י\"ג),",
+   "literal": "and said \"we shall surely die\" (Shoftim 13),",
+   "note": ""
+  },
+  {
+   "id": "12_1.7",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 41,
+   "to": 49,
+   "he": "וזו ראתה ד' זה אחר זה ולא חרדה:",
+   "literal": "and this one saw four, one after the other, and did not tremble.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "באר לחי. כתרגומו:",
+   "literal": "Be'er Lachai. As its Targum.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "ויקרא אברם שם וגו'.",
+   "literal": "And Avram called the name etc.",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 4,
+   "to": 11,
+   "he": "אע\"פ שלא שמע אברם דברי המלאך שאמר",
+   "literal": "Even though Avram did not hear the words of the angel who said",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 11,
+   "to": 14,
+   "he": "וקראת שמו ישמעאל,",
+   "literal": "\"and you shall call his name Yishmael,\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 20,
+   "he": "שרתה רוח הקדש עליו וקראו ישמעאל:",
+   "literal": "the holy spirit rested upon him and he called him Yishmael.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "ואברם בן שמונים וגו'.",
+   "literal": "And Avram was eighty etc.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 4,
+   "to": 8,
+   "he": "לשבחו של ישמעאל נכתב,",
+   "literal": "It was written for the praise of Yishmael,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 8,
+   "to": 16,
+   "he": "להודיע שהיה בן י\"ג שנה כשנמול ולא עכב:",
+   "literal": "to inform that he was thirteen years old when he was circumcised and did not hold back.",
+   "note": ""
+  }
+ ]
+}

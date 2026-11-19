@@ -1,0 +1,874 @@
+{
+ "ref": "Tosafot on Berakhot 37b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "חביצא דאית ביה פרורין - פרש\"י כמו",
+   "literal": "Chavitza that has crumbs in it - Rashi explained: like",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "שלנייקו\"ק וא\"ת והתניא לעיל בזמן שהפרוסות וכו'",
+   "literal": "shlaniykuk. And if you will say: but it is taught above, \"at the time that the pieces\" etc.,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אין הפרוסות קיימות לא יברך עליהן המוציא",
+   "literal": "\"the pieces do not remain, he does not bless over them HaMotzi,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "אע\"ג דאית ביה כזית וי\"ל דרב יוסף",
+   "literal": "even though there is in it an olive's volume? And one can say that Rav Yosef",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "מפרש ליה הפרוסות קיימות היינו בכזית ואין",
+   "literal": "explains it: \"the pieces remain\" means an olive's volume, and \"the",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "הפרוסות קיימות בשאין בהן כזית וכן מפרש",
+   "literal": "pieces do not remain\" when they do not have an olive's volume; and so it explains",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "נמי בירושלמי וא\"ת ואיך מדמה רב יוסף",
+   "literal": "also in the Yerushalmi. And if you will say: and how does Rav Yosef compare",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "פרורי מנחות לפרורי חביצא וי\"ל כיון שנטגנין",
+   "literal": "crumbs of menachos to crumbs of chavitza? And one can say: since they are fried",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "בשמן כנתבשלו דמי ומיהו קשה דלקט מכולן",
+   "literal": "in oil, it is as if they were cooked. However it is difficult, for \"he gathered from all of them",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "כזית דקאי אחמשת המינין ולא אמנחות כמו",
+   "literal": "an olive's volume\" refers to the five species and not to menachos, as",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 77,
+   "he": "שאפרש והתם נמי לא מיירי בשנתבשלו ומאי",
+   "literal": "I will explain, and there too it does not speak of when they were cooked; and why",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 77,
+   "to": 84,
+   "he": "מדמה לחביצא שהוא מבושל לכך נ\"ל חביצא",
+   "literal": "does it compare to chavitza, which is cooked? Therefore it seems to me chavitza",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 84,
+   "to": 91,
+   "he": "היינו פרורין הנדבקים יחד על ידי מרק",
+   "literal": "is crumbs that stick together by means of broth",
+   "note": ""
+  },
+  {
+   "id": "4_0.13",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 91,
+   "to": 100,
+   "he": "או על ידי חלב כמו חביצא דתמרי שהן נדבקין:",
+   "literal": "or by means of milk, like chavitza of dates, which stick together:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "היה עומד ומקריב מנחות - פרש\"י בעל",
+   "literal": "He was standing and offering menachos - Rashi explained: the",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "הבית המתנדב מנחה ודוחק גדול הוא דהיה",
+   "literal": "householder who donates a meal-offering; and it is a great strain, for \"he was",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "עומד ומקריב משמע בכהן המקריב וכן לישנא",
+   "literal": "standing and offering\" implies the Kohen who offers; and so the language",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "נטלן לאכלן משמע דאכהן קאי ונראה בכהן",
+   "literal": "\"he took them to eat them\" implies that it refers to a Kohen. And it seems: a Kohen",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "העומד להקריב ראשון במשמרתו וכ\"ד משמרות היו",
+   "literal": "who stands to offer first in his mishmar; and there were twenty-four mishmaros,",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "וכל שבת מתחדשת משמרה אחרת אם כן",
+   "literal": "and every week another mishmar is renewed; if so,",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "כל משמרה אינה משמרת אלא ב' פעמים",
+   "literal": "each mishmar serves only twice",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "בשנה וכיון שיש להם זמן קבוע מברכינן",
+   "literal": "a year, and since they have a fixed time we bless",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 56,
+   "to": 65,
+   "he": "שהחיינו ולא כפירש\"י דמנחות דמיירי בכהן שלא הקריב מעולם:",
+   "literal": "\"Shehecheyanu\"; and not as Rashi explained, that menachos speaks of a Kohen who never offered:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לקט מכולן - פירש\"י דקאי אמנחות ולא",
+   "literal": "He gathered from all of them - Rashi explained that it refers to menachos, and this is not",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "נהירא דא\"כ היכי קאמר דאם חמץ הוא",
+   "literal": "clear, for if so how does it say \"if it is chametz\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 20,
+   "he": "וכו' והא אמרינן (מנחות ד' נב:)",
+   "literal": "etc.? But we say (Menachos 52b):",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 27,
+   "he": "כל המנחות באות מצה ונראה דקאי אחמשת",
+   "literal": "all the menachos come as matzah. And it seems that it refers to the five",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 27,
+   "to": 35,
+   "he": "מינין וה\"ק לקט מכל מיני לחמים כזית כו':",
+   "literal": "species, and this is what it says: he gathered from all kinds of breads an olive's volume etc.:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רבא והוא דאיכא עליה תוריתא דנהמא",
+   "literal": "Rava said: and that is when there is on it the form of bread",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "- וכן קיימא לן דרבא בתראה הוא",
+   "literal": "- and so we hold, for Rava is the later one,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "ולא בעינן שיהו בפרורין כזית כיון דאיכא",
+   "literal": "and we do not require that the crumbs have an olive's volume since there is",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "תוריתא דנהמא לענין המוציא ואפילו נתבשלו לפירוש",
+   "literal": "the form of bread, regarding HaMotzi, and even if they were cooked, according to the explanation of",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "רש\"י והא דמשמע בירושלמי דפרוסות קיימות הן",
+   "literal": "Rashi. And that which is implied in the Yerushalmi, that \"the pieces remain\" is",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "בכזית היינו לפי שכן דרך להיות תוריתא",
+   "literal": "with an olive's volume, that is because so is the way for the form",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "דנהמא בכזית אבל פעמים דאפילו בפחות מכזית",
+   "literal": "of bread to be with an olive's volume, but sometimes even in less than an olive's volume",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 49,
+   "to": 52,
+   "he": "איכא תוריתא דנהמא:",
+   "literal": "there is the form of bread:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "תוריתא דנהמא - נראה דהיינו כשנותני' הפרורין",
+   "literal": "The form of bread - it seems that this is when they put the crumbs",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "במים ואם המים מתלבנים מחמת הפרורין אזלא",
+   "literal": "in water, and if the water turns white because of the crumbs,",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "ליה תוריתא דנהמא וכן היה רגיל רבינו",
+   "literal": "the form of bread has gone; and so Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "דוד ממי\"ץ ללבן פרורין במים בלילה כדי",
+   "literal": "David of Metz was accustomed to whiten crumbs in water at night, in order",
+   "note": ""
+  },
+  {
+   "id": "9_1.4",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "לאכלן בשחר בלא ברכת המוציא ובלא ברכת",
+   "literal": "to eat them in the morning without the bracha of HaMotzi and without Birkas",
+   "note": ""
+  },
+  {
+   "id": "9_1.5",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 35,
+   "to": 44,
+   "he": "המזון שלא לאחר כדי שיתחזק ראשו ויוכל להגיד ההלכה:",
+   "literal": "HaMazon, so as not to be late, so that his head would be strengthened and he could say the halacha:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "לחם העשוי לכותח פטור מן החלה -",
+   "literal": "Bread made for kutach is exempt from challah -",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "והיינו כשעשאו כלמודים ופירש\"י עיסה שמיבשים בחמה",
+   "literal": "and that is when he made it like beams; and Rashi explained: dough that they dry in the sun.",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "וקשה דהא אמרינן במסכת חלה (פ\"א משנה",
+   "literal": "And it is difficult, for we say in Tractate Challah (chapter 1, Mishnah",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "ה) כל שתחלתו עיסה וסופו סופגנין חייבין",
+   "literal": "5): anything whose beginning is dough and whose end is sufganin is obligated",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "בחלה וכל שתחלתו סופגנין וסופו עיסה חייבין",
+   "literal": "in challah, and anything whose beginning is sufganin and whose end is dough is obligated",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "נמי בחלה ושתחלתו סופגנין וסופו נמי סופגנין",
+   "literal": "also in challah, and whose beginning is sufganin and whose end also is sufganin",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 49,
+   "he": "פטור מן החלה ופסק ר\"ת אם כן",
+   "literal": "is exempt from challah. And Rabbeinu Tam ruled: if so,",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 49,
+   "to": 56,
+   "he": "בניבלי\"ש ורישולא\"ש דתחלתן עיסה מברכין עליהן המוציא",
+   "literal": "nieles and rissoles, whose beginning is dough, we bless over them HaMotzi,",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 56,
+   "to": 63,
+   "he": "וחייבין בחלה אף על פי דסופן סופגנין",
+   "literal": "and they are obligated in challah even though their end is sufganin.",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "ומתחלה היה ר\"ל ר\"ת דדוקא חייבין בחלה",
+   "literal": "And at first Rabbeinu Tam wanted to say that specifically they are obligated in challah,",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "דמצות חלה בעודן עיסה דכתיב עריסותיכם והואיל",
+   "literal": "for the mitzvah of challah is while they are dough, as it is written \"your doughs,\" and since",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 77,
+   "to": 84,
+   "he": "שהיו מתחלה עיסה חייבין בחלה אבל מן",
+   "literal": "they were at first dough they are obligated in challah, but from",
+   "note": ""
+  },
+  {
+   "id": "12_0.12",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 84,
+   "to": 91,
+   "he": "המוציא פטורים דעכשיו הם סופגנין ול\"נ דהא",
+   "literal": "HaMotzi they are exempt, for now they are sufganin; and it does not seem so to me, for",
+   "note": ""
+  },
+  {
+   "id": "12_0.13",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 91,
+   "to": 98,
+   "he": "לעיל קתני נטלן לאכלן מברך עליהן המוציא",
+   "literal": "above it teaches \"he took them to eat them, he blesses over them HaMotzi\"",
+   "note": ""
+  },
+  {
+   "id": "12_0.14",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 98,
+   "to": 105,
+   "he": "גבי מנחה אף על פי דעכשיו הם",
+   "literal": "regarding a meal-offering, even though now they are",
+   "note": ""
+  },
+  {
+   "id": "12_0.15",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 105,
+   "to": 109,
+   "he": "סופגנין שהמנחות מטוגנות בשמן.",
+   "literal": "sufganin, for the menachos are fried in oil.",
+   "note": ""
+  },
+  {
+   "id": "12_0.16",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 109,
+   "to": 116,
+   "he": "ורימשיי\"ש אף על גב דחייבין בחלה שהיו",
+   "literal": "And vermicelli, even though they are obligated in challah, for they were",
+   "note": ""
+  },
+  {
+   "id": "12_0.17",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 116,
+   "to": 123,
+   "he": "עיסה מתחלה פטורין מהמוציא ואין מברכין עליהם",
+   "literal": "dough at first, are exempt from HaMotzi, and we do not bless over them",
+   "note": ""
+  },
+  {
+   "id": "12_0.18",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 123,
+   "to": 130,
+   "he": "אלא בורא מיני מזונות דלית להו תוריתא",
+   "literal": "except \"Who creates kinds of nourishment,\" for they do not have the form",
+   "note": ""
+  },
+  {
+   "id": "12_0.19",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 130,
+   "to": 137,
+   "he": "דנהמא ואחר כך ברכת מעין שלש על",
+   "literal": "of bread, and afterward the bracha abridged from three, \"Al",
+   "note": ""
+  },
+  {
+   "id": "12_0.20",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 137,
+   "to": 144,
+   "he": "המחיה ועל הכלכלה ור' יחיאל ז\"ל היה",
+   "literal": "hamichyah v'al hakalkalah.\" And Rabbi Yechiel of blessed memory was",
+   "note": ""
+  },
+  {
+   "id": "12_0.21",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 144,
+   "to": 151,
+   "he": "מסופק אם וירמשיי״ש חייבין בחלה משום עושה",
+   "literal": "in doubt whether vermicelli are obligated in challah, because one who makes",
+   "note": ""
+  },
+  {
+   "id": "12_0.22",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 151,
+   "to": 158,
+   "he": "עיסתו בצק כדי לחלקה פטורין מן החלה",
+   "literal": "his dough into dough in order to divide it is exempt from challah,",
+   "note": ""
+  },
+  {
+   "id": "12_0.23",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 158,
+   "to": 165,
+   "he": "דלית בהו שיעורא הכא גבי וירמשיי״ש נמי",
+   "literal": "for it does not have the measure; here regarding vermicelli too,",
+   "note": ""
+  },
+  {
+   "id": "12_0.24",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 165,
+   "to": 172,
+   "he": "פעמים מחלקן שאין משימין שיעור חלה בקדרה",
+   "literal": "sometimes he divides them, for they do not put the measure of challah in one",
+   "note": ""
+  },
+  {
+   "id": "12_0.25",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 172,
+   "to": 179,
+   "he": "אחת אך היה מצריך ליקח חלה בלא",
+   "literal": "pot; but he would require taking challah without",
+   "note": ""
+  },
+  {
+   "id": "12_0.26",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 179,
+   "to": 186,
+   "he": "ברכה בשביל הספק וכל דבר שתחלתו סופגנין",
+   "literal": "a bracha because of the doubt. And anything whose beginning is sufganin",
+   "note": ""
+  },
+  {
+   "id": "12_0.27",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 186,
+   "to": 193,
+   "he": "וסופו עיסה חייבין בחלה ובהמוציא דקיי״ל כרבי",
+   "literal": "and whose end is dough is obligated in challah and in HaMotzi, for we hold like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "12_0.28",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 193,
+   "to": 199,
+   "he": "יוחנן פרק כל שעה (פסחים לז.)",
+   "literal": "Yochanan in chapter Kol Sha'ah (Pesachim 37a),",
+   "note": ""
+  },
+  {
+   "id": "12_0.29",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 199,
+   "to": 206,
+   "he": "דפליגי ר' יוחנן ור״ל במעשה אילפס ופליגי",
+   "literal": "where Rabbi Yochanan and Reish Lakish dispute regarding a pan-made item, and they dispute",
+   "note": ""
+  },
+  {
+   "id": "12_0.30",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 206,
+   "to": 213,
+   "he": "בבלילתו רכה דהיינו תחלתו סופגנין וסופו עיסה",
+   "literal": "regarding a thin batter, which is beginning sufganin and end dough,",
+   "note": ""
+  },
+  {
+   "id": "12_0.31",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 213,
+   "to": 220,
+   "he": "אם נאפה בתנור או בכירה או באילפס",
+   "literal": "whether baked in an oven or on a stove or in a pan",
+   "note": ""
+  },
+  {
+   "id": "12_0.32",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 220,
+   "to": 227,
+   "he": "בלא מים ושמן דר״ל ס״ל דלא הוה",
+   "literal": "without water and oil; for Reish Lakish holds that it is not",
+   "note": ""
+  },
+  {
+   "id": "12_0.33",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 227,
+   "to": 234,
+   "he": "חייב אלא כשנאפה בתנור ואהא קאי מתניתין",
+   "literal": "obligated except when baked in an oven, and to this the Mishnah refers,",
+   "note": ""
+  },
+  {
+   "id": "12_0.34",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 234,
+   "to": 241,
+   "he": "תחלתו סופגנין וסופו עיסה דחייב בחלה אבל",
+   "literal": "\"beginning sufganin and end dough is obligated in challah,\" but",
+   "note": ""
+  },
+  {
+   "id": "12_0.35",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 241,
+   "to": 248,
+   "he": "באילפס פטור ורבי יוחנן מחייב דמעשה אילפס",
+   "literal": "in a pan it is exempt; and Rabbi Yochanan obligates, for a pan-made item",
+   "note": ""
+  },
+  {
+   "id": "12_0.36",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 248,
+   "to": 255,
+   "he": "סופו עיסה קרינן ביה רק שלא יהיו",
+   "literal": "we call \"end dough,\" only that there should not be",
+   "note": ""
+  },
+  {
+   "id": "12_0.37",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 255,
+   "to": 262,
+   "he": "משקין באילפס דהכי איתא בירושלמי כל שהאור",
+   "literal": "liquids in the pan, for so it is in the Yerushalmi: anything that has the fire",
+   "note": ""
+  },
+  {
+   "id": "12_0.38",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 262,
+   "to": 269,
+   "he": "תחתיו חייב בחלה ומברכין עליו המוציא אבל",
+   "literal": "beneath it is obligated in challah and we bless over it HaMotzi. But",
+   "note": ""
+  },
+  {
+   "id": "12_0.39",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 269,
+   "to": 276,
+   "he": "אנילי״ש אין מברכין עליו המוציא דלא הוי",
+   "literal": "nieles we do not bless over it HaMotzi, for it is",
+   "note": ""
+  },
+  {
+   "id": "12_0.40",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 276,
+   "to": 283,
+   "he": "אלא גובלא בעלמא ומיהו אם קבע סעודתיה",
+   "literal": "only mere batter; however, if he established his meal",
+   "note": ""
+  },
+  {
+   "id": "12_0.41",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 283,
+   "to": 290,
+   "he": "עלייהו כמו בפורים מברך המוציא וכל דבר",
+   "literal": "on them, as on Purim, he blesses HaMotzi. And anything",
+   "note": ""
+  },
+  {
+   "id": "12_0.42",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 290,
+   "to": 297,
+   "he": "שתחלתו סופגנין וגם סופו כגון הני סופגנין",
+   "literal": "whose beginning is sufganin and also its end, for example these sufganin",
+   "note": ""
+  },
+  {
+   "id": "12_0.43",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 297,
+   "to": 305,
+   "he": "שמטגנין אותן בשמן שקורין בוניי״ש פטורין מן החלה:",
+   "literal": "that they fry in oil, that they call beignets, are exempt from challah:",
+   "note": ""
+  }
+ ]
+}

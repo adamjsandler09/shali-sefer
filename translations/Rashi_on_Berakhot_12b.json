@@ -1,0 +1,594 @@
+{
+ "ref": "Rashi on Berakhot 12b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כחיזרא – שבט ביד אדם וחובטו כלפי",
+   "literal": "Like a stick – a rod in a person's hand, and he strikes it toward",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "מטה בבת אחת:",
+   "literal": "the ground all at once:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "זקיף כחיויא – בנחת ראשו תחלה ואח\"כ",
+   "literal": "He straightens up like a snake – gently, his head first and afterward",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "גופו שלא תראה כריעתו עליו כמשוי:",
+   "literal": "his body, so that his bowing not appear to him like a burden:",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כחויא – כנחש הזה כשהוא זוקף עצמו",
+   "literal": "Like a snake – like this snake, when it straightens itself up",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "מגביה הראש תחלה ונזקף מעט מעט:",
+   "literal": "it raises the head first and straightens up little by little:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "המלך הקדוש – לפי שבימים הללו הוא",
+   "literal": "The Holy King – because on these days He",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "מראה מלכותו לשפוט את העולם:",
+   "literal": "shows His kingship, to judge the world:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "המלך המשפט – כמו מלך המשפט.",
+   "literal": "HaMelech HaMishpat – like \"Melech HaMishpat.\"",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 6,
+   "to": 13,
+   "he": "כמו נושאי הארון הברית (יהושע ג׳:י״ד) כמו",
+   "literal": "Like \"those carrying the HaAron HaBris\" (Yehoshua 3:14), like",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 13,
+   "to": 20,
+   "he": "ארון הברית. וכן המסגרות המכונות (מלכים ב",
+   "literal": "\"Aron HaBris.\" And so \"HaMisgeros HaMechonos\" (Melachim II",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 20,
+   "to": 25,
+   "he": "ט״ז:י״ז) שהוא כמו מסגרות המכונות.",
+   "literal": "16:17), which is like \"misgeros hamechonos.\"",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 25,
+   "to": 33,
+   "he": "וכן העמק הפגרים (ירמיהו ל״א:מ׳) כמו עמק הפגרים:",
+   "literal": "And so \"HaEmek HaPegarim\" (Yirmiyahu 31:40), like \"emek hapegarim\":",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג ואם תלמיד חכם הוא וצריך לרחמים",
+   "literal": "This is the reading: And if he is a talmid chacham and needs mercy,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "צריך שיחלה עצמו עליו – אם ת\"ח",
+   "literal": "one needs to make himself ill over him – if a talmid chacham",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 23,
+   "he": "הוא זה שצריך לרחמים צריך שיחלה חבירו עצמו עליו:",
+   "literal": "is this one who needs mercy, his friend needs to make himself ill over him:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "בחלותם – על דואג ואחיתופל הוא אומר שהיו ת\"ח:",
+   "literal": "When they were ill – about Do'eg and Achitofel he says it, that they were talmidei chachamim:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "למען תזכרי ובושת – סיפיה דקרא בכפרי",
+   "literal": "\"So that you remember and be ashamed\" – the end of the verse is \"when I atone",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "לך את כל אשר עשית:",
+   "literal": "for you all that you did\":",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "גם בחלומות גם בנביאים – ולא א\"ל",
+   "literal": "Neither through dreams nor through prophets – and he did not tell him",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "גם באורים לפי שנתבייש ממנו שלא יאמר",
+   "literal": "\"nor through the Urim,\" because he was ashamed before him, lest he say",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "לו אתה גרמת לעצמך שלא נענית באורים",
+   "literal": "to him: you caused yourself that you were not answered through the Urim",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 26,
+   "he": "ותומים לפי שהרגת את הכהנים:",
+   "literal": "v'Tumim, because you killed the kohanim:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ורבנן – סברי מהכא שמעינן דאחילו לו:",
+   "literal": "And the Rabbanan – hold that from here we learn that they forgave him:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "והוקענום – גבעונים אמרו לדוד בסוף ימיו",
+   "literal": "\"And we will hang them\" – the Givonim said to David at the end of his days,",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה רעב ג' שנים וישאל דוד בה'",
+   "literal": "when there was a famine three years, and David inquired of Hashem,",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "ויאמר ה' אל שאול ואל בית הדמים",
+   "literal": "and Hashem said: \"for Shaul and for his house of blood,",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "על אשר המית את הגבעונים שהרג את",
+   "literal": "because he killed the Givonim,\" for he killed",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "הכהנים שהיו מספיקים לגבעונים לחם ומים שהגבעונים",
+   "literal": "the kohanim, who supplied the Givonim bread and water, for the Givonim,",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "נתנם יהושע חוטבי עצים ושואבי מים למזבח",
+   "literal": "Yehoshua made them woodcutters and water drawers for the altar.",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 42,
+   "to": 49,
+   "he": "ויאמר דוד אל הגבעונים ובמה אכפר לכם",
+   "literal": "And David said to the Givonim, \"and with what shall I atone for you,",
+   "note": ""
+  },
+  {
+   "id": "12_1.7",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 49,
+   "to": 56,
+   "he": "וברכו את נחלת ה' והם אמרו לו",
+   "literal": "and you bless the inheritance of Hashem?\" And they said to him,",
+   "note": ""
+  },
+  {
+   "id": "12_1.8",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 56,
+   "to": 63,
+   "he": "יותן לנו שבעה אנשים מבניו והוקענום בגבעת",
+   "literal": "\"Let seven men of his sons be given to us, and we will hang them in Givas",
+   "note": ""
+  },
+  {
+   "id": "12_1.9",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "שאול ובת קול יצאה וסיימה אחריהם בחיר",
+   "literal": "Shaul,\" and a bas kol went out and finished after them, \"the chosen one of",
+   "note": ""
+  },
+  {
+   "id": "12_1.10",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "ה' דודאי הם לא אמרו בחיר ה'",
+   "literal": "Hashem,\" for certainly they did not say \"the chosen one of Hashem,\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.11",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 77,
+   "to": 83,
+   "he": "שהרי לגנותו היו באין ולא לכבודו:",
+   "literal": "for they were coming to his disgrace and not to his honor:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "פרשת רבית – אל תקח מאתו נשך",
+   "literal": "The parshah of interest – \"Do not take from him neshech",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 15,
+   "he": "ותרבית וגו' (ויקרא כ״ה:ל״ו) וסמיך ליה יציאת מצרים:",
+   "literal": "and tarbis,\" etc. (Vayikra 25:36), and next to it is the Exodus from Egypt:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ופרשת משקלות – אבני צדק וגו' (ויקרא",
+   "literal": "And the parshah of weights – \"just weights,\" etc. (Vayikra",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "י״ט:ל״ו) סיפיה דקרא אשר הוצאתי אתכם וגו':",
+   "literal": "19:36), the end of the verse is \"who took you out,\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "כרע שכב – דדמי לבשכבך ובקומך שהקדוש",
+   "literal": "He crouched, he lay down – for it resembles \"when you lie down and when you rise,\" that Hakadosh",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 16,
+   "he": "ב\"ה שומרנו בשכבנו ובקומנו לשכב שלוים ושקטים כארי וכלביא:",
+   "literal": "Baruch Hu guards us when we lie down and when we rise, to lie down calm and quiet like a lion and like a lioness:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ולימא האי פסוקא – וליכא טורח צבור:",
+   "literal": "And let him say this verse – and there is no burden on the congregation:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "עול מצות – ועשיתם את כל מצותי:",
+   "literal": "The yoke of mitzvos – \"and you shall do all My mitzvos\":",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "מינות – אותם ההופכים טעמי התורה למדרש טעות ואליל:",
+   "literal": "Heresy – those who turn the reasons of the Torah into a mistaken interpretation and idolatry:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "וכן הוא אומר אמר נבל בלבו אין",
+   "literal": "And so it says, \"The scoundrel said in his heart, there is no",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "אלהים – ואין לך נבל מן ההופך",
+   "literal": "God\" – and there is no scoundrel like one who distorts",
+   "note": ""
+  },
+  {
+   "id": "21_1.2",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 14,
+   "to": 17,
+   "he": "דברי אלהים חיים:",
+   "literal": "the words of the living God:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' מזכירין יציאת מצרים בלילות – פרשת",
+   "literal": "Mishnah: We mention the Exodus from Egypt at night – the parshah",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "ציצית בק\"ש ואע\"פ שאין לילה זמן ציצית",
+   "literal": "of tzitzis in Kriyas Shema; and even though night is not the time of tzitzis,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "דכתיב וראיתם אותו וזכרתם אומרים אותה בלילה",
+   "literal": "as it is written, \"and you shall see it and remember,\" they say it at night",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 25,
+   "he": "מפני יציאת מצרים שבה:",
+   "literal": "because of the Exodus from Egypt in it:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "כבן שבעים שנה – כבר הייתי נראה",
+   "literal": "Like a man of seventy years – I already appeared",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "זקן ולא זקן ממש שבאת עליו שיבה",
+   "literal": "old, and not actually old; for old age came upon him",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "יום שהעבירו רבן גמליאל מנשיאותו ומינו רבי",
+   "literal": "the day that they removed Rabban Gamliel from his position as Nasi and appointed Rabbi",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "אלעזר בן עזריה נשיא כדאיתא לקמן בפרק",
+   "literal": "Elazar ben Azaryah as Nasi, as it is below in Perek",
+   "note": ""
+  },
+  {
+   "id": "22_1.4",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 28,
+   "to": 35,
+   "he": "תפלת השחר (ברכות כח א) ואותו היום",
+   "literal": "Tefillas HaShachar (Berakhot 28a), and that day",
+   "note": ""
+  },
+  {
+   "id": "22_1.5",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 35,
+   "to": 40,
+   "he": "דרש בן זומא מקרא זה:",
+   "literal": "Ben Zoma expounded this verse:",
+   "note": ""
+  }
+ ]
+}

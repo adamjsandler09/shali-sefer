@@ -1,0 +1,104 @@
+{
+ "ref": "Tosafot on Berakhot 18b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בן איש חי אטו כולי עלמא -",
+   "literal": "\"Son of a living man\" – is that to say the whole world... –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בספרים מדויקים כתיב חי וקרינן חיל ומן",
+   "literal": "in precise books \"chai\" is written and we read \"chayil,\" and from",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 22,
+   "he": "הכתיב דייק הכי שלא כתיב חיל אלא חי:",
+   "literal": "the written form he infers so, for it is not written \"chayil\" but \"chai.\"",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "בתוך הבור - שהוא באמצע הספרים:",
+   "literal": "In the pit – which is in the middle of the books.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "סיפרא דבי רב - מהארי דריש שהוא חמור שבספרים:",
+   "literal": "The Sifra of the house of Rav – from \"the lion\" he expounds, for it is the most severe of the books.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אלמא ידעי – מדקאמר לעגל קא אתית",
+   "literal": "Evidently they know – since he said \"you will come soon,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ולא מצי לשנויי כדלעיל דומה קדים ואמר",
+   "literal": "and he cannot answer as above, that Dumah goes ahead and tells",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "להו דהיינו דוקא לאלתר אבל כל כך",
+   "literal": "them, for that is specifically right away; but so far",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "לא היה מקדים דהוא עצמו אינו יודע:",
+   "literal": "he would not go ahead, for he himself does not know.",
+   "note": ""
+  }
+ ]
+}

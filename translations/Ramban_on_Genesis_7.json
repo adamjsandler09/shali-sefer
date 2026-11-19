@@ -1,0 +1,1724 @@
+{
+ "ref": "Ramban on Genesis 7",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר ה' לנח הודיעו השם כי במדת",
+   "literal": "And Hashem said to Noach — Hashem made known to him that by the attribute",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "רחמים ימלט אותו ואת ביתו ויחיה מהם",
+   "literal": "of mercy He would rescue him and his household, and keep alive from them",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "זרע לדורות, וזה טעם \"לחיות זרע על",
+   "literal": "seed for generations; and this is the meaning of \"to keep seed alive on",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 26,
+   "he": "פני כל הארץ\" (בראשית ז':ג'),",
+   "literal": "the face of all the earth\" (Bereishit 7:3),",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 26,
+   "to": 33,
+   "he": "כי מתחלה אמר \"להחיות אתך\" (בראשית ו':י\"ט),",
+   "literal": "for at first He said \"to keep alive with you\" (Bereishit 6:19),",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 33,
+   "to": 40,
+   "he": "ורמז לו עתה במדת רחמים על הקרבן",
+   "literal": "and He hinted to him now with the attribute of mercy about the offering,",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 40,
+   "to": 45,
+   "he": "להודיע אותו שישעה אל קרבנו,",
+   "literal": "to make known to him that He would turn to his offering,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 45,
+   "to": 52,
+   "he": "ובזכות קרבנו יקים העולם ולא יכרת עוד",
+   "literal": "and in the merit of his offering He would sustain the world and it would not be cut off again",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 52,
+   "to": 55,
+   "he": "מפני מי המבול.",
+   "literal": "by the waters of the Flood.",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 55,
+   "to": 61,
+   "he": "ועל כן מזכיר בו השם המיחד,",
+   "literal": "And therefore it mentions in it the unique Name,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 61,
+   "to": 68,
+   "he": "כי בכל ענין הקרבנות לא יזכיר \"אלהים\"",
+   "literal": "for in all the matter of the offerings it does not mention \"Elohim,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 68,
+   "to": 77,
+   "he": "כאשר אזכיר (ויקרא א ט) בהגיעי לשם בעזרת השם:",
+   "literal": "as I will mention (Vayikra 1:9) when I reach there with the help of Hashem:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בא אתה וכל ביתך אל התבה עשה",
+   "literal": "Come, you and all your household, into the ark — Noach made",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "נח את התבה ימים רבים קדם המבול,",
+   "literal": "the ark many days before the Flood,",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "וכאשר קרב עת המבול בחדש השני בעשור",
+   "literal": "and when the time of the Flood drew near, in the second month on the tenth",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "לחדש חזר וצוהו שיבא הוא וכל ביתו",
+   "literal": "of the month, He repeated and commanded him that he come, he and all his household,",
+   "note": ""
+  },
+  {
+   "id": "0_1.4",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "בתבה, הוא שאמר לו בראשונה (בראשית ו':י\"ח)",
+   "literal": "into the ark; it is what He said to him at first (Bereishit 6:18):",
+   "note": ""
+  },
+  {
+   "id": "0_1.5",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 35,
+   "to": 40,
+   "he": "\"אתה ובניך ואשתך ונשי בניך\",",
+   "literal": "\"you and your sons and your wife and your sons' wives,\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.6",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 40,
+   "to": 45,
+   "he": "והודיעו כי בזכותו לבדו ינצלו,",
+   "literal": "and He made known to him that in his merit alone they would be saved,",
+   "note": ""
+  },
+  {
+   "id": "0_1.7",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 45,
+   "to": 51,
+   "he": "שלא אמר \"אתכם ראיתי צדיקים לפני\".",
+   "literal": "for He did not say \"you I have seen righteous before Me.\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.8",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 51,
+   "to": 58,
+   "he": "וצוה שיקח הוא ויביא מן הבהמה הטהורה",
+   "literal": "And He commanded that he take and bring of the pure cattle",
+   "note": ""
+  },
+  {
+   "id": "0_1.9",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 58,
+   "to": 63,
+   "he": "ומן העוף הטהור שבעה שבעה,",
+   "literal": "and of the pure fowl seven by seven,",
+   "note": ""
+  },
+  {
+   "id": "0_1.10",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "והודיעו יום המבול שבו יבא אל התבה,",
+   "literal": "and He made known to him the day of the Flood, on which he should come into the ark,",
+   "note": ""
+  },
+  {
+   "id": "0_1.11",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "וכן עשה, שבעצם היום זה בא נח",
+   "literal": "and so he did, for on that very day Noach came",
+   "note": ""
+  },
+  {
+   "id": "0_1.12",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "(בראשית ז':י\"ג). וזהו טעם \"מפני מי המבול\"",
+   "literal": "(Bereishit 7:13). And this is the meaning of \"because of the waters of the Flood\"",
+   "note": ""
+  },
+  {
+   "id": "0_1.13",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 84,
+   "to": 91,
+   "he": "(בראשית ז':ז'). ורש\"י כתב (רש\"י על בראשית",
+   "literal": "(Bereishit 7:7). And Rashi wrote (Rashi on Bereishit",
+   "note": ""
+  },
+  {
+   "id": "0_1.14",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 91,
+   "to": 97,
+   "he": "ז':ז') אף נח מקטני אמנה היה,",
+   "literal": "7:7): Noach too was of those of little faith,",
+   "note": ""
+  },
+  {
+   "id": "0_1.15",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 97,
+   "to": 103,
+   "he": "ולא נכנס לתבה עד שדחפוהו המים.",
+   "literal": "and he did not enter the ark until the waters pushed him.",
+   "note": ""
+  },
+  {
+   "id": "0_1.16",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 103,
+   "to": 109,
+   "he": "ולשון בראשית רבה (בראשית רבה ל\"ב:ו'),",
+   "literal": "And the language of Bereishit Rabbah (Bereishit Rabbah 32:6):",
+   "note": ""
+  },
+  {
+   "id": "0_1.17",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 109,
+   "to": 112,
+   "he": "מחסר אמונה היה,",
+   "literal": "he was lacking in faith;",
+   "note": ""
+  },
+  {
+   "id": "0_1.18",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 112,
+   "to": 119,
+   "he": "אלולי שהגיעו מים עד קרסליו לא היה",
+   "literal": "had the waters not reached his ankles, he would not have",
+   "note": ""
+  },
+  {
+   "id": "0_1.19",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 119,
+   "to": 126,
+   "he": "נכנס לתבה. אם כן יאמר שלא נכנס",
+   "literal": "entered the ark. If so, it says that he did not enter",
+   "note": ""
+  },
+  {
+   "id": "0_1.20",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 126,
+   "to": 133,
+   "he": "שם עד שגברו המים וכסו פני כל",
+   "literal": "there until the waters prevailed and covered the face of all",
+   "note": ""
+  },
+  {
+   "id": "0_1.21",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 133,
+   "to": 137,
+   "he": "הארץ וראה כי יטבע:",
+   "literal": "the earth and he saw that he would drown:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "[ח-ט] מן הבהמה הטהורה ומן הבהמה אשר",
+   "literal": "[8-9] Of the pure cattle and of the cattle that",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "איננה טהרה שנים שנים באו אל נח",
+   "literal": "is not pure, two by two they came to Noach —",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "פרש רש\"י (רש\"י על בראשית ז':ט') כלן",
+   "literal": "Rashi explained (Rashi on Bereishit 7:9): all of them",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 24,
+   "he": "השוו במנין זה,",
+   "literal": "were equal in this number,",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 24,
+   "to": 28,
+   "he": "מן הפחות היו שנים.",
+   "literal": "at the least they were two.",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "ואחרים אמרו (רד\"ק) כי פרוש שנים זוגות,",
+   "literal": "And others said (Radak) that the explanation of \"two\" is pairs,",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 41,
+   "he": "לומר שהיו באים זכר ונקבה יחד.",
+   "literal": "to say that they came male and female together.",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 41,
+   "to": 48,
+   "he": "ועל דעתי שכן היה שבאו מכלם שנים",
+   "literal": "And according to my opinion, so it was, that there came of all of them two,",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 48,
+   "to": 51,
+   "he": "זכר ונקבה מעצמם,",
+   "literal": "male and female, of themselves,",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 51,
+   "to": 58,
+   "he": "ונח הוסיף להביא מן הטהורים ששה זוגות,",
+   "literal": "and Noach added to bring of the pure ones six pairs,",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 58,
+   "to": 63,
+   "he": "כי הבאים להנצל באו מעצמם,",
+   "literal": "for those coming to be saved came of themselves,",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 68,
+   "he": "ואשר לצרך קרבן טרח במצוה,",
+   "literal": "and those for the need of an offering, he toiled in the mitzvah,",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 68,
+   "to": 72,
+   "he": "כי כן נאמר לו.",
+   "literal": "for so it was said to him.",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 72,
+   "to": 79,
+   "he": "וטעם \"ויעש נח ככל אשר צוהו ה'\"",
+   "literal": "And the meaning of \"And Noach did according to all that Hashem commanded him\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.14",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 79,
+   "to": 86,
+   "he": "(בראשית ז':ה') אמרו בבראשית רבה (בראשית רבה",
+   "literal": "(Bereishit 7:5): they said in Bereishit Rabbah (Bereishit Rabbah",
+   "note": ""
+  },
+  {
+   "id": "7_0.15",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 86,
+   "to": 93,
+   "he": "ל\"ב:ה'), זה שיכין לכנוס בהמה וחיה ועוף,",
+   "literal": "32:5): this is that he prepared to bring in cattle and beast and fowl,",
+   "note": ""
+  },
+  {
+   "id": "7_0.16",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 93,
+   "to": 100,
+   "he": "כלומר הטהורים, שטרח הוא אחריהם ולקחם אל",
+   "literal": "that is to say the pure ones, that he toiled after them and took them to",
+   "note": ""
+  },
+  {
+   "id": "7_0.17",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 100,
+   "to": 107,
+   "he": "ביתו. והכתוב שאמר פעם שלישית \"כאשר צוה",
+   "literal": "his house. And the verse that said a third time \"as",
+   "note": ""
+  },
+  {
+   "id": "7_0.18",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 107,
+   "to": 114,
+   "he": "אלהים את נח\" (בראשית ז':ט') לומר שעשה",
+   "literal": "God commanded Noach\" (Bereishit 7:9) is to say that he did",
+   "note": ""
+  },
+  {
+   "id": "7_0.19",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 114,
+   "to": 118,
+   "he": "כאשר צוהו בכניסת התבה,",
+   "literal": "as He commanded him in the entry into the ark,",
+   "note": ""
+  },
+  {
+   "id": "7_0.20",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 118,
+   "to": 125,
+   "he": "כי הוא נמשך למעלה עם \"ויבא נח\",",
+   "literal": "for it is drawn on to above with \"and Noach came,\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.21",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 125,
+   "to": 132,
+   "he": "לומר שבא נח ובניו ואשתו ונשי בניו",
+   "literal": "to say that Noach came, and his sons and his wife and his sons' wives,",
+   "note": ""
+  },
+  {
+   "id": "7_0.22",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 132,
+   "to": 139,
+   "he": "אל התבה, ומן הבהמה והעוף והרמש שנים",
+   "literal": "into the ark, and of the cattle and the fowl and the creeping thing, two",
+   "note": ""
+  },
+  {
+   "id": "7_0.23",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 139,
+   "to": 144,
+   "he": "שנים שבאו אליו אל התבה,",
+   "literal": "by two, that came to him into the ark,",
+   "note": ""
+  },
+  {
+   "id": "7_0.24",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 144,
+   "to": 151,
+   "he": "וכלם באו אתו שנכנסו בתבה מפני מי",
+   "literal": "and all of them came with him, that they entered the ark because of the waters of",
+   "note": ""
+  },
+  {
+   "id": "7_0.25",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 151,
+   "to": 156,
+   "he": "המבול כאשר צוה אתו אלהים,",
+   "literal": "the Flood, as God commanded him,",
+   "note": ""
+  },
+  {
+   "id": "7_0.26",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 156,
+   "to": 163,
+   "he": "וחזר ופרש החדש והיום שבא המבול וכיצד",
+   "literal": "and it repeated and explained the month and the day that the Flood came and how",
+   "note": ""
+  },
+  {
+   "id": "7_0.27",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 163,
+   "to": 170,
+   "he": "בא, ואמר כי בעצם אותו היום הוא",
+   "literal": "it came, and said that on that very day it is",
+   "note": ""
+  },
+  {
+   "id": "7_0.28",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 170,
+   "to": 177,
+   "he": "שבא נח אל התבה ועמו כל הבשר",
+   "literal": "that Noach came into the ark and with him all the living",
+   "note": ""
+  },
+  {
+   "id": "7_0.29",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 177,
+   "to": 181,
+   "he": "החי, לא קדם לכן:",
+   "literal": "flesh, not before that:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם ויבאו אל נח אל התבה להודיע",
+   "literal": "And the meaning of \"And they came to Noach into the ark\" is to make known",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "שלא נאספו אליו כלל ולא באו עד",
+   "literal": "that they were not gathered to him at all and did not come until",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "עצם היום ההוא שהיה הגשם ובא הוא",
+   "literal": "that very day on which there was the rain and he came",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "בתבה, כי האל הוא צוה ורוחו הוא",
+   "literal": "into the ark, for God commanded and His spirit",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 31,
+   "he": "קבצן ברגע אחד:",
+   "literal": "gathered them in one moment:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם והבאים זכר ונקבה מכל בשר באו",
+   "literal": "And the meaning of \"And those that came, male and female of all flesh they came\" —",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "כי הבאים אל תוך התבה היו זכר",
+   "literal": "that those coming into the inside of the ark were male",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 19,
+   "he": "ונקבה שהכניסם נח בתוכה כן,",
+   "literal": "and female, for Noach brought them into it so,",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 19,
+   "to": 25,
+   "he": "ולכך אמר \"כאשר צוה אתו אלהים\",",
+   "literal": "and therefore it said \"as God commanded him,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 25,
+   "to": 31,
+   "he": "כי הוא מצוה עליו שיכניסם לתוכה.",
+   "literal": "for he is commanded concerning it, that he bring them into it.",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 31,
+   "to": 38,
+   "he": "ודעת רבי אברהם כי \"ויבא נח ובניו",
+   "literal": "And the opinion of Rabbi Avraham is that \"And Noach came, and his sons",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 38,
+   "to": 45,
+   "he": "ואשתו ונשי בניו אתו אל התבה\" (בראשית",
+   "literal": "and his wife and his sons' wives with him, into the ark\" (Bereishit",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 45,
+   "to": 52,
+   "he": "ז':ז') לא נכנסו בתוכה אלא שבאו אליו",
+   "literal": "7:7) — they did not enter into it, but they all came to him",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 52,
+   "to": 56,
+   "he": "כלם בעשור לחדש השני,",
+   "literal": "on the tenth of the second month,",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 62,
+   "he": "כי ביתו קרוב אל התבה היה.",
+   "literal": "for his house was near the ark.",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 62,
+   "to": 66,
+   "he": "וטעם \"מפני מי המבול\",",
+   "literal": "And the meaning of \"because of the waters of the Flood,\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 66,
+   "to": 69,
+   "he": "מפחד מי המבול,",
+   "literal": "from fear of the waters of the Flood,",
+   "note": ""
+  },
+  {
+   "id": "15_0.12",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 69,
+   "to": 76,
+   "he": "ולשבעת הימים היה מי המבול ונאספו כלם",
+   "literal": "and after the seven days were the waters of the Flood, and they were all gathered",
+   "note": ""
+  },
+  {
+   "id": "15_0.13",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 76,
+   "to": 80,
+   "he": "בתבה, וסגר הפתח והצהר.",
+   "literal": "into the ark, and he closed the opening and the window.",
+   "note": ""
+  },
+  {
+   "id": "15_0.14",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 80,
+   "to": 83,
+   "he": "ואין דבריו נכונים.",
+   "literal": "And his words are not correct.",
+   "note": ""
+  },
+  {
+   "id": "15_0.15",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 83,
+   "to": 90,
+   "he": "ויתכן כי \"ויעש נח ככל אשר צוהו",
+   "literal": "And it is possible that \"And Noach did according to all that",
+   "note": ""
+  },
+  {
+   "id": "15_0.16",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 90,
+   "to": 97,
+   "he": "ה' ונח בן שש מאות שנה\" והפסוקים",
+   "literal": "Hashem commanded him, and Noach was six hundred years old,\" and the verses",
+   "note": ""
+  },
+  {
+   "id": "15_0.17",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 97,
+   "to": 104,
+   "he": "עד \"בשנת שש מאות שנה\" (בראשית ז':ה'-ו')",
+   "literal": "until \"in the six hundredth year\" (Bereishit 7:5-6),",
+   "note": ""
+  },
+  {
+   "id": "15_0.18",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 104,
+   "to": 107,
+   "he": "אינם מספרים מעשה,",
+   "literal": "do not relate a deed,",
+   "note": ""
+  },
+  {
+   "id": "15_0.19",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 107,
+   "to": 114,
+   "he": "אבל \"ויעש נח ככל אשר צוהו\" יכלל",
+   "literal": "but \"And Noach did according to all that He commanded him\" includes",
+   "note": ""
+  },
+  {
+   "id": "15_0.20",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 114,
+   "to": 121,
+   "he": "הענין כלו, יאמר שעשה ככל אשר נצטוה,",
+   "literal": "the whole matter; it says that he did according to all that he was commanded,",
+   "note": ""
+  },
+  {
+   "id": "15_0.21",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 121,
+   "to": 126,
+   "he": "לא הפיל מכל הענין דבר,",
+   "literal": "he did not let fall a thing of all the matter,",
+   "note": ""
+  },
+  {
+   "id": "15_0.22",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 126,
+   "to": 130,
+   "he": "עשה התבה, ואסף המאכל,",
+   "literal": "he made the ark, and gathered the food,",
+   "note": ""
+  },
+  {
+   "id": "15_0.23",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 130,
+   "to": 137,
+   "he": "ולקח מן הבהמה והעוף הטהורים שבעה שבעה",
+   "literal": "and took of the pure cattle and fowl seven by seven",
+   "note": ""
+  },
+  {
+   "id": "15_0.24",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 137,
+   "to": 141,
+   "he": "ביום אשר צוה אותו,",
+   "literal": "on the day that He commanded him,",
+   "note": ""
+  },
+  {
+   "id": "15_0.25",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 141,
+   "to": 148,
+   "he": "וכאשר היה בן שש מאות שנה והמבול",
+   "literal": "and when he was six hundred years old and the Flood",
+   "note": ""
+  },
+  {
+   "id": "15_0.26",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 148,
+   "to": 151,
+   "he": "ירד על הארץ,",
+   "literal": "came down on the earth,",
+   "note": ""
+  },
+  {
+   "id": "15_0.27",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 151,
+   "to": 158,
+   "he": "בא עם ביתו ועם הבהמות הטהורות וכל",
+   "literal": "he came with his household and with the pure cattle and every",
+   "note": ""
+  },
+  {
+   "id": "15_0.28",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 158,
+   "to": 164,
+   "he": "החי אל התבה כאשר צוהו אלהים,",
+   "literal": "living thing into the ark, as God commanded him,",
+   "note": ""
+  },
+  {
+   "id": "15_0.29",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 164,
+   "to": 171,
+   "he": "ואחר כן (מפסוק י והלאה) ספר במעשה",
+   "literal": "and after that (from verse 10 onward) it related in the deed",
+   "note": ""
+  },
+  {
+   "id": "15_0.30",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 171,
+   "to": 179,
+   "he": "\"ויהי לשבעת הימים\" \"בשנת שש מאות\" וגמר הענין.",
+   "literal": "\"And it was after the seven days,\" \"in the six hundredth year,\" and completed the matter.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "[יח-יט] וטעם ויגברו המים והמים גברו ,",
+   "literal": "[18-19] And the meaning of \"And the waters prevailed\" and \"and the waters prevailed\":",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "שנתרבו מאד, כי לרבוי הגדול יקרא הלשון",
+   "literal": "that they increased greatly, for great abundance the language calls",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "גבורה, וכן \"ופשעיהם כי יתגברו\" (איוב לו",
+   "literal": "might, and so \"and their transgressions, that they prevail\" (Iyov 36:",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 24,
+   "he": "ט), רבו מאד,",
+   "literal": "9) — they increased greatly,",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 24,
+   "to": 31,
+   "he": "\"גבר חסדו על יראיו\" (תהלים קג יא),",
+   "literal": "\"His kindness prevailed over those who fear Him\" (Tehillim 103:11),",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 31,
+   "to": 38,
+   "he": "גדל, וכן \"ואם בגבורת שמונים שנה\" (שם",
+   "literal": "grew great, and so \"and if with might, eighty years\" (there",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 38,
+   "to": 42,
+   "he": "צ י), ברבוי גדול.",
+   "literal": "90:10) — with great abundance.",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "ויתכן כי טעם \"ויגברו\" שהיו באים בשטף",
+   "literal": "And it is possible that the meaning of \"and they prevailed\" is that they came in a torrent",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 53,
+   "he": "ועוקרים האילנות ומפילים הבנינים,",
+   "literal": "and uprooted the trees and toppled the buildings,",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 53,
+   "to": 60,
+   "he": "כי לכח יקראו גבורה בעבור כי הגבורה",
+   "literal": "for strength is called might, because might",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 60,
+   "to": 67,
+   "he": "בכח, וכן \"גם גברו חיל\" (איוב כא",
+   "literal": "is in strength, and so \"also mighty in power\" (Iyov 21:",
+   "note": ""
+  },
+  {
+   "id": "17_0.11",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 67,
+   "to": 74,
+   "he": "ז) \"והגביר ברית לרבים שבוע אחד\" (דניאל",
+   "literal": "7), \"and he shall make strong a covenant with the many for one week\" (Daniel",
+   "note": ""
+  },
+  {
+   "id": "17_0.12",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 74,
+   "to": 78,
+   "he": "ט כז), יעמידנו בחזק.",
+   "literal": "9:27) — he will maintain it in strength.",
+   "note": ""
+  },
+  {
+   "id": "17_0.13",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 78,
+   "to": 84,
+   "he": "ולשון חכמים (תענית ב) גבורת גשמים,",
+   "literal": "And the language of the Sages (Taanit 2a): the might of rains,",
+   "note": ""
+  },
+  {
+   "id": "17_0.14",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 84,
+   "to": 87,
+   "he": "מפני שיורדין בגבורה.",
+   "literal": "because they come down with might.",
+   "note": ""
+  },
+  {
+   "id": "17_0.15",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 87,
+   "to": 94,
+   "he": "ואפשר שיהיה מזה \"ואם בגבורת שמונים שנה\",",
+   "literal": "And it is possible that from this is \"and if with might, eighty years,\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.16",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 94,
+   "to": 101,
+   "he": "שאם היו עצמותיו וגופו חזקים והוא בעל",
+   "literal": "that if his bones and his body were strong and he is possessed of",
+   "note": ""
+  },
+  {
+   "id": "17_0.17",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 101,
+   "to": 104,
+   "he": "כח יחיה שמונים.",
+   "literal": "strength, he will live eighty.",
+   "note": ""
+  },
+  {
+   "id": "17_0.18",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 104,
+   "to": 111,
+   "he": "ואם כן יהיה פרוש גברו על הארץ,",
+   "literal": "And if so the explanation of \"they prevailed upon the earth\" will be",
+   "note": ""
+  },
+  {
+   "id": "17_0.19",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 111,
+   "to": 120,
+   "he": "שהיו בגבורתם כלם אף על ההרים הגבוהים ושוטפים אותם:",
+   "literal": "that they were in their might all, even over the high mountains, and sweeping them away:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "וימח את כל היקום אשר על פני",
+   "literal": "And He wiped out all existence that was on the face of",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "האדמה אחר שאמר \"ויגוע כל בשר\" ואמר",
+   "literal": "the ground — after it said \"and all flesh perished\" and said",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 18,
+   "he": "\"מכל אשר בחרבה מתו\",",
+   "literal": "\"of all that was on the dry land they died,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 18,
+   "to": 21,
+   "he": "הוסיף לאמר \"וימח\",",
+   "literal": "it added to say \"and He wiped out,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 25,
+   "he": "שנמחו הגופות ויהיו למים,",
+   "literal": "that the bodies were wiped out and became water,",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 25,
+   "to": 32,
+   "he": "כענין \"ומחה אל מי המרים\" (במדבר ה",
+   "literal": "like the matter \"and he shall wipe it into the bitter water\" (Bamidbar 5:",
+   "note": ""
+  },
+  {
+   "id": "22_0.6",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 32,
+   "to": 39,
+   "he": "כג), כי היו המים רותחין כדברי רבותינו",
+   "literal": "23), for the waters were boiling, according to the words of our Rabbis",
+   "note": ""
+  },
+  {
+   "id": "22_0.7",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 39,
+   "to": 46,
+   "he": "(סנהדרין קח). אבל אם כן יהיו הדגים",
+   "literal": "(Sanhedrin 108b). But if so, the fish would be",
+   "note": ""
+  },
+  {
+   "id": "22_0.8",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 46,
+   "to": 53,
+   "he": "מתים. ואולי היה כמו שאמרו בבראשית רבה",
+   "literal": "dead. And perhaps it was as they said in Bereishit Rabbah",
+   "note": ""
+  },
+  {
+   "id": "22_0.9",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 53,
+   "to": 56,
+   "he": "(בראשית רבה ל\"ב:י\"א),",
+   "literal": "(Bereishit Rabbah 32:11):",
+   "note": ""
+  },
+  {
+   "id": "22_0.10",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 56,
+   "to": 59,
+   "he": "\"מכל אשר בחרבה\",",
+   "literal": "\"of all that was on the dry land,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.11",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 59,
+   "to": 62,
+   "he": "ולא דגים שבים.",
+   "literal": "and not fish that are in the sea.",
+   "note": ""
+  },
+  {
+   "id": "22_0.12",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 62,
+   "to": 68,
+   "he": "ויש אומרים אף הן בכלל נאספין,",
+   "literal": "And some say: even they are included in those gathered,",
+   "note": ""
+  },
+  {
+   "id": "22_0.13",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 68,
+   "to": 71,
+   "he": "אלא שברחו לאוקינוס,",
+   "literal": "except that they fled to the ocean,",
+   "note": ""
+  },
+  {
+   "id": "22_0.14",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 71,
+   "to": 75,
+   "he": "ומכל מקום נצולו הדגים.",
+   "literal": "and in any case the fish were saved.",
+   "note": ""
+  },
+  {
+   "id": "22_0.15",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 75,
+   "to": 79,
+   "he": "ושני הדעות האלו אפשריים,",
+   "literal": "And these two opinions are possible,",
+   "note": ""
+  },
+  {
+   "id": "22_0.16",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 79,
+   "to": 86,
+   "he": "כי יתכן שמימי המבול הרותחים יתערבו בימים",
+   "literal": "for it is possible that the boiling waters of the Flood mixed in the seas",
+   "note": ""
+  },
+  {
+   "id": "22_0.17",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 86,
+   "to": 90,
+   "he": "ויחממו עליוני הים בלבד,",
+   "literal": "and heated the upper parts of the sea only,",
+   "note": ""
+  },
+  {
+   "id": "22_0.18",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 90,
+   "to": 96,
+   "he": "והדגים יבאו בעמקי המצולות ויחיו שם.",
+   "literal": "and the fish came into the depths of the deep and lived there.",
+   "note": ""
+  },
+  {
+   "id": "22_0.19",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 96,
+   "to": 100,
+   "he": "או כדברי יש אומרים,",
+   "literal": "Or according to the words of \"some say,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.20",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 100,
+   "to": 107,
+   "he": "שהיו דגי הימים שבתוך הארץ הקרובים מהם",
+   "literal": "that the fish of the seas that are within the land, those of them near",
+   "note": ""
+  },
+  {
+   "id": "22_0.21",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 107,
+   "to": 113,
+   "he": "לאוקינוס בורחים שם בהרגישם רתיחת המים,",
+   "literal": "to the ocean, fled there when they sensed the boiling of the waters,",
+   "note": ""
+  },
+  {
+   "id": "22_0.22",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 113,
+   "to": 116,
+   "he": "ונצולין מהם שם.",
+   "literal": "and were saved from them there.",
+   "note": ""
+  },
+  {
+   "id": "22_0.23",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 116,
+   "to": 120,
+   "he": "ואפלו אם ימותו כלם,",
+   "literal": "And even if all of them died,",
+   "note": ""
+  },
+  {
+   "id": "22_0.24",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 120,
+   "to": 125,
+   "he": "הנה מרבית הדגה באוקינוס היא,",
+   "literal": "behold, most of the fish is in the ocean,",
+   "note": ""
+  },
+  {
+   "id": "22_0.25",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 125,
+   "to": 129,
+   "he": "ושם לא ירד מבול,",
+   "literal": "and there the Flood did not come down,",
+   "note": ""
+  },
+  {
+   "id": "22_0.26",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 129,
+   "to": 136,
+   "he": "כמו שנאמר (בראשית ז':י\"ב) \"ויהי הגשם על",
+   "literal": "as it is said (Bereishit 7:12) \"and the rain was upon",
+   "note": ""
+  },
+  {
+   "id": "22_0.27",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 136,
+   "to": 142,
+   "he": "הארץ\", ומשם יחזרו הדגים אחרי המבול,",
+   "literal": "the earth,\" and from there the fish would return after the Flood,",
+   "note": ""
+  },
+  {
+   "id": "22_0.28",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 142,
+   "to": 149,
+   "he": "כי מן הים היו יוצאים כל הימים",
+   "literal": "for from the sea they were going out all the days,",
+   "note": ""
+  },
+  {
+   "id": "22_0.29",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 149,
+   "to": 153,
+   "he": "ושם הם שבים ללכת.",
+   "literal": "and there they return to go.",
+   "note": ""
+  },
+  {
+   "id": "22_0.30",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 153,
+   "to": 157,
+   "he": "ועל הכלל נצולו הדגים,",
+   "literal": "And in general the fish were saved,",
+   "note": ""
+  },
+  {
+   "id": "22_0.31",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 157,
+   "to": 164,
+   "he": "שהרי לא נכנסו מהם בתבה לחיות זרע,",
+   "literal": "for behold, none of them entered the ark to keep seed alive,",
+   "note": ""
+  },
+  {
+   "id": "22_0.32",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 164,
+   "to": 171,
+   "he": "ונאמר בברית (להלן ט ט י) \"הנני",
+   "literal": "and it is said in the covenant (below 9:9-10) \"Behold I",
+   "note": ""
+  },
+  {
+   "id": "22_0.33",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 171,
+   "to": 178,
+   "he": "מקים את בריתי אתכם ואת כל נפש",
+   "literal": "am establishing My covenant with you and with every living",
+   "note": ""
+  },
+  {
+   "id": "22_0.34",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 178,
+   "to": 185,
+   "he": "החיה אשר אתכם בעוף ובבהמה ובכל חית",
+   "literal": "soul that is with you, among fowl and among cattle and among every beast",
+   "note": ""
+  },
+  {
+   "id": "22_0.35",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 185,
+   "to": 194,
+   "he": "הארץ אתכם מכל יצאי התבה\" ולא הזכיר דגי הים:",
+   "literal": "of the earth with you, of all that went out of the ark,\" and it did not mention the fish of the sea:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "וימחו מן הארץ פרשו הכפל לומר כי",
+   "literal": "And they were wiped out from the earth — they explained the doubling to say that",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 12,
+   "he": "נשכח זכרם, שאין להם זרע,",
+   "literal": "their memory was forgotten, that they have no seed;",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 12,
+   "to": 19,
+   "he": "ומה צרך לאמר כן אחר שמתו הכל.",
+   "literal": "and what need is there to say so after all died?",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 19,
+   "to": 24,
+   "he": "אולי מפני העופות ומקצת השרץ,",
+   "literal": "Perhaps because of the fowl and some of the swarming things,",
+   "note": ""
+  },
+  {
+   "id": "22_1.4",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 24,
+   "to": 31,
+   "he": "לאמר שלא נשאר בהם ביצים בכל עץ",
+   "literal": "to say that there did not remain of them eggs in any tree",
+   "note": ""
+  },
+  {
+   "id": "22_1.5",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 31,
+   "to": 37,
+   "he": "או תחת הארץ כי הכל נמוחו.",
+   "literal": "or under the ground, for all were wiped away.",
+   "note": ""
+  },
+  {
+   "id": "22_1.6",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 37,
+   "to": 44,
+   "he": "ויתכן שיהא שעור הכתוב וימח את כל",
+   "literal": "And it is possible that the sense of the verse is: and He wiped out all",
+   "note": ""
+  },
+  {
+   "id": "22_1.7",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 44,
+   "to": 49,
+   "he": "היקום אשר על פני האדמה,",
+   "literal": "existence that was on the face of the ground,",
+   "note": ""
+  },
+  {
+   "id": "22_1.8",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 49,
+   "to": 56,
+   "he": "כי מאדם עד בהמה עד רמש ועד",
+   "literal": "for from man to cattle to creeping thing and to",
+   "note": ""
+  },
+  {
+   "id": "22_1.9",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 56,
+   "to": 61,
+   "he": "עוף השמים נמוחו מן הארץ,",
+   "literal": "fowl of the heavens they were wiped out from the earth,",
+   "note": ""
+  },
+  {
+   "id": "22_1.10",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 61,
+   "to": 65,
+   "he": "לא נשאר רק נח.",
+   "literal": "there remained only Noach.",
+   "note": ""
+  },
+  {
+   "id": "22_1.11",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 65,
+   "to": 72,
+   "he": "ורבותינו דרשו (סנהדרין קח) \"וימח\" בעולם הזה,",
+   "literal": "And our Rabbis expounded (Sanhedrin 108a): \"and He wiped out\" in this world,",
+   "note": ""
+  },
+  {
+   "id": "22_1.12",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 72,
+   "to": 78,
+   "he": "\"וימחו מן הארץ\" מן העולם הבא.",
+   "literal": "\"and they were wiped out from the earth\" from the World to Come.",
+   "note": ""
+  },
+  {
+   "id": "22_1.13",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 78,
+   "to": 84,
+   "he": "עשו הארץ הנזכרת כאן ארץ החיים,",
+   "literal": "They made the earth mentioned here the land of life,",
+   "note": ""
+  },
+  {
+   "id": "22_1.14",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 84,
+   "to": 92,
+   "he": "וכבר רמזתי סודה (לעיל א כו ו יג):",
+   "literal": "and I already hinted its secret (above 1:26, 6:13):",
+   "note": ""
+  }
+ ]
+}

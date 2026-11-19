@@ -1,0 +1,714 @@
+{
+ "ref": "Rashi on Berakhot 30a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לישתף נפשיה – אל יתפלל תפלה קצרה",
+   "literal": "He should include himself – he should not pray the short prayer",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "בלשון יחיד אלא בלשון רבים שמתוך כך תפלתו נשמעת:",
+   "literal": "in the singular, but in the plural, for through this his prayer is heard:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "עד כמה – זמנה להתפלל:",
+   "literal": "Up to how much – is its time to pray:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "עד פרסה – אבל לא לאחר שהלך",
+   "literal": "Up to a parsah – but not after he has gone",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "פרסה ובה\"ג מפרש עד כמה יבקש לילך",
+   "literal": "a parsah; and the Behag explains: how far must he plan to go",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "שיהא צריך להתפלל עד פרסה אפי' אין",
+   "literal": "that he need to pray? Up to a parsah, even if he does not",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "לו לילך אלא עד פרסה אבל דרך",
+   "literal": "have to go more than a parsah; but a journey",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "פחות מפרסה אין צריך להתפלל תפלה זו:",
+   "literal": "of less than a parsah, he need not pray this prayer:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "רב ששת – מאור עינים הוה:",
+   "literal": "Rav Sheshes – was \"of light of eyes,\" blind:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מהיות טוב אל תקרא רע – הואיל",
+   "literal": "Rather than being good, do not be called bad – since",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ואני יכול להתפלל מעומד שהרי חבורתי עומדת",
+   "literal": "I am able to pray standing, for my company is standing,",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "לא אקרא רע להתפלל מהלך ואע\"פ שמותר:",
+   "literal": "I will not be called bad, to pray walking, even though it is permitted:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וכי מטי לביתיה בעי מהדר לצלויי –",
+   "literal": "And when he reaches his house he needs to go back and pray –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "שהרי לא התפלל כלום מתפלת י\"ח:",
+   "literal": "for he did not pray anything of the Tefillah of Shemoneh Esrei:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "שאין דעתו מיושבת עליו – שקשה עליו עכוב הדרך:",
+   "literal": "For his mind is not settled on him – for the delay of the road is hard on him:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "לכוין את הרוחות – לצד ארץ ישראל",
+   "literal": "To direct the directions – toward Eretz Yisrael,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "כדבעינן למימר תל שהכל פונים בו:",
+   "literal": "as we will say: a hill to which all turn:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אחורי בית הכפורת – במערב העזרה היו",
+   "literal": "Behind the house of the kapores – in the west of the Azarah there were",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "י\"א אמה חצר מכותל בית קדשי הקדשים",
+   "literal": "eleven amos of courtyard from the wall of the Holy of Holies",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "לכותל מערבי של עזרה והעומד שם מחזיר",
+   "literal": "to the western wall of the Azarah, and one who stands there turns",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 25,
+   "he": "פניו לבית הכפורת למזרח:",
+   "literal": "his face to the house of the kapores, to the east:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "הוו מקדמי – קודם היום:",
+   "literal": "They would be early – before the day:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "בקרון ובספינה – איכא בעתותא דמיא:",
+   "literal": "In a wagon and in a ship – there is fear of the water:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "קורא ק\"ש – ימתין עד שיגיע זמן",
+   "literal": "He reads Kriyas Shema – he should wait until the time of",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "ק\"ש ויקראנה ואח\"כ יתפלל:",
+   "literal": "Kriyas Shema arrives and read it, and afterward pray:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "תפלה מעומד עדיף – שיכול לכוין את",
+   "literal": "Tefillah standing is preferable – for he can direct",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "לבו לפיכך היו מקדימין להתפלל מעומד בביתם",
+   "literal": "his heart; therefore they would be early to pray standing in their house,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 19,
+   "he": "שלא יצטרכו להתפלל בדרך במהלך:",
+   "literal": "so that they would not need to pray on the road while walking:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "בשבתא דרגלא – שלפני פסח ועצרת וסוכות",
+   "literal": "On the Shabbos of the festival – that is before Pesach and Atzeres and Sukkos;",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "ומרימר בעירו ומר זוטרא בעירו היו הדרשנים",
+   "literal": "and Mareimar in his city and Mar Zutra in his city were the preachers,",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "ושחרית היו העם הולכים לבית המדרש וכשמגיע",
+   "literal": "and in the morning the people would go to the beis midrash, and when the",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "זמן ק\"ש קורין והדרשן דורש והעם נשמטים",
+   "literal": "time of Kriyas Shema arrives they read, and the preacher expounds, and the people slip away",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "ומתפללים איש איש לבדו ולכך הם היו",
+   "literal": "and pray each man by himself; and therefore they would",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "מאספין להם י' שחרית קודם שילכו לבית",
+   "literal": "gather ten for themselves in the morning before they went to the beis",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 49,
+   "he": "המדרש וקורין ק\"ש ומתפללים בסמיכת גאולה לתפלה",
+   "literal": "midrash, and read Kriyas Shema and pray, joining Geulah to Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 49,
+   "to": 53,
+   "he": "והדר נפקי לפרקא ודרשי:",
+   "literal": "and then go out to the lecture and expound:",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 53,
+   "to": 57,
+   "he": "ומצלי בהדי צבורא ל\"ג:",
+   "literal": "\"And he prays with the congregation\" we do not read:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "רב אשי – היה ראש ישיבה במתא",
+   "literal": "Rav Ashi – was head of the yeshivah in Masa",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "מחסיא ודורש והוא לא היה מתפלל קודם",
+   "literal": "Mechasya and would expound, and he would not pray before",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "בית המדרש אלא כשמגיע זמן ק\"ש לוחש",
+   "literal": "the beis midrash, but when the time of Kriyas Shema arrives, he whispers",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "הרבה יחד למתורגמן העומד לפניו ובעוד שהמתורגמן",
+   "literal": "much together to the meturgeman standing before him, and while the meturgeman",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "משמיע לרבים הוא קורא את שמע וסומך",
+   "literal": "makes it heard to the many, he reads the Shema and joins",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "גאולה לתפלה ומתפלל מיושב שלא היה רוצה",
+   "literal": "Geulah to Tefillah and prays sitting, for he did not want",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "לצאת שלא להטריח את הצבור לקום מפניו:",
+   "literal": "to go out, so as not to trouble the congregation to stand before him:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בהדי צבורא – בשעה שהצבור נשמטין ומתפללין",
+   "literal": "With the congregation – at the time that the congregation slip away and pray;",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אי נמי בהדי צבורא כמו שהוא יושב",
+   "literal": "or also \"with the congregation,\" as he is sitting",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "בתוך הצבור כלומר שאינו יוצא וכי הוה",
+   "literal": "among the congregation, that is to say, that he does not go out; and when he would",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 29,
+   "he": "אתי לביתי' חוזר ומתפלל מעומד לכוין את לבו:",
+   "literal": "come to his house he would go back and pray standing, to direct his heart:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "טריחא לי מילתא – לאחר בית המדרש עד שאתפלל:",
+   "literal": "The matter is troublesome for me – after the beis midrash, until I pray:",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ולעביד מר כאבוה דשמואל ולוי – שמתפללין",
+   "literal": "And let the master do like the father of Shmuel and Levi – who pray",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "קודם היום בביתם מעומד ולא תצטרך לב'",
+   "literal": "before the day in their house standing, and you will not need two",
+   "note": ""
+  },
+  {
+   "id": "15_3.2",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "תפלות ומשום מסמך גאולה לתפלה כיון דמצלו",
+   "literal": "Tefillos; and because of joining Geulah to Tefillah, since they pray",
+   "note": ""
+  },
+  {
+   "id": "15_3.3",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 21,
+   "to": 25,
+   "he": "קודם ק\"ש לא קפדי:",
+   "literal": "before Kriyas Shema they are not particular:",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לא חזינן להו לרבנן קשישי מינן דעבדי",
+   "literal": "We have not seen the Rabbanan older than us who do",
+   "note": ""
+  },
+  {
+   "id": "15_4.1",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הכי – שיקדימו תפלה לקריאת שמע הלכך",
+   "literal": "so – that they put Tefillah before Kriyas Shema; therefore,",
+   "note": ""
+  },
+  {
+   "id": "15_4.2",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "כיון דממתין מתפלה עד זמן ק\"ש מצוה",
+   "literal": "since he waits with the Tefillah until the time of Kriyas Shema, it is a mitzvah",
+   "note": ""
+  },
+  {
+   "id": "15_4.3",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "לסמוך תפלה אחר גאולה לפיכך מתפלל מיושב",
+   "literal": "to join Tefillah after Geulah; therefore he prays sitting",
+   "note": ""
+  },
+  {
+   "id": "15_4.4",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "במקומו ולפי שאין דעתו מיושבת עליו כ\"כ",
+   "literal": "in his place, and because his mind is not so settled on him,",
+   "note": ""
+  },
+  {
+   "id": "15_4.5",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 35,
+   "to": 39,
+   "he": "צריך לחזור ולהתפלל בביתו:",
+   "literal": "he needs to go back and pray in his house:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' אין תפלת המוספין אלא בחבר עיר",
+   "literal": "Mishnah. The Tefillah of Mussaf is only with a chever ir",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "– לא תקנוה אלא בצבור.",
+   "literal": "– they only enacted it with a congregation.",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 12,
+   "to": 19,
+   "he": "חבר עיר חבורת העיר אבל לא ליחיד:",
+   "literal": "Chever ir, the company of the city, but not for an individual:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "משמו – של ראב\"ע:",
+   "literal": "In his name – of Rabbi Elazar ben Azaryah:",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "כל מקום כו' – ובגמ' פריך היינו",
+   "literal": "Any place etc. – and in the Gemara it asks: that is",
+   "note": ""
+  },
+  {
+   "id": "16_2.1",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "ת\"ק אליבא דראב\"ע:",
+   "literal": "the Tanna Kamma according to Rabbi Elazar ben Azaryah:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' יחיד שלא בחבר עיר – יחיד",
+   "literal": "Gemara. An individual not in a chever ir – an individual",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "הדר בעיר שאין שם עשרה לת\"ק אליבא",
+   "literal": "who lives in a city where there are not ten; according to the Tanna Kamma according",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "דרבי אלעזר דאמר לא תקנוה אלא בעשרה",
+   "literal": "to Rabbi Elazar, who said they only enacted it with ten,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "יחיד זה פטור ולרבי יהודה אין יחיד",
+   "literal": "this individual is exempt; and according to Rabbi Yehuda, an individual is not",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "פטור אלא במקום עשרה ששליח צבור פוטרו:",
+   "literal": "exempt except in a place of ten, where the shliach tzibbur exempts him:",
+   "note": ""
+  }
+ ]
+}

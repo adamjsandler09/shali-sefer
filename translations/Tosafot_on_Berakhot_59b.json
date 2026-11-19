@@ -1,0 +1,464 @@
+{
+ "ref": "Tosafot on Berakhot 59b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "הטוב והמטיב - אבל אשינוי לחם ואשינוי",
+   "literal": "\"HaTov v'HaMeitiv\" - but on a change of bread and on a change",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "בשר אין מברכין הטוב והמטיב דדווקא איין",
+   "literal": "of meat one does not bless \"HaTov v'HaMeitiv\", for only on wine,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "דאית ביה תרתי דסעיד ומשמח מברכין הטוב",
+   "literal": "which has two things, that it sustains and gladdens, does one bless \"HaTov",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "והמטיב אבל בשר ולחם לא ופרשב\"ם בערבי",
+   "literal": "v'HaMeitiv\", but meat and bread, no. And the Rashbam explained in Arvei",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 31,
+   "he": "פסחים (דף קא.",
+   "literal": "Pesachim (page 101a,",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 31,
+   "to": 38,
+   "he": "ושם) דדוקא כשהאחרון משובח מברכים הטוב והמטיב",
+   "literal": "and there) that only when the last is superior does one bless \"HaTov v'HaMeitiv\",",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 38,
+   "to": 45,
+   "he": "אבל בכיוצא בו לא אך בירושלמי דכיצד",
+   "literal": "but with one similar to it, no. But in the Yerushalmi of Keitzad",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 45,
+   "to": 52,
+   "he": "מברכין א\"ר אבא בר רב הונא צריך",
+   "literal": "Mevarchin: Rabbi Abba bar Rav Huna said: one must",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 52,
+   "to": 59,
+   "he": "לברך על יין חדש וישן שינוי יין",
+   "literal": "bless on new wine and old; a change of wine",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 59,
+   "to": 66,
+   "he": "א\"צ לברך שינוי מקום צריך לברך היסח",
+   "literal": "one need not bless; a change of place one must bless; diverting",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 66,
+   "to": 73,
+   "he": "הדעת כשינוי מקום משמע דוקא כשהאחרון ישן",
+   "literal": "the mind is like a change of place. This implies only when the last is old,",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 73,
+   "to": 80,
+   "he": "דעדיף טפי ור\"ת פי' דאפי' אין האחרון",
+   "literal": "which is more preferable. And Rabbeinu Tam explained that even if the last is not",
+   "note": ""
+  },
+  {
+   "id": "15_0.12",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 80,
+   "to": 87,
+   "he": "חשיב רק שלא ישתנה לגריעותא יותר מדאי",
+   "literal": "significant, only that it not change for the worse too much.",
+   "note": ""
+  },
+  {
+   "id": "15_0.13",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 87,
+   "to": 94,
+   "he": "ומסיים בה רבי על כל חבית וחבית",
+   "literal": "And it concludes there: Rebbi, on each and every barrel",
+   "note": ""
+  },
+  {
+   "id": "15_0.14",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 94,
+   "to": 101,
+   "he": "שהיה פותח היה מברך הטוב והמטיב ומשמע",
+   "literal": "that he would open, would bless \"HaTov v'HaMeitiv\"; and this implies",
+   "note": ""
+  },
+  {
+   "id": "15_0.15",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 101,
+   "to": 108,
+   "he": "דלא קפיד אם האחרון משובח אם לאו",
+   "literal": "that he was not particular whether the last is superior or not.",
+   "note": ""
+  },
+  {
+   "id": "15_0.16",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 108,
+   "to": 115,
+   "he": "אע\"ג דישן אידכר בסוף מ\"מ נימא דרבי",
+   "literal": "Even though \"old\" is mentioned at the end, in any case let us say that Rebbi",
+   "note": ""
+  },
+  {
+   "id": "15_0.17",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 115,
+   "to": 122,
+   "he": "פליג עליה ולפרשב\"ם יעמידנה להך דרבי במסופק",
+   "literal": "argues with him; and according to the Rashbam he will establish that of Rebbi where he was in doubt",
+   "note": ""
+  },
+  {
+   "id": "15_0.18",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 122,
+   "to": 129,
+   "he": "אם האחרון טוב ומספק היה מברך על",
+   "literal": "whether the last is good, and out of doubt he would bless on",
+   "note": ""
+  },
+  {
+   "id": "15_0.19",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 129,
+   "to": 136,
+   "he": "כל אחד שמא משובח הוא אך ר\"ת",
+   "literal": "each one, lest it be superior. But Rabbeinu Tam",
+   "note": ""
+  },
+  {
+   "id": "15_0.20",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 136,
+   "to": 143,
+   "he": "מפרש דעובדא דרבי בא לחלק כדפי' וי\"מ",
+   "literal": "explains that the incident of Rebbi comes to distinguish, as I explained. And some explain",
+   "note": ""
+  },
+  {
+   "id": "15_0.21",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 143,
+   "to": 150,
+   "he": "דההוא דחדש וישן מיירי בברכת בורא פרי",
+   "literal": "that that one of new and old speaks of the bracha of \"Borei pri",
+   "note": ""
+  },
+  {
+   "id": "15_0.22",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 150,
+   "to": 157,
+   "he": "הגפן דומיא דשינוי מקום דבתר הכי אבל",
+   "literal": "hagafen\", similar to the change of place that follows it; but",
+   "note": ""
+  },
+  {
+   "id": "15_0.23",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 157,
+   "to": 162,
+   "he": "לא מצינו כן בגמרא שלנו:",
+   "literal": "we have not found so in our Gemara.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "התם דאיכא בני חבורה דשתו בהדיה -",
+   "literal": "There, where there are members of the group who drink with him -",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "וה\"ה אם אשתו ובניו עמו אבל יחיד",
+   "literal": "and the same is true if his wife and children are with him; but a single person,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "לא ואפילו שהחיינו אין מברך יחיד על",
+   "literal": "no. And even \"Shehecheyanu\" a single person does not bless on",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "שינוי יין דלא אשכחן יחיד שמברך שהחיינו",
+   "literal": "a change of wine, for we have not found a single person who blesses \"Shehecheyanu\"",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "רק אחדתא וכן כל פרי חדש כשאכלו",
+   "literal": "except on something new; and likewise on every new fruit, when he eats it,",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 35,
+   "to": 43,
+   "he": "מברך שהחיינו כדאמרינן בסוף בכל מערבין (עירובין מ:):",
+   "literal": "he blesses \"Shehecheyanu\", as we say at the end of Bakol Me'arvin (Eruvin 40b).",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי יוחנן אמר אפי' קנה כיוצא בהם",
+   "literal": "And Rabbi Yochanan said: even if he bought similar to them",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "- והלכתא כר' יוחנן אליבא דלישנא בתרא",
+   "literal": "- and the halacha is like Rabbi Yochanan according to the last version,",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "אפילו קנה והדר קנה שהיו לו כלים",
+   "literal": "even if he bought and then bought again, that he had vessels",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "חדשים כיוצא באלו צריך לברך דקי\"ל כרבי",
+   "literal": "new, similar to these, he must bless; for we hold like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 28,
+   "to": 35,
+   "he": "יוחנן לגבי דרב מכ\"ש דלגבי רב הלכתא",
+   "literal": "Yochanan against Rav, all the more so that against Rav the halacha is",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 35,
+   "to": 42,
+   "he": "כוותיה ואומר ר\"י דוקא בבגדים חשובים דומיא",
+   "literal": "like him. And the Ri says: only with important garments, similar",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 42,
+   "to": 49,
+   "he": "דבית חדש נקט כלים חדשים אבל שאינם",
+   "literal": "to a new house, did it take new vessels; but those that are not",
+   "note": ""
+  },
+  {
+   "id": "16_0.7",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 49,
+   "to": 56,
+   "he": "חשובין כ\"כ כמו מנעלים ואנפליאות וחלוק וכיוצא",
+   "literal": "so important, such as shoes and socks and a shirt and similar",
+   "note": ""
+  },
+  {
+   "id": "16_0.8",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 56,
+   "to": 63,
+   "he": "בהן אין צריך לברך בירושלמי א\"ר חייא",
+   "literal": "to them, one need not bless. In the Yerushalmi: Rabbi Chiya",
+   "note": ""
+  },
+  {
+   "id": "16_0.9",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 63,
+   "to": 70,
+   "he": "בר אבא לא סוף דברים חדשים אלא",
+   "literal": "bar Abba said: not only new things, but",
+   "note": ""
+  },
+  {
+   "id": "16_0.10",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 70,
+   "to": 77,
+   "he": "אפי' שחקים כאילו חדשים הן ר' יעקב",
+   "literal": "even worn ones, as if they were new. Rabbi Yaakov",
+   "note": ""
+  },
+  {
+   "id": "16_0.11",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 77,
+   "to": 84,
+   "he": "בשם רבי חייא בר אבא אמר קנה",
+   "literal": "in the name of Rabbi Chiya bar Abba said: if he bought,",
+   "note": ""
+  },
+  {
+   "id": "16_0.12",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 84,
+   "to": 91,
+   "he": "אומר שהחיינו ניתן לו אומר הטוב והמטיב",
+   "literal": "he says \"Shehecheyanu\"; if it was given to him, he says \"HaTov v'HaMeitiv\";",
+   "note": ""
+  },
+  {
+   "id": "16_0.13",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 91,
+   "to": 98,
+   "he": "לבש בגדים אומר מלביש ערומים וצ\"ע בגמרא",
+   "literal": "if he put on garments, he says \"Who clothes the naked\". And it requires investigation in",
+   "note": ""
+  },
+  {
+   "id": "16_0.14",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 98,
+   "to": 107,
+   "he": "שלנו דלא אשכחן הטוב והמטיב אלא בדאיכא אחרינא בהדיה:",
+   "literal": "our Gemara, for we did not find \"HaTov v'HaMeitiv\" except where there is another with him.",
+   "note": ""
+  }
+ ]
+}

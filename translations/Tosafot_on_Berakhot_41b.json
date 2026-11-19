@@ -1,0 +1,1334 @@
+{
+ "ref": "Tosafot on Berakhot 41b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אייתו לקמייהו תמרי ורמוני - ולא ללפת",
+   "literal": "They brought before them dates and pomegranates - and not to accompany",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "בהן את הפת דאם כן הוו להו",
+   "literal": "the bread with them, for if so they would be:",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "פת עיקר והן טפלה ותנן (דף מד.)",
+   "literal": "the bread primary and they secondary, and we learned (44a):",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 27,
+   "he": "מברך על העיקר ופוטר את הטפלה:",
+   "literal": "he blesses over the primary and exempts the secondary:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "זה שני לארץ - מ\"מ היכא דאיכא",
+   "literal": "This is second to \"land\" - in any case, where there are",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "חטה וזית או שעורים ותמרים אע\"ג דשוין",
+   "literal": "wheat and olive, or barley and dates, even though they are equal",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "לארץ מכל מקום המוקדם בפסוק דהיינו לארץ",
+   "literal": "relative to \"land,\" in any case what is put first in the verse, that is, first",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 24,
+   "he": "ראשון יקדים לברכה:",
+   "literal": "to \"land,\" should come first for the bracha:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הביאו לפניהם תאנים וענבים בתוך הסעודה -",
+   "literal": "They brought before them figs and grapes in the middle of the meal -",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "וכגון שאין באין ללפת את הפת אלא לקנוח סעודה:",
+   "literal": "and for example where they do not come to accompany the bread but for dessert of the meal:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אלא פת הבאה בכסנין - דטעון ברכה",
+   "literal": "Except bread that comes as kisnin - that it requires a bracha",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לפניו ואין טעון ברכה לאחריו רק בורא",
+   "literal": "before it and does not require a bracha after it except \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "נפשות רבות מידי דהוה אאורז ודוחן דאמרי'",
+   "literal": "many souls,\" just as with rice and millet, of which we say",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 25,
+   "he": "לעיל (ברכות דף לז:)",
+   "literal": "above (Berakhot 37b):",
+   "note": ""
+  },
+  {
+   "id": "5_1.4",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 25,
+   "to": 32,
+   "he": "בתחלה מברך במ\"מ ולבסוף ולא כלום הואיל",
+   "literal": "at the beginning he blesses \"Who creates kinds of nourishment,\" and at the end nothing, since",
+   "note": ""
+  },
+  {
+   "id": "5_1.5",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 32,
+   "to": 36,
+   "he": "ונתנו בהן שקדים הרבה.",
+   "literal": "they put in them many almonds.",
+   "note": ""
+  },
+  {
+   "id": "5_1.6",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 36,
+   "to": 43,
+   "he": "ופי' רש\"י אפי' אם אכל מהן אחר",
+   "literal": "And Rashi explained: even if he ate of them after",
+   "note": ""
+  },
+  {
+   "id": "5_1.7",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 43,
+   "to": 50,
+   "he": "בהמ\"ז קאמר ולא נהירא חדא דאמרי' לעיל",
+   "literal": "Birkas HaMazon it says; and this is not clear: one, for we say above",
+   "note": ""
+  },
+  {
+   "id": "5_1.8",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 50,
+   "to": 57,
+   "he": "כל שיש בו מחמשת המינין צריך ברכה",
+   "literal": "anything that has in it of the five species requires a bracha",
+   "note": ""
+  },
+  {
+   "id": "5_1.9",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 57,
+   "to": 64,
+   "he": "מעין שלש ועוד אמאי קאמר כיסנין לימא",
+   "literal": "abridged from three; and further, why does it say kisnin? Let it say",
+   "note": ""
+  },
+  {
+   "id": "5_1.10",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 64,
+   "to": 71,
+   "he": "נמי אורז ודוחן ע\"כ צריך לפרש דמיירי",
+   "literal": "also rice and millet. Therefore one must explain that it speaks",
+   "note": ""
+  },
+  {
+   "id": "5_1.11",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 71,
+   "to": 78,
+   "he": "בתוך הסעודה קודם בהמ\"ז דמיירי בה וה\"ק",
+   "literal": "in the middle of the meal, before Birkas HaMazon, which it speaks about, and this is what it says:",
+   "note": ""
+  },
+  {
+   "id": "5_1.12",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 78,
+   "to": 85,
+   "he": "חוץ מן הפת הבאה בכיסנין בתוך הסעודה",
+   "literal": "except bread that comes as kisnin in the middle of the meal,",
+   "note": ""
+  },
+  {
+   "id": "5_1.13",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 85,
+   "to": 92,
+   "he": "קודם ברהמ\"ז דאין טעון ברכה לאחריו דפטר",
+   "literal": "before Birkas HaMazon, which does not require a bracha after it, for",
+   "note": ""
+  },
+  {
+   "id": "5_1.14",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 92,
+   "to": 99,
+   "he": "ליה בהמ\"ז אפי' לרב ששת משום דהוי",
+   "literal": "Birkas HaMazon exempts it, even according to Rav Sheshes, because it is",
+   "note": ""
+  },
+  {
+   "id": "5_1.15",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 99,
+   "to": 106,
+   "he": "דבר מועט אבל בלא סעודה אף לאחריו",
+   "literal": "a small thing; but without a meal, also after it",
+   "note": ""
+  },
+  {
+   "id": "5_1.16",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 106,
+   "to": 113,
+   "he": "צריך לברך מעין ג' ברכות ולהכי לא",
+   "literal": "one must bless the abridgement of three brachos; and therefore it did not",
+   "note": ""
+  },
+  {
+   "id": "5_1.17",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 113,
+   "to": 120,
+   "he": "נקט פת אורז ודוחן שהרי אפילו בלא",
+   "literal": "take bread of rice and millet, for even without",
+   "note": ""
+  },
+  {
+   "id": "5_1.18",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 120,
+   "to": 128,
+   "he": "סעודה נמי אין צריכין ברכה מעין ג' לאחריו:",
+   "literal": "a meal also they do not require a bracha abridged from three after them:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לא קי\"ל כרב ששת אלא כרב הונא",
+   "literal": "We do not hold like Rav Sheshes but like Rav Huna",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 15,
+   "he": "ורב נחמן דאין הלכה כיחיד במקום רבים. ה\"ג:",
+   "literal": "and Rav Nachman, for the halacha is not like the individual in the place of the many. This is the reading:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויין פוטר כל מיני משקין - ולכאורה",
+   "literal": "And wine exempts all kinds of drinks - and apparently",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "מיירי ביין בלא סעודה דאי בהדי פת",
+   "literal": "it speaks of wine without a meal, for if with bread,",
+   "note": ""
+  },
+  {
+   "id": "5_3.2",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "תיפוק ליה דפטר ליה פת דאפי' יין",
+   "literal": "let him derive that the bread exempts it, for even wine",
+   "note": ""
+  },
+  {
+   "id": "5_3.3",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "נמי רצה לומר הספר בסמוך דפטור אי",
+   "literal": "also the book wants to say shortly is exempt, were it",
+   "note": ""
+  },
+  {
+   "id": "5_3.4",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "לאו טעמא דקובע ברכה לעצמו אלא מיירי",
+   "literal": "not for the reason that it establishes a bracha for itself; rather it speaks",
+   "note": ""
+  },
+  {
+   "id": "5_3.5",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "בלא סעודה ואפ\"ה יין פוטר ולית הלכתא",
+   "literal": "without a meal, and even so wine exempts; and the halacha is not",
+   "note": ""
+  },
+  {
+   "id": "5_3.6",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "כוותיה שהרי מפת פוטרת אין הלכה כמותו",
+   "literal": "like him, for from \"bread exempts\" the halacha is not like him,",
+   "note": ""
+  },
+  {
+   "id": "5_3.7",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "אלא כפסק רב פפא א\"כ גם מהא",
+   "literal": "but like the ruling of Rav Pappa; if so also from that",
+   "note": ""
+  },
+  {
+   "id": "5_3.8",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "דקאמר יין פוטר וכו' לית הלכתא כוותיה:",
+   "literal": "which it says \"wine exempts\" etc. the halacha is not like him:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הלכתא דברים הבאים בתוך הסעודה מחמת הסעודה",
+   "literal": "The halacha: things that come in the middle of the meal because of the meal",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "- פי' הקונטרס ללפת בהן את הפת",
+   "literal": "- Rashi explained: to accompany the bread with them,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "אין טעונין ברכה דהוו להו טפלה ולא",
+   "literal": "they do not require a bracha, for they are secondary. And this is not",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 27,
+   "he": "נהירא דא\"כ מתני' היא (דף מד.)",
+   "literal": "clear, for if so it is a Mishnah (44a),",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 27,
+   "to": 34,
+   "he": "דמברך על העיקר ופוטר את הטפלה ומאי",
+   "literal": "that he blesses over the primary and exempts the secondary, and what",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 34,
+   "to": 41,
+   "he": "קמ\"ל ועוד קשה דפריך בסמוך יין נמי",
+   "literal": "does it teach us? And further it is difficult, for it asks shortly: wine too,",
+   "note": ""
+  },
+  {
+   "id": "6_0.6",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 41,
+   "to": 48,
+   "he": "נפטריה פת ומאי קשה והלא כששותים היין",
+   "literal": "let bread exempt it; and what is difficult? Is it not that when they drink the wine",
+   "note": ""
+  },
+  {
+   "id": "6_0.7",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 48,
+   "to": 55,
+   "he": "אינו טפלה לפת ואנן במידי דטפל לפת",
+   "literal": "it is not secondary to the bread, and we are speaking about something secondary to bread?",
+   "note": ""
+  },
+  {
+   "id": "6_0.8",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 55,
+   "to": 62,
+   "he": "מיירינן ואין לפרש לפירוש הקונטרס יין נפטריה",
+   "literal": "And one cannot explain according to Rashi's explanation, \"let bread exempt",
+   "note": ""
+  },
+  {
+   "id": "6_0.9",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 62,
+   "to": 69,
+   "he": "פת כששורה פתו ביינו קאמר דהוה ליה",
+   "literal": "wine,\" that it says when he soaks his bread in his wine, so that the",
+   "note": ""
+  },
+  {
+   "id": "6_0.10",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 69,
+   "to": 76,
+   "he": "יין טפל דהא לא אשכחן שיברך עליו",
+   "literal": "wine is secondary, for we do not find that he blesses over it",
+   "note": ""
+  },
+  {
+   "id": "6_0.11",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 76,
+   "to": 83,
+   "he": "בענין זה אלא ודאי מיירי בשתיה ועוד",
+   "literal": "in this manner; rather certainly it speaks of drinking. And further",
+   "note": ""
+  },
+  {
+   "id": "6_0.12",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 83,
+   "to": 90,
+   "he": "קשה מה שפי' רש\"י דברים הבאים שלא",
+   "literal": "it is difficult what Rashi explained: things that come not",
+   "note": ""
+  },
+  {
+   "id": "6_0.13",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 90,
+   "to": 97,
+   "he": "מחמת הסעודה בתוך הסעודה כגון דייסא ותרדין",
+   "literal": "because of the meal, in the middle of the meal, for example daysa and beets",
+   "note": ""
+  },
+  {
+   "id": "6_0.14",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 97,
+   "to": 104,
+   "he": "וכרוב שאינן של לפתן ובאין לזון ולשבוע",
+   "literal": "and cabbage, which are not of relish and come to nourish and satisfy,",
+   "note": ""
+  },
+  {
+   "id": "6_0.15",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 104,
+   "to": 111,
+   "he": "טעונים ברכה לפניהם דלאו טפלה נינהו ומיהו",
+   "literal": "require a bracha before them, for they are not secondary, however",
+   "note": ""
+  },
+  {
+   "id": "6_0.16",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 111,
+   "to": 118,
+   "he": "פטורין מברכת המזון דמיני מזון נינהו ולא",
+   "literal": "they are exempt from Birkas HaMazon, for they are kinds of food. And this is not",
+   "note": ""
+  },
+  {
+   "id": "6_0.17",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 118,
+   "to": 125,
+   "he": "נהירא דאמרי' במתני' ברך על הפת פטר",
+   "literal": "clear, for we say in the Mishnah: he blessed over the bread, he exempted",
+   "note": ""
+  },
+  {
+   "id": "6_0.18",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 125,
+   "to": 132,
+   "he": "את הפרפרת ובגמ' מפרש דהוא הדין כל",
+   "literal": "the parperes; and in the Gemara it explains that the same is true of every",
+   "note": ""
+  },
+  {
+   "id": "6_0.19",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 132,
+   "to": 139,
+   "he": "מעשה קדרה ודברים הרגילים לבא לאחר הסעודה",
+   "literal": "cooked dish. And \"things that are accustomed to come after the meal,\"",
+   "note": ""
+  },
+  {
+   "id": "6_0.20",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 139,
+   "to": 146,
+   "he": "פירש\"י כמו פירות ואפי' הביא אותן בתוך",
+   "literal": "Rashi explained: like fruits, and even if he brought them in the middle",
+   "note": ""
+  },
+  {
+   "id": "6_0.21",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 146,
+   "to": 153,
+   "he": "הסעודה שלא מחמת לפתן טעונים ברכה בין",
+   "literal": "of the meal not because of relish, they require a bracha both",
+   "note": ""
+  },
+  {
+   "id": "6_0.22",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 153,
+   "to": 160,
+   "he": "לפניהם דלאו טפלה נינהו ובין לאחריהם דאין",
+   "literal": "before them, for they are not secondary, and after them, for",
+   "note": ""
+  },
+  {
+   "id": "6_0.23",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 160,
+   "to": 167,
+   "he": "ברכת המזון פוטרתן דלאו מזון נינהו דהיינו",
+   "literal": "Birkas HaMazon does not exempt them, for they are not food; that is",
+   "note": ""
+  },
+  {
+   "id": "6_0.24",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 167,
+   "to": 174,
+   "he": "כרב ששת דאמר לעיל הביאו לפניו תאנים",
+   "literal": "like Rav Sheshes, who said above: they brought before him figs",
+   "note": ""
+  },
+  {
+   "id": "6_0.25",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 174,
+   "to": 181,
+   "he": "ורמונים בתוך הסעודה דטעונים ברכה בין לפניהם",
+   "literal": "and pomegranates in the middle of the meal, that they require a bracha both before them",
+   "note": ""
+  },
+  {
+   "id": "6_0.26",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 181,
+   "to": 188,
+   "he": "בין לאחריהם והוי דלא כהלכתא דקיי\"ל כרב",
+   "literal": "and after them; and it is not like the halacha, for we hold like Rav",
+   "note": ""
+  },
+  {
+   "id": "6_0.27",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 188,
+   "to": 193,
+   "he": "נחמן וכרב הונא כדפרישית לעיל.",
+   "literal": "Nachman and like Rav Huna, as I explained above.",
+   "note": ""
+  },
+  {
+   "id": "6_0.28",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 193,
+   "to": 200,
+   "he": "על כן פי' ר\"י דברים הבאים מחמת",
+   "literal": "Therefore the Ri explained: things that come because of",
+   "note": ""
+  },
+  {
+   "id": "6_0.29",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 200,
+   "to": 207,
+   "he": "הסעודה בתוך הסעודה כלומר הרגילים לבא מחמת",
+   "literal": "the meal in the middle of the meal, that is to say, that are accustomed to come because of",
+   "note": ""
+  },
+  {
+   "id": "6_0.30",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 207,
+   "to": 214,
+   "he": "הסעודה בפת שרגילים לאכלן עם הפת כגון",
+   "literal": "the meal with bread, that they are accustomed to eat them with the bread, for example",
+   "note": ""
+  },
+  {
+   "id": "6_0.31",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 214,
+   "to": 221,
+   "he": "בשר ודגים וכל מיני קדרה והביאן בתוך",
+   "literal": "meat and fish and all kinds of cooked dishes, and he brought them in the middle",
+   "note": ""
+  },
+  {
+   "id": "6_0.32",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 221,
+   "to": 228,
+   "he": "הסעודה אין טעונין ברכה לפניהם ולאחריהם אפי'",
+   "literal": "of the meal – they do not require a bracha before them and after them, even",
+   "note": ""
+  },
+  {
+   "id": "6_0.33",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 228,
+   "to": 235,
+   "he": "אכלן בתוך הסעודה בפני עצמן בלא פת",
+   "literal": "if he ate them in the middle of the meal by themselves without bread,",
+   "note": ""
+  },
+  {
+   "id": "6_0.34",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 235,
+   "to": 242,
+   "he": "דכיון דמשום פת הם באין הפת פוטרתן",
+   "literal": "for since they come because of bread, the bread exempts them;",
+   "note": ""
+  },
+  {
+   "id": "6_0.35",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 242,
+   "to": 249,
+   "he": "אבל דברים שאין דרכן לבא בתוך הסעודה",
+   "literal": "but things whose way is not to come in the middle of the meal,",
+   "note": ""
+  },
+  {
+   "id": "6_0.36",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 249,
+   "to": 256,
+   "he": "כגון תמרים ורמונים ושאר כל פירות שאין",
+   "literal": "for example dates and pomegranates and all other fruits that they are not",
+   "note": ""
+  },
+  {
+   "id": "6_0.37",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 256,
+   "to": 263,
+   "he": "רגילים ללפת בהן את הפת טעונין ברכה",
+   "literal": "accustomed to accompany the bread with, require a bracha",
+   "note": ""
+  },
+  {
+   "id": "6_0.38",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 263,
+   "to": 270,
+   "he": "לפניהן דכיון דלאו משום לפתן אתו אין",
+   "literal": "before them, for since they do not come because of relish, the",
+   "note": ""
+  },
+  {
+   "id": "6_0.39",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 270,
+   "to": 277,
+   "he": "הפת פוטרתן והיינו כר\"נ וכרב הונא דלעיל",
+   "literal": "bread does not exempt them; and this is like Rav Nachman and like Rav Huna above,",
+   "note": ""
+  },
+  {
+   "id": "6_0.40",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 277,
+   "to": 283,
+   "he": "דאמרי דטעונין ברכה לפניהן ולא לאחריהן:",
+   "literal": "who say that they require a bracha before them and not after them:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לאחר הסעודה גרסי' ותו לא ולא גרסי'",
+   "literal": "\"After the meal\" we have in the reading and no more, and we do not have the reading",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דברים הבאים בהך סיפא והכי פירושו אם",
+   "literal": "\"things that come\" in this end part; and this is its explanation: if",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "הביאו דברים שהזכרנו אחר הסעודה פי' לאחר",
+   "literal": "they brought the things that we mentioned after the meal, explained: after",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "שמשכו את ידיהם מן הפת שוב אין",
+   "literal": "they withdrew their hands from the bread, then the",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "הפת פוטרתן כלל והוי כמו שאכלן בלא",
+   "literal": "bread does not exempt them at all, and it is as if he ate them without",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 35,
+   "to": 42,
+   "he": "שום סעודה ובין דברים הרגילים לבא מחמת",
+   "literal": "any meal; both things that are accustomed to come because of",
+   "note": ""
+  },
+  {
+   "id": "6_1.6",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 42,
+   "to": 49,
+   "he": "הסעודה ובין דברים שאין רגילים לבא מחמת",
+   "literal": "the meal and things that are not accustomed to come because of",
+   "note": ""
+  },
+  {
+   "id": "6_1.7",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 49,
+   "to": 56,
+   "he": "הסעודה טעונים ברכה לפניהם ולאחריהם דאכל דברים",
+   "literal": "the meal require a bracha before them and after them, for it refers to all the things",
+   "note": ""
+  },
+  {
+   "id": "6_1.8",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 56,
+   "to": 63,
+   "he": "דלעיל קאי ועכשיו אין לנו דין זה",
+   "literal": "above. And now we do not have this law,",
+   "note": ""
+  },
+  {
+   "id": "6_1.9",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 63,
+   "to": 70,
+   "he": "דאין מנהג שלנו למשוך ידינו מן הפת",
+   "literal": "for it is not our custom to withdraw our hands from the bread",
+   "note": ""
+  },
+  {
+   "id": "6_1.10",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 70,
+   "to": 77,
+   "he": "כלל עד לאחר בהמ\"ז אלא כל שעה",
+   "literal": "at all until after Birkas HaMazon; but every time",
+   "note": ""
+  },
+  {
+   "id": "6_1.11",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 77,
+   "to": 84,
+   "he": "שאנו אוכלין פירות או שום דבר קודם",
+   "literal": "that we eat fruits or anything before",
+   "note": ""
+  },
+  {
+   "id": "6_1.12",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 84,
+   "to": 91,
+   "he": "בהמ\"ז דעתנו לאכול פת כל שעה וקיי\"ל",
+   "literal": "Birkas HaMazon, our intention is to eat bread at any time; and we hold",
+   "note": ""
+  },
+  {
+   "id": "6_1.13",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 91,
+   "to": 94,
+   "he": "כפסק דרב פפא:",
+   "literal": "like the ruling of Rav Pappa:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אי הכי יין נמי נפטריה פת -",
+   "literal": "If so, wine too, let bread exempt it -",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דודאי יין מחמת סעודה אתי שהוא שותה",
+   "literal": "for certainly wine comes because of the meal, for he drinks",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "כמה פעמים דאי לאו הסעודה לא ישתה",
+   "literal": "several times, for were it not for the meal he would not drink,",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "ולפטריה פת ומשני שאני יין דגורם ברכה",
+   "literal": "so let bread exempt it; and it answers: wine is different, for it brings about a bracha",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "לעצמו פירש\"י דבהרבה מקומות הוא בא ומברכין",
+   "literal": "for itself. Rashi explained: that in many places it comes and they bless",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "עליו אע\"פ שאין צריכין לשתות כגון בקידוש",
+   "literal": "over it even though they do not need to drink, for example in Kiddush",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "ובברכת אירוסין ורשב\"א פי' משום דצריך לברך",
+   "literal": "and in the bracha of erusin. And the Rashba explained: because one must bless",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "על היין בורא פרי הגפן ובתחלה כשהוא",
+   "literal": "over the wine \"Who creates the fruit of the vine,\" and at first, when it is",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "בענבים בורא פרי העץ ועל שאר משקין",
+   "literal": "in grapes, \"Who creates the fruit of the tree,\" and over other drinks",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "שהכל נהיה בדברו ומיהו אומר ר\"ת דבשאר",
+   "literal": "\"shehakol nihyeh bidvaro.\" However Rabbeinu Tam says that other",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "משקין כמו מים ושכר הבאים מחמת הסעודה",
+   "literal": "drinks, like water and beer, that come because of the meal,",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "פת פוטרתן דאפי' יין הוה פוטר אי",
+   "literal": "the bread exempts them, for even wine it would exempt were it",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 84,
+   "to": 91,
+   "he": "לאו דקובע ברכה לעצמו ודלא כמחזור ויטרי",
+   "literal": "not that it establishes a bracha for itself; and not like the Machzor Vitry,",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 91,
+   "to": 98,
+   "he": "שכתב שמברכין למים ברכה בכל פעם ופעם",
+   "literal": "which wrote that one blesses over water a bracha each and every time,",
+   "note": ""
+  },
+  {
+   "id": "7_0.14",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 98,
+   "to": 105,
+   "he": "ואפי' בתוך הסעודה דהוי כנמלך והא דלא",
+   "literal": "even in the middle of the meal, for it is like one who changed his mind. And that it does not",
+   "note": ""
+  },
+  {
+   "id": "7_0.15",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 105,
+   "to": 112,
+   "he": "פריך הכא מהן משום דיין זיין אבל",
+   "literal": "ask here from them is because wine nourishes, but",
+   "note": ""
+  },
+  {
+   "id": "7_0.16",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 112,
+   "to": 119,
+   "he": "מים לא זייני כדאמר (לעיל ברכות לה.)",
+   "literal": "water does not nourish, as it says (above Berakhot 35b):",
+   "note": ""
+  },
+  {
+   "id": "7_0.17",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 119,
+   "to": 126,
+   "he": "הנודר מן המזון וכו' ופשיטא דלא פטר",
+   "literal": "\"one who vows from food\" etc.; and it is obvious that the bread does not exempt",
+   "note": ""
+  },
+  {
+   "id": "7_0.18",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 126,
+   "to": 132,
+   "he": "להו פת דאינה בכלל ברכת הפת:",
+   "literal": "them, for it is not included in the bracha of bread.",
+   "note": ""
+  },
+  {
+   "id": "7_0.19",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 132,
+   "to": 139,
+   "he": "מיהו ר\"י ור\"ת היו אומרים שלא לברך",
+   "literal": "However the Ri and Rabbeinu Tam would say not to bless",
+   "note": ""
+  },
+  {
+   "id": "7_0.20",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 139,
+   "to": 146,
+   "he": "כלל אשאר משקין הבאין בתוך הסעודה וטעמא",
+   "literal": "at all over other drinks that come in the middle of the meal, and the reason",
+   "note": ""
+  },
+  {
+   "id": "7_0.21",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 146,
+   "to": 153,
+   "he": "דפת פוטרת כל הדברים הבאים בשבילה והשתא",
+   "literal": "is that bread exempts all things that come for its sake. And now",
+   "note": ""
+  },
+  {
+   "id": "7_0.22",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 153,
+   "to": 160,
+   "he": "יין פוטר כל מיני משקין לפי שעיקר",
+   "literal": "wine exempts all kinds of drinks because it is the main",
+   "note": ""
+  },
+  {
+   "id": "7_0.23",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 160,
+   "to": 167,
+   "he": "משקה הוא והוא ראש לכל מיני משקין",
+   "literal": "drink and it is the head of all kinds of drinks,",
+   "note": ""
+  },
+  {
+   "id": "7_0.24",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 167,
+   "to": 174,
+   "he": "ולכך הוא העיקר והן טפלין לו לענין",
+   "literal": "and therefore it is the primary and they are secondary to it regarding",
+   "note": ""
+  },
+  {
+   "id": "7_0.25",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 174,
+   "to": 181,
+   "he": "ברכה והלכך משקין הבאין מחמת הסעודה שבאין",
+   "literal": "bracha; and therefore drinks that come because of the meal, that come",
+   "note": ""
+  },
+  {
+   "id": "7_0.26",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 181,
+   "to": 188,
+   "he": "בשביל הפת לשרות המאכל וגם א\"א לאכילה",
+   "literal": "for the sake of the bread, to soak the food, and also it is impossible to eat",
+   "note": ""
+  },
+  {
+   "id": "7_0.27",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 188,
+   "to": 195,
+   "he": "בלא שתיה והלכך פת פוטרתן חוץ מן",
+   "literal": "without drinking – therefore the bread exempts them, except for",
+   "note": ""
+  },
+  {
+   "id": "7_0.28",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 195,
+   "to": 202,
+   "he": "היין כדקאמר גמרא טעמא ולהאי טעמא ניחא",
+   "literal": "wine, as the Gemara says the reason. And according to this reason it works well",
+   "note": ""
+  },
+  {
+   "id": "7_0.29",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 202,
+   "to": 209,
+   "he": "מה שאנו מברכים בפסח על החזרת על",
+   "literal": "what we bless on Pesach over the chazeres only \"al",
+   "note": ""
+  },
+  {
+   "id": "7_0.30",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 209,
+   "to": 216,
+   "he": "אכילת מרור לבד שהעולם מקשים אמאי אין",
+   "literal": "achilas maror,\" that the world asks why we do not",
+   "note": ""
+  },
+  {
+   "id": "7_0.31",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 216,
+   "to": 223,
+   "he": "מברכין נמי ב\"פ האדמה וב\"פ האדמה דשאר",
+   "literal": "bless also \"Who creates the fruit of the ground\"; and the \"Who creates the fruit of the ground\" of the other",
+   "note": ""
+  },
+  {
+   "id": "7_0.32",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 223,
+   "to": 230,
+   "he": "ירקות אינו פוטר כדקאמרינן התם כיון דאיכא",
+   "literal": "vegetables does not exempt, as we say there: since there is",
+   "note": ""
+  },
+  {
+   "id": "7_0.33",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 230,
+   "to": 237,
+   "he": "הגדה והלל אסח דעתיה אלא וודאי טעמא",
+   "literal": "the Haggadah and Hallel, he diverted his mind. Rather certainly the reason",
+   "note": ""
+  },
+  {
+   "id": "7_0.34",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 237,
+   "to": 244,
+   "he": "הוי כיון דרחמנא קבעיה חובה דכתיב על",
+   "literal": "is: since the Merciful One established it as an obligation, as it is written \"with",
+   "note": ""
+  },
+  {
+   "id": "7_0.35",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 244,
+   "to": 251,
+   "he": "מצות ומרורים יאכלוהו הוי כמו דברים הרגילין",
+   "literal": "matzos and maror they shall eat it,\" it is like things that are accustomed",
+   "note": ""
+  },
+  {
+   "id": "7_0.36",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 251,
+   "to": 256,
+   "he": "לבא מחמת הסעודה דפת פוטרתן:",
+   "literal": "to come because of the meal, which the bread exempts:",
+   "note": ""
+  }
+ ]
+}

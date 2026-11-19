@@ -1,0 +1,754 @@
+{
+ "ref": "Tosafot on Berakhot 37a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "בורא נפשות רבות וחסרונם - כמו לחם",
+   "literal": "Who creates many souls and their lacks - like bread",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ומים שאי אפשר בלא הם ועל כל",
+   "literal": "and water, which it is impossible without them; and for all",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "מה שברא להחיות בהם נפש כל חי",
+   "literal": "that He created to give life with them to the soul of every living thing,",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "כלומר על כל מה שבעולם שגם אם",
+   "literal": "that is to say, for all that is in the world, that even if",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "לא בראם יכולין העולם לחיות בלא הם",
+   "literal": "He had not created them the world could live without them,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "שלא בראם כי אם לתענוג בעלמא כמו",
+   "literal": "for He created them only for mere pleasure, like",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "תפוחים וכיוצא בהן ומסיים ברוך חי העולמים",
+   "literal": "apples and the like; and he concludes \"Blessed is the Life of the worlds,\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 55,
+   "he": "ובירושלמי ברוך אתה ה' חי העולמים:",
+   "literal": "and in the Yerushalmi \"Blessed are You, Hashem, Life of the worlds\":",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אם הפרוסות קיימות - יש מפרשים דהיינו",
+   "literal": "If the pieces remain - some explain that this is",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כשהלחם אינו שרוי במים כ\"כ שאם יקח",
+   "literal": "when the bread is not soaked in water so much, that if he takes",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "הפרוסה שלא ישבר:",
+   "literal": "the piece it will not break:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "רש\"י פי' אורז מי\"ל.",
+   "literal": "Rashi explained rice as mil.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 4,
+   "to": 11,
+   "he": "ויש מפרשים ר\"יזו ולהאי פירוש יש לפרש",
+   "literal": "And some explain riso; and according to this explanation one can explain",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 11,
+   "to": 14,
+   "he": "דדוחן היינו מי\"ל:",
+   "literal": "that millet is mil:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "תיובתא דרב ושמואל - באורז אבל אדוחן",
+   "literal": "A refutation of Rav and Shmuel - regarding rice; but regarding millet",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לא הוי תיובתא ואפשר דהוי הלכתא כותייהו",
+   "literal": "it is not a refutation, and it is possible that the halacha is like them",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "ולא מברכינן עליה בורא מיני מזונות:",
+   "literal": "and we do not bless over it \"Who creates kinds of nourishment\":",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "הכוסס חטה צריך לברך עליה בורא פרי",
+   "literal": "One who chews a wheat kernel must bless over it \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "האדמה - שהרי אפילו בקמחא דחיטי אמרינן",
+   "literal": "of the ground\" - for even regarding wheat flour we say",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "לעיל מברכין עליה בפה\"א ולרב נחמן לא",
+   "literal": "above that one blesses over it \"Who creates the fruit of the ground\"; and Rav Nachman does not",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "ס\"ל הכי משום דאשתנו ומיהו בלאחריו יש",
+   "literal": "hold so, because they changed. However, regarding after it there is",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "לספק מאי מברכין אם מברכין על המחיה",
+   "literal": "doubt what one blesses: whether one blesses \"Al hamichyah",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "ועל הכלכלה ומסיים על האדמה ועל פרי",
+   "literal": "v'al hakalkalah\" and concludes \"for the ground and for the fruit",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 42,
+   "to": 49,
+   "he": "האדמה דלא אשכחן ברכת על המחיה ועל",
+   "literal": "of the ground,\" for we do not find the bracha \"Al hamichyah v'al",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 49,
+   "to": 56,
+   "he": "הכלכלה אלא היכא דבריך עלייהו ברישא קודם",
+   "literal": "hakalkalah\" except where he blessed over them first, before",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 56,
+   "to": 63,
+   "he": "אכילה בורא מיני מזונות ור\"ת הגיה במחזור",
+   "literal": "eating, \"Who creates kinds of nourishment.\" And Rabbeinu Tam emended in his Machzor",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 63,
+   "to": 70,
+   "he": "שלו על האדמה ועל פרי האדמה כו'",
+   "literal": "\"for the ground and for the fruit of the ground\" etc.,",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 70,
+   "to": 77,
+   "he": "וחזר בו דלא אשכחן בשום מקום הך",
+   "literal": "and retracted, for we do not find in any place this",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 77,
+   "to": 82,
+   "he": "ברכה דלקמן (ברכות דף מד.)",
+   "literal": "bracha; for later (Berakhot 44a)",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 82,
+   "to": 89,
+   "he": "מפרש ברכה אחת מעין ג' וקאמר בחמשת",
+   "literal": "it explains one bracha abridged from three, and says for the five",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 89,
+   "to": 96,
+   "he": "המינים על הארץ ועל המחיה ועל ז'",
+   "literal": "species \"for the land and for the nourishment,\" and for the seven",
+   "note": ""
+  },
+  {
+   "id": "10_0.14",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 96,
+   "to": 103,
+   "he": "המינים על הארץ ועל הפירות ועל האדמה",
+   "literal": "species \"for the land and for the fruits\"; \"for the ground",
+   "note": ""
+  },
+  {
+   "id": "10_0.15",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 103,
+   "to": 110,
+   "he": "ועל פרי האדמה לא הזכיר ועוד מדקאמר",
+   "literal": "and for the fruit of the ground\" it did not mention. And further, since it says",
+   "note": ""
+  },
+  {
+   "id": "10_0.16",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 110,
+   "to": 117,
+   "he": "הכא על הכוסס את החטה מברך בורא",
+   "literal": "here about one who chews the wheat kernel, he blesses \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "10_0.17",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 117,
+   "to": 124,
+   "he": "פרי האדמה וקאמר בהדיא טחנו ואפאו פת",
+   "literal": "the fruit of the ground,\" and it says explicitly \"he ground it and baked it into bread\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.18",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 124,
+   "to": 131,
+   "he": "עד אם אין הפרוסות קיימות בתחלה מברך",
+   "literal": "until \"if the pieces do not remain, at the beginning he blesses",
+   "note": ""
+  },
+  {
+   "id": "10_0.19",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 131,
+   "to": 138,
+   "he": "בורא מ\"מ ולבסוף ברכה אחת מעין שלש",
+   "literal": "'Who creates kinds of nourishment' and at the end one bracha abridged from three\";",
+   "note": ""
+  },
+  {
+   "id": "10_0.20",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 138,
+   "to": 145,
+   "he": "ומדלא קתני הכא גבי כוסס החטה מברך",
+   "literal": "and since it does not teach here regarding one who chews the wheat kernel \"he blesses",
+   "note": ""
+  },
+  {
+   "id": "10_0.21",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 145,
+   "to": 152,
+   "he": "לאחריו ברכה אחת מעין שלש ש\"מ דבכוסס",
+   "literal": "after it one bracha abridged from three,\" learn from it that for one who chews",
+   "note": ""
+  },
+  {
+   "id": "10_0.22",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 152,
+   "to": 159,
+   "he": "ליכא ברכה לאחריו מעין ג' והא דקאמר",
+   "literal": "there is no bracha after it abridged from three. And that which it says",
+   "note": ""
+  },
+  {
+   "id": "10_0.23",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 159,
+   "to": 166,
+   "he": "כל שהוא מין דגן ולא עשאו פת",
+   "literal": "\"anything that is a species of grain and he did not make it into bread",
+   "note": ""
+  },
+  {
+   "id": "10_0.24",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 166,
+   "to": 173,
+   "he": "וכו' וחכמים אומרים ברכה אחת מעין ג'",
+   "literal": "etc., and the Sages say one bracha abridged from three,\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.25",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 173,
+   "to": 180,
+   "he": "מיירי דעבדינהו כעין דייסא דחשיבא אז אכילתו",
+   "literal": "speaks where he made them like daysa, for then its eating is significant;",
+   "note": ""
+  },
+  {
+   "id": "10_0.26",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 180,
+   "to": 187,
+   "he": "אבל הכוסס את החטה חי דלא חשיבא",
+   "literal": "but one who chews the wheat kernel raw, whose eating is not",
+   "note": ""
+  },
+  {
+   "id": "10_0.27",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 187,
+   "to": 194,
+   "he": "אכילתו כ\"כ אע\"ג דהיא מן חמשת המינים",
+   "literal": "so significant, even though it is from the five species,",
+   "note": ""
+  },
+  {
+   "id": "10_0.28",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 194,
+   "to": 201,
+   "he": "אינו מברך לאחריו ברכה מעין שלש אלא",
+   "literal": "does not bless after it a bracha abridged from three, but",
+   "note": ""
+  },
+  {
+   "id": "10_0.29",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 201,
+   "to": 208,
+   "he": "בורא נפשות רבות וכו' ומיהו אומר הר\"י",
+   "literal": "\"Who creates many souls\" etc. However, the Ri says",
+   "note": ""
+  },
+  {
+   "id": "10_0.30",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 208,
+   "to": 215,
+   "he": "שיש לספק שמא חכמים כיילי ליה בההוא",
+   "literal": "that there is doubt: perhaps the Sages include it in that",
+   "note": ""
+  },
+  {
+   "id": "10_0.31",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 215,
+   "to": 222,
+   "he": "מין דגן ולא עשאו פת וכו' וחכמים",
+   "literal": "\"a species of grain and he did not make it into bread etc., and the Sages",
+   "note": ""
+  },
+  {
+   "id": "10_0.32",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 222,
+   "to": 229,
+   "he": "אומרים ברכה אחת מעין שלש ונכון להחמיר",
+   "literal": "say one bracha abridged from three\"; and it is proper to be stringent",
+   "note": ""
+  },
+  {
+   "id": "10_0.33",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 229,
+   "to": 236,
+   "he": "שאין לאכול קליות או חטים שלוקות אלא",
+   "literal": "not to eat roasted kernels or cooked wheat except",
+   "note": ""
+  },
+  {
+   "id": "10_0.34",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 236,
+   "to": 243,
+   "he": "בתוך הסעודה שאז ברכת המזון פוטרתן אם",
+   "literal": "within the meal, for then Birkas HaMazon exempts them, if",
+   "note": ""
+  },
+  {
+   "id": "10_0.35",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 243,
+   "to": 250,
+   "he": "לא נתמעכו יפה דהוו כמו דייסא ובירושלמי",
+   "literal": "they were not mashed well so that they are like daysa. And in the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "10_0.36",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 250,
+   "to": 257,
+   "he": "יש שגם האמוראים היו מסופקים דקאמר הדין",
+   "literal": "there is that the Amoraim too were in doubt, for it says: this one",
+   "note": ""
+  },
+  {
+   "id": "10_0.37",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 257,
+   "to": 264,
+   "he": "דאכיל סלת פירוש קליות מאי מברך בסופה",
+   "literal": "who eats solas, explained: roasted kernels, what does he bless at the end?",
+   "note": ""
+  },
+  {
+   "id": "10_0.38",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 264,
+   "to": 273,
+   "he": "רבי ירמיה אמר לא אכלית סלת מן יומא וכו':",
+   "literal": "Rabbi Yirmiyah said: I have never eaten solas in my days etc.:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "נתן ר\"ג רשות לר' עקיבא לברך -",
+   "literal": "Rabban Gamliel gave permission to Rabbi Akiva to bless -",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "סבור היה שיברך ג' ברכות כמו שהיה",
+   "literal": "he thought that he would bless three brachos as he",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "סובר וא\"ת לר\"ג הא קי\"ל דאין מזמנין",
+   "literal": "held. And if you will say: according to Rabban Gamliel, but we hold that we do not make a zimun",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "על הפירות וי\"ל דר\"ג היה סבור שהיה",
+   "literal": "over fruits? And one can say that Rabban Gamliel thought that he",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "מברך על כל ז' מינין ג' ברכות",
+   "literal": "would bless over all the seven species three complete",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "שלמות וכי בירך ר\"ע מעין ג' לעצמו",
+   "literal": "brachos; and when Rabbi Akiva blessed abridged from three, it was for himself",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "דוקא דקי\"ל אין מזמנין על הפירות ואחרים",
+   "literal": "specifically, for we hold we do not make a zimun over fruits, and the others",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 49,
+   "to": 56,
+   "he": "המסובין ברכו כל אחד לעצמו וא\"ת לר\"ג",
+   "literal": "reclining each blessed for himself. And if you will say: according to Rabban Gamliel,",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 56,
+   "to": 63,
+   "he": "דאמר ג' ברכות שלמות וס\"ל דמזמנים על",
+   "literal": "who says three complete brachos and holds that we make a zimun over",
+   "note": ""
+  },
+  {
+   "id": "13_0.9",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 63,
+   "to": 70,
+   "he": "ז' המינים אי ס\"ל דברכה טעונה כוס",
+   "literal": "the seven species, if he holds that the bracha requires a cup,",
+   "note": ""
+  },
+  {
+   "id": "13_0.10",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 70,
+   "to": 77,
+   "he": "א\"כ יזמנו וא\"כ יזמנו לעולם וי\"ל דיכול",
+   "literal": "if so they should make a zimun, and if so they will make a zimun forever? And one can say that it can",
+   "note": ""
+  },
+  {
+   "id": "13_0.11",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 77,
+   "to": 84,
+   "he": "להיות שלא ישתה כלל מן כוס של",
+   "literal": "be that he does not drink at all from the cup of",
+   "note": ""
+  },
+  {
+   "id": "13_0.12",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 84,
+   "to": 91,
+   "he": "ברכה וא\"ת מ\"מ לאותו המברך שהוא טועם",
+   "literal": "bracha. And if you will say: in any case, for the one who blesses, who tastes,",
+   "note": ""
+  },
+  {
+   "id": "13_0.13",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 91,
+   "to": 98,
+   "he": "צריך לברך פעם אחרת וא\"כ אין לדבר",
+   "literal": "he must bless another time, and if so the matter has no",
+   "note": ""
+  },
+  {
+   "id": "13_0.14",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 98,
+   "to": 105,
+   "he": "סוף וי\"ל היכא דאינו שותה בקביעות רק",
+   "literal": "end? And one can say: where he does not drink in a fixed way but only",
+   "note": ""
+  },
+  {
+   "id": "13_0.15",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 105,
+   "to": 112,
+   "he": "מלא לוגמיו מודה ר\"ג דאל\"כ וכי לית",
+   "literal": "a cheekful, Rabban Gamliel agrees; for if not, does Rabban Gamliel",
+   "note": ""
+  },
+  {
+   "id": "13_0.16",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 112,
+   "to": 119,
+   "he": "ליה לר\"ג ברכה אחת מעין שלש בשום",
+   "literal": "not have one bracha abridged from three in any",
+   "note": ""
+  },
+  {
+   "id": "13_0.17",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 119,
+   "to": 126,
+   "he": "מקום: [וע\"ע תוס' פסחים ק״ה: ד״ה ש״מ]:",
+   "literal": "place? [And see further Tosafot Pesachim 105b, s.v. \"Shma minah\"]:",
+   "note": ""
+  }
+ ]
+}

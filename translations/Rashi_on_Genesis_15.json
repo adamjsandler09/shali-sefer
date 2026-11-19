@@ -1,0 +1,1954 @@
+{
+ "ref": "Rashi on Genesis 15",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "אחר הדברים האלה.",
+   "literal": "After these things.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 3,
+   "to": 9,
+   "he": "כל מקום שנאמר אחר – סמוך,",
+   "literal": "Every place that \"achar\" is said – adjacent;",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 9,
+   "to": 14,
+   "he": "אחרי – מפלג (בראשית רבה).",
+   "literal": "\"acharei\" – distant (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "אחר הדברים האלה אחר שנעשה לו נס",
+   "literal": "After these things: after this miracle was done for him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "זה, שהרג את המלכים והיה דואג ואומר,",
+   "literal": "that he killed the kings, he was worried and saying:",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 34,
+   "he": "שמא קבלתי שכר על כל צדקותי,",
+   "literal": "Perhaps I have received reward for all my righteous deeds;",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 34,
+   "to": 41,
+   "he": "לכך אמר לו המקום אל תירא אברם",
+   "literal": "therefore the Omnipresent said to him: \"Do not fear, Avram,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 41,
+   "to": 44,
+   "he": "אנכי מגן לך,",
+   "literal": "I am a shield for you,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 44,
+   "to": 51,
+   "he": "מן הענש, שלא תענש על כל אותן",
+   "literal": "from punishment, that you will not be punished for all those",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 51,
+   "to": 58,
+   "he": "נפשות שהרגת; ומה שאתה דואג על קבול",
+   "literal": "souls that you killed; and as for your worry about receiving",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 58,
+   "to": 64,
+   "he": "שכרך, שכרך הרבה מאד (בראשית רבה):",
+   "literal": "your reward, \"your reward is very great\" (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "הולך ערירי. מנחם בן סרוק פרשו לשון",
+   "literal": "I go childless. Menachem ben Saruk explained it as a term of",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "יורש, וחבר לו ער וענה (מלאכי ב'),",
+   "literal": "heir, and joined to it \"er ve'oneh\" (Malachi 2):",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "ערירי, בלא יורש,",
+   "literal": "\"ariri,\" without an heir,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 17,
+   "to": 24,
+   "he": "כאשר תאמר ובכל תבואתי תשרש (איוב ל\"א),",
+   "literal": "as you say \"and in all my produce it would uproot\" (Iyov 31),",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 24,
+   "to": 31,
+   "he": "תעקר שרשיה, כך לשון ערירי חסר בנים,",
+   "literal": "its roots would be uprooted; so the term \"ariri\" is lacking children,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 31,
+   "to": 38,
+   "he": "ובלע\"ז דישאנפנטיש. ולי נראה ער וענה מגזרת",
+   "literal": "and in la'az \"desenfantez.\" And to me it appears \"er ve'oneh\" is from the root of",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 38,
+   "to": 43,
+   "he": "ולבי ער (שיר השירים ה'),",
+   "literal": "\"and my heart is awake\" (Shir HaShirim 5),",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 43,
+   "to": 46,
+   "he": "וערירי לשון חרבן,",
+   "literal": "and \"ariri\" is a term of destruction,",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 46,
+   "to": 51,
+   "he": "וכן ערו ערו (תה' קל\"ז),",
+   "literal": "and so \"Raze it, raze it\" (Tehillim 137),",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 51,
+   "to": 56,
+   "he": "וכן ערות יסוד (חבקוק ג'),",
+   "literal": "and so \"laying bare the foundation\" (Chavakuk 3),",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 61,
+   "he": "וכן ערער תתערער (ירמ' נ\"א),",
+   "literal": "and so \"shall be utterly razed\" (Yirmiyahu 51),",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 61,
+   "to": 67,
+   "he": "וכן כי ארזה ערה (צפניה ב'):",
+   "literal": "and so \"for her cedar work is laid bare\" (Tzefanyah 2).",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "ובן משק ביתי.",
+   "literal": "And the son of the meshek of my house.",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 3,
+   "to": 9,
+   "he": "כתרגומו, שכל ביתי נזון על פיו,",
+   "literal": "As its Targum: that all my house is fed by his word,",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 9,
+   "to": 16,
+   "he": "כמו ועל פיך ישק (בר' מלכים א),",
+   "literal": "like \"and by your word shall be sustained\" (Bereishit 41),",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 16,
+   "to": 22,
+   "he": "אפוטרופוס שלי, ואלו היה לי בן,",
+   "literal": "my steward; and if I had a son,",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 22,
+   "to": 27,
+   "he": "היה בני ממנה על שלי:",
+   "literal": "my son would be appointed over what is mine.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "דמשק. לפי התרגום מדמשק היה,",
+   "literal": "Dammesek. According to the Targum he was from Dammesek,",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 5,
+   "to": 11,
+   "he": "ולפי מ\"א שרדף המלכים עד דמשק.",
+   "literal": "and according to a Midrash Aggadah, that he pursued the kings as far as Dammesek.",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 11,
+   "to": 19,
+   "he": "ובתלמוד דרשו נוטריקון דולה ומשקה מתורת רבו לאחרים:",
+   "literal": "And in the Talmud they expounded it as an acronym: he draws and gives to drink from the Torah of his master to others.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "הן לי לא נתת זרע.",
+   "literal": "Behold to me You have not given seed.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 5,
+   "to": 11,
+   "he": "ומה תועלת בכל אשר תתן לי?",
+   "literal": "And what benefit is there in all that You will give me?",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "ויוצא אתו החוצה.",
+   "literal": "And He brought him outside.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 3,
+   "to": 10,
+   "he": "לפי פשוטו הוציאו מאהלו לחוץ לראות הכוכבים,",
+   "literal": "According to its plain meaning, He brought him out of his tent outside to see the stars;",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 10,
+   "to": 17,
+   "he": "ולפי מדרשו אמר לו צא מאצטגנינות שלך",
+   "literal": "and according to its Midrash, He said to him: Go out from your astrology,",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 17,
+   "to": 23,
+   "he": "שראית במזלות שאינך עתיד להעמיד בן,",
+   "literal": "that you saw in the constellations that you are not destined to establish a son;",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 23,
+   "to": 27,
+   "he": "אברם אין לו בן,",
+   "literal": "Avram has no son,",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 27,
+   "to": 32,
+   "he": "אבל אברהם יש לו בן,",
+   "literal": "but Avraham has a son;",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 32,
+   "to": 35,
+   "he": "שרי לא תלד,",
+   "literal": "Sarai will not bear,",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 38,
+   "he": "אבל שרה תלד;",
+   "literal": "but Sarah will bear;",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 38,
+   "to": 45,
+   "he": "אני קורא לכם שם אחר וישתנה המזל.",
+   "literal": "I call you another name and the constellation will change.",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 45,
+   "to": 52,
+   "he": "ד\"א הוציאו מחללו של עולם והגביהו למעלה",
+   "literal": "Another explanation: He brought him out of the space of the world and raised him up above",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 52,
+   "to": 59,
+   "he": "מן הכוכבים, וזהו לשון הבטה מלמעלה למטה:",
+   "literal": "the stars, and this is the term \"habbet,\" looking from above to below.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והאמין בה'. לא שאל לו אות על",
+   "literal": "And he believed in Hashem. He did not ask Him for a sign about",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "זאת; אבל על ירשת הארץ שאל לו",
+   "literal": "this; but about the inheritance of the land he asked Him for",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "אות ואמר לו במה אדע.",
+   "literal": "a sign, and said to Him: \"By what shall I know?\"",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ויחשבה לו צדקה.",
+   "literal": "And He counted it to him as righteousness.",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 3,
+   "to": 10,
+   "he": "הקב\"ה חשבה לאברם לזכות ולצדקה על האמנה",
+   "literal": "The Holy One, blessed be He, counted it for Avram as merit and as righteousness, for the faith",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 10,
+   "to": 16,
+   "he": "שהאמין בו. דבר אחר במה אדע,",
+   "literal": "with which he believed in Him. Another explanation: \"By what shall I know\" –",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 16,
+   "to": 23,
+   "he": "לא שאל לו אות אלא אמר לפניו,",
+   "literal": "he did not ask Him for a sign, but said before Him:",
+   "note": ""
+  },
+  {
+   "id": "5_1.4",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 23,
+   "to": 28,
+   "he": "הודיעני באיזה זכות יתקימו בה,",
+   "literal": "Inform me by what merit they will endure in it.",
+   "note": ""
+  },
+  {
+   "id": "5_1.5",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 28,
+   "to": 33,
+   "he": "אמר לו הקב\"ה, בזכות הקרבנות:",
+   "literal": "The Holy One, blessed be He, said to him: By the merit of the sacrifices.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "עגלה משלשת. שלשה עגלים;",
+   "literal": "A heifer of three. Three calves;",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 4,
+   "to": 7,
+   "he": "רמז לשלשה פרים,",
+   "literal": "a hint to three bulls:",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "פר יום הכפורים ופר העלם דבר של",
+   "literal": "the bull of Yom Kippur, and the bull for the concealed matter of",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "צבור ועגלה ערופה:",
+   "literal": "the community, and the heifer whose neck is broken.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ועז משלשת. רמז לשעיר הנעשה בפנים ושעירי",
+   "literal": "And a goat of three. A hint to the goat done inside, and the goats",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 13,
+   "he": "מוספין של מועד ושעיר חטאת יחיד:",
+   "literal": "of the musaf offerings of the festival, and the goat of the sin offering of an individual.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ואיל משלש. אשם ודאי ואשם תלוי וכבשה",
+   "literal": "And a ram of three. The certain guilt offering, and the suspended guilt offering, and the ewe",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "של חטאת יחיד:",
+   "literal": "of the sin offering of an individual.",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ותור וגוזל. תור ובן יונה (בראשית רבה):",
+   "literal": "And a turtledove and a young bird. A turtledove and a young pigeon (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויבתר אתם. חלק כל אחד לשני חלקים;",
+   "literal": "And he cut them. He divided each one into two parts;",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "ואין המקרא יוצא מידי פשוטו,",
+   "literal": "and the verse does not depart from its plain meaning,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 12,
+   "to": 19,
+   "he": "לפי שהיה כורת ברית עמו לשמר הבטחתו",
+   "literal": "for He was making a covenant with him to keep His promise",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 19,
+   "to": 26,
+   "he": "להוריש לבניו את הארץ כדכתיב ביום ההוא",
+   "literal": "to give the land as an inheritance to his sons, as it is written: \"On that day",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 26,
+   "to": 33,
+   "he": "כרת ה' את אברם ברית לאמר וגומר,",
+   "literal": "Hashem made a covenant with Avram, saying etc.,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 33,
+   "to": 40,
+   "he": "ודרך כורתי ברית לחלק בהמה ולעבר בין",
+   "literal": "and the way of those who make a covenant is to divide an animal and to pass between",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 40,
+   "to": 47,
+   "he": "בתריה, כמה שנאמר להלן העברים בין בתרי",
+   "literal": "its pieces, as is said further on: \"Who passed between the pieces of",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 47,
+   "to": 50,
+   "he": "העגל (ירמיה ל\"ד),",
+   "literal": "the calf\" (Yirmiyahu 34);",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 50,
+   "to": 57,
+   "he": "אף כאן תנור עשן ולפיד אש אשר",
+   "literal": "here too, \"a smoking furnace and a torch of fire that",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 57,
+   "to": 66,
+   "he": "עבר בין הגזרים הוא שלוחו של שכינה, שהוא אש.",
+   "literal": "passed between the pieces\" is the messenger of the Shechinah, which is fire.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "ואת הצפור לא בתר.",
+   "literal": "And the bird he did not cut.",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 4,
+   "to": 10,
+   "he": "לפי שהאמות נמשלו לפרים ואילים ושעירים,",
+   "literal": "Because the nations are compared to bulls and rams and goats,",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 10,
+   "to": 17,
+   "he": "שנאמר סבבוני פרים רבים וגו' (תהל' כ\"ב),",
+   "literal": "as it is said: \"Many bulls surrounded me etc.\" (Tehillim 22),",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 17,
+   "to": 24,
+   "he": "ואומר האיל אשר ראית בעל הקרנים מלכי",
+   "literal": "and it says: \"The ram that you saw, the owner of the horns, the kings of",
+   "note": ""
+  },
+  {
+   "id": "9_1.4",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 24,
+   "to": 28,
+   "he": "מדי ופרס (דניאל ח'),",
+   "literal": "Madai and Paras\" (Daniel 8),",
+   "note": ""
+  },
+  {
+   "id": "9_1.5",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 28,
+   "to": 34,
+   "he": "ואומר והצפיר השעיר מלך יון (שם),",
+   "literal": "and it says: \"And the hairy he-goat, the king of Yavan\" (ibid.),",
+   "note": ""
+  },
+  {
+   "id": "9_1.6",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 34,
+   "to": 38,
+   "he": "וישראל נמשלו לבני יונה,",
+   "literal": "and Israel are compared to young pigeons,",
+   "note": ""
+  },
+  {
+   "id": "9_1.7",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 38,
+   "to": 45,
+   "he": "שנאמר יונתי בחגוי הסלע (שיר השירים ב'),",
+   "literal": "as it is said: \"My dove, in the clefts of the rock\" (Shir HaShirim 2);",
+   "note": ""
+  },
+  {
+   "id": "9_1.8",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 45,
+   "to": 48,
+   "he": "לפיכך בתר הבהמות,",
+   "literal": "therefore he cut the animals,",
+   "note": ""
+  },
+  {
+   "id": "9_1.9",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 48,
+   "to": 53,
+   "he": "רמז שיהיו האמות כלים והולכים,",
+   "literal": "a hint that the nations will be perishing and going,",
+   "note": ""
+  },
+  {
+   "id": "9_1.10",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 53,
+   "to": 58,
+   "he": "ואת הצפור לא בתר ,",
+   "literal": "\"and the bird he did not cut,\"",
+   "note": ""
+  },
+  {
+   "id": "9_1.11",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 58,
+   "to": 63,
+   "he": "רמז שיהיו ישראל קימין לעולם:",
+   "literal": "a hint that Israel will endure forever.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "העיט. הוא עוף,",
+   "literal": "The ayit. It is a bird,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 3,
+   "to": 10,
+   "he": "על שם שהוא עט ושואף אל הנבלות",
+   "literal": "on account of that it swoops and longs for carcasses,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 10,
+   "to": 13,
+   "he": "לטוש עלי אכל,",
+   "literal": "\"like an eagle that swoops upon food,\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 13,
+   "to": 20,
+   "he": "כמו ותעט אל השלל (שמואל א ט\"ו):",
+   "literal": "like \"and you swooped upon the spoil\" (Shmuel I 15).",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "על הפגרים. על הבתרים.",
+   "literal": "Upon the carcasses. Upon the pieces.",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 4,
+   "to": 7,
+   "he": "הפגרים מתרגמינן פגליא,",
+   "literal": "\"Hapegarim\" we translate \"pigulaya,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "אלא מתוך שהרגלו לתרגם \"איש בתרו\" ויהב",
+   "literal": "but since they were accustomed to translate \"each man his piece\" as \"veyahav",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 20,
+   "he": "פלגיא, נתחלף להם תבת פגליא לפלגיא,",
+   "literal": "pilgaya,\" the word \"pigulaya\" was exchanged for them with \"pilgaya,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 20,
+   "to": 23,
+   "he": "ותרגמו הפגרים פלגיא;",
+   "literal": "and they translated \"hapegarim\" as \"pilgaya\";",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 23,
+   "to": 27,
+   "he": "וכל המתרגם כן טועה,",
+   "literal": "and whoever translates so errs,",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 27,
+   "to": 32,
+   "he": "לפי שאין להקיש בתרים לפגרים,",
+   "literal": "because one should not compare \"betarim\" to \"pegarim,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.7",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 32,
+   "to": 35,
+   "he": "שבתרים תרגומו פלגיא,",
+   "literal": "for \"betarim,\" its Targum is \"pilgaya,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.8",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 35,
+   "to": 38,
+   "he": "ופגרים תרגומו פגליא,",
+   "literal": "and \"pegarim,\" its Targum is \"pigulaya,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.9",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 38,
+   "to": 47,
+   "he": "לשון פגול, כמו פגול הוא (ויקרא ז') ל' פגר:",
+   "literal": "a term of \"piggul,\" like \"it is piggul\" (Vayikra 7), a term of carcass.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "וישב. לשון נשיבה והפרחה,",
+   "literal": "And he drove away. A term of blowing and making fly away,",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 4,
+   "to": 9,
+   "he": "כמו ישב רוחו (תה' קמ\"ז),",
+   "literal": "like \"He makes His wind blow\" (Tehillim 147),",
+   "note": ""
+  },
+  {
+   "id": "10_2.2",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 9,
+   "to": 15,
+   "he": "רמז שיבא דוד בן ישי לכלותם,",
+   "literal": "a hint that David son of Yishai would come to destroy them,",
+   "note": ""
+  },
+  {
+   "id": "10_2.3",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 15,
+   "to": 24,
+   "he": "ואין מניחין אותו מן השמים עד שיבא מלך המשיח:",
+   "literal": "and they do not let him from Heaven until the King Mashiach comes.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "והנה אימה וגו'.",
+   "literal": "And behold, a dread etc.",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 3,
+   "to": 8,
+   "he": "רמז לצרות וחשך של גליות:",
+   "literal": "A hint to the troubles and darkness of the exiles.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "כי גר יהיה זרעך.",
+   "literal": "For your seed shall be a stranger.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 4,
+   "to": 11,
+   "he": "משנולד יצחק עד שיצאו ישראל ממצרים ארבע",
+   "literal": "From when Yitzchak was born until Israel went out of Mitzrayim, four",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 11,
+   "to": 14,
+   "he": "מאות שנה כיצד?",
+   "literal": "hundred years. How?",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 20,
+   "he": "יצחק בן ששים שנה כשנולד יעקב,",
+   "literal": "Yitzchak was sixty years old when Yaakov was born,",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 20,
+   "to": 27,
+   "he": "ויעקב כשירד למצרים אמר ימי שני מגורי",
+   "literal": "and Yaakov, when he went down to Mitzrayim, said: \"The days of the years of my sojourning",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 27,
+   "to": 30,
+   "he": "שלשים ומאת שנה,",
+   "literal": "are a hundred and thirty years\";",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 30,
+   "to": 37,
+   "he": "הרי ק\"צ, ובמצרים היו מאתים ועשר כמנין",
+   "literal": "behold a hundred and ninety; and in Mitzrayim they were two hundred and ten, like the count",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 37,
+   "to": 42,
+   "he": "רד\"ו, הרי ארבע מאות שנה.",
+   "literal": "of \"redu\"; behold four hundred years.",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 48,
+   "he": "ואם תאמר במצרים היו ארבע מאות,",
+   "literal": "And if you say they were four hundred in Mitzrayim,",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 48,
+   "to": 53,
+   "he": "הרי קהת מיורדי מצרים היה,",
+   "literal": "behold Kehat was of those who went down to Mitzrayim;",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 53,
+   "to": 60,
+   "he": "צא וחשב שנותיו של קהת ושל עמרם",
+   "literal": "go out and calculate the years of Kehat and of Amram",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 60,
+   "to": 67,
+   "he": "ושמונים של משה שהיה כשיצאו ישראל ממצרים,",
+   "literal": "and the eighty of Moshe that he was when Israel went out of Mitzrayim,",
+   "note": ""
+  },
+  {
+   "id": "12_0.12",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 67,
+   "to": 74,
+   "he": "אין אתה מוצא אלא שלש מאות וחמשים,",
+   "literal": "you find only three hundred and fifty,",
+   "note": ""
+  },
+  {
+   "id": "12_0.13",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 74,
+   "to": 81,
+   "he": "ואתה צריך להוציא מהן כל השנים שחי",
+   "literal": "and you need to take out from them all the years that",
+   "note": ""
+  },
+  {
+   "id": "12_0.14",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 81,
+   "to": 90,
+   "he": "קהת אחר לדת עמרם ושחי עמרם אחר לדת משה:",
+   "literal": "Kehat lived after the birth of Amram, and that Amram lived after the birth of Moshe.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "בארץ לא להם.",
+   "literal": "In a land not theirs.",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 3,
+   "to": 7,
+   "he": "לא נאמר בארץ מצרים,",
+   "literal": "It is not said \"in the land of Mitzrayim,\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "אלא לא להם – ומשנולד יצחק ויגר",
+   "literal": "but \"not theirs\" – and from when Yitzchak was born: \"And Avraham sojourned",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 18,
+   "he": "אברהם וגו' (בר' כ\"א),",
+   "literal": "etc.\" (Bereishit 21),",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 18,
+   "to": 24,
+   "he": "וביצחק גור בארץ הזאת (שם כ\"ו),",
+   "literal": "and of Yitzchak: \"Sojourn in this land\" (ibid. 26),",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 24,
+   "to": 30,
+   "he": "ויעקב גר בארץ חם (תה' ק\"ה),",
+   "literal": "\"and Yaakov sojourned in the land of Cham\" (Tehillim 105),",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 30,
+   "to": 35,
+   "he": "לגור בארץ באנו (בר' מ\"ז):",
+   "literal": "\"to sojourn in the land we have come\" (Bereishit 47).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "וגם את הגוי.",
+   "literal": "And also the nation.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 3,
+   "to": 7,
+   "he": "וגם לרבות ד' מלכיות,",
+   "literal": "\"And also,\" to include the four kingdoms,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "שאף הן כלים על ששעבדו את ישראל:",
+   "literal": "for they too will perish because they enslaved Israel.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "דן אנכי. בעשר מכות:",
+   "literal": "I judge. With ten plagues.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "ברכש גדול. בממון גדול,",
+   "literal": "With great property. With great money,",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 4,
+   "to": 11,
+   "he": "כמו שנאמר וינצלו את מצרים (שמות י\"ב):",
+   "literal": "as it is said: \"And they emptied out Mitzrayim\" (Shemot 12).",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "ואתה תבוא. ולא תראה כל אלה:",
+   "literal": "And you shall come. And you shall not see all these.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אל אבותיך. אביו עובד ע\"ז והוא מבשרו",
+   "literal": "To your fathers. His father served idolatry, and He tells him",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "שיבא אליו? למדך שעשה תרח תשובה:",
+   "literal": "that he will come to him? It taught you that Terach repented.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "תקבר בשיבה טובה.",
+   "literal": "You shall be buried in a good old age.",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 3,
+   "to": 8,
+   "he": "בשרו שיעשה ישמעאל תשובה בימיו,",
+   "literal": "He told him that Yishmael would repent in his days,",
+   "note": ""
+  },
+  {
+   "id": "14_2.2",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 8,
+   "to": 14,
+   "he": "ולא יצא עשו לתרבות רעה בימיו;",
+   "literal": "and Esav would not go out to evil ways in his days;",
+   "note": ""
+  },
+  {
+   "id": "14_2.3",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 14,
+   "to": 20,
+   "he": "ולפיכך מת ה' שנים קדם זמנו,",
+   "literal": "and therefore he died five years before his time,",
+   "note": ""
+  },
+  {
+   "id": "14_2.4",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 20,
+   "to": 24,
+   "he": "ובו ביום מרד עשו:",
+   "literal": "and on that very day Esav rebelled.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ודור רביעי. לאחר שיגלו למצרים יהיו שם",
+   "literal": "And the fourth generation. After they are exiled to Mitzrayim they will be there",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "ג' דורות, והרביעי ישובו לארץ הזאת,",
+   "literal": "three generations, and the fourth will return to this land,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 13,
+   "to": 19,
+   "he": "לפי שבארץ כנען היה מדבר עמו,",
+   "literal": "because in the land of Kenaan He was speaking with him,",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 19,
+   "to": 22,
+   "he": "וכרת ברית זו,",
+   "literal": "and made this covenant,",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 22,
+   "to": 29,
+   "he": "כדכתיב: לתת לך את הארץ הזאת לרשתה.",
+   "literal": "as it is written: \"to give you this land to inherit it.\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 29,
+   "to": 34,
+   "he": "וכן היה: יעקב ירד למצרים,",
+   "literal": "And so it was: Yaakov went down to Mitzrayim;",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 34,
+   "to": 37,
+   "he": "צא וחשב דורותיו:",
+   "literal": "go out and calculate his generations:",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 37,
+   "to": 40,
+   "he": "יהודה, פרץ, וחצרון,",
+   "literal": "Yehudah, Peretz, and Chetzron,",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 40,
+   "to": 46,
+   "he": "וכלב בן חצרון מבאי הארץ היה:",
+   "literal": "and Kalev son of Chetzron was of those who came into the land.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 5,
+   "he": "כי לא שלם עון האמרי.",
+   "literal": "For the sin of the Emori is not complete.",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 5,
+   "to": 11,
+   "he": "להיות משתלח מארצו עד אותו זמן,",
+   "literal": "To be sent out from his land until that time,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 11,
+   "to": 18,
+   "he": "שאין הקב\"ה נפרע מאמה עד שתתמלא סאתה,",
+   "literal": "for the Holy One, blessed be He, does not exact payment from a nation until its measure is filled,",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 18,
+   "to": 24,
+   "he": "שנאמר בסאסאה בשלחה תריבנה (יש' כ\"ז):",
+   "literal": "as it is said: \"In full measure, when You send it away, You contend with it\" (Yeshayahu 27).",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "ויהי השמש באה.",
+   "literal": "And the sun had come.",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 3,
+   "to": 10,
+   "he": "כמו ויהי הם מריקים שקיהם (בראשית מ\"ב),",
+   "literal": "Like \"and it was, they were emptying their sacks\" (Bereishit 42),",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 10,
+   "to": 17,
+   "he": "ויהי הם קברים איש (מלכים ב י\"ג),",
+   "literal": "\"and it was, they were burying a man\" (Melachim II 13),",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 17,
+   "to": 21,
+   "he": "כלומר, ויהי דבר זה:",
+   "literal": "that is to say, and this thing was.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "השמש באה. שקעה:",
+   "literal": "The sun had come. It had set.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "ועלטה היה. חשך היום:",
+   "literal": "And it was dark. The day grew dark.",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "והנה תנור עשן וגו'.",
+   "literal": "And behold, a smoking furnace etc.",
+   "note": ""
+  },
+  {
+   "id": "16_3.1",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 4,
+   "to": 9,
+   "he": "רמז לו שיפלו המלכיות בגיהנם:",
+   "literal": "A hint to him that the kingdoms would fall into Gehinnom.",
+   "note": ""
+  },
+  {
+   "id": "16_4.0",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "באה. טעמו למעלה,",
+   "literal": "Ba'ah. Its accent is above,",
+   "note": ""
+  },
+  {
+   "id": "16_4.1",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 3,
+   "to": 8,
+   "he": "לכך הוא מבאר שבא כבר.",
+   "literal": "therefore it explains that it had already come.",
+   "note": ""
+  },
+  {
+   "id": "16_4.2",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 8,
+   "to": 12,
+   "he": "ואם היה טעמו למטה,",
+   "literal": "And had its accent been below,",
+   "note": ""
+  },
+  {
+   "id": "16_4.3",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 12,
+   "to": 17,
+   "he": "באל\"ף, היה מבאר כשהיא שוקעת;",
+   "literal": "on the alef, it would explain: when it is setting;",
+   "note": ""
+  },
+  {
+   "id": "16_4.4",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 17,
+   "to": 20,
+   "he": "וא\"א לומר כן,",
+   "literal": "and it is impossible to say so,",
+   "note": ""
+  },
+  {
+   "id": "16_4.5",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 20,
+   "to": 26,
+   "he": "שהרי כבר כתיב ויהי השמש לבוא,",
+   "literal": "for behold it is already written \"and the sun was about to come,\"",
+   "note": ""
+  },
+  {
+   "id": "16_4.6",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 26,
+   "to": 32,
+   "he": "והעברת תנור עשן לאחר מכאן היתה,",
+   "literal": "and the passing of the smoking furnace was after this;",
+   "note": ""
+  },
+  {
+   "id": "16_4.7",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 32,
+   "to": 35,
+   "he": "נמצא שכבר שקעה;",
+   "literal": "it turns out that it had already set;",
+   "note": ""
+  },
+  {
+   "id": "16_4.8",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 35,
+   "to": 42,
+   "he": "וזה חלוק בכל תבה לשון נקבה שיסודה",
+   "literal": "and this distinction is in every feminine word whose root",
+   "note": ""
+  },
+  {
+   "id": "16_4.9",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 42,
+   "to": 46,
+   "he": "שתי אותיות, כמו בא,",
+   "literal": "is two letters, like \"ba,\"",
+   "note": ""
+  },
+  {
+   "id": "16_4.10",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 46,
+   "to": 50,
+   "he": "קם, שב: כשהטעם למעלה,",
+   "literal": "\"kam,\" \"shav\": when the accent is above,",
+   "note": ""
+  },
+  {
+   "id": "16_4.11",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 50,
+   "to": 53,
+   "he": "לשון עבר הוא,",
+   "literal": "it is past tense,",
+   "note": ""
+  },
+  {
+   "id": "16_4.12",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 53,
+   "to": 58,
+   "he": "כגון זה, וכגון ורחל באה,",
+   "literal": "such as this, and such as \"and Rachel came,\"",
+   "note": ""
+  },
+  {
+   "id": "16_4.13",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 58,
+   "to": 63,
+   "he": "קמה אלמתי, הנה שבה יבמתך,",
+   "literal": "\"my sheaf arose,\" \"behold your sister-in-law has returned\";",
+   "note": ""
+  },
+  {
+   "id": "16_4.14",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 63,
+   "to": 68,
+   "he": "וכשהטעם למטה הוא לשון הווה,",
+   "literal": "and when the accent is below, it is present tense,",
+   "note": ""
+  },
+  {
+   "id": "16_4.15",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 68,
+   "to": 72,
+   "he": "דבר שנעשה עכשו והולך,",
+   "literal": "a thing that is being done now and continuing,",
+   "note": ""
+  },
+  {
+   "id": "16_4.16",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 72,
+   "to": 76,
+   "he": "כמו באה עם הצאן,",
+   "literal": "like \"she is coming with the flock,\"",
+   "note": ""
+  },
+  {
+   "id": "16_4.17",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 76,
+   "to": 82,
+   "he": "בערב היא באה ובבקר היא שבה:",
+   "literal": "\"in the evening she comes and in the morning she returns.\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "לזרעך נתתי. אמירתו של הקב\"ה כאלו היא עשויה:",
+   "literal": "To your seed I have given. The saying of the Holy One, blessed be He, is as if it is done.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "הנהר הגדול. לפי שהוא דבוק לארץ ישראל",
+   "literal": "The great river. Because it is attached to the land of Israel",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "קוראהו גדול, אע\"פ שהוא מאחר בארבעה נהרות",
+   "literal": "it calls it great, even though it is last among the four rivers",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "היוצאים מעדן, שנאמר והנהר הרביעי הוא פרת.",
+   "literal": "that go out from Eden, as it is said: \"And the fourth river, it is Perat.\"",
+   "note": ""
+  },
+  {
+   "id": "17_1.3",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 21,
+   "to": 26,
+   "he": "משל הדיוט: עבד מלך מלך,",
+   "literal": "A common parable: The servant of a king is a king;",
+   "note": ""
+  },
+  {
+   "id": "17_1.4",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 26,
+   "to": 32,
+   "he": "הדבק לשחור וישתחוו לך (בראשית רבה):",
+   "literal": "attach yourself to the chieftain and they will bow to you (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "את הקני. עשר אמות יש כאן ולא",
+   "literal": "The Keini. Ten nations are here, and He",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "נתן להם אלא שבעה גוים,",
+   "literal": "gave them only seven nations,",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 12,
+   "to": 16,
+   "he": "והשלשה אדום ומואב ועמון,",
+   "literal": "and the three, Edom and Moav and Amon,",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 16,
+   "to": 19,
+   "he": "והם קיני, קנזי,",
+   "literal": "and they are Keini, Kenizi,",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 19,
+   "to": 26,
+   "he": "וקדמוני עתידים להיות ירשה לעתיד (בראשית רבה),",
+   "literal": "and Kadmoni, are destined to be an inheritance in the future (Bereishit Rabbah),",
+   "note": ""
+  },
+  {
+   "id": "18_0.5",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 26,
+   "to": 33,
+   "he": "שנאמר: אדום ומואב משלוח ידם ובני עמון",
+   "literal": "as it is said: \"Edom and Moav, the stretch of their hand, and the children of Amon",
+   "note": ""
+  },
+  {
+   "id": "18_0.6",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 33,
+   "to": 36,
+   "he": "משמעתם (ישעיה י\"א):",
+   "literal": "their subjects\" (Yeshayahu 11).",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "ואת הרפאים. ארץ עוג,",
+   "literal": "And the Refaim. The land of Og,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 4,
+   "to": 12,
+   "he": "שנאמר בה: ההוא יקרא ארץ רפאים (דברים ג'):",
+   "literal": "of which it is said: \"It is called the land of Refaim\" (Devarim 3).",
+   "note": ""
+  }
+ ]
+}

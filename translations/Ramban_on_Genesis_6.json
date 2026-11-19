@@ -1,0 +1,4014 @@
+{
+ "ref": "Ramban on Genesis 6",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כי החל האדם לרב על פני",
+   "literal": "And it was when man began to multiply on the face of",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "האדמה כאשר הזכיר הכתוב נח ובניו ורצה",
+   "literal": "the ground — when the scripture mentioned Noach and his sons and wished",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "להתחיל בענין המבול,",
+   "literal": "to begin the matter of the Flood,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 17,
+   "to": 24,
+   "he": "אמר כי מיד כאשר החלו בני האדם",
+   "literal": "it said that immediately when people began",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 24,
+   "to": 27,
+   "he": "לרב החלו לחטא,",
+   "literal": "to multiply they began to sin,",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 27,
+   "to": 34,
+   "he": "ועמדו בחטאם ימים רבים עד שהיה נח",
+   "literal": "and they remained in their sin many days, until Noach was",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 34,
+   "to": 39,
+   "he": "בן ד' מאות ושמנים שנה,",
+   "literal": "four hundred and eighty years old,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 39,
+   "to": 46,
+   "he": "ואז גזר עליהם הקב\"ה שלא ידון רוחו",
+   "literal": "and then the Holy One, blessed be He, decreed upon them that His spirit would not contend",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 46,
+   "to": 53,
+   "he": "בהם לעולם אבל יאריך עוד להם שנים",
+   "literal": "with them forever, but He would yet extend years for them",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 53,
+   "to": 56,
+   "he": "עד שתמלא סאתם,",
+   "literal": "until their measure would be filled,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 60,
+   "he": "כי כן משפט האלהים:",
+   "literal": "for so is the judgment of God:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "בני האלהים בני השרים והשופטים,",
+   "literal": "The sons of God — the sons of the princes and the judges,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 5,
+   "to": 11,
+   "he": "לשון רש\"י (רש\"י על בראשית ו':ב'),",
+   "literal": "the language of Rashi (Rashi on Bereishit 6:2),",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 18,
+   "he": "וכך הוא בבראשית רבה (בראשית רבה כ\"ו:ה').",
+   "literal": "and so it is in Bereishit Rabbah (Bereishit Rabbah 26:5).",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 18,
+   "to": 25,
+   "he": "אם כן יספר הכתוב כי הדינין אשר",
+   "literal": "If so, the scripture relates that the judges, whose task",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 25,
+   "to": 28,
+   "he": "להם לעשות המשפט,",
+   "literal": "it is to do justice,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "בניהם עושים החמס בגלוי ואין מונע אותם.",
+   "literal": "their sons do violence openly and there is none who prevents them.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "כי טובות הנה – כמו \"כי תראה",
+   "literal": "That they were fair — like \"if you see",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "חמור שנאך\" (שמות כג ה),",
+   "literal": "the donkey of one who hates you\" (Shemot 23:5),",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 12,
+   "to": 19,
+   "he": "\"כי יקרא קן צפור לפניך\" (דברים כב",
+   "literal": "\"if a bird's nest chances before you\" (Devarim 22:",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 19,
+   "to": 26,
+   "he": "ו), כאשר הנה טובות יקחו אותן להם",
+   "literal": "6): when they are fair they take them for themselves",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 26,
+   "to": 33,
+   "he": "לנשים באנס. וספר הכתוב החמס ואמר עוד",
+   "literal": "as wives by force. And the scripture related the violence and said further",
+   "note": ""
+  },
+  {
+   "id": "1_1.5",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 33,
+   "to": 36,
+   "he": "\"מכל אשר בחרו\",",
+   "literal": "\"of all whom they chose,\"",
+   "note": ""
+  },
+  {
+   "id": "1_1.6",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 36,
+   "to": 39,
+   "he": "להכניס הנשואות לאחרים.",
+   "literal": "to include those married to others.",
+   "note": ""
+  },
+  {
+   "id": "1_1.7",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 39,
+   "to": 46,
+   "he": "אבל לא הזכיר הכתוב האסור בהם בפרוש,",
+   "literal": "But the scripture did not mention the prohibition regarding them explicitly,",
+   "note": ""
+  },
+  {
+   "id": "1_1.8",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 46,
+   "to": 53,
+   "he": "ולא נגזר עליהם הענש רק על החמס,",
+   "literal": "and the punishment was not decreed upon them except for the violence,",
+   "note": ""
+  },
+  {
+   "id": "1_1.9",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 53,
+   "to": 60,
+   "he": "לפי שהוא ענין משכל איננו צריך לתורה:",
+   "literal": "because it is a matter of reason; it does not need Torah:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "בשגם הוא בשר כמו בשגם בסגול,",
+   "literal": "Beshagam he is flesh — like \"beshegam\" with a segol,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 6,
+   "to": 13,
+   "he": "ופרש רש\"י (רש\"י על בראשית ו':ג') בשביל",
+   "literal": "and Rashi explained (Rashi on Bereishit 6:3): because",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 13,
+   "to": 20,
+   "he": "שגם זאת בו שהוא בשר ואף על",
+   "literal": "also this is in him, that he is flesh, and even",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 20,
+   "to": 25,
+   "he": "פי כן איננו נכנע מלפני,",
+   "literal": "so he does not submit before Me,",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 25,
+   "to": 32,
+   "he": "ומה אם יהיה אש או דבר קשה.",
+   "literal": "and what if he would be fire or a hard thing?",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 32,
+   "to": 38,
+   "he": "ואין בפרוש הזה טעם או ריח.",
+   "literal": "And there is in this explanation neither taste nor smell.",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 38,
+   "to": 45,
+   "he": "ורבי אברהם פרש כי יאמר לא יעמד",
+   "literal": "And Rabbi Avraham explained that it says: My spirit will not remain",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 45,
+   "to": 51,
+   "he": "רוחי באדם לעולם בעבור החמס הזה,",
+   "literal": "in man forever because of this violence,",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 51,
+   "to": 58,
+   "he": "ועוד בעבור שהאדם בשר ויגיע עד עת",
+   "literal": "and further because man is flesh and reaches a time",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 58,
+   "to": 65,
+   "he": "ויחסר. והנה הוא כמו גם בשהוא בשר.",
+   "literal": "and fails. And behold, it is like \"gam beshehu basar,\" also in that he is flesh.",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 65,
+   "to": 69,
+   "he": "ומה צרך לטענה הזאת,",
+   "literal": "And what need is there for this claim,",
+   "note": ""
+  },
+  {
+   "id": "2_0.11",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 69,
+   "to": 76,
+   "he": "וידוע כי בשר המה ונגזר עליהם המיתה,",
+   "literal": "when it is known that they are flesh and death was decreed upon them:",
+   "note": ""
+  },
+  {
+   "id": "2_0.12",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 76,
+   "to": 83,
+   "he": "\"כי עפר אתה ואל עפר תשוב\" (בראשית",
+   "literal": "\"for dust you are and to dust you shall return\" (Bereishit",
+   "note": ""
+  },
+  {
+   "id": "2_0.13",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 83,
+   "to": 90,
+   "he": "ג':י\"ט). והנכון בעיני כי יאמר לא יעמד",
+   "literal": "3:19). And what is correct in my eyes is that it says: My spirit will not remain",
+   "note": ""
+  },
+  {
+   "id": "2_0.14",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 90,
+   "to": 93,
+   "he": "רוחי באדם לעולם,",
+   "literal": "in man forever,",
+   "note": ""
+  },
+  {
+   "id": "2_0.15",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 93,
+   "to": 100,
+   "he": "בעבור שגם האדם הוא בשר ככל בשר",
+   "literal": "because also man is flesh like all flesh",
+   "note": ""
+  },
+  {
+   "id": "2_0.16",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 100,
+   "to": 106,
+   "he": "הרמש על הארץ בעוף ובבהמה ובחיה,",
+   "literal": "that creeps on the earth, among fowl and among cattle and among beasts,",
+   "note": ""
+  },
+  {
+   "id": "2_0.17",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 106,
+   "to": 112,
+   "he": "ואיננו ראוי להיות רוח אלהים בקרבו.",
+   "literal": "and he is not fit that the spirit of God be within him.",
+   "note": ""
+  },
+  {
+   "id": "2_0.18",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 112,
+   "to": 119,
+   "he": "והענין לומר כי האלהים עשה את האדם",
+   "literal": "And the matter is to say that God made man",
+   "note": ""
+  },
+  {
+   "id": "2_0.19",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 119,
+   "to": 126,
+   "he": "ישר, להיותו כמלאכי השרת בנפש שנתן בו,",
+   "literal": "upright, to be like the ministering angels in the soul that He put in him,",
+   "note": ""
+  },
+  {
+   "id": "2_0.20",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 126,
+   "to": 130,
+   "he": "והנה נמשך אחרי הבשר,",
+   "literal": "and behold, he was drawn after the flesh,",
+   "note": ""
+  },
+  {
+   "id": "2_0.21",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 130,
+   "to": 135,
+   "he": "ובתאוות הגופניות נמשל כבהמות נדמו,",
+   "literal": "and in bodily desires he is likened to the cattle; they became alike,",
+   "note": ""
+  },
+  {
+   "id": "2_0.22",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 135,
+   "to": 142,
+   "he": "ולכן לא ידון עוד רוח אלהים בקרבו,",
+   "literal": "and therefore the spirit of God will no longer remain within him,",
+   "note": ""
+  },
+  {
+   "id": "2_0.23",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 142,
+   "to": 147,
+   "he": "כי הוא גופני לא אלהי,",
+   "literal": "for he is bodily, not divine,",
+   "note": ""
+  },
+  {
+   "id": "2_0.24",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 147,
+   "to": 152,
+   "he": "אבל יאריך להם אם ישובו.",
+   "literal": "but He will be patient with them if they return.",
+   "note": ""
+  },
+  {
+   "id": "2_0.25",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 152,
+   "to": 159,
+   "he": "והנה זה כטעם \"ויזכר כי בשר המה",
+   "literal": "And behold, this is like the meaning of \"And He remembered that they are flesh,",
+   "note": ""
+  },
+  {
+   "id": "2_0.26",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 159,
+   "to": 166,
+   "he": "רוח הולך ולא ישוב\" (תהלים עח לט):",
+   "literal": "a wind that goes and does not return\" (Tehillim 78:39):",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "הנפלים לשון רש\"י (רש\"י על בראשית ו':ד'),",
+   "literal": "The Nefilim — the language of Rashi (Rashi on Bereishit 6:4):",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "על שם שנפלו והפילו את העולם,",
+   "literal": "on account that they fell and made the world fall,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 13,
+   "to": 19,
+   "he": "והוא בבראשית רבה (בראשית רבה כ\"ו:ז').",
+   "literal": "and it is in Bereishit Rabbah (Bereishit Rabbah 26:7).",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 19,
+   "to": 26,
+   "he": "ובעלי הלשון אמרו (הראב\"ע והרד\"ק) שנקראו כן",
+   "literal": "And the masters of the language said (Ibn Ezra and Radak) that they were called so",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 32,
+   "he": "בעבור שיפל לב אדם עליו מפחדם,",
+   "literal": "because a person's heart falls within him from fear of them,",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 32,
+   "to": 36,
+   "he": "וכן האימים (בראשית י\"ד:ה'):",
+   "literal": "and so the Eimim (Bereishit 14:5):",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בימים ההם לשון רש\"י (רש\"י על בראשית",
+   "literal": "In those days — the language of Rashi (Rashi on Bereishit",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "ו':ד'), בימי דור אנוש,",
+   "literal": "6:4): in the days of the generation of Enosh,",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "\"וגם אחרי כן\" שראו באבדן דור אנוש,",
+   "literal": "\"and also after that,\" that they saw the destruction of the generation of Enosh,",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 18,
+   "to": 24,
+   "he": "שעלה אוקינוס והציף שלישו של עולם,",
+   "literal": "that the ocean rose and flooded a third of the world,",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 24,
+   "to": 28,
+   "he": "ולא נכנעו ללמד מהם.",
+   "literal": "and they did not submit to learn from them.",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 28,
+   "to": 34,
+   "he": "ורבי אברהם פרש גם אחרי המבול,",
+   "literal": "And Rabbi Avraham explained: also after the Flood,",
+   "note": ""
+  },
+  {
+   "id": "3_1.6",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 34,
+   "to": 41,
+   "he": "כי בני ענק היו ממשפחת בני האלהים.",
+   "literal": "for the sons of Anak were of the family of the sons of God.",
+   "note": ""
+  },
+  {
+   "id": "3_1.7",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 41,
+   "to": 48,
+   "he": "ואם כן או תהיינה נשי בני נח",
+   "literal": "And if so, either the wives of the sons of Noach were",
+   "note": ""
+  },
+  {
+   "id": "3_1.8",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 48,
+   "to": 51,
+   "he": "מזרעם וידמו להם,",
+   "literal": "of their seed and resembled them,",
+   "note": ""
+  },
+  {
+   "id": "3_1.9",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 51,
+   "to": 58,
+   "he": "או שיודה במאמר (נדה סא) הדורש בעוג",
+   "literal": "or he admits to the saying (Niddah 61a) that expounds of Og",
+   "note": ""
+  },
+  {
+   "id": "3_1.10",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 58,
+   "to": 61,
+   "he": "שפלט מן המבול,",
+   "literal": "that he escaped from the Flood,",
+   "note": ""
+  },
+  {
+   "id": "3_1.11",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 61,
+   "to": 67,
+   "he": "ויוסיף הוא שנמלטו גם אחרים עמו.",
+   "literal": "and he adds that also others escaped with him.",
+   "note": ""
+  },
+  {
+   "id": "3_1.12",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 67,
+   "to": 74,
+   "he": "והנכון בעיני כי אדם ואשתו יקראו בני",
+   "literal": "And what is correct in my eyes is that Adam and his wife are called sons",
+   "note": ""
+  },
+  {
+   "id": "3_1.13",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 74,
+   "to": 81,
+   "he": "האלהים, בעבור שהיו מעשה ידיו והוא אביהם,",
+   "literal": "of God, because they were the work of His hands and He is their father;",
+   "note": ""
+  },
+  {
+   "id": "3_1.14",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 81,
+   "to": 85,
+   "he": "אין להם אב זולתו,",
+   "literal": "they have no father besides Him,",
+   "note": ""
+  },
+  {
+   "id": "3_1.15",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 85,
+   "to": 89,
+   "he": "והוא הוליד בנים רבים,",
+   "literal": "and he begot many sons,",
+   "note": ""
+  },
+  {
+   "id": "3_1.16",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 89,
+   "to": 95,
+   "he": "ככתוב (בראשית ה':ד') \"ויולד בנים ובנות\",",
+   "literal": "as is written (Bereishit 5:4) \"and he begot sons and daughters,\"",
+   "note": ""
+  },
+  {
+   "id": "3_1.17",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 95,
+   "to": 102,
+   "he": "והיו האנשים האלה הנולדים ראשונים מאב ואם",
+   "literal": "and these men, born first from father and mother,",
+   "note": ""
+  },
+  {
+   "id": "3_1.18",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 102,
+   "to": 107,
+   "he": "בשלמות גדולה מן הגבה והחזק,",
+   "literal": "were in great perfection of height and strength,",
+   "note": ""
+  },
+  {
+   "id": "3_1.19",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 107,
+   "to": 111,
+   "he": "כי נולדו בדמות אביהם,",
+   "literal": "for they were born in the likeness of their father,",
+   "note": ""
+  },
+  {
+   "id": "3_1.20",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 111,
+   "to": 118,
+   "he": "ככתוב בשת (בראשית ה':ג') \"ויולד בדמותו כצלמו\".",
+   "literal": "as is written of Shet (Bereishit 5:3) \"and he begot in his likeness, according to his image.\"",
+   "note": ""
+  },
+  {
+   "id": "3_1.21",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 118,
+   "to": 125,
+   "he": "ויתכן שהיו כל בני הקדמונים אדם שת",
+   "literal": "And it is possible that all the sons of the ancients, Adam, Shet,",
+   "note": ""
+  },
+  {
+   "id": "3_1.22",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 125,
+   "to": 129,
+   "he": "אנוש נקראים בני האלהים,",
+   "literal": "Enosh, are called sons of God,",
+   "note": ""
+  },
+  {
+   "id": "3_1.23",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 129,
+   "to": 136,
+   "he": "כי היו ג' האנשים האלה בדמות אלהים,",
+   "literal": "for these three men were in the likeness of God,",
+   "note": ""
+  },
+  {
+   "id": "3_1.24",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 136,
+   "to": 141,
+   "he": "ואז הוחל לעבד עבודה זרה,",
+   "literal": "and then they began to worship idolatry,",
+   "note": ""
+  },
+  {
+   "id": "3_1.25",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 141,
+   "to": 146,
+   "he": "והוחל לבא באנשים חלשה ורפיון.",
+   "literal": "and weakness and feebleness began to come upon people.",
+   "note": ""
+  },
+  {
+   "id": "3_1.26",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 146,
+   "to": 153,
+   "he": "וכך אמרו בבראשית רבה (בראשית רבה כ\"ד:ו')",
+   "literal": "And so they said in Bereishit Rabbah (Bereishit Rabbah 24:6):",
+   "note": ""
+  },
+  {
+   "id": "3_1.27",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 153,
+   "to": 157,
+   "he": "\"זה ספר תולדת אדם\",",
+   "literal": "\"This is the book of the generations of Adam,\"",
+   "note": ""
+  },
+  {
+   "id": "3_1.28",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 157,
+   "to": 160,
+   "he": "ואין הראשונים תולדות,",
+   "literal": "and the first ones are not generations,",
+   "note": ""
+  },
+  {
+   "id": "3_1.29",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 160,
+   "to": 163,
+   "he": "ומה הן אלוהות.",
+   "literal": "and what are they? Godlike.",
+   "note": ""
+  },
+  {
+   "id": "3_1.30",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 163,
+   "to": 168,
+   "he": "בעון קומי אבא כהן ברדלא,",
+   "literal": "Abba Kohen Bardela was asked before him:",
+   "note": ""
+  },
+  {
+   "id": "3_1.31",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 168,
+   "to": 171,
+   "he": "אדם שת אנוש,",
+   "literal": "Adam, Shet, Enosh —",
+   "note": ""
+  },
+  {
+   "id": "3_1.32",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 171,
+   "to": 174,
+   "he": "ושתק, אמר לון,",
+   "literal": "and he was silent; he said to them:",
+   "note": ""
+  },
+  {
+   "id": "3_1.33",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 174,
+   "to": 181,
+   "he": "עד כאן בצלם ובדמות מכאן ואילך קינן",
+   "literal": "until here in image and in likeness; from here on, Keinan —",
+   "note": ""
+  },
+  {
+   "id": "3_1.34",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 181,
+   "to": 188,
+   "he": "קנטרנין. וכאשר החל האדם לרב ונולדו להם",
+   "literal": "provokers. And when man began to multiply and there were born to them",
+   "note": ""
+  },
+  {
+   "id": "3_1.35",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 188,
+   "to": 195,
+   "he": "הבנות, היו אלה בני הראשונים בחזקם ולרוב",
+   "literal": "the daughters, these sons of the first ones in their strength and in the abundance",
+   "note": ""
+  },
+  {
+   "id": "3_1.36",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 195,
+   "to": 202,
+   "he": "תאותם היו בוחרים הנשים הטובות בעלות הקומה",
+   "literal": "of their desire would choose the fair women, possessed of stature",
+   "note": ""
+  },
+  {
+   "id": "3_1.37",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 202,
+   "to": 209,
+   "he": "והבריאות. וספר בתחלה (בראשית ו':ב') כי יקחו",
+   "literal": "and health. And it related at first (Bereishit 6:2) that they would take",
+   "note": ""
+  },
+  {
+   "id": "3_1.38",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 209,
+   "to": 213,
+   "he": "אותם לנשים דרך חמס,",
+   "literal": "them as wives by way of violence,",
+   "note": ""
+  },
+  {
+   "id": "3_1.39",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 213,
+   "to": 220,
+   "he": "ואחר כך ספר כי יבאו דרך זנות",
+   "literal": "and afterwards it related that they would come by way of harlotry",
+   "note": ""
+  },
+  {
+   "id": "3_1.40",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 220,
+   "to": 226,
+   "he": "אל בנות האדם שאינן באותה המעלה,",
+   "literal": "to the daughters of man, who are not of that rank,",
+   "note": ""
+  },
+  {
+   "id": "3_1.41",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 226,
+   "to": 233,
+   "he": "ולא יודע הדבר עד שיולידו להם בנים",
+   "literal": "and the thing would not be known until they bore them sons,",
+   "note": ""
+  },
+  {
+   "id": "3_1.42",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 233,
+   "to": 240,
+   "he": "ויכירו כי אינם מבני שאר האנשים רק",
+   "literal": "and they would recognize that they are not of the sons of other men, but",
+   "note": ""
+  },
+  {
+   "id": "3_1.43",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 240,
+   "to": 247,
+   "he": "לבני האלהים האלה נולדו שהם גדולים מאד,",
+   "literal": "to these sons of God they were born, for they are very great,",
+   "note": ""
+  },
+  {
+   "id": "3_1.44",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 247,
+   "to": 253,
+   "he": "אבל הם נופלים מאבותם בגבה וכח,",
+   "literal": "but they fall short of their fathers in height and strength,",
+   "note": ""
+  },
+  {
+   "id": "3_1.45",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 253,
+   "to": 260,
+   "he": "כלשון \"לא נפל אנכי מכם\" (איוב יב",
+   "literal": "like the expression \"I do not fall short of you\" (Iyov 12:",
+   "note": ""
+  },
+  {
+   "id": "3_1.46",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 260,
+   "to": 267,
+   "he": "ג), והמה גבורים כנגד שאר בני האדם.",
+   "literal": "3), and they are mighty compared to other people.",
+   "note": ""
+  },
+  {
+   "id": "3_1.47",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 267,
+   "to": 272,
+   "he": "ואמר שהיה זה בדורות הראשונים,",
+   "literal": "And it said that this was in the first generations,",
+   "note": ""
+  },
+  {
+   "id": "3_1.48",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 272,
+   "to": 279,
+   "he": "אשר היו נקראים \"בני האלהים\" בהיותם בתכלית",
+   "literal": "who were called \"sons of God\" when they were in the utmost",
+   "note": ""
+  },
+  {
+   "id": "3_1.49",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 279,
+   "to": 284,
+   "he": "השלמות שיולידו מבנות האדם נפילים,",
+   "literal": "perfection, that they begot from the daughters of man Nefilim,",
+   "note": ""
+  },
+  {
+   "id": "3_1.50",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 284,
+   "to": 287,
+   "he": "וגם אחרי כן,",
+   "literal": "and also after that,",
+   "note": ""
+  },
+  {
+   "id": "3_1.51",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 287,
+   "to": 293,
+   "he": "כי הנפילים עצמם יולידו נפילים מהם.",
+   "literal": "for the Nefilim themselves would beget Nefilim from them.",
+   "note": ""
+  },
+  {
+   "id": "3_1.52",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 293,
+   "to": 296,
+   "he": "ופרוש \"אשר מעולם\",",
+   "literal": "And the explanation of \"who were of old\":",
+   "note": ""
+  },
+  {
+   "id": "3_1.53",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 296,
+   "to": 303,
+   "he": "כי האנשים אחרי המבול כאשר יראו גבורים",
+   "literal": "that people after the Flood, when they would see mighty men,",
+   "note": ""
+  },
+  {
+   "id": "3_1.54",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 303,
+   "to": 310,
+   "he": "יזכירו אלה ויאמרו כבר היו גבורים מאלה",
+   "literal": "would mention these and say: There were already mightier than these",
+   "note": ""
+  },
+  {
+   "id": "3_1.55",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 310,
+   "to": 314,
+   "he": "לעולמים אשר היו לפנינו,",
+   "literal": "in the ages that were before us,",
+   "note": ""
+  },
+  {
+   "id": "3_1.56",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 314,
+   "to": 321,
+   "he": "והיו \"אנשי השם\" בכל הדורות אחרי כן.",
+   "literal": "and they were \"the men of renown\" in all the generations after that.",
+   "note": ""
+  },
+  {
+   "id": "3_1.57",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 321,
+   "to": 326,
+   "he": "וזה פשט הגון בפרשה הזאת.",
+   "literal": "And this is a fitting plain sense in this parashah.",
+   "note": ""
+  },
+  {
+   "id": "3_1.58",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 326,
+   "to": 333,
+   "he": "אבל המדרש אשר לרבי אליעזר הגדול בפרקיו,",
+   "literal": "But the Midrash of Rabbi Eliezer the Great in his chapters,",
+   "note": ""
+  },
+  {
+   "id": "3_1.59",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 333,
+   "to": 340,
+   "he": "על המלאכים שנפלו ממקום קדשתן מן השמים,",
+   "literal": "about the angels who fell from the place of their holiness from the heavens,",
+   "note": ""
+  },
+  {
+   "id": "3_1.60",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 340,
+   "to": 346,
+   "he": "והזכר בגמרא במסכת יומא (יומא ס\"ז),",
+   "literal": "and which is mentioned in the Gemara in tractate Yoma (Yoma 67b),",
+   "note": ""
+  },
+  {
+   "id": "3_1.61",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 346,
+   "to": 353,
+   "he": "הוא הנאות בלשון הכתוב יותר מן הכל.",
+   "literal": "it is the most fitting to the language of the scripture of all,",
+   "note": ""
+  },
+  {
+   "id": "3_1.62",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 353,
+   "to": 360,
+   "he": "אלא שיש צרך להאריך בסוד הענין ההוא:",
+   "literal": "except that there is need to lengthen in the secret of that matter:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וינחם ה' ויתעצב אל לבו דברה תורה",
+   "literal": "And Hashem regretted and was saddened to His heart — the Torah spoke",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "כלשון בני אדם.",
+   "literal": "in the language of people.",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 10,
+   "to": 17,
+   "he": "והענין כי מרו ועצבו את רוח קדשו",
+   "literal": "And the matter is that they rebelled and saddened His holy spirit",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 17,
+   "to": 21,
+   "he": "בפשעיהם. וענין \"אל לבו\",",
+   "literal": "with their transgressions. And the matter of \"to His heart\":",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "כי לא הגיד זה לנביא שלוח אליהם,",
+   "literal": "that He did not tell this to a prophet sent to them,",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 31,
+   "he": "וכן הלשון במחשב,",
+   "literal": "and so is the expression for thought,",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 31,
+   "to": 38,
+   "he": "כדרך \"לדבר אל לבי\" (בראשית כ\"ד:מ\"ה) וזולתו.",
+   "literal": "in the manner of \"to speak to my heart\" (Bereishit 24:45) and others.",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 38,
+   "to": 45,
+   "he": "ובבראשית רבה (בראשית רבה כ\"ז:ד') אמרו בזה",
+   "literal": "And in Bereishit Rabbah (Bereishit Rabbah 27:4) they said about this",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 45,
+   "to": 52,
+   "he": "ענין נכבד במשל שהביאו מן הסרסור והאדריכל,",
+   "literal": "an honored matter, in a parable that they brought of the broker and the architect,",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 52,
+   "to": 58,
+   "he": "והוא סוד גדול לא נתן לכתב,",
+   "literal": "and it is a great secret not given to be written,",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 58,
+   "to": 65,
+   "he": "והיודעו יתבונן למה אמר בכאן שם המיחד",
+   "literal": "and one who knows it will contemplate why it said here the unique Name,",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 65,
+   "to": 71,
+   "he": "ובכל הפרשה וענין המבול שם אלהים:",
+   "literal": "and in all the parashah and the matter of the Flood the name Elohim:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם ונח מצא חן בעיני ה' שהיו",
+   "literal": "And the meaning of \"And Noach found favor in the eyes of Hashem\" — that",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 12,
+   "he": "כל מעשיו לפניו נאים ונעימים.",
+   "literal": "all his deeds before Him were pleasing and pleasant.",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 12,
+   "to": 19,
+   "he": "וכן \"כי מצאת חן בעיני ואדעך בשם\"",
+   "literal": "And so \"for you have found favor in My eyes and I know you by name\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 19,
+   "to": 22,
+   "he": "(שמות לג יז),",
+   "literal": "(Shemot 33:17),",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 22,
+   "to": 29,
+   "he": "כדרך \"ויתן חנו בעיני שר בית הסהר\"",
+   "literal": "in the manner of \"and He gave him favor in the eyes of the officer of the prison\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 29,
+   "to": 36,
+   "he": "(בראשית ל\"ט:כ\"א), \"ותהי אסתר נשאת חן בעיני",
+   "literal": "(Bereishit 39:21), \"and Esther was gaining favor in the eyes",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 36,
+   "to": 41,
+   "he": "כל ראיה\" (אסתר ב טו).",
+   "literal": "of all who saw her\" (Esther 2:15).",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 41,
+   "to": 48,
+   "he": "והזכיר זה כנגד מה שאמר בדורו שהיו",
+   "literal": "And it mentioned this corresponding to what it said of his generation, that",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 48,
+   "to": 53,
+   "he": "כל מעשיהם לעצבון לפניו יתברך,",
+   "literal": "all their deeds were for sadness before Him, may He be blessed,",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 53,
+   "to": 58,
+   "he": "ואמר בו שהיה לחן בעיניו,",
+   "literal": "and it said of him that he was for favor in His eyes,",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 58,
+   "to": 65,
+   "he": "ואחר כן ספר מדוע היה טוב לפני",
+   "literal": "and afterwards it related why he was good before",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 65,
+   "to": 70,
+   "he": "האלהים, כי היה צדיק תמים:",
+   "literal": "God, for he was righteous, perfect:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אלה תולדות נח טעמו פרשו בו (הראב\"ע",
+   "literal": "These are the generations of Noach — its meaning, they explained (Ibn Ezra",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "והרד\"ק) קורותיו, כטעם \"מה ילד יום\" (משלי",
+   "literal": "and Radak): his happenings, like the meaning of \"what a day will bring forth\" (Mishlei",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "כז א), וירמז אל כל הפרשה.",
+   "literal": "27:1), and it hints at the whole parashah.",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 20,
+   "to": 23,
+   "he": "ואינו נכון בעיני,",
+   "literal": "And it is not correct in my eyes,",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 23,
+   "to": 28,
+   "he": "כי אין קורות האדם תולדותיו.",
+   "literal": "for the happenings of a person are not his generations.",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 31,
+   "he": "והנכון שהוא כמשמעו,",
+   "literal": "And what is correct is that it is as its meaning,",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 31,
+   "to": 38,
+   "he": "כמו \"אלה תולדות בני נח\" (בראשית י':א'),",
+   "literal": "like \"these are the generations of the sons of Noach\" (Bereishit 10:1),",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 38,
+   "to": 43,
+   "he": "\"ואלה תולדות ישמעאל\" (בראשית כ\"ה:י\"ב),",
+   "literal": "\"and these are the generations of Yishmael\" (Bereishit 25:12);",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 43,
+   "to": 50,
+   "he": "יאמר אלה תולדות נח שם חם ויפת,",
+   "literal": "it says: these are the generations of Noach: Shem, Cham and Yefet,",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 50,
+   "to": 57,
+   "he": "אבל החזיר \"ויולד נח\" בעבור שהפסיק ואמר",
+   "literal": "but it repeated \"and Noach begot\" because it interrupted and said",
+   "note": ""
+  },
+  {
+   "id": "8_0.10",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 57,
+   "to": 62,
+   "he": "\"נח איש צדיק תמים היה\",",
+   "literal": "\"Noach was a righteous man, perfect,\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.11",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 62,
+   "to": 66,
+   "he": "להודיע למה צוהו בתבה.",
+   "literal": "to make known why He commanded him concerning the ark.",
+   "note": ""
+  },
+  {
+   "id": "8_0.12",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 66,
+   "to": 73,
+   "he": "ואף על פי שכבר אמר למעלה (ה",
+   "literal": "And even though it already said above (5:",
+   "note": ""
+  },
+  {
+   "id": "8_0.13",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 73,
+   "to": 80,
+   "he": "לב) \"ויהי נח בן חמש מאות שנה",
+   "literal": "32) \"And Noach was five hundred years old,",
+   "note": ""
+  },
+  {
+   "id": "8_0.14",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 80,
+   "to": 87,
+   "he": "ויולד נח את שם את חם ואת",
+   "literal": "and Noach begot Shem, Cham and",
+   "note": ""
+  },
+  {
+   "id": "8_0.15",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 87,
+   "to": 92,
+   "he": "יפת\", חזר להזכירם פעם אחרת,",
+   "literal": "Yefet,\" it repeated to mention them another time,",
+   "note": ""
+  },
+  {
+   "id": "8_0.16",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 92,
+   "to": 99,
+   "he": "להגיד כי לא היה ככל אבותיו שיולידו",
+   "literal": "to tell that he was not like all his fathers, who begot",
+   "note": ""
+  },
+  {
+   "id": "8_0.17",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 99,
+   "to": 105,
+   "he": "בנות ובנים. וזה טעם \"שלשה בנים\",",
+   "literal": "daughters and sons. And this is the meaning of \"three sons,\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.18",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 105,
+   "to": 112,
+   "he": "כי יזכיר מספרם לאמר כי אלה שלשה",
+   "literal": "for it mentions their number to say that these three",
+   "note": ""
+  },
+  {
+   "id": "8_0.19",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 112,
+   "to": 117,
+   "he": "לבדם היו תולדותיו ונצלו בזכותו,",
+   "literal": "alone were his generations and were saved in his merit,",
+   "note": ""
+  },
+  {
+   "id": "8_0.20",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 117,
+   "to": 121,
+   "he": "ומאלה נפצה כל הארץ:",
+   "literal": "and from these the whole earth was spread out:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "איש צדיק תמים היה יזכיר הכתוב שהיה",
+   "literal": "A righteous man, perfect he was — the scripture mentions that he was",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "זכאי ושלם בצדקו,",
+   "literal": "innocent and complete in his righteousness,",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 10,
+   "to": 15,
+   "he": "להודיע שראוי להנצל מן המבול,",
+   "literal": "to make known that he was fit to be saved from the Flood,",
+   "note": ""
+  },
+  {
+   "id": "8_1.3",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 15,
+   "to": 22,
+   "he": "שאין לו ענש כלל כי הוא תמים",
+   "literal": "for he has no punishment at all, for he is perfect",
+   "note": ""
+  },
+  {
+   "id": "8_1.4",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 22,
+   "to": 28,
+   "he": "בצדק, כי הצדיק הוא הזכאי בדין,",
+   "literal": "in righteousness, for the righteous one is the one innocent in judgment,",
+   "note": ""
+  },
+  {
+   "id": "8_1.5",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "הפך הרשע, כמו שאמר \"והצדיקו את הצדיק",
+   "literal": "the opposite of the wicked, as it said \"and they shall declare the righteous righteous",
+   "note": ""
+  },
+  {
+   "id": "8_1.6",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 35,
+   "to": 41,
+   "he": "והרשיעו את הרשע\" (דברים כה א),",
+   "literal": "and declare the wicked wicked\" (Devarim 25:1),",
+   "note": ""
+  },
+  {
+   "id": "8_1.7",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 41,
+   "to": 48,
+   "he": "וכן \"ואתה צדיק על כל הבא עלינו",
+   "literal": "and so \"And You are righteous in all that came upon us,",
+   "note": ""
+  },
+  {
+   "id": "8_1.8",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 48,
+   "to": 54,
+   "he": "כי אמת עשית\" (נחמיה ט לג),",
+   "literal": "for You have done truth\" (Nechemyah 9:33),",
+   "note": ""
+  },
+  {
+   "id": "8_1.9",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 54,
+   "to": 61,
+   "he": "וכן \"בצדק תשפט עמיתך\" (ויקרא יט טו).",
+   "literal": "and so \"in righteousness you shall judge your fellow\" (Vayikra 19:15).",
+   "note": ""
+  },
+  {
+   "id": "8_1.10",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 61,
+   "to": 68,
+   "he": "אבל באברהם שאמר (בראשית י\"ח:י\"ט) \"לעשות צדקה",
+   "literal": "But with Avraham, of whom it said (Bereishit 18:19) \"to do charity",
+   "note": ""
+  },
+  {
+   "id": "8_1.11",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 68,
+   "to": 75,
+   "he": "ומשפט\", שבח אותו בצדק שהוא המשפט וברחמים",
+   "literal": "and justice,\" it praised him in righteousness, which is justice, and in mercy,",
+   "note": ""
+  },
+  {
+   "id": "8_1.12",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 75,
+   "to": 82,
+   "he": "שהיא הצדקה. ורבי אברהם אמר (אבן עזרא",
+   "literal": "which is charity. And Rabbi Avraham said (Ibn Ezra",
+   "note": ""
+  },
+  {
+   "id": "8_1.13",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 82,
+   "to": 89,
+   "he": "על בראשית ו':ט') צדיק במעשיו תמים בלבו,",
+   "literal": "on Bereishit 6:9): righteous in his deeds, perfect in his heart,",
+   "note": ""
+  },
+  {
+   "id": "8_1.14",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 89,
+   "to": 96,
+   "he": "וכתיב (יחזקאל כח טו) \"תמים אתה בדרכיך\",",
+   "literal": "and it is written (Yechezkel 28:15) \"you were perfect in your ways,\"",
+   "note": ""
+  },
+  {
+   "id": "8_1.15",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 96,
+   "to": 101,
+   "he": "ואחר שאמר שהוא איש צדיק,",
+   "literal": "and after it said that he was a righteous man,",
+   "note": ""
+  },
+  {
+   "id": "8_1.16",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 101,
+   "to": 108,
+   "he": "כי איננו איש חמס ומשחית דרכו כבני",
+   "literal": "for he is not a man of violence and corrupting his way like the people",
+   "note": ""
+  },
+  {
+   "id": "8_1.17",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 108,
+   "to": 115,
+   "he": "דורו החיבים, אמר שהיה מתהלך את השם",
+   "literal": "of his generation, who were guilty, it said that he walked with the",
+   "note": ""
+  },
+  {
+   "id": "8_1.18",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 115,
+   "to": 119,
+   "he": "הנכבד ליראה אותו לבדו,",
+   "literal": "honored Name, to fear Him alone,",
+   "note": ""
+  },
+  {
+   "id": "8_1.19",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 119,
+   "to": 126,
+   "he": "איננו נפתה אחרי הוברי שמים ומנחש ועונן,",
+   "literal": "he is not enticed after the star-gazers and the diviner and the soothsayer,",
+   "note": ""
+  },
+  {
+   "id": "8_1.20",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 126,
+   "to": 131,
+   "he": "וכל שכן אחרי עבודה זרה,",
+   "literal": "and all the more so after idolatry,",
+   "note": ""
+  },
+  {
+   "id": "8_1.21",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 131,
+   "to": 135,
+   "he": "ואיננו שומע להם כלל,",
+   "literal": "and he does not listen to them at all,",
+   "note": ""
+  },
+  {
+   "id": "8_1.22",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 135,
+   "to": 142,
+   "he": "רק בשם לבדו הוא דבק תמיד והולך",
+   "literal": "but to Hashem alone he clings always, and goes",
+   "note": ""
+  },
+  {
+   "id": "8_1.23",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 142,
+   "to": 149,
+   "he": "בדרך אשר בחר השם או אשר יורה",
+   "literal": "in the way that Hashem chose or that He would teach",
+   "note": ""
+  },
+  {
+   "id": "8_1.24",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 149,
+   "to": 153,
+   "he": "אותו, כי נביא היה,",
+   "literal": "him, for he was a prophet,",
+   "note": ""
+  },
+  {
+   "id": "8_1.25",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 153,
+   "to": 160,
+   "he": "וזה כטעם \"אחרי ה' אלהיכם תלכו ואתו",
+   "literal": "and this is like the meaning of \"After Hashem your God you shall walk, and Him",
+   "note": ""
+  },
+  {
+   "id": "8_1.26",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 160,
+   "to": 167,
+   "he": "תיראו\" (דברים יג ה) הנאמר בהרחקת המתנבא",
+   "literal": "you shall fear\" (Devarim 13:5), said regarding distancing the one who prophesies",
+   "note": ""
+  },
+  {
+   "id": "8_1.27",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 167,
+   "to": 173,
+   "he": "לעבד עבודה זרה ונותן אות ומופת,",
+   "literal": "to worship idolatry and gives a sign and a wonder,",
+   "note": ""
+  },
+  {
+   "id": "8_1.28",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 173,
+   "to": 180,
+   "he": "כאשר אפרש, ועוד אזכיר זה בפסוק \"התהלך",
+   "literal": "as I will explain, and I will further mention this in the verse \"Walk",
+   "note": ""
+  },
+  {
+   "id": "8_1.29",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 180,
+   "to": 187,
+   "he": "לפני והיה תמים\" (בראשית י\"ז:א') אם יהיה",
+   "literal": "before Me and be perfect\" (Bereishit 17:1), if he will be",
+   "note": ""
+  },
+  {
+   "id": "8_1.30",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 187,
+   "to": 190,
+   "he": "תמים דעות עמי.",
+   "literal": "perfect in opinions with Me.",
+   "note": ""
+  },
+  {
+   "id": "8_1.31",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 190,
+   "to": 197,
+   "he": "והנה אחר שהיה נח צדיק ואיננו ראוי",
+   "literal": "And behold, since Noach was righteous and not fit",
+   "note": ""
+  },
+  {
+   "id": "8_1.32",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 197,
+   "to": 204,
+   "he": "לענש, גם בניו וביתו ראויים להנצל בזכותו,",
+   "literal": "for punishment, also his sons and his household are fit to be saved in his merit,",
+   "note": ""
+  },
+  {
+   "id": "8_1.33",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 204,
+   "to": 211,
+   "he": "כי היה ענש עליו אם יכרת זרעו.",
+   "literal": "for it would be a punishment upon him if his seed were cut off.",
+   "note": ""
+  },
+  {
+   "id": "8_1.34",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 211,
+   "to": 218,
+   "he": "או יאמר כי הוא צדיק שלם וגם",
+   "literal": "Or it says that he is a complete righteous one, and also",
+   "note": ""
+  },
+  {
+   "id": "8_1.35",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 218,
+   "to": 224,
+   "he": "בניו וביתו צדיקים כי הוא למדם,",
+   "literal": "his sons and his household are righteous, for he taught them,",
+   "note": ""
+  },
+  {
+   "id": "8_1.36",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 224,
+   "to": 231,
+   "he": "כענין שכתוב (בראשית י\"ח:י\"ט) \"כי ידעתיו למען",
+   "literal": "like the matter that is written (Bereishit 18:19) \"for I have known him, in order",
+   "note": ""
+  },
+  {
+   "id": "8_1.37",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 231,
+   "to": 237,
+   "he": "אשר יצוה את בניו ואת ביתו\":",
+   "literal": "that he command his sons and his household\":",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "בדורותיו יש מרבותינו שדרשוהו לטובה,",
+   "literal": "In his generations — there are some of our Rabbis who expounded it favorably:",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 5,
+   "to": 12,
+   "he": "כל שכן אם היה בדור של צדיקים,",
+   "literal": "all the more so had he been in a generation of righteous ones,",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 12,
+   "to": 15,
+   "he": "ויש שדורשין לגנאי,",
+   "literal": "and there are those who expound it disparagingly,",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 15,
+   "to": 21,
+   "he": "לשון רש\"י (רש\"י על בראשית ו':ט').",
+   "literal": "the language of Rashi (Rashi on Bereishit 6:9).",
+   "note": ""
+  },
+  {
+   "id": "8_2.4",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "והנכון בעיני לפי הפשט כי טעמו לומר",
+   "literal": "And what is correct in my eyes according to the plain sense is that its meaning is to say",
+   "note": ""
+  },
+  {
+   "id": "8_2.5",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 28,
+   "to": 33,
+   "he": "שהוא לבדו הצדיק בדורות ההם,",
+   "literal": "that he alone was the righteous one in those generations,",
+   "note": ""
+  },
+  {
+   "id": "8_2.6",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 33,
+   "to": 39,
+   "he": "אין בדורותיו צדיק ולא תמים זולתו.",
+   "literal": "there is not in his generations one righteous and not one perfect besides him.",
+   "note": ""
+  },
+  {
+   "id": "8_2.7",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 39,
+   "to": 46,
+   "he": "וכן \"כי אתך ראיתי צדיק לפני בדור",
+   "literal": "And so \"for you I have seen righteous before Me in this",
+   "note": ""
+  },
+  {
+   "id": "8_2.8",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 46,
+   "to": 49,
+   "he": "הזה\" (בראשית ז':א'),",
+   "literal": "generation\" (Bereishit 7:1),",
+   "note": ""
+  },
+  {
+   "id": "8_2.9",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 49,
+   "to": 54,
+   "he": "שאין אחר בדור ראוי להנצל.",
+   "literal": "that there is no other in the generation fit to be saved.",
+   "note": ""
+  },
+  {
+   "id": "8_2.10",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 54,
+   "to": 61,
+   "he": "ואמר \"בדורותיו\" כי דורות רבים עברו מעת",
+   "literal": "And it said \"in his generations,\" for many generations passed from the time",
+   "note": ""
+  },
+  {
+   "id": "8_2.11",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 61,
+   "to": 66,
+   "he": "שהשחיתו, ואין צדיק בארץ בלתו.",
+   "literal": "that they corrupted, and there was no righteous one on the earth but him.",
+   "note": ""
+  },
+  {
+   "id": "8_2.12",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 66,
+   "to": 72,
+   "he": "ואל יקשה עליך דבר רבותינו במתושלח,",
+   "literal": "And let not the word of our Rabbis about Metushelach be difficult for you,",
+   "note": ""
+  },
+  {
+   "id": "8_2.13",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 72,
+   "to": 79,
+   "he": "כי הכתוב לא יספר רק שאין צדיק",
+   "literal": "for the scripture relates only that there is no righteous one",
+   "note": ""
+  },
+  {
+   "id": "8_2.14",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 79,
+   "to": 86,
+   "he": "ראוי להנצל מן המבול מכל הדורות ההם:",
+   "literal": "fit to be saved from the Flood of all those generations:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "את שם את חם ואת יפת הנראה",
+   "literal": "Shem, Cham and Yefet — what appears",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "אלי כי יפת הוא הגדול,",
+   "literal": "to me is that Yefet is the eldest,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 12,
+   "to": 18,
+   "he": "שנאמר (בראשית י':כ\"א) \"אחי יפת הגדול\",",
+   "literal": "as it is said (Bereishit 10:21) \"the brother of Yefet the elder,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 18,
+   "to": 21,
+   "he": "וכן ימנם כתולדתם,",
+   "literal": "and so it counts them according to their birth,",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 27,
+   "he": "בני יפת תחלה (שם שם ב),",
+   "literal": "the sons of Yefet first (there 2),",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 27,
+   "to": 31,
+   "he": "וחם הוא הקטן בכלם,",
+   "literal": "and Cham is the youngest of them all,",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 31,
+   "to": 38,
+   "he": "כאשר אמר (שם ט כד) \"וידע את",
+   "literal": "as it said (there 9:24) \"and he knew what",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 38,
+   "to": 43,
+   "he": "אשר עשה לו בנו הקטן\",",
+   "literal": "his youngest son had done to him,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 43,
+   "to": 48,
+   "he": "אבל הקדים שם בעבור מעלתו,",
+   "literal": "but it put Shem first because of his rank,",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 48,
+   "to": 51,
+   "he": "והזכיר חם אחריו,",
+   "literal": "and mentioned Cham after him,",
+   "note": ""
+  },
+  {
+   "id": "9_0.10",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 51,
+   "to": 54,
+   "he": "כי כן נולדו,",
+   "literal": "for so they were born,",
+   "note": ""
+  },
+  {
+   "id": "9_0.11",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 54,
+   "to": 57,
+   "he": "והנה נתאחר יפת.",
+   "literal": "and behold, Yefet was put last.",
+   "note": ""
+  },
+  {
+   "id": "9_0.12",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 57,
+   "to": 64,
+   "he": "ולא רצה הכתוב לומר \"שם ויפת וחם\",",
+   "literal": "And the scripture did not want to say \"Shem and Yefet and Cham,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.13",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 64,
+   "to": 71,
+   "he": "כי היו כלם נזכרים שלא כסדר תולדתם,",
+   "literal": "for then all of them would be mentioned not in the order of their birth,",
+   "note": ""
+  },
+  {
+   "id": "9_0.14",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 71,
+   "to": 77,
+   "he": "ואין ליפת מעלה שיבטל הסדר בעבורו,",
+   "literal": "and Yefet has no rank that the order should be cancelled for him,",
+   "note": ""
+  },
+  {
+   "id": "9_0.15",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 77,
+   "to": 84,
+   "he": "אבל שם הקדים אותו בעבור מעלתו אף",
+   "literal": "but Shem it put first because of his rank, even",
+   "note": ""
+  },
+  {
+   "id": "9_0.16",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 84,
+   "to": 91,
+   "he": "על פי שהוא מאחר בספור התולדות (בראשית",
+   "literal": "though he is later in the account of the generations (Bereishit",
+   "note": ""
+  },
+  {
+   "id": "9_0.17",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 91,
+   "to": 98,
+   "he": "י':כ\"א), וכן \"בני אברהם יצחק וישמעאל\" (דהי\"א",
+   "literal": "10:21); and so \"the sons of Avraham: Yitzchak and Yishmael\" (Divrei HaYamim I",
+   "note": ""
+  },
+  {
+   "id": "9_0.18",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 98,
+   "to": 105,
+   "he": "א כח), וכן \"ואתן ליצחק את יעקב",
+   "literal": "1:28), and so \"and I gave to Yitzchak Yaakov",
+   "note": ""
+  },
+  {
+   "id": "9_0.19",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 105,
+   "to": 110,
+   "he": "ואת עשו\" (יהושע כד ד):",
+   "literal": "and Esav\" (Yehoshua 24:4):",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "כי השחית כל בשר את דרכו אם",
+   "literal": "For all flesh had corrupted its way — if",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "נפרש כל בשר כמשמעו,",
+   "literal": "we explain \"all flesh\" as its meaning,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 11,
+   "to": 18,
+   "he": "ונאמר שאפלו בהמה וחיה ועוף השחיתו דרכם",
+   "literal": "and say that even cattle and beast and fowl corrupted their way",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 18,
+   "to": 21,
+   "he": "להזקק לשאינן מינן,",
+   "literal": "to mate with those not of their kind,",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "כמו שפרש רש\"י (רש\"י על בראשית ו':י\"ב),",
+   "literal": "as Rashi explained (Rashi on Bereishit 6:12),",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 34,
+   "he": "נאמר \"כי מלאה הארץ חמס מפניהם\",",
+   "literal": "we will say \"for the earth is filled with violence because of them,\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 34,
+   "to": 40,
+   "he": "לא מפני כלם אלא מפני מקצתם,",
+   "literal": "not because of all of them but because of some of them,",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 40,
+   "to": 44,
+   "he": "וספר ענש האדם לבדו.",
+   "literal": "and it related the punishment of man alone.",
+   "note": ""
+  },
+  {
+   "id": "11_0.8",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 44,
+   "to": 51,
+   "he": "או שנאמר שלא שמרו גם בזה תולדתם,",
+   "literal": "Or we will say that they did not keep in this too their nature,",
+   "note": ""
+  },
+  {
+   "id": "11_0.9",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 51,
+   "to": 58,
+   "he": "והיתה כל הבהמה טורפת וכל העוף דורס,",
+   "literal": "and all the cattle were tearing prey and all the fowl mauling,",
+   "note": ""
+  },
+  {
+   "id": "11_0.10",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 58,
+   "to": 63,
+   "he": "והנה גם הם עושים חמס.",
+   "literal": "and behold, they too do violence.",
+   "note": ""
+  },
+  {
+   "id": "11_0.11",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 63,
+   "to": 70,
+   "he": "ועל דרך הפשט \"כל בשר\" זה כל",
+   "literal": "And by way of the plain sense, \"all flesh\" — this is all",
+   "note": ""
+  },
+  {
+   "id": "11_0.12",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 70,
+   "to": 77,
+   "he": "האדם, ולמטה יפרש \"כל בשר אשר בו",
+   "literal": "mankind, and below it will explain \"all flesh in which is",
+   "note": ""
+  },
+  {
+   "id": "11_0.13",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 77,
+   "to": 84,
+   "he": "רוח חיים\" (בראשית ז':ט\"ו) \"ומכל החי מכל",
+   "literal": "the breath of life\" (Bereishit 7:15), \"and of every living thing of all",
+   "note": ""
+  },
+  {
+   "id": "11_0.14",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 84,
+   "to": 87,
+   "he": "בשר\" (בראשית ו':י\"ט),",
+   "literal": "flesh\" (Bereishit 6:19),",
+   "note": ""
+  },
+  {
+   "id": "11_0.15",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 87,
+   "to": 90,
+   "he": "כל חי בגוף,",
+   "literal": "everything alive in a body,",
+   "note": ""
+  },
+  {
+   "id": "11_0.16",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 90,
+   "to": 96,
+   "he": "אבל בכאן \"כל בשר\" כל האדם,",
+   "literal": "but here \"all flesh\" is all mankind,",
+   "note": ""
+  },
+  {
+   "id": "11_0.17",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 96,
+   "to": 103,
+   "he": "וכן \"יבוא כל בשר להשתחות לפני\" (ישעיהו",
+   "literal": "and so \"all flesh will come to bow before Me\" (Yeshayahu",
+   "note": ""
+  },
+  {
+   "id": "11_0.18",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 103,
+   "to": 110,
+   "he": "סו כג) וכן \"בשר כי יהיה בערו\"",
+   "literal": "66:23), and so \"flesh, when there will be in its skin\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.19",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 110,
+   "to": 113,
+   "he": "(ויקרא יג כד):",
+   "literal": "(Vayikra 13:24):",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "חמס הוא הגזל והעשק,",
+   "literal": "Violence — it is the robbery and the oppression,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 4,
+   "to": 11,
+   "he": "ונתן לנח הטעם בחמס ולא הזכיר השחתת",
+   "literal": "and He gave Noach the reason as violence and did not mention the corruption",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 11,
+   "to": 18,
+   "he": "הדרך, כי החמס הוא החטא הידוע והמפרסם.",
+   "literal": "of the way, for the violence is the sin known and publicized.",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 18,
+   "to": 25,
+   "he": "ורבותינו אמרו (סנהדרין קח) שעליו נתחתם גזר",
+   "literal": "And our Rabbis said (Sanhedrin 108a) that on it their decree",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 25,
+   "to": 31,
+   "he": "דינם. והטעם מפני שהוא מצוה משכלת,",
+   "literal": "of judgment was sealed. And the reason is because it is a rational mitzvah;",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 31,
+   "to": 37,
+   "he": "אין להם בה צרך לנביא מזהיר.",
+   "literal": "they have no need in it for a warning prophet.",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 37,
+   "to": 42,
+   "he": "ועוד שהוא רע לשמים ולבריות.",
+   "literal": "And further, that it is evil to Heaven and to the creatures.",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 51,
+   "he": "והנה הודיע לנח החטא שעליו בא הקץ הגיע הצפירה:",
+   "literal": "And behold, He made known to Noach the sin for which the end came, the doom arrived:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "והנני משחיתם את הארץ כמו מן הארץ,",
+   "literal": "And behold I am destroying them et the earth — like \"from the earth,\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "וכן \"כצאתי את העיר\" (שמות ט כט),",
+   "literal": "and so \"when I go out et the city\" (Shemot 9:29),",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "\"חלה את רגליו\" (מלכים א טו כג).",
+   "literal": "\"he was ill et his feet\" (Melakhim I 15:23).",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 21,
+   "to": 27,
+   "he": "דבר אחר \"את הארץ\" עם הארץ,",
+   "literal": "Another explanation: \"et the earth\" — with the earth,",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 27,
+   "to": 33,
+   "he": "שאף שלשה טפחים של מחרשה נמוחו,",
+   "literal": "for even three handbreadths of the plowshare were wiped away,",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 33,
+   "to": 40,
+   "he": "לשון רש\"י (רש\"י על בראשית ו':י\"ג) מבראשית",
+   "literal": "the language of Rashi (Rashi on Bereishit 6:13) from Bereishit",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 40,
+   "to": 44,
+   "he": "רבה (בראשית רבה ל\"א:ז').",
+   "literal": "Rabbah (Bereishit Rabbah 31:7).",
+   "note": ""
+  },
+  {
+   "id": "12_1.7",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 44,
+   "to": 51,
+   "he": "ורבי אברהם אמר (אבן עזרא על בראשית",
+   "literal": "And Rabbi Avraham said (Ibn Ezra on Bereishit",
+   "note": ""
+  },
+  {
+   "id": "12_1.8",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 51,
+   "to": 58,
+   "he": "ו':י\"ג) שמלת \"משחיתם\" מושכת עצמה ואחרת עמה,",
+   "literal": "6:13) that the word \"destroying them\" draws itself and another with it:",
+   "note": ""
+  },
+  {
+   "id": "12_1.9",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 58,
+   "to": 63,
+   "he": "והנני משחיתם ומשחית את הארץ.",
+   "literal": "and behold I am destroying them and destroying the earth.",
+   "note": ""
+  },
+  {
+   "id": "12_1.10",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "ועל דרך האמת הוא כמו \"את השמים",
+   "literal": "And by the way of truth it is like \"et the heavens",
+   "note": ""
+  },
+  {
+   "id": "12_1.11",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "ואת הארץ\", כי הארץ תהיה בהשחתה שבהשחתת",
+   "literal": "and et the earth,\" for the earth will be in destruction, that with the destruction of",
+   "note": ""
+  },
+  {
+   "id": "12_1.12",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 77,
+   "to": 84,
+   "he": "הארץ ישחתו, והנם נשחתים בעולם הבא כדרך",
+   "literal": "the earth they will be destroyed, and behold they are destroyed in the World to Come, in the manner of",
+   "note": ""
+  },
+  {
+   "id": "12_1.13",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 84,
+   "to": 89,
+   "he": "\"ויתעצב אל לבו\" (בראשית ו':ו'),",
+   "literal": "\"and He was saddened to His heart\" (Bereishit 6:6),",
+   "note": ""
+  },
+  {
+   "id": "12_1.14",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 89,
+   "to": 96,
+   "he": "ולזה רמזו בבראשית רבה (בראשית רבה ל\"א:ז')",
+   "literal": "and to this they hinted in Bereishit Rabbah (Bereishit Rabbah 31:7):",
+   "note": ""
+  },
+  {
+   "id": "12_1.15",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 96,
+   "to": 101,
+   "he": "לבן אדון שהיתה לו מניקה,",
+   "literal": "to the son of a lord who had a nurse;",
+   "note": ""
+  },
+  {
+   "id": "12_1.16",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 101,
+   "to": 109,
+   "he": "כל זמן שהיה סורח היתה מניקתו נרדית וכו':",
+   "literal": "every time he would misbehave, his nurse would be chastised, etc.:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואני הנני מביא את המבול הנני מסכים",
+   "literal": "And I, behold I am bringing the Flood — behold I agree",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "עם אותן שאמרו לפני \"מה אנוש כי",
+   "literal": "with those who said before Me \"What is man that",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 18,
+   "he": "תזכרנו\" (תהלים ח ה),",
+   "literal": "You remember him\" (Tehillim 8:5),",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 18,
+   "to": 25,
+   "he": "לשון רש\"י (רש\"י על בראשית ו':י\"ז) מבראשית",
+   "literal": "the language of Rashi (Rashi on Bereishit 6:17) from Bereishit",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 25,
+   "to": 29,
+   "he": "רבה (בראשית רבה ל\"א:י\"ב).",
+   "literal": "Rabbah (Bereishit Rabbah 31:12).",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 29,
+   "to": 36,
+   "he": "ואני תמה והאיך מסכים עמהם והוא משאיר",
+   "literal": "And I wonder, how does He agree with them when He leaves",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 36,
+   "to": 43,
+   "he": "להם שארית לפליטה גדולה בנח ובניו וכל",
+   "literal": "for them a remnant for a great escape in Noach and his sons and every",
+   "note": ""
+  },
+  {
+   "id": "16_0.7",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 43,
+   "to": 47,
+   "he": "חי, להרבות זרעם כחול,",
+   "literal": "living thing, to multiply their seed like sand?",
+   "note": ""
+  },
+  {
+   "id": "16_0.8",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 47,
+   "to": 54,
+   "he": "אולי היא הסכמה לדעתם כשלא יחמל עליהם.",
+   "literal": "Perhaps it is agreement with their opinion when He would not have pity on them.",
+   "note": ""
+  },
+  {
+   "id": "16_0.9",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 54,
+   "to": 61,
+   "he": "ועל האמת \"ואני\" כמו \"ויסרתי אתכם אף",
+   "literal": "And in truth, \"And I\" is like \"and I will chastise you, I",
+   "note": ""
+  },
+  {
+   "id": "16_0.10",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 61,
+   "to": 65,
+   "he": "אני\" (ויקרא כו כח),",
+   "literal": "too\" (Vayikra 26:28),",
+   "note": ""
+  },
+  {
+   "id": "16_0.11",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 65,
+   "to": 72,
+   "he": "וכן \"אני הנה בריתי אתך\" (בראשית י\"ז:ד')",
+   "literal": "and so \"I, behold My covenant is with you\" (Bereishit 17:4),",
+   "note": ""
+  },
+  {
+   "id": "16_0.12",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 72,
+   "to": 78,
+   "he": "\"ואני זאת בריתי\" (ישעיהו נט כא),",
+   "literal": "\"And I, this is My covenant\" (Yeshayahu 59:21);",
+   "note": ""
+  },
+  {
+   "id": "16_0.13",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 78,
+   "to": 85,
+   "he": "יאמר אף אני תהיה ידי בהם על",
+   "literal": "it says: I too, My hand will be against them because",
+   "note": ""
+  },
+  {
+   "id": "16_0.14",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 85,
+   "to": 88,
+   "he": "שהשחיתו את הארץ,",
+   "literal": "they corrupted the earth,",
+   "note": ""
+  },
+  {
+   "id": "16_0.15",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 88,
+   "to": 95,
+   "he": "ולכך אמר (בראשית ט':י\"ב) \"זאת אות הברית",
+   "literal": "and therefore it said (Bereishit 9:12) \"This is the sign of the covenant",
+   "note": ""
+  },
+  {
+   "id": "16_0.16",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 95,
+   "to": 98,
+   "he": "אשר אני נתן\",",
+   "literal": "that I give,\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.17",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 98,
+   "to": 106,
+   "he": "ימחץ וידיו תרפינה (איוב ה יח), והמשכיל יבין:",
+   "literal": "He wounds and His hands heal (Iyov 5:18), and the enlightened will understand:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "והקמתי את בריתי אמר רבי אברהם (אבן",
+   "literal": "And I will establish My covenant — Rabbi Avraham said (Ibn",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "עזרא על בראשית ו':י\"ח) לאות כי השם",
+   "literal": "Ezra on Bereishit 6:18): as a sign that Hashem",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "נשבע לו שלא ימות במבול הוא ובניו,",
+   "literal": "swore to him that he would not die in the Flood, he and his sons,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 26,
+   "he": "ואם לא נכתב תחלה מפרש,",
+   "literal": "even if it was not written earlier explicitly,",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 26,
+   "to": 33,
+   "he": "כאשר מצאנו במשנה תורה (דברים א כב)",
+   "literal": "as we found in Mishneh Torah (Devarim 1:22)",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 33,
+   "to": 36,
+   "he": "\"נשלחה אנשים לפנינו\".",
+   "literal": "\"Let us send men before us.\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 36,
+   "to": 40,
+   "he": "ומלת \"והקימותי\", שאקים שבועתי.",
+   "literal": "And the word \"vahakimoti,\" that I will establish My oath.",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 40,
+   "to": 46,
+   "he": "והקרוב אלי שזאת הברית רמז לקשת.",
+   "literal": "And what is close to me is that this covenant hints at the rainbow.",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 46,
+   "to": 52,
+   "he": "וטעם ברית, הסכמה ודבר שבחרו שנים,",
+   "literal": "And the meaning of \"berit\": agreement and a thing that two chose,",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 52,
+   "to": 59,
+   "he": "מגזרת \"ברו לכם\" (שמואל א יז ח),",
+   "literal": "from the root of \"choose for yourselves\" (Shmuel I 17:8),",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 59,
+   "to": 62,
+   "he": "והמלה בסמוך ובמכרת.",
+   "literal": "and the word is in construct and in the absolute.",
+   "note": ""
+  },
+  {
+   "id": "17_0.11",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 62,
+   "to": 68,
+   "he": "וכן \"שבית יעקב\" (תהלים פה ב),",
+   "literal": "And so \"the captivity of Yaakov\" (Tehillim 85:2),",
+   "note": ""
+  },
+  {
+   "id": "17_0.12",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 68,
+   "to": 73,
+   "he": "\"ובנותיו בשבית\" (במדבר כא כט).",
+   "literal": "\"and his daughters in captivity\" (Bamidbar 21:29).",
+   "note": ""
+  },
+  {
+   "id": "17_0.13",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 73,
+   "to": 77,
+   "he": "ויש אומרים כי ברית,",
+   "literal": "And some say that \"berit\" is",
+   "note": ""
+  },
+  {
+   "id": "17_0.14",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 77,
+   "to": 82,
+   "he": "גבול כרות, כל אלו דבריו.",
+   "literal": "a cut boundary — all these are his words.",
+   "note": ""
+  },
+  {
+   "id": "17_0.15",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 82,
+   "to": 89,
+   "he": "ויותר נכון בדרך הפשט כי ענין \"והקימותי",
+   "literal": "And more correct by way of the plain sense is that the matter of \"and I will establish",
+   "note": ""
+  },
+  {
+   "id": "17_0.16",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 89,
+   "to": 96,
+   "he": "את בריתי\" לאמר בעת שיבא המבול תהיה",
+   "literal": "My covenant\" is to say: at the time that the Flood comes there will be",
+   "note": ""
+  },
+  {
+   "id": "17_0.17",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 96,
+   "to": 99,
+   "he": "ברית קימת אתך,",
+   "literal": "a covenant established with you,",
+   "note": ""
+  },
+  {
+   "id": "17_0.18",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 99,
+   "to": 106,
+   "he": "שתבא אל התבה אתה וביתך ושנים מכל",
+   "literal": "that you come into the ark, you and your household and two of all",
+   "note": ""
+  },
+  {
+   "id": "17_0.19",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 106,
+   "to": 113,
+   "he": "הבשר להחיות, כלומר שתחיו שם ותתקימו לצאת",
+   "literal": "flesh, to keep alive, that is to say, that you live there and endure, to go out",
+   "note": ""
+  },
+  {
+   "id": "17_0.20",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 113,
+   "to": 120,
+   "he": "משם לחיים, והברית הוא דבר השם כשיגזר",
+   "literal": "from there to life; and the covenant is the word of Hashem, when He decrees,",
+   "note": ""
+  },
+  {
+   "id": "17_0.21",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 120,
+   "to": 125,
+   "he": "אמר בלא תנאי ושיור ויקים.",
+   "literal": "He said, without condition and remainder, and He will establish it.",
+   "note": ""
+  },
+  {
+   "id": "17_0.22",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 125,
+   "to": 130,
+   "he": "והזכיר הברית והזכיר שיהיה קים,",
+   "literal": "And it mentioned the covenant and mentioned that it would be established,",
+   "note": ""
+  },
+  {
+   "id": "17_0.23",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 130,
+   "to": 137,
+   "he": "והוא כלשון \"קימו וקבלו היהודים עליהם ועל",
+   "literal": "and it is like the language \"the Jews established and accepted upon themselves and upon",
+   "note": ""
+  },
+  {
+   "id": "17_0.24",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 137,
+   "to": 141,
+   "he": "זרעם\" (אסתר ט כז),",
+   "literal": "their seed\" (Esther 9:27),",
+   "note": ""
+  },
+  {
+   "id": "17_0.25",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 141,
+   "to": 146,
+   "he": "שקבלו עליהם דבר להיותו קים.",
+   "literal": "that they accepted upon themselves a thing to be established.",
+   "note": ""
+  },
+  {
+   "id": "17_0.26",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 146,
+   "to": 152,
+   "he": "ועל דרך האמת הברית מעולם היא,",
+   "literal": "And by the way of truth, the covenant is from of old,",
+   "note": ""
+  },
+  {
+   "id": "17_0.27",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 152,
+   "to": 158,
+   "he": "והמלה נגזרת מן \"בראשית ברא אלהים\",",
+   "literal": "and the word is derived from \"In the beginning God created,\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.28",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 158,
+   "to": 162,
+   "he": "והנה בריתי כמו בריתי,",
+   "literal": "and behold \"beriti\" is like \"beriati,\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.29",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 162,
+   "to": 165,
+   "he": "והמלה כמו סמוכה,",
+   "literal": "and the word is as though in construct,",
+   "note": ""
+  },
+  {
+   "id": "17_0.30",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 165,
+   "to": 171,
+   "he": "כי היא סמוכה לעולמים שהיו לפנינו,",
+   "literal": "for it is joined to the worlds that were before us,",
+   "note": ""
+  },
+  {
+   "id": "17_0.31",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 171,
+   "to": 176,
+   "he": "יצוה שתקום ותהיה עם הצדיק.",
+   "literal": "He commands that it rise and be with the righteous one.",
+   "note": ""
+  },
+  {
+   "id": "17_0.32",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 176,
+   "to": 183,
+   "he": "וכן \"ואני הנני מקים את בריתי אתכם\"",
+   "literal": "And so \"And I, behold I am establishing My covenant with you\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.33",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 183,
+   "to": 190,
+   "he": "(בראשית ט':ט'), \"בריתי היתה אתו\" (מלאכי ב",
+   "literal": "(Bereishit 9:9), \"My covenant was with him\" (Malakhi 2:",
+   "note": ""
+  },
+  {
+   "id": "17_0.34",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 190,
+   "to": 193,
+   "he": "ה), והמשכיל יבין:",
+   "literal": "5), and the enlightened will understand:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מכל בשר וגו' ידוע כי החיות רבות",
+   "literal": "Of all flesh, etc. — it is known that the beasts are very",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "מאד ומהן גדולות מאד כפילים וכראמים וזולתם",
+   "literal": "many, and of them some very large, like elephants and wild oxen and others,",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "והרמש הרומש על הארץ רב מאד גם",
+   "literal": "and the creeping thing that creeps on the earth is very many, also",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "מעוף השמים מינים רבים אין להם מספר",
+   "literal": "of the fowl of the heavens many kinds without number,",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 28,
+   "to": 35,
+   "he": "וכמו שאמרו רבותינו (חולין סג) מאה ועשרים",
+   "literal": "and as our Rabbis said (Chullin 63b): one hundred and twenty",
+   "note": ""
+  },
+  {
+   "id": "18_0.5",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 35,
+   "to": 42,
+   "he": "מיני עופות טמאים יש במזרח וכלם מין",
+   "literal": "kinds of impure fowl there are in the east, and all of them are of the kind",
+   "note": ""
+  },
+  {
+   "id": "18_0.6",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 42,
+   "to": 49,
+   "he": "איה הם ולעופות טהורים אין מספר והנה",
+   "literal": "of the ayah, and of pure fowl there is no number; and behold,",
+   "note": ""
+  },
+  {
+   "id": "18_0.7",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 49,
+   "to": 56,
+   "he": "יצטרך להביא מכלם שיולידו כמותם וכאשר תאסף",
+   "literal": "he would need to bring of all of them, that they produce their like, and when there is gathered",
+   "note": ""
+  },
+  {
+   "id": "18_0.8",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 56,
+   "to": 63,
+   "he": "לכלם מאכל אשר יאכל לשנה תמימה לא",
+   "literal": "for all of them food that they would eat for a whole year, not",
+   "note": ""
+  },
+  {
+   "id": "18_0.9",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 63,
+   "to": 70,
+   "he": "תכיל אותם התבה הזאת ולא עשר כיוצא",
+   "literal": "this ark would contain them, nor ten like",
+   "note": ""
+  },
+  {
+   "id": "18_0.10",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 70,
+   "to": 77,
+   "he": "בה אבל הוא נס החזיק מועט את",
+   "literal": "it; but it is a miracle: the little held",
+   "note": ""
+  },
+  {
+   "id": "18_0.11",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 77,
+   "to": 84,
+   "he": "המרבה ואם תאמר יעשנה קטנה ויסמך על",
+   "literal": "the much. And if you say: let Him make it small and rely on",
+   "note": ""
+  },
+  {
+   "id": "18_0.12",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 84,
+   "to": 91,
+   "he": "הנס הזה ראה השם יתברך לעשותה גדולה",
+   "literal": "this miracle — Hashem, may He be blessed, saw fit to make it large",
+   "note": ""
+  },
+  {
+   "id": "18_0.13",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 91,
+   "to": 98,
+   "he": "כדי שיראו אותה בני דורו ויתמהו בה",
+   "literal": "so that the people of his generation would see it and wonder at it",
+   "note": ""
+  },
+  {
+   "id": "18_0.14",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 98,
+   "to": 105,
+   "he": "ויספרו עליה וידברו בענין המבול וכנוס הבהמה",
+   "literal": "and tell about it and speak of the matter of the Flood and the gathering of the cattle",
+   "note": ""
+  },
+  {
+   "id": "18_0.15",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 105,
+   "to": 112,
+   "he": "והחיה והעוף לתוכה אולי יעשו תשובה ועוד",
+   "literal": "and the beast and the fowl into it; perhaps they would repent. And further,",
+   "note": ""
+  },
+  {
+   "id": "18_0.16",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 112,
+   "to": 119,
+   "he": "עשו אותה גדולה למעט בנס כי כן",
+   "literal": "they made it large to lessen the miracle, for so is",
+   "note": ""
+  },
+  {
+   "id": "18_0.17",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 119,
+   "to": 126,
+   "he": "הדרך בכל הנסים שבתורה או בנביאים לעשות",
+   "literal": "the way in all the miracles that are in the Torah or in the Prophets, to do",
+   "note": ""
+  },
+  {
+   "id": "18_0.18",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 126,
+   "to": 133,
+   "he": "מה שביד אדם לעשות והשאר יהיה בידי",
+   "literal": "what is in a person's hand to do, and the rest will be in the hands of",
+   "note": ""
+  },
+  {
+   "id": "18_0.19",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 133,
+   "to": 140,
+   "he": "שמים ואל תתפתה לאמר (ראה ראב\"ע להלן",
+   "literal": "Heaven. And do not be enticed to say (see Ibn Ezra below",
+   "note": ""
+  },
+  {
+   "id": "18_0.20",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 140,
+   "to": 147,
+   "he": "פסוק טז) כי היו שלש מאות אמות",
+   "literal": "verse 16) that they were three hundred cubits",
+   "note": ""
+  },
+  {
+   "id": "18_0.21",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 147,
+   "to": 154,
+   "he": "באמות איש נח והיה גדול שאם כן",
+   "literal": "by the cubits of the man Noach, and he was large, for if so",
+   "note": ""
+  },
+  {
+   "id": "18_0.22",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 154,
+   "to": 161,
+   "he": "היו גם האנשים גדולים גם החיה והעופות",
+   "literal": "also the people were large, also the beast and the fowl",
+   "note": ""
+  },
+  {
+   "id": "18_0.23",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 161,
+   "to": 168,
+   "he": "בדורות ההם גדולים עד שלקה העולם במבול",
+   "literal": "in those generations large, until the world was stricken with the Flood;",
+   "note": ""
+  },
+  {
+   "id": "18_0.24",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 168,
+   "to": 174,
+   "he": "ועוד כי האמות אמות התורה הנה:",
+   "literal": "and further, the cubits are the cubits of the Torah, behold:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "תביא אל התבה להחיות אתך צוהו שיתעסק",
+   "literal": "You shall bring into the ark to keep alive with you — He commanded him that he busy himself",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "ויעזר אותם הוא בכניסתם בתבה,",
+   "literal": "and help them himself in their entry into the ark,",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 12,
+   "to": 18,
+   "he": "וישתדל בהם שיחיו כאשר ישתדל בנפשו:",
+   "literal": "and exert himself for them that they live, as he would exert himself for his own soul:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "שנים מכל יבאו אליך להחיות הודיעו כי",
+   "literal": "Two of each shall come to you to keep alive — He made known to him that",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "מעצמם יבאו לפניו שנים שנים ולא יצטרך",
+   "literal": "of themselves they will come before him two by two, and he will not need",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 19,
+   "he": "הוא לצוד אותם בהרים ובאיים,",
+   "literal": "to hunt them in the mountains and in the islands,",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 19,
+   "to": 24,
+   "he": "והוא יביאם בתבה אחרי כן.",
+   "literal": "and he will bring them into the ark after that.",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 24,
+   "to": 31,
+   "he": "ובמעשה פרש שבאו זכר ונקבה (בראשית ז':ט'),",
+   "literal": "And in the deed it explained that they came male and female (Bereishit 7:9),",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 31,
+   "to": 34,
+   "he": "וזה היה בכללם,",
+   "literal": "and this was included in them;",
+   "note": ""
+  },
+  {
+   "id": "19_0.6",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 34,
+   "to": 41,
+   "he": "אחרי כן צוהו שיקח מכל הבהמה הטהורה",
+   "literal": "after that He commanded him that he take of all the pure cattle",
+   "note": ""
+  },
+  {
+   "id": "19_0.7",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 41,
+   "to": 48,
+   "he": "שבעה שבעה, ובאלה לא אמר שיבאו אליו",
+   "literal": "seven by seven, and of these it did not say that they would come to him,",
+   "note": ""
+  },
+  {
+   "id": "19_0.8",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 48,
+   "to": 52,
+   "he": "אלא שהוא יקח אותם,",
+   "literal": "but that he would take them,",
+   "note": ""
+  },
+  {
+   "id": "19_0.9",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 52,
+   "to": 59,
+   "he": "כי הבאים להנצל ולחיות להם זרע באים",
+   "literal": "for those coming to be saved and to keep alive seed for themselves come",
+   "note": ""
+  },
+  {
+   "id": "19_0.10",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 59,
+   "to": 66,
+   "he": "מאליהם, אבל הבאים להקריב עולות לא גזר",
+   "literal": "of their own accord, but those coming to offer burnt offerings, He did not decree",
+   "note": ""
+  },
+  {
+   "id": "19_0.11",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 66,
+   "to": 69,
+   "he": "שיבאו מעצמם להשחט,",
+   "literal": "that they come of themselves to be slaughtered,",
+   "note": ""
+  },
+  {
+   "id": "19_0.12",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 69,
+   "to": 72,
+   "he": "אבל לקחם נח,",
+   "literal": "but Noach took them,",
+   "note": ""
+  },
+  {
+   "id": "19_0.13",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 72,
+   "to": 79,
+   "he": "כי הצואה של שבעה שבעה היתה כדי",
+   "literal": "for the command of seven by seven was so",
+   "note": ""
+  },
+  {
+   "id": "19_0.14",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 79,
+   "to": 84,
+   "he": "שיוכל נח להקריב מהן קרבן.",
+   "literal": "that Noach could offer from them an offering.",
+   "note": ""
+  },
+  {
+   "id": "19_0.15",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 84,
+   "to": 91,
+   "he": "וטעם \"הטהורה\", הקב\"ה פרש לו סימני הטהרה,",
+   "literal": "And the meaning of \"the pure\": the Holy One, blessed be He, explained to him the signs of purity,",
+   "note": ""
+  },
+  {
+   "id": "19_0.16",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 91,
+   "to": 98,
+   "he": "אבל הכתוב יקצר לומר הטהורה על פי",
+   "literal": "but the scripture is brief, saying \"the pure\" according to",
+   "note": ""
+  },
+  {
+   "id": "19_0.17",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 98,
+   "to": 105,
+   "he": "התורה. ורש\"י כתב את שעתידה להיות טהורה",
+   "literal": "the Torah. And Rashi wrote: that which would in the future be pure",
+   "note": ""
+  },
+  {
+   "id": "19_0.18",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 105,
+   "to": 110,
+   "he": "לישראל, מלמד שלמד נח תורה.",
+   "literal": "for Israel; it teaches that Noach learned Torah.",
+   "note": ""
+  },
+  {
+   "id": "19_0.19",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 110,
+   "to": 117,
+   "he": "והנה מכאן שלא הכשרו בקרבנות בני נח",
+   "literal": "And behold, from here that there were not fit for the offerings of the sons of Noach",
+   "note": ""
+  },
+  {
+   "id": "19_0.20",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 117,
+   "to": 122,
+   "he": "אלא בהמה טהורה ועוף טהור,",
+   "literal": "except pure cattle and pure fowl,",
+   "note": ""
+  },
+  {
+   "id": "19_0.21",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 122,
+   "to": 129,
+   "he": "וכן אמר בהבל (בראשית ד':ד') \"מבכורות צאנו",
+   "literal": "and so it said of Hevel (Bereishit 4:4) \"of the firstborn of his flock",
+   "note": ""
+  },
+  {
+   "id": "19_0.22",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 129,
+   "to": 136,
+   "he": "ומחלביהן\", אבל כל המינין הטהורים כשרין בהם,",
+   "literal": "and of their fat,\" but all the pure kinds are fit among them,",
+   "note": ""
+  },
+  {
+   "id": "19_0.23",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 136,
+   "to": 143,
+   "he": "כדכתיב (בראשית ח':כ') \"ויקח מכל הבהמה הטהורה",
+   "literal": "as it is written (Bereishit 8:20) \"And he took of all the pure cattle",
+   "note": ""
+  },
+  {
+   "id": "19_0.24",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 143,
+   "to": 149,
+   "he": "ומכל העוף הטהר ויעל עלת במזבח\",",
+   "literal": "and of all the pure fowl and offered burnt offerings on the altar,\"",
+   "note": ""
+  },
+  {
+   "id": "19_0.25",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 149,
+   "to": 156,
+   "he": "והוסיף לישראל במצוה שיהיו כל קרבנותם מן",
+   "literal": "and He added for Israel in the mitzvah that all their offerings be from",
+   "note": ""
+  },
+  {
+   "id": "19_0.26",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 156,
+   "to": 163,
+   "he": "הבקר ומן הצאן מן התורים ומן בני",
+   "literal": "the herd and from the flock, from the turtledoves and from the young",
+   "note": ""
+  },
+  {
+   "id": "19_0.27",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 163,
+   "to": 168,
+   "he": "היונה. וטעם \"גם מעוף השמים\",",
+   "literal": "pigeons. And the meaning of \"also of the fowl of the heavens\":",
+   "note": ""
+  },
+  {
+   "id": "19_0.28",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 168,
+   "to": 173,
+   "he": "הטהור, כי הכתוב נמשך למעלה:",
+   "literal": "the pure, for the scripture is drawn on to above:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש נח ככל אשר צוה אתו אלהים",
+   "literal": "And Noach did according to all that God commanded him —",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "שעשה את התבה ואסף המאכל,",
+   "literal": "that he made the ark and gathered the food,",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 12,
+   "to": 19,
+   "he": "ודרך הכתוב לאמר \"ויעש\" ו\"כן עשה\" לבאר",
+   "literal": "and the way of the scripture is to say \"and he did\" and \"so he did\" to explain",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 19,
+   "to": 26,
+   "he": "כי לא הפיל דבר מכל אשר צוה:",
+   "literal": "that he did not let fall a thing of all that He commanded:",
+   "note": ""
+  }
+ ]
+}

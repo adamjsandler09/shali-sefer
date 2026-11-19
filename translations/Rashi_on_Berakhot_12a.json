@@ -1,0 +1,734 @@
+{
+ "ref": "Rashi on Berakhot 12a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אי אמרת – הך ברכה דקאמרי",
+   "literal": "But if you say – that this berachah that they say",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אהבה רבה היכי ש\"מ דאין מעכבות זו",
+   "literal": "is Ahavah Rabbah, how do we learn from it that they do not hold each other",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "את זו דלמא האי דלא אמרי יוצר",
+   "literal": "back? Perhaps that which they did not say Yotzer",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "אור משום דלא מטא זמניה הוא וכי",
+   "literal": "Or is because its time had not arrived, and when",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "מטא זמניה אמרי לה ואע\"ג דקרו אינהו",
+   "literal": "its time arrived they said it; and even though they read",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "ק\"ש לא מטא זמניה כדאמרינן בעלמא (יומא",
+   "literal": "Kriyas Shema, its time had not arrived, as we say elsewhere (Yoma",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "לז:) הקורא את שמע עם אנשי משמר",
+   "literal": "37b): one who reads Shema with the men of the mishmar",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 54,
+   "he": "לא יצא שאנשי משמר מקדימין:",
+   "literal": "did not fulfill, for the men of the mishmar come early:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ואי מכללא מאי – וכי אמר ליה",
+   "literal": "And if by implication, what – and when he said to him",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "מכללא מאי גריעותא איכא.",
+   "literal": "\"by implication,\" what deficiency is there?",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 18,
+   "he": "דאמר לאו בפירוש אתמר הא שפיר מצי",
+   "literal": "For he said \"it was not said explicitly\"; but one can well",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 18,
+   "to": 25,
+   "he": "למשמע מכללא דיוצר אור קא אמרי ומשנינן",
+   "literal": "understand by implication that they say Yotzer Or. And we answer:",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 25,
+   "to": 32,
+   "he": "ליכא למשמע מהכא דילמא לעולם אימא לך",
+   "literal": "one cannot understand from here; perhaps really I will tell you",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 32,
+   "to": 35,
+   "he": "אהבה רבה וכו':",
+   "literal": "Ahavah Rabbah, etc.:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "סדר ברכות – אם הקדים המאוחרות:",
+   "literal": "The order of the berachos – if he put the later ones first:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "בקשו – לקבוע עשרת הדברות בקריאת שמע:",
+   "literal": "They sought – to fix the Ten Commandments in Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מפני תרעומת המינין – שלא יאמרו לעמי",
+   "literal": "Because of the complaint of the heretics – that they not say to the",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "הארץ אין שאר תורה אמת ותדעו שאין",
+   "literal": "ignorant, the rest of the Torah is not true, and know that they only",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 23,
+   "he": "קורין אלא מה שאמר הקדוש ב\"ה ושמעו מפיו בסיני:",
+   "literal": "read what Hakadosh Baruch Hu said and they heard from His mouth at Sinai:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "המינין – עכו\"ם:",
+   "literal": "The heretics – idolaters:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "פתח בדשכרא וסיים בדחמרא – תחלת הברכה",
+   "literal": "He opened with beer and closed with wine – the beginning of the berachah",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אמר ע\"מ שהכל וכיון שהגיע למלך העולם",
+   "literal": "he said with intent for shehakol, and once he reached \"King of the world\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "נזכר שהוא יין ואמר פרי הגפן פשיטא",
+   "literal": "he remembered that it is wine and said \"fruit of the vine\"; it is obvious",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "לן דיצא דהא אפילו סיים כל הברכה",
+   "literal": "to us that he fulfilled, for even if he finished the whole berachah",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 37,
+   "he": "כדעת פתיחתה ואמר שהכל יצא על היין דתנן וכו':",
+   "literal": "according to the intent of its opening and said shehakol, he fulfilled for the wine, for we learned, etc.:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אלא – קא מבעיא לן פתח אדעתא",
+   "literal": "Rather – we ask: he opened with intent",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "דחמרא כדי לסיים בפה\"ג וכשהגיע למלך העולם",
+   "literal": "for wine, in order to close with \"fruit of the vine,\" and when he reached \"King of the world\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 20,
+   "he": "נזכר שהוא שכר וסיים שהכל מהו:",
+   "literal": "he remembered that it is beer and closed with shehakol, what is the law:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "בתר עיקר ברכה אזלינן – ועיקר ברכה",
+   "literal": "We go after the main part of the berachah – and the main part of the berachah",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "אדעתא דיין נאמרה והוי כמו שסיים ביין",
+   "literal": "was said with intent for wine, and it is as if he closed with wine,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "ואין ברכת היין מוציאה ידי ברכת שכר",
+   "literal": "and the berachah of wine does not fulfill the berachah of beer,",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 25,
+   "he": "שאין השכר מן הגפן:",
+   "literal": "for beer is not from the vine:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "פתח ביוצר אור – כלומר אדעתא דלימא יוצר אור:",
+   "literal": "He opened with Yotzer Or – that is, with intent to say Yotzer Or:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וסיים במעריב ערבים – כשאמר מלך העולם",
+   "literal": "And closed with Maariv Aravim – when he said \"King of the world\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "נזכר וסיים אשר בדברו מעריב ערבים:",
+   "literal": "he remembered and closed \"Asher bidvaro maariv aravim\":",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שאני התם וכו' – כלומר דלמא פתיחה",
+   "literal": "There is different, etc. – that is, perhaps the opening",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אינה כלום והא דקתני יצא לפי שחוזר",
+   "literal": "is nothing, and that which it teaches \"he fulfilled\" is because he goes back",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "וחותם בה בברוך יוצר המאורות וע\"י חתימתה",
+   "literal": "and closes it with \"Baruch... Yotzer HaMe'oros,\" and because of its closing",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "קאמר דיצא אלא שהכל שאין חותם בה",
+   "literal": "it says that he fulfilled; but shehakol, which one does not close",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "בברוך ופתיחתה אדעתא דבורא פרי הגפן הוא",
+   "literal": "with \"Baruch,\" and its opening was with intent for borei pri hagafen,",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 38,
+   "he": "אימא דלא יצא:",
+   "literal": "say that he did not fulfill:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "מאי איכא למימר – היכי נפיק משום",
+   "literal": "What is there to say – how does he fulfill because of",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "חתימתה הא אין מלכות בחתימתה:",
+   "literal": "its closing? But there is no kingship in its closing:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג אלא כיון דאמר כו' – אלא",
+   "literal": "This is the reading: Rather, since he said, etc. – rather,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "לא תימא משום חתימתה יצא אלא פתיחתה",
+   "literal": "do not say he fulfilled because of its closing, but its opening",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "נמי מעלייתא היא ולא תפשוט מיניה לחמרא",
+   "literal": "too is excellent, and do not resolve from it for wine",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "ושכרא דלגבי ברכות ערבית ושחרית הוא דמצי",
+   "literal": "and beer, for regarding the berachos of Maariv and Shacharis he can",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "למימר דכי פתח בזו וסיים בזו יצא",
+   "literal": "say that when he opened with this and closed with that he fulfilled,",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "דהא כי פתח בשחרית אדעתא דמעריב ערבים",
+   "literal": "for when he opened at Shacharis with intent for Maariv Aravim,",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "הוה דעתיה לאדכורי בה מדת היום בלילה",
+   "literal": "his intent was to mention in it the attribute of day at night,",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "כגון גולל אור וכי פתח ערבית אדעתא",
+   "literal": "such as \"rolls away light,\" and when he opened Maariv with intent",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 63,
+   "he": "דיוצר אור הוה דעתיה לאדכורי בה מדת",
+   "literal": "for Yotzer Or, his intent was to mention in it the attribute",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 63,
+   "to": 71,
+   "he": "לילה כגון ובורא חשך הלכך אדעתא דתרוייהו הויא:",
+   "literal": "of night, such as \"and creates darkness\"; therefore it is with intent for both:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "לאו לאתויי הא דאמרן – כגון שכרא וחמרא:",
+   "literal": "Is it not to include that which we said – such as beer and wine:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "היינו בעיין – דהא ברכת התמרים על",
+   "literal": "That is our question – for the berachah on dates, \"on",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "העץ ועל פרי העץ אינה עולה לברכת",
+   "literal": "the tree and on the fruit of the tree,\" does not count for the berachah",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "הלחם ואי בהא פשטת דהכל הולך אחר",
+   "literal": "of bread, and if in this you resolve that everything goes after the",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 27,
+   "he": "חתום ברכות הוא הדין לחמרא ושכרא:",
+   "literal": "closing of berachos, the same is true for wine and beer:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "כל מי – שלא אמר ברכת אמת",
+   "literal": "Anyone who – did not say the berachah of Emes",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 16,
+   "he": "ויציב כמו שתקנוה וכן אמת ואמונה בערבית לא יצא:",
+   "literal": "V'Yatziv as they instituted it, and so too Emes V'Emunah at Maariv, did not fulfill:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "שנא' להגיד בבקר חסדך – וברכת אמת",
+   "literal": "As it says, \"to tell Your kindness in the morning\" – and the berachah of Emes",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "ויציב כולה על חסד שעשה עם אבותינו",
+   "literal": "V'Yatziv is entirely about the kindness that He did with our forefathers,",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "היא שהוציאם ממצרים ובקע להם הים והעבירם",
+   "literal": "that He took them out of Egypt and split the sea for them and brought them across;",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "וברכת אמת ואמונה מדבר בה אף על",
+   "literal": "and the berachah of Emes V'Emunah speaks in it also about",
+   "note": ""
+  },
+  {
+   "id": "22_1.4",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 28,
+   "to": 35,
+   "he": "העתידות שאנו מצפים שיקיים לנו הבטחתו ואמונתו",
+   "literal": "the future, that we hope that He will fulfill for us His promise and His faithfulness",
+   "note": ""
+  },
+  {
+   "id": "22_1.5",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 35,
+   "to": 42,
+   "he": "לגאלנו מיד מלכים ומיד עריצים ולשום נפשנו",
+   "literal": "to redeem us from the hand of kings and from the hand of tyrants, and to place our soul",
+   "note": ""
+  },
+  {
+   "id": "22_1.6",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 42,
+   "to": 49,
+   "he": "בחיים ולהדריכנו על במות אויבינו כל אלה",
+   "literal": "in life, and to lead us upon the heights of our enemies, all these",
+   "note": ""
+  },
+  {
+   "id": "22_1.7",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 49,
+   "to": 52,
+   "he": "הנסים התדירים תמיד:",
+   "literal": "constant miracles always:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "כשהוא כורע – באבות ובהודאה כורע בברוך",
+   "literal": "When he bows – in Avos and in Hoda'ah, he bows at \"Baruch\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "וזוקף את עצמו כשהוא מזכיר את השם",
+   "literal": "and straightens himself when he mentions the Name,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "על שם ה' זוקף כפופים (תהילים קמ״ו:ח׳):",
+   "literal": "on account of \"Hashem straightens the bent\" (Tehillim 146:8):",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "נחת – לשון הכנעה:",
+   "literal": "Nichas – an expression of submission:",
+   "note": ""
+  }
+ ]
+}

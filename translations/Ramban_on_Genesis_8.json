@@ -1,0 +1,3334 @@
+{
+ "ref": "Ramban on Genesis 8",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויזכר אלהים את נח ואת כל החיה",
+   "literal": "And God remembered Noach and every beast",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ואת כל הבהמה הזכירה בנח מפני שהיה",
+   "literal": "and all the cattle — the remembrance of Noach was because he was",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "צדיק תמים וכרת לו ברית להצילו,",
+   "literal": "righteous, perfect, and He made a covenant with him to save him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 20,
+   "to": 26,
+   "he": "ונח יכלל זרעו אשר אתו שם,",
+   "literal": "and Noach includes his seed that was with him there,",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 26,
+   "to": 31,
+   "he": "ולא הזכירם כי בזכותו נצולו.",
+   "literal": "and it did not mention them, for in his merit they were saved.",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 31,
+   "to": 38,
+   "he": "אבל הזכירה שאמר בחיה ובבהמה אינה בזכות,",
+   "literal": "But the remembrance that it said of the beast and of the cattle is not because of merit,",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 38,
+   "to": 44,
+   "he": "שאין בבעלי נפש זכות או חובה,",
+   "literal": "for there is not among those possessed of a soul merit or guilt,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 44,
+   "to": 47,
+   "he": "זולתי באדם לבדו.",
+   "literal": "except in man alone.",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 47,
+   "to": 54,
+   "he": "אבל הזכירה בהם כי זכר את דבר",
+   "literal": "But the remembrance of them is that He remembered His holy",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 54,
+   "to": 58,
+   "he": "קדשו שאמר והיה העולם,",
+   "literal": "word, that He spoke and the world came to be,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 58,
+   "to": 65,
+   "he": "והרצון אשר לו בבריאת העולם עלה לפניו,",
+   "literal": "and the will that He had in the creation of the world rose before Him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 65,
+   "to": 72,
+   "he": "ורצה בקיום העולם במינין אשר ברא בו.",
+   "literal": "and He desired the endurance of the world with the species that He created in it.",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 72,
+   "to": 79,
+   "he": "והנה ראה עתה להוציאם שלא יכלו בתבה.",
+   "literal": "And behold, He saw now to bring them out, so that they not perish in the ark.",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 79,
+   "to": 86,
+   "he": "ולא הזכיר העוף והשרץ כי זכירת החיה",
+   "literal": "And it did not mention the fowl and the swarming thing, for the remembrance of the beast",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 86,
+   "to": 91,
+   "he": "שוה עמהם, ויגיד עליו רעו:",
+   "literal": "is equal with them, and its fellow tells of it:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ותנח התבה בחדש השביעי בשבעה עשר יום",
+   "literal": "And the ark rested in the seventh month on the seventeenth day",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "לחדש כתב רש\"י (רש\"י על בראשית ח':ד')",
+   "literal": "of the month — Rashi wrote (Rashi on Bereishit 8:4):",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "מכאן אתה למד שהיתה משקעת במים י\"א",
+   "literal": "from here you learn that it was sunk in the water eleven",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 26,
+   "he": "אמה, כפי החשבון הכתוב בפרושיו.",
+   "literal": "cubits, according to the calculation written in his commentaries.",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 33,
+   "he": "והוא כן בבראשית רבה (בראשית רבה ל\"ג:ז'),",
+   "literal": "And it is so in Bereishit Rabbah (Bereishit Rabbah 33:7),",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 33,
+   "to": 40,
+   "he": "אבל כיון שרש\"י מדקדק במקומות אחרי מדרשי",
+   "literal": "but since Rashi is precise in places, after the midrashim of",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 40,
+   "to": 45,
+   "he": "ההגדות וטורח לבאר פשטי המקרא,",
+   "literal": "the aggadot, and toils to explain the plain senses of the scripture,",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 45,
+   "to": 49,
+   "he": "הרשה אותנו לעשות כן,",
+   "literal": "he has permitted us to do so,",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 53,
+   "he": "כי שבעים פנים לתורה,",
+   "literal": "for there are seventy faces to the Torah,",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 53,
+   "to": 58,
+   "he": "ומדרשים רבים חלוקים בדברי החכמים.",
+   "literal": "and many midrashim differ in the words of the Sages.",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 58,
+   "to": 65,
+   "he": "ואומר אני שאין החשבון הזה שאמרו נאות",
+   "literal": "And I say that this calculation that they said is not fitting",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 65,
+   "to": 72,
+   "he": "בלשון הכתוב, כי אם נסבל לפרש \"ותנח",
+   "literal": "in the language of the scripture, for if it is bearable to explain \"and the ark rested",
+   "note": ""
+  },
+  {
+   "id": "3_0.12",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 72,
+   "to": 79,
+   "he": "התבה בחדש השביעי\" ליום הזה הנזכר שכלא",
+   "literal": "in the seventh month\" as of this mentioned day on which",
+   "note": ""
+  },
+  {
+   "id": "3_0.13",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 79,
+   "to": 86,
+   "he": "בו הגשם, ושבו המים מעל הארץ הלוך",
+   "literal": "the rain was held back, and the waters receded from upon the earth, going",
+   "note": ""
+  },
+  {
+   "id": "3_0.14",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 86,
+   "to": 93,
+   "he": "וחסור שלא כמנין החדש השני הנזכר בהתחלת",
+   "literal": "and diminishing — not according to the count of the second month mentioned at the beginning of",
+   "note": ""
+  },
+  {
+   "id": "3_0.15",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 93,
+   "to": 96,
+   "he": "הפרשה (ז יא),",
+   "literal": "the parashah (7:11),",
+   "note": ""
+  },
+  {
+   "id": "3_0.16",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 96,
+   "to": 102,
+   "he": "וכמנין האמור בסוף הפרשה (ח יד),",
+   "literal": "and according to the count stated at the end of the parashah (8:14) —",
+   "note": ""
+  },
+  {
+   "id": "3_0.17",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 102,
+   "to": 109,
+   "he": "איך יתכן שיחזר מיד בפסוק השני ויאמר",
+   "literal": "how is it possible that it returns immediately in the second verse and says",
+   "note": ""
+  },
+  {
+   "id": "3_0.18",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 109,
+   "to": 114,
+   "he": "\"עד החדש העשירי\" למנין אחר,",
+   "literal": "\"until the tenth month\" by another count,",
+   "note": ""
+  },
+  {
+   "id": "3_0.19",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 114,
+   "to": 118,
+   "he": "שיהיה העשירי לירידת הגשמים.",
+   "literal": "that it be the tenth from the coming down of the rains?",
+   "note": ""
+  },
+  {
+   "id": "3_0.20",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 118,
+   "to": 125,
+   "he": "והראיה מן התבה שהיתה משקעת במים מפני",
+   "literal": "And the proof from the ark, that it was sunk in the water, because",
+   "note": ""
+  },
+  {
+   "id": "3_0.21",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 125,
+   "to": 130,
+   "he": "שנותן חסרון שוה לכל הימים,",
+   "literal": "he assigns an equal diminishing to all the days,",
+   "note": ""
+  },
+  {
+   "id": "3_0.22",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 130,
+   "to": 133,
+   "he": "אמה לד' ימים,",
+   "literal": "a cubit for four days,",
+   "note": ""
+  },
+  {
+   "id": "3_0.23",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 133,
+   "to": 140,
+   "he": "אינה ראיה, כי מן הידוע בחסרון המים",
+   "literal": "is not a proof, for it is known in the diminishing of waters",
+   "note": ""
+  },
+  {
+   "id": "3_0.24",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 140,
+   "to": 147,
+   "he": "כי הנחל הגדול כאשר יחסר בתחלתו אמה",
+   "literal": "that the great river, when it diminishes at its beginning a cubit",
+   "note": ""
+  },
+  {
+   "id": "3_0.25",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 147,
+   "to": 154,
+   "he": "לד' ימים יחסר בסופו ד' אמות ליום",
+   "literal": "for four days, diminishes at its end four cubits for one",
+   "note": ""
+  },
+  {
+   "id": "3_0.26",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 154,
+   "to": 161,
+   "he": "אחד, והרי לפי החשבון הזה באחד לחדש",
+   "literal": "day; and behold, according to this calculation, on the first of the month",
+   "note": ""
+  },
+  {
+   "id": "3_0.27",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 161,
+   "to": 165,
+   "he": "אב נראו ראשי ההרים,",
+   "literal": "of Av the tops of the mountains were seen,",
+   "note": ""
+  },
+  {
+   "id": "3_0.28",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 165,
+   "to": 169,
+   "he": "ובאחד בתשרי חרבו המים,",
+   "literal": "and on the first of Tishrei the waters dried up,",
+   "note": ""
+  },
+  {
+   "id": "3_0.29",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 169,
+   "to": 176,
+   "he": "והנה בששים יום חסרו כל גבה ההרים",
+   "literal": "and behold, in sixty days the whole height of the high mountains",
+   "note": ""
+  },
+  {
+   "id": "3_0.30",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 176,
+   "to": 181,
+   "he": "הגבוהים שהם כמה אלפים אמה.",
+   "literal": "diminished, which are several thousand cubits.",
+   "note": ""
+  },
+  {
+   "id": "3_0.31",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 181,
+   "to": 188,
+   "he": "ועוד כי שלח היונה בשבעה עשר יום",
+   "literal": "And further, that he sent the dove on the seventeenth day",
+   "note": ""
+  },
+  {
+   "id": "3_0.32",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 188,
+   "to": 195,
+   "he": "לחדש אלול, והמים על פני כל הארץ",
+   "literal": "of the month of Elul, and the waters were on the face of all the earth",
+   "note": ""
+  },
+  {
+   "id": "3_0.33",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 195,
+   "to": 202,
+   "he": "והאילנות מכסים, והנה חרבו כלם בשנים עשר",
+   "literal": "and the trees were covered, and behold they all dried up in twelve",
+   "note": ""
+  },
+  {
+   "id": "3_0.34",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 202,
+   "to": 209,
+   "he": "ימים. ועל דרך הסברא אם היתה משקעת",
+   "literal": "days. And by way of reasoning, if it was sunk",
+   "note": ""
+  },
+  {
+   "id": "3_0.35",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 209,
+   "to": 212,
+   "he": "במים י\"א אמה,",
+   "literal": "in the water eleven cubits,",
+   "note": ""
+  },
+  {
+   "id": "3_0.36",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 212,
+   "to": 216,
+   "he": "והוא יותר משליש קומתה,",
+   "literal": "and that is more than a third of its height,",
+   "note": ""
+  },
+  {
+   "id": "3_0.37",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 216,
+   "to": 223,
+   "he": "תטבע, בעבור היותה רחבה מלמטה וכלה אל",
+   "literal": "it would sink, because it was wide below and finished at",
+   "note": ""
+  },
+  {
+   "id": "3_0.38",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 223,
+   "to": 230,
+   "he": "אמה, כי היא הפך הספינות ויש בה",
+   "literal": "a cubit, for it is the opposite of ships, and there is in it",
+   "note": ""
+  },
+  {
+   "id": "3_0.39",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 230,
+   "to": 237,
+   "he": "כבדות גדולה. והנראה בדרך הפשט כי חמשים",
+   "literal": "great heaviness. And what appears by way of the plain sense is that the one hundred",
+   "note": ""
+  },
+  {
+   "id": "3_0.40",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 237,
+   "to": 244,
+   "he": "ומאת יום האמורים בתגברת המים (בראשית ז':כ\"ד)",
+   "literal": "and fifty days stated of the prevailing of the waters (Bereishit 7:24)",
+   "note": ""
+  },
+  {
+   "id": "3_0.41",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 244,
+   "to": 250,
+   "he": "יכללו ארבעים יום של ירידת הגשם,",
+   "literal": "include the forty days of the coming down of the rain,",
+   "note": ""
+  },
+  {
+   "id": "3_0.42",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 250,
+   "to": 255,
+   "he": "כי בהם עקר הרבוי והתגברת,",
+   "literal": "for in them is the essence of the increase and the prevailing,",
+   "note": ""
+  },
+  {
+   "id": "3_0.43",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 255,
+   "to": 261,
+   "he": "והנה החלו לחסר בשבעה עשר בניסן,",
+   "literal": "and behold, they began to diminish on the seventeenth of Nisan,",
+   "note": ""
+  },
+  {
+   "id": "3_0.44",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 261,
+   "to": 268,
+   "he": "ותנח התבה אחר שלשים יום על הרי",
+   "literal": "and the ark rested after thirty days on the mountains of",
+   "note": ""
+  },
+  {
+   "id": "3_0.45",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 268,
+   "to": 274,
+   "he": "אררט בשבעה עשר יום לחדש איר,",
+   "literal": "Ararat on the seventeenth day of the month of Iyar,",
+   "note": ""
+  },
+  {
+   "id": "3_0.46",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 274,
+   "to": 279,
+   "he": "הוא החדש השביעי לירידת הגשם,",
+   "literal": "it is the seventh month from the coming down of the rain,",
+   "note": ""
+  },
+  {
+   "id": "3_0.47",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 279,
+   "to": 285,
+   "he": "ואחרי ע\"ג ימים באחד לחדש אב,",
+   "literal": "and after seventy-three days, on the first of the month of Av,",
+   "note": ""
+  },
+  {
+   "id": "3_0.48",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 285,
+   "to": 289,
+   "he": "הוא החדש העשירי לירידה,",
+   "literal": "it is the tenth month from the coming down,",
+   "note": ""
+  },
+  {
+   "id": "3_0.49",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 289,
+   "to": 292,
+   "he": "נראו ראשי ההרים.",
+   "literal": "the tops of the mountains were seen.",
+   "note": ""
+  },
+  {
+   "id": "3_0.50",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 292,
+   "to": 298,
+   "he": "והנה תקננו תקון מועט בלשון הכתוב.",
+   "literal": "And behold, we have made a small adjustment in the language of the scripture.",
+   "note": ""
+  },
+  {
+   "id": "3_0.51",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 298,
+   "to": 305,
+   "he": "והנכון בעיני כי חמשים ומאת יום היו",
+   "literal": "And what is correct in my eyes is that the one hundred and fifty days were",
+   "note": ""
+  },
+  {
+   "id": "3_0.52",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 305,
+   "to": 312,
+   "he": "משבעה עשר יום לחדש השני הוא חדש",
+   "literal": "from the seventeenth day of the second month, which is the month",
+   "note": ""
+  },
+  {
+   "id": "3_0.53",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 312,
+   "to": 319,
+   "he": "מרחשון, עד שבעה עשר יום לחדש השביעי",
+   "literal": "of Marcheshvan, until the seventeenth day of the seventh month,",
+   "note": ""
+  },
+  {
+   "id": "3_0.54",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 319,
+   "to": 322,
+   "he": "הוא חדש ניסן,",
+   "literal": "which is the month of Nisan,",
+   "note": ""
+  },
+  {
+   "id": "3_0.55",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 322,
+   "to": 326,
+   "he": "והוא יום מנוח התבה,",
+   "literal": "and it is the day of the resting of the ark,",
+   "note": ""
+  },
+  {
+   "id": "3_0.56",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 326,
+   "to": 333,
+   "he": "כי אז העביר השם רוח קדים עזה",
+   "literal": "for then Hashem made pass a strong east wind",
+   "note": ""
+  },
+  {
+   "id": "3_0.57",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 333,
+   "to": 339,
+   "he": "כל הלילה וישם את המים לחרבה,",
+   "literal": "all the night and made the waters into dry ground,",
+   "note": ""
+  },
+  {
+   "id": "3_0.58",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 339,
+   "to": 343,
+   "he": "שחסרו מאד, ותנח התבה.",
+   "literal": "that they diminished greatly, and the ark rested.",
+   "note": ""
+  },
+  {
+   "id": "3_0.59",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 343,
+   "to": 350,
+   "he": "והראיה כי לא אמר הכתוב בכאן \"ויחסרו",
+   "literal": "And the proof is that the scripture did not say here \"and the waters",
+   "note": ""
+  },
+  {
+   "id": "3_0.60",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 350,
+   "to": 357,
+   "he": "המים בחדש פלוני ביום פלוני והיו המים",
+   "literal": "diminished in such-and-such a month on such-and-such a day, and the waters were",
+   "note": ""
+  },
+  {
+   "id": "3_0.61",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 357,
+   "to": 364,
+   "he": "הלוך וחסור עד החדש השביעי ותנח התבה",
+   "literal": "going and diminishing until the seventh month, and the ark rested,",
+   "note": ""
+  },
+  {
+   "id": "3_0.62",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 364,
+   "to": 371,
+   "he": "וגו'\" כאשר אמר בחסרון האחר שנראו בו",
+   "literal": "etc.,\" as it said of the other diminishing in which were seen",
+   "note": ""
+  },
+  {
+   "id": "3_0.63",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 371,
+   "to": 378,
+   "he": "ראשי ההרים, כי ביום החסרון נחה התבה.",
+   "literal": "the tops of the mountains, for on the day of the diminishing the ark rested.",
+   "note": ""
+  },
+  {
+   "id": "3_0.64",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 378,
+   "to": 385,
+   "he": "והסדר בענין הזה כי ביום רדת הגשם",
+   "literal": "And the order in this matter is that on the day the rain came down",
+   "note": ""
+  },
+  {
+   "id": "3_0.65",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 385,
+   "to": 391,
+   "he": "נבקעו מעינת תהום ונפתחו ארבות השמים,",
+   "literal": "the springs of the deep were split and the windows of the heavens were opened,",
+   "note": ""
+  },
+  {
+   "id": "3_0.66",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 391,
+   "to": 398,
+   "he": "וירד הגשם ארבעים יום ובהם גברו המים",
+   "literal": "and the rain came down forty days, and in them the waters prevailed",
+   "note": ""
+  },
+  {
+   "id": "3_0.67",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 398,
+   "to": 402,
+   "he": "חמש עשרה אמה מלמעלה,",
+   "literal": "fifteen cubits upward,",
+   "note": ""
+  },
+  {
+   "id": "3_0.68",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 402,
+   "to": 409,
+   "he": "ונפסק הגשם בסוף הארבעים ונשארו מעינת תהום",
+   "literal": "and the rain stopped at the end of the forty, and the springs of the deep remained",
+   "note": ""
+  },
+  {
+   "id": "3_0.69",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 409,
+   "to": 412,
+   "he": "וארבת השמים פתוחות,",
+   "literal": "and the windows of the heavens open,",
+   "note": ""
+  },
+  {
+   "id": "3_0.70",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 412,
+   "to": 419,
+   "he": "והיה האויר לח מאד וכל הארץ מלאה",
+   "literal": "and the air was very moist and all the earth full of",
+   "note": ""
+  },
+  {
+   "id": "3_0.71",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 419,
+   "to": 426,
+   "he": "מים ואינם נגררים במורד ולא יבשו לעולם,",
+   "literal": "water, and they are not drawn downhill and would never dry up,",
+   "note": ""
+  },
+  {
+   "id": "3_0.72",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 426,
+   "to": 433,
+   "he": "ועמדו כן בגבורתם עד מלאת ק\"נ יום",
+   "literal": "and they stood so in their might until the completion of one hundred fifty days",
+   "note": ""
+  },
+  {
+   "id": "3_0.73",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 433,
+   "to": 440,
+   "he": "לירידת הגשם, ואז העביר השם רוח חזק",
+   "literal": "from the coming down of the rain, and then Hashem made pass a very strong",
+   "note": ""
+  },
+  {
+   "id": "3_0.74",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 440,
+   "to": 443,
+   "he": "מאד בשמים ובארץ,",
+   "literal": "wind in the heavens and on the earth,",
+   "note": ""
+  },
+  {
+   "id": "3_0.75",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 443,
+   "to": 446,
+   "he": "ויסכרו מעינת תהום,",
+   "literal": "and the springs of the deep were stopped,",
+   "note": ""
+  },
+  {
+   "id": "3_0.76",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 446,
+   "to": 453,
+   "he": "כי חזרו המים הנובעים מהם אל מקומם",
+   "literal": "for the waters springing from them returned to their place",
+   "note": ""
+  },
+  {
+   "id": "3_0.77",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 453,
+   "to": 460,
+   "he": "עד אשר נתמלא התהום כמו שהיה בתחלה",
+   "literal": "until the deep was filled as it was at first",
+   "note": ""
+  },
+  {
+   "id": "3_0.78",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 460,
+   "to": 463,
+   "he": "ונסגרו פתחי מעינותיו,",
+   "literal": "and the openings of its springs were closed,",
+   "note": ""
+  },
+  {
+   "id": "3_0.79",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 463,
+   "to": 466,
+   "he": "וארבות השמים נסגרו,",
+   "literal": "and the windows of the heavens were closed,",
+   "note": ""
+  },
+  {
+   "id": "3_0.80",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 466,
+   "to": 471,
+   "he": "וייבש האויר מאד ברוח המיבש,",
+   "literal": "and the air dried greatly by the drying wind,",
+   "note": ""
+  },
+  {
+   "id": "3_0.81",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 471,
+   "to": 475,
+   "he": "והמים אשר בארץ לחכה.",
+   "literal": "and the waters that were on the earth it licked up.",
+   "note": ""
+  },
+  {
+   "id": "3_0.82",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 475,
+   "to": 481,
+   "he": "והנה חסרו המים הרבה ביום ההוא,",
+   "literal": "And behold, the waters diminished much on that day,",
+   "note": ""
+  },
+  {
+   "id": "3_0.83",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 481,
+   "to": 488,
+   "he": "ותנח התבה שהיתה משקעת במים כשתים ושלש",
+   "literal": "and the ark rested, which was sunk in the water about two and three",
+   "note": ""
+  },
+  {
+   "id": "3_0.84",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 488,
+   "to": 495,
+   "he": "אמות, ואחר שבעים ושלש יום באחד לחדש",
+   "literal": "cubits, and after seventy-three days, on the first of the tenth",
+   "note": ""
+  },
+  {
+   "id": "3_0.85",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 495,
+   "to": 502,
+   "he": "העשירי הוא חדש תמוז נראו ראשי ההרים,",
+   "literal": "month, which is the month of Tammuz, the tops of the mountains were seen,",
+   "note": ""
+  },
+  {
+   "id": "3_0.86",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 502,
+   "to": 509,
+   "he": "ומקץ ארבעים יום בעשתי עשר חדש בעשרה",
+   "literal": "and at the end of forty days, in the eleventh month on the tenth",
+   "note": ""
+  },
+  {
+   "id": "3_0.87",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 509,
+   "to": 514,
+   "he": "לחדש פתח נח חלון התבה,",
+   "literal": "of the month, Noach opened the window of the ark,",
+   "note": ""
+  },
+  {
+   "id": "3_0.88",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 514,
+   "to": 520,
+   "he": "ואחרי שלש שבועות הלכה היונה מאתו,",
+   "literal": "and after three weeks the dove went from him,",
+   "note": ""
+  },
+  {
+   "id": "3_0.89",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 520,
+   "to": 526,
+   "he": "ואחר שלשים יום הסיר מכסה התבה:",
+   "literal": "and after thirty days he removed the covering of the ark:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם ויעבר אלהים רוח על הארץ שהיה",
+   "literal": "And the meaning of \"And God made a wind pass over the earth\" — that it was",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "רוח גדולה וחזק יוצאה מבטן הארץ על",
+   "literal": "a great and strong wind going out from the belly of the earth over",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 18,
+   "he": "פני התהום ומרחפת במים,",
+   "literal": "the face of the deep and hovering on the waters,",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 18,
+   "to": 22,
+   "he": "ויסכרו בו מעינות תהום,",
+   "literal": "and by it the springs of the deep were stopped,",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 22,
+   "to": 31,
+   "he": "כי לא אמר הכתוב \"ויעבר אלהים רוח על המים\":",
+   "literal": "for the scripture did not say \"And God made a wind pass over the waters\":",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וישכו המים שהיו נובעין מן התהום וינוחו,",
+   "literal": "And the waters subsided — that were springing from the deep, and they rested,",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "מלשון \"וחמת המלך שככה\" (אסתר ז י),",
+   "literal": "from the expression \"and the anger of the king subsided\" (Esther 7:10),",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 14,
+   "to": 20,
+   "he": "שנחה. או לשון הסתר הדבר והבלעו,",
+   "literal": "that it rested. Or an expression of the hiding of the thing and its being swallowed,",
+   "note": ""
+  },
+  {
+   "id": "3_2.3",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 20,
+   "to": 25,
+   "he": "ללמד שנבלעו מי התהום במקומם.",
+   "literal": "to teach that the waters of the deep were swallowed in their place.",
+   "note": ""
+  },
+  {
+   "id": "3_2.4",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 25,
+   "to": 31,
+   "he": "וכך אמר זה בסדר עולם (ד),",
+   "literal": "And so this is said in Seder Olam (4):",
+   "note": ""
+  },
+  {
+   "id": "3_2.5",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 31,
+   "to": 37,
+   "he": "המים העולים למעלה נגבה אותם הרוח,",
+   "literal": "the waters going up above, the wind dried them,",
+   "note": ""
+  },
+  {
+   "id": "3_2.6",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 37,
+   "to": 41,
+   "he": "והיורדים למטה נבלעו במקומם:",
+   "literal": "and those going down below were swallowed in their place:",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם ויכלא הגשם מן השמים שלא ירד",
+   "literal": "And the meaning of \"And the rain was held back from the heavens\" — that there did not come down",
+   "note": ""
+  },
+  {
+   "id": "3_3.1",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "עוד גשם עד צאתם מן התבה,",
+   "literal": "any more rain until they went out of the ark,",
+   "note": ""
+  },
+  {
+   "id": "3_3.2",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 13,
+   "to": 19,
+   "he": "כי היו השמים ברוח הזה כברזל,",
+   "literal": "for the heavens were through this wind like iron,",
+   "note": ""
+  },
+  {
+   "id": "3_3.3",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 19,
+   "to": 24,
+   "he": "ולא הורידו טל ומטר כלל,",
+   "literal": "and they did not bring down dew and rain at all,",
+   "note": ""
+  },
+  {
+   "id": "3_3.4",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 24,
+   "to": 28,
+   "he": "וייבש האויר וחרבו המים,",
+   "literal": "and the air dried and the waters dried up,",
+   "note": ""
+  },
+  {
+   "id": "3_3.5",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "כי גשם המבול כבר כלה מיום הארבעים:",
+   "literal": "for the rain of the Flood had already ended from the fortieth day:",
+   "note": ""
+  },
+  {
+   "id": "3_4.0",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וישבו המים מעל הארץ הלוך ושוב יאמר",
+   "literal": "And the waters receded from upon the earth, going and receding — it says",
+   "note": ""
+  },
+  {
+   "id": "3_4.1",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "שהיו חסרים מעט מעט עד שחרבו פני",
+   "literal": "that they were diminishing little by little until the face of",
+   "note": ""
+  },
+  {
+   "id": "3_4.2",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "האדמה, ויחסרו המים מקצה חמשים ומאת יום",
+   "literal": "the ground dried up; \"and the waters diminished at the end of one hundred and fifty days\"",
+   "note": ""
+  },
+  {
+   "id": "3_4.3",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 21,
+   "to": 25,
+   "he": "דבק עם \"ותנח התבה\",",
+   "literal": "is joined with \"and the ark rested,\"",
+   "note": ""
+  },
+  {
+   "id": "3_4.4",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 25,
+   "to": 32,
+   "he": "לומר שחסרו ביום ההוא חסרון גדול שנחה",
+   "literal": "to say that they diminished on that day a great diminishing, that",
+   "note": ""
+  },
+  {
+   "id": "3_4.5",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 32,
+   "to": 36,
+   "he": "בו התבה, כאשר פרשתי:",
+   "literal": "the ark rested on it, as I explained:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "והמים היו הלוך וחסור עד החדש העשירי",
+   "literal": "And the waters were going and diminishing until the tenth month —",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "טעמו מסרס, שהיו הלוך וחסור עד שנראו",
+   "literal": "its meaning is transposed: that they were going and diminishing until there were seen",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "ראשי ההרים בחדש העשירי הוא חדש תמוז,",
+   "literal": "the tops of the mountains in the tenth month, which is the month of Tammuz,",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "והודיענו הכתוב שחסרו בע\"ג יום חמש עשרה",
+   "literal": "and the scripture made known to us that they diminished in seventy-three days fifteen",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "אמה, אבל החסרון אשר מתחלה למנוח התבה",
+   "literal": "cubits, but the diminishing that was at first until the resting of the ark",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 39,
+   "he": "לא ידענו כמה היה,",
+   "literal": "we do not know how much it was,",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 39,
+   "to": 46,
+   "he": "כי לא הצרך הכתוב להודיע השקוע ולא",
+   "literal": "for the scripture did not need to make known the sinking nor",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 46,
+   "to": 53,
+   "he": "החסרון. והנראה לדעתי בשוט התבה כי היתה",
+   "literal": "the diminishing. And what appears to my opinion in the floating of the ark is that it was",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 53,
+   "to": 60,
+   "he": "מפני היות המים נובעים מן התהומות והיותם",
+   "literal": "because the waters were springing from the depths and were",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 60,
+   "to": 64,
+   "he": "עוד רותחים כדברי רבותינו,",
+   "literal": "still boiling, according to the words of our Rabbis,",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 64,
+   "to": 71,
+   "he": "כי בעבור כן תלך על פני המים,",
+   "literal": "for because of that it would go on the face of the waters,",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 71,
+   "to": 78,
+   "he": "ואם לא מפני זה היתה נטבעת בכבדותה,",
+   "literal": "and if not for this it would have sunk through its heaviness,",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 78,
+   "to": 85,
+   "he": "כי רבים אשר בתוכה והמאכל והמשקה היה",
+   "literal": "for many were those in it, and the food and the drink were",
+   "note": ""
+  },
+  {
+   "id": "4_0.13",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 85,
+   "to": 92,
+   "he": "הרבה מאד. וכאשר שככו המים מנביעתם או",
+   "literal": "very much. And when the waters subsided from their springing, or",
+   "note": ""
+  },
+  {
+   "id": "4_0.14",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 92,
+   "to": 97,
+   "he": "מרתיחתם גם כן וחסרו ברוח,",
+   "literal": "also from their boiling, and diminished by the wind,",
+   "note": ""
+  },
+  {
+   "id": "4_0.15",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 97,
+   "to": 104,
+   "he": "מיד נכנסה התבה אל תוך המים בכבד",
+   "literal": "immediately the ark entered into the water through the heaviness",
+   "note": ""
+  },
+  {
+   "id": "4_0.16",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 104,
+   "to": 108,
+   "he": "משאה, ותנח על ההר.",
+   "literal": "of its load, and rested on the mountain.",
+   "note": ""
+  },
+  {
+   "id": "4_0.17",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 108,
+   "to": 115,
+   "he": "ועל דעת המפרשים (הראב\"ע והרד\"ק) המספר בתגברת",
+   "literal": "And according to the opinion of the commentators (Ibn Ezra and Radak), the count of the prevailing",
+   "note": ""
+  },
+  {
+   "id": "4_0.18",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 115,
+   "to": 119,
+   "he": "המים חמשים ומאת יום,",
+   "literal": "of the waters, one hundred and fifty days,",
+   "note": ""
+  },
+  {
+   "id": "4_0.19",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 119,
+   "to": 126,
+   "he": "ומנוח התבה וראית ראשי ההרים וארבעים יום",
+   "literal": "and the resting of the ark and the seeing of the tops of the mountains and forty days",
+   "note": ""
+  },
+  {
+   "id": "4_0.20",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 126,
+   "to": 132,
+   "he": "אחרי כן, הכל ידענו בדרך הנבואה,",
+   "literal": "after that — all this we know by way of prophecy,",
+   "note": ""
+  },
+  {
+   "id": "4_0.21",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 132,
+   "to": 137,
+   "he": "כי הכתוב מודיע אותנו כן,",
+   "literal": "for the scripture makes it known to us so,",
+   "note": ""
+  },
+  {
+   "id": "4_0.22",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 137,
+   "to": 144,
+   "he": "אבל נח לא ידע רק שהרגיש כי",
+   "literal": "but Noach did not know, except that he sensed that",
+   "note": ""
+  },
+  {
+   "id": "4_0.23",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 144,
+   "to": 151,
+   "he": "נחה התבה, והמתין לפי דעתו זמן שחשב",
+   "literal": "the ark rested, and he waited according to his opinion a time that he thought",
+   "note": ""
+  },
+  {
+   "id": "4_0.24",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 151,
+   "to": 154,
+   "he": "כי קלו המים.",
+   "literal": "that the waters had abated.",
+   "note": ""
+  },
+  {
+   "id": "4_0.25",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 154,
+   "to": 161,
+   "he": "והנה גם לדברינו גם לדברי רבותינו וכל",
+   "literal": "And behold, both according to our words and according to the words of our Rabbis and all",
+   "note": ""
+  },
+  {
+   "id": "4_0.26",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 161,
+   "to": 168,
+   "he": "המפרשים יהיו הרי אררט מן \"ההרים הגבהים",
+   "literal": "the commentators, the mountains of Ararat would be of \"the high mountains",
+   "note": ""
+  },
+  {
+   "id": "4_0.27",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 168,
+   "to": 174,
+   "he": "אשר תחת כל השמים\" (בראשית ז':י\"ט),",
+   "literal": "that are under all the heavens\" (Bereishit 7:19),",
+   "note": ""
+  },
+  {
+   "id": "4_0.28",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 174,
+   "to": 179,
+   "he": "שהיו המים עליהם ט\"ו אמה.",
+   "literal": "that the waters were over them fifteen cubits.",
+   "note": ""
+  },
+  {
+   "id": "4_0.29",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 179,
+   "to": 182,
+   "he": "ולכן יקשה זה,",
+   "literal": "And therefore this is difficult,",
+   "note": ""
+  },
+  {
+   "id": "4_0.30",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 182,
+   "to": 189,
+   "he": "כי הידוע בהר היוני שגבוה מהם הרבה",
+   "literal": "for it is known of the Greek mountain that it is higher than them very",
+   "note": ""
+  },
+  {
+   "id": "4_0.31",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 189,
+   "to": 196,
+   "he": "מאד, וארץ אררט בשפל הכדור הקרוב לבבל.",
+   "literal": "much, and the land of Ararat is in the low part of the sphere, near to Bavel.",
+   "note": ""
+  },
+  {
+   "id": "4_0.32",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 196,
+   "to": 203,
+   "he": "ואולי נאמר כי היה החסרון בי\"ז לחדש",
+   "literal": "And perhaps we will say that the diminishing on the seventeenth of the seventh",
+   "note": ""
+  },
+  {
+   "id": "4_0.33",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 203,
+   "to": 208,
+   "he": "השביעי גדול מאד מט\"ו אמה,",
+   "literal": "month was very great, more than fifteen cubits,",
+   "note": ""
+  },
+  {
+   "id": "4_0.34",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 208,
+   "to": 214,
+   "he": "וקדם לכן נראו ראשי ההרים הגבוהים,",
+   "literal": "and before that the tops of the high mountains were seen,",
+   "note": ""
+  },
+  {
+   "id": "4_0.35",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 214,
+   "to": 217,
+   "he": "לא הרי אררט,",
+   "literal": "not the mountains of Ararat,",
+   "note": ""
+  },
+  {
+   "id": "4_0.36",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 217,
+   "to": 224,
+   "he": "ויקר מקרה התבה שהיתה בארץ אררט בחדש",
+   "literal": "and it happened by chance with the ark that it was in the land of Ararat in the seventh",
+   "note": ""
+  },
+  {
+   "id": "4_0.37",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 224,
+   "to": 230,
+   "he": "השביעי, ותנח על ראשי ההרים ההם.",
+   "literal": "month, and it rested on the tops of those mountains.",
+   "note": ""
+  },
+  {
+   "id": "4_0.38",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 230,
+   "to": 237,
+   "he": "והנה נח מעת שכלה הגשם היה פותח",
+   "literal": "And behold, Noach, from the time that the rain ended, was opening",
+   "note": ""
+  },
+  {
+   "id": "4_0.39",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 237,
+   "to": 241,
+   "he": "החלון וסוגר אותו כרצונו,",
+   "literal": "the window and closing it as he wished,",
+   "note": ""
+  },
+  {
+   "id": "4_0.40",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 241,
+   "to": 248,
+   "he": "ואחר ע\"ג יום ממנוח התבה השגיח מן",
+   "literal": "and after seventy-three days from the resting of the ark he looked out from",
+   "note": ""
+  },
+  {
+   "id": "4_0.41",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 248,
+   "to": 254,
+   "he": "החלון ונראו לו ראשי הרי אררט,",
+   "literal": "the window and there were seen to him the tops of the mountains of Ararat,",
+   "note": ""
+  },
+  {
+   "id": "4_0.42",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 254,
+   "to": 257,
+   "he": "וחזר וסגר אותו.",
+   "literal": "and he again closed it.",
+   "note": ""
+  },
+  {
+   "id": "4_0.43",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 257,
+   "to": 264,
+   "he": "והגיד הכתוב כי אחר ארבעים יום שלח",
+   "literal": "And the scripture told that after forty days he sent",
+   "note": ""
+  },
+  {
+   "id": "4_0.44",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 264,
+   "to": 271,
+   "he": "העורב, ולא אמר הכתוב \"ויהי בחדש פלוני",
+   "literal": "the raven, and the scripture did not say \"and it was in such-and-such a month",
+   "note": ""
+  },
+  {
+   "id": "4_0.45",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 271,
+   "to": 275,
+   "he": "וביום פלוני ויפתח נח\",",
+   "literal": "and on such-and-such a day, and Noach opened,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.46",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 275,
+   "to": 280,
+   "he": "ואמר \"ויהי מקץ ארבעים יום\",",
+   "literal": "and it said \"and it was at the end of forty days,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.47",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 280,
+   "to": 287,
+   "he": "להגיד כי מעת שנראו לנח ראשי ההרים",
+   "literal": "to tell that from the time that the tops of the mountains were seen to Noach",
+   "note": ""
+  },
+  {
+   "id": "4_0.48",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 287,
+   "to": 290,
+   "he": "המתין ארבעים יום,",
+   "literal": "he waited forty days,",
+   "note": ""
+  },
+  {
+   "id": "4_0.49",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 290,
+   "to": 297,
+   "he": "כי חשב בלבו שבזמן הזה נראו המגדלים",
+   "literal": "for he thought in his heart that in this time the towers would be seen",
+   "note": ""
+  },
+  {
+   "id": "4_0.50",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 297,
+   "to": 304,
+   "he": "ונגלו האילנות, וימצאו העופות להם מנוח באשר",
+   "literal": "and the trees uncovered, and the fowl would find for themselves a resting place where",
+   "note": ""
+  },
+  {
+   "id": "4_0.51",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 304,
+   "to": 309,
+   "he": "תקננה, ופתח החלון לשלח העורב.",
+   "literal": "they would nest, and he opened the window to send the raven.",
+   "note": ""
+  },
+  {
+   "id": "4_0.52",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 309,
+   "to": 316,
+   "he": "ובחדש הראשון הוא חדש תשרי חרבו המים,",
+   "literal": "And in the first month, which is the month of Tishrei, the waters dried up,",
+   "note": ""
+  },
+  {
+   "id": "4_0.53",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 316,
+   "to": 323,
+   "he": "ובחדש השני הוא חדש מרחשון בשבעה ועשרים",
+   "literal": "and in the second month, which is the month of Marcheshvan, on the twenty-seventh",
+   "note": ""
+  },
+  {
+   "id": "4_0.54",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 323,
+   "to": 326,
+   "he": "בו יבשה הארץ,",
+   "literal": "of it, the earth was dry,",
+   "note": ""
+  },
+  {
+   "id": "4_0.55",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 326,
+   "to": 331,
+   "he": "ובו ביום יצאו מן התבה.",
+   "literal": "and on that very day they went out of the ark.",
+   "note": ""
+  },
+  {
+   "id": "4_0.56",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 331,
+   "to": 337,
+   "he": "והנה כל מנין הפרשה כפשוטו ומשמעו.",
+   "literal": "And behold, all the count of the parashah is according to its plain sense and its meaning.",
+   "note": ""
+  },
+  {
+   "id": "4_0.57",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 337,
+   "to": 344,
+   "he": "ודע כי אחרי שהסכימו שבתשרי נברא העולם",
+   "literal": "And know that after they agreed that in Tishrei the world was created,",
+   "note": ""
+  },
+  {
+   "id": "4_0.58",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 344,
+   "to": 351,
+   "he": "כאשר תקנו \"זה היום תחלת מעשיך זכרון",
+   "literal": "as they instituted \"This is the day of the beginning of Your works, a remembrance",
+   "note": ""
+  },
+  {
+   "id": "4_0.59",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 351,
+   "to": 358,
+   "he": "ליום ראשון\", וכן הוא סדר הזמנים זרע",
+   "literal": "of the first day,\" and so is the order of the seasons, seed",
+   "note": ""
+  },
+  {
+   "id": "4_0.60",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 358,
+   "to": 361,
+   "he": "וקציר וקור וחם,",
+   "literal": "and harvest and cold and heat,",
+   "note": ""
+  },
+  {
+   "id": "4_0.61",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 361,
+   "to": 365,
+   "he": "יהיה ראש השנים מתשרי,",
+   "literal": "the beginning of the years would be from Tishrei,",
+   "note": ""
+  },
+  {
+   "id": "4_0.62",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 365,
+   "to": 370,
+   "he": "וכן החדשים ממנו הם נמנים,",
+   "literal": "and so the months are counted from it,",
+   "note": ""
+  },
+  {
+   "id": "4_0.63",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 370,
+   "to": 374,
+   "he": "עד שהגענו ליציאת מצרים,",
+   "literal": "until we reached the Exodus from Egypt,",
+   "note": ""
+  },
+  {
+   "id": "4_0.64",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 374,
+   "to": 381,
+   "he": "ואז צוה הקב\"ה למנות בחדשים מנין אחר,",
+   "literal": "and then the Holy One, blessed be He, commanded to count the months by another count,",
+   "note": ""
+  },
+  {
+   "id": "4_0.65",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 381,
+   "to": 388,
+   "he": "שנאמר (שמות יב ב) \"החדש הזה לכם",
+   "literal": "as it is said (Shemot 12:2) \"This month shall be for you",
+   "note": ""
+  },
+  {
+   "id": "4_0.66",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 388,
+   "to": 395,
+   "he": "ראש חדשים ראשון הוא לכם לחדשי השנה\",",
+   "literal": "the head of months; it is the first for you of the months of the year,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.67",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 395,
+   "to": 402,
+   "he": "ומשם ואילך בכל הכתוב ימנה תשרי החדש",
+   "literal": "and from there onward in all the scripture it counts Tishrei the seventh",
+   "note": ""
+  },
+  {
+   "id": "4_0.68",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 402,
+   "to": 408,
+   "he": "השביעי, ועדין נשאר בשנים החשבון ממנו,",
+   "literal": "month, and still there remained for the years the reckoning from it,",
+   "note": ""
+  },
+  {
+   "id": "4_0.69",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 408,
+   "to": 415,
+   "he": "דכתיב (שמות לד כב) \"וחג האסיף תקופת",
+   "literal": "as it is written (Shemot 34:22) \"and the festival of ingathering at the turn",
+   "note": ""
+  },
+  {
+   "id": "4_0.70",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 415,
+   "to": 422,
+   "he": "השנה\", וכך תרגם יונתן בן עזיאל \"בירח",
+   "literal": "of the year,\" and so Yonatan ben Uziel translated \"in the month",
+   "note": ""
+  },
+  {
+   "id": "4_0.71",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 422,
+   "to": 429,
+   "he": "האיתנים בחג הוא החדש השביעי\" (מלכים א",
+   "literal": "of Eitanim, at the festival, it is the seventh month\" (Melakhim I",
+   "note": ""
+  },
+  {
+   "id": "4_0.72",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 429,
+   "to": 436,
+   "he": "ח ב) אמר \"בירחא דעתיקיא דקרן ליה",
+   "literal": "8:2): he said \"in the month of the ancients, which they call",
+   "note": ""
+  },
+  {
+   "id": "4_0.73",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 436,
+   "to": 442,
+   "he": "ירחא קדמאה וכען הוא ירחא שביעאה\".",
+   "literal": "the first month, and now it is the seventh month.\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.74",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 442,
+   "to": 449,
+   "he": "ובמכילתא (בא א ח) \"החדש הזה לכם\",",
+   "literal": "And in the Mekhilta (Bo 1:8): \"This month shall be for you,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.75",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 449,
+   "to": 454,
+   "he": "ולא מנה בו אדם הראשון:",
+   "literal": "and the first Adam did not count by it:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ולא מצאה היונה מנוח אין מנהג העופות",
+   "literal": "And the dove did not find a resting place — the custom of the fowl is not",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לנוח בראשי ההרים הגבוהים על הארץ ואין",
+   "literal": "to rest on the tops of the high mountains on the earth where there is no",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "אילן שם, אף כי בהיות המים על",
+   "literal": "tree there, all the more so when the waters were on",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 24,
+   "he": "פני כל הארץ,",
+   "literal": "the face of all the earth,",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 24,
+   "to": 31,
+   "he": "ולכן לא מצאה היונה מנוח אשר ייטב",
+   "literal": "and therefore the dove did not find a resting place that would be good",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 31,
+   "to": 40,
+   "he": "לה, ובעת הראות האילנות הלכה לנפשה כי בדליותיהם תקננה:",
+   "literal": "for it, and at the time the trees appeared it went its way, for in their boughs it would nest:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "והנה עלה זית טרף בפיה מפשוטו של",
+   "literal": "And behold, an olive leaf, taraf, in its mouth — from the plain sense of",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "פסוק זה יראה שלא נעקרו האילנות ולא",
+   "literal": "this verse it appears that the trees were not uprooted and were not",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "נמחו במבול, כי לא היה שם נחל",
+   "literal": "wiped out in the Flood, for there was no",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "שוטף בעבור כי נתמלא כל העולם מים.",
+   "literal": "sweeping river there, because all the world was filled with water.",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "אבל בבראשית רבה (בראשית רבה ל\"ג:ו') אמרו,",
+   "literal": "But in Bereishit Rabbah (Bereishit Rabbah 33:6) they said:",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 38,
+   "he": "מהיכן הביאה אותו,",
+   "literal": "From where did it bring it?",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 38,
+   "to": 45,
+   "he": "רבי לוי אמר מהר המשחה הביאה אותו,",
+   "literal": "Rabbi Levi said: From the Mount of Olives it brought it,",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 45,
+   "to": 51,
+   "he": "דלא טפת ארעא דישראל במיא דמבולא,",
+   "literal": "for the land of Israel was not flooded by the waters of the Flood,",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 51,
+   "to": 57,
+   "he": "הוא שהקדוש ברוך הוא אמר ליחזקאל,",
+   "literal": "it is what the Holy One, blessed be He, said to Yechezkel:",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 57,
+   "to": 64,
+   "he": "\"בן אדם אמר לה את ארץ לא",
+   "literal": "\"Son of man, say to her: You are a land not",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 64,
+   "to": 71,
+   "he": "מטהרה היא לא גשמה ביום זעם\" (יחזקאל",
+   "literal": "cleansed, not rained upon on the day of wrath\" (Yechezkel",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 71,
+   "to": 78,
+   "he": "כב כד). רבי ביריי אמר נפתחו לה",
+   "literal": "22:24). Rabbi Biryai said: There were opened for it",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 78,
+   "to": 83,
+   "he": "שערי גן עדן והביאה אותו.",
+   "literal": "the gates of the Garden of Eden and it brought it.",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 83,
+   "to": 90,
+   "he": "והנה כונתם שנעקרו האילנות ונמחו במקומות המבול,",
+   "literal": "And behold, their intent is that the trees were uprooted and wiped out in the places of the Flood,",
+   "note": ""
+  },
+  {
+   "id": "10_0.14",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 90,
+   "to": 95,
+   "he": "ואף כי יהיה העלה נבל.",
+   "literal": "and even more so that the leaf would wither.",
+   "note": ""
+  },
+  {
+   "id": "10_0.15",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 95,
+   "to": 100,
+   "he": "וכן אמרו (ב\"ר ל ח),",
+   "literal": "And so they said (Bereishit Rabbah 30:8):",
+   "note": ""
+  },
+  {
+   "id": "10_0.16",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 100,
+   "to": 106,
+   "he": "אפילו אצטרובולין של רחים נמוחו במבול,",
+   "literal": "even the pivot of the millstones was wiped away in the Flood,",
+   "note": ""
+  },
+  {
+   "id": "10_0.17",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 106,
+   "to": 113,
+   "he": "ודרשו בו \"אבנים שחקו מים\" (איוב יד",
+   "literal": "and they expounded about it \"the waters wore away stones\" (Iyov 14:",
+   "note": ""
+  },
+  {
+   "id": "10_0.18",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 113,
+   "to": 120,
+   "he": "יט). ומאמרם \"דלא טפת ארעא דישראל במיא",
+   "literal": "19). And their saying \"for the land of Israel was not flooded by the waters",
+   "note": ""
+  },
+  {
+   "id": "10_0.19",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 120,
+   "to": 126,
+   "he": "דמבולא\" שלא היה עליה גשם המבול,",
+   "literal": "of the Flood\" is that the rain of the Flood was not upon it,",
+   "note": ""
+  },
+  {
+   "id": "10_0.20",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 126,
+   "to": 133,
+   "he": "כדכתיב \"לא גשמה\" ולא נפתחו בה מעינות",
+   "literal": "as it is written \"not rained upon,\" and there were not opened in it the springs",
+   "note": ""
+  },
+  {
+   "id": "10_0.21",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 133,
+   "to": 140,
+   "he": "תהום רבה, אבל המים נתפשטו בכל העולם",
+   "literal": "of the great deep, but the waters spread out in all the world",
+   "note": ""
+  },
+  {
+   "id": "10_0.22",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 140,
+   "to": 147,
+   "he": "וכסו כל ההרים הגבהים אשר תחת כל",
+   "literal": "and covered all the high mountains that are under all",
+   "note": ""
+  },
+  {
+   "id": "10_0.23",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 147,
+   "to": 153,
+   "he": "השמים, כמו שכתוב מפרש (בראשית ז':י\"ט),",
+   "literal": "the heavens, as is written explicitly (Bereishit 7:19),",
+   "note": ""
+  },
+  {
+   "id": "10_0.24",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 153,
+   "to": 160,
+   "he": "ואין סביב ארץ ישראל גדר לעכב המים",
+   "literal": "and there is not around the land of Israel a fence to hold back the waters",
+   "note": ""
+  },
+  {
+   "id": "10_0.25",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 160,
+   "to": 163,
+   "he": "שלא יבאו בה.",
+   "literal": "so that they not come into it.",
+   "note": ""
+  },
+  {
+   "id": "10_0.26",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 163,
+   "to": 170,
+   "he": "וכך אמרו בפרקי רבי אליעזר (פרק כג),",
+   "literal": "And so they said in Pirkei deRabbi Eliezer (chapter 23):",
+   "note": ""
+  },
+  {
+   "id": "10_0.27",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 170,
+   "to": 177,
+   "he": "ארץ ישראל לא ירד עליה מי המבול",
+   "literal": "the land of Israel — the waters of the Flood did not come down upon it",
+   "note": ""
+  },
+  {
+   "id": "10_0.28",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 177,
+   "to": 184,
+   "he": "מן השמים אלא נתגלגלו המים מן הארצות",
+   "literal": "from the heavens, but the waters rolled from the lands",
+   "note": ""
+  },
+  {
+   "id": "10_0.29",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 184,
+   "to": 191,
+   "he": "ונכנסו לתוכה, שנאמר \"בן אדם אמר לה\".",
+   "literal": "and entered into it, as it is said \"Son of man, say to her.\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.30",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 191,
+   "to": 198,
+   "he": "והנה לדעת רבי לוי מפני שלא ירד",
+   "literal": "And behold, according to the opinion of Rabbi Levi, because there did not come down",
+   "note": ""
+  },
+  {
+   "id": "10_0.31",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 198,
+   "to": 205,
+   "he": "בארץ ההיא הגשם השוטף ולא נפתחו עליה",
+   "literal": "in that land the sweeping rain, and there were not opened upon it",
+   "note": ""
+  },
+  {
+   "id": "10_0.32",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 205,
+   "to": 210,
+   "he": "ארבות השמים נשארו בה האילנות,",
+   "literal": "the windows of the heavens, the trees remained in it,",
+   "note": ""
+  },
+  {
+   "id": "10_0.33",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 210,
+   "to": 217,
+   "he": "ובכל העולם נשברו ונעקרו במבול ומטרות עזו.",
+   "literal": "and in all the world they were broken and uprooted in the Flood and its strong rains.",
+   "note": ""
+  },
+  {
+   "id": "10_0.34",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 217,
+   "to": 223,
+   "he": "ואני תמה על מאמרם \"מגן עדן\",",
+   "literal": "And I wonder at their saying \"from the Garden of Eden,\"",
+   "note": ""
+  },
+  {
+   "id": "10_0.35",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 223,
+   "to": 230,
+   "he": "אם כן לא ידע נח שקלו המים",
+   "literal": "if so Noach would not know that the waters had abated",
+   "note": ""
+  },
+  {
+   "id": "10_0.36",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 230,
+   "to": 237,
+   "he": "מעל הארץ, כי שם לא נכנסו מי",
+   "literal": "from upon the earth, for there the waters of",
+   "note": ""
+  },
+  {
+   "id": "10_0.37",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 237,
+   "to": 244,
+   "he": "המבול. ואולי היו שעריו סגורים שלא יכנסו",
+   "literal": "the Flood did not enter. And perhaps its gates were closed so that the waters would not enter",
+   "note": ""
+  },
+  {
+   "id": "10_0.38",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 244,
+   "to": 250,
+   "he": "שם המים, וכאשר קלו המים נפתחו.",
+   "literal": "there, and when the waters abated they were opened.",
+   "note": ""
+  },
+  {
+   "id": "10_0.39",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 250,
+   "to": 257,
+   "he": "ומדעתם זו אמרו שם (ב\"ר לו ג)",
+   "literal": "And from this opinion of theirs they said there (Bereishit Rabbah 36:3):",
+   "note": ""
+  },
+  {
+   "id": "10_0.40",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 257,
+   "to": 264,
+   "he": "\"ויטע כרם\" (בראשית ט':כ') ומהיכן היה לו,",
+   "literal": "\"And he planted a vineyard\" (Bereishit 9:20) — and from where did he have it?",
+   "note": ""
+  },
+  {
+   "id": "10_0.41",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 264,
+   "to": 271,
+   "he": "אמר רבי אבא בר כהנא בכניסתו לתבה",
+   "literal": "Rabbi Abba bar Kahana said: At his entry into the ark",
+   "note": ""
+  },
+  {
+   "id": "10_0.42",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 271,
+   "to": 279,
+   "he": "הכניס עמו זמורות לנטיעות יחורים לתאנים גרופיות לזתים:",
+   "literal": "he brought in with him vine-branches for plantings, shoots for figs, saplings for olives:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "טרף בפיה כתב רש\"י (רש\"י על בראשית",
+   "literal": "Taraf in its mouth — Rashi wrote (Rashi on Bereishit",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ח':י\"א): אומר אני שזכר היה ולכך קורא",
+   "literal": "8:11): I say that it was male, and therefore it calls",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "אותו פעמים לשון זכר ופעמים לשון נקבה,",
+   "literal": "it sometimes in masculine language and sometimes in feminine language,",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "לפי שכל יונה שבמקרא לשון נקבה הוא,",
+   "literal": "because every \"yonah\" in scripture is feminine language;",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 28,
+   "to": 31,
+   "he": "טרף – חטף.",
+   "literal": "taraf — snatched.",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 31,
+   "to": 35,
+   "he": "ומדרש אגדה לשון מזון,",
+   "literal": "And the Midrash Aggadah: an expression of food,",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 35,
+   "to": 39,
+   "he": "ודרשו \"בפיה\" לשון מאמר,",
+   "literal": "and they expounded \"in its mouth\" as an expression of saying:",
+   "note": ""
+  },
+  {
+   "id": "10_1.7",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 39,
+   "to": 46,
+   "he": "אמרה יהיו מזונותי מרורין כזית ובידו של",
+   "literal": "it said, Let my food be bitter as an olive and in the hand of",
+   "note": ""
+  },
+  {
+   "id": "10_1.8",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 46,
+   "to": 53,
+   "he": "הקב\"ה ואל יהיו מתוקים כדבש ביד אדם.",
+   "literal": "the Holy One, blessed be He, and let it not be sweet as honey in the hand of man.",
+   "note": ""
+  },
+  {
+   "id": "10_1.9",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 53,
+   "to": 58,
+   "he": "ואין כל זה נכון בעיני,",
+   "literal": "And none of this is correct in my eyes,",
+   "note": ""
+  },
+  {
+   "id": "10_1.10",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 58,
+   "to": 65,
+   "he": "כי חזרת זכר היונים מנקבה לזכר במקום",
+   "literal": "for the return of the gender of the doves from female to male in one place",
+   "note": ""
+  },
+  {
+   "id": "10_1.11",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 65,
+   "to": 71,
+   "he": "אחד מן הפרשה אין בו טעם,",
+   "literal": "of the parashah has no reason in it,",
+   "note": ""
+  },
+  {
+   "id": "10_1.12",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 71,
+   "to": 78,
+   "he": "ואם הלשון לקרא כלם בשם הנקבות למה",
+   "literal": "and if the language is to call all of them by the name of the females, why",
+   "note": ""
+  },
+  {
+   "id": "10_1.13",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 78,
+   "to": 85,
+   "he": "שנה בכאן? וכן מדרשם בהגדה לא שיעשו",
+   "literal": "did it change here? And so their Midrash in the aggadah is not that they make",
+   "note": ""
+  },
+  {
+   "id": "10_1.14",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 85,
+   "to": 89,
+   "he": "\"בפיה\" לשון מאמר כלל,",
+   "literal": "\"in its mouth\" an expression of saying at all,",
+   "note": ""
+  },
+  {
+   "id": "10_1.15",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 89,
+   "to": 95,
+   "he": "אבל מדרשם מפני שהביאה העלה הזה,",
+   "literal": "but their Midrash is because it brought this leaf,",
+   "note": ""
+  },
+  {
+   "id": "10_1.16",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 95,
+   "to": 102,
+   "he": "כי אם נאמר שארע כן לא על",
+   "literal": "for if we say that it happened so, not for",
+   "note": ""
+  },
+  {
+   "id": "10_1.17",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 102,
+   "to": 106,
+   "he": "חנם פרש אותו הכתוב,",
+   "literal": "nothing did the scripture explain it,",
+   "note": ""
+  },
+  {
+   "id": "10_1.18",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 106,
+   "to": 113,
+   "he": "כי היה לו לומר והנה עלה טרף",
+   "literal": "for it should have said \"and behold a leaf, taraf,",
+   "note": ""
+  },
+  {
+   "id": "10_1.19",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 113,
+   "to": 120,
+   "he": "בפיה, והזית איננו בא מן האילנות הגבוהים",
+   "literal": "in its mouth,\" and the olive does not come from the trees that are very",
+   "note": ""
+  },
+  {
+   "id": "10_1.20",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 120,
+   "to": 126,
+   "he": "מאד שישכנו בו העופות לארך דליותיו,",
+   "literal": "high, that the fowl dwell in for the length of its boughs,",
+   "note": ""
+  },
+  {
+   "id": "10_1.21",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 126,
+   "to": 132,
+   "he": "ולכך אמרו כי היה בזה רמז,",
+   "literal": "and therefore they said that there was in this a hint,",
+   "note": ""
+  },
+  {
+   "id": "10_1.22",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 132,
+   "to": 139,
+   "he": "שהעופות נוח להם להיות מזנותם מרים כלענה",
+   "literal": "that it is pleasing to the fowl that their food be bitter as wormwood",
+   "note": ""
+  },
+  {
+   "id": "10_1.23",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 139,
+   "to": 146,
+   "he": "ביד הקב\"ה ולא שיהיו טובים בידי אדם,",
+   "literal": "in the hand of the Holy One, blessed be He, and not that they be good in the hands of man,",
+   "note": ""
+  },
+  {
+   "id": "10_1.24",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 146,
+   "to": 153,
+   "he": "וכל שכן בני האדם שאין רצונם להתפרנס",
+   "literal": "and all the more so people, whose will is not to be supported",
+   "note": ""
+  },
+  {
+   "id": "10_1.25",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 153,
+   "to": 160,
+   "he": "זה מזה. ולשון בראשית רבה (בראשית רבה",
+   "literal": "one by another. And the language of Bereishit Rabbah (Bereishit Rabbah",
+   "note": ""
+  },
+  {
+   "id": "10_1.26",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 160,
+   "to": 167,
+   "he": "לג ו): אמר רבי אבהו אלו מגן",
+   "literal": "33:6): Rabbi Abahu said: Had it brought it from the Garden",
+   "note": ""
+  },
+  {
+   "id": "10_1.27",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 167,
+   "to": 174,
+   "he": "עדן הביאה אותו לא היה לה להביא",
+   "literal": "of Eden, should it not have brought",
+   "note": ""
+  },
+  {
+   "id": "10_1.28",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 174,
+   "to": 180,
+   "he": "דבר מעלה או קנמון או פפולסמון,",
+   "literal": "a choice thing, or cinnamon or balsam?",
+   "note": ""
+  },
+  {
+   "id": "10_1.29",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 180,
+   "to": 187,
+   "he": "אלא רמז רמזה לו נח מר מזה",
+   "literal": "But it hinted a hint to him: Noach, better bitter from this",
+   "note": ""
+  },
+  {
+   "id": "10_1.30",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 187,
+   "to": 194,
+   "he": "מתחת ידו של הקדוש ברוך הוא ולא",
+   "literal": "from under the hand of the Holy One, blessed be He, and not",
+   "note": ""
+  },
+  {
+   "id": "10_1.31",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 194,
+   "to": 197,
+   "he": "מתוק מתחת ידך.",
+   "literal": "sweet from under your hand.",
+   "note": ""
+  },
+  {
+   "id": "10_1.32",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 197,
+   "to": 203,
+   "he": "אבל בגמרא הוסיפו (סנהדרין קח א):",
+   "literal": "But in the Gemara they added (Sanhedrin 108b):",
+   "note": ""
+  },
+  {
+   "id": "10_1.33",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 203,
+   "to": 210,
+   "he": "מאי משמע דהאי טרף לשנא דמזוני הוא,",
+   "literal": "What implies that this \"taraf\" is an expression of food?",
+   "note": ""
+  },
+  {
+   "id": "10_1.34",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 210,
+   "to": 217,
+   "he": "דכתיב (משלי ל ח) \"הטריפני לחם חקי\".",
+   "literal": "As it is written (Mishlei 30:8) \"feed me my allotted bread.\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.35",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 217,
+   "to": 221,
+   "he": "כי מפני הטעם שאמרנו,",
+   "literal": "For because of the reason that we said,",
+   "note": ""
+  },
+  {
+   "id": "10_1.36",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 221,
+   "to": 226,
+   "he": "עשו לזה סמך מלשון \"הטריפני\",",
+   "literal": "they made for this a support from the expression \"feed me,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.37",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 226,
+   "to": 233,
+   "he": "ירמז כאלו אמר והנה עלה זית טרף",
+   "literal": "it hints as though it said: and behold an olive leaf, food,",
+   "note": ""
+  },
+  {
+   "id": "10_1.38",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 233,
+   "to": 240,
+   "he": "בפיה. ופשוטו של מקרא פרשו בו (אונקלוס",
+   "literal": "in its mouth. And the plain sense of the scripture, they explained in it (Onkelos,",
+   "note": ""
+  },
+  {
+   "id": "10_1.39",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 240,
+   "to": 245,
+   "he": "הראב\"ע והרד\"ק) שהוא תאר לעלה:",
+   "literal": "Ibn Ezra and Radak), that it is a description of the leaf:",
+   "note": ""
+  },
+  {
+   "id": "10_1.40",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 245,
+   "to": 250,
+   "he": "והנה עלה זית טרוף בפיה.",
+   "literal": "and behold an olive leaf, plucked, in its mouth.",
+   "note": ""
+  },
+  {
+   "id": "10_1.41",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 250,
+   "to": 254,
+   "he": "וסמך לדבר, שהוא קמוץ,",
+   "literal": "And a support for the matter, that it is with a kamatz,",
+   "note": ""
+  },
+  {
+   "id": "10_1.42",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 254,
+   "to": 257,
+   "he": "כי כן משפטו.",
+   "literal": "for so is its rule.",
+   "note": ""
+  },
+  {
+   "id": "10_1.43",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 257,
+   "to": 261,
+   "he": "אבל נמצא מהם בזרות,",
+   "literal": "But some of them are found irregularly,",
+   "note": ""
+  },
+  {
+   "id": "10_1.44",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 261,
+   "to": 264,
+   "he": "(הושע ו א):",
+   "literal": "(Hoshea 6:1):",
+   "note": ""
+  },
+  {
+   "id": "10_1.45",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 264,
+   "to": 268,
+   "he": "\"כי הוא טרף וירפאנו\",",
+   "literal": "\"for He has torn and He will heal us,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.46",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 268,
+   "to": 271,
+   "he": "(ויקרא ה כג):",
+   "literal": "(Vayikra 5:23):",
+   "note": ""
+  },
+  {
+   "id": "10_1.47",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 271,
+   "to": 276,
+   "he": "\"והשיב את הגזלה אשר גזל\",",
+   "literal": "\"and he shall return the robbed thing that he robbed,\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.48",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 276,
+   "to": 279,
+   "he": "(ויקרא ה יח):",
+   "literal": "(Vayikra 5:18):",
+   "note": ""
+  },
+  {
+   "id": "10_1.49",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 279,
+   "to": 285,
+   "he": "\"על שגגתו אשר שגג\", וזולתם רבים.",
+   "literal": "\"for his error that he erred,\" and many others.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר ה' אל לבו לא גלה הדבר",
+   "literal": "And Hashem said to His heart — He did not reveal the matter",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "לנביא בזמן ההוא,",
+   "literal": "to a prophet at that time,",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 10,
+   "to": 17,
+   "he": "רק ביום צוותו את משה בכתיבת התורה",
+   "literal": "only on the day of His commanding Moshe in the writing of the Torah",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 17,
+   "to": 24,
+   "he": "גלה אליו כי כאשר הקריב נח קרבנו",
+   "literal": "He revealed to him that when Noach offered his offering",
+   "note": ""
+  },
+  {
+   "id": "20_0.4",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 24,
+   "to": 31,
+   "he": "עלה לפניו לרצון וגזר שלא יוסיף להכות",
+   "literal": "it went up before Him for favor, and He decreed that He would not again strike",
+   "note": ""
+  },
+  {
+   "id": "20_0.5",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 31,
+   "to": 34,
+   "he": "את כל חי.",
+   "literal": "every living thing.",
+   "note": ""
+  },
+  {
+   "id": "20_0.6",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 34,
+   "to": 41,
+   "he": "וכבר כתבתי בזה (רמב\"ן על בראשית ו':ו')",
+   "literal": "And I have already written about this (Ramban on Bereishit 6:6)",
+   "note": ""
+  },
+  {
+   "id": "20_0.7",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 41,
+   "to": 45,
+   "he": "סוד נרמז לרבותינו ז\"ל.",
+   "literal": "a secret hinted by our Rabbis of blessed memory.",
+   "note": ""
+  },
+  {
+   "id": "20_0.8",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 45,
+   "to": 48,
+   "he": "וטעם \"בעבור האדם\",",
+   "literal": "And the meaning of \"because of man\":",
+   "note": ""
+  },
+  {
+   "id": "20_0.9",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 48,
+   "to": 51,
+   "he": "כי בעבורו נענשו,",
+   "literal": "that because of him they were punished,",
+   "note": ""
+  },
+  {
+   "id": "20_0.10",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 51,
+   "to": 58,
+   "he": "ואם אדם לא חטא היו הם נצולין",
+   "literal": "and if man had not sinned they would have been saved,",
+   "note": ""
+  },
+  {
+   "id": "20_0.11",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 58,
+   "to": 65,
+   "he": "אף על פי שהשחיתו גם הם דרכם:",
+   "literal": "even though they too corrupted their way:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "כי יצר לב האדם רע מנעריו מלמד",
+   "literal": "For the inclination of the heart of man is evil from his youth — it teaches",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "עליהם זכות, שיצירתם בתולדת רעה בימי הנעורים",
+   "literal": "merit on them, that their formation is in an evil nature in the days of youth",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 14,
+   "to": 17,
+   "he": "ולא בימי הזקנה,",
+   "literal": "and not in the days of old age,",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 17,
+   "to": 24,
+   "he": "ואם כן אין להכות את כל חי",
+   "literal": "and if so one should not strike every living thing",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 24,
+   "to": 28,
+   "he": "מפני שני הטעמים האלה.",
+   "literal": "because of these two reasons.",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 28,
+   "to": 35,
+   "he": "וטעם המ\"ם, כי מתחלת הנעורים הוא בהם,",
+   "literal": "And the meaning of the mem: that from the beginning of youth it is in them,",
+   "note": ""
+  },
+  {
+   "id": "20_1.6",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 35,
+   "to": 40,
+   "he": "כמו שאמרו (ב\"ר לד י),",
+   "literal": "as they said (Bereishit Rabbah 34:10):",
+   "note": ""
+  },
+  {
+   "id": "20_1.7",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 40,
+   "to": 47,
+   "he": "משננער לצאת ממעי אמו נתן בו יצר",
+   "literal": "from when he stirs to go out from the womb of his mother, the evil",
+   "note": ""
+  },
+  {
+   "id": "20_1.8",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 47,
+   "to": 53,
+   "he": "הרע. או יאמר כי מן הנעורים,",
+   "literal": "inclination is put in him. Or it says that from the youth,",
+   "note": ""
+  },
+  {
+   "id": "20_1.9",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 53,
+   "to": 59,
+   "he": "כלומר מחמתם, תהיה רעת היצר באדם,",
+   "literal": "that is to say because of it, the evil of the inclination is in man,",
+   "note": ""
+  },
+  {
+   "id": "20_1.10",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 59,
+   "to": 62,
+   "he": "שהם יחטיאו אותו.",
+   "literal": "that they make him sin.",
+   "note": ""
+  },
+  {
+   "id": "20_1.11",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 62,
+   "to": 67,
+   "he": "ויש אומרים שהוא כמו בנעוריו,",
+   "literal": "And some say that it is like \"in his youth,\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.12",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 67,
+   "to": 74,
+   "he": "וכמוהו \"מטרם שום אבן אל אבן בהיכל",
+   "literal": "and like it \"before stone was set on stone in the Temple",
+   "note": ""
+  },
+  {
+   "id": "20_1.13",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 74,
+   "to": 78,
+   "he": "ה'\" (חגי ב טו),",
+   "literal": "of Hashem\" (Chaggai 2:15),",
+   "note": ""
+  },
+  {
+   "id": "20_1.14",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 78,
+   "to": 85,
+   "he": "וכן \"זאת הארץ אשר תפילו מנחלה לשבטי",
+   "literal": "and so \"this is the land that you shall allot as an inheritance to the tribes",
+   "note": ""
+  },
+  {
+   "id": "20_1.15",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 85,
+   "to": 89,
+   "he": "ישראל\" (יחזקאל מח כט):",
+   "literal": "of Israel\" (Yechezkel 48:29):",
+   "note": ""
+  }
+ ]
+}

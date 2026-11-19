@@ -1,0 +1,684 @@
+{
+ "ref": "Genesis 26",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי רעב בארץ מלבד הרעב הראשון אשר",
+   "literal": "And there was a famine in the land, besides the first famine which",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "היה בימי אברהם וילך יצחק אלאבימלך מלךפלשתים גררה",
+   "literal": "was in the days of Avraham; and Yitzchak went to Avimelech king of the Pelishtim, to Gerar.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אליו יהוה ויאמר אלתרד מצרימה שכן",
+   "literal": "And Hashem appeared to him and said, Do not go down to Mitzrayim; dwell",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "בארץ אשר אמר אליך",
+   "literal": "in the land of which I will say to you.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "גור בארץ הזאת ואהיה עמך ואברכך כילך",
+   "literal": "Sojourn in this land, and I will be with you and I will bless you, for to you",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ולזרעך אתן אתכלהארצת האל והקמתי אתהשבעה אשר",
+   "literal": "and to your seed I will give all these lands, and I will establish the oath which",
+   "note": ""
+  },
+  {
+   "id": "2.2",
+   "unit": "2",
+   "seg": 2,
+   "from": 14,
+   "to": 17,
+   "he": "נשבעתי לאברהם אביך",
+   "literal": "I swore to Avraham your father.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והרביתי אתזרעך ככוכבי השמים ונתתי לזרעך את",
+   "literal": "And I will multiply your seed like the stars of the heavens, and I will give to your seed",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "כלהארצת האל והתברכו בזרעך כל גויי הארץ",
+   "literal": "all these lands, and all the nations of the earth shall bless themselves in your seed,",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "עקב אשרשמע אברהם בקלי וישמר משמרתי מצותי חקותי ותורתי",
+   "literal": "because Avraham listened to My voice and kept My charge, My commandments, My statutes, and My teachings.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "וישב יצחק בגרר",
+   "literal": "And Yitzchak dwelt in Gerar.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וישאלו אנשי המקום לאשתו ויאמר אחתי הוא",
+   "literal": "And the men of the place asked about his wife, and he said, She is my sister,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "כי ירא לאמר אשתי פןיהרגני אנשי המקום",
+   "literal": "for he feared to say, My wife, lest the men of the place kill me",
+   "note": ""
+  },
+  {
+   "id": "6.2",
+   "unit": "6",
+   "seg": 6,
+   "from": 14,
+   "to": 18,
+   "he": "עלרבקה כיטובת מראה הוא",
+   "literal": "on account of Rivkah, for she was good of appearance.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כי ארכולו שם הימים וישקף אבימלך",
+   "literal": "And it was when the days there had become long for him, and Avimelech looked out,",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "מלך פלשתים בעד החלון וירא והנה יצחק",
+   "literal": "the king of the Pelishtim, through the window, and he saw, and behold, Yitzchak",
+   "note": ""
+  },
+  {
+   "id": "7.2",
+   "unit": "7",
+   "seg": 7,
+   "from": 14,
+   "to": 18,
+   "he": "מצחק את רבקה אשתו",
+   "literal": "was jesting with Rivkah his wife.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אבימלך ליצחק ויאמר אך הנה אשתך",
+   "literal": "And Avimelech called to Yitzchak and said, But behold, she is your wife;",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "הוא ואיך אמרת אחתי הוא ויאמר אליו",
+   "literal": "and how did you say, She is my sister? And said to him",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "יצחק כי אמרתי פןאמות עליה",
+   "literal": "Yitzchak, Because I said, Lest I die on account of her.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אבימלך מהזאת עשית לנו כמעט שכב",
+   "literal": "And Avimelech said, What is this you have done to us? Almost lay",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 13,
+   "he": "אחד העם אתאשתך והבאת עלינו אשם",
+   "literal": "one of the people with your wife, and you would have brought upon us guilt.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויצו אבימלך אתכלהעם לאמר הנגע באיש הזה",
+   "literal": "And Avimelech commanded all the people, saying, One who touches this man",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "ובאשתו מות יומת",
+   "literal": "or his wife shall surely be put to death.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויזרע יצחק בארץ ההוא וימצא בשנה ההוא",
+   "literal": "And Yitzchak sowed in that land, and he found in that year",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "מאה שערים ויברכהו יהוה",
+   "literal": "a hundredfold; and Hashem blessed him.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "ויגדל האיש וילך הלוך וגדל עד כיגדל מאד",
+   "literal": "And the man became great, and he went on, going and growing great, until he became very great.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "ויהילו מקנהצאן ומקנה בקר ועבדה רבה ויקנאו אתו פלשתים",
+   "literal": "And he had possessions of flock and possessions of cattle and much service, and the Pelishtim envied him.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וכלהבארת אשר חפרו עבדי אביו בימי אברהם",
+   "literal": "And all the wells which the servants of his father had dug in the days of Avraham",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "אביו סתמום פלשתים וימלאום עפר",
+   "literal": "his father, the Pelishtim stopped them up and filled them with dust.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "ויאמר אבימלך אליצחק לך מעמנו כיעצמת ממנו מאד",
+   "literal": "And Avimelech said to Yitzchak, Go from with us, for you have become much mightier than we.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וילך משם יצחק ויחן בנחלגרר וישב שם",
+   "literal": "And Yitzchak went from there, and he encamped in the valley of Gerar, and he dwelt there.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וישב יצחק ויחפר  אתבארת המים אשר",
+   "literal": "And Yitzchak returned and dug the wells of water which",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "חפרו בימי אברהם אביו ויסתמום פלשתים אחרי",
+   "literal": "they had dug in the days of Avraham his father, and the Pelishtim had stopped them up after",
+   "note": ""
+  },
+  {
+   "id": "17.2",
+   "unit": "17",
+   "seg": 17,
+   "from": 14,
+   "to": 23,
+   "he": "מות אברהם ויקרא להן שמות כשמת אשרקרא להן אביו",
+   "literal": "the death of Avraham; and he called to them names like the names which his father had called them.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויחפרו עבדייצחק בנחל וימצאושם באר מים חיים",
+   "literal": "And the servants of Yitzchak dug in the valley, and they found there a well of living water.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויריבו רעי גרר עםרעי יצחק לאמר לנו",
+   "literal": "And the herdsmen of Gerar quarreled with the herdsmen of Yitzchak, saying, To us is",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "המים ויקרא שםהבאר עשק כי התעשקו עמו",
+   "literal": "the water; and he called the name of the well Esek, because they contended with him.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "ויחפרו באר אחרת ויריבו גםעליה ויקרא שמה שטנה",
+   "literal": "And they dug another well, and they quarreled also over it; and he called its name Sitnah.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויעתק משם ויחפר באר אחרת ולא רבו",
+   "literal": "And he moved from there and dug another well, and they did not quarrel",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "עליה ויקרא שמה רחבות ויאמר כיעתה הרחיב",
+   "literal": "over it; and he called its name Rechovos, and he said, For now has made room",
+   "note": ""
+  },
+  {
+   "id": "21.2",
+   "unit": "21",
+   "seg": 21,
+   "from": 14,
+   "to": 18,
+   "he": "יהוה לנו ופרינו בארץ",
+   "literal": "Hashem for us, and we shall be fruitful in the land.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "ויעל משם באר שבע",
+   "literal": "And he went up from there to Be'er Sheva.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אליו יהוה בלילה ההוא ויאמר אנכי",
+   "literal": "And Hashem appeared to him on that night and said, I am",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "אלהי אברהם אביך אלתירא כיאתך אנכי וברכתיך",
+   "literal": "the Elokim of Avraham your father; do not fear, for I am with you, and I will bless you",
+   "note": ""
+  },
+  {
+   "id": "23.2",
+   "unit": "23",
+   "seg": 23,
+   "from": 14,
+   "to": 19,
+   "he": "והרביתי אתזרעך בעבור אברהם עבדי",
+   "literal": "and multiply your seed for the sake of Avraham My servant.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויבן שם מזבח ויקרא בשם יהוה ויטשם",
+   "literal": "And he built there an altar, and he called in the name of Hashem, and he pitched there",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 11,
+   "he": "אהלו ויכרושם עבדייצחק באר",
+   "literal": "his tent; and the servants of Yitzchak dug there a well.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 8,
+   "he": "ואבימלך הלך אליו מגרר ואחזת מרעהו ופיכל שרצבאו",
+   "literal": "And Avimelech went to him from Gerar, and Achuzas his friend, and Pichol the captain of his host.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם יצחק מדוע באתם אלי ואתם",
+   "literal": "And Yitzchak said to them, Why have you come to me, and you",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 11,
+   "he": "שנאתם אתי ותשלחוני מאתכם",
+   "literal": "have hated me and sent me away from you?",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו ראו ראינו כיהיה יהוה  עמך",
+   "literal": "And they said, We have surely seen that Hashem has been with you,",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "ונאמר תהי נא אלה בינותינו בינינו ובינך",
+   "literal": "and we said, Let there be, please, an oath between us, between us and between you,",
+   "note": ""
+  },
+  {
+   "id": "27.2",
+   "unit": "27",
+   "seg": 27,
+   "from": 14,
+   "to": 17,
+   "he": "ונכרתה ברית עמך",
+   "literal": "and let us cut a covenant with you,",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "אםתעשה עמנו רעה כאשר לא נגענוך וכאשר",
+   "literal": "that you will not do evil with us, just as we have not touched you, and just as",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 16,
+   "he": "עשינו עמך רקטוב ונשלחך בשלום אתה עתה ברוך יהוה",
+   "literal": "we have done with you only good, and we sent you away in peace; you are now the blessed of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 5,
+   "he": "ויעש להם משתה ויאכלו וישתו",
+   "literal": "And he made for them a feast, and they ate and drank.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "וישכימו בבקר וישבעו איש לאחיו וישלחם יצחק",
+   "literal": "And they rose early in the morning, and they swore each man to his brother; and Yitzchak sent them away,",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 10,
+   "he": "וילכו מאתו בשלום",
+   "literal": "and they went from him in peace.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי  ביום ההוא ויבאו עבדי יצחק",
+   "literal": "And it was on that day, and the servants of Yitzchak came",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 14,
+   "he": "ויגדו לו עלאדות הבאר אשר חפרו ויאמרו",
+   "literal": "and told him concerning the well which they had dug, and they said",
+   "note": ""
+  },
+  {
+   "id": "31.2",
+   "unit": "31",
+   "seg": 31,
+   "from": 14,
+   "to": 17,
+   "he": "לו מצאנו מים",
+   "literal": "to him, We have found water.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אתה שבעה עלכן שםהעיר באר שבע",
+   "literal": "And he called it Shivah; therefore the name of the city is Be'er Sheva",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 11,
+   "he": "עד היום הזה {ס}",
+   "literal": "until this day.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי עשו בןארבעים שנה ויקח אשה אתיהודית",
+   "literal": "And Esav was a son of forty years, and he took a wife, Yehudis",
+   "note": ""
+  },
+  {
+   "id": "33.1",
+   "unit": "33",
+   "seg": 33,
+   "from": 7,
+   "to": 12,
+   "he": "בתבארי החתי ואתבשמת בתאילן החתי",
+   "literal": "the daughter of Be'eri the Chitti, and Basemas the daughter of Eilon the Chitti.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 6,
+   "he": "ותהיין מרת רוח ליצחק ולרבקה {ס}",
+   "literal": "And they were a bitterness of spirit to Yitzchak and to Rivkah.",
+   "note": ""
+  }
+ ]
+}

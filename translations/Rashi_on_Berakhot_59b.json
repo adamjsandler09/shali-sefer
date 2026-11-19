@@ -1,0 +1,824 @@
+{
+ "ref": "Rashi on Berakhot 59b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בתקופתה – מקום שהיא חוזרת שם לתחלת",
+   "literal": "In its cycle – the place where it returns there to the start",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "היקפה היא שעת תליית המאורות ומאז התחילה להקיף ולשמש:",
+   "literal": "of its circuit; that is the time of the hanging of the luminaries, and from then it began to circle and to serve.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "אימת הוי – אחמה בתקופתה קאי:",
+   "literal": "When is it – it refers to the sun in its cycle.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כל כ\"ח שנים – של תקופת ניסן",
+   "literal": "Every twenty-eight years – of the tekufah of Nissan,",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "שבסוף כ\"ח כשחוזר מחזור גדול של חמה",
+   "literal": "for at the end of twenty-eight, when the great cycle of the sun returns,",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "להיות תקופה נופלת בשעת תליית המאורות בשבתאי",
+   "literal": "the tekufah falls at the hour of the hanging of the luminaries, in Shabtai;",
+   "note": ""
+  },
+  {
+   "id": "0_2.3",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 21,
+   "to": 26,
+   "he": "היא שעה תחלת ליל ד':",
+   "literal": "that is the hour of the start of the night of the fourth day.",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "באורתא דתלת נגהי ד' – שהעריב שמשו",
+   "literal": "On the evening of the third, the night of the fourth – when the sun set",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "של ג' בשבת ויתחיל ליל ד':",
+   "literal": "of the third day of the week and the night of the fourth begins.",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "נגהי – ליל כדאמר בפסחים בשמעתא קמייתא",
+   "literal": "Nagha – night, as it says in Pesachim in the first sugya",
+   "note": ""
+  },
+  {
+   "id": "0_4.1",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "(דף ג.) דאיכא דוכתא דקרו לליליא נגהי:",
+   "literal": "(page 3a), that there is a place where they call night \"naghei\".",
+   "note": ""
+  },
+  {
+   "id": "0_5.0",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "שבתאי – שם שעה ראשונה של ליל",
+   "literal": "Shabtai – the name of the first hour of the night",
+   "note": ""
+  },
+  {
+   "id": "0_5.1",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ד' שבאותה שעה נתלו מאורות ושבע שעות",
+   "literal": "of the fourth, for at that hour the luminaries were hung; and there are seven hours,",
+   "note": ""
+  },
+  {
+   "id": "0_5.2",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "הן וחוזרות חלילה שצ\"ם חנכ\"ל תמצא בהקף",
+   "literal": "and they return in a cycle: \"ShTzM ChNKL\"; you will find in the circuit",
+   "note": ""
+  },
+  {
+   "id": "0_5.3",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "סדרן של עולם סימני שעות תחלת הלילות",
+   "literal": "of the order of the world the signs of the hours at the start of the nights",
+   "note": ""
+  },
+  {
+   "id": "0_5.4",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 28,
+   "to": 33,
+   "he": "כצנ\"ש חל\"ם מוצאי שבת כוכב.",
+   "literal": "\"KTzNSh ChLM\": Motzaei Shabbos, Kochav.",
+   "note": ""
+  },
+  {
+   "id": "0_5.5",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 33,
+   "to": 37,
+   "he": "תחלת ליל ב' צדק.",
+   "literal": "The start of the night of the second, Tzedek.",
+   "note": ""
+  },
+  {
+   "id": "0_5.6",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 37,
+   "to": 41,
+   "he": "תחלת ליל ג' נוגה.",
+   "literal": "The start of the night of the third, Nogah.",
+   "note": ""
+  },
+  {
+   "id": "0_5.7",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 41,
+   "to": 45,
+   "he": "תחלת ליל רביעי שבתאי.",
+   "literal": "The start of the night of the fourth, Shabtai.",
+   "note": ""
+  },
+  {
+   "id": "0_5.8",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 45,
+   "to": 49,
+   "he": "תחלת ליל ה' חמה.",
+   "literal": "The start of the night of the fifth, Chamah.",
+   "note": ""
+  },
+  {
+   "id": "0_5.9",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 49,
+   "to": 53,
+   "he": "תחלת ליל ששי לבנה.",
+   "literal": "The start of the night of the sixth, Levanah.",
+   "note": ""
+  },
+  {
+   "id": "0_5.10",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 53,
+   "to": 57,
+   "he": "תחלת ליל שבת מאדים.",
+   "literal": "The start of the night of Shabbos, Maadim.",
+   "note": ""
+  },
+  {
+   "id": "0_5.11",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 57,
+   "to": 64,
+   "he": "וסדר תחלת הימים כעלות השחר חל\"ם כצנ\"ש",
+   "literal": "And the order of the start of the days, at dawn: \"ChLM KTzNSh\".",
+   "note": ""
+  },
+  {
+   "id": "0_5.12",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 64,
+   "to": 71,
+   "he": "ותקופה מושכת מחברתה ז' שעות ומחצה כלומר",
+   "literal": "And a tekufah extends beyond its fellow seven and a half hours; that is to say,",
+   "note": ""
+  },
+  {
+   "id": "0_5.13",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 71,
+   "to": 78,
+   "he": "מתאחרת אחר היום והשעה שנפלה בה חברתה",
+   "literal": "it is delayed after the day and the hour in which its fellow fell",
+   "note": ""
+  },
+  {
+   "id": "0_5.14",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 78,
+   "to": 85,
+   "he": "ז' שעות ומחצה הרי שלשים שעות לארבע",
+   "literal": "by seven and a half hours; this makes thirty hours for four",
+   "note": ""
+  },
+  {
+   "id": "0_5.15",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 85,
+   "to": 90,
+   "he": "תקופות הרי יום ורביע לשנה.",
+   "literal": "tekufos, which makes a day and a quarter per year.",
+   "note": ""
+  },
+  {
+   "id": "0_5.16",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 90,
+   "to": 97,
+   "he": "לד' שנים חמשה ימים למדת שאין תקופה",
+   "literal": "For four years, five days. You have learned that a tekufah does not",
+   "note": ""
+  },
+  {
+   "id": "0_5.17",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 97,
+   "to": 104,
+   "he": "נופלת בתחלת הלילה אלא לסוף ד' שנים",
+   "literal": "fall at the start of the night except at the end of four years,",
+   "note": ""
+  },
+  {
+   "id": "0_5.18",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 104,
+   "to": 111,
+   "he": "שהוא מחזור קטן וז' מחזורים קטנים למחזור",
+   "literal": "which is a small cycle, and seven small cycles make a great",
+   "note": ""
+  },
+  {
+   "id": "0_5.19",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 111,
+   "to": 118,
+   "he": "גדול וסימניך דב\"ז הגא\"ו הרי שאינה באה",
+   "literal": "cycle, and your mnemonic is \"DBZ HGAV\"; so it does not come",
+   "note": ""
+  },
+  {
+   "id": "0_5.20",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 118,
+   "to": 125,
+   "he": "לתחלת ליל ד' אלא מכ\"ח שנים לכ\"ח",
+   "literal": "to the start of the night of the fourth except from twenty-eight years to twenty-eight",
+   "note": ""
+  },
+  {
+   "id": "0_5.21",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 125,
+   "to": 132,
+   "he": "שנים בראש כל מחזור קטן באה לתחלת",
+   "literal": "years; at the head of every small cycle it comes to the start of",
+   "note": ""
+  },
+  {
+   "id": "0_5.22",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 132,
+   "to": 139,
+   "he": "הלילה ובראש מחזור הגדול באה לתקופה הראשונה",
+   "literal": "the night, and at the head of the great cycle it comes to the first tekufah,",
+   "note": ""
+  },
+  {
+   "id": "0_5.23",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 139,
+   "to": 143,
+   "he": "שהוא תחלת ליל ד':",
+   "literal": "which is the start of the night of the fourth.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אגשרא דבבל אומר ברוך עושה בראשית –",
+   "literal": "On the bridge of Bavel he says \"Blessed is He who makes the work of creation\" –",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "קים להו שלא נשתנה פרת מהלוכו ע\"י",
+   "literal": "they had a tradition that the Perat did not change from its course through",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "אדם משם ולמעלה אבל משם ולמטה הסיבוהו",
+   "literal": "man from there and upward, but from there and downward",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 25,
+   "he": "בני אדם דרך אחרת:",
+   "literal": "people diverted it another way.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "והאידנא דשניוה פרסאי – מלמעלה לגשר אין",
+   "literal": "And now that the Persians changed it – above the bridge, one does not",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "מברך עליו עושה בראשית אלא מאיהי דקירא",
+   "literal": "bless over it \"who makes the work of creation\", but from Ihi d'Kira",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 22,
+   "he": "ולעיל איהי דקירי שם מחוז שהוא על הפרת:",
+   "literal": "and above; Ihi d'Kiri is the name of a district that is on the Perat.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "חדין – חריפין מיא וקלין לשקול במאזנים",
+   "literal": "Sharp – the water is sharp and light to weigh on a scale,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "וטובים לשתות שאין מכבידין את הגוף:",
+   "literal": "and good to drink, for they do not weigh down the body.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג והאי דגיחורי משום דמשמשי ביממא לפיכך",
+   "literal": "This is the reading: And that they are reddish is because they have relations by day; therefore",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "בניהן אדומין כאדמומית היום רו\"ש בלע\"ז:",
+   "literal": "their children are red, like the redness of the day, \"ros\" in the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "דניידי עינייהו – עיניהם נדים ונעים:",
+   "literal": "That their eyes move – their eyes wander and move.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "משיצא חתן לקראת כלה – שהמים קבוצין",
+   "literal": "From when the groom goes out to meet the bride – for the water is gathered",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "על הארץ וכשהטפה נופלת עליהן טפה תחתונה בולטת לקראתה:",
+   "literal": "on the ground, and when the drop falls on it, the lower drop protrudes toward it.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שמע משמע – שבשרוהו לאמר ירדו גשמים",
+   "literal": "Hearing implies – that they told him, saying, rain fell",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "בלילה אומר הטוב והמטיב:",
+   "literal": "at night; he says \"HaTov v'HaMeitiv\".",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "אתה פורתא – מודים אנחנו לך:",
+   "literal": "A little came – \"We thank You\".",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "אתא טובא – הטוב והמטיב:",
+   "literal": "Much came – \"HaTov v'HaMeitiv\".",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "אית ליה ארעא – הטוב והמטיב שהטיב לו:",
+   "literal": "He has land – \"HaTov v'HaMeitiv\", that He did good to him.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "בנה בית חדש – שכולו שלו אומר שהחיינו:",
+   "literal": "He built a new house – that is all his, he says \"Shehecheyanu\".",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "שלו ושל אחרים – הטוב והמטיב:",
+   "literal": "His and of others – \"HaTov v'HaMeitiv\".",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג (והתנן) בנה בית חדש וכו' לא",
+   "literal": "This is the reading: (But we learned) \"He built a new house\" etc. It is not",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "קשיא הא דאית ליה שותפות הא דלית",
+   "literal": "difficult: this is where he has partnership, that is where he does not have",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "ליה שותפות ול\"ג אלא הא והא דאית",
+   "literal": "partnership. And we do not read anything but \"this and this are where he has",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "ליה ארעא וה\"פ תירוצא דשנינן קאי בדוכתיה",
+   "literal": "land\", and this is the explanation: the answer that we answered stands in its place:",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "מודים אנחנו לך בדלית ליה ארעא הטוב",
+   "literal": "\"We thank You\" where he has no land, \"HaTov",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "והמטיב בדאית ליה ודקא קשיא לך בנה",
+   "literal": "v'HaMeitiv\" where he has; and what is difficult for you, \"he built",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 49,
+   "he": "בית חדש אומר שהחיינו לא קשיא ההוא",
+   "literal": "a new house, he says Shehecheyanu\" – it is not difficult: that one",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 49,
+   "to": 56,
+   "he": "דבנה בית חדש שאין לו שותפות בה",
+   "literal": "who built a new house has no partnership in it,",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 56,
+   "to": 63,
+   "he": "ועליה מברך שהחיינו אבל גשמים בדאית ליה",
+   "literal": "and on it he blesses \"Shehecheyanu\"; but rain, where he has",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "ארעא טובא שיש לו שותפות בה היא",
+   "literal": "land, is a good in which he has partnership,",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "שהרי כל מי שיש לו קרקע שותף",
+   "literal": "for everyone who has ground is a partner",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 77,
+   "to": 80,
+   "he": "עמו בטובה זו:",
+   "literal": "with him in this good.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "והתניא – בניחותא:",
+   "literal": "And it was taught – as a statement.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "קצרו של דבר – כלומר כללו של דבר:",
+   "literal": "The short of the matter – that is to say, the general rule of the matter.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ולבסוף הוא אומר הטוב והמטיב – על",
+   "literal": "And at the end he says \"HaTov v'HaMeitiv\" – over",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "בשורות הירושה שנשארה לו ירושה מאביו שכן",
+   "literal": "the news of the inheritance, that an inheritance remained for him from his father, for so",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "בשרוהו מת אביו ויורשו כלומר הניח נכסים:",
+   "literal": "they told him: his father died and he inherits him; that is to say, he left property.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שינוי יין – שתה יין בסעודה והביאו",
+   "literal": "A change of wine – he drank wine at the meal and they brought",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "לו יין אחר טוב מן הראשון אין",
+   "literal": "him another wine, better than the first; he does not",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 19,
+   "he": "צריך לברך בורא פרי הגפן:",
+   "literal": "need to bless \"Borei pri hagafen\".",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "שינוי מקום – יצא מכאן והלך לבית",
+   "literal": "A change of place – he left here and went to another house",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "אחר והביאו לו יין:",
+   "literal": "and they brought him wine.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ר\"י אמר אפילו יש לו כיוצא בהן",
+   "literal": "Rabbi Yehuda said: even if he has similar to them",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "– מירושה הואיל ולענין קניה חדש היא",
+   "literal": "– of inheritance; since regarding acquisition it is new",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 17,
+   "he": "אצלו צריך לברך:",
+   "literal": "to him, he must bless.",
+   "note": ""
+  }
+ ]
+}

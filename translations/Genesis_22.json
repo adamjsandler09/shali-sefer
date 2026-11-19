@@ -1,0 +1,484 @@
+{
+ "ref": "Genesis 22",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי אחר הדברים האלה והאלהים נסה אתאברהם",
+   "literal": "And it was after these things, and the Elokim tested Avraham,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "ויאמר אליו אברהם ויאמר הנני",
+   "literal": "and He said to him, Avraham; and he said, Here I am.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר קחנא אתבנך אתיחידך אשראהבת אתיצחק ולךלך",
+   "literal": "And He said, Take, please, your son, your only one, whom you love, Yitzchak, and go for yourself",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "אלארץ המריה והעלהו שם לעלה על אחד",
+   "literal": "to the land of the Moriah, and bring him up there for a burnt offering upon one of",
+   "note": ""
+  },
+  {
+   "id": "1.2",
+   "unit": "1",
+   "seg": 1,
+   "from": 14,
+   "to": 18,
+   "he": "ההרים אשר אמר אליך",
+   "literal": "the mountains which I will say to you.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "וישכם אברהם בבקר ויחבש אתחמרו ויקח אתשני",
+   "literal": "And Avraham rose early in the morning, and he saddled his donkey, and he took his two",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "נעריו אתו ואת יצחק בנו ויבקע עצי",
+   "literal": "lads with him, and Yitzchak his son; and he split the wood",
+   "note": ""
+  },
+  {
+   "id": "2.2",
+   "unit": "2",
+   "seg": 2,
+   "from": 14,
+   "to": 20,
+   "he": "עלה ויקם וילך אלהמקום אשראמרלו האלהים",
+   "literal": "of the burnt offering, and he rose and went to the place which the Elokim had said to him.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "ביום השלישי וישא אברהם אתעיניו וירא אתהמקום מרחק",
+   "literal": "On the third day Avraham lifted his eyes and saw the place from afar.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם אלנעריו שבולכם פה עםהחמור ואני",
+   "literal": "And Avraham said to his lads, Stay for yourselves here with the donkey, and I",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "והנער נלכה עדכה ונשתחוה ונשובה אליכם",
+   "literal": "and the lad will go until there, and we will bow down, and we will return to you.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח אברהם אתעצי העלה וישם עליצחק בנו",
+   "literal": "And Avraham took the wood of the burnt offering and placed it upon Yitzchak his son,",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ויקח בידו אתהאש ואתהמאכלת וילכו שניהם יחדו",
+   "literal": "and he took in his hand the fire and the knife; and the two of them went together.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יצחק אלאברהם אביו ויאמר אבי ויאמר",
+   "literal": "And Yitzchak said to Avraham his father, and he said, My father; and he said,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 16,
+   "he": "הנני בני ויאמר הנה האש והעצים ואיה השה לעלה",
+   "literal": "Here I am, my son; and he said, Behold the fire and the wood, and where is the lamb for a burnt offering?",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם אלהים יראהלו השה לעלה בני",
+   "literal": "And Avraham said, Elokim will see for Himself the lamb for a burnt offering, my son;",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "וילכו שניהם יחדו",
+   "literal": "and the two of them went together.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויבאו אלהמקום אשר אמרלו האלהים ויבן שם",
+   "literal": "And they came to the place which the Elokim had said to him, and built there",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "אברהם אתהמזבח ויערך אתהעצים ויעקד אתיצחק בנו",
+   "literal": "Avraham the altar, and he arranged the wood, and he bound Yitzchak his son,",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "וישם אתו עלהמזבח ממעל לעצים",
+   "literal": "and he placed him upon the altar, above the wood.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וישלח אברהם אתידו ויקח אתהמאכלת לשחט אתבנו",
+   "literal": "And Avraham sent forth his hand and took the knife to slaughter his son.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אליו מלאך יהוה מןהשמים ויאמר אברהם",
+   "literal": "And an angel of Hashem called to him from the heavens and said, Avraham,",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": " אברהם ויאמר הנני",
+   "literal": "Avraham; and he said, Here I am.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלתשלח ידך אלהנער ואלתעש לו מאומה",
+   "literal": "And he said, Do not send forth your hand to the lad, and do not do to him anything,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "כי  עתה ידעתי כיירא אלהים אתה",
+   "literal": "for now I know that one who fears Elokim are you,",
+   "note": ""
+  },
+  {
+   "id": "11.2",
+   "unit": "11",
+   "seg": 11,
+   "from": 14,
+   "to": 19,
+   "he": "ולא חשכת אתבנך אתיחידך ממני",
+   "literal": "and you have not withheld your son, your only one, from Me.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וישא אברהם אתעיניו וירא והנהאיל אחר נאחז",
+   "literal": "And Avraham lifted his eyes and saw, and behold, a ram, afterwards caught",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בסבך בקרניו וילך אברהם ויקח אתהאיל ויעלהו",
+   "literal": "in the thicket by its horns; and Avraham went and took the ram and brought it up",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "לעלה תחת בנו",
+   "literal": "for a burnt offering in place of his son.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אברהם שםהמקום ההוא יהוה  יראה",
+   "literal": "And Avraham called the name of that place Hashem Yireh,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "אשר יאמר היום בהר יהוה יראה",
+   "literal": "as it is said today, On the mountain of Hashem He will be seen.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "ויקרא מלאך יהוה אלאברהם שנית מןהשמים",
+   "literal": "And the angel of Hashem called to Avraham a second time from the heavens.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר בי נשבעתי נאםיהוה כי יען אשר",
+   "literal": "And he said, By Myself I have sworn, says Hashem, that because",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "עשית אתהדבר הזה ולא חשכת אתבנך אתיחידך",
+   "literal": "you have done this thing and have not withheld your son, your only one,",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "כיברך אברכך והרבה ארבה אתזרעך ככוכבי השמים",
+   "literal": "that I will surely bless you, and I will greatly multiply your seed like the stars of the heavens",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 16,
+   "he": "וכחול אשר עלשפת הים וירש זרעך את שער איביו",
+   "literal": "and like the sand which is upon the shore of the sea; and your seed shall inherit the gate of its enemies.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "והתברכו בזרעך כל גויי הארץ עקב אשר שמעת בקלי",
+   "literal": "And all the nations of the earth shall bless themselves in your seed, because you listened to My voice.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "וישב אברהם אלנעריו ויקמו וילכו יחדו אלבאר",
+   "literal": "And Avraham returned to his lads, and they rose and went together to Be'er",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "שבע וישב אברהם בבאר שבע {פ}",
+   "literal": "Sheva; and Avraham dwelt in Be'er Sheva.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי אחרי הדברים האלה ויגד לאברהם לאמר",
+   "literal": "And it was after these things, and it was told to Avraham, saying,",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "הנה ילדה מלכה גםהוא בנים לנחור אחיך",
+   "literal": "Behold, Milkah has borne, she also, sons to Nachor your brother:",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "אתעוץ בכרו ואתבוז אחיו ואתקמואל אבי ארם",
+   "literal": "Utz his firstborn, and Buz his brother, and Kemuel the father of Aram,",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "ואתכשד ואתחזו ואתפלדש ואתידלף ואת בתואל",
+   "literal": "and Kesed and Chazo and Pildash and Yidlaf and Besuel.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ובתואל ילד אתרבקה שמנה אלה ילדה מלכה",
+   "literal": "And Besuel begot Rivkah; these eight Milkah bore",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "לנחור אחי אברהם",
+   "literal": "to Nachor the brother of Avraham.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ופילגשו ושמה ראומה ותלד גםהוא אתטבח ואתגחם",
+   "literal": "And his concubine, and her name was Reumah, and she bore, she also, Tevach and Gacham",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 10,
+   "he": "ואתתחש ואתמעכה {פ}",
+   "literal": "and Tachash and Maachah.",
+   "note": ""
+  }
+ ]
+}

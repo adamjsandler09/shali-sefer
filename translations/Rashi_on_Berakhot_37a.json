@@ -1,0 +1,464 @@
+{
+ "ref": "Rashi on Berakhot 37a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "קמ\"ל כל שהוא – דאע\"ג דכולהו מחד",
+   "literal": "It teaches us \"anything\" – that even though all of them are from one",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "מינא בעינן דליהוי מחמשת המינין ואי לא",
+   "literal": "kind, we require that it be from the five species, and if not",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "לא מברכינן עליה בורא מיני מזונות:",
+   "literal": "we do not bless over it \"Who creates kinds of nourishment\":",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "אורז – מי\"ל:",
+   "literal": "Rice – mil:",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "דוחן – פנ\"ץ:",
+   "literal": "Millet – panitz:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "כמעשה קדרה – ברכה שמברכין על מעשה",
+   "literal": "Like a cooked dish – the bracha that one blesses over a cooked",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "קדרה של חמשת מינין:",
+   "literal": "dish of the five species:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ברכה אחת מעין ג' – בשלהי פרקין",
+   "literal": "One bracha abridged from three – at the end of our chapter",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "(דף מד.) מפ' לה על המחיה כו':",
+   "literal": "(44a) it explains it: \"Al hamichyah\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ואורז לאו מעשה קדרה – דקא מפקת",
+   "literal": "And rice is not a cooked dish – that you take",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "ליה מכלל מעשה קדרה לברכה אחרת:",
+   "literal": "it out of the category of a cooked dish to another bracha:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אלו הן מעשה קדרה – לענין ברכה:",
+   "literal": "These are a cooked dish – regarding bracha:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "חילקא טרגיס זריז וערסן – מפרש להו",
+   "literal": "Chilka, tragis, zariz and arsan – it explains them",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "במועד קטן (פ\"ב יג:):",
+   "literal": "in Moed Katan (chapter 2, 13b):",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "חילקא – חטי דמתברי באסיתא חדא לתרתי:",
+   "literal": "Chilka – wheat that is broken in a mortar, one into two:",
+   "note": ""
+  },
+  {
+   "id": "3_4.0",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "טרגיס – חדא לתלת:",
+   "literal": "Tragis – one into three:",
+   "note": ""
+  },
+  {
+   "id": "3_5.0",
+   "unit": "3_5",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "זריז – חדא לארבע:",
+   "literal": "Zariz – one into four:",
+   "note": ""
+  },
+  {
+   "id": "3_6.0",
+   "unit": "3_6",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "ערסן – חדא לחמש:",
+   "literal": "Arsan – one into five:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הא מני – הך מתניתא דקתני אורז",
+   "literal": "Whose is this – this baraita that teaches rice",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "כמעשה קדרה רבי יוחנן בן נורי:",
+   "literal": "is like a cooked dish is Rabbi Yochanan ben Nuri:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג אבל רבנן לא ורבנן לא והתניא",
+   "literal": "This is the reading: \"But the Rabbanan not. And do the Rabbanan not? But it is taught",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כו' – ול\"ג והלכתא ומהלכות גדולות הוא:",
+   "literal": "etc.\" – and we do not have the reading \"and the halacha,\" for it is from the Halachos Gedolos:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "הכוסס – כמות שהיא:",
+   "literal": "One who chews – as it is:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אפאה ובשלה – לאחר שאפאה בתנור ועשאה",
+   "literal": "He baked it and cooked it – after he baked it in the oven and made it",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "לחם חזר ובשלה במים:",
+   "literal": "bread, he went back and cooked it in water:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "שהפרוסות קיימות – שלא נמוחו בבשולן:",
+   "literal": "That the pieces remain – that they did not dissolve in their cooking:",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ברכה אחת מעין ג' – על המחיה",
+   "literal": "One bracha abridged from three – \"Al hamichyah",
+   "note": ""
+  },
+  {
+   "id": "5_4.1",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 7,
+   "to": 15,
+   "he": "ועל הכלכלה ובשלהי פרקין (דף מד.) מפרש לה:",
+   "literal": "v'al hakalkalah,\" and at the end of our chapter (44a) it explains it:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לאו רבנן היא – וקתני במ\"מ",
+   "literal": "Rather is it not the Rabbanan – and it teaches \"kinds of nourishment,\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "ותיובתא דרב ושמואל:",
+   "literal": "and it is a refutation of Rav and Shmuel:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "הא רבי יהודה כו' – הא דקתני",
+   "literal": "This is Rabbi Yehuda etc. – that which it teaches",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "בורא מיני זרעים ר' יהודה היא דקתני",
+   "literal": "\"Who creates kinds of seeds\" is Rabbi Yehuda, who teaches",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "לכל מין ומין מעין ברכתו כדמפרש לקמן",
+   "literal": "for each and every kind a bracha like it, as it explains later",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 25,
+   "he": "בפירקין (ברכות דף מ.)",
+   "literal": "in our chapter (Berakhot 40a)",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 25,
+   "to": 32,
+   "he": "אליביה הלכך לירקות בורא מיני דשאים לחטין",
+   "literal": "according to him; therefore for vegetables \"Who creates kinds of herbs,\" for wheat,",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 32,
+   "to": 39,
+   "he": "דזרעים נינהו בורא מיני זרעים ולרבנן בין",
+   "literal": "which are seeds, \"Who creates kinds of seeds\"; and according to the Rabbanan, both",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 39,
+   "to": 46,
+   "he": "זרעים בין ירקות בפה\"א ולא בעינן לכל",
+   "literal": "seeds and vegetables \"Who creates the fruit of the ground,\" and we do not require for each",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 46,
+   "to": 50,
+   "he": "מין ומין מעין ברכתו:",
+   "literal": "and every kind a bracha like it:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ולא כלום – כלומר אין טעון מברכות",
+   "literal": "And nothing – that is to say, it does not require of the brachos",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "פירות ארץ ישראל ולא כלום אלא בורא",
+   "literal": "of the fruits of Eretz Yisrael anything, but \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "נפשות רבות ככל מידי דליתיה משבעת המינין:",
+   "literal": "many souls,\" like anything that is not of the seven species:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כותבות – הם תמרים והם דבש האמור",
+   "literal": "Dates – they are tamarim, and they are the honey stated",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "בשבעת המינין שהדבש זב מן התמרים:",
+   "literal": "in the seven species, for the honey flows from the dates:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "קפץ ובירך – לאחריהן:",
+   "literal": "He jumped and blessed – after them:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "משמו – של ר\"ג:",
+   "literal": "In his name – of Rabban Gamliel:",
+   "note": ""
+  }
+ ]
+}

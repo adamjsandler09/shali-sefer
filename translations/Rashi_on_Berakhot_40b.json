@@ -1,0 +1,344 @@
+{
+ "ref": "Rashi on Berakhot 40b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "חוץ מן הפת ומן היין – כדאמרינן",
+   "literal": "Except for bread and wine – as we say",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "לקמן (ברכות דף מב.)",
+   "literal": "later (Berakhot 42a),",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 19,
+   "he": "שגורם ברכות הרבה לעצמו בקדוש ובהבדלה ובברכת חתנים:",
+   "literal": "that it brings about many brachos for itself: in Kiddush and in Havdalah and in Birkas Chasanim:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "ידי ברכה ראשונה – ברכת הזן:",
+   "literal": "The obligation of the first bracha – the bracha of \"HaZan\":",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "פרשת סוטה – כשהכהן משביעה:",
+   "literal": "The parsha of Sotah – when the Kohen makes her swear:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "וידוי מעשר – בערתי הקדש מן הבית (דברים כ״ו:י״ג):",
+   "literal": "The confession of maaser – \"I have removed the holy from the house\" (Devarim 26:13):",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מלברכך – ברוך אשר קדשנו במצותיו וצונו",
+   "literal": "From blessing You – \"Blessed... Who sanctified us with His mitzvos and commanded us",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "להפריש תרומה ומעשר:",
+   "literal": "to separate terumah and maaser\":",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "מתני' הנובלות – מפרש בגמרא:",
+   "literal": "Mishnah. The novlos – it is explained in the Gemara:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "גובאי – חגבים טהורים:",
+   "literal": "Locusts – kosher locusts:",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מין קללה – חומץ ונובלות וגובאי על",
+   "literal": "A kind of curse – vinegar and novlos and locusts come",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "ידי קללה הן באין:",
+   "literal": "through a curse:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "גמ' שהקרים – בוטי\"ר בלע\"ז:",
+   "literal": "Gemara. Shehakarim – botir in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "מירבא רבו מארעא – מלחלוחית הארץ הם",
+   "literal": "They grow great from the ground – from the moisture of the ground they",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "גדלים על העצים ועל הכלים:",
+   "literal": "grow on the trees and on the vessels:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "בושלי כמרא – כמו שרופי חמה שבשלם",
+   "literal": "Ripened by heat – like sun-scorched, that the heat ripened them",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "ושרפם החום ויבשו ותמרים הם.",
+   "literal": "and scorched them and they dried; and they are dates.",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 12,
+   "to": 20,
+   "he": "כמרא חום כמו מכמר בשרא (פסחים דף נח.):",
+   "literal": "\"Kamra\" is heat, like \"mechamer bisra\" (Pesachim 58a):",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "תמרי דזיקא – שהרוח משירן:",
+   "literal": "Wind dates – that the wind makes them fall:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אשארא – אחומץ וגובאי פליג ר' יהודה:",
+   "literal": "On the rest – on vinegar and locusts Rabbi Yehuda disputes:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "פרי העץ בעי ברוכי – שהרי לא נשתנו לקלקול:",
+   "literal": "\"Fruit of the tree\" he needs to bless – for they did not change for spoilage:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "הקלים שבדמאי – פירוש שהקלו חכמים בדמאי",
+   "literal": "The lenient ones in demai – explained: that the Sages were lenient in their demai,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 16,
+   "he": "שלהן שהלוקחן מעם הארץ אין צריך לעשרן. אלו הן:",
+   "literal": "that one who buys them from an am ha'aretz need not tithe them. These are they:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "השיתין כו' – שאינן חשובים ואין ע\"ה",
+   "literal": "The shisin etc. – that they are not important, and the am ha'aretz does not",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "חש עליהם מלעשרן:",
+   "literal": "care about them to tithe them:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 3,
+   "he": "טולשי – קולמש\"י:",
+   "literal": "Tulshi – kolmesh:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 5,
+   "he": "שילהי גופני – ענבים סתווניות:",
+   "literal": "The last of the vines – autumn grapes:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "הא ודאן – אם ידוע שלא הופרש מהן מעשר:",
+   "literal": "But their certain – if it is known that maaser was not separated from them:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "שעשאן גורן – העני או מי שלקטן",
+   "literal": "That he made them into a pile – the poor person or whoever gathered them",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 11,
+   "he": "העמיד מהן ערימת כרי:",
+   "literal": "set up from them a heap:",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "הלקט והשכחה והפאה – אע\"פ שפטורים מן",
+   "literal": "Leket and shikchah and pe'ah – even though they are exempt from",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "המעשר לקטן עני ועשאן גורן הוקבעו למעשר",
+   "literal": "maaser, a poor person gathered them and made them into a pile, they became fixed for maaser",
+   "note": ""
+  },
+  {
+   "id": "23_1.2",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "מדרבנן דמאן דחזי סבר שתבואת קרקעו היא:",
+   "literal": "by Rabbinic law, for whoever sees thinks that it is the produce of his land:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "ref": "Rashi on Berakhot 18b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "גזיזי דברדא – חתיכות של ברד והקרח",
+   "literal": "Chunks of hail – pieces of hail and ice,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "שקורין גלאנצ\"א בלע\"ז והיינו ביום השלג:",
+   "literal": "which they call \"glace\" in the vernacular, and this is \"on the day of snow.\"",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ונחת וטבל לקריו – כדי לעסוק בתורה:",
+   "literal": "And he went down and immersed for his keri – in order to engage in Torah.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "דתנא סיפרא דבי רב – תורת כהנים:",
+   "literal": "That he learned the Sifra of the house of Rav – Toras Kohanim.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "חלל רשע – על צדקיהו הוא אומר",
+   "literal": "\"Slain wicked one\" – about Tzidkiyahu he says it,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ועדיין בימי יחזקאל חי היה וקורהו חלל:",
+   "literal": "and still in the days of Yechezkel he was alive, and he calls him slain.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "לקריתא – להתעסק בעבודת אחוזתם:",
+   "literal": "To the village – to engage in the work of their estate.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 6,
+   "he": "אייקר תלמודייהו – אשתכח תלמודם מגרסתם.",
+   "literal": "Their learning became heavy – their learning was forgotten from their study.",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 6,
+   "to": 11,
+   "he": "אייקר הוכבד עליהם מחמת שכחה:",
+   "literal": "\"Became heavy\" – it was made heavy upon them because of forgetting.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "צערא דידהו – צער גופם ממש כגון עקיצת הרימה:",
+   "literal": "Their own pain – the pain of their body itself, such as the biting of the worm.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שתי רוחות – של שתי ילדות מתות:",
+   "literal": "Two spirits – of two dead girls.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ונשמע – ונדע מה גזרו היום פורענות",
+   "literal": "And we will hear – and we will know what punishment they decreed today",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "בעולם. שהעולם נדון בר\"ה:",
+   "literal": "in the world, for the world is judged on Rosh Hashanah.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הפרגוד – מחיצה המבדלת בין מקום השכינה:",
+   "literal": "The curtain – a partition that separates the place of the Shechinah.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "ברביעה ראשונה – יורה.",
+   "literal": "In the first rainfall – \"yoreh.\"",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 4,
+   "to": 11,
+   "he": "שלש רביעיות הן בכירה שניה ושלישית ראשונה",
+   "literal": "There are three rainfalls: early, second and third; the first",
+   "note": ""
+  },
+  {
+   "id": "6_3.2",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 11,
+   "to": 18,
+   "he": "בי\"ז במרחשון שניה בכ\"ג שלישית בר\"ח כסליו:",
+   "literal": "on the 17th of Marcheshvan, the second on the 23rd, the third on Rosh Chodesh Kislev.",
+   "note": ""
+  },
+  {
+   "id": "6_4.0",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ברד מלקה אותו – שעתיד ברד ליפול",
+   "literal": "Hail strikes it – for hail is destined to fall",
+   "note": ""
+  },
+  {
+   "id": "6_4.1",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "סמוך לרביעה ראשונה ומה שנזרע כבר הוקשה",
+   "literal": "near the first rainfall, and what was already sown has hardened,",
+   "note": ""
+  },
+  {
+   "id": "6_4.2",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "והברד שוברו והנזרע בשניה עדיין רך הוא",
+   "literal": "and the hail breaks it; and what was sown in the second is still soft",
+   "note": ""
+  },
+  {
+   "id": "6_4.3",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "ואינו נשבר בשביל הברד כענין שנאמר והפשתה",
+   "literal": "and is not broken by the hail, like the matter that it says \"And the flax",
+   "note": ""
+  },
+  {
+   "id": "6_4.4",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 28,
+   "to": 36,
+   "he": "והשעורה נכתה והחטה והכוסמת לא נכו (שמות ט׳:ל״ב):",
+   "literal": "and the barley were struck, and the wheat and the spelt were not struck\" (Shemos 9:32).",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שדפון – מלקה הרך ואינו משדף הקשה:",
+   "literal": "Blight – strikes the soft and does not blight the hard.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אלמא ידעי – דברים האמורים בין החיים:",
+   "literal": "Evidently they know – things that are said among the living.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "לחצר מות – לבית הקברות:",
+   "literal": "To the courtyard of death – to the cemetery.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "בצנורא דדשא – בחור מפתן הבית שהדלת סובב אותו:",
+   "literal": "In the socket of the door – in the hole of the threshold of the house in which the door turns.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "מסרקאי – מסרק שלי:",
+   "literal": "My comb – my comb.",
+   "note": ""
+  },
+  {
+   "id": "11_3.0",
+   "unit": "11_3",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "גובתא – קנה ובשביל שמתה ילדה אמרה",
+   "literal": "Tube of eye-paint – a reed; and because a girl had died she said",
+   "note": ""
+  },
+  {
+   "id": "11_3.1",
+   "unit": "11_3",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "כן לעגמת נפש:",
+   "literal": "so, for grief of soul.",
+   "note": ""
+  },
+  {
+   "id": "11_4.0",
+   "unit": "11_4",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "בהדי פלניתא דאתיא למחר – לקבורה:",
+   "literal": "With so-and-so who comes tomorrow – for burial.",
+   "note": ""
+  },
+  {
+   "id": "11_5.0",
+   "unit": "11_5",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אלמא ידעי – מה שעושין שידעה זו",
+   "literal": "Evidently they know – what they do, for this one knew",
+   "note": ""
+  },
+  {
+   "id": "11_5.1",
+   "unit": "11_5",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "שזו גוססת ונטויה למות:",
+   "literal": "that this one is dying and inclined to die.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "דלמא דומה – מלאך שהוא ממונה על",
+   "literal": "Perhaps Dumah – the angel who is appointed over",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "המתים קדים ומכריז להו עכשיו יבא פלוני",
+   "literal": "the dead, goes ahead and announces to them: now so-and-so will come;",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 20,
+   "he": "אבל שאר דברי החיים אינם יודעים:",
+   "literal": "but the other matters of the living they do not know.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "בעינא אבא – מבקש אני את אבא",
+   "literal": "I seek Abba – I am seeking Abba;",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "כך היה שמו:",
+   "literal": "so was his name.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "א\"ל – המתים נגלו לו כאילו הם",
+   "literal": "They said to him – the dead appeared to him as if they were",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "חוץ מקבריהם ויושבים בעגולה:",
+   "literal": "outside their graves and sitting in a circle.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "חזייה – שמואל ללוי חברו שהיה יושב",
+   "literal": "He saw him – Shmuel saw Levi his colleague, who was sitting",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "חוץ לישיבה של שאר מתים:",
+   "literal": "outside the yeshivah of the other dead.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כל כי הנך שני – מספר השנים",
+   "literal": "All these years – the number of years",
+   "note": ""
+  },
+  {
+   "id": "13_3.1",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "שלא נכנסת בישיבתו של רבי אפס במס'",
+   "literal": "that you did not enter the yeshivah of Rebbi, Afes, in Maseches",
+   "note": ""
+  },
+  {
+   "id": "13_3.2",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "כתובות בפרק הנושא את האשה (כתובות דף קג:):",
+   "literal": "Kesubos in perek Hanosei es Ha'ishah (Kesubos 103b).",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "חזייה – שמואל לאבוה דקא בכי וחייך:",
+   "literal": "He saw him – Shmuel saw his father, who was crying and laughing.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "דלעגל אתית – במהרה תקבר:",
+   "literal": "That you will come soon – quickly you will be buried.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "באמתא דרחיא – כל בנין מושב הרחים",
+   "literal": "In the frame of the mill – the entire structure of the seat of the millstones",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "קרוי אמת הרחיים:",
+   "literal": "is called the frame of the millstones.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אלמא ידעי – מי חשוב בין החיים:",
+   "literal": "Evidently they know – who is important among the living.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 6,
+   "he": "זאת הארץ – במיתת משה כתיב:",
+   "literal": "\"This is the land\" – at the death of Moshe it is written.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "ref": "Rashi on Berakhot 9b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "אותו צדיק – אברהם:",
+   "literal": "That tzaddik – Avraham:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כמצודה שאין בה דגן – דרך ציידי",
+   "literal": "Like a trap that has no grain – the way of bird hunters",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "עופות לזרוק דגן תחת מצודות כדי שיבאו",
+   "literal": "is to throw grain under traps so that birds will come",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "עופות ונלכדין וכשאין בה דגן אין עוף",
+   "literal": "and be caught, and when there is no grain in it, no bird",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "פונה אליה כך ריקנו המצרים מכל ממונם.",
+   "literal": "turns to it; so they emptied the Egyptians of all their money.",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 31,
+   "he": "וינצלו כתרגומו ורוקינו:",
+   "literal": "\"Vayenatzlu\" – as its Targum, \"v'rokinu\":",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "כמצולה שאין בה דגים – כמו מצולות",
+   "literal": "Like a deep with no fish – like \"the depths",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ים כלומר בתוך התהום אין מצויין דגים",
+   "literal": "of the sea,\" that is, inside the deep fish are not found,",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אלא על שפת הים היכא דאיכא מזון:",
+   "literal": "but on the shore of the sea, where there is food:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "דיה לצרה בשעתה – דיה לצרה שיתאוננו",
+   "literal": "Enough for a trouble in its time – enough for the trouble, that they lament",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 16,
+   "he": "בה בשעה שתבא עליהם למה תדאיבם עכשיו בבשורה קשה:",
+   "literal": "over it at the time that it comes upon them; why should you pain them now with harsh tidings?",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שתסיח דעתם – מלבא בלבם מזמה של",
+   "literal": "That their minds be diverted – from it coming into their hearts, the scheme of",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "רשע להכחישני ולומר על ידי כשפים הבאתי האש הזאת:",
+   "literal": "a rasha, to deny me and say that by means of sorcery I brought this fire:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' תכלת – ירוק הוא וקרוב לצבע",
+   "literal": "Mishnah: Techeles – it is green, and close to the color",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "כרתי שקורין פור\"ייש:",
+   "literal": "leek-green, which they call porreus:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הקורא מכאן ואילך לא הפסיד – שהרי",
+   "literal": "One who reads from here onward does not lose – for",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הוא כאדם שקורא אחת מכל הפרשיות שבתורה",
+   "literal": "he is like a person who reads one of all the parshiyos in the Torah,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "ואע\"פ שלא יצא ידי ק\"ש יש לו",
+   "literal": "and even though he did not fulfill Kriyas Shema, he has",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 25,
+   "he": "קבול שכר כעוסק בתורה:",
+   "literal": "receiving of reward like one occupied in Torah:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' בין תכלת שבה ללבן שבה –",
+   "literal": "Gemara: Between the techeles in it and the white in it –",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "גיזת צמר שצבעה תכלת ויש בה מקומות",
+   "literal": "a fleece of wool that was dyed techeles, and it has places",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "שלא עלה שם הצבע יפה:",
+   "literal": "where the dye did not take there well:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "ערוד – חמור הבר:",
+   "literal": "Arod – the wild donkey:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "לתפילין – להניח תפילין שמצות הנחתן קודם",
+   "literal": "For tefillin – to put on tefillin, for the mitzvah of putting them on is before",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "קרית שמע בפ' שני (ד' יד:):",
+   "literal": "Kriyas Shema, in Perek Two (14b):",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "ותיקין – אנשים ענוים ומחבבין מצוה:",
+   "literal": "Vasikin – humble people who cherish a mitzvah:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "מתפלל ביום – דהנץ החמה לדברי הכל יום הוא:",
+   "literal": "He prays by day – for sunrise, according to all, is day:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "מאי קראה – דמצוה להתפלל עם הנץ החמה:",
+   "literal": "What is its verse – that it is a mitzvah to pray with sunrise:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דכתיב ייראוך עם שמש וגו' – מתי",
+   "literal": "For it is written, \"They will fear You with the sun,\" etc. – when",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "מתיראין ממך כשמוראך מקבלים עליהם דהיינו מלכות",
+   "literal": "do they fear You? When they accept Your fear upon themselves, that is, the kingdom",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "שמים שמקבלין עליהם בק\"ש:",
+   "literal": "of Heaven, which they accept upon themselves in Kriyas Shema:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עם שמש – כלומר כשהשמש יוצא היינו",
+   "literal": "With the sun – that is, when the sun goes out, that is,",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "עם הנץ החמה:",
+   "literal": "with sunrise:",
+   "note": ""
+  },
+  {
+   "id": "14_3.0",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ולפני ירח – אף תפלת המנחה מצותה",
+   "literal": "And before the moon – also the Tefillah of Minchah, its mitzvah is",
+   "note": ""
+  },
+  {
+   "id": "14_3.1",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "עם דמדומי חמה:",
+   "literal": "with the fading of the sun:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "שאם יזכה – לעוה\"ב לראות גדולתן של ישראל:",
+   "literal": "For if he merits – in the World to Come to see the greatness of Israel:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "יבחין – כמה הרבה גדולתן יותר על האומות עכשיו:",
+   "literal": "He will discern – how much greater their greatness is over the nations now:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "תהא – הא דרבי יוחנן בתפלת ערבית",
+   "literal": "Let it be – that of Rabbi Yochanan is in the Tefillah of Maariv,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 15,
+   "he": "דלא חיישינן לסמוך גאולה לתפלה דגאולה ביממא הואי:",
+   "literal": "for we are not concerned to juxtapose geulah to Tefillah, for the geulah was by day:",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 6,
+   "he": "דא\"ר יהודה בריה דר' שמעון גרסי':",
+   "literal": "For Rabbi Yehuda the son of Rabbi Shimon said – this is our reading:",
+   "note": ""
+  }
+ ]
+}

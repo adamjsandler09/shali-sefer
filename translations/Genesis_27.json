@@ -1,0 +1,904 @@
+{
+ "ref": "Genesis 27",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כיזקן יצחק ותכהין עיניו מראת ויקרא",
+   "literal": "And it was when Yitzchak was old, and his eyes were dim from seeing, and he called",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אתעשו  בנו הגדל ויאמר אליו בני",
+   "literal": "Esav his elder son, and he said to him, My son;",
+   "note": ""
+  },
+  {
+   "id": "0.2",
+   "unit": "0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "ויאמר אליו הנני",
+   "literal": "and he said to him, Here I am.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הנהנא זקנתי לא ידעתי יום מותי",
+   "literal": "And he said, Behold now, I have become old; I do not know the day of my death.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ועתה שאנא כליך תליך וקשתך וצא השדה",
+   "literal": "And now, lift, please, your gear, your quiver and your bow, and go out to the field",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "וצודה לי (צידה) [ציד] ",
+   "literal": "and hunt for me game.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ועשהלי מטעמים כאשר אהבתי והביאה לי ואכלה",
+   "literal": "And make for me delicacies such as I love, and bring to me, and I will eat,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "בעבור תברכך נפשי בטרם אמות",
+   "literal": "so that my soul may bless you before I die.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ורבקה שמעת בדבר יצחק אלעשו בנו וילך",
+   "literal": "And Rivkah was listening when Yitzchak spoke to Esav his son; and went",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "עשו השדה לצוד ציד להביא",
+   "literal": "Esav to the field to hunt game to bring.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ורבקה אמרה אליעקב בנה לאמר הנה שמעתי",
+   "literal": "And Rivkah said to Yaakov her son, saying, Behold, I heard",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "אתאביך מדבר אלעשו אחיך לאמר",
+   "literal": "your father speaking to Esav your brother, saying,",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הביאה לי ציד ועשהלי מטעמים ואכלה ואברככה",
+   "literal": "Bring for me game and make for me delicacies, and I will eat, and I will bless you",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "לפני יהוה לפני מותי",
+   "literal": "before Hashem before my death.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "ועתה בני שמע בקלי לאשר אני מצוה אתך",
+   "literal": "And now, my son, listen to my voice, to that which I command you.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לךנא אלהצאן וקחלי משם שני גדיי עזים",
+   "literal": "Go, please, to the flock and take for me from there two kids of goats,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "טבים ואעשה אתם מטעמים לאביך כאשר אהב",
+   "literal": "good ones, and I will make them delicacies for your father, such as he loves.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "והבאת לאביך ואכל בעבר אשר יברכך לפני מותו",
+   "literal": "And you shall bring to your father, and he will eat, so that he will bless you before his death.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב אלרבקה אמו הן עשו אחי",
+   "literal": "And Yaakov said to Rivkah his mother, Behold, Esav my brother",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "איש שער ואנכי איש חלק",
+   "literal": "is a hairy man, and I am a smooth man.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אולי ימשני אבי והייתי בעיניו כמתעתע והבאתי",
+   "literal": "Perhaps my father will feel me, and I will be in his eyes like a deceiver, and I will bring",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "עלי קללה ולא ברכה",
+   "literal": "upon myself a curse and not a blessing.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר לו אמו עלי קללתך בני אך",
+   "literal": "And his mother said to him, Upon me is your curse, my son; only",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "שמע בקלי ולך קחלי",
+   "literal": "listen to my voice, and go, take for me.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וילך ויקח ויבא לאמו ותעש אמו מטעמים",
+   "literal": "And he went and took and brought to his mother, and his mother made delicacies",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "כאשר אהב אביו",
+   "literal": "such as his father loved.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותקח רבקה אתבגדי עשו בנה הגדל החמדת",
+   "literal": "And Rivkah took the garments of Esav her elder son, the precious ones,",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אשר אתה בבית ותלבש אתיעקב בנה הקטן",
+   "literal": "which were with her in the house, and she clothed Yaakov her younger son.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "ואת ערת גדיי העזים הלבישה עלידיו ועל חלקת צואריו",
+   "literal": "And the skins of the kids of the goats she clothed upon his hands and upon the smoothness of his neck.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "ותתן אתהמטעמים ואתהלחם אשר עשתה ביד יעקב בנה",
+   "literal": "And she gave the delicacies and the bread which she had made into the hand of Yaakov her son.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "ויבא אלאביו ויאמר אבי ויאמר הנני מי אתה בני",
+   "literal": "And he came to his father and said, My father; and he said, Here I am; who are you, my son?",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב אלאביו אנכי עשו בכרך עשיתי",
+   "literal": "And Yaakov said to his father, I am Esav your firstborn; I have done",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "כאשר דברת אלי קוםנא שבה ואכלה מצידי",
+   "literal": "as you spoke to me; arise, please, sit and eat from my game,",
+   "note": ""
+  },
+  {
+   "id": "18.2",
+   "unit": "18",
+   "seg": 18,
+   "from": 14,
+   "to": 17,
+   "he": "בעבור תברכני נפשך",
+   "literal": "so that your soul may bless me.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יצחק אלבנו מהזה מהרת למצא בני",
+   "literal": "And Yitzchak said to his son, What is this, that you hurried to find, my son?",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "ויאמר כי הקרה יהוה אלהיך לפני",
+   "literal": "And he said, Because Hashem your Elokim caused it to happen before me.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יצחק אליעקב גשהנא ואמשך בני האתה",
+   "literal": "And Yitzchak said to Yaakov, Come near, please, and let me feel you, my son, whether you",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "זה בני עשו אםלא",
+   "literal": "are this, my son Esav, or not.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויגש יעקב אליצחק אביו וימשהו ויאמר הקל",
+   "literal": "And Yaakov came near to Yitzchak his father, and he felt him, and he said, The voice",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "קול יעקב והידים ידי עשו",
+   "literal": "is the voice of Yaakov, and the hands are the hands of Esav.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "ולא הכירו כיהיו ידיו כידי עשו אחיו שערת ויברכהו",
+   "literal": "And he did not recognize him, for his hands were like the hands of Esav his brother, hairy; and he blessed him.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אתה זה בני עשו ויאמר אני",
+   "literal": "And he said, Are you this, my son Esav? And he said, I am.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הגשה לי ואכלה מציד בני למען",
+   "literal": "And he said, Bring near to me, and I will eat from the game of my son, so that",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 15,
+   "he": "תברכך נפשי ויגשלו ויאכל ויבא לו יין וישת",
+   "literal": "my soul may bless you; and he brought near to him, and he ate; and he brought him wine, and he drank.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו יצחק אביו גשהנא ושקהלי בני",
+   "literal": "And Yitzchak his father said to him, Come near, please, and kiss me, my son.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויגש וישקלו וירח אתריח בגדיו ויברכהו ויאמר",
+   "literal": "And he came near and kissed him, and he smelled the smell of his garments, and he blessed him and said,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 15,
+   "he": "ראה ריח בני כריח שדה אשר ברכו יהוה",
+   "literal": "See, the smell of my son is like the smell of a field which Hashem has blessed.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 9,
+   "he": "ויתןלך האלהים מטל השמים ומשמני הארץ ורב דגן ותירש",
+   "literal": "And may the Elokim give you of the dew of the heavens and of the fat of the earth, and abundance of grain and wine.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "יעבדוך עמים (וישתחו) [וישתחוו] לך לאמים הוה",
+   "literal": "Peoples shall serve you, and nations shall bow down to you; be",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "גביר לאחיך וישתחוו לך בני אמך ארריך",
+   "literal": "a master to your brothers, and the sons of your mother shall bow down to you; those who curse you",
+   "note": ""
+  },
+  {
+   "id": "28.2",
+   "unit": "28",
+   "seg": 28,
+   "from": 14,
+   "to": 17,
+   "he": "ארור ומברכיך ברוך",
+   "literal": "are cursed, and those who bless you are blessed.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כאשר כלה יצחק לברך אתיעקב ויהי",
+   "literal": "And it was when Yitzchak finished blessing Yaakov, and it was,",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "אך יצא יצא יעקב מאת פני יצחק",
+   "literal": "Yaakov had only just gone out from before the face of Yitzchak",
+   "note": ""
+  },
+  {
+   "id": "29.2",
+   "unit": "29",
+   "seg": 29,
+   "from": 14,
+   "to": 19,
+   "he": "אביו ועשו אחיו בא מצידו",
+   "literal": "his father, and Esav his brother came from his hunt.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש גםהוא מטעמים ויבא לאביו ויאמר לאביו",
+   "literal": "And he also made delicacies, and he brought to his father, and he said to his father,",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 15,
+   "he": "יקם אבי ויאכל מציד בנו בעבר תברכני נפשך",
+   "literal": "Let my father arise and eat from the game of his son, so that your soul may bless me.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לו יצחק אביו מיאתה ויאמר אני",
+   "literal": "And Yitzchak his father said to him, Who are you? And he said, I am",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 10,
+   "he": "בנך בכרך עשו",
+   "literal": "your son, your firstborn, Esav.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "ויחרד יצחק חרדה גדלה עדמאד ויאמר מיאפוא",
+   "literal": "And Yitzchak trembled a great trembling, exceedingly, and he said, Who then",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 14,
+   "he": "הוא הצדציד ויבא לי ואכל מכל בטרם",
+   "literal": "is he who hunted game and brought to me, and I ate from all before",
+   "note": ""
+  },
+  {
+   "id": "32.2",
+   "unit": "32",
+   "seg": 32,
+   "from": 14,
+   "to": 18,
+   "he": "תבוא ואברכהו גםברוך יהיה",
+   "literal": "you came, and I blessed him? Also blessed he shall be.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "כשמע עשו אתדברי אביו ויצעק צעקה גדלה",
+   "literal": "When Esav heard the words of his father, and he cried a great cry",
+   "note": ""
+  },
+  {
+   "id": "33.1",
+   "unit": "33",
+   "seg": 33,
+   "from": 7,
+   "to": 14,
+   "he": "ומרה עדמאד ויאמר לאביו ברכני גםאני אבי",
+   "literal": "and bitter, exceedingly, and he said to his father, Bless me, also me, my father.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 6,
+   "he": "ויאמר בא אחיך במרמה ויקח ברכתך",
+   "literal": "And he said, Your brother came with deceit and took your blessing.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הכי קרא שמו יעקב ויעקבני זה",
+   "literal": "And he said, Is it for this that his name is called Yaakov, and he has supplanted me these",
+   "note": ""
+  },
+  {
+   "id": "35.1",
+   "unit": "35",
+   "seg": 35,
+   "from": 7,
+   "to": 14,
+   "he": "פעמים אתבכרתי לקח והנה עתה לקח ברכתי",
+   "literal": "two times? My birthright he took, and behold, now he has taken my blessing.",
+   "note": ""
+  },
+  {
+   "id": "35.2",
+   "unit": "35",
+   "seg": 35,
+   "from": 14,
+   "to": 18,
+   "he": "ויאמר הלאאצלת לי ברכה",
+   "literal": "And he said, Have you not reserved for me a blessing?",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "ויען יצחק ויאמר לעשו הן גביר שמתיו",
+   "literal": "And Yitzchak answered and said to Esav, Behold, a master I have made him",
+   "note": ""
+  },
+  {
+   "id": "36.1",
+   "unit": "36",
+   "seg": 36,
+   "from": 7,
+   "to": 14,
+   "he": "לך ואתכלאחיו נתתי לו לעבדים ודגן ותירש",
+   "literal": "over you, and all his brothers I have given to him for servants, and with grain and wine",
+   "note": ""
+  },
+  {
+   "id": "36.2",
+   "unit": "36",
+   "seg": 36,
+   "from": 14,
+   "to": 20,
+   "he": "סמכתיו ולכה אפוא מה אעשה בני",
+   "literal": "I have supported him; and for you, then, what shall I do, my son?",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר עשו אלאביו הברכה אחת הואלך אבי",
+   "literal": "And Esav said to his father, Is it one blessing you have, my father?",
+   "note": ""
+  },
+  {
+   "id": "37.1",
+   "unit": "37",
+   "seg": 37,
+   "from": 7,
+   "to": 14,
+   "he": "ברכני גםאני אבי וישא עשו קלו ויבך",
+   "literal": "Bless me, also me, my father; and Esav lifted his voice and wept.",
+   "note": ""
+  },
+  {
+   "id": "38.0",
+   "unit": "38",
+   "seg": 38,
+   "from": 0,
+   "to": 7,
+   "he": "ויען יצחק אביו ויאמר אליו הנה משמני",
+   "literal": "And Yitzchak his father answered and said to him, Behold, of the fat",
+   "note": ""
+  },
+  {
+   "id": "38.1",
+   "unit": "38",
+   "seg": 38,
+   "from": 7,
+   "to": 13,
+   "he": "הארץ יהיה מושבך ומטל השמים מעל",
+   "literal": "of the earth shall be your dwelling, and of the dew of the heavens from above.",
+   "note": ""
+  },
+  {
+   "id": "39.0",
+   "unit": "39",
+   "seg": 39,
+   "from": 0,
+   "to": 7,
+   "he": "ועלחרבך תחיה ואתאחיך תעבד והיה כאשר תריד",
+   "literal": "And by your sword you shall live, and your brother you shall serve; and it shall be, when you are aggrieved,",
+   "note": ""
+  },
+  {
+   "id": "39.1",
+   "unit": "39",
+   "seg": 39,
+   "from": 7,
+   "to": 11,
+   "he": "ופרקת עלו מעל צוארך",
+   "literal": "you shall break his yoke from upon your neck.",
+   "note": ""
+  },
+  {
+   "id": "40.0",
+   "unit": "40",
+   "seg": 40,
+   "from": 0,
+   "to": 7,
+   "he": "וישטם עשו אתיעקב עלהברכה אשר ברכו אביו",
+   "literal": "And Esav hated Yaakov on account of the blessing with which his father blessed him;",
+   "note": ""
+  },
+  {
+   "id": "40.1",
+   "unit": "40",
+   "seg": 40,
+   "from": 7,
+   "to": 14,
+   "he": "ויאמר עשו בלבו יקרבו ימי אבל אבי",
+   "literal": "and Esav said in his heart, The days of mourning for my father will draw near,",
+   "note": ""
+  },
+  {
+   "id": "40.2",
+   "unit": "40",
+   "seg": 40,
+   "from": 14,
+   "to": 17,
+   "he": "ואהרגה אתיעקב אחי",
+   "literal": "and I will kill Yaakov my brother.",
+   "note": ""
+  },
+  {
+   "id": "41.0",
+   "unit": "41",
+   "seg": 41,
+   "from": 0,
+   "to": 7,
+   "he": "ויגד לרבקה אתדברי עשו בנה הגדל ותשלח",
+   "literal": "And the words of Esav her elder son were told to Rivkah, and she sent",
+   "note": ""
+  },
+  {
+   "id": "41.1",
+   "unit": "41",
+   "seg": 41,
+   "from": 7,
+   "to": 14,
+   "he": "ותקרא ליעקב בנה הקטן ותאמר אליו הנה",
+   "literal": "and called Yaakov her younger son, and she said to him, Behold,",
+   "note": ""
+  },
+  {
+   "id": "41.2",
+   "unit": "41",
+   "seg": 41,
+   "from": 14,
+   "to": 19,
+   "he": "עשו אחיך מתנחם לך להרגך",
+   "literal": "Esav your brother consoles himself concerning you, to kill you.",
+   "note": ""
+  },
+  {
+   "id": "42.0",
+   "unit": "42",
+   "seg": 42,
+   "from": 0,
+   "to": 9,
+   "he": "ועתה בני שמע בקלי וקום ברחלך אללבן אחי חרנה",
+   "literal": "And now, my son, listen to my voice, and arise, flee for yourself to Lavan my brother, to Charan.",
+   "note": ""
+  },
+  {
+   "id": "43.0",
+   "unit": "43",
+   "seg": 43,
+   "from": 0,
+   "to": 8,
+   "he": "וישבת עמו ימים אחדים עד אשרתשוב חמת אחיך",
+   "literal": "And you shall dwell with him some days, until the fury of your brother turns away,",
+   "note": ""
+  },
+  {
+   "id": "44.0",
+   "unit": "44",
+   "seg": 44,
+   "from": 0,
+   "to": 7,
+   "he": "עדשוב אףאחיך ממך ושכח את אשרעשית לו",
+   "literal": "until the anger of your brother turns away from you, and he forgets what you did to him;",
+   "note": ""
+  },
+  {
+   "id": "44.1",
+   "unit": "44",
+   "seg": 44,
+   "from": 7,
+   "to": 15,
+   "he": "ושלחתי ולקחתיך משם למה אשכל גםשניכם יום אחד",
+   "literal": "and I will send and take you from there; why should I be bereaved also of the two of you in one day?",
+   "note": ""
+  },
+  {
+   "id": "45.0",
+   "unit": "45",
+   "seg": 45,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר רבקה אליצחק ק צתי בחיי מפני",
+   "literal": "And Rivkah said to Yitzchak, I am disgusted with my life because of",
+   "note": ""
+  },
+  {
+   "id": "45.1",
+   "unit": "45",
+   "seg": 45,
+   "from": 7,
+   "to": 14,
+   "he": "בנות חת אםלקח יעקב אשה מבנותחת כאלה",
+   "literal": "the daughters of Ches; if Yaakov takes a wife from the daughters of Ches like these,",
+   "note": ""
+  },
+  {
+   "id": "45.2",
+   "unit": "45",
+   "seg": 45,
+   "from": 14,
+   "to": 19,
+   "he": "מבנות הארץ למה לי חיים",
+   "literal": "from the daughters of the land, why do I need life?",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "ref": "Tosafot on Berakhot 38b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא המוציא וכו' - ואע\"פ דבמוציא כ\"ע",
+   "literal": "And the halacha: HaMotzi etc. - and even though regarding \"Motzi\" everyone",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "לא פליגי דאפיק משמע ובירושלמי מפרש טעמא",
+   "literal": "does not dispute that \"brought forth\" is implied, and in the Yerushalmi it explains the reason:",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "כדי שלא לערב האותיות כגון העולם מוציא",
+   "literal": "in order not to merge the letters, for example \"ha'olam motzi\";",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "ואע\"ג דבלחם מן נמי איכא עירוב שאני",
+   "literal": "and even though with \"lechem min\" there is also merging, it is different",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "התם דקרא כתיב (תהלים קד) מצמיח חציר",
+   "literal": "there, for the verse is written (Tehillim 104): \"He causes grass to sprout",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "לבהמה ועשב לעבודת האדם להוציא לחם מן",
+   "literal": "for the animal, and herbage for the service of man, to bring forth bread from",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "הארץ ועל כן יש לבצוע בשתי ידיו",
+   "literal": "the earth\"; and therefore one should break bread with his two hands,",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "בעשר אצבעות נגד י' תיבות שבמקרא זה:",
+   "literal": "with ten fingers, corresponding to the ten words in this verse:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מדקתני ירקות דומיא דפת - לא הוי",
+   "literal": "Since it teaches vegetables similar to bread - vegetables are not",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "ירקות דומיא דפת שהרי פת אישתני לעלויא",
+   "literal": "similar to bread, for bread changed for the better,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "ויש ירקות שאין משתנות לעלויא אלא כלומר",
+   "literal": "and there are vegetables that do not change for the better; but it means to say:",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "מה הפת אין בשול מגרע את הברכה",
+   "literal": "just as with bread, cooking does not diminish the bracha,",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 37,
+   "he": "אף הירקות נמי במלתייהו קיימי ולא מגרע להו הבשול:",
+   "literal": "so too the vegetables stay in their state and cooking does not diminish them:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "משכחת לה בתומי וכרתי - וא\"ת והרי",
+   "literal": "You find it with garlic and leeks - and if you will say: but",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "נראה לעינים דהבשול משביחן וי\"ל דהיינו בשביל",
+   "literal": "it appears to the eyes that cooking improves them? And one can say that this is because of",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "הבשר והמלח שבתוכן ונראין הדברים שכל דבר",
+   "literal": "the meat and the salt that are in them. And the words seem that anything",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "שהוא כל כך טוב מבושל כמו חי",
+   "literal": "that is as good cooked as raw,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "וחי כמו מבושל כמו מיני קטניות וכן",
+   "literal": "and raw as cooked, like kinds of legumes, and so",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "תפוחים יש להן ברכה הראשונה שכל כך",
+   "literal": "apples, have their first bracha, for they are equally",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "שוין מבושלין כמו חיין ומטעם זה מברכינן",
+   "literal": "good cooked as raw; and for this reason we bless",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "נמי על היין מבושל בורא פרי הגפן",
+   "literal": "also over cooked wine \"Who creates the fruit of the vine,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "שכל כך הוא טוב אחר הבשול כמו",
+   "literal": "for it is as good after cooking as",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "קודם לכן וקרא וסלקא וכרוב וכיוצא בהן",
+   "literal": "before. And gourd and beet and cabbage and the like,",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 77,
+   "he": "שטובין יותר מבושלין מחיין כשהן חיין מברכין",
+   "literal": "which are better cooked than raw – when they are raw we bless",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 77,
+   "to": 84,
+   "he": "עליהם שהכל ומבושלין ב\"פ האדמה וכן אותן",
+   "literal": "over them \"shehakol,\" and cooked \"Who creates the fruit of the ground\"; and so those",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 84,
+   "to": 91,
+   "he": "ערמוניות וחבושים שאינן ראוין לאכלן חיין כמו",
+   "literal": "chestnuts and quinces, which are not fit to eat raw as",
+   "note": ""
+  },
+  {
+   "id": "4_0.13",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 91,
+   "to": 98,
+   "he": "מבושלין בתחלה מברכין עליהן שהכל ומבושלין בורא",
+   "literal": "cooked – at first we bless over them \"shehakol,\" and cooked \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "4_0.14",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 98,
+   "to": 105,
+   "he": "פרי העץ אך אותן ערמוניות שקורין לומיברד\"ש",
+   "literal": "the fruit of the tree\"; but those chestnuts that they call lombardes,",
+   "note": ""
+  },
+  {
+   "id": "4_0.15",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 105,
+   "to": 112,
+   "he": "מברך עליהן בורא פרי העץ אפילו בתחלה",
+   "literal": "one blesses over them \"Who creates the fruit of the tree\" even at first.",
+   "note": ""
+  },
+  {
+   "id": "4_0.16",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 112,
+   "to": 119,
+   "he": "וכל דבר המתקלקל בבשולו כגון תומי וכרתי",
+   "literal": "And anything that is spoiled by its cooking, for example garlic and leeks",
+   "note": ""
+  },
+  {
+   "id": "4_0.17",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 119,
+   "to": 126,
+   "he": "וכיוצא בהן כשהן חיין מברך עליהן בורא",
+   "literal": "and the like – when they are raw one blesses over them \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "4_0.18",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 126,
+   "to": 133,
+   "he": "פרי האדמה ומבושלים שהכל כך נראה לרבינו",
+   "literal": "the fruit of the ground,\" and cooked \"shehakol\"; so it seems to Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "4_0.19",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 133,
+   "to": 140,
+   "he": "יהודה ומיהו הרב אלפס פסק בשלקות דאשתני",
+   "literal": "Yehuda. However Rav Alfas ruled regarding cooked foods that changed",
+   "note": ""
+  },
+  {
+   "id": "4_0.20",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 140,
+   "to": 147,
+   "he": "לגריעותא ע\"י בשולן אומר בורא פרי האדמה",
+   "literal": "for the worse through their cooking, one says \"Who creates the fruit of the ground,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.21",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 147,
+   "to": 154,
+   "he": "כרב נחמן דאמר שלקות מברכין עליהן בורא",
+   "literal": "like Rav Nachman, who said cooked foods we bless over them \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "4_0.22",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 154,
+   "to": 161,
+   "he": "פרי האדמה דר' חייא בר אבא קאי",
+   "literal": "the fruit of the ground,\" for Rabbi Chiya bar Abba stands",
+   "note": ""
+  },
+  {
+   "id": "4_0.23",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 161,
+   "to": 168,
+   "he": "נמי כוותיה ובכל שלקות מיירי ר' חייא",
+   "literal": "also like him, and Rabbi Chiya bar Abba speaks of all cooked foods,",
+   "note": ""
+  },
+  {
+   "id": "4_0.24",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 168,
+   "to": 175,
+   "he": "בר אבא אף באותן דמשתנים לגריעותא מדפליג",
+   "literal": "even those that change for the worse, since the Gemara sets",
+   "note": ""
+  },
+  {
+   "id": "4_0.25",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 175,
+   "to": 182,
+   "he": "להו גמרא אהדדי ר' חייא בר אבא",
+   "literal": "them against each other, Rabbi Chiya bar Abba",
+   "note": ""
+  },
+  {
+   "id": "4_0.26",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 182,
+   "to": 189,
+   "he": "ור' בנימין בר יפת ואגוז מטוגן בדבש",
+   "literal": "and Rabbi Binyamin bar Yefes. And a nut fried in honey,",
+   "note": ""
+  },
+  {
+   "id": "4_0.27",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 189,
+   "to": 196,
+   "he": "מברך עליו בורא פרי העץ דאגוז עיקר:",
+   "literal": "one blesses over it \"Who creates the fruit of the tree,\" for the nut is primary:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "כל תלתין יומין מהדר תלמודיה - לאו",
+   "literal": "Every thirty days he reviewed his learning - not",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "דוקא כל תלמודו אלא כל מה שהיה",
+   "literal": "exactly all his learning, but all that he had",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "לומד בשלשים יום היה חוזר הכל לפניו",
+   "literal": "learned in thirty days he would review all of it before him",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 24,
+   "he": "ביום שלשים ואחד:",
+   "literal": "on the thirty-first day:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "זית מליח - ומליח כרותח:",
+   "literal": "A salted olive - and salted is like boiling:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "ref": "Tosafot on Berakhot 28b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "כיון שהגיע זמן תפלת המנחה אסור לטעום",
+   "literal": "Once the time of the Tefillah of Minchah has arrived, it is forbidden to taste",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "כלום וכו' - ואית ליה לרבי יהושע",
+   "literal": "anything etc. - and Rabbi Yehoshua holds",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 20,
+   "he": "מפסיקין ואפילו מן האכילה ולא היא:",
+   "literal": "we interrupt, and even from eating; and it is not so:",
+   "note": ""
+  }
+ ]
+}

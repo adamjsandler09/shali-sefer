@@ -1,0 +1,754 @@
+{
+ "ref": "Rashi on Berakhot 53a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אי נימא לא שבת מחמת מלאכה ואפי'",
+   "literal": "If we say it did not rest because of work, and even",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "היא מלאכה של היתר – כגון של",
+   "literal": "if it is permitted work – such as for",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "חולה ושל חיה קאמר דאין מברכין:",
+   "literal": "a sick person or a woman giving birth, he says that one does not bless.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "עששית – לנטירנ\"א:",
+   "literal": "Ashashis – \"lanterne\".",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "שהיתה דולקת והולכת – מע\"ש ובבית ישראל:",
+   "literal": "That was burning continuously – from Erev Shabbos and in the house of a Jew.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "למ\"ש מברכין – לפי שלא נעבדה בה",
+   "literal": "On Motzaei Shabbos one blesses – since no transgression was done",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "עבירה שלא הודלקה בשבת:",
+   "literal": "with it, for it was not lit on Shabbos.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "נכרי שהדליק מישראל – משחשכה מ\"ש:",
+   "literal": "A gentile who lit from a Jew – after nightfall on Motzaei Shabbos.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הך איסורא אזלא – מתוך ששלהבת דולקת",
+   "literal": "That prohibition has gone – since the flame burns",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "והולכת קמא קמא פרח ליה:",
+   "literal": "continuously, the first part, the first part, flies away.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "המוציא שלהבת לר\"ה – בשבת חייב ומוקמינן",
+   "literal": "One who takes a flame out to the public domain – on Shabbos is liable; and we establish",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "לה במסכת ביצה כגון דשייפיה לחרס משחא",
+   "literal": "it in Maseches Beitzah where he smeared a potsherd with oil",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "ואתלי בה נורא דגחלת ליכא אלא שלהבת",
+   "literal": "and hung fire on it, so that there is no coal but only flame,",
+   "note": ""
+  },
+  {
+   "id": "4_1.3",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "ומשום חרס לא מחייב דלית בה שיעורא:",
+   "literal": "and because of the potsherd he is not liable, for it does not have the measure.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מה שעקר לא הניח – והוצאת שבת",
+   "literal": "What he uprooted he did not put down – and carrying out on Shabbos",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "לא מחייבא עד דאיכא עקירה מרשות זו",
+   "literal": "is not liable until there is an uprooting from this domain",
+   "note": ""
+  },
+  {
+   "id": "4_2.2",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 14,
+   "to": 17,
+   "he": "והנחה ברשות זו:",
+   "literal": "and a putting down in this domain.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "גזירה משום נכרי ראשון ועמוד ראשון –",
+   "literal": "A decree because of the first gentile and the first column –",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אי שרית בנכרי שהדליק מנכרי משחשכה אתי",
+   "literal": "if you permit with a gentile who lit from a gentile after nightfall, he will come",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "לברוכי בנכרי שהדליק מבעוד יום ובאותו אור",
+   "literal": "to bless with a gentile who lit while it was still day, and on that same light",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "עצמו שלא נתוסף משחשכה כגון שמברך עליו",
+   "literal": "itself that was not added to after nightfall, such as when he blesses over it",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 28,
+   "to": 31,
+   "he": "סמוך לחשכה מיד:",
+   "literal": "right near nightfall.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "גדול מוכחא מלתא דנכרי הוא – ואין",
+   "literal": "An adult – the matter is evident that he is a gentile – and one does not",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "צריך לבדוק אחריו דאי איתא דישראל הוא",
+   "literal": "need to check after him, for if it were so that he is a Jew,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 23,
+   "he": "לא היה ממהר סמוך לחשכה מיד לאחוז האור בידו:",
+   "literal": "he would not hurry right near nightfall to hold the light in his hand.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כפי הכבשן – ששורפים בו אבנים לסיד",
+   "literal": "Like the mouth of the kiln – in which they burn stones for lime;",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אם עבה כאור היוצא מפי הכבשן נהורא",
+   "literal": "if it is thick like the fire that comes out of the mouth of the kiln, it is a strong",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 20,
+   "he": "בריא היא ולהשתמש לאורה היא נעשית:",
+   "literal": "light, and it is made to use its light.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ואם לאו – לאו לאורה נעשית אלא",
+   "literal": "And if not – it is not made for its light but",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "לבשל ואין מברכין אלא על שנעשה להאיר:",
+   "literal": "to cook, and one blesses only on what was made to give light.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "בתחלה – בתחלת שרפת אבנים אין האור להאיר:",
+   "literal": "At the start – at the start of the burning of stones the fire is not for giving light.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בסוף – לאחר שנשרפו האבנים רובן מדליקין",
+   "literal": "At the end – after most of the stones were burned they light",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 16,
+   "he": "אור גדול מלמעלה למרק שרפת האבנים ומשתמשין נמי לאורה:",
+   "literal": "a large fire above to finish the burning of the stones, and they also use its light.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "של תנור – בסוף מברכין עליו לאחר",
+   "literal": "Of an oven – at the end one blesses over it; after",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "שהוסק התנור והפת בתוכה מדליקין קסמין דקין",
+   "literal": "the oven was heated and the bread is in it, they light thin chips",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "בפיו להאיר ולקלוט חומו לתוכו וכיון דמשתמש",
+   "literal": "at its mouth to give light and to keep its heat inside it, and since he uses",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 24,
+   "he": "לאורו מברכין עליו:",
+   "literal": "its light, one blesses over it.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אור של בית הכנסת – בדאיכא אדם",
+   "literal": "A light of the shul – where there is an important person,",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "חשוב לכבודו הדליקוה ולא שצריך לאור אלא",
+   "literal": "they lit it for his honor, and not because light is needed but",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 19,
+   "he": "לכבוד בעלמא ואין מברכין עליו:",
+   "literal": "merely for honor, and one does not bless over it.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "ליכא אדם חשוב – להאיר להם הדליקוה ומברכין:",
+   "literal": "There is no important person – they lit it to give them light, and one blesses.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "הא והא דאיכא אדם חשוב – ואי",
+   "literal": "This and this are where there is an important person – and if",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "איכא חזנא שמש שאוכל בבית הכנסת אף",
+   "literal": "there is a chazzan, an attendant who eats in the shul, it is also",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 20,
+   "he": "לאורה עשויה שיאכל החזן לאורה ומברכין:",
+   "literal": "made for its light, that the chazzan eat by its light, and one blesses.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "הא והא דאיכא חזנא – ואיכא סהרא",
+   "literal": "This and this are where there is a chazzan – and there is moonlight,",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "שהחזן יכול לאכול לאורה אין מברכין על",
+   "literal": "that the chazzan can eat by its light; one does not bless on",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 22,
+   "he": "הנר שלא להאיר הדליקוה אלא לכבוד אדם חשוב:",
+   "literal": "the candle, for they did not light it to give light but for the honor of an important person.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "מפני בטול בית המדרש – שבזמן שאחד",
+   "literal": "Because of the interruption of the beis midrash – for at the time that one",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "מברך לכולם הם צריכים לשתוק מגרסתם כדי",
+   "literal": "blesses for all of them, they need to be silent from their learning so",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 20,
+   "he": "שיתכונו כולם וישמעו אליו ויענו אמן:",
+   "literal": "that all of them have intent and listen to him and answer Amen.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "מרפא – לאדם המתעטש שרגילים לומר אסותא:",
+   "literal": "Marpei – for a person who sneezes, for they are accustomed to say \"asusa\".",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 5,
+   "he": "נר לכבוד – המת עבידא:",
+   "literal": "A candle is for honor – of the dead it is made.",
+   "note": ""
+  },
+  {
+   "id": "25_1.0",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "בשמים עבידי לעבורי ריחא – דסרחונו של",
+   "literal": "Spices are made to remove the smell – for the stench of",
+   "note": ""
+  },
+  {
+   "id": "25_1.1",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 7,
+   "to": 11,
+   "he": "מת עבידי ולא להריח:",
+   "literal": "the dead they are made, and not for smelling.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "כל – מת שהוא חשוב להוציא לפניו",
+   "literal": "Any – dead person who is important enough to take out before him",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "נר ביום אם הוציאו בלילה במוצאי שבת",
+   "literal": "a candle by day, if they took him out at night on Motzaei Shabbos",
+   "note": ""
+  },
+  {
+   "id": "26_0.2",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 14,
+   "to": 21,
+   "he": "לקבורה אין מברכין על אותו נר דלכבוד",
+   "literal": "for burial, one does not bless on that candle, for for honor",
+   "note": ""
+  },
+  {
+   "id": "26_0.3",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 21,
+   "to": 24,
+   "he": "עבידא ולא להאיר:",
+   "literal": "it is made and not to give light.",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "וכל – מת שאינו חשוב להוציא נר",
+   "literal": "And any – dead person who is not important enough to take out a candle",
+   "note": ""
+  },
+  {
+   "id": "26_1.1",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "לפניו ביום אלא בלילה מברכין עליו אם",
+   "literal": "before him by day but only at night, one blesses over it if",
+   "note": ""
+  },
+  {
+   "id": "26_1.2",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 14,
+   "to": 18,
+   "he": "הוציאוהו במוצאי שבת לקבורה:",
+   "literal": "they took him out on Motzaei Shabbos for burial.",
+   "note": ""
+  },
+  {
+   "id": "26_2.0",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 0,
+   "to": 5,
+   "he": "מברכין עליו – דלהאיר עבידא:",
+   "literal": "One blesses over it – for it is made to give light.",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "בשמים – שמוליך אדם אסטניס לבית הכסא",
+   "literal": "Spices – that a delicate person takes to the bathroom",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 16,
+   "he": "להעביר ממנו ריח רע של בהכ\"ס אין מברכין עליו:",
+   "literal": "to remove from himself the bad smell of the bathroom; one does not bless over it.",
+   "note": ""
+  },
+  {
+   "id": "27_1.0",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ושמן העשוי להעביר את הזוהמא – שמביאים",
+   "literal": "And oil made to remove the grease – that they bring",
+   "note": ""
+  },
+  {
+   "id": "27_1.1",
+   "unit": "27_1",
+   "seg": 27,
+   "from": 7,
+   "to": 15,
+   "he": "בסוף הסעודה לסוך ידים מזוהמות והוא מבושם בבשמים:",
+   "literal": "at the end of the meal to smear greasy hands, and it is perfumed with spices.",
+   "note": ""
+  },
+  {
+   "id": "27_2.0",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "אין מברכין עליו – בורא עצי בשמים",
+   "literal": "One does not bless over it – \"Borei atzei besamim\",",
+   "note": ""
+  },
+  {
+   "id": "27_2.1",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "אלא בורא שמן ערב מברכין אם שמן",
+   "literal": "but \"Borei shemen arev\" one blesses, if it is oil",
+   "note": ""
+  },
+  {
+   "id": "27_2.2",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 14,
+   "to": 21,
+   "he": "של אפרסמון הוא והא דאמר בכיצד מברכין",
+   "literal": "of balsam. And that which it says in Keitzad Mevarchin",
+   "note": ""
+  },
+  {
+   "id": "27_2.3",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 21,
+   "to": 28,
+   "he": "(דף מג.) האי משחא כבישה וטחינה מברכין",
+   "literal": "(page 43a): this oil, pressed and ground, one blesses",
+   "note": ""
+  },
+  {
+   "id": "27_2.4",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 28,
+   "to": 35,
+   "he": "עליו בע\"ב לא בבא בתוך הסעודה קאמר",
+   "literal": "over it \"Borei atzei besamim\" – it does not speak of what comes during the meal,",
+   "note": ""
+  },
+  {
+   "id": "27_2.5",
+   "unit": "27_2",
+   "seg": 27,
+   "from": 35,
+   "to": 38,
+   "he": "אלא בבא להריח:",
+   "literal": "but of what comes for smelling.",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 8,
+   "he": "לגמר את הכלים – לבשם בעשנו את הבגדים:",
+   "literal": "To perfume the vessels – to perfume the garments with its smoke.",
+   "note": ""
+  },
+  {
+   "id": "32_0.0",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 0,
+   "to": 9,
+   "he": "בטבריא – היו רגילים לגמר ערבי שבתות ובצפורי במו\"ש:",
+   "literal": "In Teveria – they were accustomed to perfume on Erev Shabbos, and in Tzippori on Motzaei Shabbos.",
+   "note": ""
+  }
+ ]
+}

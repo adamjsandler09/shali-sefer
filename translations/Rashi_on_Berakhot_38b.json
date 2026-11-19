@@ -1,0 +1,594 @@
+{
+ "ref": "Rashi on Berakhot 38b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "אשמעינן טעמא – פירושא דקרא כמו שפירשנוהו ולמדנו פירושו:",
+   "literal": "He taught us the reason – the explanation of the verse as we explained it, and we learned its explanation:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואשמעינן הלכה כרבנן – דהמוציא דאפיק הוא:",
+   "literal": "And he taught us the halacha is like the Rabbanan – that \"HaMotzi\" is \"brought forth\":",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מאי קמשמע לן – הכל מודים בזו:",
+   "literal": "What does it teach us – all agree in this:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אף ירקות שנשתנו כו' – ואפילו הכי",
+   "literal": "Even vegetables that changed etc. – and even so",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "במילתייהו קיימי ומברכין עלייהו בורא פרי האדמה:",
+   "literal": "they stay in their state, and we bless over them \"Who creates the fruit of the ground\":",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "שלקות – כל ירק שלוק:",
+   "literal": "Cooked foods – any cooked vegetable:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "דרש רב חסדא – כך:",
+   "literal": "Rav Chisda expounded – thus:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "משום רבינו – רב:",
+   "literal": "In the name of our master – Rav:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "שלקות אומר בורא פרי האדמה ורבותינו כו'",
+   "literal": "\"Cooked foods, one says 'Who creates the fruit of the ground,' and our masters etc.\"",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ומאן נינהו עולא אמר רבי יוחנן שהכל",
+   "literal": "– and who are they? Ulla said in the name of Rabbi Yochanan \"shehakol\"",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 14,
+   "to": 18,
+   "he": "– הרי הדבר במחלוקת:",
+   "literal": "– so the matter is in dispute:",
+   "note": ""
+  },
+  {
+   "id": "3_3.0",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ואני אומר – ליישב דבריהם שאינן חלוקין",
+   "literal": "And I say – to settle their words, that they do not disagree:",
+   "note": ""
+  },
+  {
+   "id": "3_3.1",
+   "unit": "3_3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "יש מהן פרי האדמה ויש מהן שהכל:",
+   "literal": "some of them are \"fruit of the ground\" and some of them \"shehakol\":",
+   "note": ""
+  },
+  {
+   "id": "3_4.0",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כל – ירק הנאכל חי שתחלתו ב\"פ",
+   "literal": "Any – vegetable that is eaten raw, whose beginning is \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "3_4.1",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "האדמה שלקו אפקיה ממלתיה לגריעותא ומברך שהכל",
+   "literal": "of the ground,\" if he cooked it, he took it out of its state for the worse, and he blesses \"shehakol\";",
+   "note": ""
+  },
+  {
+   "id": "3_4.2",
+   "unit": "3_4",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "ולקמן מוקי לה בתומי וכרתי:",
+   "literal": "and later it establishes it with garlic and leeks:",
+   "note": ""
+  },
+  {
+   "id": "3_5.0",
+   "unit": "3_5",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וכל – ירק שאין דרכו ליאכל חי",
+   "literal": "And any – vegetable whose way is not to be eaten raw,",
+   "note": ""
+  },
+  {
+   "id": "3_5.1",
+   "unit": "3_5",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "שמתחלתו אם אכלו חי שהכל הוא מברך:",
+   "literal": "for at its beginning, if he ate it raw, he blesses \"shehakol\":",
+   "note": ""
+  },
+  {
+   "id": "3_6.0",
+   "unit": "3_6",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "שלקו – והביאו לדרך אכילתו הוא עיקר",
+   "literal": "He cooked it – and brought it to its manner of eating, it is the main use",
+   "note": ""
+  },
+  {
+   "id": "3_6.1",
+   "unit": "3_6",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "פריו ומברך בורא פרי האדמה:",
+   "literal": "of its fruit, and he blesses \"Who creates the fruit of the ground\":",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "דרש רב נחמן – כך:",
+   "literal": "Rav Nachman expounded – thus:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "משום רבינו – שמואל:",
+   "literal": "In the name of our master – Shmuel:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שלקות מברך בורא פרי האדמה וחברינו כו'",
+   "literal": "\"Cooked foods, he blesses 'Who creates the fruit of the ground,' and our colleagues etc.\"",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 15,
+   "he": "– רב נחמן חשוב ולא קרי לעולא רבותינו:",
+   "literal": "– Rav Nachman was important and did not call Ulla \"our masters\":",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אמר שלקות שהכל ואני אומר – שהם",
+   "literal": "Said cooked foods are \"shehakol,\" and I say – that they",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "חלוקין בפלוגתא דרבי מאיר ורבי יוסי ודברי",
+   "literal": "disagree in the dispute of Rabbi Meir and Rabbi Yosi, and the words",
+   "note": ""
+  },
+  {
+   "id": "5_3.2",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "שמואל ודברי ר' יוחנן בכל מיני ירקות",
+   "literal": "of Shmuel and the words of Rabbi Yochanan are about all kinds of vegetables,",
+   "note": ""
+  },
+  {
+   "id": "5_3.3",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "הן וחלוקין זה על זה שמואל כר\"מ",
+   "literal": "and they disagree with each other: Shmuel like Rabbi Meir,",
+   "note": ""
+  },
+  {
+   "id": "5_3.4",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 28,
+   "to": 37,
+   "he": "דאמר מבושל קאי במלתיה ור' יוחנן קאי כר' יוסי:",
+   "literal": "who says cooked stays in its state, and Rabbi Yochanan stands like Rabbi Yosi:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "יוצאין ברקיק השרוי – במים ידי אכילת",
+   "literal": "One fulfills with a wafer soaked – in water, the obligation of eating",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "מצה של מצוה וקרינן ביה לחם עוני:",
+   "literal": "the matzah of mitzvah, and we call it \"bread of affliction\":",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "אבל לא במבושל – דתו לאו לחם איקרי:",
+   "literal": "But not with cooked – for it is no longer called bread:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "אפילו ר' יוסי מודה – דלענין ברכה במילתיה קאי:",
+   "literal": "Even Rabbi Yosi agrees – that regarding bracha it stays in its state:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רב נחמן קבע עולא לשבשתיה כר'",
+   "literal": "Rav Nachman said: Ulla established his error like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בנימין – עולא שאמר משום ר' יוחנן",
+   "literal": "Binyamin – Ulla, who said in the name of Rabbi Yochanan",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "לעיל שהכל למד וקבע שבושו כרבי בנימין",
+   "literal": "above \"shehakol,\" learned and fixed his error like Rabbi Binyamin",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "עד שנתקעה בלבו ועכשיו אומר בבית המדרש",
+   "literal": "until it was set in his heart, and now he says in the beis midrash",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 31,
+   "he": "בשם רבי יוחנן:",
+   "literal": "in the name of Rabbi Yochanan:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "תהי בה ר' זירא – במחלוקת זו",
+   "literal": "Rabbi Zeira wondered about it – about this dispute",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "שהוזכרה בבית המדרש וכי מה ענין להזכיר",
+   "literal": "that was mentioned in the beis midrash: and what relevance is there to mention",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "דברי ר' בנימין אצל דברי רבי חייא",
+   "literal": "the words of Rabbi Binyamin next to the words of Rabbi Chiya",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "בר אבא במחלוקת בית המדרש הרי אינו",
+   "literal": "bar Abba in the dispute of the beis midrash? He is not",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 31,
+   "he": "כדאי לחלוק עליו:",
+   "literal": "worthy to disagree with him:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "בר מן דין ובר מן דין –",
+   "literal": "Apart from this and apart from this –",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "לבר משתי ראיות הללו שאמרתי שאין רבי",
+   "literal": "apart from these two proofs that I said, that Rabbi",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "בנימין כלום אצל רבי חייא יש לנו",
+   "literal": "Binyamin is nothing next to Rabbi Chiya, we have",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 21,
+   "to": 30,
+   "he": "עוד ראיה שלא אמר רבי יוחנן מימיו שלקות שהכל:",
+   "literal": "another proof that Rabbi Yochanan never in his days said cooked foods are \"shehakol\":",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וא\"ל בורא פרי האדמה – אלמא אע\"ג",
+   "literal": "And he said to him \"Who creates the fruit of the ground\" – evidently even though",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "דשלקיה קאי במלתיה:",
+   "literal": "he cooked it, it stays in its state:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "שאכל זית מליח – שהיה מלוח זה",
+   "literal": "That he ate a salted olive – that this was salted",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "כמה ימים וקי\"ל (פסחים עו.) מליח כרותח:",
+   "literal": "for several days, and we hold (Pesachim 76a) salted is like boiling:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לא כבושין – בירקות של מרור",
+   "literal": "But not pickled – regarding vegetables of maror",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "היא שנויה בפרק כל שעה (פסחים דף",
+   "literal": "it is taught in chapter Kol Sha'ah (Pesachim",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "לט.) לומר שאין יוצאין בהן שלוקין משום",
+   "literal": "39a), to say that one does not fulfill with them cooked, for",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 26,
+   "he": "מרור אלמא לאו במלתייהו קיימי:",
+   "literal": "maror; evidently they do not stay in their state:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "שלוק הוי נימוח טפי ממבושל:",
+   "literal": "Shaluk is more dissolved than cooked:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "דבעינן טעם מרור וליכא – אבל לענין",
+   "literal": "For we require the taste of maror and it is not there – but regarding",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "ברכה שם פרי עליו:",
+   "literal": "bracha the name of fruit is on it:",
+   "note": ""
+  }
+ ]
+}

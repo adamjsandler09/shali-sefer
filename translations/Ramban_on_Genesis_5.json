@@ -1,0 +1,954 @@
+{
+ "ref": "Ramban on Genesis 5",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "זה ספר תולדת אדם הבנים אשר יזכיר",
+   "literal": "This is the book of the generations of Adam — the sons whom it will mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "בפרשה. ולפי דעתי ירמז לכל התורה,",
+   "literal": "in the parashah. And according to my opinion it hints at the whole Torah,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 13,
+   "to": 20,
+   "he": "כי כל התורה כלה ספר תולדות אדם,",
+   "literal": "for the whole Torah entirely is the book of the generations of man,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 20,
+   "to": 27,
+   "he": "על כן אמר בכאן \"ספר\" ולא אמר",
+   "literal": "therefore it said here \"book\" and did not say",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 27,
+   "to": 34,
+   "he": "\"ואלה תולדות אדם\" כאשר יאמר בשאר מקומות",
+   "literal": "\"and these are the generations of Adam,\" as it says in other places",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 34,
+   "to": 39,
+   "he": "(בראשית כ\"ה:י\"ב) \"ואלה תולדות ישמעאל\",",
+   "literal": "(Bereishit 25:12) \"and these are the generations of Yishmael,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 39,
+   "to": 46,
+   "he": "\"ואלה תולדות יצחק (שם יט)\" וכן כלן.",
+   "literal": "\"and these are the generations of Yitzchak\" (there 19), and so all of them.",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 46,
+   "to": 53,
+   "he": "וטעם \"ביום ברא אלהים אדם\" נמשך לפניו,",
+   "literal": "And the meaning of \"on the day God created man\" is drawn on to what precedes it,",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 53,
+   "to": 57,
+   "he": "כי יתחיל באדם עצמו,",
+   "literal": "for it begins with Adam himself,",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 57,
+   "to": 61,
+   "he": "יזכיר בו שנברא מאין,",
+   "literal": "it mentions of him that he was created from nothing,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 61,
+   "to": 68,
+   "he": "ולכך אמר ביום ברא אלהים מאין האדם",
+   "literal": "and therefore it said: on the day God created from nothing this",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 68,
+   "to": 73,
+   "he": "הזה הנזכר, בדמות אלהים עשאו,",
+   "literal": "mentioned man, in the likeness of God He made him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 73,
+   "to": 79,
+   "he": "יפרש שהוא מעשה אלהים ובדמות אלהים.",
+   "literal": "it explains that he is the work of God and in the likeness of God.",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 79,
+   "to": 86,
+   "he": "והזכיר כי כאשר ברא אותו מאין כן",
+   "literal": "And it mentioned that as He created him from nothing, so",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 86,
+   "to": 90,
+   "he": "ברא את אשתו, ואמר:",
+   "literal": "He created his wife, and it said:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "ויברך אותם ,",
+   "literal": "And He blessed them,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 3,
+   "to": 10,
+   "he": "שנתן בהם כח תולדה להתברך לעד בבנים",
+   "literal": "that He put in them the force of procreation, to be blessed forever with very many sons",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 10,
+   "to": 13,
+   "he": "ובנות רבים מאד.",
+   "literal": "and daughters.",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 13,
+   "to": 19,
+   "he": "והכונה לומר כי התולדות מברכת אלהים,",
+   "literal": "And the intent is to say that the procreation is from the blessing of God,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 19,
+   "to": 26,
+   "he": "כי הם לא נולדו אבל נבראו מאין",
+   "literal": "for they were not born but were created from nothing",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 26,
+   "to": 29,
+   "he": "ונתברכו לעשות כן:",
+   "literal": "and were blessed to do so:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וטעם ויקרא את שמם אדם מפני ששם",
+   "literal": "And the meaning of \"and He called their name Adam\" — because the name",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "אדם כלל לכל המין האנושי,",
+   "literal": "Adam is general for the whole human species,",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 12,
+   "to": 19,
+   "he": "הזכיר כי האלהים קרא הזוג הראשון בשם",
+   "literal": "it mentioned that God called the first pair by this",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 19,
+   "to": 24,
+   "he": "זה, מפני שכלם בהם בכח,",
+   "literal": "name, because all of them are in them in potential,",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 24,
+   "to": 31,
+   "he": "ועליהם הוא אומר \"זה ספר תולדת אדם\".",
+   "literal": "and about them it says \"This is the book of the generations of Adam.\"",
+   "note": ""
+  },
+  {
+   "id": "1_1.5",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 31,
+   "to": 38,
+   "he": "וכתב רבינו שרירא הגאון שמסרו חכמים אחד",
+   "literal": "And our Rabbi Sherira the Gaon wrote that the Sages transmitted one",
+   "note": ""
+  },
+  {
+   "id": "1_1.6",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 38,
+   "to": 43,
+   "he": "לחברו הכרת פנים וסדרי שרטוטין,",
+   "literal": "to another the recognition of faces and the orders of lines,",
+   "note": ""
+  },
+  {
+   "id": "1_1.7",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 43,
+   "to": 50,
+   "he": "מקצתן אמורים בסדר פסוק \"זה ספר תולדת",
+   "literal": "some of them said in the order of the verse \"This is the book of the generations",
+   "note": ""
+  },
+  {
+   "id": "1_1.8",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 50,
+   "to": 57,
+   "he": "אדם\" ומקצתן בסדר פסוק של אחריו \"זכר",
+   "literal": "of Adam,\" and some of them in the order of the verse after it, \"male",
+   "note": ""
+  },
+  {
+   "id": "1_1.9",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 57,
+   "to": 64,
+   "he": "ונקבה בראם\", ואין מוסרים סתרי תורה ורזין",
+   "literal": "and female He created them,\" and they do not transmit hidden things of Torah and secrets",
+   "note": ""
+  },
+  {
+   "id": "1_1.10",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 64,
+   "to": 71,
+   "he": "אלא למי שרואין בו סימנין שראוי לכך.",
+   "literal": "except to one in whom they see signs that he is fit for it.",
+   "note": ""
+  },
+  {
+   "id": "1_1.11",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 71,
+   "to": 74,
+   "he": "אלו דברי הגאון,",
+   "literal": "These are the words of the Gaon,",
+   "note": ""
+  },
+  {
+   "id": "1_1.12",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 74,
+   "to": 77,
+   "he": "ולא זכינו בהם:",
+   "literal": "and we have not merited them:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויולד בדמותו כצלמו ידוע כי כל הנולדים",
+   "literal": "And he begot in his likeness, according to his image — it is known that all those born",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "מן החיים יהיו בדמות המולידים ובצלמם,",
+   "literal": "from living beings will be in the likeness of those who beget them and in their image,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 13,
+   "to": 19,
+   "he": "אבל בעבור שנתעלה האדם בדמותו וצלמו,",
+   "literal": "but because man was elevated in his likeness and his image,",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 19,
+   "to": 26,
+   "he": "שאמר בו (בראשית ה':א') \"בדמות אלהים עשה",
+   "literal": "as it said of him (Bereishit 5:1) \"in the likeness of God He made",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 26,
+   "to": 33,
+   "he": "אתו\", פרש כאן שאף תולדותיו היו כן",
+   "literal": "him,\" it explained here that also his offspring were so,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 33,
+   "to": 36,
+   "he": "באותו הדמות המעלה.",
+   "literal": "in that elevated likeness.",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 36,
+   "to": 41,
+   "he": "ולא אמר זה בקין והבל,",
+   "literal": "And it did not say this of Kayin and Hevel,",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 41,
+   "to": 46,
+   "he": "כי לא רצה להאריך בהם,",
+   "literal": "for it did not want to lengthen about them,",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 46,
+   "to": 50,
+   "he": "אבל פרש כן בשת,",
+   "literal": "but it explained so of Shet,",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 50,
+   "to": 53,
+   "he": "שהעולם השתת ממנו,",
+   "literal": "for the world was founded from him,",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 53,
+   "to": 60,
+   "he": "או מפני שהאדם נברא בתכלית שלמות היצירה,",
+   "literal": "or because man was created in the utmost perfection of formation,",
+   "note": ""
+  },
+  {
+   "id": "2_0.11",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 60,
+   "to": 67,
+   "he": "הגיד בשת כי היה כמוהו בכח וביפי:",
+   "literal": "it told of Shet that he was like him in strength and in beauty:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו ימי אדם אחרי הולידו את שת",
+   "literal": "And the days of Adam after he begot Shet were —",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "בעבור ארך חיי אלה הראשונים יפרט ימיהם",
+   "literal": "because of the length of life of these first ones it details their days",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "קדם הולידם וגם אחר כך ויכלל כלם",
+   "literal": "before they begot and also afterwards, and it includes them all",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 26,
+   "he": "בסוף, עד הדורות שאחר המבול.",
+   "literal": "at the end, until the generations after the Flood.",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 29,
+   "he": "והסבה באריכות ימיהם,",
+   "literal": "And the cause of the length of their days:",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 29,
+   "to": 36,
+   "he": "כי אדם הראשון מעשה ידיו של הקב\"ה",
+   "literal": "for the first Adam, the work of the hands of the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 36,
+   "to": 42,
+   "he": "נעשה בתכלית השלמות בנוי בכח בקומה,",
+   "literal": "was made in the utmost perfection, built in strength, in stature,",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "וגם אחרי שנקנס עליו שיהיה בן מות",
+   "literal": "and also after it was decreed upon him that he be liable to death,",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 54,
+   "he": "היה בטבעו לחיות זמן רב.",
+   "literal": "it was in his nature to live a long time.",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 54,
+   "to": 61,
+   "he": "וכאשר בא המבול על הארץ נתקלקל עליהם",
+   "literal": "And when the Flood came upon the earth, the air was spoiled",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 61,
+   "to": 66,
+   "he": "האויר, והלכו ימותם הלוך וחסור,",
+   "literal": "for them, and their days went on diminishing,",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 66,
+   "to": 73,
+   "he": "כי עד המבול היו ימיהם בארך ההוא,",
+   "literal": "for until the Flood their days were of that length,",
+   "note": ""
+  },
+  {
+   "id": "3_0.12",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 73,
+   "to": 78,
+   "he": "ויש מהם שחיו יותר מאדם,",
+   "literal": "and there are some of them who lived more than Adam,",
+   "note": ""
+  },
+  {
+   "id": "3_0.13",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 78,
+   "to": 85,
+   "he": "ושם שנולד קדם המבול חיה שש מאות,",
+   "literal": "and Shem, who was born before the Flood, lived six hundred,",
+   "note": ""
+  },
+  {
+   "id": "3_0.14",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 85,
+   "to": 92,
+   "he": "הועיל לו החזק שנולד בו והזיק לו",
+   "literal": "the strength in which he was born helped him, and the air",
+   "note": ""
+  },
+  {
+   "id": "3_0.15",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 92,
+   "to": 99,
+   "he": "האויר שנתקלקל, ובניו הנולדים אחר המבול נתקצרו",
+   "literal": "that was spoiled harmed him; and his sons born after the Flood, their days",
+   "note": ""
+  },
+  {
+   "id": "3_0.16",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 99,
+   "to": 103,
+   "he": "ימותם ושבו לארבע מאות.",
+   "literal": "were shortened and went back to four hundred.",
+   "note": ""
+  },
+  {
+   "id": "3_0.17",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 103,
+   "to": 109,
+   "he": "ותראה שהיה זה בהם עד הפלגה,",
+   "literal": "And you will see that this was so with them until the Dispersion,",
+   "note": ""
+  },
+  {
+   "id": "3_0.18",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 109,
+   "to": 116,
+   "he": "וכאשר משל עליהם שנוי האוירות בהפלגה נתקצרו",
+   "literal": "and when the change of the airs at the Dispersion took hold over them, their days",
+   "note": ""
+  },
+  {
+   "id": "3_0.19",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 116,
+   "to": 123,
+   "he": "עוד ימיהם, כי פלג אשר בימיו נפלגה",
+   "literal": "were shortened further, for Peleg, in whose days the earth",
+   "note": ""
+  },
+  {
+   "id": "3_0.20",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 123,
+   "to": 129,
+   "he": "הארץ שב לחצי ימיהם למאתים שנה.",
+   "literal": "was divided, went back to half their days, to two hundred years.",
+   "note": ""
+  },
+  {
+   "id": "3_0.21",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 129,
+   "to": 136,
+   "he": "ונראה כי בדורות אברהם יצחק ויעקב היו",
+   "literal": "And it appears that in the generations of Avraham, Yitzchak and Yaakov",
+   "note": ""
+  },
+  {
+   "id": "3_0.22",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 136,
+   "to": 141,
+   "he": "הימים בעם שבעים ושמנים שנה,",
+   "literal": "the days among the people were seventy and eighty years,",
+   "note": ""
+  },
+  {
+   "id": "3_0.23",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 141,
+   "to": 148,
+   "he": "כאשר הזכיר משה רבינו בתפלתו (תהלים צ",
+   "literal": "as Moshe our teacher mentioned in his prayer (Tehillim 90:",
+   "note": ""
+  },
+  {
+   "id": "3_0.24",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 148,
+   "to": 155,
+   "he": "י), אבל הצדיקים בדרתם יראת ה' תוסיף",
+   "literal": "10), but the righteous in their generations, the fear of Hashem adds",
+   "note": ""
+  },
+  {
+   "id": "3_0.25",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 155,
+   "to": 162,
+   "he": "בהם ימים, כי פרעה תמה על יעקב",
+   "literal": "days for them, for Pharaoh wondered at Yaakov,",
+   "note": ""
+  },
+  {
+   "id": "3_0.26",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 162,
+   "to": 167,
+   "he": "והוא הפליג לו בימי אבותיו,",
+   "literal": "and he exaggerated to him about the days of his fathers,",
+   "note": ""
+  },
+  {
+   "id": "3_0.27",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 167,
+   "to": 174,
+   "he": "כמו שאמר \"ולא השיגו את ימי שני",
+   "literal": "as he said \"and they have not reached the days of the years",
+   "note": ""
+  },
+  {
+   "id": "3_0.28",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 174,
+   "to": 180,
+   "he": "חיי אבתי בימי מגוריהם\" (בראשית מ\"ז:ט').",
+   "literal": "of the life of my fathers in the days of their sojournings\" (Bereishit 47:9).",
+   "note": ""
+  },
+  {
+   "id": "3_0.29",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 180,
+   "to": 187,
+   "he": "ולא יכשר בעיני מאמר הרב שכתב במורה",
+   "literal": "And the saying of the Rav, who wrote in the Moreh",
+   "note": ""
+  },
+  {
+   "id": "3_0.30",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 187,
+   "to": 194,
+   "he": "הנבכים (ב מז) כי לא היה ארך",
+   "literal": "Nevukhim (2:47), is not proper in my eyes, that the length of",
+   "note": ""
+  },
+  {
+   "id": "3_0.31",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 194,
+   "to": 199,
+   "he": "השנים רק ביחידים האלה הנזכרים,",
+   "literal": "years was only in these mentioned individuals,",
+   "note": ""
+  },
+  {
+   "id": "3_0.32",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 199,
+   "to": 206,
+   "he": "ושאר בני אדם בדורות ההם היו שנות",
+   "literal": "and the rest of people in those generations, the years",
+   "note": ""
+  },
+  {
+   "id": "3_0.33",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 206,
+   "to": 210,
+   "he": "חייהם השנים הטבעיים המרגלים.",
+   "literal": "of their life were the natural, usual years.",
+   "note": ""
+  },
+  {
+   "id": "3_0.34",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 210,
+   "to": 217,
+   "he": "ואמר כי היה החדוש הזה באיש ההוא",
+   "literal": "And he said that this novelty was in that man",
+   "note": ""
+  },
+  {
+   "id": "3_0.35",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 217,
+   "to": 223,
+   "he": "בהנהגתו ומזונו, או על דרך נס.",
+   "literal": "through his regimen and his food, or by way of miracle.",
+   "note": ""
+  },
+  {
+   "id": "3_0.36",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 223,
+   "to": 227,
+   "he": "והנה אלה דברי רוח,",
+   "literal": "And behold, these are words of wind,",
+   "note": ""
+  },
+  {
+   "id": "3_0.37",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 227,
+   "to": 234,
+   "he": "ולמה יהיה הנס הזה בהם והם אינם",
+   "literal": "and why would this miracle be with them, when they are not",
+   "note": ""
+  },
+  {
+   "id": "3_0.38",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 234,
+   "to": 241,
+   "he": "נביאים ולא צדיקים וטובים לעשות להם נס,",
+   "literal": "prophets nor righteous and good, that a miracle be done for them,",
+   "note": ""
+  },
+  {
+   "id": "3_0.39",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 241,
+   "to": 246,
+   "he": "אף כי דור אחר דור,",
+   "literal": "all the more so generation after generation,",
+   "note": ""
+  },
+  {
+   "id": "3_0.40",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 246,
+   "to": 253,
+   "he": "ותקון ההנהגה והמזון איך תאריך ימיהם כפלי",
+   "literal": "and the correction of the regimen and the food, how would it lengthen their days doubled",
+   "note": ""
+  },
+  {
+   "id": "3_0.41",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 253,
+   "to": 257,
+   "he": "כפלים מכל הדור ההוא,",
+   "literal": "and redoubled beyond all that generation?",
+   "note": ""
+  },
+  {
+   "id": "3_0.42",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 257,
+   "to": 264,
+   "he": "ויתכן שיהיו אחרים גם כן מתנהגים בטוב",
+   "literal": "And it is possible that others too would conduct themselves in the goodness",
+   "note": ""
+  },
+  {
+   "id": "3_0.43",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 264,
+   "to": 270,
+   "he": "ההנהגה ההיא, ותאריך לכלם או לרבם,",
+   "literal": "of that regimen, and it would lengthen for all of them or for most of them,",
+   "note": ""
+  },
+  {
+   "id": "3_0.44",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 270,
+   "to": 277,
+   "he": "ואיך לא תגיע החכמה בהנהגה הטובה ההיא",
+   "literal": "and how would the wisdom of that good regimen not reach",
+   "note": ""
+  },
+  {
+   "id": "3_0.45",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 277,
+   "to": 283,
+   "he": "לאחד מכל בני נח אחר המבול,",
+   "literal": "one of all the sons of Noach after the Flood?",
+   "note": ""
+  },
+  {
+   "id": "3_0.46",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 283,
+   "to": 290,
+   "he": "אבל היה בהם קצת מחכמת אבותם והיא",
+   "literal": "But there was among them some of the wisdom of their fathers, and it",
+   "note": ""
+  },
+  {
+   "id": "3_0.47",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 290,
+   "to": 295,
+   "he": "מתמעטת והולכת דור אחר דור:",
+   "literal": "goes on diminishing generation after generation:",
+   "note": ""
+  }
+ ]
+}

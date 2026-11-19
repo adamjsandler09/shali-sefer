@@ -1,0 +1,534 @@
+{
+ "ref": "Rashi on Berakhot 54b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "עבדי להון נקירותא – מערות מעברות נחל",
+   "literal": "They made caves for themselves – caves; the crossings of the stream",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ארנון עמק עמוק בין ב' הרים גבוהים",
+   "literal": "of Arnon was a deep valley between two high mountains,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "והיו ישראל צריכים לעבור באותו עמק עשו",
+   "literal": "and Israel needed to pass through that valley; the",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 27,
+   "he": "אמוריים מערות בצדי ההרים ונחבאו שם:",
+   "literal": "Emorites made caves in the sides of the mountains and hid there.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "וטשו – נחבאו:",
+   "literal": "V'tashu – they hid.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "מסגי – עובר:",
+   "literal": "Masgei – passes.",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ממיך טורי – משפיל הרים ומתפשטין זה",
+   "literal": "Lowers the mountains – lowers mountains and they spread, this one",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "לצד זה עד שהעמק שוה:",
+   "literal": "toward that one, until the valley was level.",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "חזו דמא – כשחזרו ההרים למקומן:",
+   "literal": "They saw blood – when the mountains returned to their place.",
+   "note": ""
+  },
+  {
+   "id": "0_5.0",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "ואשד – ושפך:",
+   "literal": "\"V'eshed\" – and the pouring.",
+   "note": ""
+  },
+  {
+   "id": "0_6.0",
+   "unit": "0_6",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אשר נטה לשבת ער – ההר שבעבר",
+   "literal": "\"That inclined to the dwelling of Ar\" – the mountain on the other side",
+   "note": ""
+  },
+  {
+   "id": "0_6.1",
+   "unit": "0_6",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "העמק נטה ונתפשט לצד חברו ההר אשר",
+   "literal": "of the valley inclined and spread toward its fellow mountain, which",
+   "note": ""
+  },
+  {
+   "id": "0_6.2",
+   "unit": "0_6",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "לצד עבר מואב ושם ארץ מואב ער:",
+   "literal": "is on the side of Moav, and there the land of Moav is Ar.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "שעמדו – באויר:",
+   "literal": "That stood – in the air.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא נתך ארצה – לא הגיע לארץ",
+   "literal": "It did not pour to the earth – it did not reach the earth",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "אלא עמדו באויר:",
+   "literal": "but they stood in the air.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מחנה ישראל כמה הוי תלתא פרסי –",
+   "literal": "The camp of Israel, how much is it? Three parsaos –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "עוג חשב כן בלבו מחנה ישראל תלתא",
+   "literal": "Og thought so in his heart: the camp of Israel is three",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "פרסי דכתיב (במדבר ל״ג:מ״ט) ויחנו מבית הישימות",
+   "literal": "parsaos, as it is written (Bamidbar 33:49): \"And they camped from Beis HaYeshimos",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "עד אבל השטים ואמר רבה בר בר",
+   "literal": "until Avel HaShittim\", and Rabbah bar bar",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "חנה לדידי חזי לי ההוא דוכתא והוה",
+   "literal": "Chana said: I myself saw that place, and it was",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "תלתא פרסי אורכא ותלתא פרסי פותיא (עירובין",
+   "literal": "three parsaos long and three parsaos wide (Eruvin",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 45,
+   "he": "פ\"ה ד' נה:):",
+   "literal": "chapter 5, page 55b).",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 3,
+   "he": "קמצי – נמלים:",
+   "literal": "Kamtzei – ants.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "שרבבת – לשון אשתרבובי אשתרבוב ירדו וגדלו למטה:",
+   "literal": "That stretched – an expression of \"ishtarbuvei\": they stretched, went down and grew downward.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "משה כמה הוי עשר אמין – שהרי",
+   "literal": "Moshe, how much was he? Ten amos – for",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "הוא הקים את המשכן ודרשי' הקים את",
+   "literal": "he set up the Mishkan, and we expound: he raised",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "עצמו לקומת המשכן וכתיב ביה עשר אמות",
+   "literal": "himself to the height of the Mishkan, and it is written in it: \"ten amos",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 25,
+   "he": "אורך הקרש (שמות ל״ו:כ״א):",
+   "literal": "the length of the board\" (Shemos 36:21).",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "שוור – קפץ למעלה:",
+   "literal": "Shavar – jumped upward.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "בקרסוליה – קבילי\"א בלע\"ז:",
+   "literal": "On his ankles – \"cavilla\" in the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וידי משה כבדים – ואינו יכול לפושטן",
+   "literal": "\"And the hands of Moshe were heavy\" – and he could not stretch them out",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "כל היום אלא אם כן תומכים בזרועותיו",
+   "literal": "all the day unless they supported his arms,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 18,
+   "he": "ויקחו אבן וישימו תחתיו:",
+   "literal": "\"and they took a stone and placed it under him\".",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "תחתיה – משמע במקומה ואי אפשר זו",
+   "literal": "\"In its place\" – implies in its place, and this is impossible",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "אלא על ידי בליעה:",
+   "literal": "except by means of swallowing.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דאמר ברוך דיין האמת – תירוצא הוא:",
+   "literal": "For he said \"Blessed is the true Judge\" – it is an answer.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "זוכר את הצדיקים – שזכר את אברהם:",
+   "literal": "Who remembers the righteous – for He remembered Avraham.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כיון דפותיה ורומה כי הדדי הוו –",
+   "literal": "Since its width and its height were equal to each other –",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ואין נפילה ניכרת בה אם לא נבלעה",
+   "literal": "and a falling is not noticeable in it if it was not swallowed,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 22,
+   "he": "משום הכי אבלעה והוא דרך נפילה לחומה כזו:",
+   "literal": "therefore it was swallowed, and that is the manner of falling for a wall like this.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "צריכין להודות – כשיוצאין מן הסכנה:",
+   "literal": "They need to give thanks – when they come out of the danger.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וירוממוהו בקהל עם – בסוף פרשת המזמור:",
+   "literal": "\"And let them exalt Him in the assembly of the people\" – at the end of the section of the psalm.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "ואתפח – נתרפא:",
+   "literal": "And he recovered – he was healed.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "בגדתאה – שם עירו בגדד היא עיר",
+   "literal": "The Bagdadite – the name of his city is Bagdad; it is the important",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 11,
+   "he": "החשובה שבבבל משחרבה בבל:",
+   "literal": "city in Bavel, since Bavel was destroyed.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "שימור – מן המזיקין:",
+   "literal": "Guarding – from the harmful spirits.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "חולה – שהורע מזלו לפיכך השד מתגרה",
+   "literal": "A sick person – whose fortune was weakened; therefore the demon provokes",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "בו וכן חיה אשה שילדה וכן אבל:",
+   "literal": "him; and likewise a woman giving birth, a woman who gave birth, and likewise a mourner.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "חתן וכלה ותלמידי חכמים – מקנאתו מתגרה בהם:",
+   "literal": "A groom and bride and Torah scholars – out of his envy he provokes them.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "והמאריך על שלחנו – שמתוך כך עניים באין ומתפרנסים:",
+   "literal": "And one who lengthens at his table – for through this the poor come and are sustained.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "והמאריך בבית הכסא – רפואה היא לו:",
+   "literal": "And one who lengthens in the bathroom – it is healing for him.",
+   "note": ""
+  }
+ ]
+}

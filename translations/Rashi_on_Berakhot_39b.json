@@ -1,0 +1,234 @@
+{
+ "ref": "Rashi on Berakhot 39b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אמר רבא מברך ואח\"כ בוצע –",
+   "literal": "Rather Rava said: he blesses and afterward breaks –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "וגומר כל הברכה ואח\"כ מפריש הפרוסה דכליא",
+   "literal": "and finishes the whole bracha, and afterward separates the piece, so that the bracha",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "ברכה אפת שלם:",
+   "literal": "finishes on whole bread:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "פתיתין ושלמין אמר רב הונא – אם",
+   "literal": "Pieces and whole ones, Rav Huna said – if",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "רצה מברך על הפתיתין ואם הפתיתין גדולים",
+   "literal": "he wishes he blesses over the pieces; and if the pieces are larger",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "מן השלמין צריך לברך עליהן:",
+   "literal": "than the whole ones, he must bless over them:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כתנאי – הא דאמרת פרוסה של חטין",
+   "literal": "Like Tannaim – this that you said, a piece of wheat",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "ושלמה של שעורין כו' תנאי היא:",
+   "literal": "and a whole one of barley etc., is a dispute of Tannaim:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לא חצי בצל גדול – ואע\"פ",
+   "literal": "But not half of a large onion – and even though",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "שיש בו יותר מקטן שלם:",
+   "literal": "there is in it more than a small whole one:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "במקום שיש כהן – ונותנו לו מיד:",
+   "literal": "In a place where there is a Kohen – and he gives it to him immediately:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "במקום שאין כהן – צריך לישראל שיצניענו",
+   "literal": "In a place where there is no Kohen – the Yisrael needs to store it away",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 16,
+   "he": "עד שימצא כהן ליתנו לו וחצי בצל אין מתקיים:",
+   "literal": "until he finds a Kohen to give it to him, and half an onion does not keep:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "יוצא ידי שניהן – ידי מחלוקת של",
+   "literal": "Fulfills both of them – the dispute of",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "רב הונא ורבי יוחנן:",
+   "literal": "Rav Huna and Rabbi Yochanan:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מניח פרוסה תחת השלמה – ונמצאו שתיהן",
+   "literal": "He places the piece under the whole one – and both of them are found",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "בידו ובוצע או משתיהן או מן השלמה:",
+   "literal": "in his hand, and he breaks either from both of them or from the whole one:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "לחם עוני כתיב – ודרכו של עני",
+   "literal": "\"Bread of affliction\" is written – and the way of a poor person",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "בפרוסה לפיכך צריך שיראה כבוצע מן הפרוסה:",
+   "literal": "is with a piece; therefore he must appear as breaking from the piece:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אכולה שירותא – פרוסה גדולה שהיה די",
+   "literal": "He ate the whole loaf – a large piece that was enough",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "לו לכל הסעודה בשבת:",
+   "literal": "for him for the whole meal on Shabbos:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "ריפתא דערובא – שערבו בו אתמול ערובי חצירות:",
+   "literal": "The bread of the eruv – with which they made yesterday the eruv of courtyards:",
+   "note": ""
+  }
+ ]
+}

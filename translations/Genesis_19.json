@@ -1,0 +1,744 @@
+{
+ "ref": "Genesis 19",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויבאו שני המלאכים סדמה בערב ולוט ישב",
+   "literal": "And the two angels came to Sedom in the evening, and Lot was sitting",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בשערסדם ויראלוט ויקם לקראתם וישתחו אפים ארצה",
+   "literal": "in the gate of Sedom; and Lot saw, and he rose toward them, and he bowed, face to the ground.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הנה נאאדני סורו נא אלבית עבדכם",
+   "literal": "And he said, Behold now, my lords, turn aside, please, to the house of your servant,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ולינו ורחצו רגליכם והשכמתם והלכתם לדרככם ויאמרו",
+   "literal": "and lodge, and wash your feet, and you shall rise early and go on your way. And they said,",
+   "note": ""
+  },
+  {
+   "id": "1.2",
+   "unit": "1",
+   "seg": 1,
+   "from": 14,
+   "to": 18,
+   "he": "לא כי ברחוב נלין",
+   "literal": "No, for in the street we will lodge.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויפצרבם מאד ויסרו אליו ויבאו אלביתו ויעש",
+   "literal": "And he pressed them very much, and they turned aside to him and came into his house; and he made",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "להם משתה ומצות אפה ויאכלו",
+   "literal": "for them a feast, and matzos he baked, and they ate.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "טרם ישכבו ואנשי העיר אנשי סדם נסבו",
+   "literal": "Before they lay down, and the men of the city, the men of Sedom, surrounded",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "עלהבית מנער ועדזקן כלהעם מקצה",
+   "literal": "the house, from lad and until old, all the people from the end.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויקראו אללוט ויאמרו לו איה האנשים אשרבאו",
+   "literal": "And they called to Lot and said to him, Where are the men who came",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "אליך הלילה הוציאם אלינו ונדעה אתם",
+   "literal": "to you tonight? Bring them out to us, and we will know them.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא אלהם לוט הפתחה והדלת סגר אחריו",
+   "literal": "And Lot went out to them to the entrance, and the door he closed behind him.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "ויאמר אלנא אחי תרעו",
+   "literal": "And he said, Please, my brothers, do not do evil.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הנהנא לי שתי בנות אשר לאידעו איש",
+   "literal": "Behold now, I have two daughters who have not known a man;",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אוציאהנא אתהן אליכם ועשו להן כטוב בעיניכם",
+   "literal": "let me bring them out, please, to you, and do to them as is good in your eyes;",
+   "note": ""
+  },
+  {
+   "id": "7.2",
+   "unit": "7",
+   "seg": 7,
+   "from": 14,
+   "to": 23,
+   "he": "רק לאנשים האל אלתעשו דבר כיעלכן באו בצל קרתי",
+   "literal": "only to these men do not do a thing, for therefore they came into the shade of my roof.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו  גשהלאה ויאמרו האחד באלגור וישפט",
+   "literal": "And they said, Step further off. And they said, The one came to sojourn, and he judges,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "שפוט עתה נרע לך מהם ויפצרו באיש",
+   "literal": "judging! Now we will do worse to you than to them. And they pressed against the man,",
+   "note": ""
+  },
+  {
+   "id": "8.2",
+   "unit": "8",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "בלוט מאד ויגשו לשבר הדלת",
+   "literal": "against Lot, very much, and they approached to break the door.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "וישלחו האנשים אתידם ויביאו אתלוט אליהם הביתה ואתהדלת סגרו",
+   "literal": "And the men sent forth their hand and brought Lot to them into the house, and the door they closed.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ואתהאנשים אשרפתח הבית הכו בסנורים מקטן ועדגדול",
+   "literal": "And the men who were at the entrance of the house they struck with blindness, from small and until great,",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "וילאו למצא הפתח",
+   "literal": "and they wearied to find the entrance.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו האנשים אללוט עד מילך פה חתן",
+   "literal": "And the men said to Lot, Whom else do you have here? A son-in-law,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "ובניך ובנתיך וכל אשרלך בעיר הוצא מןהמקום",
+   "literal": "and your sons and your daughters, and all that you have in the city, bring out from the place.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "כימשחתים אנחנו אתהמקום הזה כיגדלה צעקתם אתפני",
+   "literal": "For we are destroying this place, for great is their outcry before",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "יהוה וישלחנו יהוה לשחתה",
+   "literal": "Hashem, and Hashem has sent us to destroy it.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא לוט וידבר  אלחתניו  לקחי",
+   "literal": "And Lot went out and spoke to his sons-in-law, the takers of",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "בנתיו ויאמר קומו צאו מןהמקום הזה כימשחית",
+   "literal": "his daughters, and he said, Arise, go out from this place, for destroying is",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 20,
+   "he": "יהוה אתהעיר ויהי כמצחק בעיני חתניו",
+   "literal": "Hashem the city; and he was like one who jests in the eyes of his sons-in-law.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "וכמו השחר עלה ויאיצו המלאכים בלוט לאמר",
+   "literal": "And as the dawn rose, the angels urged Lot, saying,",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 16,
+   "he": "קום קח אתאשתך ואתשתי בנתיך הנמצאת פןתספה בעון העיר",
+   "literal": "Arise, take your wife and your two daughters who are found, lest you be swept away in the sin of the city.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויתמהמה  ויחזיקו האנשים בידו ובידאשתו וביד",
+   "literal": "And he lingered; and the men seized his hand and the hand of his wife and the hand",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 16,
+   "he": "שתי בנתיו בחמלת יהוה עליו ויצאהו וינחהו מחוץ לעיר",
+   "literal": "of his two daughters, in the mercy of Hashem upon him, and they brought him out and set him outside the city.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כהוציאם אתם החוצה ויאמר המלט עלנפשך",
+   "literal": "And it was when they brought them outside, and he said, Escape for your life;",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "אלתביט אחריך ואלתעמד בכלהככר ההרה המלט פןתספה",
+   "literal": "do not look behind you, and do not stand in all the plain; to the mountain escape, lest you be swept away.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר לוט אלהם אלנא אדני",
+   "literal": "And Lot said to them, Please, no, my L-rd.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "הנהנא מצא עבדך חן בעיניך ותגדל חסדך",
+   "literal": "Behold now, your servant has found favor in your eyes, and you have made great your kindness",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "אשר עשית עמדי להחיות אתנפשי ואנכי לא",
+   "literal": "which you have done with me, to keep alive my soul; and I am not",
+   "note": ""
+  },
+  {
+   "id": "18.2",
+   "unit": "18",
+   "seg": 18,
+   "from": 14,
+   "to": 20,
+   "he": "אוכל להמלט ההרה פןתדבקני הרעה ומתי",
+   "literal": "able to escape to the mountain, lest the evil cleave to me and I die.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "הנהנא העיר הזאת קרבה לנוס שמה והוא",
+   "literal": "Behold now, this city is near to flee there, and it",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 16,
+   "he": "מצער אמלטה נא שמה הלא מצער הוא ותחי נפשי",
+   "literal": "is small; let me escape, please, there; is it not small? And my soul will live.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו הנה נשאתי פניך גם לדבר",
+   "literal": "And he said to him, Behold, I have lifted your face also for this",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "הזה לבלתי הפכי אתהעיר אשר דברת",
+   "literal": "thing, not to overturn the city of which you have spoken.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מהר המלט שמה כי לא אוכל לעשות",
+   "literal": "Hurry, escape there, for I am not able to do",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "דבר עדבאך שמה עלכן קרא שםהעיר צוער",
+   "literal": "a thing until you come there. Therefore the name of the city was called Tzoar.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "השמש יצא עלהארץ ולוט בא צערה",
+   "literal": "The sun went out upon the earth, and Lot came to Tzoar.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 9,
+   "he": "ויהוה המטיר עלסדם ועלעמרה גפרית ואש מאת יהוה מןהשמים",
+   "literal": "And Hashem rained upon Sedom and upon Amorah sulfur and fire, from Hashem, from the heavens.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויהפך אתהערים האל ואת כלהככר ואת כלישבי",
+   "literal": "And He overturned these cities, and all the plain, and all the inhabitants",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 10,
+   "he": "הערים וצמח האדמה",
+   "literal": "of the cities, and the growth of the ground.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 6,
+   "he": "ותבט אשתו מאחריו ותהי נציב מלח",
+   "literal": "And his wife looked from behind him, and she became a pillar of salt.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 8,
+   "he": "וישכם אברהם בבקר אלהמקום אשרעמד שם אתפני יהוה",
+   "literal": "And Avraham rose early in the morning to the place where he had stood there before Hashem.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "וישקף עלפני סדם ועמרה ועלכלפני ארץ הככר",
+   "literal": "And he looked out upon the face of Sedom and Amorah and upon all the face of the land of the plain,",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "וירא והנה עלה קיטר הארץ כקיטר הכבשן",
+   "literal": "and he saw, and behold, the smoke of the land went up like the smoke of the furnace.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בשחת אלהים אתערי הככר ויזכר אלהים",
+   "literal": "And it was when Elokim destroyed the cities of the plain, and Elokim remembered",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "אתאברהם וישלח אתלוט מתוך ההפכה בהפך אתהערים",
+   "literal": "Avraham, and He sent Lot from the midst of the overturning, when He overturned the cities",
+   "note": ""
+  },
+  {
+   "id": "28.2",
+   "unit": "28",
+   "seg": 28,
+   "from": 14,
+   "to": 17,
+   "he": "אשרישב בהן לוט",
+   "literal": "in which Lot dwelt.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויעל לוט מצוער וישב בהר ושתי בנתיו",
+   "literal": "And Lot went up from Tzoar and dwelt in the mountain, and his two daughters",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "עמו כי ירא לשבת בצוער וישב במערה",
+   "literal": "with him, for he feared to dwell in Tzoar; and he dwelt in the cave,",
+   "note": ""
+  },
+  {
+   "id": "29.2",
+   "unit": "29",
+   "seg": 29,
+   "from": 14,
+   "to": 17,
+   "he": "הוא ושתי בנתיו",
+   "literal": "he and his two daughters.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר הבכירה אלהצעירה אבינו זקן ואיש אין",
+   "literal": "And the elder said to the younger, Our father is old, and a man there is not",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 12,
+   "he": "בארץ לבוא עלינו כדרך כלהארץ",
+   "literal": "in the land to come upon us in the way of all the earth.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 9,
+   "he": "לכה נשקה אתאבינו יין ונשכבה עמו ונחיה מאבינו זרע",
+   "literal": "Come, let us give our father wine to drink, and let us lie with him, and let us keep alive from our father seed.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "ותשקין אתאביהן יין בלילה הוא ותבא הבכירה",
+   "literal": "And they gave their father wine to drink on that night, and the elder came",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 12,
+   "he": "ותשכב אתאביה ולאידע בשכבה ובקומה",
+   "literal": "and lay with her father, and he did not know in her lying down and in her rising.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי ממחרת ותאמר הבכירה אלהצעירה הןשכבתי אמש",
+   "literal": "And it was on the morrow, and the elder said to the younger, Behold, I lay last night",
+   "note": ""
+  },
+  {
+   "id": "33.1",
+   "unit": "33",
+   "seg": 33,
+   "from": 7,
+   "to": 14,
+   "he": "אתאבי נשקנו יין גםהלילה ובאי שכבי עמו",
+   "literal": "with my father; let us give him wine to drink also tonight, and come, lie with him,",
+   "note": ""
+  },
+  {
+   "id": "33.2",
+   "unit": "33",
+   "seg": 33,
+   "from": 14,
+   "to": 17,
+   "he": "ונחיה מאבינו זרע",
+   "literal": "and let us keep alive from our father seed.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 7,
+   "he": "ותשקין גם בלילה ההוא אתאביהן יין ותקם",
+   "literal": "And they gave also on that night their father wine to drink, and rose",
+   "note": ""
+  },
+  {
+   "id": "34.1",
+   "unit": "34",
+   "seg": 34,
+   "from": 7,
+   "to": 13,
+   "he": "הצעירה ותשכב עמו ולאידע בשכבה ובקמה",
+   "literal": "the younger and lay with him, and he did not know in her lying down and in her rising.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 4,
+   "he": "ותהרין שתי בנותלוט מאביהן",
+   "literal": "And the two daughters of Lot conceived from their father.",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 9,
+   "he": "ותלד הבכירה בן ותקרא שמו מואב הוא אבימואב עדהיום",
+   "literal": "And the elder bore a son, and she called his name Moav; he is the father of Moav until this day.",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "והצעירה גםהוא ילדה בן ותקרא שמו בןעמי",
+   "literal": "And the younger, she also bore a son, and she called his name Ben Ammi;",
+   "note": ""
+  },
+  {
+   "id": "37.1",
+   "unit": "37",
+   "seg": 37,
+   "from": 7,
+   "to": 12,
+   "he": "הוא אבי בניעמון עדהיום {ס}",
+   "literal": "he is the father of the sons of Ammon until this day.",
+   "note": ""
+  }
+ ]
+}

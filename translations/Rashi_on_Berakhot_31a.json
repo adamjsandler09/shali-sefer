@@ -1,0 +1,644 @@
+{
+ "ref": "Rashi on Berakhot 31a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כסא דמוקרא – כוס של זכוכית לבנה:",
+   "literal": "A precious cup – a cup of white glass:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 5,
+   "he": "לישרי לן מר – שירה:",
+   "literal": "Let the master sing for us – a song:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "הי תורה והי מצוה דמגנו עלן –",
+   "literal": "Where is the Torah and where is the mitzvah that will protect us –",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "היכן התורה שעסקנו והיכן המצות שאנו מקיימין",
+   "literal": "where is the Torah that we engaged in, and where are the mitzvos that we fulfill,",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "שיגינו עלינו מדינה של גיהנם:",
+   "literal": "that they should protect us from the judgment of Gehinnom:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה פסוקה – שאינה צריכה עיון שלא",
+   "literal": "A decided halachah – that does not require analysis, so that he will not",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "יהא מהרהר בה בתפלתו:",
+   "literal": "be thinking about it in his Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "יושבת עליה ז' נקיים – לבד מאותו",
+   "literal": "She sits for it seven clean days – besides that",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "יום שפוסקת והתורה לא הצריכה ז' נקיים",
+   "literal": "day that she stops; and the Torah only required seven clean days",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "אלא לזבה שנאמר ואם טהרה מזובה ואין",
+   "literal": "for a zavah, as it is said \"and if she is purified from her flow,\" and a",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "זבה אלא הרואה שלשה ימים רצופין בתוך",
+   "literal": "zavah is only one who sees three consecutive days within",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 28,
+   "to": 33,
+   "he": "י\"א יום שבין נדה לנדה:",
+   "literal": "the eleven days that are between niddah and niddah:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "ומכניסה – בבית:",
+   "literal": "And he brings it in – into the house:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "במוץ שלה – קודם שיזרה אותה שאין",
+   "literal": "In its chaff – before he winnows it, for it is not",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "מתחייב במעשר מן התורה אלא בראיית פני",
+   "literal": "obligated in maaser by Torah law except by seeing the face of",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "הבית ומשנמרח בכרי אבל לפני מירוח אין",
+   "literal": "the house and once it was smoothed in the pile; but before smoothing,",
+   "note": ""
+  },
+  {
+   "id": "7_1.3",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "ראיית פני הבית קובעתו דגבי תרומה ומעשר",
+   "literal": "seeing the face of the house does not fix it, for regarding terumah and maaser",
+   "note": ""
+  },
+  {
+   "id": "7_1.4",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "כתיב דגן ראשית דגנך (דברים י״ח:ד׳) והוא",
+   "literal": "it is written \"grain, the first of your grain\" (Devarim 18:4), and that is",
+   "note": ""
+  },
+  {
+   "id": "7_1.5",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "המירוח לפיכך כשמכניסה לבית קודם מירוח לא",
+   "literal": "the smoothing; therefore when he brings it into the house before smoothing it is not",
+   "note": ""
+  },
+  {
+   "id": "7_1.6",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "הוקבעה למעשר מן התורה ורבנן הוא דאסרו",
+   "literal": "fixed for maaser by Torah law, and it is the Rabbanan who forbade",
+   "note": ""
+  },
+  {
+   "id": "7_1.7",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "אכילת קבע בדבר שלא נגמר מלאכתו אבל",
+   "literal": "fixed eating of a thing whose work was not finished, but",
+   "note": ""
+  },
+  {
+   "id": "7_1.8",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "אכילת עראי לא אסרו ומאכל בהמה עראי",
+   "literal": "casual eating they did not forbid, and the food of an animal is casual,",
+   "note": ""
+  },
+  {
+   "id": "7_1.9",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "הוא דתנן במסכת פאה (פ\"א מ\"ו) מאכיל",
+   "literal": "for we learned in Maseches Peah (1:6): he may feed",
+   "note": ""
+  },
+  {
+   "id": "7_1.10",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "לבהמה חיה ועוף עד שימרח הלכך בהמתו",
+   "literal": "an animal, beast and bird until it is smoothed; therefore his animal",
+   "note": ""
+  },
+  {
+   "id": "7_1.11",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "אוכלת ופטורה אבל איהו אסור באכילת קבע:",
+   "literal": "eats and it is exempt, but he is forbidden in fixed eating:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אסור בהנאה ומועלין בו – ואע\"ג דקי\"ל",
+   "literal": "It is forbidden for benefit and one commits me'ilah with it – and even though we hold",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "אין מועלין בדמים ילפינן לה מקראי במסכת",
+   "literal": "one does not commit me'ilah with blood, which we derive from verses in Maseches",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 17,
+   "he": "יומא (דף נט:)",
+   "literal": "Yoma (59b)",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 17,
+   "to": 21,
+   "he": "ובשחיטת חולין (דף קיז.)",
+   "literal": "and in Shechitas Chullin (117a),",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ה\"מ כשנשחטו בעזרה דאיכא למימר נתתיו לכם",
+   "literal": "these words are when they were slaughtered in the Azarah, for one can say \"I gave it to you",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "על המזבח לכפר (ויקרא י״ז:י״א) לכפר נתתיו",
+   "literal": "on the altar to atone\" (Vayikra 17:11), to atone I gave it",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "לך ולא למעילה אבל בדם הקזה מועלין",
+   "literal": "to you and not for me'ilah; but with blood of bloodletting one commits me'ilah,",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "כלומר אם נהנה מביא קרבן מעילה והנך",
+   "literal": "that is to say, if he benefited he brings a me'ilah offering. And these",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 56,
+   "he": "הויין הלכות פסוקות שאין עליהן קושיות ותירוצים",
+   "literal": "are decided halachos that have no questions and answers on them",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 56,
+   "to": 60,
+   "he": "שיהא צריך להרהר בהן:",
+   "literal": "that he would need to think about them:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 5,
+   "he": "כמתניתין – מתוך כובד ראש:",
+   "literal": "Like our Mishnah – out of heaviness of head:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 5,
+   "he": "כברייתא – מתוך הלכה פסוקה:",
+   "literal": "Like the baraita – out of a decided halachah:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "שיחה – ליצנות:",
+   "literal": "Conversation – frivolity:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מתוך קלות ראש – חילוף של כובד",
+   "literal": "Out of lightheadedness – the opposite of heaviness of",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "ראש מתוך זחות לב ועתק:",
+   "literal": "head, out of haughtiness of heart and arrogance:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אלא מתוך שמחה – כגון דברי תנחומים",
+   "literal": "But out of joy – such as words of consolation",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "של תורה כגון סמוך לגאולת מצרים או",
+   "literal": "of Torah, such as next to the redemption from Mitzrayim, or",
+   "note": ""
+  },
+  {
+   "id": "10_2.2",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "סמוך לתהלה לדוד שהוא של שבח ותנחומין",
+   "literal": "next to Tehillah L'David, which is of praise and consolation,",
+   "note": ""
+  },
+  {
+   "id": "10_2.3",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "כגון רצון יראיו יעשה שומר ה' את",
+   "literal": "such as \"the will of those who fear Him He will do; Hashem guards",
+   "note": ""
+  },
+  {
+   "id": "10_2.4",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "כל אוהביו וכגון מקראות הסדורות בתפלת ערבית",
+   "literal": "all who love Him,\" and such as the verses arranged in the Tefillah of Maariv:",
+   "note": ""
+  },
+  {
+   "id": "10_2.5",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 35,
+   "to": 43,
+   "he": "כי לא יטוש ה' את עמו וכיוצא בהן:",
+   "literal": "\"for Hashem will not forsake His people,\" and the like:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "אלוייה – ליוהו בדרך:",
+   "literal": "He accompanied him – they accompanied him on the road:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "צניתא – דקלים:",
+   "literal": "Tzanisa – palms:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אדכרתן מילתא כו' – וזה שאומרים מימות",
+   "literal": "You reminded me of a matter etc. – and this, that they say, from the days",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אדם הראשון הם שהוא גזר על אותו",
+   "literal": "of Adam HaRishon they are, for he decreed upon that",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 17,
+   "he": "מקום לישוב דקלים:",
+   "literal": "place for settlement of palms:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אם תכין לבם – אז תקשיב אזנך:",
+   "literal": "If You prepare their heart – then You will incline Your ear:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "זמנין תלתא – שחרית מנחה וערבית:",
+   "literal": "Three times – Shacharis, Minchah and Maariv:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "יכול משבא לגולה הוחלה – התפלה הזאת",
+   "literal": "I might think it began from when he came to the exile – this prayer",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "הוחלה כמו נתחלה אבל קודם לכן לא",
+   "literal": "began, like \"was begun\"; but before that he was not",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 17,
+   "he": "היה רגיל בכך:",
+   "literal": "accustomed to this:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 9,
+   "he": "יכול יהא כוללן – לשלש תפלות הללו בשעה אחת:",
+   "literal": "I might think he may include them – these three Tefillos at one time:",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "יכול ישאל צרכיו – כגון ברכות דאתה",
+   "literal": "I might think he should request his needs – such as the berachos from Atah",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "חונן עד ש\"ת ואח\"כ יתפלל שלש ברכות",
+   "literal": "Chonen until Shomea Tefillah, and afterward pray the first three",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 18,
+   "he": "ראשונות שהן של שבח:",
+   "literal": "berachos, which are of praise:",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 6,
+   "he": "רנה זו תפלה – של שבח:",
+   "literal": "Rinah, this is prayer – of praise:",
+   "note": ""
+  },
+  {
+   "id": "24_2.0",
+   "unit": "24_2",
+   "seg": 24,
+   "from": 0,
+   "to": 4,
+   "he": "בקשה – שאלת צרכיו:",
+   "literal": "Request – asking of his needs:",
+   "note": ""
+  },
+  {
+   "id": "24_3.0",
+   "unit": "24_3",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "אחר אמת ויציב – קודם ג' ראשונות:",
+   "literal": "After Emes V'yatziv – before the first three:",
+   "note": ""
+  }
+ ]
+}

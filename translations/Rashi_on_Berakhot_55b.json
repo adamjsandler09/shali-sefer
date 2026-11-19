@@ -1,0 +1,444 @@
+{
+ "ref": "Rashi on Berakhot 55b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וההיא שעתא – דחלם אמיה לא הות:",
+   "literal": "And at that time – that he dreamed, his mother was not alive.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "יצפה – שיתקיים:",
+   "literal": "He should await – that it will be fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מיוסף – שלא נתקיימו השתחואות הללו עד",
+   "literal": "From Yosef – for these bowings were not fulfilled until",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "עשרים ושתים שנה כשירד יעקב למצרים שכבר",
+   "literal": "twenty-two years, when Yaakov went down to Egypt, for already",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "היה הרעב שתי שנים דכתיב כי זה",
+   "literal": "the famine had been two years, as it is written \"for this is",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 21,
+   "to": 25,
+   "he": "שנתים הרעב (בראשית מה):",
+   "literal": "two years of the famine\" (Bereshit 45).",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לאדם טוב מראין לו חלום רע –",
+   "literal": "To a good person they show a bad dream –",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "כדי שידאג ולא יחטא ושיכפר לו עצבונו:",
+   "literal": "so that he will worry and not sin, and his sadness will atone for him.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לאדם רע מראין לו חלום טוב –",
+   "literal": "To a bad person they show a good dream –",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "כדי לשמחו שיאכל עולמו:",
+   "literal": "to make him happy, so that he will consume his world.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ודוד לא ראה חלום טוב והא כתיב",
+   "literal": "And David did not see a good dream; but it is written",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "וכו' – לא גרסינן הכי אלא גרסינן",
+   "literal": "etc. – we do not read so, but rather we read:",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "והא כתיב לא תאונה אליך רעה וגו'.",
+   "literal": "\"But it is written: 'No evil shall befall you'\" etc.",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "קשיא לרב הונא דאמר לאדם טוב מראין",
+   "literal": "It is difficult for Rav Huna, who said to a good person they show",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "לו חלום רע ומשני איהו לא חזי",
+   "literal": "a bad dream; and it answers: he does not see it,",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 40,
+   "he": "אחריני חזו ליה חלום רע:",
+   "literal": "others see a bad dream about him.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וכי לא חזי איהו מעליותא הוא –",
+   "literal": "And when he himself does not see, is that a virtue? –",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כיון דלא חזי חלום רע כדקאמר שלא",
+   "literal": "Since he does not see a bad dream, as it says, so that they not",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "יבהילוהו וחלום טוב לא כל שכן דלא",
+   "literal": "frighten him, and a good dream, all the more so that he does not",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "חזי דהא קתני כל ימיו של דוד",
+   "literal": "see, for it teaches: all the days of David",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "לא ראה חלום טוב אם כן לא",
+   "literal": "he did not see a good dream; if so he does not",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 38,
+   "he": "חזי חלום כלל:",
+   "literal": "see a dream at all.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אלא שבע – ז' לילות ילין ולא",
+   "literal": "But seven – seven nights he lodges and is not",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "יפקד בשום חלום הרי הוא רע ושונאים",
+   "literal": "visited with any dream, he is bad, and they hate",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "אותו ואין מראין לו כלום:",
+   "literal": "him and show him nothing.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ומשני דחזי ולא ידע מאי חזי –",
+   "literal": "And it answers: that he sees and does not know what he saw –",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "אדם טוב מראין לו חלום טוב ועד",
+   "literal": "to a good person they show a good dream, and before",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "שלא יקיץ משתכח ממנו כדי שלא ישמח:",
+   "literal": "he awakens it is forgotten from him, so that he not rejoice.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "זקפא – גודל:",
+   "literal": "Zakfa – the thumb.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "עלי עין עולי עין – שליטין על",
+   "literal": "\"Alei ayin\" – \"olei ayin\" – rulers over",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "העין ולא העין עולה בהן:",
+   "literal": "the eye, and the eye does not rise over them.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "אטרפא דנחיריה דשמאליה – דופן השמאלי של חוטמו:",
+   "literal": "On the side of his left nostril – the left wall of his nose.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "האי מאן דחליש – מי שחלה:",
+   "literal": "One who is weak – one who became ill.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "דסני לי לחדי לי – ומתוך כך",
+   "literal": "Those who hate me will rejoice over me – and through this",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "ישוב חרון אף מעלי:",
+   "literal": "the burning anger will turn from me.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "הרהורי לבו – מה שהוא מהרהר ביום:",
+   "literal": "The thoughts of his heart – what he thinks about during the day.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "רעיונך – מחשבותיך וכן כל לשון רעיון",
+   "literal": "\"Ra'ayonach\" – your thoughts; and likewise every expression of \"ra'ayon\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "שבמקרא אינו לשון רצון אלא לשון מחשבה",
+   "literal": "in Scripture is not an expression of will but an expression of thought,",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 14,
+   "to": 21,
+   "he": "וזה יוכיח ורעיוניה יבהלוניה (דניאל ד') וכי",
+   "literal": "and this will prove it: \"and his thoughts (ra'ayonohi) frightened him\" (Daniel 4); and does",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 21,
+   "to": 29,
+   "he": "רצונו של אדם מבהלו אלא מחשבותיו מבהלין אותו:",
+   "literal": "a person's will frighten him? Rather his thoughts frighten him.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "דקלא דדהבא – דבר שלא הורגל לראות",
+   "literal": "A palm tree of gold – a thing that he is not accustomed to see",
+   "note": ""
+  },
+  {
+   "id": "20_2.1",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "ולא הרהר בו מעולם:",
+   "literal": "and never thought about.",
+   "note": ""
+  },
+  {
+   "id": "20_3.0",
+   "unit": "20_3",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "קופא דמחטא – נקב המחט:",
+   "literal": "The eye of a needle – the hole of the needle.",
+   "note": ""
+  }
+ ]
+}

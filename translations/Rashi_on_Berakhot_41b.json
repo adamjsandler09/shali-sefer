@@ -1,0 +1,524 @@
+{
+ "ref": "Rashi on Berakhot 41b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "שיעורן כרמונים – ניקב כמוציא רמון טהור",
+   "literal": "Their measure is like pomegranates – if it was holed as letting out a pomegranate, it is pure;",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בעלי בתים חסים על כליהם הלכך ניקב",
+   "literal": "householders have pity on their vessels; therefore, if it was holed",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "כמוציא קטניות מצניעו לזיתים ניקב כמוציא זית",
+   "literal": "as letting out legumes, he stores it away for olives; holed as letting out an olive,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "משתמש לאגוזים ניקב כמוציא אגוז משתמש בו",
+   "literal": "he uses it for nuts; holed as letting out a nut, he uses it for",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "רמונים אבל של אומן העומד למכור לא",
+   "literal": "pomegranates; but that of a craftsman, which stands to be sold, its",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 38,
+   "he": "הוי שיעוריה בהכי:",
+   "literal": "measure is not with this:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "שרוב שיעוריה – אכילת חלב דם נותר ופיגול:",
+   "literal": "For most of its measures – eating of cheilev, blood, nosar and piggul:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דבש – האמור בתורה הוא דבש תמרים",
+   "literal": "Honey – stated in the Torah is date honey,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "וכותבת היא תמרה:",
+   "literal": "and a kosves is a date:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "זה שני לארץ – ארץ זית שמן",
+   "literal": "This is second to \"land\" – \"a land of olive oil",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ודבש דכתיב בסיפיה דקרא הפסיק ארץ את",
+   "literal": "and honey,\" which is written at the end of the verse; \"land\" interrupted the",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "הסדר וחזר לעשות זיתים ותמרים חשובים מתאנים",
+   "literal": "order and began again, to make olives and dates more important than figs",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "ורמונים שהרמון חמישי לארץ הכתובה בראש המקרא",
+   "literal": "and pomegranates, for the pomegranate is fifth to \"land\" written at the beginning of the verse,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 33,
+   "he": "ודבש שני לארץ הכתובה בסופו:",
+   "literal": "and honey is second to \"land\" written at its end:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "מאן יהיב לן נגרי דפרזלא – רגלים של ברזל:",
+   "literal": "Who will give us legs of iron – feet of iron:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "ונשמעינך – נשמשך ונלך אחריך תמיד:",
+   "literal": "And we will hear you – we will serve you and go after you always:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הביאו לפניהם תאנים וענבים בתוך הסעודה –",
+   "literal": "They brought before them figs and grapes in the middle of the meal –",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ולא ללפת את הפת דא\"כ הוו להו",
+   "literal": "and not to accompany the bread, for if so they would be",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "טפלה ואין חולק בדבר שאין טעון ברכה",
+   "literal": "secondary, and no one disputes about a thing that requires no bracha",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "לא לפניו ולא לאחריו אלא לפעמים שבא",
+   "literal": "either before it or after it; but sometimes when he comes",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 34,
+   "he": "למתק את פיו בתוך הסעודה בפירות:",
+   "literal": "to sweeten his mouth in the middle of the meal with fruits:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "מברך לפניהם – דלאו טפלה נינהו:",
+   "literal": "He blesses before them – for they are not secondary:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "ולא לאחריהם – דבהמ\"ז פוטרתן:",
+   "literal": "And not after them – for Birkas HaMazon exempts them:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "בין לפניהם בין לאחריהם – דלא פטר",
+   "literal": "Both before them and after them – for it exempts",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "אלא מידי דזיין והני לא זייני:",
+   "literal": "only something that nourishes, and these do not nourish:",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "פת הבאה בכסנין – לאחר אכילה ובהמ\"ז",
+   "literal": "Bread that comes as kisnin – after eating and Birkas HaMazon",
+   "note": ""
+  },
+  {
+   "id": "5_4.1",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "היו רגילים להביא כיסנין והן קליות לפי",
+   "literal": "they were accustomed to bring kisnin, and they are roasted kernels, because",
+   "note": ""
+  },
+  {
+   "id": "5_4.2",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "שיפין ללב כדאמרי' בעלמא (עירובין כט:)",
+   "literal": "they are good for the heart, as we say elsewhere (Eruvin 29b):",
+   "note": ""
+  },
+  {
+   "id": "5_4.3",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 20,
+   "to": 27,
+   "he": "הני כיסני דמעלו לליבא ומביאין עמהן פת",
+   "literal": "\"these kisnin that are good for the heart\"; and they bring with them bread",
+   "note": ""
+  },
+  {
+   "id": "5_4.4",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 27,
+   "to": 34,
+   "he": "שנלושה עם תבלין כעין אובליאי\"ש שלנו ויש",
+   "literal": "that was kneaded with spices, like our oublies; and some",
+   "note": ""
+  },
+  {
+   "id": "5_4.5",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 34,
+   "to": 41,
+   "he": "שעושין אותן כמין צפורים ואילנות ואוכלין מהן",
+   "literal": "make them like a kind of birds and trees, and they eat from them",
+   "note": ""
+  },
+  {
+   "id": "5_4.6",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 41,
+   "to": 48,
+   "he": "דבר מועט ומתוך שנותנים בה תבלין הרבה",
+   "literal": "a small amount; and because they put in it many spices",
+   "note": ""
+  },
+  {
+   "id": "5_4.7",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 48,
+   "to": 55,
+   "he": "ואגוזים ושקדים ומאכלה מועט לא הטעינוה ברכה",
+   "literal": "and nuts and almonds, and its eating is small, they did not require for it the bracha",
+   "note": ""
+  },
+  {
+   "id": "5_4.8",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 55,
+   "to": 62,
+   "he": "מעין ג' מידי דהוה אפת אורז ודוחן",
+   "literal": "abridged from three, just as with bread of rice and millet,",
+   "note": ""
+  },
+  {
+   "id": "5_4.9",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 62,
+   "to": 66,
+   "he": "דאמרינן בפרקין (דף לז:)",
+   "literal": "of which we say in our chapter (37b):",
+   "note": ""
+  },
+  {
+   "id": "5_4.10",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 66,
+   "to": 73,
+   "he": "בתחלה בורא מיני מזונות ולבסוף ולא כלום:",
+   "literal": "at the beginning \"Who creates kinds of nourishment,\" and at the end nothing:",
+   "note": ""
+  },
+  {
+   "id": "5_5.0",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "פת פוטרת – בין לפניהם בין לאחריהם:",
+   "literal": "Bread exempts – both before them and after them:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "דברים הבאים מחמת הסעודה – ללפת בהן את הפת:",
+   "literal": "Things that come because of the meal – to accompany the bread with them:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אין טעונין ברכה – דהוו להו טפלה",
+   "literal": "Do not require a bracha – for they are secondary;",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "הלכך כל מידי בין מזון בין פירות",
+   "literal": "therefore anything, whether food or fruits,",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 23,
+   "he": "שהביאו ללפתן אין בו ברכה לא לפניו ולא לאחריו:",
+   "literal": "that they brought as relish, has no bracha either before it or after it:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שלא מחמת הסעודה בתוך הסעודה – כגון",
+   "literal": "Not because of the meal, in the middle of the meal – for example",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 16,
+   "he": "דייסא וכן כרוב ותרדין שאינן לפתן ובאין למזון ולשובע:",
+   "literal": "daysa, and so cabbage and beets, which are not relish and come for food and satiety:",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "טעונין ברכה לפניהן – דלאו טפלה נינהו",
+   "literal": "Require a bracha before them – for they are not secondary",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "ואינן בכלל לחם דנפטר בברכת המוציא:",
+   "literal": "and are not included in bread, which is exempted with the bracha of HaMotzi:",
+   "note": ""
+  },
+  {
+   "id": "6_4.0",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "ולא לאחריהן – דמיני מזון נינהו וברכת המזון פוטרתן:",
+   "literal": "And not after them – for they are kinds of food, and Birkas HaMazon exempts them:",
+   "note": ""
+  },
+  {
+   "id": "6_5.0",
+   "unit": "6_5",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "דברים הרגילין לבא לאחר סעודה – כגון",
+   "literal": "Things that are accustomed to come after a meal – for example",
+   "note": ""
+  },
+  {
+   "id": "6_5.1",
+   "unit": "6_5",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "פירות אפי' הביאן בתוך הסעודה שלא מחמת לפתן:",
+   "literal": "fruits, even if he brought them in the middle of the meal, not because of relish:",
+   "note": ""
+  },
+  {
+   "id": "6_6.0",
+   "unit": "6_6",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "טעונין ברכה בין לפניהן – דלאו טפלה נינהו:",
+   "literal": "Require a bracha both before them – for they are not secondary:",
+   "note": ""
+  },
+  {
+   "id": "6_7.0",
+   "unit": "6_7",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "בין לאחריהם – דאין ברכת המזון פוטרתן",
+   "literal": "And after them – for Birkas HaMazon does not exempt them,",
+   "note": ""
+  },
+  {
+   "id": "6_7.1",
+   "unit": "6_7",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "דלאו מזוני נינהו:",
+   "literal": "for they are not food:",
+   "note": ""
+  }
+ ]
+}

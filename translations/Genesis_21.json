@@ -1,0 +1,604 @@
+{
+ "ref": "Genesis 21",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהוה פקד אתשרה כאשר אמר ויעש יהוה",
+   "literal": "And Hashem remembered Sarah as He had said, and Hashem did",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לשרה כאשר דבר",
+   "literal": "for Sarah as He had spoken.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ותהר ותלד שרה לאברהם בן לזקניו למועד",
+   "literal": "And Sarah conceived and bore to Avraham a son in his old age, at the appointed time",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "אשרדבר אתו אלהים",
+   "literal": "of which Elokim had spoken with him.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא אברהם אתשםבנו הנולדלו אשרילדהלו שרה יצחק",
+   "literal": "And Avraham called the name of his son who was born to him, whom Sarah bore to him, Yitzchak.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וימל אברהם אתיצחק בנו בןשמנת ימים כאשר",
+   "literal": "And Avraham circumcised Yitzchak his son, a son of eight days, as",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "צוה אתו אלהים",
+   "literal": "Elokim had commanded him.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "ואברהם בןמאת שנה בהולד לו את יצחק בנו",
+   "literal": "And Avraham was a son of a hundred years when was born to him Yitzchak his son.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ותאמר שרה צחק עשה לי אלהים כלהשמע יצחקלי",
+   "literal": "And Sarah said, Laughter Elokim has made for me; all who hear will laugh for me.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר מי מלל לאברהם היניקה בנים שרה",
+   "literal": "And she said, Who would have said to Avraham, Sarah will nurse children?",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "כיילדתי בן לזקניו",
+   "literal": "For I have borne a son in his old age.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויגדל הילד ויגמל ויעש אברהם משתה גדול",
+   "literal": "And the child grew and was weaned, and Avraham made a great feast",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "ביום הגמל אתיצחק",
+   "literal": "on the day Yitzchak was weaned.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ותרא שרה אתבןהגר המצרית אשרילדה לאברהם מצחק",
+   "literal": "And Sarah saw the son of Hagar the Mitzri, whom she had borne to Avraham, mocking.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר לאברהם גרש האמה הזאת ואתבנה כי",
+   "literal": "And she said to Avraham, Drive out this maidservant and her son, for",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 13,
+   "he": "לא יירש בןהאמה הזאת עםבני עםיצחק",
+   "literal": "the son of this maidservant shall not inherit with my son, with Yitzchak.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "וירע הדבר מאד בעיני אברהם על אודת בנו",
+   "literal": "And the thing was very evil in the eyes of Avraham on account of his son.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אלאברהם אלירע בעיניך עלהנער ועלאמתך",
+   "literal": "And Elokim said to Avraham, Let it not be evil in your eyes concerning the lad and concerning your maidservant;",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "כל אשר תאמר אליך שרה שמע בקלה",
+   "literal": "all that Sarah says to you, listen to her voice,",
+   "note": ""
+  },
+  {
+   "id": "11.2",
+   "unit": "11",
+   "seg": 11,
+   "from": 14,
+   "to": 19,
+   "he": "כי ביצחק יקרא לך זרע",
+   "literal": "for in Yitzchak shall seed be called to you.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וגם אתבןהאמה לגוי אשימנו כי זרעך הוא",
+   "literal": "And also the son of the maidservant, into a nation I will make him, for he is your seed.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וישכם אברהם  בבקר ויקחלחם וחמת מים",
+   "literal": "And Avraham rose early in the morning, and he took bread and a skin of water,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ויתן אלהגר שם עלשכמה ואתהילד וישלחה ותלך",
+   "literal": "and he gave to Hagar, placing it upon her shoulder, and the child, and he sent her away; and she went",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 18,
+   "he": "ותתע במדבר באר שבע",
+   "literal": "and wandered in the wilderness of Be'er Sheva.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "ויכלו המים מןהחמת ותשלך אתהילד תחת אחד השיחם",
+   "literal": "And the water was finished from the skin, and she cast the child under one of the shrubs.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ותלך ותשב לה מנגד הרחק כמטחוי קשת",
+   "literal": "And she went and sat herself opposite, far off, about the shots of a bow,",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "כי אמרה אלאראה במות הילד ותשב מנגד",
+   "literal": "for she said, Let me not see the death of the child; and she sat opposite,",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "ותשא אתקלה ותבך",
+   "literal": "and she lifted her voice and wept.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וישמע אלהים אתקול הנער ויקרא מלאך אלהים",
+   "literal": "And Elokim heard the voice of the lad, and an angel of Elokim called",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": " אלהגר מןהשמים ויאמר לה מהלך הגר",
+   "literal": "to Hagar from the heavens and said to her, What is with you, Hagar?",
+   "note": ""
+  },
+  {
+   "id": "16.2",
+   "unit": "16",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "אלתיראי כישמע אלהים אלקול הנער באשר הואשם",
+   "literal": "Do not fear, for Elokim has heard the voice of the lad where he is there.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "קומי שאי אתהנער והחזיקי אתידך בו כילגוי גדול אשימנו",
+   "literal": "Arise, lift up the lad, and strengthen your hand upon him, for into a great nation I will make him.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויפקח אלהים אתעיניה ותרא באר מים ותלך",
+   "literal": "And Elokim opened her eyes, and she saw a well of water; and she went",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "ותמלא אתהחמת מים ותשק אתהנער",
+   "literal": "and filled the skin with water, and she gave the lad to drink.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי אלהים אתהנער ויגדל וישב במדבר ויהי רבה קשת",
+   "literal": "And Elokim was with the lad, and he grew, and he dwelt in the wilderness, and he became an archer with the bow.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "וישב במדבר פארן ותקחלו אמו אשה מארץ מצרים {פ}",
+   "literal": "And he dwelt in the wilderness of Paran, and his mother took for him a wife from the land of Mitzrayim.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בעת ההוא ויאמר אבימלך ופיכל שרצבאו",
+   "literal": "And it was at that time, and Avimelech and Pichol the captain of his host said",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "אלאברהם לאמר אלהים עמך בכל אשראתה עשה",
+   "literal": "to Avraham, saying, Elokim is with you in all that you do.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ועתה השבעה לי באלהים הנה אםתשקר לי",
+   "literal": "And now, swear to me by Elokim here, that you will not deal falsely with me",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "ולניני ולנכדי כחסד אשרעשיתי עמך תעשה עמדי",
+   "literal": "and with my child and with my grandchild; according to the kindness that I have done with you, you shall do with me,",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "ועםהארץ אשרגרתה בה",
+   "literal": "and with the land in which you have sojourned.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 4,
+   "he": "ויאמר אברהם אנכי אשבע",
+   "literal": "And Avraham said, I will swear.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "והוכח אברהם אתאבימלך עלאדות באר המים אשר",
+   "literal": "And Avraham rebuked Avimelech concerning the well of water which",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 10,
+   "he": "גזלו עבדי אבימלך",
+   "literal": "the servants of Avimelech had seized.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אבימלך לא ידעתי מי עשה אתהדבר",
+   "literal": "And Avimelech said, I do not know who did this thing,",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "הזה וגםאתה לאהגדת לי וגם אנכי לא",
+   "literal": "and also you did not tell me, and also I did not",
+   "note": ""
+  },
+  {
+   "id": "25.2",
+   "unit": "25",
+   "seg": 25,
+   "from": 14,
+   "to": 17,
+   "he": "שמעתי בלתי היום",
+   "literal": "hear except today.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 9,
+   "he": "ויקח אברהם צאן ובקר ויתן לאבימלך ויכרתו שניהם ברית",
+   "literal": "And Avraham took flock and cattle and gave to Avimelech, and the two of them cut a covenant.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 6,
+   "he": "ויצב אברהם אתשבע כבשת הצאן לבדהן",
+   "literal": "And Avraham set seven ewe-lambs of the flock by themselves.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אבימלך אלאברהם מה הנה שבע כבשת",
+   "literal": "And Avimelech said to Avraham, What are these seven ewe-lambs,",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 11,
+   "he": "האלה אשר הצבת לבדנה",
+   "literal": "these, which you have set by themselves?",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר כי אתשבע כבשת תקח מידי בעבור",
+   "literal": "And he said, For these seven ewe-lambs you shall take from my hand, so that",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 13,
+   "he": "תהיהלי לעדה כי חפרתי אתהבאר הזאת",
+   "literal": "it may be for me for a witness that I dug this well.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "עלכן קרא למקום ההוא באר שבע כי",
+   "literal": "Therefore he called that place Be'er Sheva, because",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 10,
+   "he": "שם נשבעו שניהם",
+   "literal": "there the two of them swore.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויכרתו ברית בבאר שבע ויקם אבימלך ופיכל",
+   "literal": "And they cut a covenant in Be'er Sheva; and Avimelech rose, and Pichol",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 11,
+   "he": "שרצבאו וישבו אלארץ פלשתים",
+   "literal": "the captain of his host, and they returned to the land of the Pelishtim.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 9,
+   "he": "ויטע אשל בבאר שבע ויקראשם בשם יהוה אל עולם",
+   "literal": "And he planted an eshel in Be'er Sheva, and he called there in the name of Hashem, G-d of the world.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 7,
+   "he": "ויגר אברהם בארץ פלשתים ימים רבים {פ}",
+   "literal": "And Avraham sojourned in the land of the Pelishtim many days.",
+   "note": ""
+  }
+ ]
+}

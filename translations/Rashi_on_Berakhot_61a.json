@@ -1,0 +1,544 @@
+{
+ "ref": "Rashi on Berakhot 61a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הכל לטובה – אילו היה נר דלוק",
+   "literal": "All is for the good – had the candle been lit,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "היה הגייס רואה אותי ואילו היה החמור",
+   "literal": "the troop would have seen me; and had the donkey",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 23,
+   "he": "נוער או התרנגול קורא היה הגייס בא ושובה אותי:",
+   "literal": "brayed or the rooster crowed, the troop would have come and captured me.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "והא קחזינן דמזקא – שמזקת:",
+   "literal": "But we see that it harms – that it harms.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אוי לי מיוצרי – אם אלך אחרי",
+   "literal": "Woe to me from my Creator – if I follow",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "יצרי ואם לא אלך אחריו אוי לי",
+   "literal": "my inclination; and if I do not follow it, woe to me",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 17,
+   "he": "מיצרי המיגעני בהרהורים:",
+   "literal": "from my inclination, which wearies me with thoughts.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "דו פרצופין – שני פרצופין בראו תחלה",
+   "literal": "Two faces – two faces He created at first,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אחד מלפניו ואחד מאחריו וצלחו לשנים ועשה",
+   "literal": "one in front of him and one behind him, and split him in two and made",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 17,
+   "he": "מן האחד חוה:",
+   "literal": "from the one Chava.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "אחור וקדם צרתני – לשון צורה דהיינו שני פרצופין:",
+   "literal": "\"Back and front You formed me (tzartani)\" – an expression of form, which is two faces.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "זכר ונקבה בראם – משמע מתחלת ברייתם תרי הוו:",
+   "literal": "\"Male and female He created them\" – implies from the start of their creation they were two.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "היינו דכתיב ויבן – שהיה צריך בנין:",
+   "literal": "This is what is written \"And He built\" – for it needed building.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "מאי ויבן – והלא כבר נבנה:",
+   "literal": "What is \"And He built\" – but it was already built!",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "כדי לקבל את הפירות – שאם יהיה",
+   "literal": "In order to receive the produce – for if it were",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "קצר מלמטה ורחב מלמעלה תהא התבואה דוחפת",
+   "literal": "narrow below and wide above, the grain would push",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 22,
+   "he": "את הכתלים מלמעלה לכאן ולכאן שהמשא מכביד עליהם:",
+   "literal": "the walls above to here and to here, for the load weighs on them.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 5,
+   "he": "שושבין – משתדל בחופתו ובזיווגו:",
+   "literal": "Shushvin – who exerts himself for his chuppah and his match.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ולמ\"ד פרצוף – ומתחלתו היה מצד אחד",
+   "literal": "And according to the one who says face – and from its start it was on one side",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 11,
+   "he": "זכר ונקבה מצד אחר:",
+   "literal": "male and female on the other side.",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "הי מינייהו סגי ברישא – איזהו פרצוף",
+   "literal": "Which of them goes first – which face",
+   "note": ""
+  },
+  {
+   "id": "19_1.1",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "היה מהלך לפנים:",
+   "literal": "was walking in front?",
+   "note": ""
+  },
+  {
+   "id": "19_2.0",
+   "unit": "19_2",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "אפי' היא אשתו – גנאי הדבר:",
+   "literal": "Even if she is his wife – the matter is disgraceful.",
+   "note": ""
+  },
+  {
+   "id": "19_3.0",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "נזדמנה לו על הגשר – אשת איש והיא לפניו:",
+   "literal": "She met him on the bridge – a married woman, and she is in front of him.",
+   "note": ""
+  },
+  {
+   "id": "19_4.0",
+   "unit": "19_4",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "יסלקנה לצדדין – עד שיעבור לפניה:",
+   "literal": "He should move her to the sides – until he passes in front of her.",
+   "note": ""
+  },
+  {
+   "id": "19_5.0",
+   "unit": "19_5",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "אחורי אשה בנהר – אחורי אשת איש",
+   "literal": "Behind a woman in a river – behind a married woman",
+   "note": ""
+  },
+  {
+   "id": "19_5.1",
+   "unit": "19_5",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "מגבהת בגדיה מפני המים וזה מסתכל בה:",
+   "literal": "who lifts her garments because of the water, and this one looks at her.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "יד ליד לא ינקה רע – אפילו",
+   "literal": "\"Hand to hand, he shall not be cleared of evil\" – even",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "כמשה רבינו שקבל תורה מימינו של הקב\"ה",
+   "literal": "like Moshe Rabbeinu, who received the Torah from the right hand of the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 20,
+   "he": "לא ינקה רע וקרא באשה משתעי:",
+   "literal": "he shall not be cleared of evil; and the verse speaks of a woman.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "עם הארץ – לא שמש תלמידי חכמים",
+   "literal": "An am ha'aretz – he did not serve Torah scholars,",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "שלא למד משנה זו ששנינו לא יהלך",
+   "literal": "for he did not learn this Mishnah that we learned: a person should not walk",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 20,
+   "he": "אדם אחורי אשה ואפילו היא אשתו:",
+   "literal": "behind a woman, and even if she is his wife.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ולמאי דקאמר רב נחמן – שהלך אחריה",
+   "literal": "And according to what Rav Nachman says – that he walked after her",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "ממש אם כן אפילו בי רב עם",
+   "literal": "literally, if so, even in the house of a teacher with",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "תינוקות של בית רבן נמי לא קרא:",
+   "literal": "schoolchildren he did not read either.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "בשעה שהצבור מתפללים – דכיון שאינו נכנס",
+   "literal": "At the time that the congregation prays – for since he does not enter,",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 13,
+   "he": "נראה כפורק עול ומבזה בית הכנסת:",
+   "literal": "he appears like one who casts off the yoke and disgraces the shul.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ואי דרי מידי – אין כאן גנאי",
+   "literal": "And if he carries something – there is no disgrace here,",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "דמוכחא מילתא דהאי דלא נכנס מפני המשוי:",
+   "literal": "for the matter is evident that this one did not enter because of the load.",
+   "note": ""
+  },
+  {
+   "id": "25_1.0",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ואי איכא פתחא אחרינא – אין כאן",
+   "literal": "And if there is another entrance – there is no",
+   "note": ""
+  },
+  {
+   "id": "25_1.1",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 7,
+   "to": 14,
+   "he": "בזוי דמאן דחזי סבר בפתחא אחרינא ליעול:",
+   "literal": "disgrace here, for whoever sees thinks he will enter through another entrance.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "יביע – לשון אבעבועות כל משקה מסריח",
+   "literal": "\"Yabia\" – an expression of bubbles; every putrid liquid",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 10,
+   "he": "מעלה רתיחה ואבעבועות:",
+   "literal": "brings up boiling and bubbles.",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 6,
+   "he": "חטאת – לשון חטה דריש ליה:",
+   "literal": "\"Chatas\" – he expounds it as an expression of wheat (chitah).",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "כליות יועצות – את הלב עשה כן:",
+   "literal": "The kidneys advise – the heart: do so.",
+   "note": ""
+  },
+  {
+   "id": "28_1.0",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "והלב מבין – מה יש לו לעשות",
+   "literal": "And the heart understands – what it has to do,",
+   "note": ""
+  },
+  {
+   "id": "28_1.1",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "אם ישמע לעצת הכליות אם לאו ומנין",
+   "literal": "whether to listen to the advice of the kidneys or not; and from where",
+   "note": ""
+  },
+  {
+   "id": "28_1.2",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "שהכליות יועצות שנאמר (תהילים ט״ז:ז׳) אברך את",
+   "literal": "that the kidneys advise? As it says (Tehillim 16:7): \"I will bless",
+   "note": ""
+  },
+  {
+   "id": "28_1.3",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 21,
+   "to": 28,
+   "he": "ה' אשר יעצני אף לילות יסרוני כליותי",
+   "literal": "Hashem who advised me; even at night my kidneys admonish me\".",
+   "note": ""
+  },
+  {
+   "id": "28_1.4",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 28,
+   "to": 36,
+   "he": "ומנין שהלב מבין שנאמר (ישעיהו ו) ולבבו יבין:",
+   "literal": "And from where that the heart understands? As it says (Yeshayahu 6): \"and his heart will understand\".",
+   "note": ""
+  },
+  {
+   "id": "28_2.0",
+   "unit": "28_2",
+   "seg": 28,
+   "from": 0,
+   "to": 6,
+   "he": "לשון מחתך – הדבור להוציא מפיו:",
+   "literal": "The tongue cuts – the speech to bring out of his mouth.",
+   "note": ""
+  },
+  {
+   "id": "28_3.0",
+   "unit": "28_3",
+   "seg": 28,
+   "from": 0,
+   "to": 6,
+   "he": "והפה – הם השפתים גומר ומוציאו:",
+   "literal": "And the mouth – these are the lips; it completes and brings it out.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1824 @@
+{
+ "ref": "Sforno on Genesis 3",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והנחש. הוא שטן הוא יצר הרע (בבא",
+   "literal": "And the serpent. He is the satan, he is the evil inclination (Bava",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בתרא טז.) רב ההזק עם מעוט היותו",
+   "literal": "Batra 16a), great of harm with little of its being",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "נראה. כי אמנם יקרא הדבר בשם איזה",
+   "literal": "seen. For indeed a thing is called by the name of something",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "דומה לו, כמו שנקרא המלך אריה כאמרו",
+   "literal": "like it, as the king is called a lion, as it says",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 33,
+   "he": "\"עלה אריה מסבכו\" (ירמיהו ד:ז),",
+   "literal": "\"a lion has gone up from his thicket\" (Yirmeyahu 4:7),",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 33,
+   "to": 40,
+   "he": "ויקרא האויבים המזיקים נחשים צפעונים אשר אין",
+   "literal": "and the harmful enemies are called serpents, vipers that have no",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 40,
+   "to": 47,
+   "he": "להם לחש, כאמרו \"הנני משלח בכם נחשים",
+   "literal": "charm, as it says \"behold I send among you serpents,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 47,
+   "to": 51,
+   "he": "צפעונים וכו'\" (ירמיהו ח:יז).",
+   "literal": "vipers etc.\" (Yirmeyahu 8:17).",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 51,
+   "to": 58,
+   "he": "ועל זה הדרך קרא בזה המקום את",
+   "literal": "And in this way it called in this place",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 58,
+   "to": 62,
+   "he": "היצר הרע המחטיא נחש,",
+   "literal": "the evil inclination that causes sin a serpent,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 62,
+   "to": 69,
+   "he": "בהיותו דומה לנחש אשר תועלתו במציאות מעט",
+   "literal": "it being like the serpent, whose benefit in existence is very",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 69,
+   "to": 75,
+   "he": "מאד ונזקו רב עם מעוט הראותו.",
+   "literal": "little and its harm great, with little of its being seen.",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 75,
+   "to": 82,
+   "he": "וכבר אמרו זכרונם לברכה (פרקי דרבי אליעזר",
+   "literal": "And they already said, of blessed memory (Pirkei deRabbi Eliezer",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 82,
+   "to": 87,
+   "he": "יג) שהיה סמא\"ל רוכב עליו,",
+   "literal": "13), that Sama'el was riding on it,",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 87,
+   "to": 94,
+   "he": "והוא שהכח המתאוה המחטיא יעשה זה באמצעות",
+   "literal": "and that is that the desiring power that causes sin does this by means of",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 94,
+   "to": 101,
+   "he": "הכח המדמה המוביל אליו דמיוני התענוגים החומריים",
+   "literal": "the imagining power, which leads to it imaginings of the material pleasures",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 101,
+   "to": 108,
+   "he": "המטים מדרך השלמות המכון מאת האל יתברך,",
+   "literal": "that turn aside from the way of the perfection intended by God, may He be blessed,",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 108,
+   "to": 115,
+   "he": "כי אמנם הכח המתאוה עם דמיוני התענוגים",
+   "literal": "for indeed the desiring power, with the imaginings of the pleasures",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 115,
+   "to": 122,
+   "he": "המובילים אליו הם מצוים לכחות הגשמיות הפועלות",
+   "literal": "that lead to it, are commanders of the active bodily powers",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 122,
+   "to": 129,
+   "he": "ומחטיאים כונת ורצון האל יתברך כשלא יתקומם",
+   "literal": "and make miss the intent and will of God, may He be blessed, when there does not rise up",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 129,
+   "to": 134,
+   "he": "עליהם הכח השכלי וימחה בהם,",
+   "literal": "against them the intellectual power and protest against them,",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 134,
+   "to": 141,
+   "he": "כאמרם זכרונם לברכה (ירושלמי ברכות א:ח) \"עינא",
+   "literal": "as they said, of blessed memory (Yerushalmi Berakhot 1:8): \"the eye",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 141,
+   "to": 144,
+   "he": "ולבא סרסורי דחטאה\",",
+   "literal": "and the heart are the two brokers of sin,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 144,
+   "to": 151,
+   "he": "אשר על זה הזהיר באמרו \"ולא תתורו",
+   "literal": "about which it warned in saying \"and you shall not stray",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 151,
+   "to": 157,
+   "he": "אחרי לבבכם ואחרי עיניכם\" (במדבר טו:לט):",
+   "literal": "after your heart and after your eyes\" (Bamidbar 15:39).",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "היה ערום מכל חית השדה.",
+   "literal": "Was more cunning than every beast of the field.",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 5,
+   "to": 12,
+   "he": "כי הכח הדמיוני המוביל תמונות התענוגים אל",
+   "literal": "For the imaginative power, which leads images of the pleasures to",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 12,
+   "to": 19,
+   "he": "הכח המתאוה היה חזק בהם יותר ממה",
+   "literal": "the desiring power, was stronger in them than what",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 19,
+   "to": 23,
+   "he": "שהיה בשאר בעלי חיים,",
+   "literal": "it was in the other living creatures,",
+   "note": ""
+  },
+  {
+   "id": "0_1.4",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 23,
+   "to": 26,
+   "he": "כאמרם (סוכה נב:)",
+   "literal": "as they said (Sukkah 52a):",
+   "note": ""
+  },
+  {
+   "id": "0_1.5",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 26,
+   "to": 32,
+   "he": "\"כל הגדול מחברו יצרו גדול ממנו\".",
+   "literal": "\"whoever is greater than his fellow, his inclination is greater than him.\"",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "ויאמר אל האשה.",
+   "literal": "And he said to the woman.",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 3,
+   "to": 10,
+   "he": "כי שכלה החלוש התעצל מהתבונן ולא התקומם",
+   "literal": "For her weak intellect was lazy in contemplating and did not rise up",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 10,
+   "to": 13,
+   "he": "על הדמיון הכוזב,",
+   "literal": "against the false imagination,",
+   "note": ""
+  },
+  {
+   "id": "0_2.3",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 13,
+   "to": 20,
+   "he": "וציר אז כחה המדמה כי אמנם אף",
+   "literal": "and her imagining power pictured then that indeed, even",
+   "note": ""
+  },
+  {
+   "id": "0_2.4",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 20,
+   "to": 24,
+   "he": "כי אמר אלהים .",
+   "literal": "though God said —",
+   "note": ""
+  },
+  {
+   "id": "0_2.5",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 24,
+   "to": 31,
+   "he": "שאף על פי שאמר אלהים לא תאכלו",
+   "literal": "that even though God said \"you shall not eat",
+   "note": ""
+  },
+  {
+   "id": "0_2.6",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 31,
+   "to": 36,
+   "he": "מעץ הדעת פן תמתון ,",
+   "literal": "from the tree of knowledge lest you die,\"",
+   "note": ""
+  },
+  {
+   "id": "0_2.7",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 36,
+   "to": 41,
+   "he": "מכל מקום לא יתאמת זה.",
+   "literal": "in any case this will not be verified.",
+   "note": ""
+  },
+  {
+   "id": "0_2.8",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 41,
+   "to": 44,
+   "he": "ובכן אמר שכשהנחש,",
+   "literal": "And so it said that when the serpent,",
+   "note": ""
+  },
+  {
+   "id": "0_2.9",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 44,
+   "to": 50,
+   "he": "והוא הדמיון, התחיל לשום ספק כזה,",
+   "literal": "which is the imagination, began to place a doubt like this,",
+   "note": ""
+  },
+  {
+   "id": "0_2.10",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 50,
+   "to": 55,
+   "he": "הנה האשה בשכלה החלוש אמרה:",
+   "literal": "behold the woman, in her weak intellect, said:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "מפרי עץ הגן נאכל.",
+   "literal": "From the fruit of the trees of the garden we may eat.",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 4,
+   "to": 11,
+   "he": "ואין לנו צרך להכנס בסכנת אכילת עץ",
+   "literal": "And we have no need to enter into the danger of eating a tree",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 18,
+   "he": "שהאל יתברך אמר לנו שבאכלנו ממנו נמות.",
+   "literal": "that God, may He be blessed, told us that in our eating from it we will die.",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 18,
+   "to": 25,
+   "he": "אמנם הדמיון התחזק ליחס קנאה ושקר חס",
+   "literal": "However, the imagination grew strong to attribute jealousy and falsehood, far",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 25,
+   "to": 28,
+   "he": "וחלילה לאל יתברך,",
+   "literal": "and forbid, to God, may He be blessed,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "וציר שאסר אותו הפרי כדי שלא ישיגו",
+   "literal": "and pictured that He forbade that fruit so that they not attain",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 40,
+   "he": "בו התועלת להיות כאלהים ,",
+   "literal": "by it the benefit of being like God,",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 40,
+   "to": 44,
+   "he": "ושלא יסבב מות כלל.",
+   "literal": "and that it would not cause death at all.",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 44,
+   "to": 48,
+   "he": "ובכן אמר אל האשה:",
+   "literal": "And so he said to the woman:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "לא מות תמתון כי ידע אלהים כי",
+   "literal": "You will not surely die, for God knows that",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "ביום אכלכם ממנו ונפקחו עיניכם.",
+   "literal": "on the day you eat from it, your eyes will be opened.",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 12,
+   "to": 19,
+   "he": "לא אסר אותו הפרי מפני חשש מיתה",
+   "literal": "He did not forbid that fruit because of fear of death",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 19,
+   "to": 26,
+   "he": "כלל, אלא מפני שהוא יודע שתשיגו באכילתו",
+   "literal": "at all, but because He knows that you will attain by its eating",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 26,
+   "to": 33,
+   "he": "תוספת ידיעה, וכה תהיו כאלהים שלמים במדע.",
+   "literal": "an addition of knowledge, and thus you will be like God, complete in knowledge.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ותרא האשה כי טוב העץ למאכל.",
+   "literal": "And the woman saw that the tree was good for food.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 6,
+   "to": 13,
+   "he": "הכירה שהיה ערב למאכל בשביל טבע המקום",
+   "literal": "She recognized that it was pleasant for food because of the nature of the place",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 13,
+   "to": 16,
+   "he": "ואוירו וריח הפרי:",
+   "literal": "and its air and the scent of the fruit.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ונחמד העץ להשכיל.",
+   "literal": "And the tree was desirable to make wise.",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 3,
+   "to": 10,
+   "he": "שכבר אמר האל יתברך שהוא עץ הדעת:",
+   "literal": "For God, may He be blessed, had already said that it is the tree of knowledge.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "גם לאישה עמה.",
+   "literal": "Also to her husband with her.",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 3,
+   "to": 9,
+   "he": "נפתה לבו לדבריה מפני שהיה אישה,",
+   "literal": "His heart was enticed to her words because he was her husband,",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 9,
+   "to": 12,
+   "he": "ובשביל היותו עמה.",
+   "literal": "and because he was with her.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "ותפקחנה עיני שניהם.",
+   "literal": "And the eyes of both of them were opened.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 9,
+   "he": "נתנו לב אל כל ערב ותענוג,",
+   "literal": "They gave heart to every pleasantness and pleasure,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 9,
+   "to": 13,
+   "he": "אף על פי שיזיק,",
+   "literal": "even though it harms,",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 13,
+   "to": 20,
+   "he": "כי שימת לב וההשגחה בדבר תקרא פקיחת",
+   "literal": "for setting the heart and attention on a thing is called opening of",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 20,
+   "to": 29,
+   "he": "עין, כאמרו \"אף על זה פקחת עיניך\" (איוב יד:ג).",
+   "literal": "the eye, as it says \"even upon this You have opened Your eyes\" (Iyov 14:3).",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 4,
+   "he": "וידעו כי עירמים הם.",
+   "literal": "And they knew that they were naked.",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 4,
+   "to": 9,
+   "he": "ידעו שראוי לכסות מקום הערוה,",
+   "literal": "They knew that it is fitting to cover the place of nakedness,",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 9,
+   "to": 17,
+   "he": "בהיות מעתה רוב פעלתו מכונת לתענוג מאוס ומזיק:",
+   "literal": "since from now most of its action is directed to a despised and harmful pleasure.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מתהלך בגן. אנה ואנה כפי התכלית המכון,",
+   "literal": "Walking in the garden. Here and there according to the intended purpose,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "כמו \"התהלך בארץ\" (בראשית יג:יז) ו\"יתהלכו מגוי",
+   "literal": "like \"walk about in the land\" (Bereshit 13:17), and \"they walked about from nation",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 18,
+   "he": "אל גוי\" (תהלים קה:יג).",
+   "literal": "to nation\" (Tehillim 105:13).",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "לרוח היום. לרצון היום לעשות הדברים הנרצים",
+   "literal": "To the spirit of the day. To the will of the day, to do the things willed",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "באותו יום, כמו שעשה בשאר ימי בראשית,",
+   "literal": "on that day, as He did on the other days of creation,",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "וכמו שעשה באותו יום קדם חטאם:",
+   "literal": "and as He did on that day before their sin.",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ויתחבא. כאמרו \"ולא יראה בך ערות דבר\" (דברים כג:טו).",
+   "literal": "And he hid. As it says \"and He shall not see in you a nakedness of a thing\" (Devarim 23:15).",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "איכה. שאינך נראה בגן כמאז,",
+   "literal": "Where are you. That you are not seen in the garden as before,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 5,
+   "to": 11,
+   "he": "שנחבאת עתה ולא עשית כן מקודם?",
+   "literal": "that you hid now and did not do so before?",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "ואירא. כמו שקרה לישראל אחר חטאם,",
+   "literal": "And I feared. As happened to Yisrael after their sin,",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 6,
+   "to": 12,
+   "he": "כאמרו \"וייראו מגשת אליו\" (שמות לד:ל).",
+   "literal": "as it says \"and they feared to approach him\" (Shemot 34:30).",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "מי הגיד לך.",
+   "literal": "Who told you.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 3,
+   "to": 6,
+   "he": "ידיעת הטוב והרע?",
+   "literal": "The knowledge of good and evil?",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "כי עירם אתה.",
+   "literal": "That you are naked.",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 3,
+   "to": 8,
+   "he": "שבשביל זה תהיה ראוי להתכסות:",
+   "literal": "That for this you would be fitting to cover yourself.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "היא. ש נתת אותה לעזר ולהועיל:",
+   "literal": "She. Whom You gave as a help and to benefit.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "נתנה לי מן העץ.",
+   "literal": "She gave me from the tree.",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 4,
+   "to": 11,
+   "he": "והיתה למכשול, ובזה יחס אשמתו לקונו תמורת",
+   "literal": "And she became a stumbling block; and in this he attributed his guilt to his Owner, in place of",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 11,
+   "to": 15,
+   "he": "התשובה שהיתה ראויה לו,",
+   "literal": "the repentance that was fitting for him,",
+   "note": ""
+  },
+  {
+   "id": "11_1.3",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 15,
+   "to": 22,
+   "he": "כמו שעשה דוד באמרו אל נתן \"חטאתי\"",
+   "literal": "as David did in saying to Natan \"I have sinned\"",
+   "note": ""
+  },
+  {
+   "id": "11_1.4",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 22,
+   "to": 25,
+   "he": "(שמואל ב יב:יג).",
+   "literal": "(II Shmuel 12:13).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "מה זאת עשית.",
+   "literal": "What is this you have done.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "אמר זה לעורר גם אותה אל התשובה,",
+   "literal": "He said this to arouse her too to repentance,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 10,
+   "to": 17,
+   "he": "כי לא יחפץ במות המת כי אם",
+   "literal": "for He does not desire the death of the dying, but only",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 17,
+   "to": 21,
+   "he": "בשובו (יחזקאל יח:כג, יח:לב).",
+   "literal": "in his returning (Yechezkel 18:23, 18:32).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "ארור אתה מכל.",
+   "literal": "Cursed are you more than all.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 3,
+   "to": 10,
+   "he": "שישיג תאוותיו וצרכיו בצער ובחסרון תענוג יותר",
+   "literal": "That it will attain its desires and its needs with pain and with lack of pleasure, more",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 10,
+   "to": 14,
+   "he": "מכל שאר בעלי חיים,",
+   "literal": "than all the other living creatures,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "כאמרם \"ראית חיה ועוף שהם בני אומנות",
+   "literal": "as they said: \"have you seen a beast and a bird that have a",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 27,
+   "he": "והם מתפרנסים שלא בצער\" (קידושין פב:).",
+   "literal": "craft? And they are sustained without pain\" (Kiddushin 82b).",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 27,
+   "to": 34,
+   "he": "ופרש זה באמרו על גחנך תלך ,",
+   "literal": "And it explained this in saying \"upon your belly you shall go,\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 34,
+   "to": 37,
+   "he": "שתשיג מזונותיך בצער,",
+   "literal": "that you will attain your foods with pain,",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 37,
+   "to": 44,
+   "he": "כאמרם (ברכות נח) \"שהרעותי מעשי וקפחתי את",
+   "literal": "as they said (Berakhot 58): \"that I made my deeds bad and I cut short",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 44,
+   "to": 51,
+   "he": "פרנסתי\", ואמרו כמה טרחות טרח אדם הראשון",
+   "literal": "my livelihood\"; and they said: how many toils Adam the first toiled",
+   "note": ""
+  },
+  {
+   "id": "13_0.9",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 51,
+   "to": 55,
+   "he": "עד שלא אכל פת.",
+   "literal": "before he ate bread.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ועפר תאכל. שלא תשיג את התענוג שהיה",
+   "literal": "And dust you shall eat. That you will not attain the pleasure that there was",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "לך קודם החטא במאכל ובמשתה ובמשגל,",
+   "literal": "for you before the sin, in food and in drink and in intercourse,",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 13,
+   "to": 17,
+   "he": "כמו שקרה לישראל בחטאם,",
+   "literal": "as happened to Yisrael in their sin,",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 17,
+   "to": 20,
+   "he": "כאמרם (סוטה מט.)",
+   "literal": "as they said (Sotah 49a):",
+   "note": ""
+  },
+  {
+   "id": "13_1.4",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 20,
+   "to": 26,
+   "he": "\"הטהרה נטלה את הטעם ואת הריח,",
+   "literal": "\"the purity took away the taste and the scent,",
+   "note": ""
+  },
+  {
+   "id": "13_1.5",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 26,
+   "to": 31,
+   "he": "והמעשרות נטלו את שומן הדגן\":",
+   "literal": "and the tithes took away the fat of the grain.\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ואיבה אשית. שתהיה נמאסת בעיני הכח הדמיוני",
+   "literal": "And enmity I will set. That she will be despised in the eyes of the imaginative power,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "אפלו שלה, כאמרם (שבת קנב.)",
+   "literal": "even her own, as they said (Shabbat 152a):",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 12,
+   "to": 19,
+   "he": "\"אשה חמת מלא צואה ופיה מלא דם\".",
+   "literal": "\"a woman is a skin full of filth, and her mouth full of blood.\"",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 19,
+   "to": 24,
+   "he": "וזה ידמה אצל הזכר והנקבה:",
+   "literal": "And this will be imagined by the male and the female.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "ובין זרעך ובין זרעה.",
+   "literal": "And between your seed and between her seed.",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 4,
+   "to": 11,
+   "he": "לא יהיה זה בין אדם וחוה בלבד.",
+   "literal": "This will not be between Adam and Chavah only.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "הוא ישופך ראש.",
+   "literal": "He will bruise your head.",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 3,
+   "to": 10,
+   "he": "הכח הדמיוני ימעט את התענוג בתחלת השגתו,",
+   "literal": "The imaginative power will lessen the pleasure at the start of its attainment,",
+   "note": ""
+  },
+  {
+   "id": "14_2.2",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 10,
+   "to": 19,
+   "he": "במה שידמה ויציר יראת הזק באיכות התענוג וכמותו וסדרו.",
+   "literal": "in that it imagines and pictures fear of harm in the quality of the pleasure and its quantity and its order.",
+   "note": ""
+  },
+  {
+   "id": "14_3.0",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "ואתה תשופנו עקב.",
+   "literal": "And you will bruise him in the heel.",
+   "note": ""
+  },
+  {
+   "id": "14_3.1",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 3,
+   "to": 10,
+   "he": "כי המתאוה בהתגברו יוליד ההיזק בסוף התענוג:",
+   "literal": "For the desirer, in his growing strong, produces the harm at the end of the pleasure.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "הרבה ארבה עצבונך.",
+   "literal": "I will greatly increase your pain.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 3,
+   "to": 10,
+   "he": "דם הנדות הנקרא \"נדת דותה\" (ויקרא יב:ב),",
+   "literal": "The blood of menstruation, which is called \"the impurity of her sickness\" (Vayikra 12:2),",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 10,
+   "to": 19,
+   "he": "כי אמנם היא אז \"כל היום דוה\" (איכה א:יג).",
+   "literal": "for indeed she is then \"all the day sick\" (Eichah 1:13).",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "והרונך. הפך מה שהיה קודם החטא,",
+   "literal": "And your pregnancy. The opposite of what was before the sin,",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 6,
+   "to": 10,
+   "he": "כאמרם בו ביום נבראו,",
+   "literal": "as they said: on that day they were created,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 10,
+   "to": 13,
+   "he": "בו ביום שמשו,",
+   "literal": "on that day they cohabited,",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 13,
+   "to": 20,
+   "he": "בו ביום הוציאו תולדות (בראשית רבה כב:ב),",
+   "literal": "on that day they brought forth offspring (Bereshit Rabbah 22:2);",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 20,
+   "to": 27,
+   "he": "וכזאת אמרו שתהי לעתיד כאמרם עתידה אשה",
+   "literal": "and like this they said it will be in the future, as they said: a woman is destined",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 27,
+   "to": 32,
+   "he": "שתלד בכל יום (שבת ל.),",
+   "literal": "to give birth every day (Shabbat 30a),",
+   "note": ""
+  },
+  {
+   "id": "15_1.6",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 32,
+   "to": 39,
+   "he": "וזה כי אמנם ישראל יהיו לרצון לפני",
+   "literal": "and this because indeed Yisrael will be favored before",
+   "note": ""
+  },
+  {
+   "id": "15_1.7",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 39,
+   "to": 47,
+   "he": "האל יתברך כמו שהיה אדם הראשון קודם חטאו.",
+   "literal": "God, may He be blessed, as Adam the first was before his sin.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "בעצב תלדי בנים.",
+   "literal": "In pain you shall bear children.",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 3,
+   "to": 10,
+   "he": "תגדלי אותם בצער יותר משאר בעלי חיים.",
+   "literal": "You will raise them with pain, more than the other living creatures.",
+   "note": ""
+  },
+  {
+   "id": "15_2.2",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 10,
+   "to": 17,
+   "he": "כי אמנם תאמר מלת לידה על הגדול,",
+   "literal": "For indeed the word birth is said about raising,",
+   "note": ""
+  },
+  {
+   "id": "15_2.3",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 17,
+   "to": 24,
+   "he": "כאמרו \"חמשת בני מיכל בת שאול אשר",
+   "literal": "as it says \"the five sons of Michal daughter of Shaul, whom",
+   "note": ""
+  },
+  {
+   "id": "15_2.4",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 24,
+   "to": 32,
+   "he": "ילדה לעדריאל בן ברזלי המחולתי\" (שמואל ב כא:ח).",
+   "literal": "she bore to Adriel son of Barzilai the Mecholati\" (II Shmuel 21:8).",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "כי שמעת לקול אשתך.",
+   "literal": "Because you listened to the voice of your wife.",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 4,
+   "to": 9,
+   "he": "ביחסה לאל יתברך שקר וקנאה:",
+   "literal": "In her attributing to God, may He be blessed, falsehood and jealousy.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "ותאכל מן העץ.",
+   "literal": "And you ate from the tree.",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 3,
+   "to": 9,
+   "he": "שמרית והתחייבת מיתה כמו שהיתה ההתראה.",
+   "literal": "That you rebelled and became liable to death, as the warning was.",
+   "note": ""
+  },
+  {
+   "id": "16_1.2",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 9,
+   "to": 16,
+   "he": "הנה בשביל ש שמעת וקבלת את סברתה",
+   "literal": "Behold, because you listened and accepted her reasoning,",
+   "note": ""
+  },
+  {
+   "id": "16_1.3",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 16,
+   "to": 20,
+   "he": "לחשוב אל ה' תועה,",
+   "literal": "to think about Hashem an error,",
+   "note": ""
+  },
+  {
+   "id": "16_1.4",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 20,
+   "to": 27,
+   "he": "ארורה האדמה ש\"לא תוסיף תת כחה לך\"",
+   "literal": "cursed is the ground, that \"it shall not again give its strength to you\"",
+   "note": ""
+  },
+  {
+   "id": "16_1.5",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 27,
+   "to": 31,
+   "he": "(בראשית ד:יב) בלתי עבודה.",
+   "literal": "(Bereshit 4:12) without work.",
+   "note": ""
+  },
+  {
+   "id": "16_1.6",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 31,
+   "to": 36,
+   "he": "ובשביל שמרית ועברת על מצותי:",
+   "literal": "And because you rebelled and transgressed My command:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "ואל עפר תשוב.",
+   "literal": "And to dust you shall return.",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 3,
+   "to": 10,
+   "he": "כמו שהעידותי בך כשצויתי ואמרתי \"ביום אכלך",
+   "literal": "As I testified to you when I commanded and said \"on the day you eat",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 10,
+   "to": 15,
+   "he": "ממנו מות תמות\" (בראשית ב:יז),",
+   "literal": "from it you shall surely die\" (Bereshit 2:17),",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 15,
+   "to": 20,
+   "he": "שתהיה מוכן אל המות בסוף.",
+   "literal": "that you will be prepared for death at the end.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "חוה. שצריכה לחיות ולגדל הבנים בחטאה:",
+   "literal": "Chavah. That she needs to give life to and raise the children in her sin.",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "כי היא היתה אם כל חי.",
+   "literal": "For she was the mother of all living.",
+   "note": ""
+  },
+  {
+   "id": "19_1.1",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 6,
+   "to": 13,
+   "he": "אף על פי שזה יקרה גם לשאר",
+   "literal": "Even though this happens also to the other",
+   "note": ""
+  },
+  {
+   "id": "19_1.2",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 13,
+   "to": 20,
+   "he": "הנשים, מכל מקום היא לבדה בזה השם,",
+   "literal": "women, in any case she alone is in this name,",
+   "note": ""
+  },
+  {
+   "id": "19_1.3",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 20,
+   "to": 25,
+   "he": "כי היא היתה ראשונה לכלן.",
+   "literal": "for she was first to them all.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "ויעש כתנות עור.",
+   "literal": "And He made garments of skin.",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 3,
+   "to": 6,
+   "he": "בלתי השתדלות אדם,",
+   "literal": "Without the effort of man,",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 6,
+   "to": 11,
+   "he": "כענין לעתיד כאמרם (כתובות קיא:)",
+   "literal": "like the matter in the future, as they said (Ketubot 111b):",
+   "note": ""
+  },
+  {
+   "id": "20_0.3",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 11,
+   "to": 18,
+   "he": "\"עתידה ארץ ישראל שתוציא גלסקאות וכלי מילת\".",
+   "literal": "\"Eretz Yisrael is destined to bring forth loaves and garments of fine wool.\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "וילבשם. שלא יגרשם ערמים,",
+   "literal": "And He clothed them. That He not drive them out naked,",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 4,
+   "to": 12,
+   "he": "פן בלבשם אחר כך בהשתדלותם יחשבו שהוסיפו מעלה:",
+   "literal": "lest, in their clothing themselves afterward by their effort, they think that they added a rank.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 5,
+   "he": "כאחד ממנו לדעת טוב ורע.",
+   "literal": "Like one of us, to know good and evil.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 5,
+   "to": 12,
+   "he": "הוא יודע טוב ורע עם היותו בצלמנו,",
+   "literal": "He knows good and evil while being in our image,",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 12,
+   "to": 17,
+   "he": "ואם יהיה נצחי בזה הענין,",
+   "literal": "and if he will be eternal in this matter,",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 17,
+   "to": 24,
+   "he": "הנה ירדוף כל הימים אחר הערב וישליך",
+   "literal": "behold he will pursue all the days after the pleasant, and cast",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 24,
+   "to": 31,
+   "he": "אחרי גוו כל השגה שכלית וכל מעשה",
+   "literal": "behind his back every intellectual attainment and every good",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 31,
+   "to": 38,
+   "he": "טוב, ולא ישיג האושר הרוחני המכון מאת",
+   "literal": "deed, and will not attain the spiritual happiness intended by",
+   "note": ""
+  },
+  {
+   "id": "21_0.6",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 38,
+   "to": 42,
+   "he": "האל יתברך בצלמו ודמותו:",
+   "literal": "God, may He be blessed, in his image and his likeness.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "וישלחהו. צוה שילך משם,",
+   "literal": "And He sent him. He commanded that he go from there,",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 4,
+   "to": 11,
+   "he": "כמו \"למהר לשלחם מן הארץ\" (שמות יב:לג).",
+   "literal": "like \"to hurry to send them from the land\" (Shemot 12:33).",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "האדמה אשר לקח משם.",
+   "literal": "The ground from which he was taken.",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 4,
+   "to": 11,
+   "he": "שיהיה המקום ההוא ואוירו נאות למזגו ומזונו",
+   "literal": "That that place and its air would be fitting for his temperament and his food",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 11,
+   "to": 16,
+   "he": "וצרכיו יותר משאר חלקי האדמה:",
+   "literal": "and his needs more than the other parts of the ground.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 3,
+   "he": "ויגרש את האדם.",
+   "literal": "And He drove out the man.",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 3,
+   "to": 9,
+   "he": "שלא ישוב הוא וזרעו שם עוד.",
+   "literal": "That he and his seed not return there again.",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 4,
+   "he": "וישכן. אז קודם שיצאו:",
+   "literal": "And He stationed. Then, before they went out.",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 5,
+   "he": "לשמר את דרך עץ החיים.",
+   "literal": "To guard the way of the tree of life.",
+   "note": ""
+  },
+  {
+   "id": "23_2.1",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 5,
+   "to": 14,
+   "he": "שלא יפנו בצאתם אל דרך העץ ההוא ויאכלו ממנו",
+   "literal": "That they not turn, in their going out, to the way of that tree and eat from it.",
+   "note": ""
+  }
+ ]
+}

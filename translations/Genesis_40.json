@@ -1,0 +1,454 @@
+{
+ "ref": "Genesis 40",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי אחר הדברים האלה חטאו משקה מלךמצרים",
+   "literal": "And it was after these things, the cupbearer of the king of Mitzrayim sinned,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "והאפה לאדניהם למלך מצרים",
+   "literal": "and the baker, against their master, against the king of Mitzrayim.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויקצף פרעה על שני סריסיו על שר",
+   "literal": "And Paroh was angry at his two officers, at the chief",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "המשקים ועל שר האופים",
+   "literal": "of the cupbearers and at the chief of the bakers.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויתן אתם במשמר בית שר הטבחים אלבית",
+   "literal": "And he placed them in custody in the house of the chief of the butchers, in the house",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "הסהר מקום אשר יוסף אסור שם",
+   "literal": "of the prison, the place where Yosef was imprisoned there.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויפקד שר הטבחים אתיוסף אתם וישרת אתם",
+   "literal": "And the chief of the butchers appointed Yosef with them, and he ministered to them;",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "ויהיו ימים במשמר",
+   "literal": "and they were days in custody.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויחלמו חלום שניהם איש חלמו בלילה אחד",
+   "literal": "And they dreamed a dream, the two of them, each man his dream, on one night,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "איש כפתרון חלמו המשקה והאפה אשר למלך",
+   "literal": "each man according to the interpretation of his dream, the cupbearer and the baker who belonged to the king",
+   "note": ""
+  },
+  {
+   "id": "4.2",
+   "unit": "4",
+   "seg": 4,
+   "from": 14,
+   "to": 19,
+   "he": "מצרים אשר אסורים בבית הסהר",
+   "literal": "of Mitzrayim, who were imprisoned in the prison house.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ויבא אליהם יוסף בבקר וירא אתם והנם זעפים",
+   "literal": "And Yosef came to them in the morning, and he saw them, and behold, they were troubled.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וישאל אתסריסי פרעה אשר אתו במשמר בית",
+   "literal": "And he asked the officers of Paroh who were with him in custody in the house",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "אדניו לאמר מדוע פניכם רעים היום",
+   "literal": "of his master, saying, Why are your faces evil today?",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו אליו חלום חלמנו ופתר אין אתו",
+   "literal": "And they said to him, A dream we have dreamed, and there is no interpreter for it.",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "ויאמר אלהם יוסף הלוא לאלהים פתרנים ספרונא לי",
+   "literal": "And Yosef said to them, Do not interpretations belong to Elokim? Relate, please, to me.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "ויספר שרהמשקים אתחלמו ליוסף ויאמר לו בחלומי והנהגפן לפני",
+   "literal": "And the chief of the cupbearers related his dream to Yosef, and he said to him, In my dream, and behold, a vine was before me.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ובגפן שלשה שריגם והוא כפרחת עלתה נצה",
+   "literal": "And on the vine were three branches; and it was as though budding, its blossom went up,",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "הבשילו אשכלתיה ענבים",
+   "literal": "its clusters ripened grapes.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "וכוס פרעה בידי ואקח אתהענבים ואשחט אתם",
+   "literal": "And the cup of Paroh was in my hand, and I took the grapes and pressed them",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "אלכוס פרעה ואתן אתהכוס עלכף פרעה",
+   "literal": "into the cup of Paroh, and I placed the cup upon the palm of Paroh.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לו יוסף זה פתרנו שלשת השרגים",
+   "literal": "And Yosef said to him, This is its interpretation: the three branches",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "שלשת ימים הם",
+   "literal": "are three days.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "בעוד  שלשת ימים ישא פרעה אתראשך",
+   "literal": "In yet three days Paroh will lift your head",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "והשיבך עלכנך ונתת כוספרעה בידו כמשפט הראשון",
+   "literal": "and return you to your post, and you will place the cup of Paroh in his hand, according to the former manner",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "אשר היית משקהו",
+   "literal": "when you were his cupbearer.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כי אםזכרתני אתך כאשר ייטב לך ועשיתנא",
+   "literal": "But if you remember me with you, when it is good for you, and do, please,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "עמדי חסד והזכרתני אלפרעה והוצאתני מןהבית הזה",
+   "literal": "kindness with me, and mention me to Paroh, and bring me out from this house.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "כיגנב גנבתי מארץ העברים וגםפה לאעשיתי מאומה",
+   "literal": "For I was surely stolen from the land of the Hebrews; and also here I have not done anything",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "כישמו אתי בבור",
+   "literal": "that they should have put me in the pit.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וירא שרהאפים כי טוב פתר ויאמר אליוסף",
+   "literal": "And the chief of the bakers saw that he had interpreted well, and he said to Yosef,",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "אףאני בחלומי והנה שלשה סלי חרי עלראשי",
+   "literal": "Also I, in my dream, and behold, three baskets of white bread were upon my head.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ובסל העליון מכל מאכל פרעה מעשה אפה",
+   "literal": "And in the uppermost basket were of all food of Paroh, the work of a baker;",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "והעוף אכל אתם מןהסל מעל ראשי",
+   "literal": "and the fowl were eating them from the basket from upon my head.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויען יוסף ויאמר זה פתרנו שלשת הסלים",
+   "literal": "And Yosef answered and said, This is its interpretation: the three baskets",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "שלשת ימים הם",
+   "literal": "are three days.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "בעוד  שלשת ימים ישא פרעה אתראשך",
+   "literal": "In yet three days Paroh will lift your head",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 15,
+   "he": "מעליך ותלה אותך עלעץ ואכל העוף אתבשרך מעליך",
+   "literal": "from upon you, and he will hang you upon a tree, and the fowl will eat your flesh from upon you.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי  ביום השלישי יום הלדת אתפרעה",
+   "literal": "And it was on the third day, the birthday of Paroh,",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ויעש משתה לכלעבדיו וישא אתראש  שר",
+   "literal": "and he made a feast for all his servants; and he lifted the head of the chief",
+   "note": ""
+  },
+  {
+   "id": "19.2",
+   "unit": "19",
+   "seg": 19,
+   "from": 14,
+   "to": 20,
+   "he": "המשקים ואתראש שר האפים בתוך עבדיו",
+   "literal": "of the cupbearers and the head of the chief of the bakers in the midst of his servants.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "וישב אתשר המשקים עלמשקהו ויתן הכוס עלכף פרעה",
+   "literal": "And he returned the chief of the cupbearers to his cupbearing, and he placed the cup upon the palm of Paroh.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 8,
+   "he": "ואת שר האפים תלה כאשר פתר להם יוסף",
+   "literal": "And the chief of the bakers he hanged, as Yosef had interpreted to them.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "ולאזכר שרהמשקים אתיוסף וישכחהו {פ}",
+   "literal": "And the chief of the cupbearers did not remember Yosef, and he forgot him.",
+   "note": ""
+  }
+ ]
+}

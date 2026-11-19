@@ -1,0 +1,434 @@
+{
+ "ref": "Tosafot on Berakhot 30a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והיכי מצלי לה - אתפלת הדרך קאי",
+   "literal": "And how does he pray it - it stands on Tefillas HaDerech;",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ורב ששת אמר אפי' מהלך וקי\"ל כרב",
+   "literal": "and Rav Sheshes said even walking, and we hold like Rav",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "ששת ומיהו בתוספ' פסק ה\"ר יוסף כרב",
+   "literal": "Sheshes. However, in the Tosafos Rabbi Yosef ruled like Rav",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "חסדא וכן רב אלפס פי' דרב חסדא",
+   "literal": "Chisda, and so Rav Alfas explained that Rav Chisda",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 31,
+   "he": "עדיפא ליה טפי:",
+   "literal": "is preferable to him more:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מאי איכא בין הביננו לתפלה קצרה -",
+   "literal": "What is there between Havineinu and the short prayer -",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "תימה לימא דאיכא בינייהו דתפלה קצרה אינו",
+   "literal": "it is astonishing: let it say that there is between them that the short prayer he",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "מתפלל אלא במקום סכנה והביננו מתפלל אפילו",
+   "literal": "only prays in a place of danger, and Havineinu he prays even",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "שלא במקום סכנה וי\"ל דהכי קא בעי",
+   "literal": "not in a place of danger. And one can say that this is what it asks:",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "מאי בינייהו כל א' במקומו תפלה קצרה",
+   "literal": "what is between them, each one in its place, the short prayer",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 41,
+   "he": "במקום סכנה והביננו שלא במקום סכנה:",
+   "literal": "in a place of danger and Havineinu not in a place of danger:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה כרבי - שלא ירד למטה ואפי'",
+   "literal": "The halachah is like Rebbi - that he does not dismount, and even",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "שלא במקום סכנה ואפילו במהלך מתפלל ואינו",
+   "literal": "not in a place of danger, and even walking he prays, and he does not",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 19,
+   "he": "צריך להחזיר פניו כנגד ירושלים:",
+   "literal": "need to turn his face toward Yerushalayim:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "היה עומד בח\"ל יכוין כנגד ארץ ישראל",
+   "literal": "If he was standing outside Eretz Yisrael, he should direct toward Eretz Yisrael",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "- ול\"ג לבו דאפניו קאי כדקתני סיפא",
+   "literal": "- and we do not read \"his heart,\" for it stands on his face, as the end teaches:",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 20,
+   "he": "היה עומד במזרח מחזיר פניו למערב:",
+   "literal": "if he was standing in the east, he turns his face to the west:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "לתלפיות תל שכל פיות פונים בו -",
+   "literal": "To Talpiyos, a hill to which all mouths turn -",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "וכהך שמעתתא קי\"ל וכן מסקינן בלא יחפור",
+   "literal": "and like this teaching we hold; and so we conclude in Lo Yachpor",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "(ב\"ב כה:) דקאמר אתון דקיימיתון לצפונא דא\"י",
+   "literal": "(Bava Basra 25b), which says: you who stand to the north of Eretz Yisrael,",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "אדרימו ולא כהני אמוראי דלעיל (שם) דפליגי",
+   "literal": "face south; and not like these Amoraim above (there), who disagree",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "אי השכינה במזרח או במערב עכשיו אנו",
+   "literal": "whether the Shechinah is in the east or in the west. Now we are",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 43,
+   "he": "במערבה של א\"י על כן אנו פונין למזרח:",
+   "literal": "in the west of Eretz Yisrael, therefore we turn to the east:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אבוה דשמואל ולוי הוו מקדמי ומצלו -",
+   "literal": "The father of Shmuel and Levi would be early and pray -",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "פירש רש\"י קודם עמוד השחר ולא נראה",
+   "literal": "Rashi explained before dawn; and it does not seem so,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "דאם כן לא היו יוצאין בו כלל",
+   "literal": "for if so they would not fulfill with it at all,",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "דעדיין אינו יום לכך נראה כפי' ר\"ח",
+   "literal": "for it is still not day. Therefore it seems like the explanation of Rabbeinu Chananel,",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "דמשעלה עמוד השחר קאמר והוו מקדמי קודם",
+   "literal": "that it says from when dawn rose, and \"they would be early\" before",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 43,
+   "he": "הנץ החמה קאמר ועדיין אינו עיקר זמן תפלה:",
+   "literal": "sunrise it says, and it is still not the main time of Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מסמך גאולה לתפלה עדיף - מלהתפלל מעומד",
+   "literal": "Joining Geulah to Tefillah is preferable - than praying standing;",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "והכי פסקי בה\"ג הלכה כר\"ש בן אלעזר",
+   "literal": "and so the Behag ruled: the halachah is like Rabbi Shimon ben Elazar.",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "ומשמע די\"ח ברכות מותר להתפלל בדרך במהלך",
+   "literal": "And it implies that the eighteen berachos are permitted to pray on the road while walking,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "ואין צריך לעמוד וא\"ת ומ\"ש מהביננו דמסקינן",
+   "literal": "and he need not stand. And if you will say, and what is different from Havineinu, that we concluded",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "לעיל דמעומד דוקא וי\"ל דשאני הביננו שהיא",
+   "literal": "above that it is specifically standing? And one can say that Havineinu is different, for it is",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "קצרה ואין כאן בטול דרך כ\"כ כמו",
+   "literal": "short, and there is not here so much delay of the road as",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "בי\"ח ברכות ועוד פירש הר\"ם דהכא כי",
+   "literal": "with the eighteen berachos. And further the Maharam explained that here, when",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 49,
+   "to": 56,
+   "he": "הדר לביתיה מצלי מעומד כדאמרינן בסמוך רב",
+   "literal": "he goes back to his house he prays standing, as we say shortly: Rav",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 56,
+   "to": 63,
+   "he": "אשי מצלי בהדי צבורא ביחיד מיושב כדי",
+   "literal": "Ashi prays with the congregation as an individual sitting, in order",
+   "note": ""
+  },
+  {
+   "id": "13_0.9",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 63,
+   "to": 70,
+   "he": "לקרות ק\"ש בשעתה וכי הדר לביתי' מצלי",
+   "literal": "to read Kriyas Shema in its time, and when he goes back to his house he prays",
+   "note": ""
+  },
+  {
+   "id": "13_0.10",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 70,
+   "to": 77,
+   "he": "מעומד ור\"ח פסק כאבוה דשמואל ולוי ומיהו",
+   "literal": "standing. And Rabbeinu Chananel ruled like the father of Shmuel and Levi; however,",
+   "note": ""
+  },
+  {
+   "id": "13_0.11",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 77,
+   "to": 84,
+   "he": "מדקאמר רב אשי לא חזינן לרבנן קשישי",
+   "literal": "since Rav Ashi says \"we have not seen the Rabbanan older than us",
+   "note": ""
+  },
+  {
+   "id": "13_0.12",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 84,
+   "to": 91,
+   "he": "דקא עבדי הכי משמע דאין הלכה כמותם:",
+   "literal": "who do so,\" it implies that the halachah is not like them:",
+   "note": ""
+  }
+ ]
+}

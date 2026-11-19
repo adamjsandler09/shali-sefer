@@ -1,0 +1,764 @@
+{
+ "ref": "Tosafot on Berakhot 30b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ה״ג אין הלכה כרבי יהודה שאמר משום",
+   "literal": "This is the reading: the halachah is not like Rabbi Yehuda who said in the name",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ראב\"ע - אלא הלכה כרבנן וכן פסק",
+   "literal": "of Rabbi Elazar ben Azaryah - but the halachah is like the Rabbanan; and so ruled",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "ר\"ח דלהכי מייתי רבי אמי ור' אסי",
+   "literal": "Rabbeinu Chananel, for therefore it brings Rabbi Ami and Rabbi Asi,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "שהיו מתפללים ביחיד כרבנן ביני עמודי דגרסי",
+   "literal": "who would pray as individuals, like the Rabbanan, between the pillars where they studied,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 31,
+   "he": "לאשמעינן דהלכה כרבנן:",
+   "literal": "to teach us that the halachah is like the Rabbanan:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והתניא טעה ולא הזכיר של ר\"ח בערבית",
+   "literal": "But it was taught: he erred and did not mention that of Rosh Chodesh at Maariv,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "אין מחזירין אותו - ל\"ג ליה דהא",
+   "literal": "they do not make him go back - we do not read it, for",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "אמרינן בסמוך טעה ולא הזכיר של ר\"ח",
+   "literal": "we say shortly: he erred and did not mention that of Rosh Chodesh,",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "אין מחזירין אותו לפי שאין מקדשין כו'",
+   "literal": "they do not make him go back, because they do not sanctify etc.;",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 36,
+   "he": "אי נמי אי איתא אגב אחרינא נקט ליה:",
+   "literal": "or also, if it is there, it mentioned it incidentally to something else:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "כמה ישהה בין תפלה לתפלה - כגון",
+   "literal": "How long should he wait between Tefillah and Tefillah - such as",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אדם שטעה ורוצה להתפלל שנית וכן בין",
+   "literal": "a person who erred and wants to pray a second time, and so between",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 18,
+   "he": "תפלת שחרית לתפלת המוספין:",
+   "literal": "the Tefillah of Shacharis and the Tefillah of Mussaf:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "כדי שתתחולל דעתו עליו - ומפרש בירושלמי",
+   "literal": "Enough that his mind be entreating upon him - and it explains in the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "דהיינו כשילך ארבע אמות:",
+   "literal": "that that is when he walks four amos:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "לפי שאין מקדשין את החדש כו' -",
+   "literal": "Because they do not sanctify the month etc. -",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "פי' לעיל בריש פרקין (ברכות כו א)",
+   "literal": "it was explained above at the beginning of our chapter (Berakhot 26a)",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "מה שמקשין ותיפוק ליה משום רשות משום",
+   "literal": "what they ask, \"and let him derive it from optional,\" because",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "דהיינו דוקא לעשות מצוה אחרת עוברת וי\"מ",
+   "literal": "that is specifically to do another mitzvah that is passing. And some explain:",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "דוקא בלילה ראשונה אין מחזירין אותו לפי",
+   "literal": "specifically on the first night they do not make him go back, because",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "שאין מקדשין החדש בלילה אבל בלילה שניה",
+   "literal": "they do not sanctify the month at night, but on the second night",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 51,
+   "he": "מחזירין אותו שכבר מקודש מיום שלפניו ולא נראה לחלק:",
+   "literal": "they make him go back, for it is already sanctified from the day before; and it does not seem right to distinguish:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מסתברא מילתא דרב בחדש מלא - כלומר",
+   "literal": "The statement of Rav is reasonable in a full month - that is to say,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה אותו שלפניו מלא דאז יכול לאומרה",
+   "literal": "that the one before it was full, for then he can say it",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "בערבית של מחר שהוא עיקר והיה אומר",
+   "literal": "at Maariv of tomorrow, which is the main one. And",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "ה\"ר יצחק לכל דבר שאמרו חכמים אין",
+   "literal": "Rabbi Yitzchak would say: for anything about which the Sages said they do not",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "מחזירין אותו כגון יעלה ויבא בערבית ועל",
+   "literal": "make him go back, such as Ya'aleh V'yavo at Maariv and Al",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "הנסים לא מיבעיא אם עקר רגליו ופתח",
+   "literal": "HaNisim, it is not necessary to say if he uprooted his feet and opened",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 42,
+   "to": 49,
+   "he": "בברכה שלאחריה דאין מחזירין אותו אלא אפילו",
+   "literal": "the berachah after it, that they do not make him go back, but even if",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 49,
+   "to": 56,
+   "he": "לא עקר אלא שסיים אותה ברכה שתקנו",
+   "literal": "he did not uproot but finished that berachah in which they enacted",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 56,
+   "to": 63,
+   "he": "בה לאומרה אין מחזירין אותו ולא נהירא",
+   "literal": "to say it, they do not make him go back. And it is not clear",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 63,
+   "to": 70,
+   "he": "לרבינו אלחנן דהא חזינן בברכת המזון דאותן",
+   "literal": "to Rabbeinu Elchanan, for we see in Birkas HaMazon that those",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 70,
+   "to": 77,
+   "he": "שאמרו חכמים מחזירין וגם אותן שאין מחזירין",
+   "literal": "about which the Sages said they make him go back, and also those where they do not make him go back,",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 77,
+   "to": 84,
+   "he": "שוין היכא דלא עקר רגליו כדאמר לקמן",
+   "literal": "are equal where he did not uproot his feet, as it says later",
+   "note": ""
+  },
+  {
+   "id": "10_0.12",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 84,
+   "to": 91,
+   "he": "(ברכות מט א) אם שכח של שבת",
+   "literal": "(Berakhot 49a): if he forgot that of Shabbos",
+   "note": ""
+  },
+  {
+   "id": "10_0.13",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 91,
+   "to": 98,
+   "he": "וסיים הברכה כולה ועדיין לא התחיל בברכת",
+   "literal": "and finished the whole berachah, and still did not begin the berachah",
+   "note": ""
+  },
+  {
+   "id": "10_0.14",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 98,
+   "to": 105,
+   "he": "הטוב והמטיב אומר ברוך אשר נתן שבתות",
+   "literal": "of HaTov V'HaMeitiv, he says: Blessed is He Who gave Shabbosos",
+   "note": ""
+  },
+  {
+   "id": "10_0.15",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 105,
+   "to": 112,
+   "he": "למנוחה כו' וקאמר נמי התם אם טעה",
+   "literal": "for rest etc.; and it says also there: if he erred",
+   "note": ""
+  },
+  {
+   "id": "10_0.16",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 112,
+   "to": 119,
+   "he": "ולא הזכיר של ר\"ח קודם שעקר רגליו",
+   "literal": "and did not mention that of Rosh Chodesh, before he uprooted his feet,",
+   "note": ""
+  },
+  {
+   "id": "10_0.17",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 119,
+   "to": 126,
+   "he": "דהיינו קודם שיתחיל ברכת הטוב והמטיב דאותה",
+   "literal": "that is before he begins the berachah of HaTov V'HaMeitiv, for that",
+   "note": ""
+  },
+  {
+   "id": "10_0.18",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 126,
+   "to": 133,
+   "he": "קורא עקר רגליו אומר ברוך אשר נתן",
+   "literal": "he calls \"uprooted his feet,\" he says: Blessed is He Who gave",
+   "note": ""
+  },
+  {
+   "id": "10_0.19",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 133,
+   "to": 140,
+   "he": "ראשי חדשים וכו' אלמא היכא דלא עקר",
+   "literal": "Roshei Chodashim etc.; evidently where he did not uproot,",
+   "note": ""
+  },
+  {
+   "id": "10_0.20",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 140,
+   "to": 147,
+   "he": "אלו ואלו שוין ואם עקר רגליו שהתחיל",
+   "literal": "these and those are equal; and if he uprooted his feet, that he began",
+   "note": ""
+  },
+  {
+   "id": "10_0.21",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 147,
+   "to": 154,
+   "he": "בברכת הטוב והמטיב של שבת חוזר לראש",
+   "literal": "the berachah of HaTov V'HaMeitiv, of Shabbos he goes back to the beginning,",
+   "note": ""
+  },
+  {
+   "id": "10_0.22",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 154,
+   "to": 161,
+   "he": "ושל ר\"ח מעוות לא יוכל לתקון והכי",
+   "literal": "and of Rosh Chodesh, a crooked thing cannot be rectified; and so",
+   "note": ""
+  },
+  {
+   "id": "10_0.23",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 161,
+   "to": 168,
+   "he": "נמי יחזור באותה ברכה אם לא התחיל",
+   "literal": "too he should go back in that berachah if he did not begin",
+   "note": ""
+  },
+  {
+   "id": "10_0.24",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 168,
+   "to": 175,
+   "he": "בברכה שלאחריה. ומיהו אין ראיה מהתם דשאני",
+   "literal": "the berachah after it. And however, there is no proof from there, for it is different",
+   "note": ""
+  },
+  {
+   "id": "10_0.25",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 175,
+   "to": 182,
+   "he": "התם בברכת המזון שכבר בירך ג' ברכות",
+   "literal": "there in Birkas HaMazon, for he already blessed three berachos,",
+   "note": ""
+  },
+  {
+   "id": "10_0.26",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 182,
+   "to": 189,
+   "he": "וברכת הטוב והמטיב לאו דאורייתא היא על",
+   "literal": "and the berachah of HaTov V'HaMeitiv is not from the Torah; therefore",
+   "note": ""
+  },
+  {
+   "id": "10_0.27",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 189,
+   "to": 196,
+   "he": "כן אין מחזירין אותו לגמרי כי אין",
+   "literal": "they do not make him go back completely, for it does not",
+   "note": ""
+  },
+  {
+   "id": "10_0.28",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 196,
+   "to": 203,
+   "he": "דומה שם הפסק כל כך ואין להביא",
+   "literal": "seem there so much of an interruption; and one cannot bring",
+   "note": ""
+  },
+  {
+   "id": "10_0.29",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 203,
+   "to": 210,
+   "he": "ממנו ראיה לי\"ח ברכות דאם יחזירוהו בדבר",
+   "literal": "from it a proof for the eighteen berachos, for if they make him go back in a thing",
+   "note": ""
+  },
+  {
+   "id": "10_0.30",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 210,
+   "to": 217,
+   "he": "שאין לו לחזור הוי כמו הפסקה ועוד",
+   "literal": "where he does not need to go back, it is like an interruption. And further,",
+   "note": ""
+  },
+  {
+   "id": "10_0.31",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 217,
+   "to": 224,
+   "he": "דאין להביא ראיה לכאן דאם היית אומר",
+   "literal": "one cannot bring a proof to here, for if you would say",
+   "note": ""
+  },
+  {
+   "id": "10_0.32",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 224,
+   "to": 231,
+   "he": "היכא שלא עקר רגליו בי\"ח ברכות שהיה",
+   "literal": "where he did not uproot his feet in the eighteen berachos that he would",
+   "note": ""
+  },
+  {
+   "id": "10_0.33",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 231,
+   "to": 238,
+   "he": "לו לחזור א\"כ היה צריך לחזור לרצה",
+   "literal": "have to go back, if so he would need to go back to Retzeh,",
+   "note": ""
+  },
+  {
+   "id": "10_0.34",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 238,
+   "to": 245,
+   "he": "ואין זה הגון ומיהו אומר ר\"י דראה",
+   "literal": "and this is not proper. And however, the Ri says that he saw",
+   "note": ""
+  },
+  {
+   "id": "10_0.35",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 245,
+   "to": 252,
+   "he": "את ר\"ת דהיכא דלא עקר רגליו חזר",
+   "literal": "Rabbeinu Tam, that where he did not uproot his feet he went back",
+   "note": ""
+  },
+  {
+   "id": "10_0.36",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 252,
+   "to": 259,
+   "he": "לרצה אפי' בדברים שאין מחזירין כגון על",
+   "literal": "to Retzeh, even in things for which they do not make him go back, such as Al",
+   "note": ""
+  },
+  {
+   "id": "10_0.37",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 259,
+   "to": 263,
+   "he": "הנסים וכן עמא דבר:",
+   "literal": "HaNisim; and so the people do:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך תפלת השחר",
+   "literal": "We will return to you, Tefillas HaShachar",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אל תקרי בהדרת אלא בחרדת - תימה",
+   "literal": "Do not read \"in the splendor\" but \"in the trembling\" - it is astonishing,",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "אמאי לא מוכח בהדיא מדכתיב בתריה חילו",
+   "literal": "why does it not prove it explicitly from what is written after it: \"tremble",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "מלפניו כל הארץ וי\"ל היינו קרא דכתיב",
+   "literal": "before Him, all the earth\"? And one can say that is the verse that is written",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "במזמור הבו לה' בני אלים ומההוא קרא",
+   "literal": "in the psalm \"give to Hashem, sons of the mighty,\" and from that verse",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "בעי להוכיח במסכת מגילה (יז ב) שאומרים",
+   "literal": "it wants to prove in Maseches Megillah (17b) that they say",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "אבות וגבורות וקדושת השם וי\"ח ברכות תקנו",
+   "literal": "Avos and Gevuros and Kedushas HaShem, and the eighteen berachos they enacted",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "כנגד האזכרות ומשום הכי דייק מאותו קרא",
+   "literal": "corresponding to the mentions; and because of this it infers from that verse",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "שכתוב באותה פרשה אבל אותו דחילו וגו'",
+   "literal": "which is written in that passage, but that of \"tremble\" etc.",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 60,
+   "he": "אינו כתוב באותה פרשה:",
+   "literal": "is not written in that passage:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "במקום גילה שם תהא רעדה - פשוטו",
+   "literal": "In the place of rejoicing, there shall be trembling - the simple meaning",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "של מקרא עבדו את ה' ביראה וכשיבא",
+   "literal": "of the verse: \"serve Hashem with awe,\" and when there comes",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "יום רעדה תגילו והכי מפורש בירושלמי עבדו",
+   "literal": "a day of trembling, you will rejoice. And so it is explained in the Yerushalmi: \"serve",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 28,
+   "he": "את ה' ביראה היינו תפלה דאיקרי עבודה",
+   "literal": "Hashem with awe,\" that is Tefillah, which is called Avodah,",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 28,
+   "to": 37,
+   "he": "כדתניא בספרי (פ' עקב) ולעבדו בכל לבבכם זו תפלה:",
+   "literal": "as it was taught in the Sifrei (Parashas Eikev): \"and to serve Him with all your heart,\" this is Tefillah:",
+   "note": ""
+  }
+ ]
+}

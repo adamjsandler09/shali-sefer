@@ -1,0 +1,374 @@
+{
+ "ref": "Rashi on Berakhot 58a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "נתקללה בבל נתקללו שכניה – כלומר אוי",
+   "literal": "Bavel was cursed, its neighbors were cursed – that is to say, woe",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לרשע אוי לשכנו:",
+   "literal": "to the wicked, woe to his neighbor.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "קאת וקפוד – חיות ועופות רעים ומזיקין",
+   "literal": "Ka'as and kipod – bad animals and birds that harm",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "את השכנים אבל עי השדה ומטעי כרם",
+   "literal": "the neighbors; but heaps of the field and plantings of a vineyard,",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "שנתקללו בה ערי ישראל הנאה היא לשכנים:",
+   "literal": "with which the cities of Israel were cursed, are a benefit to the neighbors.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אוכלוסי – חיל גדול של ששים רבוא:",
+   "literal": "Crowds – a great army of six hundred thousand.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "חכם הרזים – היודע מה שבלב כל אלו:",
+   "literal": "The Knower of secrets – who knows what is in the heart of all these.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "לשמשני – שהם חורשים וזורעים ואני מוצא מוכן:",
+   "literal": "To serve me – for they plow and sow and I find it ready.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כל אומות שוקדות ובאות לפתחי – עשיר",
+   "literal": "All nations hurry and come to my door – he was rich",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "היה והכל באין אצלו לסחורה:",
+   "literal": "and all would come to him for trade.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "שאם יזכה – לעולם הבא ויראה בכבוד מלך המשיח:",
+   "literal": "That if he merits – the World to Come and sees the glory of the king Mashiach,",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "יבחין – כמה יתר כבוד נוטלי שכר",
+   "literal": "he will discern – how much more glory those who take the reward",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "מצות יותר ממה שהיה כבוד האומות בעוה\"ז:",
+   "literal": "of mitzvos take than the glory of the nations was in this world.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "חצבי לנהרא – הכדין השלמים הולכים לנהר לשאוב מים:",
+   "literal": "The jugs to the river – the whole jugs go to the river to draw water;",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "כגני לייא – השבורים להיכן כלומר למה",
+   "literal": "the broken ones, to where? – that is to say, why",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "הולכים ואף אתה שאתה סומא ולא תראהו להיכן תלך:",
+   "literal": "do they go? And you too, who are blind and will not see him, to where will you go?",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "גונדא – כת:",
+   "literal": "Gunda – a troop.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "כחלינהו לעיניה – נקרו לעיניו:",
+   "literal": "Kachlinhu l'eineih – they gouged his eyes.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "ורחמי דינא – אוהבים משפט:",
+   "literal": "And they love justice – they love judgment.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "קולפא – מקל לרדות:",
+   "literal": "Kulfa – a stick to discipline.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "התורה אמרה אם בא להרגך השכם להרגו",
+   "literal": "The Torah said: if he comes to kill you, rise early to kill him",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "– אם במחתרת וגו' (שמות כב) לפי",
+   "literal": "– \"If in the tunnel\" etc. (Shemos 22); because",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "שבא על עסקי נפשות שיודע הוא שאם",
+   "literal": "he comes with intent on lives, for he knows that if",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "ימצא ותמצאנו חותר לא תעמיד עצמך מלהציל",
+   "literal": "he is found and you find him tunneling, you will not hold yourself back from saving",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "ממונך והוא בא לדעת כן שיקום עליך",
+   "literal": "your money, and he comes with the knowledge that he will rise against you",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 41,
+   "he": "ויהרגך אמרה תורה השכם אתה והרגהו:",
+   "literal": "and kill you; the Torah said: you rise early and kill him.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "הממלכה זו מלחמת עמלק – דכתיב בה",
+   "literal": "\"The kingdom\" – this is the war of Amalek – for it is written about it",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "כסא מלכות כי יד על כס יה",
+   "literal": "the throne of kingship: \"for a hand is on the throne of Yah\"",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "(שמות י״ז:ט״ז) כלומר על ידי מלחמה ליי'",
+   "literal": "(Shemos 17:16); that is to say, through the war of Hashem",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 24,
+   "he": "בעמלק יתעלה כסאו:",
+   "literal": "against Amalek His throne will be exalted.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "המתנשא – מדכתיב לשון נשיאות משמע על",
+   "literal": "\"Who is exalted (hamisnasei)\" – since it is written with an expression of nesi'us, it implies about",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "נשיא ראש משך ותובל:",
+   "literal": "\"the prince (nesi), chief of Meshech and Tuval\".",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לכל לראש – לכל הקם להיות לראש",
+   "literal": "\"Over all as head\" – over everyone who arises to be a head,",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "הוא מתנשא כלומר שהוא גוזר ומעמידו:",
+   "literal": "He is exalted; that is to say, that He decrees and establishes him.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ריש גרגיתא – בור הממונה על החופרין",
+   "literal": "Reish Gargisa – the ignorant one appointed over the diggers",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "חפירות למלאותן מים כדי להשקות בהן שדותיהן:",
+   "literal": "of pits, to fill them with water in order to water their fields with them.",
+   "note": ""
+  }
+ ]
+}

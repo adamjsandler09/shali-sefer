@@ -1,0 +1,554 @@
+{
+ "ref": "Tosafot on Berakhot 9b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אלא בין תכלת שבה ללבן שבה -",
+   "literal": "Rather, between the techeles in it and the white in it –",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "פי' רש\"י צמר הצבוע תכלת ויש מקומות",
+   "literal": "Rashi explained: wool dyed techeles, and there are places",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "שלא עלה שם הצבע שפיר.",
+   "literal": "where the dye did not take there well.",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 19,
+   "to": 26,
+   "he": "וקשה דאמרינן במנחות (מג ב ושם) ראה",
+   "literal": "And it is difficult, for we say in Menachos (43b and there): see",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 26,
+   "to": 33,
+   "he": "מצוה זו שבה תלוי מצוה אחרת ואיזו",
+   "literal": "this mitzvah, upon which another mitzvah depends, and which",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 33,
+   "to": 40,
+   "he": "זו ק\"ש כדתנן עד שיכיר בין תכלת",
+   "literal": "is this? Kriyas Shema, as we learned: until one can distinguish between techeles",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 40,
+   "to": 47,
+   "he": "ללבן. ואי קאי אגיזת צמר אינה תלויה",
+   "literal": "and white. And if it refers to a fleece of wool, it does not depend",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 47,
+   "to": 54,
+   "he": "בציצית. ועוד בלילה נמי פעמים יכולין לראות",
+   "literal": "on tzitzis. And furthermore, at night too sometimes one can see",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 54,
+   "to": 58,
+   "he": "צמר שאינו צבוע כדרכו.",
+   "literal": "wool that is not dyed in its usual way.",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 58,
+   "to": 65,
+   "he": "ע\"כ יש לפרש בין תכלת שבה בציצית",
+   "literal": "Therefore one must explain \"between the techeles in it\" in tzitzis,",
+   "note": ""
+  },
+  {
+   "id": "10_0.10",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 65,
+   "to": 72,
+   "he": "שהיה קבוע בו תכלת וגם שני חוטין",
+   "literal": "in which techeles was fixed, and also two threads",
+   "note": ""
+  },
+  {
+   "id": "10_0.11",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 72,
+   "to": 81,
+   "he": "לבן ועושין בו חוליא של תכלת וחוליא של לבן:",
+   "literal": "of white, and they make in it a segment of techeles and a segment of white:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אחרים אומרים עד שיראה חברו וכו' -בירושלמי",
+   "literal": "Others say: until one sees his friend, etc. – in the Yerushalmi:",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "במה אנן קיימין אי ברגיל אפי' ברחוק",
+   "literal": "with what are we dealing? If with one he is used to, even from far",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "טפי חכים ביה ואי בשאינו רגיל אפילו",
+   "literal": "further away he recognizes him, and if with one he is not used to, even",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "בקרוב לגביה לא חכים ביה תפתר ברגיל",
+   "literal": "near to him he does not recognize him. Explain it with one he is used to",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 34,
+   "he": "ואינו רגיל כהדין אכסניא דאתי לקיצין.",
+   "literal": "and not used to, like this guest who comes at intervals.",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 34,
+   "to": 41,
+   "he": "וצריך לומר דהאי אחרים לאו ר' מאיר",
+   "literal": "And one must say that these \"others\" are not Rabbi Meir,",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 41,
+   "to": 48,
+   "he": "נינהו דהא ר' מאיר איירי לעיל מינייהו:",
+   "literal": "for Rabbi Meir was discussed above them:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "לק\"ש כותיקין - תימא דלעיל פסקינן כמאן",
+   "literal": "For Kriyas Shema like the vasikin – it is astonishing, for above we ruled like the one",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "דמתיר לאחר עמוד השחר מיד ולקמן פסקי'",
+   "literal": "who permits immediately after dawn, and below we rule",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "הלכה כר' יהושע דאמר עד ג' שעות",
+   "literal": "the halachah is like Rabbi Yehoshua, who said until three hours,",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "והכא פסק אביי שהוא בתרא ואמר כותיקין",
+   "literal": "and here Abaye, who is later, ruled and said like the vasikin,",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 31,
+   "he": "ומשמע דהכי הלכתא.",
+   "literal": "and it implies that this is the halachah.",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 31,
+   "to": 38,
+   "he": "וי\"ל דודאי זמן ק\"ש מתחיל לאחר עמוד",
+   "literal": "And one can say, certainly the time of Kriyas Shema begins after dawn",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 38,
+   "to": 45,
+   "he": "השחר וזמנו עד ג' שעות ומיהו מצוה",
+   "literal": "and its time is until three hours; however, the choicest mitzvah",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 45,
+   "to": 52,
+   "he": "מן המובחר כותיקין סמוך להנץ החמה כדי",
+   "literal": "is like the vasikin, near sunrise, in order",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 52,
+   "to": 59,
+   "he": "לסמוך גאולה לתפלה ואפי' ותיקין נמי מודו",
+   "literal": "to juxtapose geulah to Tefillah; and even the vasikin also agree",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 59,
+   "to": 66,
+   "he": "לרבי יהושע שאם לא קרא קודם הנץ",
+   "literal": "with Rabbi Yehoshua that if one did not read before sunrise",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 66,
+   "to": 73,
+   "he": "החמה דיכול לקרות עד שלש שעות ועל",
+   "literal": "he can read until three hours, and on",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 73,
+   "to": 80,
+   "he": "זה אנו סומכין וכן בפ' מי שמתו",
+   "literal": "this we rely. And so in Perek Mi She'meiso",
+   "note": ""
+  },
+  {
+   "id": "12_0.12",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 80,
+   "to": 87,
+   "he": "(ברכות דף כ\"ב ב) דקאמר בעל קרי",
+   "literal": "(Berakhot 22b), that it says a baal keri",
+   "note": ""
+  },
+  {
+   "id": "12_0.13",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 87,
+   "to": 94,
+   "he": "שירד לטבול אם יכול לעלות ולקרות קודם",
+   "literal": "who went down to immerse, if he can come up and read before",
+   "note": ""
+  },
+  {
+   "id": "12_0.14",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 94,
+   "to": 101,
+   "he": "הנץ וכו' ומסיק בגמרא (ד' כ\"ה ב)",
+   "literal": "sunrise, etc., and it concludes in the Gemara (25b):",
+   "note": ""
+  },
+  {
+   "id": "12_0.15",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 101,
+   "to": 108,
+   "he": "דילמא כר' יהושע וכותיקין כלומר מתני' דקתני",
+   "literal": "perhaps like Rabbi Yehoshua and like the vasikin, that is, our Mishnah, which teaches",
+   "note": ""
+  },
+  {
+   "id": "12_0.16",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 108,
+   "to": 115,
+   "he": "קודם הנץ החמה כותיקין אלמא ותיקין נמי",
+   "literal": "\"before sunrise,\" is like the vasikin; evidently the vasikin too",
+   "note": ""
+  },
+  {
+   "id": "12_0.17",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 115,
+   "to": 122,
+   "he": "מודו לר' יהושע שאין שעה עוברת עד",
+   "literal": "agree with Rabbi Yehoshua that the time does not pass until",
+   "note": ""
+  },
+  {
+   "id": "12_0.18",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 122,
+   "to": 129,
+   "he": "שלש שעות. ומיהו קשה דאמרינן ביומא (ד'",
+   "literal": "three hours. However, it is difficult, for we say in Yoma (",
+   "note": ""
+  },
+  {
+   "id": "12_0.19",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 129,
+   "to": 136,
+   "he": "לז ושם) אף היא עשתה נברשת של",
+   "literal": "37b and there): she too made a chandelier of",
+   "note": ""
+  },
+  {
+   "id": "12_0.20",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 136,
+   "to": 143,
+   "he": "זהב כיון שהחמה זורחת היו ניצוצות יוצאות",
+   "literal": "gold; when the sun would shine, sparks would come out",
+   "note": ""
+  },
+  {
+   "id": "12_0.21",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 143,
+   "to": 150,
+   "he": "הימנה והיו יודעין שהגיע הנץ החמה ובא",
+   "literal": "of it, and they would know that sunrise had arrived and the",
+   "note": ""
+  },
+  {
+   "id": "12_0.22",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 150,
+   "to": 157,
+   "he": "זמן ק\"ש של שחרית ומוקי לה התם",
+   "literal": "time of Kriyas Shema of Shacharis had come; and it establishes it there",
+   "note": ""
+  },
+  {
+   "id": "12_0.23",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 157,
+   "to": 164,
+   "he": "בשאר עמא דירושלים אלמא משמע דעיקר זמן",
+   "literal": "with the rest of the people of Yerushalayim; evidently it implies that the main time",
+   "note": ""
+  },
+  {
+   "id": "12_0.24",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 164,
+   "to": 171,
+   "he": "ק\"ש לאחר הנץ החמה והא לא הוי",
+   "literal": "of Kriyas Shema is after sunrise, and this is not",
+   "note": ""
+  },
+  {
+   "id": "12_0.25",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 171,
+   "to": 178,
+   "he": "כותיקין שהיו קורין קודם להנץ סמוך להנץ.",
+   "literal": "like the vasikin, who would read before sunrise, near sunrise.",
+   "note": ""
+  },
+  {
+   "id": "12_0.26",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 178,
+   "to": 185,
+   "he": "וי\"ל דאותו זמן הוקבע לצבור לפי שלא",
+   "literal": "And one can say, that time was fixed for the congregation because they",
+   "note": ""
+  },
+  {
+   "id": "12_0.27",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 185,
+   "to": 192,
+   "he": "היו יכולין להקדים ולמהר כותיקין כי רוב",
+   "literal": "could not be early and hurry like the vasikin, for most",
+   "note": ""
+  },
+  {
+   "id": "12_0.28",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 192,
+   "to": 199,
+   "he": "בני אדם אינם יכולין לכוין אותה שעה:",
+   "literal": "people cannot pinpoint that moment:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "כל הסומך גאולה לתפלה אינו נזוק.",
+   "literal": "Anyone who juxtaposes geulah to Tefillah is not harmed.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 6,
+   "to": 13,
+   "he": "וא\"ת והלא כל העולם סומכין גאולה לתפלה",
+   "literal": "And if you will say, but the whole world juxtaposes geulah to Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 13,
+   "to": 20,
+   "he": "ומאי רבותיה דרב ברונא דלא פסיק חוכא",
+   "literal": "and what is the novelty of Rav Bruna, that laughter did not cease",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 20,
+   "to": 27,
+   "he": "מפומיה. ויש לומר דהכי קאמר כל הסומך",
+   "literal": "from his mouth? And one can say, this is what it means: anyone who juxtaposes",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 27,
+   "to": 34,
+   "he": "גאולה לתפלה כותיקין שקורין ק\"ש קודם הנץ",
+   "literal": "geulah to Tefillah like the vasikin, who read Kriyas Shema before sunrise",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 34,
+   "to": 37,
+   "he": "ותפלה לאחר הנץ:",
+   "literal": "and Tefillah after sunrise:",
+   "note": ""
+  }
+ ]
+}

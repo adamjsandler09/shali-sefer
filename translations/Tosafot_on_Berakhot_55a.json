@@ -1,0 +1,74 @@
+{
+ "ref": "Tosafot on Berakhot 55a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "לך אמור לבצלאל עשה משכן ארון וכלים",
+   "literal": "Go say to Betzalel: make a Mishkan, an Aron and vessels",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "- ואם תאמר היכא אשכחן שצוה הקדוש",
+   "literal": "- and if you say: where do we find that the Holy One, blessed be He, commanded",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "ברוך הוא לעשות משכן תחלה הרי בפרשת",
+   "literal": "to make the Mishkan first? But in the section of",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 25,
+   "he": "תרומה כתיב ארון תחלה.",
+   "literal": "Terumah the Aron is written first!",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 25,
+   "to": 32,
+   "he": "ויש לומר דבפרשת כי תשא כתיב את",
+   "literal": "And one can say that in the section of Ki Sisa it is written \"the",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 32,
+   "to": 37,
+   "he": "אהל מועד ואת הארון לעדות:",
+   "literal": "Ohel Moed and the Aron for the testimony\".",
+   "note": ""
+  }
+ ]
+}

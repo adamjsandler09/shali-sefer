@@ -1,0 +1,1134 @@
+{
+ "ref": "Sforno on Genesis 4",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "ויהי הבל רעה צאן.",
+   "literal": "And Hevel was a shepherd of flock.",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 4,
+   "to": 12,
+   "he": "שהיתה מלאכת חכמה יותר ממלאכת עבודת אדמה .",
+   "literal": "For it was a work of wisdom more than the work of working the ground.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "וקין היה עבד אדמה.",
+   "literal": "And Kayin was a worker of the ground.",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 4,
+   "to": 12,
+   "he": "ובכן כל אחד מהם הביא מן הבא בידו:",
+   "literal": "And so each one of them brought from what came into his hand.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "אל הבל ואל מנחתו.",
+   "literal": "To Hevel and to his offering.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 8,
+   "he": "שהיה הבל המקריב רצוי,",
+   "literal": "That Hevel the offerer was favored,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 8,
+   "to": 12,
+   "he": "ומנחתו גם כן רצויה,",
+   "literal": "and his offering also favored,",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 12,
+   "to": 17,
+   "he": "שהיתה מן המין הראוי לרצון.",
+   "literal": "for it was from the kind fitting for favor.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "ואל קין ואל מנחתו לא שעה.",
+   "literal": "And to Kayin and to his offering He did not turn.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 6,
+   "to": 13,
+   "he": "לא שעה אל קין המקריב שהיה בלתי",
+   "literal": "He did not turn to Kayin the offerer, who was not",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 13,
+   "to": 22,
+   "he": "רצוי, וגם כן אל מנחתו שהיתה בלתי ראויה לרצון.",
+   "literal": "favored, and also not to his offering, which was not fitting for favor.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ויחר. בקנאתו לאחיו שהיה לרצון.",
+   "literal": "And it angered. In his jealousy of his brother, who was favored.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 4,
+   "he": "ויפלו פניו. בבשת פנים,",
+   "literal": "And his face fell. In shame of face,",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 4,
+   "to": 10,
+   "he": "כי האל הובישו מסברו ולא קבלו.",
+   "literal": "for God shamed him from his hope and did not accept him.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "למה חרה לך.",
+   "literal": "Why are you angered.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 3,
+   "to": 10,
+   "he": "למה קנאת באחיך כדואג על שקבלתי קרבנו",
+   "literal": "Why are you jealous of your brother, as one worried that I accepted his offering",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 10,
+   "to": 17,
+   "he": "ברצון? הנה לא היה זה רצון פשוט",
+   "literal": "with favor? Behold this was not a simple will",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 17,
+   "to": 20,
+   "he": "או שלא כדין.",
+   "literal": "or not according to law.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ולמה נפלו פניך.",
+   "literal": "And why has your face fallen.",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 3,
+   "to": 8,
+   "he": "כי כשיש לקלקול איזו תקנה,",
+   "literal": "For when there is for a spoiling some remedy,",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 8,
+   "to": 14,
+   "he": "אין ראוי להצטער על מה שעבר,",
+   "literal": "it is not fitting to be pained over what has passed,",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "אבל ראוי להשתדל להשיג תקון לעתיד:",
+   "literal": "but it is fitting to strive to attain a remedy for the future.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "הלא אם תיטיב.",
+   "literal": "Is it not, if you do good.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 9,
+   "he": "עצמך ותשתדל להיות גם אתה לרצון.",
+   "literal": "Yourself, and strive to be favored you too.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "שאת. רום המעלה וההתנשא רבץ לפניך ומוכן שיהיה לך.",
+   "literal": "Lifting. Height of rank and being raised up crouches before you and is ready to be yours.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "ואם לא תיטיב לפתח חטאת רבץ.",
+   "literal": "And if you do not do good, at the opening sin crouches.",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 6,
+   "to": 11,
+   "he": "גם כן החטאת מוכן לפניך,",
+   "literal": "Also the sin is ready before you,",
+   "note": ""
+  },
+  {
+   "id": "6_2.2",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 11,
+   "to": 16,
+   "he": "כי תוסיף על חטאתך פשע,",
+   "literal": "for you will add on your sin transgression,",
+   "note": ""
+  },
+  {
+   "id": "6_2.3",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 16,
+   "to": 21,
+   "he": "שכך דרכו של יצר הרע:",
+   "literal": "for so is the way of the evil inclination.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ואליך תשוקתו. כי תפנה אליו למלאות תאוותיו,",
+   "literal": "And to you is its desire. For you will turn to it to fulfill its desires,",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "כאמרם זכרונם לברכה (סוכה נב:)",
+   "literal": "as they said, of blessed memory (Sukkah 52b):",
+   "note": ""
+  },
+  {
+   "id": "6_3.2",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 12,
+   "to": 19,
+   "he": "יצרו של אדם מתגבר עליו בכל יום.",
+   "literal": "the inclination of a man overpowers him every day.",
+   "note": ""
+  },
+  {
+   "id": "6_4.0",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "ואתה תמשל בו.",
+   "literal": "And you shall rule over it.",
+   "note": ""
+  },
+  {
+   "id": "6_4.1",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 3,
+   "to": 8,
+   "he": "בידך להתקומם עליו בצלם אלהים,",
+   "literal": "It is in your hand to rise up against it with the image of God,",
+   "note": ""
+  },
+  {
+   "id": "6_4.2",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 8,
+   "to": 11,
+   "he": "כאמרם (סוכה נב:)",
+   "literal": "as they said (Sukkah 52b):",
+   "note": ""
+  },
+  {
+   "id": "6_4.3",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 11,
+   "to": 18,
+   "he": "ואלמלא הקדוש ברוך הוא עוזרו אינו יכול",
+   "literal": "and were it not that the Holy One, blessed be He, helps him, he could not",
+   "note": ""
+  },
+  {
+   "id": "6_4.4",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 18,
+   "to": 26,
+   "he": "לו, שנאמר (תהלים לז:לג) \"ה' לא יעזבנו בידו\".",
+   "literal": "overcome it, as it is said (Tehillim 37:33) \"Hashem will not leave him in its hand.\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמר קין אל הבל אחיו.",
+   "literal": "And Kayin said to Hevel his brother.",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 5,
+   "to": 13,
+   "he": "כי חרה לו ו נפלו פניו בגלל אחיו.",
+   "literal": "That it angered him and his face fell on account of his brother.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "ויהי בהיותם בשדה.",
+   "literal": "And it was when they were in the field.",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 3,
+   "to": 7,
+   "he": "שלא בפני אביהם ואמם.",
+   "literal": "Not in the presence of their father and their mother.",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "ויקם קין. בלי מריבה קודמת אז,",
+   "literal": "And Kayin rose up. Without a prior quarrel then,",
+   "note": ""
+  },
+  {
+   "id": "7_2.1",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 6,
+   "to": 13,
+   "he": "כמו \"וארב לו וקם עליו\" (דברים יט:יא).",
+   "literal": "like \"and he lies in wait for him and rises up against him\" (Devarim 19:11).",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "אי הבל אחיך.",
+   "literal": "Where is Hevel your brother.",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 3,
+   "to": 7,
+   "he": "באיזה מקום קברת אותו?",
+   "literal": "In what place did you bury him?",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "וזה אמר למען ישוב,",
+   "literal": "And this He said so that he would repent,",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 11,
+   "to": 16,
+   "he": "כי לא יחפץ במות המת.",
+   "literal": "for He does not desire the death of the dying.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לא ידעתי. חשב שהיתה השאלה מה היה",
+   "literal": "I do not know. He thought that the question was what had happened",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לו, מפני שלא דרש ה' להשיג נבואה",
+   "literal": "to him, because he had not sought Hashem to attain prophecy",
+   "note": ""
+  },
+  {
+   "id": "8_1.2",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "או רצון כמו קודם לכן,",
+   "literal": "or favor as before that,",
+   "note": ""
+  },
+  {
+   "id": "8_1.3",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 19,
+   "to": 26,
+   "he": "שחשב קין שלא ידע האל יתברך בפרטים",
+   "literal": "for Kayin thought that God, may He be blessed, does not know particulars",
+   "note": ""
+  },
+  {
+   "id": "8_1.4",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 26,
+   "to": 29,
+   "he": "זולתי בדבקים בו:",
+   "literal": "except in those who cleave to Him.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "ארור אתה מן האדמה.",
+   "literal": "Cursed are you from the ground.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 4,
+   "to": 8,
+   "he": "מקלל ומחסר מטובת האדמה:",
+   "literal": "Cursed and lacking from the good of the ground.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "אשר פצתה את פיה.",
+   "literal": "Which opened its mouth.",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 4,
+   "to": 9,
+   "he": "שנשתמשת בה לכסות הריגת אחיך,",
+   "literal": "That you made use of it to cover the killing of your brother,",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 9,
+   "to": 16,
+   "he": "וכנגד זה לא תשתמש בה עוד כמו",
+   "literal": "and corresponding to this you will not make use of it any more as",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 16,
+   "to": 21,
+   "he": "שנשתמשת קודם לכן לצרכי חייך.",
+   "literal": "you made use before that for the needs of your life.",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 26,
+   "he": "ולא הצרך לפרש ענש הרוצח,",
+   "literal": "And it did not need to explain the punishment of the murderer,",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 26,
+   "to": 33,
+   "he": "כי הדין מבואר בטבע על כל מזיק",
+   "literal": "for the law is clear in nature about every harmer,",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 33,
+   "to": 40,
+   "he": "ש\"כאשר עשה כן יעשה לו\" (ויקרא כד:יט).",
+   "literal": "that \"as he did so shall be done to him\" (Vayikra 24:19).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "גדול עוני מנשוא.",
+   "literal": "My iniquity is greater than bearing.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "אחר שראה שהאל יתברך משגיח בפרטים בהחלט,",
+   "literal": "After he saw that God, may He be blessed, watches over particulars absolutely,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 10,
+   "to": 17,
+   "he": "חשב שידע בלי ספק שאינו שב מחטאו",
+   "literal": "he thought that He knew without doubt that he was not returning from his sin",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 17,
+   "to": 22,
+   "he": "בהיותו מתחרט אלא מפני הענש,",
+   "literal": "in his regretting, but because of the punishment,",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 22,
+   "to": 29,
+   "he": "וזה אחר ההפצר שהעיד בו האל יתברך",
+   "literal": "and this after the urging with which God, may He be blessed, warned him",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 29,
+   "to": 33,
+   "he": "לשוב בתשובה והוא מרה,",
+   "literal": "to return in repentance, and he rebelled.",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 33,
+   "to": 40,
+   "he": "ובזה אמר שלא היתה לחטאו תקות תשובה",
+   "literal": "And in this he said that there was not for his sin a hope of repentance",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 40,
+   "to": 46,
+   "he": "מכפרת ומגנה על הענש שנענש עתה,",
+   "literal": "that atones and shields from the punishment with which he was punished now,",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 46,
+   "to": 53,
+   "he": "כענין שאול בדבר עמלק באמרו לשמואל \"חטאתי\"",
+   "literal": "like the matter of Shaul in the matter of Amalek, in his saying to Shmuel \"I have sinned\"",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 53,
+   "to": 60,
+   "he": "(שמואל א טו:כד) אחר ההפצר וההתערות שהעירהו",
+   "literal": "(I Shmuel 15:24) after the urging and the arousing with which",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 60,
+   "to": 63,
+   "he": "שמואל לשוב מחטאתו,",
+   "literal": "Shmuel aroused him to return from his sin,",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "ושנענש כאמור \"וימאסך ממלך\" (שמואל א טו:כג).",
+   "literal": "and that he was punished, as it is said \"and He has rejected you from king\" (I Shmuel 15:23).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "והיה כל מוצאי יהרגני.",
+   "literal": "And it will be, whoever finds me will kill me.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 4,
+   "to": 10,
+   "he": "ויהיה הענש גדול מאד ממה שגזרת:",
+   "literal": "And the punishment will be very much greater than what You decreed.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 5,
+   "he": "כל הורג קין שבעתים יקם.",
+   "literal": "Whoever kills Kayin, sevenfold will be avenged.",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 5,
+   "to": 12,
+   "he": "אני אומר לכל מי שהוא מוכן להרג",
+   "literal": "I say to everyone who is ready to kill",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 12,
+   "to": 19,
+   "he": "קין, שאני גוזר שתהיה הנקמה על חטאו",
+   "literal": "Kayin, that I decree that the vengeance for his sin will be",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 19,
+   "to": 22,
+   "he": "שבעה פעמים פעמים,",
+   "literal": "seven times twice,",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 22,
+   "to": 27,
+   "he": "כי המוכן להרג יקרא הורג,",
+   "literal": "for the one ready to kill is called a killer,",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 27,
+   "to": 34,
+   "he": "כאמרו \"ואפרים להוציא אל הורג בניו\" (הושע",
+   "literal": "as it says \"and Efrayim, to bring out his sons to the killer\" (Hoshea",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 34,
+   "to": 41,
+   "he": "ט:יג). ומלת שבעתים תורה שבע פעמים שתי",
+   "literal": "9:13). And the word shiv'atayim teaches seven times two",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 41,
+   "to": 48,
+   "he": "פעמים, כמו \"ונמצא ישלם שבעתים\" (משלי ו:לא).",
+   "literal": "times, like \"and if he is found he shall pay sevenfold\" (Mishlei 6:31).",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 48,
+   "to": 55,
+   "he": "גזר אם כן שעל זאת הרציחה שהיתה",
+   "literal": "He decreed, if so, that for this murder, which was",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 55,
+   "to": 62,
+   "he": "דם אחיו ומחצית המין האנושי או שלישיתו,",
+   "literal": "the blood of his brother and half of the human species or its third,",
+   "note": ""
+  },
+  {
+   "id": "14_0.10",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 62,
+   "to": 69,
+   "he": "תהי הנקמה כרוצח שבע פעמים כפולים בזה",
+   "literal": "the vengeance would be as on a murderer seven times doubled, in this",
+   "note": ""
+  },
+  {
+   "id": "14_0.11",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 69,
+   "to": 76,
+   "he": "האופן, שיהיה משך זמן ששה דורות נע",
+   "literal": "manner: that he would be, for a length of time of six generations, wandering",
+   "note": ""
+  },
+  {
+   "id": "14_0.12",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 76,
+   "to": 83,
+   "he": "ונד שהם חיים רעים כמו המות או",
+   "literal": "and roaming, which are a bad life like death or",
+   "note": ""
+  },
+  {
+   "id": "14_0.13",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 83,
+   "to": 90,
+   "he": "יותר ממנו, כאמרו \"אל תהרגם פן ישכחו",
+   "literal": "more than it, as it says \"do not kill them, lest My people forget;",
+   "note": ""
+  },
+  {
+   "id": "14_0.14",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 90,
+   "to": 95,
+   "he": "עמי הניעמו בחילך\" (תהלים נט:יב),",
+   "literal": "make them wander by Your might\" (Tehillim 59:12),",
+   "note": ""
+  },
+  {
+   "id": "14_0.15",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 95,
+   "to": 99,
+   "he": "ובסוף יהרג בדור השביעי,",
+   "literal": "and at the end he would be killed in the seventh generation,",
+   "note": ""
+  },
+  {
+   "id": "14_0.16",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 99,
+   "to": 106,
+   "he": "כמו שקרה לו על ידי למך כפי",
+   "literal": "as happened to him by the hand of Lemech, according to",
+   "note": ""
+  },
+  {
+   "id": "14_0.17",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 106,
+   "to": 109,
+   "he": "מה שבא בקבלה:",
+   "literal": "what came in the tradition.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "שמען קולי נשי למך.",
+   "literal": "Hear my voice, wives of Lemech.",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 4,
+   "to": 7,
+   "he": "צועק עלי יגון.",
+   "literal": "Crying out on me in grief.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "אמרתי. שאספר צערי.",
+   "literal": "I said. That I will tell my pain.",
+   "note": ""
+  },
+  {
+   "id": "22_2.0",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "הרגתי לפצעי. חבלתי בעצמי ממש שהיה ההרוג",
+   "literal": "I killed, to my wound. I wounded my own very self, for the one killed was",
+   "note": ""
+  },
+  {
+   "id": "22_2.1",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "אבי, וילד לחברתי ,",
+   "literal": "my father; and a child, to my bruise,",
+   "note": ""
+  },
+  {
+   "id": "22_2.2",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 11,
+   "to": 19,
+   "he": "שהיתה החבורה בעצמי ממש במה שהיה ההרוג בני.",
+   "literal": "that the bruise was in my very self, in that the one killed was my son.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 3,
+   "he": "ולמך שבעים ושבעה.",
+   "literal": "And Lemech seventy and seven.",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 3,
+   "to": 10,
+   "he": "שיהיה הצער שאצטער על זה כל ימי",
+   "literal": "That the pain with which I will be pained over this all my days",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 10,
+   "to": 17,
+   "he": "הרבה יותר מן הצער שהצטער קין על",
+   "literal": "will be much more than the pain with which Kayin was pained over",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 17,
+   "to": 20,
+   "he": "היותו נע ונד,",
+   "literal": "his being wandering and roaming,",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 20,
+   "to": 27,
+   "he": "וזה כי הצטער למך כל ימיו שהרג",
+   "literal": "and this because Lemech was pained all his days that he killed",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 27,
+   "to": 34,
+   "he": "את קין זקנו ותובל קין בנו כפי",
+   "literal": "Kayin his grandfather and Tuval Kayin his son, according to",
+   "note": ""
+  },
+  {
+   "id": "23_0.6",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 34,
+   "to": 37,
+   "he": "מה שבא בקבלה.",
+   "literal": "what came in the tradition.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 5,
+   "he": "אז הוחל לקרא בשם ה'.",
+   "literal": "Then it was begun to call in the name of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 5,
+   "to": 12,
+   "he": "אז התחילו צדיקי הדור לדרוש לרבים את",
+   "literal": "Then the righteous of the generation began to expound to the many",
+   "note": ""
+  },
+  {
+   "id": "25_0.2",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 12,
+   "to": 19,
+   "he": "שם ה', כענין \"ויקרא שם בשם ה'",
+   "literal": "the name of Hashem, like the matter of \"and he called there in the name of Hashem,",
+   "note": ""
+  },
+  {
+   "id": "25_0.3",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 19,
+   "to": 23,
+   "he": "אל עולם\" (בראשית כא:לג),",
+   "literal": "God of the world\" (Bereshit 21:33),",
+   "note": ""
+  },
+  {
+   "id": "25_0.4",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 23,
+   "to": 30,
+   "he": "כי הצרכו לסתור דעות עובדי כוכבים וגלולים",
+   "literal": "for they needed to refute the opinions of the worshippers of stars and idols",
+   "note": ""
+  },
+  {
+   "id": "25_0.5",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 30,
+   "to": 36,
+   "he": "שהתחילו אז כדברי רבותינו זכרונם לברכה.",
+   "literal": "that began then, according to the words of our Rabbis of blessed memory.",
+   "note": ""
+  }
+ ]
+}

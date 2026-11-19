@@ -1,0 +1,454 @@
+{
+ "ref": "Rashi on Berakhot 29b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "תחנונים – כגון אלהי נצור לשוני מרע",
+   "literal": "Supplications – such as \"my God, guard my tongue from evil,\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "שאנו אומרים בעמידה אחר תפלה:",
+   "literal": "that we say while standing after the Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אבל אם אינו רגיל – הויא סיום",
+   "literal": "But if he is not accustomed – the conclusion of",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "תפלתו כעקירה אפילו לא עקר:",
+   "literal": "his Tefillah is like uprooting, even if he did not uproot:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כמשוי – והיינו לשון קבע חוק קבוע",
+   "literal": "Like a burden – and this is the expression of keva: a fixed statute",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "הוא עלי להתפלל וצריך אני לצאת ידי חובתי:",
+   "literal": "it is upon me to pray, and I need to fulfill my obligation:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "מי שאינו יכול – לכוין לבו לשאול צרכיו:",
+   "literal": "One who is not able – to direct his heart to request his needs:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לחדש בה דבר – בבקשתו והיינו לשון",
+   "literal": "To innovate a thing in it – in his request; and this is the expression",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "קבע כיום כן אתמול כן מחר:",
+   "literal": "keva: as today, so yesterday, so tomorrow:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "דילמא מטרידנא – שמא אטעה ולא אדע",
+   "literal": "Perhaps I will be confused – perhaps I will err and not know",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "לחזור למקום שהפסקתי:",
+   "literal": "to go back to the place where I stopped:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שאינו מתפלל עם דמדומי חמה – והיינו",
+   "literal": "That he does not pray with the reddening of the sun – and this is",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לשון קבע תפלתו עליו חוק קבוע לצאת",
+   "literal": "the expression \"his Tefillah is keva\": upon him it is a fixed statute to fulfill",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "ידי חובה ואינו מקפיד לחזר אחר שעת",
+   "literal": "the obligation, and he is not particular to seek the time of",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 24,
+   "he": "מצוה ועת רצון:",
+   "literal": "the mitzvah and the time of favor:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "עם דמדומי חמה – תפלת יוצר עם",
+   "literal": "With the reddening of the sun – the Tefillah of Yotzer with",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "הנץ החמה ותפלת המנחה עם שקיעת החמה:",
+   "literal": "sunrise, and the Tefillah of Minchah with sunset:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ייראוך עם שמש – זו תפלת יוצר:",
+   "literal": "\"They will fear You with the sun\" – this is the Tefillah of Yotzer:",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "ולפני ירח – זו מנחה:",
+   "literal": "\"And before the moon\" – this is Minchah:",
+   "note": ""
+  },
+  {
+   "id": "8_4.0",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לייטי במערבא – על מי שמשהה תפלת",
+   "literal": "They curse in the West – one who delays the Tefillah of",
+   "note": ""
+  },
+  {
+   "id": "8_4.1",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "המנחה עד דמדומי חמה שמא תטרף לו",
+   "literal": "Minchah until the reddening of the sun, perhaps the hour will be disrupted for him",
+   "note": ""
+  },
+  {
+   "id": "8_4.2",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "השעה ע\"י אונס ועבר הזמן:",
+   "literal": "by an accident, and the time will pass:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "בכל פרשת העבור וכו' – כמו פרישת העבור:",
+   "literal": "In every parashah of the ibbur etc. – like the separating of transgression:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אפי' בשעה שאתה מתמלא עליהם עברה כאשה",
+   "literal": "Even at the time that You are filled with wrath against them like a woman",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "עוברה – והכי משמע בכל עניני פרישת",
+   "literal": "who is pregnant – and so it implies in all matters of the separating",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 18,
+   "he": "העבור כגון עברה בעברה:",
+   "literal": "of transgression, such as \"wrath\" in \"wrath\":",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "יהיו כל צרכיהם – גלוים לפניך לרחם עליהם:",
+   "literal": "Let all their needs be – revealed before You, to have mercy on them:",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אפי' בשעה שהם עוברים – ולשון פרשת",
+   "literal": "Even at the time that they transgress – and the expression parashas",
+   "note": ""
+  },
+  {
+   "id": "9_3.1",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "העבור שהן פורשין לעבירה:",
+   "literal": "ha'ibbur, that they separate to transgression:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "עשה רצונך בשמים – שאין שם חטא",
+   "literal": "Do Your will in the heavens – for there is no sin there,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 16,
+   "he": "ואין רצונך עליהם אלא לטוב ועבור לתחתונים על רצונך:",
+   "literal": "and Your will toward them is only for good; and for the lower ones who transgress Your will:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "ותן – להם ליראיך:",
+   "literal": "And give – to them, to those who fear You:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "נחת רוח – שלא יתערבב רוחם על",
+   "literal": "Satisfaction of spirit – that their spirit not be confused by",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "ידי הבריות כגון ע\"י חיות ולסטים:",
+   "literal": "means of the creatures, such as by means of beasts and robbers:",
+   "note": ""
+  },
+  {
+   "id": "10_3.0",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "והטוב בעיניך עשה – אתה להם ודוגמא",
+   "literal": "And do what is good in Your eyes – You, for them; and an example",
+   "note": ""
+  },
+  {
+   "id": "10_3.1",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "זו מצינו בספר שופטים ויאמרו בני ישראל",
+   "literal": "of this we find in the Book of Shoftim: \"and the Children of Yisrael said,",
+   "note": ""
+  },
+  {
+   "id": "10_3.2",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "חטאנו עשה אתה לנו (כטוב) [ככל הטוב]",
+   "literal": "we have sinned; do You to us (as is good) [according to all that is good]",
+   "note": ""
+  },
+  {
+   "id": "10_3.3",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 21,
+   "to": 25,
+   "he": "בעיניך אך הצילנו וגו':",
+   "literal": "in Your eyes, only save us\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "שועת – לשון גניחה יותר מתפלה:",
+   "literal": "The cry of – an expression of groaning, more than prayer:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ודעתם קצרה – ואינם יודעים לפרש צרכיהם:",
+   "literal": "And their understanding is short – and they do not know how to explain their needs:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "לא תרתח ולא תחטי – לא תכעוס",
+   "literal": "Do not get heated and you will not sin – do not get angry,",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "שמתוך הכעס אתה בא לידי חטא:",
+   "literal": "for through anger you come to sin:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "לא תרוי – לא תשתכר ביין:",
+   "literal": "Do not get drunk – do not become drunk with wine:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "המלך – טול רשות:",
+   "literal": "Take counsel – take permission:",
+   "note": ""
+  }
+ ]
+}

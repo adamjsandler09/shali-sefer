@@ -1,0 +1,464 @@
+{
+ "ref": "Rashi on Berakhot 21a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "אלא יקצר – כל ברכה וברכה:",
+   "literal": "Rather he should shorten – each and every berachah.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "דלית בה מלכות שמים – אין מלך",
+   "literal": "For it has no kingdom of Heaven – there is no \"King",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "העולם בברכות של י\"ח:",
+   "literal": "of the world\" in the berachos of Shemoneh Esrei.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג והרי ברכת המזון לפניה דאית בה",
+   "literal": "This is the reading: but Birkas Hamazon before it, which has",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "מלכות שמים כו' – לישנא אחרינא שאני",
+   "literal": "the kingdom of Heaven etc. – another version: Tefillah is different,",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "תפלה דלית בה מלכות שמים.",
+   "literal": "for it has no kingdom of Heaven.",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 19,
+   "to": 26,
+   "he": "קבלת מלכות שמים כדאיתא בק\"ש שמקבל עליו",
+   "literal": "Acceptance of the kingdom of Heaven, as there is in Kriyas Shema, that he accepts upon himself",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 26,
+   "to": 33,
+   "he": "את השם לאדון ולמלך מיוחד ולהאי לישנא",
+   "literal": "the Name as Master and as unique King; and according to this version",
+   "note": ""
+  },
+  {
+   "id": "1_1.5",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 33,
+   "to": 40,
+   "he": "גרסינן והרי ברכת המזון לאחריו דלית בה",
+   "literal": "we read: but Birkas Hamazon after it, which has no",
+   "note": ""
+  },
+  {
+   "id": "1_1.6",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 40,
+   "to": 47,
+   "he": "מלכות שמים ולשון זה נראה שהוא עיקר",
+   "literal": "kingdom of Heaven; and this version appears to be the main one,",
+   "note": ""
+  },
+  {
+   "id": "1_1.7",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 47,
+   "to": 54,
+   "he": "מדמשני ליה אלא ק\"ש וברכת המזון דאורייתא",
+   "literal": "since he answers him: rather Kriyas Shema and Birkas Hamazon are from the Torah,",
+   "note": ""
+  },
+  {
+   "id": "1_1.8",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 54,
+   "to": 61,
+   "he": "והאי בלאחריו עסקינן ואי ללישנא קמא הא",
+   "literal": "and this deals with after it; and if according to the first version, but",
+   "note": ""
+  },
+  {
+   "id": "1_1.9",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 61,
+   "to": 68,
+   "he": "לא איירי בברכת המזון לאחריו בדאתקפתיה דלהדרי",
+   "literal": "it did not deal with Birkas Hamazon after it in what he challenged, that",
+   "note": ""
+  },
+  {
+   "id": "1_1.10",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 68,
+   "to": 75,
+   "he": "תלמודא עילויה אלא ק\"ש וברכת המזון דאורייתא",
+   "literal": "the Talmud should answer on it: rather Kriyas Shema and Birkas Hamazon are from the Torah",
+   "note": ""
+  },
+  {
+   "id": "1_1.11",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 75,
+   "to": 82,
+   "he": "כו'. ואית דגרסי הכא בלשון קושיא ק\"ש",
+   "literal": "etc. And there are those who read here in the form of a question: Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "1_1.12",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 82,
+   "to": 89,
+   "he": "דרבנן היא אלא ק\"ש דאית בה מלכות",
+   "literal": "is Rabbinic? Rather Kriyas Shema, which has the kingdom",
+   "note": ""
+  },
+  {
+   "id": "1_1.13",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 89,
+   "to": 96,
+   "he": "שמים וברכת המזון דאורייתא לאפוקי תפלה דרבנן",
+   "literal": "of Heaven, and Birkas Hamazon are from the Torah, to exclude Tefillah, which is Rabbinic",
+   "note": ""
+  },
+  {
+   "id": "1_1.14",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 96,
+   "to": 103,
+   "he": "ואין בה מלכות שמים למאן דגרס הכי",
+   "literal": "and has no kingdom of Heaven. According to the one who reads so,",
+   "note": ""
+  },
+  {
+   "id": "1_1.15",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 103,
+   "to": 110,
+   "he": "מפרשינן לקמן בשכבך ובקומך בדברי תורה כתיב:",
+   "literal": "we explain below: \"when you lie down and when you rise\" is written about words of Torah.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כי שם ה' אקרא – כשבא משה",
+   "literal": "\"For the Name of Hashem I will call\" – when Moshe came",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "לפתוח בדברי שירה אמר להם לישראל אני",
+   "literal": "to open with words of song, he said to Yisrael: I",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "אברך תחלה ואתם ענו אחרי אמן כי",
+   "literal": "will bless first, and you answer amen after me; \"for",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "שם ה' אקרא בברכה אתם הבו גודל",
+   "literal": "the Name of Hashem I will call\" with a berachah, \"you give greatness",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 37,
+   "he": "לאלהינו באמן הכי מפרשי לה במסכת יומא (דף לז.):",
+   "literal": "to our God\" with amen; so they explain it in Maseches Yoma (37a).",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "שאינו טעון לפניו – כלומר שלא מצינו",
+   "literal": "That does not require before it – that is to say, we have not found",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "לו מקרא מפורש לברך לפניו:",
+   "literal": "for it an explicit verse to bless before it.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "טעון לאחריו – כדכתיב ואכלת ושבעת וברכת:",
+   "literal": "Requires after it – as it is written \"And you shall eat and be satisfied and bless.\"",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "תורה שטעונה לפניה – כדאמרן:",
+   "literal": "Torah, which requires before it – as we said.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "איכא למפרך – בתרוייהו כשאתה בא ללמוד",
+   "literal": "One can refute – in both: when you come to learn",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "תורה מן המזון איכא למפרך מה למזון",
+   "literal": "Torah from food, one can refute: what of food,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "שכן נהנה וכשאתה בא ללמוד מזון מן",
+   "literal": "for one benefits; and when you come to learn food from",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 30,
+   "he": "התורה איכא למפרך מה לתורה שכן חיי העולם הבא:",
+   "literal": "Torah, one can refute: what of Torah, for it is the life of the World to Come.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "ק\"ש דרבנן – לקמן פריך לה:",
+   "literal": "Kriyas Shema is Rabbinic – below it asks on it.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אמת ויציב דאורייתא היא – שמזכיר בה",
+   "literal": "Emes v'yatziv is from the Torah – for one mentions in it",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "יציאת מצרים דחיובא דאורייתא היא דכתיב למען",
+   "literal": "the Exodus from Egypt, which is an obligation from the Torah, as it is written \"In order",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 22,
+   "he": "תזכר את יום צאתך מארץ מצרים (דברים טז):",
+   "literal": "that you remember the day you went out from the land of Egypt\" (Devarim 16).",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "דאית בה תרתי – יציאת מצרים ומלכות שמים:",
+   "literal": "For it has two – the Exodus from Egypt and the kingdom of Heaven.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "חוזר וקורא ק\"ש – קסבר ק\"ש דאורייתא היא:",
+   "literal": "He goes back and reads Kriyas Shema – he holds Kriyas Shema is from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ולואי שיתפלל אדם כל היום – בהלכות",
+   "literal": "And would that a person pray all day – in the Halachos",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "גדולות פסק הלכה כרבי יוחנן בספק והלכה",
+   "literal": "Gedolos it ruled the halachah is like Rabbi Yochanan in doubt, and the halachah",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "כשמואל בודאי התפלל:",
+   "literal": "is like Shmuel where he certainly prayed.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מהו שיגמרו – את הברכה אם נזכר",
+   "literal": "May they finish – the berachah, if he remembered",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 13,
+   "he": "באמצע הברכה באחת מן הברכות שטעה:",
+   "literal": "in the middle of the berachah, in one of the berachos, that he erred.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "יחיד ויחיד – כשהתפלל תחלה היה יחיד",
+   "literal": "Individual and individual – when he prayed first he was an individual,",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "וכששכח שהתפלל והתחיל להתפלל היה ביחיד:",
+   "literal": "and when he forgot that he prayed and began to pray he was as an individual.",
+   "note": ""
+  }
+ ]
+}

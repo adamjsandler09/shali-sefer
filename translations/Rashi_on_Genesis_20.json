@@ -1,0 +1,1244 @@
+{
+ "ref": "Rashi on Genesis 20",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "ויסע משם אברהם.",
+   "literal": "And Avraham journeyed from there.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 3,
+   "to": 9,
+   "he": "כשראה שחרבו הכרכים ופסקו העוברים והשבים,",
+   "literal": "When he saw that the cities were destroyed and the passersby ceased,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 9,
+   "to": 12,
+   "he": "נסע לו משם.",
+   "literal": "he journeyed from there.",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 12,
+   "to": 15,
+   "he": "ד\"א להתרחק מלוט,",
+   "literal": "Another explanation: to distance himself from Lot,",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 15,
+   "to": 19,
+   "he": "שיצא עליו שם רע,",
+   "literal": "for a bad name had gone out about him,",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 19,
+   "to": 22,
+   "he": "שבא על בנותיו:",
+   "literal": "that he had come upon his daughters.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם. כאן לא נטל רשות אלא",
+   "literal": "And Avraham said. Here he did not take permission, but",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "על כרחה שלא בטובתה,",
+   "literal": "against her will, not with her consent,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 19,
+   "he": "לפי שכבר לקחה לבית פרעה על ידי כן:",
+   "literal": "because she had already been taken to the house of Pharaoh by means of this.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "אל שרה אשתו.",
+   "literal": "El Sarah his wife.",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 3,
+   "to": 6,
+   "he": "על שרה אשתו,",
+   "literal": "About Sarah his wife;",
+   "note": ""
+  },
+  {
+   "id": "1_1.2",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 6,
+   "to": 13,
+   "he": "כיוצא בו אל הלקח ארון וגו' ואל",
+   "literal": "similar to it: \"el the taking of the ark etc., and el",
+   "note": ""
+  },
+  {
+   "id": "1_1.3",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 13,
+   "to": 18,
+   "he": "מות חמיה (שמואל א ד'),",
+   "literal": "the death of her father-in-law\" (Shmuel I 4),",
+   "note": ""
+  },
+  {
+   "id": "1_1.4",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 18,
+   "to": 21,
+   "he": "שניהם בלשון על:",
+   "literal": "both of them in the sense of \"about.\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 3,
+   "he": "לא קרב אליה.",
+   "literal": "He had not come near her.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 3,
+   "to": 11,
+   "he": "המלאך מנעו, כמו שנאמר לא נתתיך לנגע אליה:",
+   "literal": "The angel prevented him, as it is said: \"I did not let you touch her.\"",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "הגוי גם צדיק תהרג.",
+   "literal": "Will You kill a nation even if righteous?",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 4,
+   "to": 9,
+   "he": "אף אם הוא צדיק תהרגנו,",
+   "literal": "Even if he is righteous You will kill him?",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 9,
+   "to": 15,
+   "he": "שמא כך דרכך לאבד האמות חנם?",
+   "literal": "Perhaps so is Your way, to destroy the nations for nothing?",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 15,
+   "to": 21,
+   "he": "כך עשית לדור המבול ולדור הפלגה,",
+   "literal": "So You did to the generation of the Flood and to the generation of the Dispersion;",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "אף אני אומר שהרגתם על לא דבר,",
+   "literal": "I too say that You killed them for nothing,",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 28,
+   "to": 32,
+   "he": "כמו שאתה אומר להרגני:",
+   "literal": "as You say to kill me.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "גם הוא. לרבות עבדים וגמלים וחמרים שלה,",
+   "literal": "She too. To include her servants and camel drivers and donkey drivers;",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "את כלם שאלתי ואמרו לי אחיה הוא:",
+   "literal": "all of them I asked, and they told me: He is her brother.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "בתם לבבי. שלא דמיתי לחטא:",
+   "literal": "In the innocence of my heart. That I did not think to sin.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "ובנקיון כפי. נקי אני מן החטא,",
+   "literal": "And in the cleanness of my palms. I am clean from the sin,",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 6,
+   "to": 9,
+   "he": "שלא נגעתי בה:",
+   "literal": "for I did not touch her.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "ידעתי כי בתם לבבך וגו'.",
+   "literal": "I know that in the innocence of your heart etc.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 5,
+   "to": 12,
+   "he": "אמת שלא דמית מתחלה לחטא אבל נקיון",
+   "literal": "True, that you did not at first think to sin; but cleanness",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 12,
+   "to": 15,
+   "he": "כפים אין כאן:",
+   "literal": "of palms there is not here.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לא נתתיך. לא ממך היה שלא נגעת",
+   "literal": "I did not let you. It was not from you that you did not touch",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "בה, אלא חשכתי אני אותך מחטא ולא",
+   "literal": "her, but I held you back from sin, and I did not",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "נתתי לך כח,",
+   "literal": "give you strength;",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 17,
+   "to": 23,
+   "he": "וכן ולא נתנו אלהים (בראשית ל״א:ז׳),",
+   "literal": "and so \"and God did not let him\" (Bereishit 31:7),",
+   "note": ""
+  },
+  {
+   "id": "5_1.4",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 23,
+   "to": 30,
+   "he": "וכן ולא נתנו אביה לבוא (שופטים ט\"ו):",
+   "literal": "and so \"and her father did not let him come\" (Shoftim 15).",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "השב אשת האיש.",
+   "literal": "Return the man's wife.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 10,
+   "he": "ואל תהא סבור שמא תתגנה בעיניו ולא",
+   "literal": "And do not think that perhaps she has become disgraced in his eyes and he will not",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 10,
+   "to": 16,
+   "he": "יקבלנה או ישנאך ולא יתפלל עליך:",
+   "literal": "accept her, or he will hate you and will not pray for you.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "כי נביא הוא.",
+   "literal": "For he is a prophet.",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 3,
+   "to": 7,
+   "he": "ויודע שלא נגעת בה,",
+   "literal": "And he knows that you did not touch her;",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "לפיכך ויתפלל בעדך (בבא קמא צ\"ב):",
+   "literal": "therefore \"and he will pray on your behalf\" (Bava Kamma 92).",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "מעשים אשר לא יעשו.",
+   "literal": "Deeds that ought not be done.",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 4,
+   "to": 11,
+   "he": "מכה אשר לא הרגלה לבא על בריה",
+   "literal": "A plague that was not accustomed to come upon a creature",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 11,
+   "to": 15,
+   "he": "באה לנו על ידך,",
+   "literal": "has come to us through you:",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 15,
+   "to": 22,
+   "he": "עצירת כל נקבים של זרע ושל קטנים",
+   "literal": "the stopping of all the orifices, of seed and of urine",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 22,
+   "to": 25,
+   "he": "ורעי ואזנים וחטם:",
+   "literal": "and excrement and ears and nose.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "רק אין יראת אלהים.",
+   "literal": "Only there is no fear of God.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 4,
+   "to": 7,
+   "he": "אכסנאי שבא לעיר,",
+   "literal": "A guest who comes to a city,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "על עסקי אכילה ושתיה שואלין אותו או",
+   "literal": "do they ask him about matters of eating and drinking, or",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "על עסקי אשתו שואלין אותו?",
+   "literal": "do they ask him about matters of his wife?",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 19,
+   "to": 24,
+   "he": "אשתך היא או אחותך היא?",
+   "literal": "Is she your wife or is she your sister?",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 24,
+   "to": 27,
+   "he": "(בבא קמא שם):",
+   "literal": "(Bava Kamma there).",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "אחתי בת אבי הוא.",
+   "literal": "My sister, the daughter of my father is she.",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 4,
+   "to": 9,
+   "he": "ובת אב מתרת לבן נח,",
+   "literal": "And a father's daughter is permitted to a descendant of Noach,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 9,
+   "to": 12,
+   "he": "שאין אבהות לגוי,",
+   "literal": "for there is no paternity for a gentile;",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 12,
+   "to": 17,
+   "he": "וכדי לאמת דבריו השיבם כן.",
+   "literal": "and in order to make his words true he answered them so.",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 17,
+   "to": 23,
+   "he": "ואם תאמר והלא בת אחיו היתה?",
+   "literal": "And if you say: but was she not his brother's daughter?",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 23,
+   "to": 28,
+   "he": "בני בנים הרי הן כבנים,",
+   "literal": "Grandchildren are like children,",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "והרי היא בתו של תרח וכך הוא",
+   "literal": "and behold she is the daughter of Terach; and so he",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 43,
+   "he": "אומר ללוט כי אנשים אחים אנחנו (בראשית י״ג:ח׳):",
+   "literal": "says to Lot: \"for we are men, brothers\" (Bereishit 13:8).",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "אך לא בת אמי.",
+   "literal": "But not the daughter of my mother.",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 4,
+   "to": 8,
+   "he": "הרן מאם אחרת היה:",
+   "literal": "Haran was from another mother.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "ויהי כאשר התעו וגו'.",
+   "literal": "And it was when they caused me to wander etc.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 4,
+   "to": 8,
+   "he": "אנקלוס תרגם מה שתרגם;",
+   "literal": "Onkelos translated what he translated;",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 8,
+   "to": 15,
+   "he": "ויש לישבו עוד דבר דבור על אפניו,",
+   "literal": "and one may further settle it, a word spoken according to its manner:",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 15,
+   "to": 22,
+   "he": "כשהוציאני הקב\"ה מבית אבי להיות משוטט ונד",
+   "literal": "when the Holy One, blessed be He, brought me out of my father's house to be roaming and wandering",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 22,
+   "to": 29,
+   "he": "ממקום למקום, ידעתי שאעבר במקום רשעים ואמר",
+   "literal": "from place to place, I knew that I would pass through a place of wicked ones, and I said",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 29,
+   "to": 33,
+   "he": "לה זה חסדך :",
+   "literal": "to her: \"This is your kindness.\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "כאשר התעו. לשון רבים.",
+   "literal": "When they caused to wander. A plural term.",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 4,
+   "to": 11,
+   "he": "ואל תתמה, כי הרבה מקומות לשון אלהות",
+   "literal": "And do not wonder, for in many places a term of Divinity",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 11,
+   "to": 16,
+   "he": "ולשון מרות קרוי בלשון רבים,",
+   "literal": "and a term of authority is called in the plural:",
+   "note": ""
+  },
+  {
+   "id": "12_1.3",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 16,
+   "to": 22,
+   "he": "אשר הלכו אלהים (שמואל ב ז'),",
+   "literal": "\"whom God went\" (Shmuel II 7),",
+   "note": ""
+  },
+  {
+   "id": "12_1.4",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 22,
+   "to": 26,
+   "he": "אלהים חיים (דברים ה'),",
+   "literal": "\"the living God\" (Devarim 5),",
+   "note": ""
+  },
+  {
+   "id": "12_1.5",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 26,
+   "to": 30,
+   "he": "אלהים קדשים (יהושע כ\"ד),",
+   "literal": "\"a holy God\" (Yehoshua 24),",
+   "note": ""
+  },
+  {
+   "id": "12_1.6",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 30,
+   "to": 35,
+   "he": "וכל לשון אדנות לשון רבים;",
+   "literal": "and every term of lordship is plural;",
+   "note": ""
+  },
+  {
+   "id": "12_1.7",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 35,
+   "to": 41,
+   "he": "וכן ויקח אדני יוסף (בראשית ל\"ט),",
+   "literal": "and so \"And the lords of Yosef took\" (Bereishit 39),",
+   "note": ""
+  },
+  {
+   "id": "12_1.8",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 41,
+   "to": 45,
+   "he": "ואדני האדנים (דברים י'),",
+   "literal": "\"and Lord of lords\" (Devarim 10),",
+   "note": ""
+  },
+  {
+   "id": "12_1.9",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 45,
+   "to": 49,
+   "he": "אדני הארץ (בראשית מ\"ב),",
+   "literal": "\"the lords of the land\" (Bereishit 42),",
+   "note": ""
+  },
+  {
+   "id": "12_1.10",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 49,
+   "to": 54,
+   "he": "וכן בעליו עמו (שמות כ\"ב),",
+   "literal": "and so \"its owners are with it\" (Shemot 22),",
+   "note": ""
+  },
+  {
+   "id": "12_1.11",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 54,
+   "to": 58,
+   "he": "והועד בבעליו (שם כ\"א).",
+   "literal": "\"and its owners were warned\" (ibid. 21).",
+   "note": ""
+  },
+  {
+   "id": "12_1.12",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 58,
+   "to": 63,
+   "he": "ואם תאמר מהו לשון התעו?",
+   "literal": "And if you say: what is the term \"hit'u\"?",
+   "note": ""
+  },
+  {
+   "id": "12_1.13",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "כל הגולה ממקומו ואינו מישב קרוי תועה,",
+   "literal": "Anyone exiled from his place and not settled is called \"to'eh,\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.14",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 70,
+   "to": 75,
+   "he": "כמו ותלך ותתע (בראשית כ\"א),",
+   "literal": "like \"and she went and wandered\" (Bereishit 21),",
+   "note": ""
+  },
+  {
+   "id": "12_1.15",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 75,
+   "to": 80,
+   "he": "תעיתי כשה אבד (תהילים קי\"ט),",
+   "literal": "\"I have wandered like a lost sheep\" (Tehillim 119),",
+   "note": ""
+  },
+  {
+   "id": "12_1.16",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 80,
+   "to": 87,
+   "he": "יתעו לבלי אכל (איוב ל\"ח) – יצאו",
+   "literal": "\"they wander without food\" (Iyov 38) – they go out",
+   "note": ""
+  },
+  {
+   "id": "12_1.17",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 87,
+   "to": 90,
+   "he": "ויתעו לבקש אכלם:",
+   "literal": "and wander to seek their food.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "אמרי לי. עלי,",
+   "literal": "Say of me. About me,",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "וכן וישאלו אנשי המקום לאשתו (בראשית כ\"ו),",
+   "literal": "and so \"And the men of the place asked to his wife\" (Bereishit 26),",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 10,
+   "to": 17,
+   "he": "על אשתו, וכן ואמר פרעה לבני ישראל",
+   "literal": "about his wife; and so \"And Pharaoh will say to the children of Israel\"",
+   "note": ""
+  },
+  {
+   "id": "12_2.3",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 17,
+   "to": 23,
+   "he": "(שמות י\"ד), כמו על בני ישראל;",
+   "literal": "(Shemot 14), like \"about the children of Israel\";",
+   "note": ""
+  },
+  {
+   "id": "12_2.4",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 23,
+   "to": 30,
+   "he": "פן יאמרו לי אשה הרגתהו (שופטים ט'):",
+   "literal": "\"lest they say of me: A woman killed him\" (Shoftim 9).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "ויתן לאברהם. כדי שיתפיס ויתפלל עליו:",
+   "literal": "And he gave to Avraham. So that he would be appeased and pray for him.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "הנה ארצי לפניך.",
+   "literal": "Behold my land is before you.",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 3,
+   "to": 10,
+   "he": "אבל פרעה אמר לו הנה אשתך קח",
+   "literal": "But Pharaoh said to him: \"Behold your wife, take",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 10,
+   "to": 13,
+   "he": "ולך, לפי שנתירא,",
+   "literal": "and go,\" because he was afraid,",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 13,
+   "to": 16,
+   "he": "שהמצריים שטופי זמה:",
+   "literal": "for the Mitzrim are steeped in lewdness.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "ולשרה אמר. אבימלך לכבודה כדי לפיסה,",
+   "literal": "And to Sarah he said. Avimelech, for her honor, in order to appease her:",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 6,
+   "to": 11,
+   "he": "הנה עשיתי לך כבוד זה,",
+   "literal": "Behold I have done for you this honor:",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 11,
+   "to": 18,
+   "he": "נתתי ממון לאחיך שאמרת עליו אחי הוא,",
+   "literal": "I gave money to your brother, of whom you said \"he is my brother\";",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 18,
+   "to": 26,
+   "he": "הנה הממון והכבוד הזה לך כסות עינים :",
+   "literal": "behold this money and honor is for you a covering of the eyes.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "לכל אשר אתך.",
+   "literal": "For all who are with you.",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 3,
+   "to": 7,
+   "he": "יכסו עיניהם שלא יקלוך,",
+   "literal": "They will cover their eyes, so that they will not belittle you,",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "שאלו השיבותיך ריקנית,",
+   "literal": "for had I returned you empty-handed,",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 10,
+   "to": 17,
+   "he": "יש להם לומר לאחר שנתעלל בה החזירה;",
+   "literal": "they could say: after he abused her he returned her;",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 17,
+   "to": 22,
+   "he": "עכשו שהצרכתי לבזבז ממון ולפיסך,",
+   "literal": "now that I needed to spend money and to appease you,",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 22,
+   "to": 30,
+   "he": "יודעים יהיו שעל כרחי השיבותיך ועל ידי נס:",
+   "literal": "they will know that against my will I returned you, and by means of a miracle.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "ואת כל. ועם כל באי עולם:",
+   "literal": "And with all. And with all who come into the world.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ונכחת. יהי לך פתחון פה להתוכח ולהראות",
+   "literal": "And you are vindicated. You will have an opening of the mouth to argue and to show",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "דברים נכרים הללו;",
+   "literal": "these evident things;",
+   "note": ""
+  },
+  {
+   "id": "15_3.2",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 10,
+   "to": 17,
+   "he": "ולשון הוכחה בכל מקום ברור דברים ובלע\"ז",
+   "literal": "and the term \"hochachah\" in every place is clarification of matters, and in la'az",
+   "note": ""
+  },
+  {
+   "id": "15_3.3",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 17,
+   "to": 22,
+   "he": "אשפרו\"ביר, ואנקלוס תרגם בפנים אחרים,",
+   "literal": "\"esprover\"; and Onkelos translated it in another way,",
+   "note": ""
+  },
+  {
+   "id": "15_3.4",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 22,
+   "to": 29,
+   "he": "ולשון המקרא כך הוא נופל על התרגום,",
+   "literal": "and the language of the verse falls on the Targum thus:",
+   "note": ""
+  },
+  {
+   "id": "15_3.5",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 29,
+   "to": 36,
+   "he": "הנה לך כסות של כבוד על העינים",
+   "literal": "behold for you a covering of honor upon the eyes,",
+   "note": ""
+  },
+  {
+   "id": "15_3.6",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 36,
+   "to": 42,
+   "he": "שלי ששלטו בך ובכל אשר אתך,",
+   "literal": "mine, which ruled over you and over all who are with you;",
+   "note": ""
+  },
+  {
+   "id": "15_3.7",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "ועל כן תרגמו וחזית יתיך וית כל",
+   "literal": "and therefore he translated \"vechazit yatich vit kol",
+   "note": ""
+  },
+  {
+   "id": "15_3.8",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 49,
+   "to": 57,
+   "he": "דעמך. ויש מ\"א אבל ישוב לשון המקרא פרשתי:",
+   "literal": "de'imich.\" And there is a Midrash Aggadah, but I have explained the settling of the language of the verse.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "וילדו. כתרגומו ואתרוחו,",
+   "literal": "And they gave birth. As its Targum, \"and they were relieved\":",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 3,
+   "to": 6,
+   "he": "נפתחו נקביהם והוציאו,",
+   "literal": "their orifices were opened and they discharged,",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 6,
+   "to": 9,
+   "he": "והיא לדה שלהם:",
+   "literal": "and this is their giving birth.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "בעד כל רחם.",
+   "literal": "Be'ad every womb.",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 3,
+   "to": 6,
+   "he": "כנגד כל פתח:",
+   "literal": "Against every opening.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "על דבר שרה.",
+   "literal": "On the matter of Sarah.",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 3,
+   "to": 8,
+   "he": "על פי דבורה של שרה:",
+   "literal": "By the word of Sarah.",
+   "note": ""
+  }
+ ]
+}

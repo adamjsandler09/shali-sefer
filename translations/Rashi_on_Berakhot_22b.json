@@ -1,0 +1,494 @@
+{
+ "ref": "Rashi on Berakhot 22b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בקילעא – כניסת הבית חדר שלפני הטרקלין",
+   "literal": "In the entrance – the entrance of the house, a room before the great hall,",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "שקורין פורטיג\"ו בלעז:",
+   "literal": "which they call \"portico\" in the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אצטמיד – נתחזקו שבריו ונצמדו כלומר צורך",
+   "literal": "It was joined – its fragments were strengthened and joined, that is to say, there is need",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לנו עוד בו:",
+   "literal": "for us still in it.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "דאמר מר – גבי עשר תקנות בב\"ק בפרק מרובה:",
+   "literal": "For the master said – regarding the ten decrees in Bava Kamma in perek Merubah.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וקא מיפלגי אמוראי – רב דימי ורבין:",
+   "literal": "And Amoraim dispute – Rav Dimi and Ravin.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רבא הלכתא וכו' – אפלוגתא דאמוראי",
+   "literal": "Rava said: the halachah etc. – on the dispute of the Amoraim",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "הוא דפסק רבא דפליגי אליבא דרבנן מיהו",
+   "literal": "it is that Rava ruled, for they dispute according to the Rabbanan; however",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "השתא אנן כרבי יהודה בן בתירא נהגינן",
+   "literal": "now we conduct like Rabbi Yehuda ben Beseira,",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "כדאמר רב נחמן לעיל ורב נחמן בר",
+   "literal": "as Rav Nachman said above, and Rav Nachman bar",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 31,
+   "he": "יצחק בתרא הוה:",
+   "literal": "Yitzchak was later.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לעצמו – לעסוק בתורה לעצמו אבל ללמד",
+   "literal": "For himself – to engage in Torah for himself, but to teach",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "לאחרים מ' סאה:",
+   "literal": "others, forty se'ah.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ור\"י אומר מ' סאה מ\"מ – מ'",
+   "literal": "And Rabbi Yehuda says: forty se'ah from anywhere – forty",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 15,
+   "he": "סאה שאמרו בכל ענין שהן ולקמן מפרש לה:",
+   "literal": "se'ah that they said, in whatever manner they are, and below it explains it.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "חד מהאי זוגא וחד מהאי זוגא –",
+   "literal": "One from this pair and one from that pair –",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "פליגי ארישא בפירושא דמילתא דת\"ק:",
+   "literal": "they dispute on the first part, in the explanation of the matter of the Tanna Kamma.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 4,
+   "he": "אסיפא – דר' יהודה:",
+   "literal": "On the end – of Rabbi Yehuda.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ל\"ש אלא בקרקע – לא תימא מ\"מ",
+   "literal": "They taught only in the ground – do not say \"from anywhere\"",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "דר' יהודה לאכשורי בכלי אתא דאין כשר",
+   "literal": "of Rabbi Yehuda comes to validate in a vessel, for it is not valid",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 23,
+   "he": "אלא מ' סאה בקרקע ולקמן בעי א\"כ מאי מ\"מ:",
+   "literal": "except forty se'ah in the ground; and below it asks: if so, what is \"from anywhere\"?",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לאחרים מ' סאה – והכא נמי",
+   "literal": "But for others, forty se'ah – and here too,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "דלאפוקי אחרים ידי חובתן כלאחרים דמי:",
+   "literal": "to fulfill for others their obligation is like for others.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "דנפול עילואי – לאו דוקא אלא טבלתי במ' סאה:",
+   "literal": "That they fall on me – not precisely, but I immersed in forty se'ah.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לא האי ולא האי – לא הוצרכתי",
+   "literal": "Neither this nor that – I did not need",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "לא לזו ולא לזו שלא ראיתי קרי:",
+   "literal": "either this or that, for I did not see keri.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "טבל – ובירך רגיל היה לעשות כן",
+   "literal": "He immersed – and blessed; he was accustomed to do so,",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "דהו\"ל ללמד אחרים ובשאר ימות השנה לא",
+   "literal": "for he had to teach others; and on the other days of the year he would not",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "היה טובל אלא נותן עליו ט' קבין:",
+   "literal": "immerse, but pour nine kav upon himself.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ולית הלכתא כוותיה – דכי היכי דלעצמו",
+   "literal": "And the halachah is not like him – for just as for himself",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "בנתינה לאחרים נמי בנתינה אי נמי דקיי\"ל",
+   "literal": "with pouring, for others too with pouring; or alternatively, for we hold",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 14,
+   "to": 18,
+   "he": "כרבי יהודה בן בתירא:",
+   "literal": "like Rabbi Yehuda ben Beseira.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' לא יפסיק – תפלתו לגמרי אלא",
+   "literal": "Mishnah: He should not stop – his Tefillah entirely, but",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "יקצר כל ברכה וברכה ואומר כל הברכות בקוצר:",
+   "literal": "shorten each and every berachah, and say all the berachos briefly.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "במים הרעים – מים סרוחים:",
+   "literal": "In bad water – putrid water.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "מי המשרה – ששורים שם הפשתן והקנבוס והם מסריחים:",
+   "literal": "Soaking water – in which they soak flax and hemp, and they stink.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "עד שיתן לתוכן מים – ובגמרא (ד'",
+   "literal": "Until he puts water into them – and in the Gemara (25b)",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "כה:) מפרש כמה מיא רמי ואזיל ומפרש",
+   "literal": "it explains how much water he pours and goes on, and explains",
+   "note": ""
+  },
+  {
+   "id": "13_2.2",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "לה בחסורי מחסרא והכי קתני לא יקרא",
+   "literal": "it with \"it is lacking and thus teaches,\" and thus it teaches: he should not read",
+   "note": ""
+  },
+  {
+   "id": "13_2.3",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "אצל מי רגלים עד שיתן לתוכן מים:",
+   "literal": "near urine until he puts water into them.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "וכמה ירחיק מהם – ממי רגלים:",
+   "literal": "And how far should he distance from them – from urine.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "גמ' מגמגם – במרוצה:",
+   "literal": "Gemara: He stammers – in haste.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "יותר מג' פסוקים – כגון בבית הכנסת",
+   "literal": "More than three verses – such as in the synagogue,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "דאי אפשר לפחות כדתנן (מגילה פ\"ג ד'",
+   "literal": "where it is impossible to do less, as we learned (Megillah third perek",
+   "note": ""
+  },
+  {
+   "id": "14_1.2",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "כג:) הקורא בתורה לא יפחות משלשה פסוקים:",
+   "literal": "23b): one who reads in the Torah should not read less than three verses.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "והתניא לצדדין – א\"צ להלך עד שתהא לאחוריו:",
+   "literal": "But it was taught \"to the sides\" – he need not walk until it is behind him.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "דאפשר – לילך לפניו ילך לפניו עד שתהא לאחוריו:",
+   "literal": "Where it is possible – to go forward, he goes forward until it is behind him.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "לא אפשר – כגון יש נהר לפניו מסתלק לצדדים:",
+   "literal": "Not possible – such as there is a river before him, he moves aside to the sides.",
+   "note": ""
+  }
+ ]
+}

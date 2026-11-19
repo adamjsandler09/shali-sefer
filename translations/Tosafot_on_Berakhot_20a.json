@@ -1,0 +1,544 @@
+{
+ "ref": "Tosafot on Berakhot 20a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שב ואל תעשה שאני - וא\"ת נזיר",
+   "literal": "Sit and do not do is different – and if you will say, a nazir",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "וכ\"ג קום עשה הוא דיטמא למת ותירץ",
+   "literal": "and a Kohen Gadol, it is \"get up and do,\" that he becomes tamei for the dead; and Rashi",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "רש\"י דקרא גלי לן דלאו דלא יטמא",
+   "literal": "answered that the verse revealed to us that the prohibition \"he shall not become tamei\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "לא נאמר גבי מת מצוה ולא נהירא",
+   "literal": "was not said regarding a mes mitzvah; and this is not clear,",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "דא\"כ כל מקום דאמרי' שעשה דוחה ל\"ת",
+   "literal": "for if so, every place that we say a positive commandment pushes aside a negative commandment,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "לקרי שב ואל תעשה וכו' והיאך קרי",
+   "literal": "let it be called sit and do not do etc.; and how does it call",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "ליה דחייה אימא שאינו דחייה דהתם לא",
+   "literal": "it pushing aside? Say that it is not pushing aside, for there the prohibition",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "נאמר הלאו ועוד דהא מילה ותמיד ופסח",
+   "literal": "was not said! And furthermore, circumcision and the Tamid and the Pesach",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 56,
+   "to": 63,
+   "he": "דדחו שבת כדאמרינן פרק אלו דברים (פסחים",
+   "literal": "push aside Shabbos, as we say in perek Eilu Devarim (Pesachim",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 63,
+   "to": 69,
+   "he": "דף סט:) אלמא מקרי שפיר דחייה.",
+   "literal": "69b); evidently it is properly called pushing aside.",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 69,
+   "to": 76,
+   "he": "אלא נראה דמנזיר לא גמרינן דמה לנזיר",
+   "literal": "Rather it appears that from a nazir we do not derive, for what of a nazir,",
+   "note": ""
+  },
+  {
+   "id": "2_0.11",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 76,
+   "to": 83,
+   "he": "שכן ישנו בשאלה וכן מכהן מה לכהן",
+   "literal": "for he is subject to annulment; and so from a kohen: what of a kohen,",
+   "note": ""
+  },
+  {
+   "id": "2_0.12",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 83,
+   "to": 88,
+   "he": "שכן לאו שאינו שוה בכל:",
+   "literal": "for it is a prohibition that is not equal for all.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "זיתים שכבשן בטרפיהן טהורים - פירש הקונטרס",
+   "literal": "Olives that she pickled in their leaves are tahor – Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "כיון דכבשן בקדרה בטלים מתורת יד להביא",
+   "literal": "since she pickled them in a pot, they are nullified from the law of handle to bring",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "טומאה ולא נהירא דא\"כ מאי האי דקאמר",
+   "literal": "tumah; and this is not clear, for if so, what is this that it says",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "עלה שלא נכבשו אלא למראה מה נתינת",
+   "literal": "on it: they were pickled only for appearance – what giving",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "טעם יש דבטלינהו מתורת יד לכך נראה",
+   "literal": "of a reason is there for nullifying them from the law of handle? Therefore it appears",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "לפרש דטהורים משום דאותן עלין לא חשיבי",
+   "literal": "to explain that they are tahor because those leaves are not considered",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "אוכל שאינן ראויין לאכילה אלא ע\"י אותה",
+   "literal": "food, for they are not fit for eating except through that",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 56,
+   "he": "כבישה בקדרה שלא נכבשו אלא למראה כלומר",
+   "literal": "pickling in the pot, for they were pickled only for appearance, that is to say,",
+   "note": ""
+  },
+  {
+   "id": "3_0.8",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 56,
+   "to": 63,
+   "he": "מה שכבש העלין עמהן לא כבשן אלא",
+   "literal": "that he pickled the leaves with them, he pickled them only",
+   "note": ""
+  },
+  {
+   "id": "3_0.9",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 63,
+   "to": 70,
+   "he": "להראות שהזיתים נאים וחדשים ומשום הכי טהורים.",
+   "literal": "to show that the olives are nice and fresh, and therefore they are tahor.",
+   "note": ""
+  },
+  {
+   "id": "3_0.10",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 70,
+   "to": 77,
+   "he": "אבל כבשן להיות ראויין לאכילה משעה שיהו",
+   "literal": "But if he pickled them to be fit for eating, from the time that they will be",
+   "note": ""
+  },
+  {
+   "id": "3_0.11",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 77,
+   "to": 81,
+   "he": "מתוקנין לראיית אכילה טמאים:",
+   "literal": "prepared for the sight of eating, they are tamei.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "תליסר מתיבתא - יש מפרשין תליסר ישיבות",
+   "literal": "Thirteen yeshivos – some explain: thirteen yeshivos",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "יש בנו שבקיאים ותליסר לאו דוקא אלא",
+   "literal": "there are among us that are expert; and thirteen is not precise, but",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "לשון הרגיל בגמ' כמו תליסר (חולין מד:)",
+   "literal": "a common expression in the Gemara, like thirteen (Chullin 44b)",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 26,
+   "he": "זוזי פשיטי ורש\"י פי' בע\"א:",
+   "literal": "plain zuz; and Rashi explained another way.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וקטנים פטורין מק\"ש - פירש הקונטרס קטן",
+   "literal": "And minors are exempt from Kriyas Shema – Rashi explained: a minor",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "שהגיע לחנוך ולא נהירא דהא פ' לולב",
+   "literal": "who reached chinuch; and this is not clear, for in perek Lulav",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 18,
+   "he": "הגזול (סוכה דף מב.)",
+   "literal": "Hagazul (Sukkah 42a)",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 18,
+   "to": 25,
+   "he": "אמרי' קטן היודע לשמור תפילין אביו חייב",
+   "literal": "we say: a minor who knows to guard tefillin, his father is obligated",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 25,
+   "to": 32,
+   "he": "לקנות לו תפילין אלמא כשהגיע לחנוך דשייכי",
+   "literal": "to buy him tefillin; evidently when he reached chinuch, where tefillin pertain",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 32,
+   "to": 39,
+   "he": "ביה תפילין חייב בתפילין ובק\"ש נמי יש",
+   "literal": "to him, he is obligated in tefillin; and in Kriyas Shema too one should",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 39,
+   "to": 46,
+   "he": "לחייבו יותר מסתמא מדאשכחן התם קטן היודע",
+   "literal": "obligate him all the more presumably, since we find there: a minor who knows",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 46,
+   "to": 53,
+   "he": "לדבר אביו מלמדו תורה ופסוק ראשון של",
+   "literal": "to speak, his father teaches him Torah and the first verse of",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 53,
+   "to": 60,
+   "he": "ק\"ש ונראה לר\"ת דמיירי בקטן שלא הגיע",
+   "literal": "Kriyas Shema. And it appears to Rabbeinu Tam that it deals with a minor who has not reached",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 60,
+   "to": 67,
+   "he": "לחנוך ומיהו סיפא דקתני וחייבין בתפלה היה",
+   "literal": "chinuch. However the end, which teaches \"and they are obligated in Tefillah,\" the",
+   "note": ""
+  },
+  {
+   "id": "9_0.10",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 67,
+   "to": 74,
+   "he": "ר\"י ר\"ל דמיירי בקטן שהגיע לחנוך דאי",
+   "literal": "Ri wanted to say that it deals with a minor who reached chinuch, for if",
+   "note": ""
+  },
+  {
+   "id": "9_0.11",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 74,
+   "to": 81,
+   "he": "לא הגיע לא הוו להו לחייבו בתפלה",
+   "literal": "he did not reach, they would not have obligated him in Tefillah;",
+   "note": ""
+  },
+  {
+   "id": "9_0.12",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 81,
+   "to": 88,
+   "he": "ולא נהירא דאם כן לא הוו להו",
+   "literal": "and this is not clear, for if so the minors would not be",
+   "note": ""
+  },
+  {
+   "id": "9_0.13",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 88,
+   "to": 95,
+   "he": "קטנים דומיא דנשים ועבדים שפטורים בכל ענין",
+   "literal": "similar to women and slaves, who are exempt in every case,",
+   "note": ""
+  },
+  {
+   "id": "9_0.14",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 95,
+   "to": 102,
+   "he": "וקטנים אינם פטורים אלא בשלא הגיע ואין",
+   "literal": "and minors are exempt only when he has not reached and does not",
+   "note": ""
+  },
+  {
+   "id": "9_0.15",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 102,
+   "to": 109,
+   "he": "יודע לשמור תפיליו ופי' ר\"ת דודאי איירי",
+   "literal": "know to guard his tefillin. And Rabbeinu Tam explained that certainly it deals",
+   "note": ""
+  },
+  {
+   "id": "9_0.16",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 109,
+   "to": 116,
+   "he": "הכל בקטן שלא הגיע לחנוך וחייבין דסיפא",
+   "literal": "entirely with a minor who has not reached chinuch, and \"they are obligated\" of the end",
+   "note": ""
+  },
+  {
+   "id": "9_0.17",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 116,
+   "to": 123,
+   "he": "קאי אנשים ועבדים לחוד אבל קטנים פטורים",
+   "literal": "refers to women and slaves alone, but minors are exempt",
+   "note": ""
+  },
+  {
+   "id": "9_0.18",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 123,
+   "to": 130,
+   "he": "מכל וכל כיון דלא הגיע לחנוך וא\"ת",
+   "literal": "entirely, since he has not reached chinuch. And if you will say,",
+   "note": ""
+  },
+  {
+   "id": "9_0.19",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 130,
+   "to": 137,
+   "he": "א\"כ אמאי תנא קטנים בהדי נשים ועבדים",
+   "literal": "if so, why did it teach minors together with women and slaves,",
+   "note": ""
+  },
+  {
+   "id": "9_0.20",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 137,
+   "to": 144,
+   "he": "כיון דאין שוין כדפרישית וי\"ל דכן דרך",
+   "literal": "since they are not equal, as I explained? And one can say that so is the way",
+   "note": ""
+  },
+  {
+   "id": "9_0.21",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 144,
+   "to": 151,
+   "he": "התנא לשנות יחד נשים ועבדים וקטנים שלא",
+   "literal": "of the Tanna, to teach together women and slaves and minors who have not",
+   "note": ""
+  },
+  {
+   "id": "9_0.22",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 151,
+   "to": 158,
+   "he": "הגיעו לחנוך כמו נשים ועבדים וקטנים פטורים",
+   "literal": "reached chinuch, like \"women and slaves and minors are exempt",
+   "note": ""
+  },
+  {
+   "id": "9_0.23",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 158,
+   "to": 162,
+   "he": "מסוכה (סוכה דף כח.):",
+   "literal": "from sukkah\" (Sukkah 28a).",
+   "note": ""
+  }
+ ]
+}

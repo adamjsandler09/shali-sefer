@@ -1,0 +1,594 @@
+{
+ "ref": "Rashi on Berakhot 11a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' בשבתך בביתך פרט לעוסק במצוה –",
+   "literal": "Gemara: \"When you sit in your house\" – excluding one occupied with a mitzvah –",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "לקמיה מפרש מאי משמע:",
+   "literal": "further on it explains what implies it:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ובלכתך בדרך פרט לחתן – ואע\"ג דחתן",
+   "literal": "\"And when you walk on the way\" – excluding a chassan – and even though a chassan",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "נמי עוסק במצוה הוא אי לאו קרא",
+   "literal": "too is occupied with a mitzvah, were it not for the extra verse",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "יתירה לא נפקא לן מקרא קמא דכיון",
+   "literal": "we would not derive it from the first verse, for since",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "דעוסק במצוה לא כתיב בקרא בהדיא אלא",
+   "literal": "\"one occupied with a mitzvah\" is not written in the verse explicitly, but",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "מיעוטא בעלמא הוא דקא דרשינן מביתך וממעטינן",
+   "literal": "it is merely an exclusion that we expound from \"your house,\" and we exclude",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "מינה עוסק במלאכת מצוה דאיכא טרדא אבל",
+   "literal": "from it one occupied with the work of a mitzvah, where there is preoccupation; but",
+   "note": ""
+  },
+  {
+   "id": "3_1.6",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "חתן דטרדא דמחשבה בעלמא הוא שמחשב על",
+   "literal": "a chassan, whose preoccupation is merely of thought, that he thinks about",
+   "note": ""
+  },
+  {
+   "id": "3_1.7",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 49,
+   "to": 57,
+   "he": "עסק בתולים אי לאו קרא יתירה לא אתמעוט:",
+   "literal": "the matter of virginity, were it not for the extra verse he would not be excluded:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "הכונס את הבתולה פטור – שטרוד במחשבת בעילת מצוה:",
+   "literal": "One who marries a virgin is exempt – for he is preoccupied with the thought of the mitzvah intimacy:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "מאי משמע – פרט לעוסק במצוה:",
+   "literal": "What implies – excluding one occupied with a mitzvah:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "כי דרך – בשבתך ובלכתך הוקשו לדרך:",
+   "literal": "Like a way – \"when you sit\" and \"when you walk\" are compared to a way:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מי לא עסקינן כו' – כלומר מנלן",
+   "literal": "Are we not dealing, etc. – that is, from where do we know",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דבדרך רשות לחודא איירי קרא הא קרא",
+   "literal": "that the verse deals only with an optional journey? But the verse",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "דרך סתמא כתיב וממילא משתמע נמי מיניה",
+   "literal": "writes \"way\" without qualification, and automatically it is implied from it also",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "דרך מצוה ואפילו הכי אמר רחמנא ליקרי:",
+   "literal": "a journey for a mitzvah, and even so the Merciful One said let him read:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אי משום טרדא – דמחשבה פטרת ליה",
+   "literal": "If because of preoccupation – of thought you exempt him,",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "אפילו טבעה ספינתו נמי:",
+   "literal": "even if his ship sank too:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אלמה אמר רבי אבא – כמו למה",
+   "literal": "Why then did Rabbi Abba say – \"alamah\" is like \"why\";",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אמר אע\"פ שטרוד בצערו חייב בכל המצות",
+   "literal": "he said, even though he is preoccupied with his pain, he is obligated in all the mitzvos",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "חוץ מן התפילין שנאמר בהם פאר ליחזקאל",
+   "literal": "except for tefillin, for \"glory\" is said about them to Yechezkel:",
+   "note": ""
+  },
+  {
+   "id": "9_1.3",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "פארך חבוש עליך וגו' וכיון דבעו פאר",
+   "literal": "\"your glory, bind it upon you,\" etc., and since they require glory,",
+   "note": ""
+  },
+  {
+   "id": "9_1.4",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "ואבל מתגולל בצערו בעפר אין זה פאר:",
+   "literal": "and a mourner rolls in the dust in his pain, this is not glory:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "טריד טרדא דמצוה – וכיון דאנן מיעוט",
+   "literal": "He is preoccupied with the preoccupation of a mitzvah – and since we",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "בעלמא דרשינן פרט לחתן מסתייך אם ממעטת",
+   "literal": "merely expound an exclusion, \"excluding a chassan,\" it is enough for you if you exclude",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 17,
+   "he": "מיניה טרדא דמצוה:",
+   "literal": "from it preoccupation of a mitzvah:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וב\"ה אמרי לך – נהי נמי דקרא",
+   "literal": "And Beis Hillel will tell you – granted, the verse",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "למדרש מיניה פרט לחתן אתא ממילא ש\"מ",
+   "literal": "comes to expound from it \"excluding a chassan\"; automatically learn from it,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "בלכת דידך הוא דמחייבת אלמא בדרך נמי קרי:",
+   "literal": "it is in \"your walking\" that it obligates, evidently on the way too one reads:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עוסקין במלאכתן וקורין – לקמן מוקמינן לה",
+   "literal": "They are occupied with their work and read – below we establish it",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "בפרק שני (ד' טז.):",
+   "literal": "in Perek Two (16a):",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "הטה רבי אלעזר בן עזריה – כב\"ש:",
+   "literal": "Rabbi Elazar ben Azaryah reclined – like Beis Shammai:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "לאחד שאמרו לו זקנך מגודל אמר להם",
+   "literal": "To one whom they told, \"your beard is grown,\" he said to them,",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "יהיה זה כנגד המשחיתים – משל שלך",
+   "literal": "\"let this be against the destroyers\" – your parable",
+   "note": ""
+  },
+  {
+   "id": "14_2.2",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "דומה לאחד שאומרים לו זקנך נאה ומגודל",
+   "literal": "is similar to one whom they tell, \"your beard is beautiful and grown,\"",
+   "note": ""
+  },
+  {
+   "id": "14_2.3",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "והוא אומר להם הואיל וקלסתם אותו אף",
+   "literal": "and he tells them, since you praised it, it",
+   "note": ""
+  },
+  {
+   "id": "14_2.4",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "הוא יהיה כנגד המשחיתים הגדול הזה יהיה",
+   "literal": "too will be against the destroyers; this great one will be",
+   "note": ""
+  },
+  {
+   "id": "14_2.5",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 35,
+   "to": 41,
+   "he": "נתון לתער ולמספרים שאביא עליו ואשחיתנו:",
+   "literal": "given to the razor and to the scissors that I will bring on it, and I will destroy it:",
+   "note": ""
+  },
+  {
+   "id": "14_3.0",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "עכשיו שאני הטתי – הרי אני כמקלס",
+   "literal": "Now that I reclined – I am like one who praises",
+   "note": ""
+  },
+  {
+   "id": "14_3.1",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "את מעשיך שהיית מוטה ואתה נזקפת:",
+   "literal": "your actions, that you were reclining and you straightened up:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ב\"ה נמי אית להו מטין – דבמטין",
+   "literal": "Beis Hillel too have reclining – for with reclining",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "נמי שרו כדאמרינן לעיל מטין וקורין:",
+   "literal": "too they permit, as we said above: they recline and read:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אבל – עכשיו כיון דעד השתא היית",
+   "literal": "But – now, since until now you were",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "זקוף ועכשיו הטית אם לא נזקפתי אני",
+   "literal": "upright and now you reclined, if I do not straighten up,",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 18,
+   "he": "יראו התלמידים ויקבעו הלכה:",
+   "literal": "the students will see and fix the halachah:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "לא קיימת כו' – וכי היכי דעשה",
+   "literal": "You did not fulfill, etc. – and just as one who did",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "כדברי ב\"ה לא עשה ולא כלום לדברי",
+   "literal": "like the words of Beis Hillel did nothing according to the words",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "ב\"ש אף העושה כדברי בית שמאי לא",
+   "literal": "of Beis Shammai, so too one who does like the words of Beis Shammai",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 21,
+   "to": 26,
+   "he": "עשה ולא כלום לדברי ב\"ה:",
+   "literal": "did nothing according to the words of Beis Hillel:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' בשחר מברך שתים וכו' – כדאמר",
+   "literal": "Mishnah: In the morning he makes two berachos, etc. – as it says",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "בברכות ירושלמי שבע ברכות הללו על שם",
+   "literal": "in the Yerushalmi Berakhot: these seven berachos are on account of",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 19,
+   "he": "(תהלים קיט) שבע ביום הללתיך:",
+   "literal": "(Tehillim 119) \"seven times a day I praised You\":",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "אחת ארוכה ואחת קצרה – אשתים לאחריה",
+   "literal": "One long and one short – it refers to the two after it",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 15,
+   "he": "דערבית קאי (נ\"א ארוכה אמת ואמונה קצרה השכיבנו):",
+   "literal": "of Maariv (another version: the long is Emes V'Emunah, the short is Hashkiveinu):",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 3,
+   "he": "לחתום – בברוך:",
+   "literal": "To close – with \"Baruch\":",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "שלא לחתום – כגון ברכת הפירות ומצות:",
+   "literal": "Not to close – such as the berachah on fruits and on mitzvos:",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 9,
+   "he": "גמ' מאי מברך – שתים לפניה דשחר מאי ניהו:",
+   "literal": "Gemara: What does he bless – the two before it of the morning, what are they:",
+   "note": ""
+  }
+ ]
+}

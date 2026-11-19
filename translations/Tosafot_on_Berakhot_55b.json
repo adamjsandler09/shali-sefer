@@ -1,0 +1,84 @@
+{
+ "ref": "Tosafot on Berakhot 55b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שבע זימנין לגזרו עלך - כך הוא",
+   "literal": "Seven times may they decree on you - so is",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "הלחש שבע זימנין לגזרו עלך ויש מפרש",
+   "literal": "the whisper: \"seven times may they decree on you\". And some explain",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "דשבע זימנין צריך לומר חלמא טבא חזאי",
+   "literal": "that seven times one must say \"I saw a good dream\",",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 24,
+   "he": "וכן לענות אחריו.",
+   "literal": "and likewise to answer after him.",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 24,
+   "to": 33,
+   "he": "אבל ר\"י לא היה רגיל לאומרו אלא שלש פעמים:",
+   "literal": "But the Ri was accustomed to say it only three times.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "פותרי חלומות - פירש ר\"י דמזל שעת",
+   "literal": "Interpreters of dreams - the Ri explained that the mazal of the hour",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "הלידה גרים ואין הדבר תלוי בחכמה:",
+   "literal": "of birth causes it, and the matter does not depend on wisdom.",
+   "note": ""
+  }
+ ]
+}

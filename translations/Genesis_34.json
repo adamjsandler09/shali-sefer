@@ -1,0 +1,544 @@
+{
+ "ref": "Genesis 34",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ותצא דינה בתלאה אשר ילדה ליעקב לראות בבנות הארץ",
+   "literal": "And Dinah the daughter of Leah, whom she had borne to Yaakov, went out to see among the daughters of the land.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אתה שכם בןחמור החוי נשיא הארץ",
+   "literal": "And Shechem the son of Chamor the Chivi, the prince of the land, saw her,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "ויקח אתה וישכב אתה ויענה",
+   "literal": "and he took her and lay with her and afflicted her.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "ותדבק נפשו בדינה בתיעקב ויאהב אתהנער וידבר עללב הנער",
+   "literal": "And his soul cleaved to Dinah the daughter of Yaakov, and he loved the maiden, and he spoke upon the heart of the maiden.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר שכם אלחמור אביו לאמר קחלי אתהילדה הזאת לאשה",
+   "literal": "And Shechem said to Chamor his father, saying, Take for me this girl for a wife.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויעקב שמע כי טמא אתדינה בתו ובניו",
+   "literal": "And Yaakov heard that he had defiled Dinah his daughter; and his sons",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "היו אתמקנהו בשדה והחרש יעקב עדבאם",
+   "literal": "were with his cattle in the field, and Yaakov kept silent until they came.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "ויצא חמור אבישכם אליעקב לדבר אתו",
+   "literal": "And Chamor the father of Shechem went out to Yaakov to speak with him.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ובני יעקב באו מןהשדה כשמעם ויתעצבו האנשים",
+   "literal": "And the sons of Yaakov came from the field when they heard, and the men were grieved,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "ויחר להם מאד כינבלה עשה בישראל לשכב",
+   "literal": "and it was very hot to them, for a disgrace he had done in Yisrael, to lie",
+   "note": ""
+  },
+  {
+   "id": "6.2",
+   "unit": "6",
+   "seg": 6,
+   "from": 14,
+   "to": 18,
+   "he": "אתבתיעקב וכן לא יעשה",
+   "literal": "with the daughter of Yaakov, and so it is not done.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "וידבר חמור אתם לאמר שכם בני חשקה",
+   "literal": "And Chamor spoke with them, saying, Shechem my son, his soul",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "נפשו בבתכם תנו נא אתה לו לאשה",
+   "literal": "longs for your daughter; give, please, her to him for a wife.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "והתחתנו אתנו בנתיכם תתנולנו ואתבנתינו תקחו לכם",
+   "literal": "And intermarry with us; your daughters you shall give to us, and our daughters you shall take for yourselves.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ואתנו תשבו והארץ תהיה לפניכם שבו וסחרוה והאחזו בה",
+   "literal": "And with us you shall dwell, and the land shall be before you; dwell and trade in it and take possession in it.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר שכם אלאביה ואלאחיה אמצאחן בעיניכם ואשר",
+   "literal": "And Shechem said to her father and to her brothers, Let me find favor in your eyes, and what",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "תאמרו אלי אתן",
+   "literal": "you say to me I will give.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "הרבו עלי מאד מהר ומתן ואתנה כאשר",
+   "literal": "Increase upon me very much dowry and gift, and I will give as",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "תאמרו אלי ותנולי אתהנער לאשה",
+   "literal": "you say to me; and give me the maiden for a wife.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויענו בנייעקב אתשכם ואתחמור אביו במרמה וידברו",
+   "literal": "And the sons of Yaakov answered Shechem and Chamor his father with deceit, and they spoke,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "אשר טמא את דינה אחתם",
+   "literal": "because he had defiled Dinah their sister.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו אליהם לא נוכל לעשות הדבר הזה",
+   "literal": "And they said to them, We are not able to do this thing,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 15,
+   "he": "לתת אתאחתנו לאיש אשרלו ערלה כיחרפה הוא לנו",
+   "literal": "to give our sister to a man who has a foreskin, for it is a disgrace to us.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "אךבזאת נאות לכם אם תהיו כמנו להמל לכם כלזכר",
+   "literal": "But with this we will consent to you: if you will be like us, to circumcise among you every male.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ונתנו אתבנתינו לכם ואתבנתיכם נקחלנו וישבנו אתכם",
+   "literal": "And we will give our daughters to you, and your daughters we will take for ourselves, and we will dwell with you,",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "והיינו לעם אחד",
+   "literal": "and we will become one people.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואםלא תשמעו אלינו להמול ולקחנו אתבתנו והלכנו",
+   "literal": "And if you will not listen to us to be circumcised, then we will take our daughter and we will go.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וייטבו דבריהם בעיני חמור ובעיני שכם בןחמור",
+   "literal": "And their words were good in the eyes of Chamor and in the eyes of Shechem the son of Chamor.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ולאאחר הנער לעשות הדבר כי חפץ בבתיעקב",
+   "literal": "And the lad did not delay to do the thing, for he desired the daughter of Yaakov;",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "והוא נכבד מכל בית אביו",
+   "literal": "and he was more honored than all the house of his father.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא חמור ושכם בנו אלשער עירם וידברו",
+   "literal": "And Chamor and Shechem his son came to the gate of their city, and they spoke",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "אלאנשי עירם לאמר",
+   "literal": "to the men of their city, saying,",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "האנשים האלה שלמים הם אתנו וישבו בארץ",
+   "literal": "These men are peaceful with us; and let them dwell in the land",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "ויסחרו אתה והארץ הנה רחבתידים לפניהם אתבנתם",
+   "literal": "and trade in it, and the land, behold, it is wide of hands before them; their daughters",
+   "note": ""
+  },
+  {
+   "id": "20.2",
+   "unit": "20",
+   "seg": 20,
+   "from": 14,
+   "to": 19,
+   "he": "נקחלנו לנשים ואתבנתינו נתן להם",
+   "literal": "we will take for ourselves for wives, and our daughters we will give to them.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אךבזאת יאתו לנו האנשים לשבת אתנו להיות",
+   "literal": "But with this the men will consent to us, to dwell with us, to become",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 15,
+   "he": "לעם אחד בהמול לנו כלזכר כאשר הם נמלים",
+   "literal": "one people: when every male among us is circumcised, as they are circumcised.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "מקנהם וקנינם וכלבהמתם הלוא לנו הם אך",
+   "literal": "Their cattle and their possessions and all their animals, will they not be ours? Only",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "נאותה להם וישבו אתנו",
+   "literal": "let us consent to them, and they will dwell with us.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "וישמעו אלחמור ואלשכם בנו כליצאי שער עירו",
+   "literal": "And they listened to Chamor and to Shechem his son, all who went out of the gate of his city,",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 12,
+   "he": "וימלו כלזכר כליצאי שער עירו",
+   "literal": "and every male was circumcised, all who went out of the gate of his city.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי ביום השלישי בהיותם כאבים ויקחו שניבנייעקב",
+   "literal": "And it was on the third day, when they were in pain, and two of the sons of Yaakov took,",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "שמעון ולוי אחי דינה איש חרבו ויבאו",
+   "literal": "Shimon and Levi, the brothers of Dinah, each man his sword, and they came",
+   "note": ""
+  },
+  {
+   "id": "24.2",
+   "unit": "24",
+   "seg": 24,
+   "from": 14,
+   "to": 18,
+   "he": "עלהעיר בטח ויהרגו כלזכר",
+   "literal": "upon the city securely, and they killed every male.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ואתחמור ואתשכם בנו הרגו לפיחרב ויקחו אתדינה",
+   "literal": "And Chamor and Shechem his son they killed by the mouth of the sword, and they took Dinah",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 10,
+   "he": "מבית שכם ויצאו",
+   "literal": "from the house of Shechem and went out.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 9,
+   "he": "בני יעקב באו עלהחללים ויבזו העיר אשר טמאו אחותם",
+   "literal": "The sons of Yaakov came upon the slain, and they plundered the city, because they had defiled their sister.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 8,
+   "he": "אתצאנם ואתבקרם ואתחמריהם ואת אשרבעיר ואתאשר בשדה לקחו",
+   "literal": "Their sheep and their cattle and their donkeys, and that which was in the city and that which was in the field, they took.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 8,
+   "he": "ואתכלחילם ואתכלטפם ואתנשיהם שבו ויבזו ואת כלאשר בבית",
+   "literal": "And all their wealth and all their little ones and their wives they captured and plundered, and all that was in the house.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב אלשמעון ואללוי עכרתם אתי להבאישני",
+   "literal": "And Yaakov said to Shimon and to Levi, You have troubled me, to make me odious",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "בישב הארץ בכנעני ובפרזי ואני מתי מספר",
+   "literal": "among the inhabitant of the land, among the Canaani and among the Perizzi; and I am men of number,",
+   "note": ""
+  },
+  {
+   "id": "29.2",
+   "unit": "29",
+   "seg": 29,
+   "from": 14,
+   "to": 20,
+   "he": "ונאספו עלי והכוני ונשמדתי אני וביתי",
+   "literal": "and they will gather against me and strike me, and I will be destroyed, I and my house.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמרו הכזונה יעשה אתאחותנו {פ}",
+   "literal": "And they said, As a harlot shall he treat our sister?",
+   "note": ""
+  }
+ ]
+}

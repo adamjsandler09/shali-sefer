@@ -1,0 +1,294 @@
+{
+ "ref": "Sforno on Genesis 7",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "כי אותך ראיתי צדיק.",
+   "literal": "For you I have seen righteous.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 4,
+   "to": 11,
+   "he": "לא ביתך, לפיכך אתה וכל ביתך ,",
+   "literal": "Not your household; therefore \"you and all your household,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 11,
+   "to": 15,
+   "he": "כי בשבילך בלבד אמלטם:",
+   "literal": "for on account of you alone I will save them.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "הטהורה. שהיו אז כלם כשרים להקרבה,",
+   "literal": "The pure. That they were then all fit for offering,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 6,
+   "to": 11,
+   "he": "כמו שהזכירו רבותינו זכרונם לברכה,",
+   "literal": "as our Rabbis of blessed memory mentioned,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 11,
+   "to": 19,
+   "he": "וכמו כן בסגלת מזונה על הפך \"ונטמתם בם\".",
+   "literal": "and likewise in the property of its food, the opposite of \"and you become impure by them.\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "ותלך התיבה. בדחית התגבורת הבאה מלמטה.",
+   "literal": "And the ark went. By the pushing of the surge that came from below.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "וימח את כל היקום.",
+   "literal": "And He wiped out all the existence.",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 4,
+   "to": 7,
+   "he": "של בעלי חיים,",
+   "literal": "Of living creatures,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "לא עשבים וצמחים,",
+   "literal": "not herbs and plants,",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 10,
+   "to": 17,
+   "he": "כמו שבאר באמרו מאדם ו עד בהמה",
+   "literal": "as it explained in saying \"from man to cattle,",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 17,
+   "to": 23,
+   "he": "עד רמש ועד עוף השמים :",
+   "literal": "to creeping thing and to the bird of the heavens.\"",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "וימחו מן הארץ.",
+   "literal": "And they were wiped out from the earth.",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 3,
+   "to": 7,
+   "he": "שם ושאר ונין ונכד.",
+   "literal": "Name and remnant, and offspring and descendant.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 5,
+   "he": "ויגברו כו' חמשים ומאת יום.",
+   "literal": "And they prevailed etc. a hundred and fifty days.",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 5,
+   "to": 12,
+   "he": "מיום התחלת הגשם גברו עד תם חמשים",
+   "literal": "From the day of the start of the rain they prevailed until the completion of a hundred",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 12,
+   "to": 19,
+   "he": "ומאת יום. מתחלת הגשם שהיה בשבעה עשר",
+   "literal": "and fifty days. From the start of the rain, which was on the seventeenth",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 19,
+   "to": 26,
+   "he": "לחדש השני ושלמו בשבעה עשר לחדש השביעי",
+   "literal": "of the second month, and they were completed on the seventeenth of the seventh month,",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 26,
+   "to": 33,
+   "he": "שהיו המאה וחמשים יום חמשה חדשים שלמים,",
+   "literal": "for the hundred and fifty days were five complete months,",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 33,
+   "to": 40,
+   "he": "ואז נחה התבה שלא היה שום תגברת",
+   "literal": "and then the ark rested, for there was no surge",
+   "note": ""
+  },
+  {
+   "id": "23_0.6",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 40,
+   "to": 47,
+   "he": "דוחה. כי אמנם מיום התחלת הגשם התחיל",
+   "literal": "pushing. For indeed from the day of the start of the rain there began",
+   "note": ""
+  },
+  {
+   "id": "23_0.7",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 47,
+   "to": 54,
+   "he": "התגברת מלמטה, כאמרו נבקעו כל מעינות תהום",
+   "literal": "the surge from below, as it says \"all the fountains of the great deep",
+   "note": ""
+  },
+  {
+   "id": "23_0.8",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 54,
+   "to": 61,
+   "he": "רבה . אמנם לא התחילה התבה ללכת",
+   "literal": "were split.\" However, the ark did not begin to go",
+   "note": ""
+  },
+  {
+   "id": "23_0.9",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 61,
+   "to": 68,
+   "he": "על פני המים עד שהיו המים כל",
+   "literal": "upon the face of the waters until the waters were so",
+   "note": ""
+  },
+  {
+   "id": "23_0.10",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 68,
+   "to": 74,
+   "he": "כך גבוהים שהתבה רמה מעל הארץ,",
+   "literal": "high that the ark was raised above the earth,",
+   "note": ""
+  },
+  {
+   "id": "23_0.11",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 74,
+   "to": 81,
+   "he": "וכאשר שלמו ימי הגשם היה תגברת מלמטה",
+   "literal": "and when the days of the rain were completed there was a surge from below",
+   "note": ""
+  },
+  {
+   "id": "23_0.12",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 81,
+   "to": 88,
+   "he": "בלבד נמשך עד מלאת מאה וחמשים יום,",
+   "literal": "only, continuing until the fullness of a hundred and fifty days,",
+   "note": ""
+  },
+  {
+   "id": "23_0.13",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 88,
+   "to": 96,
+   "he": "ואז בנוח התגברת הדוחה את התבה נחה התבה.",
+   "literal": "and then, when the surge pushing the ark rested, the ark rested.",
+   "note": ""
+  }
+ ]
+}

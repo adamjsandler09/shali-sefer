@@ -1,0 +1,314 @@
+{
+ "ref": "Tosafot on Berakhot 40b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי יוחנן אמר אפי' פת ויין -",
+   "literal": "And Rabbi Yochanan said: even bread and wine -",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "וכן הלכה דרב ור' יוחנן הלכה כר'",
+   "literal": "and so is the halacha, for between Rav and Rabbi Yochanan the halacha is like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 23,
+   "he": "יוחנן וכ\"ש לגבי רב הונא שהיה תלמידו של רב:",
+   "literal": "Yochanan, and all the more so regarding Rav Huna, who was a student of Rav:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "נימא רב הונא כר' יוסי - וא\"ת",
+   "literal": "Shall we say Rav Huna is like Rabbi Yosi - and if you will say:",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "היכי מצי סובר רב הונא כר' יוסי",
+   "literal": "how can Rav Huna hold like Rabbi Yosi?",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "הא רב הונא מודה בשאר דברים חוץ",
+   "literal": "But Rav Huna agrees regarding other things, except",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "מפת ויין שאם אמר שהכל דיצא ואילו",
+   "literal": "bread and wine, that if he said \"shehakol\" he fulfilled; whereas",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "ר' יוסי סבר דלא יצא דכל המשנה",
+   "literal": "Rabbi Yosi holds that he did not fulfill, for \"whoever changes",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "ממטבע כו' וי\"מ דמצי למימר דאפי' ר'",
+   "literal": "from the formula\" etc. And some explain that he can say that even Rabbi",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "יוסי לא קאמר לא יצא אלא בברוך",
+   "literal": "Yosi said \"he did not fulfill\" only with \"Blessed is",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "המקום שאינה ברכה כלל אבל בשהכל מודה:",
+   "literal": "the Omnipresent,\" which is not a bracha at all, but with \"shehakol\" he agrees:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אמר אביי כוותיה דרב מסתברא כו' -",
+   "literal": "Abaye said: it is reasonable like Rav etc. -",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "י\"מ דמסתברא ברייתא כוותיה ומיהו רב אלפס",
+   "literal": "some explain that the baraita is reasonable like him. However Rav Alfas",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "פסק כר' יוחנן וכן פסק ר\"י דכל",
+   "literal": "ruled like Rabbi Yochanan, and so the Ri ruled, that any",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "ברכה שאין בה מלכות שמים אינה ברכה",
+   "literal": "bracha that does not have in it the kingship of Heaven is not a bracha;",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "ולכך היה אומר ר\"י שאם היה מדלג",
+   "literal": "and therefore the Ri would say that if he skipped",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "מלכות של ברכת המוציא שצריך לחזור ולברך",
+   "literal": "the kingship of the bracha of HaMotzi, he must go back and bless,",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "ואפי' דלג תיבת העולם בלבד דמלך לבד",
+   "literal": "and even if he skipped the word \"ha'olam\" alone, for \"King\" alone",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 49,
+   "to": 56,
+   "he": "אינו מלכות וברכות של שמונה עשרה אין",
+   "literal": "is not kingship. And the brachos of Shemoneh Esrei do not have",
+   "note": ""
+  },
+  {
+   "id": "9_0.8",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 56,
+   "to": 63,
+   "he": "בהן מלכות דאינן באין בפתיחה ובחתימה אין",
+   "literal": "kingship in them, for they do not come with an opening, and in the conclusion",
+   "note": ""
+  },
+  {
+   "id": "9_0.9",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 63,
+   "to": 70,
+   "he": "שייך מלכות אבל אלהי אברהם הוי כמו",
+   "literal": "kingship does not apply; but \"God of Avraham\" is like",
+   "note": ""
+  },
+  {
+   "id": "9_0.10",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 70,
+   "to": 77,
+   "he": "מלכות דאברהם אבינו המליך הקב\"ה על כל",
+   "literal": "kingship, for Avraham Avinu made the Holy One, Blessed is He, King over the whole",
+   "note": ""
+  },
+  {
+   "id": "9_0.11",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 77,
+   "to": 84,
+   "he": "העולם שהודיע מלכותו ומעין שבע דמצלי בשבת",
+   "literal": "world, for he made known His kingship. And \"Me'ein Sheva,\" which one prays on Shabbos,",
+   "note": ""
+  },
+  {
+   "id": "9_0.12",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 84,
+   "to": 91,
+   "he": "הואיל ויש בה האל הקדוש שאין כמוהו",
+   "literal": "since it has in it \"the holy God, there is none like Him,\"",
+   "note": ""
+  },
+  {
+   "id": "9_0.13",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 91,
+   "to": 98,
+   "he": "היינו כמו מלכות כמו שמע ישראל ה'",
+   "literal": "that is like kingship, like \"Shema Yisrael, Hashem",
+   "note": ""
+  },
+  {
+   "id": "9_0.14",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 98,
+   "to": 105,
+   "he": "אלהינו ה' אחד דהוי במקום מלכות ולפי",
+   "literal": "our God, Hashem is One,\" which is in place of kingship. And according to",
+   "note": ""
+  },
+  {
+   "id": "9_0.15",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 105,
+   "to": 112,
+   "he": "מה דפרישית דכל היכא דכתיב אלהי אברהם",
+   "literal": "what I explained, that wherever \"God of Avraham\" is written",
+   "note": ""
+  },
+  {
+   "id": "9_0.16",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 112,
+   "to": 119,
+   "he": "הוי כמו מלכות ניחא ולר' יוחנן לא",
+   "literal": "it is like kingship, it works well. And according to Rabbi Yochanan it is not",
+   "note": ""
+  },
+  {
+   "id": "9_0.17",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 119,
+   "to": 126,
+   "he": "קשיא דלא תני מלכותך דאטו כרוכלא כל",
+   "literal": "difficult that it does not teach \"Your kingship,\" for is it like a peddler, all",
+   "note": ""
+  },
+  {
+   "id": "9_0.18",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 126,
+   "to": 129,
+   "he": "האי לימני וליזיל:",
+   "literal": "this should he count and go on:",
+   "note": ""
+  }
+ ]
+}

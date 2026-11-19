@@ -1,0 +1,524 @@
+{
+ "ref": "Rashi on Berakhot 53b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "לא יאותו ממש – שאפילו לא נהנה",
+   "literal": "Not \"they benefit\" literally – for even if he did not benefit",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ממנו מברכין עליו ומאי עד שיאותו עד",
+   "literal": "from it, one blesses over it; and what is \"until they benefit\"? Until",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "שיהא אורו ראוי ליהנות ממנו לעומדים סמוך",
+   "literal": "its light is fit to benefit from for those standing near",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 30,
+   "he": "לו ואז מברכים עליו אפי' הרחוקים ממנו ובלבד שיראוהו:",
+   "literal": "it, and then one blesses over it, even those far from it, provided that they see it.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "בפנס – בעששית:",
+   "literal": "In a lamp – in a lantern.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "יאותו ממש – עומד בסמוך:",
+   "literal": "They benefit literally – he stands nearby.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "וכמה – הוא צריך להיות בסמוך:",
+   "literal": "And how much – must he be nearby?",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "מלוזמא – משקל:",
+   "literal": "Meluzma – a weight.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "רב יהודה – היה מברך על אור",
+   "literal": "Rav Yehuda – would bless on the light",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "שבבית אדא דיילא ורחוק מביתו היה רב",
+   "literal": "that was in the house of Adda the attendant, and it was far from his house; Rav",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 19,
+   "he": "יהודה לטעמיה דלא בעי סמוך:",
+   "literal": "Yehuda follows his reasoning, that he does not require nearby.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "רבא מברך אדבי גוריא בר חמא –",
+   "literal": "Rava blessed on that of the house of Guria bar Chama –",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 15,
+   "he": "סמוך לביתו היה רבא לטעמיה דאמר סמוך בעינן:",
+   "literal": "it was near his house; Rava follows his reasoning, for he said we require nearby.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אין מחזרין על האור – אם אין",
+   "literal": "One does not search for the light – if he does not",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "לו אור א\"צ לחזר אחריו:",
+   "literal": "have light, he need not search for it.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "חד עבד בשוגג כב\"ש – אע\"פ ששגג",
+   "literal": "One acted unwittingly like Beis Shammai – even though he erred",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "ונעקר מן המקום ע\"י שכחה החמיר על",
+   "literal": "and was uprooted from the place through forgetting, he was stringent on",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 20,
+   "he": "עצמו כב\"ש וחזר למקום שאכל וברך:",
+   "literal": "himself like Beis Shammai and returned to the place where he ate and blessed.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "חד עבד במזיד – נעקר ממקום שאכל",
+   "literal": "One acted deliberately – he was uprooted from the place where he ate",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "במזיד כדי לברך במקום אחר שהוצרך לילך:",
+   "literal": "deliberately, in order to bless in another place where he needed to go.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "אנשאי יונה דדהבא – שכחתי יונה של זהב:",
+   "literal": "I forgot a dove of gold – I forgot a dove of gold.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "יונה אינה נצולת אלא בכנפיה – או",
+   "literal": "A dove is saved only by its wings – either",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "בורחת או נלחמת בראשי אגפיה:",
+   "literal": "it flees or it fights with the tips of its wings.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "אכילה מרובה – ד' מילין:",
+   "literal": "Much eating – four mil.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "בא להם יין אחר המזון – הא",
+   "literal": "Wine came to them after the meal – this",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "פריש לה בגמרא בריש פרקין לב\"ש אין",
+   "literal": "is explained in the Gemara at the beginning of our chapter: for Beis Shammai",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "ברכת המזון טעונה כוס ולב\"ה טעונה כוס:",
+   "literal": "Birkas HaMazon does not require a cup, and for Beis Hillel it requires a cup.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "היכי נפיק – קס\"ד באחד מן המסובין עסקינן במתני':",
+   "literal": "How does he fulfill – it entered our mind that we deal in the Mishnah with one of those reclining.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "חטוף ובריך – כשמושיטין כוס של ברכה",
+   "literal": "Grab and bless – when they hand over the cup of bracha,",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 12,
+   "he": "הוי מחזר שיתנהו לך ותברך:",
+   "literal": "try that they give it to you and you bless.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "במשמע – העונה והמברך במשמע קומו ברכו",
+   "literal": "Is included – the one answering and the one blessing are included: \"Rise, bless",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "את ה' אלהיכם בס' עזרא (נחמיה ט׳:ה׳)",
+   "literal": "Hashem your God\" in the book of Ezra (Nechemiah 9:5),",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "ואומר ויברכו שם כבודך והיא עניית אמן",
+   "literal": "and it says \"and they shall bless Your glorious Name\", and this is the answering of Amen",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 27,
+   "he": "שבמקדש במסכת תענית (פ\"ב דף טז:",
+   "literal": "in the Mikdash; in Maseches Taanis (chapter 2, page 16b,",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 27,
+   "to": 31,
+   "he": "ולקמן ברכות דף סג.)",
+   "literal": "and below Berakhot 63a)",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 31,
+   "to": 38,
+   "he": "מפרש קומו ברכו בתחלת ברכה ויברכו שם",
+   "literal": "it explains \"Rise, bless\" at the start of the bracha, and \"and they shall bless Your",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 38,
+   "to": 47,
+   "he": "כבודך (נחמיה ט׳:ה׳) במקום עניית אמן שבמקדש אומר בשכמל\"ו:",
+   "literal": "glorious Name\" (Nechemiah 9:5) in place of answering Amen; in the Mikdash one says \"Baruch shem kevod malchuso l'olam va'ed\".",
+   "note": ""
+  },
+  {
+   "id": "28_1.0",
+   "unit": "28_1",
+   "seg": 28,
+   "from": 0,
+   "to": 5,
+   "he": "שממהרין למברך – ליתן שכר:",
+   "literal": "That they hurry for the one blessing – to give reward.",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "אחר תינוקות – כשלומדים ברכות מפי רבן:",
+   "literal": "After children – when they learn brachos from the mouth of their teacher.",
+   "note": ""
+  },
+  {
+   "id": "29_1.0",
+   "unit": "29_1",
+   "seg": 29,
+   "from": 0,
+   "to": 9,
+   "he": "הואיל ולהתלמד עשויין – שאין מתכוונים לברך אלא ללמד:",
+   "literal": "Since they are made for learning – for they do not intend to bless but to learn.",
+   "note": ""
+  },
+  {
+   "id": "29_2.0",
+   "unit": "29_2",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "אבל בעידן מפטרייהו – כשאומרים ההפטרה ומברכין",
+   "literal": "But at the time of their haftarah – when they say the haftarah and bless",
+   "note": ""
+  },
+  {
+   "id": "29_2.1",
+   "unit": "29_2",
+   "seg": 29,
+   "from": 7,
+   "to": 12,
+   "he": "בתורה ובנביא עוני' אחריהן אמן:",
+   "literal": "on the Torah and on the Navi, one answers Amen after them.",
+   "note": ""
+  },
+  {
+   "id": "30_0.0",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "שמן מעכב את הברכה – שמן שהיו",
+   "literal": "Oil holds up the bracha – oil that they were",
+   "note": ""
+  },
+  {
+   "id": "30_0.1",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "רגילין להביא בסוף הסעודה לסוך אחר הסעודה",
+   "literal": "accustomed to bring at the end of the meal to smear after the meal",
+   "note": ""
+  },
+  {
+   "id": "30_0.2",
+   "unit": "30_0",
+   "seg": 30,
+   "from": 14,
+   "to": 22,
+   "he": "את הידים אחר מים אחרונים להעביר את זוהמתן:",
+   "literal": "the hands after the last waters, to remove their grease.",
+   "note": ""
+  },
+  {
+   "id": "30_1.0",
+   "unit": "30_1",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "מעכב את הברכה – שאסור לזמן עד",
+   "literal": "Holds up the bracha – for it is forbidden to make a zimun until",
+   "note": ""
+  },
+  {
+   "id": "30_1.1",
+   "unit": "30_1",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "שיובא וכן לענין שמעכב ברכות כל דבר",
+   "literal": "it is brought; and likewise regarding that it holds up brachos, anything",
+   "note": ""
+  },
+  {
+   "id": "30_1.2",
+   "unit": "30_1",
+   "seg": 30,
+   "from": 14,
+   "to": 23,
+   "he": "הבא בקנוח סעודה שמותר לאכלו בלא ברכה עד שיסכוהו:",
+   "literal": "that comes at the end of the meal, which is permitted to eat without a bracha, until they smear it.",
+   "note": ""
+  },
+  {
+   "id": "30_2.0",
+   "unit": "30_2",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "שמן טוב – שיש בו בשמים מעכב",
+   "literal": "Good oil – that has spices in it, holds up",
+   "note": ""
+  },
+  {
+   "id": "30_2.1",
+   "unit": "30_2",
+   "seg": 30,
+   "from": 7,
+   "to": 12,
+   "he": "את הברכה למי שרגיל בו:",
+   "literal": "the bracha for one who is accustomed to it.",
+   "note": ""
+  },
+  {
+   "id": "32_0.0",
+   "unit": "32_0",
+   "seg": 32,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך אלו דברים",
+   "literal": "We will return to you, Eilu Devarim.",
+   "note": ""
+  }
+ ]
+}

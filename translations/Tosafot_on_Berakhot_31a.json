@@ -1,0 +1,424 @@
+{
+ "ref": "Tosafot on Berakhot 31a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אייתי כסא דזוגיתא חיורתא - מכאן נהגו",
+   "literal": "He brought a cup of white glass - from here they were accustomed",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "לשבר זכוכית בנשואין:",
+   "literal": "to break glass at weddings:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "המקיז דם בבהמת קדשים וכו' - וקשה",
+   "literal": "One who lets blood from an animal of kodashim etc. - and it is difficult,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "דאמר בפ\"ג דע\"ז (דף מד.)",
+   "literal": "for it says in the third chapter of Avodah Zarah (44a)",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 12,
+   "to": 19,
+   "he": "גבי דמים חיצונים ודמים פנימיים של קרבנות",
+   "literal": "regarding the outer bloods and the inner bloods of offerings:",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 19,
+   "to": 26,
+   "he": "אלו ואלו נמכרים לגננים לזבל אלמא דאין",
+   "literal": "these and those are sold to gardeners for fertilizer; evidently one does not",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 26,
+   "to": 33,
+   "he": "מועלין בהן וי\"ל דהתם היינו לאחר זריקת",
+   "literal": "commit me'ilah with them. And one can say that there it is after the sprinkling",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 33,
+   "to": 41,
+   "he": "דמים וכבר נתכפרו בעלים מה שאין כן הכא:",
+   "literal": "of the blood, and the owners have already been atoned, which is not so here:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "רבנן עבדי כמתניתין - וכותייהו קי\"ל ולכן",
+   "literal": "The Rabbanan did like our Mishnah - and like them we hold; and therefore",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אין מתפללין מתוך קלות ראש ושחוק אלא",
+   "literal": "they do not pray out of lightheadedness and laughter, but",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "מתוך כובד ראש ושמחה של מצוה כגון",
+   "literal": "out of heaviness of head and joy of a mitzvah, such as",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "שעסק בדברי תורה ולכן נהגו לומר פסוקי",
+   "literal": "that he engaged in words of Torah; and therefore they were accustomed to say Pesukei",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 32,
+   "he": "דזמרה ואשרי קודם תפלה:",
+   "literal": "D'Zimrah and Ashrei before Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "רב אשי עביד כברייתא - ירושלמי לא",
+   "literal": "Rav Ashi did like the baraita - the Yerushalmi: he should not",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "יעמוד ויתפלל אלא מתוך דבר הלכה א\"ר",
+   "literal": "stand and pray except out of a matter of halachah; Rabbi",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 22,
+   "he": "ירמיה העוסק בצרכי צבור כעוסק בדברי תורה דמי:",
+   "literal": "Yirmiyah said: one who engages in the needs of the congregation is like one who engages in words of Torah:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "שכן מצינו בנביאים הראשונים שסיימו דבריהם בדברי",
+   "literal": "For so we find with the early prophets, that they concluded their words with words",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "שבח ותנחומין - ומקשה בירושלמי חוץ מירמיה",
+   "literal": "of praise and consolation - and it asks in the Yerushalmi: except for Yirmiyah",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "וכו' והא כתיב כי אם מאס מאסתנו",
+   "literal": "etc., but it is written \"for if You have utterly rejected us\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "(איכה ה׳:כ״ב) מיהו מההוא קראי דסוף תרי",
+   "literal": "(Eichah 5:22). However, from those verses at the end of Trei",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "עשר וקהלת לא פריך מידי שחושבו בטוב",
+   "literal": "Asar and Koheles it asks nothing, for it considers them as good,",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 41,
+   "he": "בדברי תנחומין ולא מיירי בפורענות דישראל:",
+   "literal": "as words of consolation, and they do not speak of the punishment of Yisrael:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ומוצאו בזוית אחרת - תימה דאמר לקמן",
+   "literal": "And he finds him in another corner - it is astonishing, for it says later",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "(ברכות דף לד.)",
+   "literal": "(Berakhot 34a):",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 10,
+   "to": 17,
+   "he": "הבא לשחות בסוף כל ברכה וברכה מלמדין",
+   "literal": "one who comes to bow at the end of each and every berachah, they teach",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 17,
+   "to": 24,
+   "he": "אותו שלא ישחה ותירץ הר\"ר יוסף דהכא",
+   "literal": "him not to bow. And Rabbi Yosef answered that here",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 24,
+   "to": 31,
+   "he": "מיירי בתחנונים שהיה אומר אחר י\"ח ברכות",
+   "literal": "it speaks of supplications that he would say after the eighteen berachos;",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 31,
+   "to": 38,
+   "he": "ולא נהירא דהא מי\"ח קאמר ונראה להר\"י",
+   "literal": "and it is not clear, for it says \"from the eighteen.\" And it seems to the Ri",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 38,
+   "to": 45,
+   "he": "דודאי בסוף כל ברכה אסור לשחות אבל",
+   "literal": "that certainly at the end of each berachah it is forbidden to bow, but",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 45,
+   "to": 52,
+   "he": "באמצע הברכה מיהא מותר לשחות ובהכי מיירי",
+   "literal": "in the middle of the berachah at least it is permitted to bow, and with this it speaks",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 52,
+   "to": 59,
+   "he": "הכא וכשהיה מגיע לסוף הברכה היה זוקף",
+   "literal": "here, and when he would reach the end of the berachah he would straighten up.",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 59,
+   "to": 66,
+   "he": "ולכך נהגו העולם בראש השנה וביום הכפורים",
+   "literal": "And therefore the world was accustomed, on Rosh Hashanah and on Yom Kippur,",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 66,
+   "to": 73,
+   "he": "שמתפללין זכרנו ובכן תן ותמלוך ששוחים כשמגיעים",
+   "literal": "when they pray Zochreinu and U'vchen Ten and V'Simloch, that they bow when they reach",
+   "note": ""
+  },
+  {
+   "id": "17_0.11",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 73,
+   "to": 80,
+   "he": "לפסוקים ובסוף ברכה זוקפין שאין לשחות בסוף",
+   "literal": "the verses, and at the end of the berachah they straighten up, for one should not bow at the end",
+   "note": ""
+  },
+  {
+   "id": "17_0.12",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 80,
+   "to": 84,
+   "he": "ברכות אלא היכא דתקון:",
+   "literal": "of berachos except where they enacted:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "מכאן ששכור אסור להתפלל - ירושלמי במסכת",
+   "literal": "From here that a drunk person is forbidden to pray - the Yerushalmi in Maseches",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "תרומות פרק קמא רבי זירא בעי קמיה",
+   "literal": "Terumos, first chapter: Rabbi Zeira asked before",
+   "note": ""
+  },
+  {
+   "id": "26_0.2",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 14,
+   "to": 21,
+   "he": "דרבי אמי שכור מהו שיברך א\"ל ואכלת",
+   "literal": "Rabbi Ami: a drunk person, what is the law that he bless? He said to him: \"and you will eat",
+   "note": ""
+  },
+  {
+   "id": "26_0.3",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 21,
+   "to": 25,
+   "he": "ושבעת וברכת ואפילו מדומדם.",
+   "literal": "and be satisfied and bless,\" and even if he is dazed.",
+   "note": ""
+  },
+  {
+   "id": "26_0.4",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 25,
+   "to": 32,
+   "he": "פירוש ואפי' הוא שתוי ושכור כל כך",
+   "literal": "Explained: and even if he has drunk and is so drunk",
+   "note": ""
+  },
+  {
+   "id": "26_0.5",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 32,
+   "to": 40,
+   "he": "שאינו יכול לדבר כראוי דהכי משמע ושבעת וברכת:",
+   "literal": "that he cannot speak properly, for so it implies \"and be satisfied and bless\":",
+   "note": ""
+  }
+ ]
+}

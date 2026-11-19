@@ -1,0 +1,434 @@
+{
+ "ref": "Genesis 28",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא יצחק אליעקב ויברך אתו ויצוהו ויאמר",
+   "literal": "And Yitzchak called to Yaakov, and he blessed him, and he commanded him and said",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "לו לאתקח אשה מבנות כנען",
+   "literal": "to him, You shall not take a wife from the daughters of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "קום לך פדנה ארם ביתה בתואל אבי",
+   "literal": "Arise, go to Paddan Aram, to the house of Besuel the father",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "אמך וקחלך משם אשה מבנות לבן אחי אמך",
+   "literal": "of your mother, and take for yourself from there a wife from the daughters of Lavan the brother of your mother.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "ואל שדי יברך אתך ויפרך וירבך והיית לקהל עמים",
+   "literal": "And Kel Shakkai shall bless you and make you fruitful and multiply you, and you shall become an assembly of peoples.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויתןלך אתברכת אברהם לך ולזרעך אתך לרשתך",
+   "literal": "And may He give you the blessing of Avraham, to you and to your seed with you, that you may inherit",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "אתארץ מגריך אשרנתן אלהים לאברהם",
+   "literal": "the land of your sojournings, which Elokim gave to Avraham.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "וישלח יצחק אתיעקב וילך פדנה ארם אללבן",
+   "literal": "And Yitzchak sent Yaakov, and he went to Paddan Aram, to Lavan",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "בןבתואל הארמי אחי רבקה אם יעקב ועשו",
+   "literal": "the son of Besuel the Arami, the brother of Rivkah, the mother of Yaakov and Esav.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וירא עשו כיברך יצחק אתיעקב ושלח אתו",
+   "literal": "And Esav saw that Yitzchak had blessed Yaakov and sent him",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "פדנה ארם לקחתלו משם אשה בברכו אתו",
+   "literal": "to Paddan Aram to take for himself from there a wife, when he blessed him;",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "ויצו עליו לאמר לאתקח אשה מבנות כנען",
+   "literal": "and he commanded him, saying, You shall not take a wife from the daughters of Canaan;",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וישמע יעקב אלאביו ואלאמו וילך פדנה ארם",
+   "literal": "and Yaakov listened to his father and to his mother, and he went to Paddan Aram.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "וירא עשו כי רעות בנות כנען בעיני יצחק אביו",
+   "literal": "And Esav saw that the daughters of Canaan were evil in the eyes of Yitzchak his father.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "וילך עשו אלישמעאל ויקח אתמחלת  בתישמעאל",
+   "literal": "And Esav went to Yishmael, and he took Machalas the daughter of Yishmael",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "בןאברהם אחות נביות עלנשיו לו לאשה {ס}",
+   "literal": "the son of Avraham, the sister of Nevayos, in addition to his wives, to him for a wife.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "ויצא יעקב מבאר שבע וילך חרנה",
+   "literal": "And Yaakov went out from Be'er Sheva, and he went toward Charan.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויפגע במקום וילן שם כיבא השמש ויקח",
+   "literal": "And he encountered the place, and he lodged there because the sun had set; and he took",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "מאבני המקום וישם מראשתיו וישכב במקום ההוא",
+   "literal": "from the stones of the place and placed them at his head, and he lay down in that place.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויחלם והנה סלם מצב ארצה וראשו מגיע",
+   "literal": "And he dreamed, and behold, a ladder set up on the earth, and its top reaching",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "השמימה והנה מלאכי אלהים עלים וירדים בו",
+   "literal": "to the heavens; and behold, angels of Elokim going up and going down on it.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "והנה יהוה נצב עליו ויאמר אני יהוה",
+   "literal": "And behold, Hashem was standing over him, and He said, I am Hashem,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "אלהי אברהם אביך ואלהי יצחק הארץ אשר",
+   "literal": "the Elokim of Avraham your father and the Elokim of Yitzchak; the land upon which",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 20,
+   "he": "אתה שכב עליה לך אתננה ולזרעך",
+   "literal": "you are lying, to you I will give it and to your seed.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "והיה זרעך כעפר הארץ ופרצת ימה וקדמה",
+   "literal": "And your seed shall be like the dust of the earth, and you shall burst forth westward and eastward",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "וצפנה ונגבה ונברכו בך כלמשפחת האדמה ובזרעך",
+   "literal": "and northward and southward; and in you shall be blessed all the families of the ground, and in your seed.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "והנה אנכי עמך ושמרתיך בכל אשרתלך והשבתיך",
+   "literal": "And behold, I am with you, and I will guard you wherever you go, and I will return you",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אלהאדמה הזאת כי לא אעזבך עד אשר",
+   "literal": "to this ground; for I will not forsake you until",
+   "note": ""
+  },
+  {
+   "id": "14.2",
+   "unit": "14",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "אםעשיתי את אשרדברתי לך",
+   "literal": "I have done that which I have spoken to you.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וייקץ יעקב משנתו ויאמר אכן יש יהוה",
+   "literal": "And Yaakov awoke from his sleep, and he said, Indeed, Hashem is",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "במקום הזה ואנכי לא ידעתי",
+   "literal": "in this place, and I did not know.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויירא ויאמר מהנורא המקום הזה אין זה",
+   "literal": "And he feared and said, How awesome is this place! This is not",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "כי אםבית אלהים וזה שער השמים",
+   "literal": "but rather the house of Elokim, and this is the gate of the heavens.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "וישכם יעקב בבקר ויקח אתהאבן אשרשם מראשתיו",
+   "literal": "And Yaakov rose early in the morning, and he took the stone which he had placed at his head,",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "וישם אתה מצבה ויצק שמן עלראשה",
+   "literal": "and he set it up as a pillar, and he poured oil upon its top.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "ויקרא אתשםהמקום ההוא ביתאל ואולם לוז שםהעיר לראשנה",
+   "literal": "And he called the name of that place Beis El; however, Luz was the name of the city at first.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "וידר יעקב נדר לאמר אםיהיה אלהים עמדי",
+   "literal": "And Yaakov vowed a vow, saying, If Elokim will be with me",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ושמרני בדרך הזה אשר אנכי הולך ונתןלי",
+   "literal": "and guard me on this way on which I am going, and give me",
+   "note": ""
+  },
+  {
+   "id": "19.2",
+   "unit": "19",
+   "seg": 19,
+   "from": 14,
+   "to": 18,
+   "he": "לחם לאכל ובגד ללבש",
+   "literal": "bread to eat and a garment to wear,",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 8,
+   "he": "ושבתי בשלום אלבית אבי והיה יהוה לי לאלהים",
+   "literal": "and I return in peace to the house of my father, and Hashem will be to me for Elokim,",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "והאבן הזאת אשרשמתי מצבה יהיה בית אלהים",
+   "literal": "then this stone which I have set as a pillar shall be a house of Elokim,",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 13,
+   "he": "וכל אשר תתןלי עשר אעשרנו לך",
+   "literal": "and all that You give me, I will surely tithe it to You.",
+   "note": ""
+  }
+ ]
+}

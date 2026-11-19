@@ -1,0 +1,534 @@
+{
+ "ref": "Rashi on Berakhot 42a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דגורם ברכה לעצמו – בכמה מקומות הוא",
+   "literal": "For it brings about a bracha for itself – in several places it",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "בא ומברכין עליו ואע\"פ שלא היו צריכים לשתייתו:",
+   "literal": "comes and they bless over it, even though they did not need to drink it:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "רב הונא אכל תליסר ריפתי – מפת",
+   "literal": "Rav Huna ate thirteen loaves – of bread",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "הבאה בכסנין ולא בירך אחריו:",
+   "literal": "that comes as kisnin, and did not bless after it:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "אמר רב נחמן עדי כפנא גרסי':",
+   "literal": "Rav Nachman said: \"these are for hunger\" is the reading:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 3,
+   "he": "עדי – אלו.",
+   "literal": "Adi – these.",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 3,
+   "to": 10,
+   "he": "כלומר אלו לרעבון נאכלו ואכילה מרובה כזו",
+   "literal": "That is to say, these were eaten for hunger, and such great eating",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 10,
+   "to": 17,
+   "he": "לא נפטרת מברכה אלא כל שאחרים קובעין",
+   "literal": "is not exempted from a bracha; rather, anything that others establish",
+   "note": ""
+  },
+  {
+   "id": "1_2.3",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 17,
+   "to": 24,
+   "he": "אכילתן בכך טעון בהמ\"ז כך פירש רב",
+   "literal": "their eating with requires Birkas HaMazon; so Rav",
+   "note": ""
+  },
+  {
+   "id": "1_2.4",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 24,
+   "to": 31,
+   "he": "האי ורבותינו פירשו תליסר ריפתי מפת שלנו",
+   "literal": "Hai explained. And our masters explained thirteen loaves of our bread,",
+   "note": ""
+  },
+  {
+   "id": "1_2.5",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 31,
+   "to": 38,
+   "he": "ולא בירך אחריו משום דלא שבע וקרא",
+   "literal": "and he did not bless after it because he was not satisfied, and the verse",
+   "note": ""
+  },
+  {
+   "id": "1_2.6",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 38,
+   "to": 45,
+   "he": "כתיב (דברים ח׳:י׳) ואכלת ושבעת וברכת וכך",
+   "literal": "is written (Devarim 8:10), \"And you shall eat and be satisfied and bless\"; and so",
+   "note": ""
+  },
+  {
+   "id": "1_2.7",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 45,
+   "to": 52,
+   "he": "פירש רב יהודאי בה\"ג ואינו נ\"ל דלית",
+   "literal": "Rav Yehudai explained in the Halachos Gedolos; and it does not seem so to me, for Rav Huna",
+   "note": ""
+  },
+  {
+   "id": "1_2.8",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 52,
+   "to": 59,
+   "he": "ליה לרב הונא והם החמירו על עצמן",
+   "literal": "does not hold \"and they were stringent on themselves",
+   "note": ""
+  },
+  {
+   "id": "1_2.9",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 59,
+   "to": 66,
+   "he": "עד כזית ועד כביצה (לעיל ברכות דף",
+   "literal": "up to an olive's volume and up to an egg's volume\" (above Berakhot",
+   "note": ""
+  },
+  {
+   "id": "1_2.10",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 66,
+   "to": 73,
+   "he": "כ:) ודלא כר\"מ ודלא כר' יהודה (לקמן",
+   "literal": "20b), and not like Rabbi Meir and not like Rabbi Yehuda (later",
+   "note": ""
+  },
+  {
+   "id": "1_2.11",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 73,
+   "to": 76,
+   "he": "ברכות דף מט:):",
+   "literal": "Berakhot 49b):",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "לחמניות – אובליא\"ש בלע\"ז:",
+   "literal": "Lachmaniyos – oublies in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אסור מלאכול – עד שיברך בהמ\"ז ויחזור",
+   "literal": "It is forbidden to eat – until he blesses Birkas HaMazon and goes back",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ויברך על הבא לפניו דכיון דגמר אסח",
+   "literal": "and blesses over what comes before him, for since he finished, he diverted",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "דעתי' מברכה ראשונה ומסעודתיה:",
+   "literal": "his mind from the first bracha and from his meal:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "סלק אתמר – אם סלק הלחם וכל",
+   "literal": "\"Removed\" was stated – if he removed the bread and all",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 15,
+   "he": "האוכל מעל השלחן ועדיין לא ברכו אסור לאכול:",
+   "literal": "the food from the table and they have not yet blessed, it is forbidden to eat:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "ריסתנא – אמנישטרשיו\"ן:",
+   "literal": "Ristana – amanishtarshion:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אתכא דריש גלותא סמכינן – ואין סילוקתנו",
+   "literal": "On the table of the Reish Galusa we rely – and our removing is not",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "סלוק שדעתנו אם ישא משאות מאת פניו אלינו נאכל:",
+   "literal": "a removing, for our intention is: if he sends portions from before him to us, we will eat:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הרגיל בשמן – למשוח ידיו אחר אכילה:",
+   "literal": "One who is accustomed to oil – to anoint his hands after eating:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שמן מעכבו – לענין ברכה שאפילו גמר",
+   "literal": "The oil holds him back – regarding the bracha, that even if he finished",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "וסלק ולא משח ידיו עדיין סעודה קיימת",
+   "literal": "and removed and did not anoint his hands, the meal still continues,",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 17,
+   "he": "ואוכל בלא ברכה:",
+   "literal": "and he eats without a bracha:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ולית הלכתא ככל הני שמעתתא – אין",
+   "literal": "And the halacha is not like all these teachings – the",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "סיום סעודה תלוי לא בגמר ולא בסלוק",
+   "literal": "end of the meal does not depend on finishing nor on removing",
+   "note": ""
+  },
+  {
+   "id": "6_2.2",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "ולא בשמן אלא במים אחרונים כ\"ז שלא",
+   "literal": "nor on oil, but on mayim acharonim; as long as he did not",
+   "note": ""
+  },
+  {
+   "id": "6_2.3",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 21,
+   "to": 30,
+   "he": "נטל מים אחרונים הוא מותר לאכול ומשנטל אסור לאכול:",
+   "literal": "wash mayim acharonim he is permitted to eat, and once he washed he is forbidden to eat:",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לנטילת ידים – דמים אחרונים בהמ\"ז ולא",
+   "literal": "To washing of hands – that mayim acharonim is Birkas HaMazon, and he should not",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "יאכל כלום עד שיברך על מזונו:",
+   "literal": "eat anything until he blesses over his food:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "תכף לת״ח – המקריבו אליו ומארחובביתו:",
+   "literal": "Immediately following a Torah scholar – one who brings him close and hosts him in his house:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "ברכה – בביתו:",
+   "literal": "Bracha – in his house:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' ברך על היין כו' – נוהגין",
+   "literal": "Mishnah. He blessed over the wine etc. – they were accustomed",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "היו להביא קודם אכילה כוס יין לשתות",
+   "literal": "to bring before eating a cup of wine to drink,",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "כדתניא לקמן (ברכות דף מג.)",
+   "literal": "as it is taught later (Berakhot 43a):",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 19,
+   "to": 26,
+   "he": "כיצד סדר הסבה כו' ומביאין לפניהם פרפראות",
+   "literal": "\"What is the order of reclining\" etc., and they bring before them appetizers",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 26,
+   "to": 33,
+   "he": "להמשיך אכילה כגון פרגיות ודגים ואח\"כ מביאין",
+   "literal": "to draw out eating, for example fowl and fish, and afterward they bring",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 33,
+   "to": 40,
+   "he": "השלחן ולאחר גמר סעודה יושבים ושותים ואוכלים",
+   "literal": "the table; and after the end of the meal they sit and drink and eat;",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 40,
+   "to": 47,
+   "he": "ומה הן אוכלים פרפראות כגון כיסני דמעלו",
+   "literal": "and what do they eat? Parperaos, for example kisnin that are good",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 47,
+   "to": 54,
+   "he": "ללבא ולחמניות והוא יין ופרפרת שלאחר המזון",
+   "literal": "for the heart, and lachmaniyos; and that is the wine and the parperes after the meal,",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 54,
+   "to": 57,
+   "he": "ושניהם קודם בהמ\"ז:",
+   "literal": "and both of them before Birkas HaMazon:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "מעשה קדרה – חלקא טרגיס וטיסני:",
+   "literal": "A cooked dish – chilka, tragis and tisni:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "היו יושבים – בלא הסבת מטות שמוטים",
+   "literal": "They were sitting – without reclining on couches, for they tilt",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 15,
+   "he": "על צדיהן שמאלית על המטה ואוכלין ושותין בהסבה:",
+   "literal": "on their left sides on the couch and eat and drink while reclining:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "כל אחד ואחד מברך לעצמו – דאין",
+   "literal": "Each and every one blesses for himself – for there is no",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "קבע סעודה בלא הסבה:",
+   "literal": "fixed meal without reclining:",
+   "note": ""
+  }
+ ]
+}

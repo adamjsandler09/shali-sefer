@@ -1,0 +1,954 @@
+{
+ "ref": "Tosafot on Berakhot 39a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בצר ליה שיעורא - היינו דוקא בברכה",
+   "literal": "It lacks the measure - that is specifically regarding the bracha",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "שלאחריו דבעינן שיעור אבל בברכה שלפניו אפילו",
+   "literal": "after it, that we require a measure; but regarding the bracha before it, even",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "פחות מכשיעור דאסור ליהנות בעולם הזה בלא",
+   "literal": "less than the measure, for it is forbidden to benefit from this world without",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "ברכה בין לענין אכילה בין לענין שתיה",
+   "literal": "a bracha, both regarding eating and regarding drinking;",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "אבל בברכה שלאחריו בעינן שיעור מלא לוגמיו",
+   "literal": "but regarding the bracha after it we require the measure of a cheekful.",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "על כן יש ליזהר לשתות מכוס של",
+   "literal": "Therefore one should be careful to drink from the cup of",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "ברכה מלא לוגמיו כדי שיברך לאחריו מעין",
+   "literal": "bracha a cheekful, so that he blesses after it the abridgement",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "ג' ברכות והר\"י היה אומר בבורא נפשות",
+   "literal": "of three brachos. And the Ri would say regarding \"Borei nefashos\":",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "כיון דלאו ברכה חשובה היא אפי' בבציר",
+   "literal": "since it is not an important bracha, even for less",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "משיעורא מברכינן בורא נפשות רבות ולא נראה",
+   "literal": "than the measure we bless \"Who creates many souls\"; and it does not seem so,",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "דכיון דבורא נפשות תקנוה כנגד על הגפן",
+   "literal": "for since they established \"Borei nefashos\" corresponding to \"Al hagefen,\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "כי היכי דעל הגפן בעי שיעורא בבורא",
+   "literal": "just as \"Al hagefen\" requires a measure, \"Borei",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 91,
+   "he": "נפשות רבות נמי בעי שיעורא ובירושלמי ר'",
+   "literal": "nefashos rabbos\" also requires a measure. And in the Yerushalmi: Rabbi",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 91,
+   "to": 98,
+   "he": "יוחנן היכי בריך אזית הא לא הוי",
+   "literal": "Yochanan, how did he bless over an olive? This is not",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 98,
+   "to": 105,
+   "he": "שיעורא וקאמר משום בריה דאפילו לא אכל",
+   "literal": "the measure! And it says: because of a whole creation, for even if he ate",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 105,
+   "to": 112,
+   "he": "אלא פרידה אחת של ענב או פרידה",
+   "literal": "only one single grape or one single",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 112,
+   "to": 119,
+   "he": "אחת של רמון בעי ברוכי משום דבבריה",
+   "literal": "pomegranate seed, he needs to bless, because over a whole creation",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 119,
+   "to": 126,
+   "he": "מברכין אפילו פחות מכזית וחולק על גמרא",
+   "literal": "we bless even less than an olive's volume; and it disputes our",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 126,
+   "to": 133,
+   "he": "דידן כדמשמע הכא א\"כ אין הלכה כמותו",
+   "literal": "Gemara, as is implied here; if so the halacha is not like that",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 133,
+   "to": 140,
+   "he": "של ירושלמי וה\"ר יוסי היה מפרש שהירושלמי",
+   "literal": "of the Yerushalmi. And Rabbi Yosi would explain that the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 140,
+   "to": 147,
+   "he": "אינו חולק על הגמרא שלנו דהכא מיירי",
+   "literal": "does not dispute our Gemara, for here it speaks",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 147,
+   "to": 154,
+   "he": "שהוסרו הגרעינים ונמלח אם כן לא היה",
+   "literal": "where the pits were removed and it was salted, so it was not",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 154,
+   "to": 161,
+   "he": "כברייתו אבל אם אכלו שלם אפי' אם",
+   "literal": "in its created form; but if he ate it whole, even if",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 161,
+   "to": 168,
+   "he": "היה פרידה אחת של רמון מברך עליו",
+   "literal": "it was one pomegranate seed, he blesses over it",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 168,
+   "to": 175,
+   "he": "תחלה וסוף וגמרא ירושל' היה סבור שהזית",
+   "literal": "before and after; and the Gemara of the Yerushalmi thought that the olive",
+   "note": ""
+  },
+  {
+   "id": "0_0.25",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 175,
+   "to": 182,
+   "he": "היה שלם ולכך הוצרך לתרץ באותו ענין",
+   "literal": "was whole, and therefore it needed to answer in that matter",
+   "note": ""
+  },
+  {
+   "id": "0_0.26",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 182,
+   "to": 189,
+   "he": "דאכל פרידה דבריה ואינן חולקים יחד ועוד",
+   "literal": "that he ate a single seed, which is a whole creation, and they do not dispute each other. And further",
+   "note": ""
+  },
+  {
+   "id": "0_0.27",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 189,
+   "to": 196,
+   "he": "יש בירושלמי היכא דבריך אתורמוסא למיכליה ונפל",
+   "literal": "there is in the Yerushalmi: where he blessed over a lupine to eat it and it fell",
+   "note": ""
+  },
+  {
+   "id": "0_0.28",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 196,
+   "to": 203,
+   "he": "מידיה ושקל אחרינא בעי ברוכי זמנא אחריתי",
+   "literal": "from his hand, and he took another, he needs to bless another time;",
+   "note": ""
+  },
+  {
+   "id": "0_0.29",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 203,
+   "to": 210,
+   "he": "ופריך מאי שנא מאמת המים פירוש דמברך",
+   "literal": "and it asks: how is it different from a water channel, explained: that he blesses",
+   "note": ""
+  },
+  {
+   "id": "0_0.30",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 210,
+   "to": 217,
+   "he": "לשתות והני אזלי והני אחריני נינהו וא\"צ",
+   "literal": "to drink, and these go and these are others, and he need not",
+   "note": ""
+  },
+  {
+   "id": "0_0.31",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 217,
+   "to": 224,
+   "he": "לברך פעם אחרת ומשני הכא הוה דעתו",
+   "literal": "bless another time? And it answers: here his intention was",
+   "note": ""
+  },
+  {
+   "id": "0_0.32",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 224,
+   "to": 231,
+   "he": "מתחלה לזה שהיה יודע שילכו להן אבל",
+   "literal": "from the beginning for this, for he knew that they would go away; but",
+   "note": ""
+  },
+  {
+   "id": "0_0.33",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 231,
+   "to": 238,
+   "he": "בתורמוסא לא ידע שיפלו מידו ויאמר ברוך",
+   "literal": "with the lupine he did not know that they would fall from his hand. And he should say \"Blessed",
+   "note": ""
+  },
+  {
+   "id": "0_0.34",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 238,
+   "to": 245,
+   "he": "שם כבוד מלכותו לעולם ועד משום דהוה",
+   "literal": "be the name of the glory of His kingdom forever and ever,\" because it is",
+   "note": ""
+  },
+  {
+   "id": "0_0.35",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 245,
+   "to": 252,
+   "he": "ברכה לבטלה וכן נכון לומר על כל",
+   "literal": "a bracha in vain; and so it is proper to say over every",
+   "note": ""
+  },
+  {
+   "id": "0_0.36",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 252,
+   "to": 255,
+   "he": "ברכה לבטלה בשכמל\"ו:",
+   "literal": "bracha in vain \"Blessed be the name of the glory of His kingdom forever and ever\":",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "דורמסקין - פירש\"י פרונ\"ש.",
+   "literal": "Dormaskin - Rashi explained: prunes.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 11,
+   "he": "ולא נראה דבסמוך משמע דמברכין עליהן בורא",
+   "literal": "And it does not seem so, for shortly it is implied that we bless over them \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "פרי האדמה וא\"כ בורא פרי העץ בעי",
+   "literal": "the fruit of the ground,\" and if so, \"Who creates the fruit of the tree\" he would need",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 18,
+   "to": 23,
+   "he": "ברוכי ונראה שהוא מין כרוב:",
+   "literal": "to bless; and it seems that it is a kind of cabbage:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "נתן בר קפרא רשות לאחד מהן לברך",
+   "literal": "Nasan bar Kappara gave permission to one of them to bless",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "- ונראה דמיירי בברכה שלפניו דאי בשל",
+   "literal": "- and it seems that it speaks of the bracha before it, for if of",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 19,
+   "he": "אחריו הא אמרינן (חוליו קו.)",
+   "literal": "after it, but we say (Chullin 106a)",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 19,
+   "to": 26,
+   "he": "דאין מזמנין על הפירות ומיירי בהסבו ואנו",
+   "literal": "that we do not make a zimun over fruits; and it speaks where they reclined; and we",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 26,
+   "to": 33,
+   "he": "אין לנו שום הסבה אלא על הפת",
+   "literal": "have no reclining at all except over bread,",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 33,
+   "to": 40,
+   "he": "ולכך צריך לברך כל אחד על כל",
+   "literal": "and therefore each one must bless over every",
+   "note": ""
+  },
+  {
+   "id": "3_1.6",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 40,
+   "to": 45,
+   "he": "דבר הן בפירות הן ביין:",
+   "literal": "thing, both fruits and wine:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "חביב עדיף - וכן הלכה אם יש",
+   "literal": "The dear one is preferred - and so is the halacha: if he has",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לו שני מיני פירות לפניו חביב עדיף",
+   "literal": "two kinds of fruits before him, the dear one is preferred;",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "ובורא פרי האדמה עדיפא משהכל נהיה בדברו",
+   "literal": "and \"Who creates the fruit of the ground\" is preferred over \"shehakol nihyeh bidvaro,\"",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "דמבוררת טפי וחשובה לעצמה מקרית ויברך על",
+   "literal": "for it is more specific and is called important by itself; and he should bless over",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "אותו המין ששייך בו פרי האדמה אף",
+   "literal": "that kind to which \"fruit of the ground\" applies, even",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "על פי שאותו המין שיש לברך עליו",
+   "literal": "though that kind over which one must bless",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "שהכל חביב עליו ואם לפניו פירות שהברכות",
+   "literal": "\"shehakol\" is dearer to him; and if before him there are fruits whose brachos",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "שוות ואחד מהן הוא מז' המינין יברך",
+   "literal": "are equal and one of them is of the seven species, he should bless",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "תחלה על אותו של ז' המינין דעדיפי:",
+   "literal": "first over that of the seven species, for they are preferred:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מניח פרוסה בתוך השלמה ובוצע - פירש",
+   "literal": "He places the piece within the whole one and breaks - Rashi",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "רש\"י ובוצע לשתיהן או בוצע לשלמה בלבד",
+   "literal": "explained: and breaks for both of them, or breaks for the whole one alone,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "והיינו ע\"י שניהן דכיון שהניח הפרוסה תחת",
+   "literal": "and that is by means of both of them, for since he placed the piece under",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "השלמה נראה כמו שבוצע נמי אפרוסה ודוקא",
+   "literal": "the whole one, it appears as if he breaks also on the piece; and specifically",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "בוצע לשלמה אבל לא רצה לפרש ובוצע",
+   "literal": "he breaks the whole one; but he did not want to explain \"and breaks",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "לאיזה מהן שירצה או לפרוסה או לשלמה",
+   "literal": "whichever of them he wishes, either the piece or the whole one,\"",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "דמדקאמר לתוך השלמה משמע דהשלמה עיקר ולפי'",
+   "literal": "for since it says \"within the whole one\" it implies that the whole one is primary. And according to the explanation of",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "רש\"י ה\"פ ירא שמים יוצא ידי שניהם",
+   "literal": "Rashi, this is the explanation: a God-fearing person fulfills both of them,",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "כדרב הונא וכדר' יוחנן בפתיתין ושלמה ולפי'",
+   "literal": "like Rav Huna and like Rabbi Yochanan, regarding pieces and a whole one. And according to the explanation of",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "ר\"ת לא מצינו לפרש הכי דקאי אפתיתין",
+   "literal": "Rabbeinu Tam, we cannot explain so, that it refers to pieces,",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "שהרי אינו צריך לעשות כן אלא יברך",
+   "literal": "for he does not need to do so, but he should bless",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "על השלמה ודי בכך לכ\"ע דאפילו רב",
+   "literal": "over the whole one and that suffices according to all, for even Rav",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 84,
+   "to": 91,
+   "he": "הונא לא קאמר אלא על הפרוסה אם",
+   "literal": "Huna said only \"over the piece if",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 91,
+   "to": 98,
+   "he": "ירצה אבל פשיטא אם בירך על השלמה",
+   "literal": "he wishes,\" but it is obvious that if he blessed over the whole one",
+   "note": ""
+  },
+  {
+   "id": "7_0.14",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 98,
+   "to": 105,
+   "he": "יצא ונראה לפירוש ר\"ת שניהם קאי אשני",
+   "literal": "he fulfilled; and it seems according to the explanation of Rabbeinu Tam that \"both of them\" refers to two",
+   "note": ""
+  },
+  {
+   "id": "7_0.15",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 105,
+   "to": 112,
+   "he": "לחמים אפרוסה של חטים ושלמה של שעורים:",
+   "literal": "breads: a piece of wheat and a whole one of barley:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מיא דסלקא כסלקא - מברכין עליה בורא",
+   "literal": "Beet water is like beets - we bless over it \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "פרי האדמה אף על פי שאין בה",
+   "literal": "the fruit of the ground,\" even though there is in it",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "אלא מים וטעם הירקות מברך עליהן כאשר",
+   "literal": "only water and the taste of the vegetables; he blesses over them as",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "יברך על הירקות אע\"ג דאמרינן לעיל דמי",
+   "literal": "he would bless over the vegetables. Even though we say above that the juice",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 34,
+   "he": "פירות זיעה בעלמא הוא יש לחלק:",
+   "literal": "of fruits is mere sap, one can distinguish:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "פת צנומה בקערה מברכין עליה המוציא לחם",
+   "literal": "Dried bread in a bowl, we bless over it \"Who brings forth bread",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "מן הארץ ופליגא דר' חייא - וא\"ת",
+   "literal": "from the earth,\" and this disputes Rabbi Chiya - and if you will say:",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "היכי מיירי אם יש שלמה לפניו הא",
+   "literal": "how does it speak? If there is a whole one before him, but",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "אמרינן בסמוך דכ\"ע שלמה עדיף ואי ליכא",
+   "literal": "we say shortly that all agree the whole one is preferred; and if there is",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "אלא צנומה היכי פליג עלה ר' חייא",
+   "literal": "only dried bread, how does Rabbi Chiya dispute it?",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 41,
+   "he": "הא מסקינן לעיל (ברכות דף לז:)",
+   "literal": "But we concluded above (Berakhot 37b):",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 41,
+   "to": 48,
+   "he": "פרורין אף על פי שאין בהן כזית",
+   "literal": "crumbs, even though they do not have an olive's volume,",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 48,
+   "to": 55,
+   "he": "מברכין עליהן המוציא הואיל ואית בהו תוריתא",
+   "literal": "we bless over them HaMotzi, since they have the form",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 55,
+   "to": 62,
+   "he": "דנהמא וי\"ל כגון דאיכא שלמה לפניו ובצע",
+   "literal": "of bread. And one can say: for example, where there is a whole one before him and he broke",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 62,
+   "to": 69,
+   "he": "מן הצנומה רב חייא בר אשי סבר",
+   "literal": "from the dried bread; Rav Chiya bar Ashi holds",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 69,
+   "to": 76,
+   "he": "דהוי כמו שלמה מאחר שהיא חביבה [מברך",
+   "literal": "that it is like the whole one since it is dear [he blesses",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 76,
+   "to": 83,
+   "he": "עליה] ור' חייא ס\"ל צריך שתכלה ברכה",
+   "literal": "over it], and Rabbi Chiya holds the bracha must finish",
+   "note": ""
+  },
+  {
+   "id": "12_0.12",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 83,
+   "to": 90,
+   "he": "עם הפת ואם כן בעינן שתכלה הברכה",
+   "literal": "with the bread; and if so we require that the bracha finish",
+   "note": ""
+  },
+  {
+   "id": "12_0.13",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 90,
+   "to": 97,
+   "he": "עם בציעת הפת וכיון שבצועה קודם לכן",
+   "literal": "with the breaking of the bread, and since it was broken before this,",
+   "note": ""
+  },
+  {
+   "id": "12_0.14",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 97,
+   "to": 104,
+   "he": "שלמה עדיף אבל אי ליכא שלמה מודה",
+   "literal": "the whole one is preferred; but if there is no whole one, he agrees",
+   "note": ""
+  },
+  {
+   "id": "12_0.15",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 104,
+   "to": 111,
+   "he": "שיברך על הפרורים המוציא לחם מן הארץ:",
+   "literal": "that he should bless over the crumbs \"Who brings forth bread from the earth\":",
+   "note": ""
+  }
+ ]
+}

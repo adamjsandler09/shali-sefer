@@ -1,0 +1,384 @@
+{
+ "ref": "Rashi on Berakhot 30b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "בנהרדעא – לפי שיש שם צבור והשליח פוטרני:",
+   "literal": "In Nehardea – because there is a congregation there and the shliach exempts me:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "פולמוסא – חיל:",
+   "literal": "Polemos – an army:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "דצלי והדר צלי – ולמה ליה ב'",
+   "literal": "That he prayed and prayed again – and why does he need two",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "תפלות אלא אחת של שחרית ואחת של",
+   "literal": "Tefillos, but one of Shacharis and one of",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "מוספין ש\"מ לית ליה דראב\"ע:",
+   "literal": "Mussaf; learn from it that he does not hold that of Rabbi Elazar ben Azaryah:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "ודילמא מעיקרא לא כוון דעתיה – ותרווייהו דשחרית:",
+   "literal": "And perhaps at first he did not direct his mind – and both of them were of Shacharis:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מאן גברא רבא דקמסהיד עליה – רבי",
+   "literal": "Who is the great man who testifies about him – Rabbi",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "יוחנן שהעיד על הדבר יפה דקדק שבשביל",
+   "literal": "Yochanan, who testified about the matter; he was exact, that for the sake of",
+   "note": ""
+  },
+  {
+   "id": "2_2.2",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 14,
+   "to": 17,
+   "he": "תפלת המוספין היתה:",
+   "literal": "the Tefillah of Mussaf it was:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 4,
+   "he": "משום רבינו – רב:",
+   "literal": "In the name of our teacher – Rav:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "טעה ולא הזכיר במוספין – שהתפלל אתה חונן:",
+   "literal": "He erred and did not mention at Mussaf – that he prayed Atah Chonen:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "בצבור שנו – דאין מחזירין משום דשמע",
+   "literal": "They taught it in a congregation – that they do not make him go back, because he heard",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "ליה מש\"צ ואיכא מקצת הזכרה אבל ביחיד",
+   "literal": "it from the shliach tzibbur and there is some mention; but as an individual",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "צריך לחזור ובה\"ג מפרש לה בש\"צ משום",
+   "literal": "he needs to go back. And the Behag explains it of the shliach tzibbur, because of",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 26,
+   "he": "טירחא דצבורא אבל יחיד הדר:",
+   "literal": "the trouble of the congregation, but an individual goes back:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "כמה ישהה בין תפלה לתפלה – מי",
+   "literal": "How long should he wait between Tefillah and Tefillah – one",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "שיש עליו לחזור ולהתפלל או משום דטעה",
+   "literal": "who has to go back and pray, either because he erred",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 22,
+   "he": "או משום מוספין כמה ישהה בין זו לזו:",
+   "literal": "or because of Mussaf, how long should he wait between this one and that:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "שתתחונן – שתהא דעתו מיושבת לערוך דבריו בלשון תחנה:",
+   "literal": "That he should beseech – that his mind be settled to arrange his words in the language of supplication:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שתתחולל – לשון חילוי והיא היא אלא",
+   "literal": "That he should entreat – an expression of entreaty, and it is the same, but",
+   "note": ""
+  },
+  {
+   "id": "7_2.1",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "בלישנא בעלמא פליגי:",
+   "literal": "they merely disagree in wording:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "בחדש מלא – כשהחדש שעבר מלא עושין",
+   "literal": "In a full month – when the month that passed is full, they make",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ר\"ח ב' ימים הלכך יכול לאומרה למחר",
+   "literal": "Rosh Chodesh two days; therefore he can say it tomorrow,",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 22,
+   "he": "דערבית של מחר ר\"ח גמור יותר מן הראשון:",
+   "literal": "for Maariv of tomorrow is complete Rosh Chodesh, more than the first:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "מכדי טעמא קאמר – שאין מקדשין את החדש בלילה:",
+   "literal": "Now, it says a reason – that they do not sanctify the month at night:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך תפלת השחר",
+   "literal": "We will return to you, Tefillas HaShachar",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "כובד ראש – הכנעה:",
+   "literal": "Heaviness of head – submission:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "שוהין שעה אחת – במקום שבאו להתפלל:",
+   "literal": "They wait one hour – in the place where they came to pray:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 9,
+   "he": "גמ' אשתחוה אל היכל קדשך ביראתך – מתוך יראה:",
+   "literal": "Gemara. \"I will bow toward Your holy Sanctuary in awe of You\" – out of awe:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "מציין נפשיה – מקשט עצמו בבגדיו:",
+   "literal": "He adorns himself – decorates himself in his garments:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "עבדו את ה' ביראה – תפלה שהיא",
+   "literal": "\"Serve Hashem with awe\" – Tefillah, which is",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "לנו במקום עבודה עשו אותה ביראה:",
+   "literal": "for us in place of the Avodah, do it with awe:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "דהוה קא בדח טובא – יותר מדאי",
+   "literal": "That he was very merry – too much,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "ונראה כפורק עול:",
+   "literal": "and he appeared as casting off the yoke:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "תפילין מנחנא – והם עדות שממשלת קוני ומשרתו עלי:",
+   "literal": "I am wearing tefillin – and they are testimony that the rule of my Master and His service is upon me:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "בכל עצב יהיה מותר – כשאדם מראה",
+   "literal": "\"In all sadness there will be profit\" – when a person shows",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 13,
+   "he": "את עצמו עצב יהיה לו שכר:",
+   "literal": "himself sad, he will have reward:",
+   "note": ""
+  }
+ ]
+}

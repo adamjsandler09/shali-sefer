@@ -1,0 +1,1394 @@
+{
+ "ref": "Rashi on Genesis 9",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וחתכם. ואימתכם, כמו תראו חתת (איוב ו')",
+   "literal": "And your dread. And your terror, like \"you see terror\" (Iyov 6);",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "ואגדה לשון חיות שכל זמן שתינוק בן",
+   "literal": "and an Aggadah: a term of life, for as long as a child one",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "יומו חי אין אתה צריך לשמרו מן",
+   "literal": "day old is alive, you need not guard him from",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 26,
+   "he": "העכברים; עוג מלך הבשן מת,",
+   "literal": "the mice; Og king of Bashan dead,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 26,
+   "to": 30,
+   "he": "צריך לשמרו מן העכברים,",
+   "literal": "he needs to be guarded from the mice,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 30,
+   "to": 34,
+   "he": "שנאמר ומוראכם וחתכם יהיה,",
+   "literal": "as it is said: \"And your fear and your dread shall be\";",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 34,
+   "to": 39,
+   "he": "אימתי יהיה מוראכם על החיות?",
+   "literal": "when will your fear be upon the beasts?",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 39,
+   "to": 45,
+   "he": "כל זמן שאתם חיים (שבת קנ\"א):",
+   "literal": "As long as you are alive (Shabbat 151).",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "לכם יהיה לאכלה.",
+   "literal": "To you it shall be for food.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 3,
+   "to": 10,
+   "he": "שלא הרשיתי לאדם הראשון בשר אלא ירק",
+   "literal": "For I did not permit to the first Adam meat, only green",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 10,
+   "to": 17,
+   "he": "עשב; ולכם – כירק עשב שהפקרתי לאדם",
+   "literal": "herb; and to you – like the green herb that I made free to the first",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 17,
+   "to": 24,
+   "he": "הראשון, נתתי לכם את כל (סנה' נ\"ט):",
+   "literal": "Adam, I have given you everything (Sanhedrin 59).",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בשר בנפשו. אסר להם אבר מן החי,",
+   "literal": "Flesh with its soul. He forbade them a limb from the living,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 12,
+   "he": "כלומר כל זמן שנפשו בו,",
+   "literal": "that is to say, as long as its soul is in it,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 12,
+   "to": 15,
+   "he": "לא תאכלו הבשר:",
+   "literal": "you shall not eat the flesh.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "בנפשו דמו. בעוד נפשו בו",
+   "literal": "With its soul, its blood. While its soul is still in it.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "בשר בנפשו לא תאכלו.",
+   "literal": "Flesh with its soul you shall not eat.",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 4,
+   "to": 8,
+   "he": "הרי אבר מן החי,",
+   "literal": "Behold a limb from the living;",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 8,
+   "to": 13,
+   "he": "ואף בנפשו דמו לא תאכלו,",
+   "literal": "and also \"with its soul, its blood\" you shall not eat,",
+   "note": ""
+  },
+  {
+   "id": "3_2.3",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 13,
+   "to": 17,
+   "he": "הרי דם מן החי:",
+   "literal": "behold blood from the living.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "ואך את דמכם.",
+   "literal": "And surely your blood.",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 3,
+   "to": 9,
+   "he": "אע\"פ שהתרתי לכם נטילת נשמה בבהמה,",
+   "literal": "Even though I permitted you taking the life of an animal,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 9,
+   "to": 15,
+   "he": "את דמכם אדרש מהשופך דם עצמו:",
+   "literal": "your blood I will demand from one who sheds his own blood.",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 4,
+   "he": "לנפשתיכם. אף החונק עצמו,",
+   "literal": "Of your souls. Even one who strangles himself,",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 4,
+   "to": 11,
+   "he": "אף על פי שלא יצא ממנו דם:",
+   "literal": "even though blood did not come out of him.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "מיד כל חיה.",
+   "literal": "From the hand of every beast.",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 3,
+   "to": 10,
+   "he": "לפי שחטאו דור המבול והפקרו למאכל חיות",
+   "literal": "Because the generation of the Flood sinned and were abandoned to be food for evil",
+   "note": ""
+  },
+  {
+   "id": "4_2.2",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 10,
+   "to": 13,
+   "he": "רעות לשלט בהן,",
+   "literal": "beasts, to rule over them,",
+   "note": ""
+  },
+  {
+   "id": "4_2.3",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 13,
+   "to": 19,
+   "he": "שנאמר נמשל כבהמות נדמו (תהלים מ\"ט),",
+   "literal": "as it is said: \"He is compared to the animals; they are alike\" (Tehillim 49);",
+   "note": ""
+  },
+  {
+   "id": "4_2.4",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 19,
+   "to": 25,
+   "he": "לפיכך הצרך להזהיר עליהן את החיות:",
+   "literal": "therefore it was necessary to warn the beasts about them.",
+   "note": ""
+  },
+  {
+   "id": "4_3.0",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "ומיד האדם. מיד ההורג במזיד ואין עדים, אני אדרש:",
+   "literal": "And from the hand of man. From the hand of the one who kills deliberately and there are no witnesses, I will demand.",
+   "note": ""
+  },
+  {
+   "id": "4_4.0",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "מיד איש אחיו.",
+   "literal": "From the hand of a man, his brother.",
+   "note": ""
+  },
+  {
+   "id": "4_4.1",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 3,
+   "to": 9,
+   "he": "שהוא אוהב לו כאח והרג שוגג,",
+   "literal": "Who loves him like a brother, and killed inadvertently;",
+   "note": ""
+  },
+  {
+   "id": "4_4.2",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 9,
+   "to": 16,
+   "he": "אני אדרש אם לא יגלה ויבקש על",
+   "literal": "I will demand if he does not go into exile and seek for",
+   "note": ""
+  },
+  {
+   "id": "4_4.3",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 16,
+   "to": 22,
+   "he": "עונו למחל, שאף השוגג צריך כפרה,",
+   "literal": "his sin to be forgiven, for even the inadvertent one needs atonement;",
+   "note": ""
+  },
+  {
+   "id": "4_4.4",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 22,
+   "to": 29,
+   "he": "ואם אין עדים לחיבו גלות והוא אינו",
+   "literal": "and if there are no witnesses to obligate him exile, and he does not",
+   "note": ""
+  },
+  {
+   "id": "4_4.5",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 29,
+   "to": 33,
+   "he": "נכנע, הקב\"ה דורש ממנו,",
+   "literal": "submit, the Holy One, blessed be He, demands from him,",
+   "note": ""
+  },
+  {
+   "id": "4_4.6",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 33,
+   "to": 40,
+   "he": "כמו שדרשו רבותינו \"והאלהים אנה לידו\" –",
+   "literal": "as our Rabbis expounded \"and God caused it to come to his hand\" –",
+   "note": ""
+  },
+  {
+   "id": "4_4.7",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 40,
+   "to": 48,
+   "he": "במסכת מכות – הקב\"ה מזמנן לפנדק אחד וכו':",
+   "literal": "in Tractate Makkot – the Holy One, blessed be He, brings them together to one inn etc.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "באדם דמו ישפך.",
+   "literal": "By man his blood shall be shed.",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 3,
+   "to": 8,
+   "he": "אם יש עדים המיתוהו אתם,",
+   "literal": "If there are witnesses, you put him to death.",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 8,
+   "to": 13,
+   "he": "למה? כי בצלם אלהים וגו':",
+   "literal": "Why? \"For in the image of God etc.\"",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 3,
+   "he": "עשה את האדם.",
+   "literal": "He made the man.",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 3,
+   "to": 6,
+   "he": "זה מקרא חסר,",
+   "literal": "This is a lacking verse,",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 6,
+   "to": 15,
+   "he": "וצריך להיות עשה העושה את האדם וכן הרבה במקרא:",
+   "literal": "and it should be \"the Maker made the man,\" and so are many in Scripture.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "ואתם פרו ורבו.",
+   "literal": "And you, be fruitful and multiply.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 9,
+   "he": "לפי פשוטו הראשונה לברכה וכאן לצווי.",
+   "literal": "According to its plain meaning, the first is for a blessing and here for a command.",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 9,
+   "to": 16,
+   "he": "ולפי מדרשו להקיש מי שאינו עוסק בפריה",
+   "literal": "And according to its Midrash, to compare one who does not engage in being fruitful",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 16,
+   "to": 21,
+   "he": "ורביה לשופך דמים (יבמות ס\"ג):",
+   "literal": "and multiplying to a shedder of blood (Yevamot 63).",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "ואני הנני. מסכים אני עמך,",
+   "literal": "And I, behold I. I agree with you,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 5,
+   "to": 12,
+   "he": "שהיה נח דואג לעסק בפריה ורביה עד",
+   "literal": "for Noach was worried about engaging in being fruitful and multiplying until",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 12,
+   "to": 18,
+   "he": "שהבטיחו הקב\"ה שלא לשחת העולם עוד,",
+   "literal": "the Holy One, blessed be He, promised him not to destroy the world again;",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 18,
+   "to": 25,
+   "he": "וכן עשה ובאחרונה אמר לו הנני מסכים",
+   "literal": "and so he did, and at last He said to him: Behold I agree",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 25,
+   "to": 33,
+   "he": "לעשות קיום וחזוק ברית להבטחתי ואתן לך אות:",
+   "literal": "to make a confirmation and a strengthening of covenant for My promise, and I will give you a sign.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "חית הארץ אתכם.",
+   "literal": "The beast of the earth with you.",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 3,
+   "to": 7,
+   "he": "הם המתהלכים עם הבריות:",
+   "literal": "They are those that go about with the creatures.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "מכל יוצאי התבה.",
+   "literal": "Of all who went out of the ark.",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 3,
+   "to": 6,
+   "he": "להביא שקצים ורמשים:",
+   "literal": "To include vermin and creeping things.",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "חית הארץ. להביא המזיקין,",
+   "literal": "The beast of the earth. To include the harmful spirits,",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 4,
+   "to": 9,
+   "he": "שאינן בכלל החיה אשר אתכם,",
+   "literal": "which are not included in \"the beast that is with you,\"",
+   "note": ""
+  },
+  {
+   "id": "9_2.2",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 9,
+   "to": 13,
+   "he": "שאין הלוכן עם הבריות:",
+   "literal": "for their going is not with the creatures.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "והקמותי. אעשה קיום לבריתי.",
+   "literal": "And I will establish. I will make a confirmation for My covenant.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 4,
+   "to": 11,
+   "he": "ומהו קיומו? אות הקשת כמו שמסים והולך:",
+   "literal": "And what is its confirmation? The sign of the rainbow, as it goes on and finishes.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "לדרת עולם. נכתב חסר,",
+   "literal": "For eternal generations. It is written lacking,",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 4,
+   "to": 11,
+   "he": "שיש דורות שלא הצרכו לאות לפי שצדיקים",
+   "literal": "for there are generations that did not need the sign, because they were completely",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 11,
+   "to": 18,
+   "he": "גמורים היו, כמו דורו של חזקיהו מלך",
+   "literal": "righteous, like the generation of Chizkiyahu king",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 18,
+   "to": 26,
+   "he": "יהודה ודורו של רבי שמעון בן יוחאי (ב\"ר):",
+   "literal": "of Yehudah and the generation of Rabbi Shimon ben Yochai (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "בענני ענן. כשתעלה במחשבה לפני להביא חשך ואבדון לעולם:",
+   "literal": "When I bring clouds. When it arises in thought before Me to bring darkness and destruction to the world.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "בין אלהים ובין כל נפש חיה.",
+   "literal": "Between God and every living soul.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 6,
+   "to": 12,
+   "he": "בין מדת הדין של מעלה וביניכם,",
+   "literal": "Between the attribute of judgment above and you,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 12,
+   "to": 19,
+   "he": "שהיה לו לכתב ביני ובין כל נפש",
+   "literal": "for it should have written \"between Me and every living",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 19,
+   "to": 26,
+   "he": "חיה, אלא זהו מדרשו כשתבא מדת הדין",
+   "literal": "soul\"; but this is its Midrash: when the attribute of judgment comes",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 26,
+   "to": 30,
+   "he": "לקטרג עליכם לחיב אתכם,",
+   "literal": "to accuse you, to find you guilty,",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 30,
+   "to": 35,
+   "he": "אני רואה את האות ונזכר:",
+   "literal": "I see the sign and remember.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "זאת אות הברית.",
+   "literal": "This is the sign of the covenant.",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 3,
+   "to": 10,
+   "he": "הראהו הקשת ואמר לו הרי האות שאמרתי:",
+   "literal": "He showed him the rainbow and said to him: Behold the sign that I said.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 4,
+   "he": "וחם הוא אבי כנען.",
+   "literal": "And Cham is the father of Kenaan.",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 4,
+   "to": 8,
+   "he": "למה הצרך לומר כאן?",
+   "literal": "Why was it necessary to say it here?",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 8,
+   "to": 15,
+   "he": "לפי שהפרשה עסוקה ובאה בשכרותו של נח",
+   "literal": "Because the section goes on dealing with the drunkenness of Noach,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 15,
+   "to": 22,
+   "he": "שקלקל בה חם ועל ידו נתקלל כנען,",
+   "literal": "in which Cham ruined, and through him Kenaan was cursed;",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 22,
+   "to": 27,
+   "he": "ועדין לא כתב תולדות חם,",
+   "literal": "and it had not yet written the generations of Cham,",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 27,
+   "to": 34,
+   "he": "ולא ידענו שכנען בנו – לפיכך הצרך",
+   "literal": "and we did not know that Kenaan was his son – therefore it was necessary",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 34,
+   "to": 40,
+   "he": "לומר כאן וחם הוא אבי כנען:",
+   "literal": "to say here: \"And Cham is the father of Kenaan.\"",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "ויחל. עשה עצמו חלין,",
+   "literal": "And he began. He made himself profane,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 4,
+   "to": 11,
+   "he": "שהיה לו לעסק תחלה בנטיעה אחרת (ב\"ר):",
+   "literal": "for he should have engaged first in another planting (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "איש האדמה. אדוני האדמה כמו איש נעמי (רות א'):",
+   "literal": "The man of the ground. The master of the ground, like \"the man of Naomi\" (Rut 1).",
+   "note": ""
+  },
+  {
+   "id": "19_2.0",
+   "unit": "19_2",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויטע כרם. כשנכנס לתבה הכניס עמו זמורות",
+   "literal": "And he planted a vineyard. When he entered the ark he brought in with him vine shoots",
+   "note": ""
+  },
+  {
+   "id": "19_2.1",
+   "unit": "19_2",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "ויחורי תאנים (ב\"ר):",
+   "literal": "and fig cuttings (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "ויתגל. לשון ויתפעל:",
+   "literal": "And he uncovered himself. A \"vayitpa'el\" form.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "אהלה. אהלה כתיב,",
+   "literal": "His tent. \"Ohalah\" is written,",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 3,
+   "to": 10,
+   "he": "רמז לי' שבטים שנקראו על שם שומרון,",
+   "literal": "a hint to the ten tribes, who were called by the name of Shomron,",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 10,
+   "to": 17,
+   "he": "שנקראת אהלה שגלו על עסקי היין שנאמר",
+   "literal": "which is called Oholah, who were exiled over matters of wine, as it is said:",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 17,
+   "to": 22,
+   "he": "השתים במזרקי יין (עמוס ו'):",
+   "literal": "\"Who drink from basins of wine\" (Amos 6).",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 4,
+   "he": "וירא חם אבי כנען.",
+   "literal": "And Cham the father of Kenaan saw.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 4,
+   "to": 11,
+   "he": "יש מרבותינו אומרים כנען ראה והגיד לאביו,",
+   "literal": "Some of our Rabbis say: Kenaan saw and told his father;",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 11,
+   "to": 17,
+   "he": "לכך הזכר על הדבר ונתקלל (ב\"ר):",
+   "literal": "therefore he was mentioned in the matter and was cursed (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 4,
+   "he": "וירא את ערות אביו.",
+   "literal": "And he saw the nakedness of his father.",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 4,
+   "to": 12,
+   "he": "יש אומרים סרסו ויש אומרים רבעו (סנה' ע'):",
+   "literal": "Some say he castrated him, and some say he sodomized him (Sanhedrin 70).",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 3,
+   "he": "ויקח שם ויפת.",
+   "literal": "And Shem and Yefet took.",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 3,
+   "to": 6,
+   "he": "אין כתיב ויקחו,",
+   "literal": "\"Vayikchu\" is not written,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 6,
+   "to": 13,
+   "he": "אלא ויקח – למד על שם שנתאמץ",
+   "literal": "but \"vayikach\" – it teaches about Shem that he exerted himself",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 13,
+   "to": 16,
+   "he": "במצוה יותר מיפת,",
+   "literal": "in the mitzvah more than Yefet;",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 16,
+   "to": 22,
+   "he": "לכך זכו בניו לטלית של ציצית,",
+   "literal": "therefore his sons merited the tallit of tzitzit,",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 22,
+   "to": 26,
+   "he": "ויפת זכה לקבורה לבניו,",
+   "literal": "and Yefet merited burial for his sons,",
+   "note": ""
+  },
+  {
+   "id": "22_0.6",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 26,
+   "to": 33,
+   "he": "שנאמר אתן לגוג מקום שם קבר (יחזקאל",
+   "literal": "as it is said: \"I will give to Gog a place there, a grave\" (Yechezkel",
+   "note": ""
+  },
+  {
+   "id": "22_0.7",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 33,
+   "to": 40,
+   "he": "ל\"ט), וחם שבזה את אביו נאמר בזרעו",
+   "literal": "39); and Cham, who disgraced his father, it is said of his seed:",
+   "note": ""
+  },
+  {
+   "id": "22_0.8",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 40,
+   "to": 47,
+   "he": "כן ינהג מלך אשור את שבי מצרים",
+   "literal": "\"So shall the king of Ashur lead the captives of Mitzrayim",
+   "note": ""
+  },
+  {
+   "id": "22_0.9",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 47,
+   "to": 54,
+   "he": "ואת גלות כוש נערים וזקנים ערום ויחף",
+   "literal": "and the exiles of Kush, young and old, naked and barefoot",
+   "note": ""
+  },
+  {
+   "id": "22_0.10",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 54,
+   "to": 59,
+   "he": "וחשופי שת וגו' (ישעיהו כ'):",
+   "literal": "and with buttocks uncovered etc.\" (Yeshayahu 20).",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "ופניהם אחורנית. למה נאמר פעם שניה?",
+   "literal": "And their faces backward. Why is it said a second time?",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 6,
+   "to": 13,
+   "he": "מלמד שכשקרבו אצלו והצרכו להפך עצמם לכסותו",
+   "literal": "It teaches that when they came near him and needed to turn themselves to cover him,",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 13,
+   "to": 16,
+   "he": "הפכו פניהם אחורנית:",
+   "literal": "they turned their faces backward.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 4,
+   "he": "בנו הקטן. הפסול והבזוי,",
+   "literal": "His small son. The unfit and the despised,",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 4,
+   "to": 13,
+   "he": "כמו הנה קטן נתתיך בגוים בזוי באדם (ירמיה מ\"ט):",
+   "literal": "like \"Behold, I have made you small among the nations, despised among men\" (Yirmiyahu 49).",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ארור כנען. אתה גרמת לי שלא אוליד",
+   "literal": "Cursed is Kenaan. You caused me that I should not beget",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 11,
+   "he": "בן רביעי אחר לשמשני,",
+   "literal": "another fourth son to serve me;",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 11,
+   "to": 18,
+   "he": "ארור בנך רביעי להיות משמש את זרעם",
+   "literal": "cursed is your fourth son, to be a servant to the seed",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 18,
+   "to": 21,
+   "he": "של אלו הגדולים,",
+   "literal": "of these great ones,",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 21,
+   "to": 26,
+   "he": "שהוטל עליהם טרח עבודתי מעתה.",
+   "literal": "upon whom the burden of my service is placed from now on.",
+   "note": ""
+  },
+  {
+   "id": "24_0.5",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 26,
+   "to": 30,
+   "he": "ומה ראה חם שסרסו?",
+   "literal": "And what did Cham see that he castrated him?",
+   "note": ""
+  },
+  {
+   "id": "24_0.6",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 30,
+   "to": 37,
+   "he": "אמר להם לאחיו אדם הראשון שני בנים",
+   "literal": "He said to his brothers: The first Adam had two sons,",
+   "note": ""
+  },
+  {
+   "id": "24_0.7",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 37,
+   "to": 44,
+   "he": "היו לו, והרג זה את זה בשביל",
+   "literal": "and this one killed that one for the sake of",
+   "note": ""
+  },
+  {
+   "id": "24_0.8",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 44,
+   "to": 51,
+   "he": "ירשת העולם, ואבינו יש לו ג' בנים",
+   "literal": "the inheritance of the world; and our father has three sons",
+   "note": ""
+  },
+  {
+   "id": "24_0.9",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 51,
+   "to": 55,
+   "he": "ועודנו מבקש בן רביעי:",
+   "literal": "and he still seeks a fourth son.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "ברוך ה' אלהי שם.",
+   "literal": "Blessed is Hashem, the God of Shem.",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 4,
+   "to": 8,
+   "he": "שעתיד לשמר הבטחתו לזרעו,",
+   "literal": "Who is destined to keep His promise to his seed,",
+   "note": ""
+  },
+  {
+   "id": "25_0.2",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 8,
+   "to": 13,
+   "he": "לתת להם את ארץ כנען:",
+   "literal": "to give them the land of Kenaan.",
+   "note": ""
+  },
+  {
+   "id": "25_1.0",
+   "unit": "25_1",
+   "seg": 25,
+   "from": 0,
+   "to": 5,
+   "he": "ויהי. להם כנען למס עובד:",
+   "literal": "And let be. Kenaan to them for a tribute of servitude.",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 3,
+   "he": "יפת אלהים ליפת.",
+   "literal": "May God enlarge Yefet.",
+   "note": ""
+  },
+  {
+   "id": "26_0.1",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 3,
+   "to": 6,
+   "he": "מתרגם יפתי, ירחיב:",
+   "literal": "It is translated \"yaftei,\" He will enlarge.",
+   "note": ""
+  },
+  {
+   "id": "26_1.0",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 0,
+   "to": 3,
+   "he": "וישכן באהלי שם.",
+   "literal": "And he shall dwell in the tents of Shem.",
+   "note": ""
+  },
+  {
+   "id": "26_1.1",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 3,
+   "to": 6,
+   "he": "ישרה שכינתו בישראל.",
+   "literal": "He will rest His Shechinah in Israel.",
+   "note": ""
+  },
+  {
+   "id": "26_1.2",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 6,
+   "to": 13,
+   "he": "ומדרש חכמים אע\"פ שיפת אלהים ליפת –",
+   "literal": "And the Midrash of the Sages: even though God enlarged Yefet –",
+   "note": ""
+  },
+  {
+   "id": "26_1.3",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 13,
+   "to": 18,
+   "he": "שבנה כרש, שהיה מבני יפת,",
+   "literal": "for Koresh, who was of the sons of Yefet, built",
+   "note": ""
+  },
+  {
+   "id": "26_1.4",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 18,
+   "to": 25,
+   "he": "בית שני – לא שרתה בו שכינה;",
+   "literal": "the Second Temple – the Shechinah did not rest in it;",
+   "note": ""
+  },
+  {
+   "id": "26_1.5",
+   "unit": "26_1",
+   "seg": 26,
+   "from": 25,
+   "to": 34,
+   "he": "והיכן שרתה? במקדש ראשון שבנה שלמה שהיה מבני שם:",
+   "literal": "and where did it rest? In the First Temple, which Shlomo built, who was of the sons of Shem.",
+   "note": ""
+  },
+  {
+   "id": "26_2.0",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 0,
+   "to": 4,
+   "he": "ויהי כנען עבד למו.",
+   "literal": "And let Kenaan be a servant to them.",
+   "note": ""
+  },
+  {
+   "id": "26_2.1",
+   "unit": "26_2",
+   "seg": 26,
+   "from": 4,
+   "to": 13,
+   "he": "אף משיגלו בני שם ימכרו להם עבדים מבני כנען:",
+   "literal": "Even after the sons of Shem are exiled, servants from the sons of Kenaan will be sold to them.",
+   "note": ""
+  }
+ ]
+}

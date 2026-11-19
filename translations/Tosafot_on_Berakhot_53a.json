@@ -1,0 +1,194 @@
+{
+ "ref": "Tosafot on Berakhot 53a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "וכי תימא הך איסורא אזל ליה -",
+   "literal": "And if you say that prohibition has gone -",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ה\"מ לאקשויי אי הכי נכרי מנכרי נמי",
+   "literal": "he could have asked: if so, a gentile from a gentile too!",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 22,
+   "he": "אלא עדיפא מיניה פריך דה\"מ לשנויי כדמשני בסמוך:",
+   "literal": "But it asks something stronger than that, for he could have answered as it answers nearby.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "גזירה משום נכרי ראשון ונכרי ראשון משום",
+   "literal": "A decree because of the first gentile, and the first gentile because of",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "עמוד ראשון וכו' - חדא גזרה היא",
+   "literal": "the first column etc. - it is one decree,",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "דגזרו חכמים כל אש נכרי שביד הנכרי",
+   "literal": "that the Sages decreed on all fire of a gentile that is in the hand of the gentile,",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "דאי לא הא לא קיימא הא אבל",
+   "literal": "for if not, this one does not stand and that one does not stand; but",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "נכרי שהדליק מישראל וישראל מנכרי מברכין עליו",
+   "literal": "a gentile who lit from a Jew, and a Jew from a gentile, one blesses over it,",
+   "note": ""
+  },
+  {
+   "id": "6_0.5",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 35,
+   "to": 38,
+   "he": "והכי קיימא לן:",
+   "literal": "and so we hold.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "הא דאיכא אדם חשוב - אם כן",
+   "literal": "This is where there is an important person - if so,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "משום כבודו של חשוב ולא לאורה כך",
+   "literal": "it is because of the honor of the important one and not for its light; so",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "פרש\"י ור\"ח פירש איפכא באדם חשוב לאורה",
+   "literal": "Rashi explained. And Rabbeinu Chananel explained the reverse: with an important person it is for its light,",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 28,
+   "he": "ובדליכא אדם חשוב עשוי לכבוד בית הכנסת:",
+   "literal": "and where there is no important person it is made for the honor of the shul.",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "אין מברכין עליו - פירש\"י מיהו מברכין",
+   "literal": "One does not bless over it - Rashi explained: however one blesses",
+   "note": ""
+  },
+  {
+   "id": "27_0.1",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 7,
+   "to": 14,
+   "he": "עליו ברוך שברא שמן ערב והא דאמר",
+   "literal": "over it \"Blessed is He who created pleasant oil\". And that which it says",
+   "note": ""
+  },
+  {
+   "id": "27_0.2",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 14,
+   "to": 20,
+   "he": "לעיל בכיצד מברכין (ברכות ד' מג.)",
+   "literal": "above in Keitzad Mevarchin (Berakhot 43a):",
+   "note": ""
+  },
+  {
+   "id": "27_0.3",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 20,
+   "to": 27,
+   "he": "האי משחא כבישא מברכין עליו בורא עצי",
+   "literal": "this oil, pressed, one blesses over it \"Borei atzei",
+   "note": ""
+  },
+  {
+   "id": "27_0.4",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 27,
+   "to": 35,
+   "he": "בשמים היינו בבא להריח ולא מיירי בתוך הסעודה:",
+   "literal": "besamim\" – this is when it comes for smelling, and it does not speak of during the meal.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "ref": "Sforno on Genesis 5",
+ "hebrew_source": {
+  "version": "Sefaria Vocalized Edition",
+  "license": "CC0",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "זה ספר תולדות אדם.",
+   "literal": "This is the book of the generations of Adam.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 4,
+   "to": 10,
+   "he": "זה ספור תולדות וקורות המין האנושי:",
+   "literal": "This is the account of the generations and the events of the human species.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "בדמות אלהים עשה אותו.",
+   "literal": "In the likeness of God He made him.",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 4,
+   "to": 13,
+   "he": "בעל בחירה, לפיכך כשהכעיסו דורותיו לפני האל יתברך נענשו.",
+   "literal": "A master of choice; therefore when his generations angered before God, may He be blessed, they were punished.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "ויולד בדמותו כצלמו.",
+   "literal": "And he begot in his likeness, after his image.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 3,
+   "to": 7,
+   "he": "שהיה צדיק מן הראשונים,",
+   "literal": "That he was righteous, of the first ones,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 15,
+   "he": "כי גם הבל לא הקריב עד שקדמו קין.",
+   "literal": "for also Hevel did not offer until Kayin preceded him.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 4,
+   "he": "ויתהלך חנוך את האלהים.",
+   "literal": "And Chanoch walked with God.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 4,
+   "to": 10,
+   "he": "התהלך בדרכיו להיטיב לזולתו בצדקה ותוכחת.",
+   "literal": "He walked in His ways, to do good to others with charity and rebuke.",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "זה ינחמנו. התפלל שזה ינחמנו בהמציאו מנוחה",
+   "literal": "This one will comfort us. He prayed that this one would comfort us by providing rest",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 13,
+   "he": "ממעשיהם, כי מלת נח תורה מנוחה,",
+   "literal": "from their deeds, for the word nach teaches rest,",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 13,
+   "to": 18,
+   "he": "כמו \"ונוח מאויביהם\" (אסתר ט:טז).",
+   "literal": "like \"and rest from their enemies\" (Ester 9:16).",
+   "note": ""
+  }
+ ]
+}

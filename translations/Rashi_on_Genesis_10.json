@@ -1,0 +1,574 @@
+{
+ "ref": "Rashi on Genesis 10",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 4,
+   "he": "ותירס. זו פרס (ב\"ר):",
+   "literal": "And Tiras. This is Paras (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "להיות גבור. להמריד כל העולם על הקב\"ה",
+   "literal": "To be a mighty one. To make the whole world rebel against the Holy One, blessed be He,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "בעצת דור הפלגה:",
+   "literal": "by the counsel of the generation of the Dispersion.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "גבר ציד. צד דעתן של בריות בפיו,",
+   "literal": "A mighty hunter. He trapped the minds of the creatures with his mouth,",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "ומטען למרד במקום:",
+   "literal": "and misled them to rebel against the Omnipresent.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "לפני ה'. מתכון להקניטו על פניו:",
+   "literal": "Before Hashem. Intending to provoke Him to His face.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "על כן יאמר.",
+   "literal": "Therefore it is said.",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 3,
+   "to": 9,
+   "he": "על כל אדם מרשיע בעזות פנים,",
+   "literal": "Of every man who does wickedness with brazenness,",
+   "note": ""
+  },
+  {
+   "id": "8_2.2",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 9,
+   "to": 14,
+   "he": "יודע רבונו ומתכון למרד בו,",
+   "literal": "knows his Master and intends to rebel against Him,",
+   "note": ""
+  },
+  {
+   "id": "8_2.3",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 14,
+   "to": 19,
+   "he": "יאמר זה כנמרד גבור ציד:",
+   "literal": "it is said: This one is like Nimrod, a mighty hunter.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "מן הארץ וגו'.",
+   "literal": "From the land etc.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 3,
+   "to": 10,
+   "he": "כיון שראה אשור את בניו שומעין לנמרוד",
+   "literal": "Since Ashur saw his sons listening to Nimrod",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 10,
+   "to": 16,
+   "he": "ומורדין במקום לבנות המגדל יצא מתוכם:",
+   "literal": "and rebelling against the Omnipresent to build the tower, he went out from among them.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "העיר הגדלה. היא נינוה שנ' ונינוה היתה",
+   "literal": "The great city. It is Ninveh, as it is said: \"And Ninveh was",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "עיר גדולה לאלהים (יונה ג'):",
+   "literal": "a great city to God\" (Yonah 3).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 4,
+   "he": "להבים. שפניהם דומים ללהב:",
+   "literal": "Lehavim. Whose faces resemble a flame.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "פתרסים ואת כסלחים אשר יצאו משם פלשתים.",
+   "literal": "Patrusim and Kasluchim, from whom the Pelishtim went out.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "משניהם יצאו, שהיו פתרוסים וכסלוחים מחליפין משכב",
+   "literal": "From both of them they went out, for the Patrusim and Kasluchim would exchange the beds",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 20,
+   "he": "נשותיהם אלו לאלו ויצאו מהם פלשתים:",
+   "literal": "of their wives with each other, and the Pelishtim came out of them.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "ואחר נפוצו. מאלה נפוצו משפחות הרבה:",
+   "literal": "And afterward were spread. From these many families were spread.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "גבול הכנעני. סוף ארצו.",
+   "literal": "The border of the Kenaani. The end of his land.",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 4,
+   "to": 9,
+   "he": "כל גבול לשון סוף וקצה:",
+   "literal": "Every \"gevul\" is a term of end and edge.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "באכה. שם דבר.",
+   "literal": "As you come. A noun.",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 3,
+   "to": 8,
+   "he": "ולי נראה כאדם האומר לחברו,",
+   "literal": "And to me it appears like a man who says to his fellow:",
+   "note": ""
+  },
+  {
+   "id": "18_1.2",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 8,
+   "to": 16,
+   "he": "גבול זה מגיע עד אשר תבא לגבול פלוני:",
+   "literal": "This border reaches until you come to the border of such-and-such.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "ללשונותם בארצותם. אע\"פ שנחלקו ללשונות וארצות,",
+   "literal": "By their languages in their lands. Even though they were divided into languages and lands,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 6,
+   "to": 10,
+   "he": "כלם בני חם הם:",
+   "literal": "all of them are the sons of Cham.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 4,
+   "he": "אבי כל בני עבר.",
+   "literal": "The father of all the sons of Ever.",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 4,
+   "to": 7,
+   "he": "הנהר היה שם:",
+   "literal": "The river, Shem was there.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 3,
+   "he": "אחי יפת הגדול.",
+   "literal": "The brother of Yefet the elder.",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 3,
+   "to": 10,
+   "he": "איני יודע אם יפת הגדול אם שם,",
+   "literal": "I do not know whether Yefet is the elder or Shem;",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 10,
+   "to": 17,
+   "he": "כשהוא אומר שם בן מאת שנה וגו'",
+   "literal": "when it says \"Shem was a hundred years old etc.,",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 17,
+   "to": 20,
+   "he": "שנתים אחר המבול,",
+   "literal": "two years after the Flood,\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 20,
+   "to": 24,
+   "he": "הוי אומר יפת הגדול,",
+   "literal": "you must say Yefet is the elder,",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 24,
+   "to": 31,
+   "he": "שהרי בן ת\"ק שנה היה נח כשהתחיל",
+   "literal": "for behold Noach was five hundred years old when he began",
+   "note": ""
+  },
+  {
+   "id": "20_1.6",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 31,
+   "to": 38,
+   "he": "להוליד, והמבול היה בשנת שש מאות שנה,",
+   "literal": "to beget, and the Flood was in the six hundredth year;",
+   "note": ""
+  },
+  {
+   "id": "20_1.7",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 38,
+   "to": 45,
+   "he": "נמצא שהגדול בבניו היה בן מאה שנה,",
+   "literal": "it turns out that the eldest of his sons was a hundred years old,",
+   "note": ""
+  },
+  {
+   "id": "20_1.8",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 45,
+   "to": 53,
+   "he": "ושם לא הגיע למאה עד שנתים אחר המבול:",
+   "literal": "and Shem did not reach a hundred until two years after the Flood.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "אחי יפת. ולא אחי חם?",
+   "literal": "The brother of Yefet. And not the brother of Cham?",
+   "note": ""
+  },
+  {
+   "id": "20_2.1",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 5,
+   "to": 12,
+   "he": "שאלו שניהם כבדו את אביהם, וזה בזהו:",
+   "literal": "For these two honored their father, and that one disgraced him.",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "נפלגה. נתבלבלו הלשונות ונפוצו מן הבקעה ונתפלגו",
+   "literal": "Was divided. The languages were confounded, and they were scattered from the valley and were divided",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 13,
+   "he": "בכל העולם. למדנו שהיה עבר נביא,",
+   "literal": "in all the world. We learned that Ever was a prophet,",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 13,
+   "to": 19,
+   "he": "שקרא שם בנו על שם העתיד;",
+   "literal": "for he called the name of his son on account of the future;",
+   "note": ""
+  },
+  {
+   "id": "24_0.3",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 19,
+   "to": 25,
+   "he": "ושנינו בסדר עולם שבסוף ימיו נתפלגו,",
+   "literal": "and we learned in Seder Olam that at the end of his days they were divided,",
+   "note": ""
+  },
+  {
+   "id": "24_0.4",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 25,
+   "to": 28,
+   "he": "שא\"ת בתחלת ימיו,",
+   "literal": "for if you say at the beginning of his days,",
+   "note": ""
+  },
+  {
+   "id": "24_0.5",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 28,
+   "to": 35,
+   "he": "הרי יקטן אחיו צעיר ממנו והוליד כמה",
+   "literal": "behold Yoktan his brother was younger than he, and begot several",
+   "note": ""
+  },
+  {
+   "id": "24_0.6",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 35,
+   "to": 38,
+   "he": "משפחות קדם לכן,",
+   "literal": "families before this,",
+   "note": ""
+  },
+  {
+   "id": "24_0.7",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 38,
+   "to": 45,
+   "he": "שנאמר ויקטן ילד וגו' ואחר כך ויהי",
+   "literal": "as it is said \"And Yoktan begot etc.,\" and afterward \"And",
+   "note": ""
+  },
+  {
+   "id": "24_0.8",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 45,
+   "to": 48,
+   "he": "כל הארץ וגו';",
+   "literal": "the whole earth was etc.\";",
+   "note": ""
+  },
+  {
+   "id": "24_0.9",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 48,
+   "to": 51,
+   "he": "וא\"ת באמצע ימיו,",
+   "literal": "and if you say in the middle of his days,",
+   "note": ""
+  },
+  {
+   "id": "24_0.10",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 51,
+   "to": 57,
+   "he": "לא בא הכתוב לסתם אלא לפרש,",
+   "literal": "the verse did not come to leave unstated but to explain;",
+   "note": ""
+  },
+  {
+   "id": "24_0.11",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 57,
+   "to": 63,
+   "he": "הא למדת שבשנת מות פלג נתפלגו:",
+   "literal": "so you learned that in the year of Peleg's death they were divided.",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 5,
+   "he": "ויקטן. שהיה ענו ומקטין עצמו,",
+   "literal": "And Yoktan. For he was humble and made himself small;",
+   "note": ""
+  },
+  {
+   "id": "24_1.1",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 5,
+   "to": 11,
+   "he": "לכך זכה להעמיד כל המשפחות הללו:",
+   "literal": "therefore he merited to establish all these families.",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "חצרמות. על שם מקומו,",
+   "literal": "Chatzarmavet. On account of his place;",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 4,
+   "to": 7,
+   "he": "דברי אגדה (ב\"ר):",
+   "literal": "words of Aggadah (Bereishit Rabbah).",
+   "note": ""
+  }
+ ]
+}

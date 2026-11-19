@@ -1,0 +1,534 @@
+{
+ "ref": "Genesis 35",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אליעקב קום עלה ביתאל ושבשם",
+   "literal": "And Elokim said to Yaakov, Arise, go up to Beis El and dwell there,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "ועשהשם מזבח לאל הנראה אליך בברחך מפני עשו אחיך",
+   "literal": "and make there an altar to the G-d who appeared to you when you fled from before Esav your brother.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יעקב אלביתו ואל כלאשר עמו הסרו",
+   "literal": "And Yaakov said to his household and to all who were with him, Remove",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "אתאלהי הנכר אשר בתככם והטהרו והחליפו שמלתיכם",
+   "literal": "the gods of the stranger which are in your midst, and purify yourselves, and change your garments.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ונקומה ונעלה ביתאל ואעשהשם מזבח לאל הענה",
+   "literal": "And let us arise and go up to Beis El, and I will make there an altar to the G-d who answered",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 15,
+   "he": "אתי ביום צרתי ויהי עמדי בדרך אשר הלכתי",
+   "literal": "me on the day of my distress, and was with me on the way on which I went.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויתנו אליעקב את כלאלהי הנכר אשר בידם",
+   "literal": "And they gave to Yaakov all the gods of the stranger which were in their hand,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "ואתהנזמים אשר באזניהם ויטמן אתם יעקב תחת",
+   "literal": "and the rings which were in their ears; and Yaakov hid them under",
+   "note": ""
+  },
+  {
+   "id": "3.2",
+   "unit": "3",
+   "seg": 3,
+   "from": 14,
+   "to": 17,
+   "he": "האלה אשר עםשכם",
+   "literal": "the terebinth which was by Shechem.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויסעו ויהי  חתת אלהים עלהערים אשר",
+   "literal": "And they traveled; and there was a terror of Elokim upon the cities which were",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "סביבותיהם ולא רדפו אחרי בני יעקב",
+   "literal": "around them, and they did not pursue after the sons of Yaakov.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא יעקב לוזה אשר בארץ כנען הוא",
+   "literal": "And Yaakov came to Luz, which is in the land of Canaan, that is",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "ביתאל הוא וכלהעם אשרעמו",
+   "literal": "Beis El, he and all the people that were with him.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויבן שם מזבח ויקרא למקום אל ביתאל",
+   "literal": "And he built there an altar, and he called the place El Beis El,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "כי שם נגלו אליו האלהים בברחו מפני אחיו",
+   "literal": "for there the Elokim had been revealed to him when he fled from before his brother.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ותמת דברה מינקת רבקה ותקבר מתחת לביתאל",
+   "literal": "And Devorah the nurse of Rivkah died, and she was buried below Beis El,",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "תחת האלון ויקרא שמו אלון בכות {פ}",
+   "literal": "under the oak; and he called its name Alon Bachus.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "וירא אלהים אליעקב עוד בבאו מפדן ארם ויברך אתו",
+   "literal": "And Elokim appeared to Yaakov again when he came from Paddan Aram, and He blessed him.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרלו אלהים שמך יעקב לאיקרא שמך עוד",
+   "literal": "And Elokim said to him, Your name is Yaakov; your name shall not be called anymore",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 15,
+   "he": "יעקב כי אםישראל יהיה שמך ויקרא אתשמו ישראל",
+   "literal": "Yaakov, but rather Yisrael shall be your name; and He called his name Yisrael.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לו אלהים אני אל שדי פרה",
+   "literal": "And Elokim said to him, I am Kel Shakkai; be fruitful",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 16,
+   "he": "ורבה גוי וקהל גוים יהיה ממך ומלכים מחלציך יצאו",
+   "literal": "and multiply; a nation and an assembly of nations shall be from you, and kings shall come out from your loins.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ואתהארץ אשר נתתי לאברהם וליצחק לך אתננה",
+   "literal": "And the land which I gave to Avraham and to Yitzchak, to you I will give it,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "ולזרעך אחריך אתן אתהארץ",
+   "literal": "and to your seed after you I will give the land.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "ויעל מעליו אלהים במקום אשרדבר אתו",
+   "literal": "And Elokim went up from upon him in the place where He had spoken with him.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויצב יעקב מצבה במקום אשרדבר אתו מצבת",
+   "literal": "And Yaakov set up a pillar in the place where He had spoken with him, a pillar",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אבן ויסך עליה נסך ויצק עליה שמן",
+   "literal": "of stone; and he poured upon it a libation, and he poured upon it oil.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא יעקב אתשם המקום אשר דבר אתו",
+   "literal": "And Yaakov called the name of the place where He had spoken with him",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "שם אלהים ביתאל",
+   "literal": "there, Elokim, Beis El.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויסעו מבית אל ויהיעוד כברתהארץ לבוא אפרתה",
+   "literal": "And they traveled from Beis El, and there was still a stretch of land to come to Efras;",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "ותלד רחל ותקש בלדתה",
+   "literal": "and Rachel gave birth, and she had difficulty in her giving birth.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בהקשתה בלדתה ותאמר לה המילדת אלתיראי",
+   "literal": "And it was when she had difficulty in her giving birth, and the midwife said to her, Do not fear,",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "כיגםזה לך בן",
+   "literal": "for also this one is a son for you.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בצאת נפשה כי מתה ותקרא שמו",
+   "literal": "And it was as her soul went out, for she died, and she called his name",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "בןאוני ואביו קראלו בנימין",
+   "literal": "Ben Oni; and his father called him Binyamin.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "ותמת רחל ותקבר בדרך אפרתה הוא בית לחם",
+   "literal": "And Rachel died, and she was buried on the way to Efras, which is Beis Lechem.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "ויצב יעקב מצבה עלקברתה הוא מצבת קברתרחל עדהיום",
+   "literal": "And Yaakov set up a pillar upon her grave; that is the pillar of the grave of Rachel until today.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "ויסע ישראל ויט אהלה מהלאה למגדלעדר",
+   "literal": "And Yisrael traveled, and he pitched his tent beyond Migdal Eder.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בשכן ישראל בארץ ההוא וילך ראובן",
+   "literal": "And it was when Yisrael dwelt in that land, and Reuven went",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "וישכב אתבלהה פילגש אביו וישמע ישרא͏ל {פ}",
+   "literal": "and lay with Bilhah the concubine of his father, and Yisrael heard.",
+   "note": ""
+  },
+  {
+   "id": "21.2",
+   "unit": "21",
+   "seg": 21,
+   "from": 14,
+   "to": 18,
+   "he": "ויהיו בנייעקב שנים עשר",
+   "literal": "And the sons of Yaakov were twelve.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "בני לאה בכור יעקב ראובן ושמעון ולוי",
+   "literal": "The sons of Leah: the firstborn of Yaakov, Reuven, and Shimon and Levi",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "ויהודה ויששכר וזבלון",
+   "literal": "and Yehudah and Yissachar and Zevulun.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 4,
+   "he": "בני רחל יוסף ובנימן",
+   "literal": "The sons of Rachel: Yosef and Binyamin.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 6,
+   "he": "ובני בלהה שפחת רחל דן ונפתלי",
+   "literal": "And the sons of Bilhah the maidservant of Rachel: Dan and Naftali.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ובני זלפה שפחת לאה גד ואשר אלה",
+   "literal": "And the sons of Zilpah the maidservant of Leah: Gad and Asher. These are",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 13,
+   "he": "בני יעקב אשר ילדלו בפדן ארם",
+   "literal": "the sons of Yaakov who were born to him in Paddan Aram.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא יעקב אליצחק אביו ממרא קרית הארבע",
+   "literal": "And Yaakov came to Yitzchak his father, to Mamre, Kiryas HaArba,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 12,
+   "he": "הוא חברון אשרגרשם אברהם ויצחק",
+   "literal": "which is Chevron, where Avraham and Yitzchak had sojourned.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו ימי יצחק מאת שנה ושמנים שנה",
+   "literal": "And the days of Yitzchak were a hundred years and eighty years.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויגוע יצחק וימת ויאסף אלעמיו זקן ושבע",
+   "literal": "And Yitzchak expired and died, and he was gathered to his people, old and satisfied",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "ימים ויקברו אתו עשו ויעקב בניו {פ}",
+   "literal": "of days; and Esav and Yaakov his sons buried him.",
+   "note": ""
+  }
+ ]
+}

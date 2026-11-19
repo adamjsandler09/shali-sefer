@@ -1,0 +1,864 @@
+{
+ "ref": "Tosafot on Berakhot 29b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הא דאדכר (אחר) [בתר] שומע תפלה -",
+   "literal": "This is where he remembered (after) [after] Shomea Tefillah -",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אז ודאי מחזירין אותו מיהו אם לא",
+   "literal": "then certainly they make him go back; however, if he did not",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "עקר רגליו אינו צריך לחזור לראש ולא",
+   "literal": "uproot his feet, he need not go back to the beginning nor",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "לברכת השנים אלא חוזר לשומע תפלה וכן",
+   "literal": "to the berachah of the years, but goes back to Shomea Tefillah. And so",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "משמע בירושלמי פ' אין עומדין דקאמר אם",
+   "literal": "it is implied in the Yerushalmi, Perek Ein Omdin, which says: if",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "לא שאל בברכת השנים מחזירין אותו ולהיכן",
+   "literal": "he did not ask in the berachah of the years, they make him go back; and to where",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "חוזר ר' שמעון בשם ר' יוחנן אמר",
+   "literal": "does he go back? Rabbi Shimon in the name of Rabbi Yochanan said:",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "בר\"ח אם עקר רגליו חוזר לראש ואם",
+   "literal": "on Rosh Chodesh, if he uprooted his feet he goes back to the beginning, and if",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "לאו חוזר לעבודה ה\"נ אם עקר רגליו",
+   "literal": "not he goes back to Avodah; here too, if he uprooted his feet",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "חוזר לראש ואם לאו חוזר לשומע תפלה",
+   "literal": "he goes back to the beginning, and if not he goes back to Shomea Tefillah.",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "אלמא משמע בהדיא דאינו חוזר אלא לשומע",
+   "literal": "Evidently it is implied explicitly that he only goes back to Shomea",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "תפלה כי לא עקר רגליו מיהו הירושלמי",
+   "literal": "Tefillah when he did not uproot his feet. However, the Yerushalmi",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 91,
+   "he": "פליג אגמרא דידן בגבורות גשמים דהכא קתני",
+   "literal": "disagrees with our Gemara about the might of the rains, for here it teaches:",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 91,
+   "to": 98,
+   "he": "לא הזכיר גבורות גשמים מחזירין אותו ולא",
+   "literal": "he did not mention the might of the rains, they make him go back, and it does not",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 98,
+   "to": 105,
+   "he": "קאמר לאומרו בשומע תפלה ובירושל' קאמר אם",
+   "literal": "say to say it in Shomea Tefillah; and in the Yerushalmi it says: if",
+   "note": ""
+  },
+  {
+   "id": "0_0.15",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 105,
+   "to": 112,
+   "he": "לא שאל בברכת השנים אומרה בשומע תפלה",
+   "literal": "he did not ask in the berachah of the years, he says it in Shomea Tefillah,",
+   "note": ""
+  },
+  {
+   "id": "0_0.16",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 112,
+   "to": 119,
+   "he": "ודכוותה אם לא הזכיר גבורות גשמים בתחיית",
+   "literal": "and similarly, if he did not mention the might of the rains in Techiyas",
+   "note": ""
+  },
+  {
+   "id": "0_0.17",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 119,
+   "to": 126,
+   "he": "המתים מזכיר בשומע תפלה ומה אם שאלה",
+   "literal": "HaMeisim, he mentions it in Shomea Tefillah; for if a request,",
+   "note": ""
+  },
+  {
+   "id": "0_0.18",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 126,
+   "to": 133,
+   "he": "שהיא מדוחק אומרה בשומע תפלה הזכרה שהיא",
+   "literal": "which is from distress, he says it in Shomea Tefillah, a mention, which is",
+   "note": ""
+  },
+  {
+   "id": "0_0.19",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 133,
+   "to": 140,
+   "he": "מריוח לא כ\"ש אלמא דבהדיא איתא התם",
+   "literal": "from plenty, all the more so. Evidently it is explicitly there",
+   "note": ""
+  },
+  {
+   "id": "0_0.20",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 140,
+   "to": 147,
+   "he": "דחוזר בגבורות גשמים לשומע תפלה ואפשר להיות",
+   "literal": "that he goes back with the might of the rains to Shomea Tefillah. And it is possible",
+   "note": ""
+  },
+  {
+   "id": "0_0.21",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 147,
+   "to": 154,
+   "he": "שהגמרא שלנו לא חשש לפרשו משום הקל",
+   "literal": "that our Gemara was not concerned to explain it because of the kal",
+   "note": ""
+  },
+  {
+   "id": "0_0.22",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 154,
+   "to": 161,
+   "he": "וחומר כדאיתא בירושלמי והא דקתני לא הזכיר",
+   "literal": "vachomer, as it is in the Yerushalmi; and that which it teaches, he did not mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.23",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 161,
+   "to": 168,
+   "he": "גבורות גשמים מחזירין אותו איירי שלא הזכיר",
+   "literal": "the might of the rains, they make him go back, speaks where he did not mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.24",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 168,
+   "to": 175,
+   "he": "כלל בשומע תפלה והא ליתא דהא במסקנא",
+   "literal": "at all in Shomea Tefillah. And this is not so, for in the conclusion",
+   "note": ""
+  },
+  {
+   "id": "0_0.25",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 175,
+   "to": 182,
+   "he": "מוקי האי מימרא בנזכר קודם שומע תפלה",
+   "literal": "it establishes this statement where he remembered before Shomea Tefillah",
+   "note": ""
+  },
+  {
+   "id": "0_0.26",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 182,
+   "to": 189,
+   "he": "משום פירכא דשאלה ובירושלמי קאמר היה עומד",
+   "literal": "because of the refutation of the request. And in the Yerushalmi it says: he was standing",
+   "note": ""
+  },
+  {
+   "id": "0_0.27",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 189,
+   "to": 196,
+   "he": "בטל והזכיר של גשם מחזירין אותו פי'",
+   "literal": "in dew and mentioned that of rain, they make him go back; explained,",
+   "note": ""
+  },
+  {
+   "id": "0_0.28",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 196,
+   "to": 203,
+   "he": "בימות הקיץ ופריך והא תניא בטל וברוחות",
+   "literal": "in the days of summer. And it asks: but it was taught, regarding dew and winds",
+   "note": ""
+  },
+  {
+   "id": "0_0.29",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 203,
+   "to": 210,
+   "he": "לא חייבו חכמים להזכיר והכי פריך כי",
+   "literal": "the Sages did not obligate to mention; and so it asks: just",
+   "note": ""
+  },
+  {
+   "id": "0_0.30",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 210,
+   "to": 217,
+   "he": "היכי דאם לא הזכיר כלל מטל אינו",
+   "literal": "as if he did not mention dew at all it does not",
+   "note": ""
+  },
+  {
+   "id": "0_0.31",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 217,
+   "to": 224,
+   "he": "עיכוב ואם היה רוצה להזכיר מזכיר ה\"נ",
+   "literal": "hold back, and if he wanted to mention, he mentions, here too",
+   "note": ""
+  },
+  {
+   "id": "0_0.32",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 224,
+   "to": 231,
+   "he": "אם עמד בטל והזכיר של גשם אין",
+   "literal": "if he stood in dew and mentioned that of rain there is no",
+   "note": ""
+  },
+  {
+   "id": "0_0.33",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 231,
+   "to": 238,
+   "he": "לחוש דלא גרע מלא הזכיר טל כלל",
+   "literal": "concern, for it is no worse than not mentioning dew at all.",
+   "note": ""
+  },
+  {
+   "id": "0_0.34",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 238,
+   "to": 245,
+   "he": "ומשני דלא דמי ההוא דמקל ומצלי לההוא",
+   "literal": "And it answers that it is not comparable, that one who curses and prays to that one",
+   "note": ""
+  },
+  {
+   "id": "0_0.35",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 245,
+   "to": 252,
+   "he": "דמצלי ולא מקל פי' מקלל כלומר אינו",
+   "literal": "who prays and does not curse; explained, \"mekal\" is \"mekalel\"; that is to say, it is not",
+   "note": ""
+  },
+  {
+   "id": "0_0.36",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 252,
+   "to": 259,
+   "he": "דומה כשעומד בטל והזכיר של גשם שהוא",
+   "literal": "similar when he stands in dew and mentioned that of rain, which is",
+   "note": ""
+  },
+  {
+   "id": "0_0.37",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 259,
+   "to": 266,
+   "he": "סימן קללה למי שאינו מזכיר כלל לא",
+   "literal": "a sign of curse, to one who does not mention at all, neither",
+   "note": ""
+  },
+  {
+   "id": "0_0.38",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 266,
+   "to": 273,
+   "he": "טל ולא גשם שאינו מקלל וכן הלכה",
+   "literal": "dew nor rain, who does not curse. And so is the halachah",
+   "note": ""
+  },
+  {
+   "id": "0_0.39",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 273,
+   "to": 280,
+   "he": "למעשה שאם עומד בשל טל והזכיר של",
+   "literal": "in practice: that if he stands in that of dew and mentioned that of",
+   "note": ""
+  },
+  {
+   "id": "0_0.40",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 280,
+   "to": 287,
+   "he": "גשם דמחזירין אותו ואם לא הזכיר משניהם",
+   "literal": "rain, they make him go back; and if he did not mention either of them",
+   "note": ""
+  },
+  {
+   "id": "0_0.41",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 287,
+   "to": 294,
+   "he": "כלל אין מחזירין אותו והדר קאמר בירושלמי",
+   "literal": "at all, they do not make him go back. And then it says in the Yerushalmi:",
+   "note": ""
+  },
+  {
+   "id": "0_0.42",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 294,
+   "to": 301,
+   "he": "קאי בגשם והזכיר בשל טל אין מחזירין",
+   "literal": "he stood in rain and mentioned that of dew, they do not make",
+   "note": ""
+  },
+  {
+   "id": "0_0.43",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 301,
+   "to": 308,
+   "he": "אותו ופריך מהכא והתניא או שלא הזכיר",
+   "literal": "him go back; and it asks from here: but it was taught, or he did not mention",
+   "note": ""
+  },
+  {
+   "id": "0_0.44",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 308,
+   "to": 315,
+   "he": "גבורות גשמים מחזירין אותו ומשני הא דאדכר",
+   "literal": "the might of the rains, they make him go back; and it answers: this is where he mentioned,",
+   "note": ""
+  },
+  {
+   "id": "0_0.45",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 315,
+   "to": 322,
+   "he": "הא דלא אדכר הא דלא אדכר לא",
+   "literal": "this is where he did not mention; this where he did not mention, neither",
+   "note": ""
+  },
+  {
+   "id": "0_0.46",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 322,
+   "to": 329,
+   "he": "טל ולא מטר לכך מחזירין אותו הא",
+   "literal": "dew nor rain, therefore they make him go back; this",
+   "note": ""
+  },
+  {
+   "id": "0_0.47",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 329,
+   "to": 336,
+   "he": "דהזכיר של טל ומטר ולא נהירא דפשיטא",
+   "literal": "where he mentioned that of dew and rain. And it is not clear, for it is obvious",
+   "note": ""
+  },
+  {
+   "id": "0_0.48",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 336,
+   "to": 343,
+   "he": "אם הזכיר שניהם דאין מחזירין אותו ואם",
+   "literal": "that if he mentioned both of them they do not make him go back, and if",
+   "note": ""
+  },
+  {
+   "id": "0_0.49",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 343,
+   "to": 350,
+   "he": "לא הזכיר כלל פשיטא דמחזירין אותו אלא",
+   "literal": "he did not mention at all, it is obvious that they make him go back. Rather",
+   "note": ""
+  },
+  {
+   "id": "0_0.50",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 350,
+   "to": 357,
+   "he": "ודאי יש לפרש הא דאדכר טל הא",
+   "literal": "certainly one must explain: this is where he mentioned dew, this",
+   "note": ""
+  },
+  {
+   "id": "0_0.51",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 357,
+   "to": 364,
+   "he": "דלא אדכר כלל לא טל ולא מטר",
+   "literal": "where he did not mention at all, neither dew nor rain,",
+   "note": ""
+  },
+  {
+   "id": "0_0.52",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 364,
+   "to": 371,
+   "he": "לפיכך מחזירין אותו אבל אם הזכיר טל",
+   "literal": "therefore they make him go back; but if he mentioned dew,",
+   "note": ""
+  },
+  {
+   "id": "0_0.53",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 371,
+   "to": 378,
+   "he": "אף בימות הגשמים אין מחזירין אותו לכך",
+   "literal": "even in the days of rain they do not make him go back. Therefore",
+   "note": ""
+  },
+  {
+   "id": "0_0.54",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 378,
+   "to": 385,
+   "he": "יש בני אדם שאומרים כל שעה טל",
+   "literal": "there are people who say dew at all times,",
+   "note": ""
+  },
+  {
+   "id": "0_0.55",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 385,
+   "to": 392,
+   "he": "מתוך שהם רגילים אם כן בימות הגשמים",
+   "literal": "since they are accustomed; if so, in the days of rain,",
+   "note": ""
+  },
+  {
+   "id": "0_0.56",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 392,
+   "to": 399,
+   "he": "אם שכח מוריד הגשם אין מחזירין אותו:",
+   "literal": "if he forgot Morid HaGeshem, they do not make him go back:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "טעה ולא הזכיר של ראש חדש בעבודה",
+   "literal": "He erred and did not mention that of Rosh Chodesh in Avodah,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "חוזר לעבודה - ובהלכות גדולות פי' דוקא",
+   "literal": "he goes back to Avodah - and in Halachos Gedolos it explained: specifically",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "ביחיד אבל בצבור אינו חוזר מפני ששומעה",
+   "literal": "for an individual, but in a congregation he does not go back, because he hears it",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "מש\"צ מיהו צריך לדקדק מפי החזן כל",
+   "literal": "from the shliach tzibbur. However, he needs to be precise from the mouth of the chazzan in each",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "אות ואות של תפלה אע\"פ שהוא בקי",
+   "literal": "and every letter of the Tefillah, even though he is expert,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "דהא אמרינן בראש השנה (פ\"ד דף לד:)",
+   "literal": "for we say in Rosh Hashanah (ch. 4, 34b):",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "כשם שמוציא את שאינו בקי כך מוציא",
+   "literal": "just as he exempts one who is not expert, so he exempts",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "הבקי ואע\"ג דאמרינן התם לא פטר רבן",
+   "literal": "the expert. And even though we say there Rabban",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 63,
+   "he": "גמליאל אלא העם שבשדות משום דאניסי וטרידי",
+   "literal": "Gamliel exempted only the people in the fields, because they are compelled and busy,",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 63,
+   "to": 70,
+   "he": "אבל טעה לא יש לומר היינו שלא",
+   "literal": "but one who erred, no, one can say that is where he did not",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 70,
+   "to": 77,
+   "he": "התפלל כלל אבל היכא שהתפלל כבר לא",
+   "literal": "pray at all; but where he already prayed, we do not",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 77,
+   "to": 84,
+   "he": "חשבינן ליה כאילו לא התפלל כלל וה\"ה",
+   "literal": "consider him as if he did not pray at all. And the same is true",
+   "note": ""
+  },
+  {
+   "id": "1_0.12",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 84,
+   "to": 91,
+   "he": "לכל דבר שמחזירין אותו אי הדר שמע",
+   "literal": "for anything for which they make him go back: if he then heard",
+   "note": ""
+  },
+  {
+   "id": "1_0.13",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 91,
+   "to": 98,
+   "he": "ליה משלוחא דצבורא מראש ועד סוף נפיק",
+   "literal": "it from the shliach tzibbur from beginning to end, he has fulfilled.",
+   "note": ""
+  },
+  {
+   "id": "1_0.14",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 98,
+   "to": 105,
+   "he": "והרב ר\"מ פסק דוקא שכח להזכיר של",
+   "literal": "And the Rav Rabbi Meir ruled: specifically where he forgot to mention that of",
+   "note": ""
+  },
+  {
+   "id": "1_0.15",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 105,
+   "to": 112,
+   "he": "ר\"ח אבל שכח ברכה שלמה מחזירין אותו",
+   "literal": "Rosh Chodesh; but if he forgot a complete berachah, they make him go back,",
+   "note": ""
+  },
+  {
+   "id": "1_0.16",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 112,
+   "to": 119,
+   "he": "ואינו יוצא בשמיעתו משליח צבור (וע\"ע תוס'",
+   "literal": "and he does not fulfill by his hearing from the shliach tzibbur (and see further Tosafot",
+   "note": ""
+  },
+  {
+   "id": "1_0.17",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 119,
+   "to": 123,
+   "he": "ר\"ה לד: ד\"ה כך):",
+   "literal": "Rosh Hashanah 34b s.v. Kach):",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "איכא דאמרי אמר רב נחמן וכו' -",
+   "literal": "Some say Rav Nachman said etc. -",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "רב אלפס פסק כאיכא דאמרי דברגיל לומר",
+   "literal": "Rav Alfas ruled like \"some say\": that where he is accustomed to say",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "תחנונים ולא עקר רגליו אינו חוזר לראש",
+   "literal": "supplications and did not uproot his feet, he does not go back to the beginning;",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "ואם אינו רגיל גם כי לא עקר",
+   "literal": "and if he is not accustomed, even though he did not uproot",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "רגליו חוזר לראש ואם עקר גם כי",
+   "literal": "his feet, he goes back to the beginning; and if he uprooted, even though",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 44,
+   "he": "רגיל לומר תחנונים כמו אלהי נצור לשוני חוזר לראש:",
+   "literal": "he is accustomed to say supplications like \"my God, guard my tongue,\" he goes back to the beginning:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כל שאינו יכול לומר תחנונים - פי'",
+   "literal": "Anyone who cannot say supplications - Rabbeinu Chananel",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "ר\"ח דאם יכול לומר לשון תחנונים אפי'",
+   "literal": "explained that if he can say a language of supplication, even",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "עליו כמשא הוי תפלה מעליא דלא בעינן",
+   "literal": "if it is upon him like a burden, it is a proper Tefillah, for we only require",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 25,
+   "he": "אלא לשון תחנונים בלבד:",
+   "literal": "a language of supplication alone:",
+   "note": ""
+  }
+ ]
+}

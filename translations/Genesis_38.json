@@ -1,0 +1,564 @@
+{
+ "ref": "Genesis 38",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בעת ההוא וירד יהודה מאת אחיו",
+   "literal": "And it was at that time, and Yehudah went down from with his brothers,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "ויט עדאיש עדלמי ושמו חירה",
+   "literal": "and he turned aside until an Adullami man, and his name was Chirah.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "ויראשם יהודה בתאיש כנעני ושמו שוע ויקחה ויבא אליה",
+   "literal": "And Yehudah saw there the daughter of a Canaani man, and his name was Shua; and he took her and came to her.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "ותהר ותלד בן ויקרא אתשמו ער",
+   "literal": "And she conceived and bore a son, and he called his name Er.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ותהר עוד ותלד בן ותקרא אתשמו אונן",
+   "literal": "And she conceived again and bore a son, and she called his name Onan.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ותסף עוד ותלד בן ותקרא אתשמו שלה",
+   "literal": "And she continued again and bore a son, and she called his name Shelah;",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "והיה בכזיב בלדתה אתו",
+   "literal": "and he was in Keziv when she bore him.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח יהודה אשה לער בכורו ושמה תמר",
+   "literal": "And Yehudah took a wife for Er his firstborn, and her name was Tamar.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי ער בכור יהודה רע בעיני יהוה וימתהו יהוה",
+   "literal": "And Er the firstborn of Yehudah was evil in the eyes of Hashem, and Hashem put him to death.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהודה לאונן בא אלאשת אחיך ויבם",
+   "literal": "And Yehudah said to Onan, Come to the wife of your brother, and do the levirate duty",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "אתה והקם זרע לאחיך",
+   "literal": "with her, and establish seed for your brother.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "וידע אונן כי לא לו יהיה הזרע",
+   "literal": "And Onan knew that not to him would be the seed;",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 16,
+   "he": "והיה אםבא אלאשת אחיו ושחת ארצה לבלתי נתןזרע לאחיו",
+   "literal": "and it was, when he came to the wife of his brother, he would destroy on the ground, so as not to give seed to his brother.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וירע בעיני יהוה אשר עשה וימת גםאתו",
+   "literal": "And what he did was evil in the eyes of Hashem, and He put to death also him.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהודה לתמר כלתו שבי אלמנה ביתאביך",
+   "literal": "And Yehudah said to Tamar his daughter-in-law, Remain a widow in the house of your father",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "עדיגדל שלה בני כי אמר פןימות גםהוא",
+   "literal": "until Shelah my son grows up; for he said, Lest he die, also he,",
+   "note": ""
+  },
+  {
+   "id": "10.2",
+   "unit": "10",
+   "seg": 10,
+   "from": 14,
+   "to": 20,
+   "he": "כאחיו ותלך תמר ותשב בית אביה",
+   "literal": "like his brothers; and Tamar went and dwelt in the house of her father.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וירבו הימים ותמת בתשוע אשתיהודה וינחם יהודה",
+   "literal": "And the days multiplied, and the daughter of Shua, the wife of Yehudah, died; and Yehudah was comforted,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "ויעל עלגזזי צאנו הוא וחירה רעהו העדלמי תמנתה",
+   "literal": "and he went up to the shearers of his sheep, he and Chirah his friend the Adullami, to Timnah.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "ויגד לתמר לאמר הנה חמיך עלה תמנתה לגז צאנו",
+   "literal": "And it was told to Tamar, saying, Behold, your father-in-law is going up to Timnah to shear his sheep.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ותסר בגדי אלמנותה מעליה ותכס בצעיף ותתעלף",
+   "literal": "And she removed the garments of her widowhood from upon her, and she covered herself with a veil and wrapped herself,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ותשב בפתח עינים אשר עלדרך תמנתה כי",
+   "literal": "and she sat at the opening of Einayim, which is on the way to Timnah; for",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "ראתה כיגדל שלה והוא לאנתנה לו לאשה",
+   "literal": "she saw that Shelah had grown up, and she had not been given to him for a wife.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויראה יהודה ויחשבה לזונה כי כסתה פניה",
+   "literal": "And Yehudah saw her, and he thought her to be a harlot, for she had covered her face.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויט אליה אלהדרך ויאמר הבהנא אבוא אליך",
+   "literal": "And he turned to her by the way, and he said, Come, please, let me come to you;",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "כי לא ידע כי כלתו הוא ותאמר",
+   "literal": "for he did not know that she was his daughter-in-law. And she said,",
+   "note": ""
+  },
+  {
+   "id": "15.2",
+   "unit": "15",
+   "seg": 15,
+   "from": 14,
+   "to": 18,
+   "he": "מהתתןלי כי תבוא אלי",
+   "literal": "What will you give me, that you may come to me?",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אנכי אשלח גדיעזים מןהצאן ותאמר אםתתן",
+   "literal": "And he said, I will send a kid of goats from the flock. And she said, If you will give",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "ערבון עד שלחך",
+   "literal": "a pledge until you send it.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר מה הערבון אשר אתןלך ותאמר חתמך",
+   "literal": "And he said, What is the pledge which I shall give you? And she said, Your seal",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 16,
+   "he": "ופתילך ומטך אשר בידך ויתןלה ויבא אליה ותהר לו",
+   "literal": "and your cord and your staff which is in your hand; and he gave to her, and he came to her, and she conceived by him.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "ותקם ותלך ותסר צעיפה מעליה ותלבש בגדי אלמנותה",
+   "literal": "And she rose and went, and she removed her veil from upon her, and she put on the garments of her widowhood.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "וישלח יהודה אתגדי העזים ביד רעהו העדלמי",
+   "literal": "And Yehudah sent the kid of goats by the hand of his friend the Adullami,",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 13,
+   "he": "לקחת הערבון מיד האשה ולא מצאה",
+   "literal": "to take the pledge from the hand of the woman; and he did not find her.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "וישאל אתאנשי מקמה לאמר איה הקדשה הוא",
+   "literal": "And he asked the men of her place, saying, Where is the kedeshah, she who was",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "בעינים עלהדרך ויאמרו לאהיתה בזה קדשה",
+   "literal": "at Einayim by the way? And they said, There has not been here a kedeshah.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "וישב אליהודה ויאמר לא מצאתיה וגם אנשי",
+   "literal": "And he returned to Yehudah and said, I did not find her; and also the men",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "המקום אמרו לאהיתה בזה קדשה",
+   "literal": "of the place said, There has not been here a kedeshah.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהודה תקחלה פן נהיה לבוז הנה",
+   "literal": "And Yehudah said, Let her take for herself, lest we become a mockery; behold,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 13,
+   "he": "שלחתי הגדי הזה ואתה לא מצאתה",
+   "literal": "I sent this kid, and you did not find her.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי  כמשלש חדשים ויגד ליהודה לאמר",
+   "literal": "And it was about three months later, and it was told to Yehudah, saying,",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "זנתה תמר כלתך וגם הנה הרה לזנונים",
+   "literal": "Tamar your daughter-in-law has played the harlot, and also behold, she is pregnant by harlotry.",
+   "note": ""
+  },
+  {
+   "id": "23.2",
+   "unit": "23",
+   "seg": 23,
+   "from": 14,
+   "to": 18,
+   "he": "ויאמר יהודה הוציאוה ותשרף",
+   "literal": "And Yehudah said, Bring her out, and let her be burned.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "הוא מוצאת והיא שלחה אלחמיה לאמר לאיש",
+   "literal": "She was being brought out, and she sent to her father-in-law, saying, By the man",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "אשראלה לו אנכי הרה ותאמר הכרנא למי",
+   "literal": "to whom these belong I am pregnant; and she said, Recognize, please, whose",
+   "note": ""
+  },
+  {
+   "id": "24.2",
+   "unit": "24",
+   "seg": 24,
+   "from": 14,
+   "to": 18,
+   "he": "החתמת והפתילים והמטה האלה",
+   "literal": "are the seal and the cords and the staff, these.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויכר יהודה ויאמר צדקה ממני כיעלכן לאנתתיה",
+   "literal": "And Yehudah recognized, and he said, She is more righteous than I, because I did not give her",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 12,
+   "he": "לשלה בני ולאיסף עוד לדעתה",
+   "literal": "to Shelah my son; and he did not continue again to know her.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 6,
+   "he": "ויהי בעת לדתה והנה תאומים בבטנה",
+   "literal": "And it was at the time of her giving birth, and behold, twins were in her womb.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בלדתה ויתןיד ותקח המילדת ותקשר עלידו",
+   "literal": "And it was when she gave birth, and one put out a hand; and the midwife took and tied upon his hand",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 12,
+   "he": "שני לאמר זה יצא ראשנה",
+   "literal": "a scarlet thread, saying, This one came out first.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי  כמשיב ידו והנה יצא אחיו",
+   "literal": "And it was, as he drew back his hand, and behold, his brother came out;",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "ותאמר מהפרצת עליך פרץ ויקרא שמו פרץ",
+   "literal": "and she said, How have you breached a breach for yourself! And he called his name Peretz.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ואחר יצא אחיו אשר עלידו השני ויקרא",
+   "literal": "And afterwards his brother came out, upon whose hand was the scarlet; and he called",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 10,
+   "he": "שמו זרח {ס}",
+   "literal": "his name Zerach.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1224 @@
+{
+ "ref": "Genesis 24",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "ואברהם זקן בא בימים ויהוה ברך אתאברהם בכל",
+   "literal": "And Avraham was old, coming in days, and Hashem had blessed Avraham in all.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם אלעבדו זקן ביתו המשל בכלאשרלו",
+   "literal": "And Avraham said to his servant, the elder of his house, who ruled over all that he had,",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "שיםנא ידך תחת ירכי",
+   "literal": "Place, please, your hand under my thigh,",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ואשביעך ביהוה אלהי השמים ואלהי הארץ אשר",
+   "literal": "and I will make you swear by Hashem, the Elokim of the heavens and the Elokim of the earth, that",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 16,
+   "he": "לאתקח אשה לבני מבנות הכנעני אשר אנכי יושב בקרבו",
+   "literal": "you shall not take a wife for my son from the daughters of the Canaani in whose midst I dwell.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "כי אלארצי ואלמולדתי תלך ולקחת אשה לבני ליצחק",
+   "literal": "But to my land and to my birthplace you shall go, and you shall take a wife for my son, for Yitzchak.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו העבד אולי לאתאבה האשה ללכת",
+   "literal": "And the servant said to him, Perhaps the woman will not want to go",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 16,
+   "he": "אחרי אלהארץ הזאת ההשב אשיב אתבנך אלהארץ אשריצאת משם",
+   "literal": "after me to this land; shall I surely return your son to the land from which you went out?",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ויאמר אליו אברהם השמר לך פןתשיב אתבני שמה",
+   "literal": "And Avraham said to him, Guard yourself, lest you return my son there.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "יהוה  אלהי השמים אשר לקחני מבית",
+   "literal": "Hashem, the Elokim of the heavens, who took me from the house",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אבי ומארץ מולדתי ואשר דברלי ואשר נשבעלי",
+   "literal": "of my father and from the land of my birth, and who spoke to me and who swore to me,",
+   "note": ""
+  },
+  {
+   "id": "6.2",
+   "unit": "6",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "לאמר לזרעך אתן אתהארץ הזאת הוא ישלח",
+   "literal": "saying, To your seed I will give this land, He will send",
+   "note": ""
+  },
+  {
+   "id": "6.3",
+   "unit": "6",
+   "seg": 6,
+   "from": 21,
+   "to": 27,
+   "he": "מלאכו לפניך ולקחת אשה לבני משם",
+   "literal": "His angel before you, and you shall take a wife for my son from there.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ואםלא תאבה האשה ללכת אחריך ונקית משבעתי",
+   "literal": "And if the woman does not want to go after you, then you shall be clear from this my oath;",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "זאת רק אתבני לא תשב שמה",
+   "literal": "only my son you shall not return there.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "וישם העבד אתידו תחת ירך אברהם אדניו",
+   "literal": "And the servant placed his hand under the thigh of Avraham his master,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "וישבע לו עלהדבר הזה",
+   "literal": "and he swore to him concerning this matter.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח העבד עשרה גמלים מגמלי אדניו וילך",
+   "literal": "And the servant took ten camels from the camels of his master, and he went,",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "וכלטוב אדניו בידו ויקם וילך אלארם נהרים אלעיר נחור",
+   "literal": "and all the good of his master in his hand; and he rose and went to Aram Naharayim, to the city of Nachor.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויברך הגמלים מחוץ לעיר אלבאר המים לעת",
+   "literal": "And he made the camels kneel outside the city by the well of water, at the time",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "ערב לעת צאת השאבת",
+   "literal": "of evening, at the time the drawers of water go out.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר  יהוה אלהי אדני אברהם הקרהנא",
+   "literal": "And he said, Hashem, Elokim of my master Avraham, cause it to happen, please,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 13,
+   "he": "לפני היום ועשהחסד עם אדני אברהם",
+   "literal": "before me today, and do kindness with my master Avraham.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "הנה אנכי נצב עלעין המים ובנות אנשי",
+   "literal": "Behold, I am standing by the spring of water, and the daughters of the men",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "העיר יצאת לשאב מים",
+   "literal": "of the city are coming out to draw water.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "והיה הנער אשר אמר אליה הטינא כדך",
+   "literal": "And it shall be, the maiden to whom I shall say, Tilt, please, your pitcher",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ואשתה ואמרה שתה וגםגמליך אשקה אתה הכחת",
+   "literal": "and let me drink, and she will say, Drink, and also your camels I will give to drink, her You have designated",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "לעבדך ליצחק ובה אדע כיעשית חסד עםאדני",
+   "literal": "for Your servant, for Yitzchak; and by her I will know that You have done kindness with my master.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיהוא טרם כלה לדבר והנה רבקה יצאת",
+   "literal": "And it was, he had not yet finished speaking, and behold, Rivkah was coming out,",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "אשר ילדה לבתואל בןמלכה אשת נחור אחי",
+   "literal": "who was born to Besuel the son of Milkah, the wife of Nachor the brother",
+   "note": ""
+  },
+  {
+   "id": "14.2",
+   "unit": "14",
+   "seg": 14,
+   "from": 14,
+   "to": 17,
+   "he": "אברהם וכדה עלשכמה",
+   "literal": "of Avraham, and her pitcher upon her shoulder.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "והנער טבת מראה מאד בתולה ואיש לא",
+   "literal": "And the maiden was very good of appearance, a virgin, and a man had not",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "ידעה ותרד העינה ותמלא כדה ותעל",
+   "literal": "known her; and she went down to the spring and filled her pitcher and went up.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "וירץ העבד לקראתה ויאמר הגמיאיני נא מעטמים מכדך",
+   "literal": "And the servant ran toward her and said, Let me sip, please, a little water from your pitcher.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "ותאמר שתה אדני ותמהר ותרד כדה עלידה ותשקהו",
+   "literal": "And she said, Drink, my lord; and she hurried and lowered her pitcher upon her hand and gave him to drink.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "ותכל להשקתו ותאמר גם לגמליך אשאב עד אםכלו לשתת",
+   "literal": "And she finished giving him to drink, and she said, Also for your camels I will draw, until they have finished drinking.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ותמהר ותער כדה אלהשקת ותרץ עוד אלהבאר",
+   "literal": "And she hurried and emptied her pitcher into the trough, and she ran again to the well",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "לשאב ותשאב לכלגמליו",
+   "literal": "to draw, and she drew for all his camels.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "והאיש משתאה לה מחריש לדעת ההצליח יהוה דרכו אםלא",
+   "literal": "And the man was wondering at her, keeping silent, to know whether Hashem had made his way successful or not.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כאשר כלו הגמלים לשתות ויקח האיש",
+   "literal": "And it was when the camels had finished drinking, and the man took",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "נזם זהב בקע משקלו ושני צמידים עלידיה",
+   "literal": "a nose-ring of gold, a beka its weight, and two bracelets for her hands,",
+   "note": ""
+  },
+  {
+   "id": "21.2",
+   "unit": "21",
+   "seg": 21,
+   "from": 14,
+   "to": 17,
+   "he": "עשרה זהב משקלם",
+   "literal": "ten of gold their weight.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר בתמי את הגידי נא לי היש",
+   "literal": "And he said, Whose daughter are you? Tell, please, me: is there",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "ביתאביך מקום לנו ללין",
+   "literal": "in the house of your father a place for us to lodge?",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 8,
+   "he": "ותאמר אליו בתבתואל אנכי בןמלכה אשר ילדה לנחור",
+   "literal": "And she said to him, The daughter of Besuel am I, the son of Milkah whom she bore to Nachor.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 8,
+   "he": "ותאמר אליו גםתבן גםמספוא רב עמנו גםמקום ללון",
+   "literal": "And she said to him, Also straw, also much fodder is with us, also a place to lodge.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 4,
+   "he": "ויקד האיש וישתחו ליהוה",
+   "literal": "And the man bowed his head and prostrated himself to Hashem.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר ברוך יהוה אלהי אדני אברהם אשר",
+   "literal": "And he said, Blessed is Hashem, Elokim of my master Avraham, who",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 14,
+   "he": "לאעזב חסדו ואמתו מעם אדני אנכי בדרך",
+   "literal": "has not forsaken His kindness and His truth from with my master; I, on the way,",
+   "note": ""
+  },
+  {
+   "id": "26.2",
+   "unit": "26",
+   "seg": 26,
+   "from": 14,
+   "to": 19,
+   "he": "נחני יהוה בית אחי אדני",
+   "literal": "Hashem led me to the house of the brothers of my master.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ותרץ הנער ותגד לבית אמה כדברים האלה",
+   "literal": "And the maiden ran and told the house of her mother according to these things.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 9,
+   "he": "ולרבקה אח ושמו לבן וירץ לבן אלהאיש החוצה אלהעין",
+   "literal": "And Rivkah had a brother, and his name was Lavan; and Lavan ran to the man outside to the spring.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי  כראת אתהנזם ואתהצמדים עלידי אחתו",
+   "literal": "And it was, when he saw the nose-ring and the bracelets on the hands of his sister,",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 14,
+   "he": "וכשמעו אתדברי רבקה אחתו לאמר כהדבר אלי",
+   "literal": "and when he heard the words of Rivkah his sister, saying, Thus spoke to me",
+   "note": ""
+  },
+  {
+   "id": "29.2",
+   "unit": "29",
+   "seg": 29,
+   "from": 14,
+   "to": 21,
+   "he": "האיש ויבא אלהאיש והנה עמד עלהגמלים עלהעין",
+   "literal": "the man, and he came to the man, and behold, he was standing by the camels by the spring.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר בוא ברוך יהוה למה תעמד בחוץ",
+   "literal": "And he said, Come, blessed of Hashem; why do you stand outside?",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 12,
+   "he": "ואנכי פניתי הבית ומקום לגמלים",
+   "literal": "And I have cleared the house, and a place for the camels.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא האיש הביתה ויפתח הגמלים ויתן תבן",
+   "literal": "And the man came into the house, and he unmuzzled the camels, and he gave straw",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 16,
+   "he": "ומספוא לגמלים ומים לרחץ רגליו ורגלי האנשים אשר אתו",
+   "literal": "and fodder to the camels, and water to wash his feet and the feet of the men who were with him.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 7,
+   "he": "(ויישם) [ויושם] לפניו לאכל ויאמר לא אכל",
+   "literal": "And there was placed before him to eat, and he said, I will not eat",
+   "note": ""
+  },
+  {
+   "id": "32.1",
+   "unit": "32",
+   "seg": 32,
+   "from": 7,
+   "to": 12,
+   "he": "עד אםדברתי דברי ויאמר דבר",
+   "literal": "until I have spoken my words. And he said, Speak.",
+   "note": ""
+  },
+  {
+   "id": "33.0",
+   "unit": "33",
+   "seg": 33,
+   "from": 0,
+   "to": 4,
+   "he": "ויאמר עבד אברהם אנכי",
+   "literal": "And he said, The servant of Avraham am I.",
+   "note": ""
+  },
+  {
+   "id": "34.0",
+   "unit": "34",
+   "seg": 34,
+   "from": 0,
+   "to": 7,
+   "he": "ויהוה ברך אתאדני מאד ויגדל ויתןלו צאן",
+   "literal": "And Hashem has blessed my master very much, and he has become great; and He has given him flock",
+   "note": ""
+  },
+  {
+   "id": "34.1",
+   "unit": "34",
+   "seg": 34,
+   "from": 7,
+   "to": 14,
+   "he": "ובקר וכסף וזהב ועבדם ושפחת וגמלים וחמרים",
+   "literal": "and cattle and silver and gold and servants and maidservants and camels and donkeys.",
+   "note": ""
+  },
+  {
+   "id": "35.0",
+   "unit": "35",
+   "seg": 35,
+   "from": 0,
+   "to": 7,
+   "he": "ותלד שרה אשת אדני בן לאדני אחרי",
+   "literal": "And Sarah the wife of my master bore a son to my master after",
+   "note": ""
+  },
+  {
+   "id": "35.1",
+   "unit": "35",
+   "seg": 35,
+   "from": 7,
+   "to": 10,
+   "he": "זקנתה ויתןלו אתכלאשרלו",
+   "literal": "her old age, and he has given him all that he has.",
+   "note": ""
+  },
+  {
+   "id": "36.0",
+   "unit": "36",
+   "seg": 36,
+   "from": 0,
+   "to": 7,
+   "he": "וישבעני אדני לאמר לאתקח אשה לבני מבנות",
+   "literal": "And my master made me swear, saying, You shall not take a wife for my son from the daughters",
+   "note": ""
+  },
+  {
+   "id": "36.1",
+   "unit": "36",
+   "seg": 36,
+   "from": 7,
+   "to": 12,
+   "he": "הכנעני אשר אנכי ישב בארצו",
+   "literal": "of the Canaani in whose land I dwell.",
+   "note": ""
+  },
+  {
+   "id": "37.0",
+   "unit": "37",
+   "seg": 37,
+   "from": 0,
+   "to": 7,
+   "he": "אםלא אלביתאבי תלך ואלמשפחתי ולקחת אשה לבני",
+   "literal": "But rather to the house of my father you shall go, and to my family, and you shall take a wife for my son.",
+   "note": ""
+  },
+  {
+   "id": "38.0",
+   "unit": "38",
+   "seg": 38,
+   "from": 0,
+   "to": 6,
+   "he": "ואמר אלאדני אלי לאתלך האשה אחרי",
+   "literal": "And I said to my master, Perhaps the woman will not go after me.",
+   "note": ""
+  },
+  {
+   "id": "39.0",
+   "unit": "39",
+   "seg": 39,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלי יהוה אשרהתהלכתי לפניו ישלח מלאכו",
+   "literal": "And he said to me, Hashem, before whom I have walked, will send His angel",
+   "note": ""
+  },
+  {
+   "id": "39.1",
+   "unit": "39",
+   "seg": 39,
+   "from": 7,
+   "to": 16,
+   "he": "אתך והצליח דרכך ולקחת אשה לבני ממשפחתי ומבית אבי",
+   "literal": "with you and make your way successful, and you shall take a wife for my son from my family and from the house of my father.",
+   "note": ""
+  },
+  {
+   "id": "40.0",
+   "unit": "40",
+   "seg": 40,
+   "from": 0,
+   "to": 7,
+   "he": "אז תנקה מאלתי כי תבוא אלמשפחתי ואםלא",
+   "literal": "Then you shall be clear from my oath, when you come to my family; and if they do not",
+   "note": ""
+  },
+  {
+   "id": "40.1",
+   "unit": "40",
+   "seg": 40,
+   "from": 7,
+   "to": 12,
+   "he": "יתנו לך והיית נקי מאלתי",
+   "literal": "give to you, then you shall be clear from my oath.",
+   "note": ""
+  },
+  {
+   "id": "41.0",
+   "unit": "41",
+   "seg": 41,
+   "from": 0,
+   "to": 7,
+   "he": "ואבא היום אלהעין ואמר יהוה אלהי אדני",
+   "literal": "And I came today to the spring, and I said, Hashem, Elokim of my master",
+   "note": ""
+  },
+  {
+   "id": "41.1",
+   "unit": "41",
+   "seg": 41,
+   "from": 7,
+   "to": 15,
+   "he": "אברהם אםישךנא מצליח דרכי אשר אנכי הלך עליה",
+   "literal": "Avraham, if You will, please, make successful my way upon which I am going,",
+   "note": ""
+  },
+  {
+   "id": "42.0",
+   "unit": "42",
+   "seg": 42,
+   "from": 0,
+   "to": 7,
+   "he": "הנה אנכי נצב עלעין המים והיה העלמה",
+   "literal": "behold, I am standing by the spring of water, and it shall be, the maiden",
+   "note": ""
+  },
+  {
+   "id": "42.1",
+   "unit": "42",
+   "seg": 42,
+   "from": 7,
+   "to": 14,
+   "he": "היצאת לשאב ואמרתי אליה השקינינא מעטמים מכדך",
+   "literal": "who comes out to draw, and I will say to her, Give me to drink, please, a little water from your pitcher,",
+   "note": ""
+  },
+  {
+   "id": "43.0",
+   "unit": "43",
+   "seg": 43,
+   "from": 0,
+   "to": 7,
+   "he": "ואמרה אלי גםאתה שתה וגם לגמליך אשאב",
+   "literal": "and she will say to me, Also you, drink, and also for your camels I will draw,",
+   "note": ""
+  },
+  {
+   "id": "43.1",
+   "unit": "43",
+   "seg": 43,
+   "from": 7,
+   "to": 12,
+   "he": "הוא האשה אשרהכיח יהוה לבןאדני",
+   "literal": "she is the woman whom Hashem has designated for the son of my master.",
+   "note": ""
+  },
+  {
+   "id": "44.0",
+   "unit": "44",
+   "seg": 44,
+   "from": 0,
+   "to": 7,
+   "he": "אני טרם אכלה לדבר אללבי והנה רבקה",
+   "literal": "I, I had not yet finished speaking to my heart, and behold, Rivkah",
+   "note": ""
+  },
+  {
+   "id": "44.1",
+   "unit": "44",
+   "seg": 44,
+   "from": 7,
+   "to": 14,
+   "he": "יצאת וכדה עלשכמה ותרד העינה ותשאב ואמר",
+   "literal": "was coming out, and her pitcher upon her shoulder, and she went down to the spring and drew; and I said",
+   "note": ""
+  },
+  {
+   "id": "44.2",
+   "unit": "44",
+   "seg": 44,
+   "from": 14,
+   "to": 17,
+   "he": "אליה השקיני נא",
+   "literal": "to her, Give me to drink, please.",
+   "note": ""
+  },
+  {
+   "id": "45.0",
+   "unit": "45",
+   "seg": 45,
+   "from": 0,
+   "to": 7,
+   "he": "ותמהר ותורד כדה מעליה ותאמר שתה וגםגמליך",
+   "literal": "And she hurried and lowered her pitcher from upon her, and she said, Drink, and also your camels",
+   "note": ""
+  },
+  {
+   "id": "45.1",
+   "unit": "45",
+   "seg": 45,
+   "from": 7,
+   "to": 12,
+   "he": "אשקה ואשת וגם הגמלים השקתה",
+   "literal": "I will give to drink; and I drank, and also the camels she gave to drink.",
+   "note": ""
+  },
+  {
+   "id": "46.0",
+   "unit": "46",
+   "seg": 46,
+   "from": 0,
+   "to": 7,
+   "he": "ואשאל אתה ואמר בתמי את ותאמר בתבתואל",
+   "literal": "And I asked her and said, Whose daughter are you? And she said, The daughter of Besuel,",
+   "note": ""
+  },
+  {
+   "id": "46.1",
+   "unit": "46",
+   "seg": 46,
+   "from": 7,
+   "to": 16,
+   "he": "בןנחור אשר ילדהלו מלכה ואשם הנזם עלאפה והצמידים עלידיה",
+   "literal": "the son of Nachor, whom Milkah bore to him; and I placed the ring upon her nose and the bracelets upon her hands.",
+   "note": ""
+  },
+  {
+   "id": "47.0",
+   "unit": "47",
+   "seg": 47,
+   "from": 0,
+   "to": 7,
+   "he": "ואקד ואשתחוה ליהוה ואברך אתיהוה אלהי אדני",
+   "literal": "And I bowed my head and prostrated myself to Hashem, and I blessed Hashem, Elokim of my master",
+   "note": ""
+  },
+  {
+   "id": "47.1",
+   "unit": "47",
+   "seg": 47,
+   "from": 7,
+   "to": 16,
+   "he": "אברהם אשר הנחני בדרך אמת לקחת אתבתאחי אדני לבנו",
+   "literal": "Avraham, who led me on the way of truth to take the daughter of the brother of my master for his son.",
+   "note": ""
+  },
+  {
+   "id": "48.0",
+   "unit": "48",
+   "seg": 48,
+   "from": 0,
+   "to": 7,
+   "he": "ועתה אםישכם עשים חסד ואמת אתאדני הגידו",
+   "literal": "And now, if you are doing kindness and truth with my master, tell",
+   "note": ""
+  },
+  {
+   "id": "48.1",
+   "unit": "48",
+   "seg": 48,
+   "from": 7,
+   "to": 15,
+   "he": "לי ואםלא הגידו לי ואפנה עלימין או עלשמאל",
+   "literal": "me; and if not, tell me, and I will turn to the right or to the left.",
+   "note": ""
+  },
+  {
+   "id": "49.0",
+   "unit": "49",
+   "seg": 49,
+   "from": 0,
+   "to": 7,
+   "he": "ויען לבן ובתואל ויאמרו מיהוה יצא הדבר",
+   "literal": "And Lavan and Besuel answered and said, From Hashem the thing has come out;",
+   "note": ""
+  },
+  {
+   "id": "49.1",
+   "unit": "49",
+   "seg": 49,
+   "from": 7,
+   "to": 13,
+   "he": "לא נוכל דבר אליך רע אוטוב",
+   "literal": "we are not able to speak to you evil or good.",
+   "note": ""
+  },
+  {
+   "id": "50.0",
+   "unit": "50",
+   "seg": 50,
+   "from": 0,
+   "to": 7,
+   "he": "הנהרבקה לפניך קח ולך ותהי אשה לבןאדניך",
+   "literal": "Behold, Rivkah is before you; take and go, and let her be a wife for the son of your master,",
+   "note": ""
+  },
+  {
+   "id": "50.1",
+   "unit": "50",
+   "seg": 50,
+   "from": 7,
+   "to": 10,
+   "he": "כאשר דבר יהוה",
+   "literal": "as Hashem has spoken.",
+   "note": ""
+  },
+  {
+   "id": "51.0",
+   "unit": "51",
+   "seg": 51,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי כאשר שמע עבד אברהם אתדבריהם וישתחו ארצה ליהוה",
+   "literal": "And it was when the servant of Avraham heard their words, and he prostrated himself to the ground to Hashem.",
+   "note": ""
+  },
+  {
+   "id": "52.0",
+   "unit": "52",
+   "seg": 52,
+   "from": 0,
+   "to": 7,
+   "he": "ויוצא העבד כליכסף וכלי זהב ובגדים ויתן",
+   "literal": "And the servant brought out vessels of silver and vessels of gold and garments, and he gave",
+   "note": ""
+  },
+  {
+   "id": "52.1",
+   "unit": "52",
+   "seg": 52,
+   "from": 7,
+   "to": 12,
+   "he": "לרבקה ומגדנת נתן לאחיה ולאמה",
+   "literal": "to Rivkah; and precious things he gave to her brother and to her mother.",
+   "note": ""
+  },
+  {
+   "id": "53.0",
+   "unit": "53",
+   "seg": 53,
+   "from": 0,
+   "to": 7,
+   "he": "ויאכלו וישתו הוא והאנשים אשרעמו וילינו ויקומו",
+   "literal": "And they ate and drank, he and the men who were with him, and they lodged; and they rose",
+   "note": ""
+  },
+  {
+   "id": "53.1",
+   "unit": "53",
+   "seg": 53,
+   "from": 7,
+   "to": 11,
+   "he": "בבקר ויאמר שלחני לאדני",
+   "literal": "in the morning, and he said, Send me to my master.",
+   "note": ""
+  },
+  {
+   "id": "54.0",
+   "unit": "54",
+   "seg": 54,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אחיה ואמה תשב הנער אתנו ימים",
+   "literal": "And her brother and her mother said, Let the maiden stay with us days,",
+   "note": ""
+  },
+  {
+   "id": "54.1",
+   "unit": "54",
+   "seg": 54,
+   "from": 7,
+   "to": 11,
+   "he": "או עשור אחר תלך",
+   "literal": "or ten; afterwards she shall go.",
+   "note": ""
+  },
+  {
+   "id": "55.0",
+   "unit": "55",
+   "seg": 55,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהם אלתאחרו אתי ויהוה הצליח דרכי",
+   "literal": "And he said to them, Do not delay me, and Hashem has made successful my way;",
+   "note": ""
+  },
+  {
+   "id": "55.1",
+   "unit": "55",
+   "seg": 55,
+   "from": 7,
+   "to": 10,
+   "he": "שלחוני ואלכה לאדני",
+   "literal": "send me, and I will go to my master.",
+   "note": ""
+  },
+  {
+   "id": "56.0",
+   "unit": "56",
+   "seg": 56,
+   "from": 0,
+   "to": 5,
+   "he": "ויאמרו נקרא לנער ונשאלה אתפיה",
+   "literal": "And they said, Let us call the maiden and ask her mouth.",
+   "note": ""
+  },
+  {
+   "id": "57.0",
+   "unit": "57",
+   "seg": 57,
+   "from": 0,
+   "to": 9,
+   "he": "ויקראו לרבקה ויאמרו אליה התלכי עםהאיש הזה ותאמר אלך",
+   "literal": "And they called Rivkah and said to her, Will you go with this man? And she said, I will go.",
+   "note": ""
+  },
+  {
+   "id": "58.0",
+   "unit": "58",
+   "seg": 58,
+   "from": 0,
+   "to": 7,
+   "he": "וישלחו אתרבקה אחתם ואתמנקתה ואתעבד אברהם ואתאנשיו",
+   "literal": "And they sent Rivkah their sister and her nurse, and the servant of Avraham and his men.",
+   "note": ""
+  },
+  {
+   "id": "59.0",
+   "unit": "59",
+   "seg": 59,
+   "from": 0,
+   "to": 7,
+   "he": "ויברכו אתרבקה ויאמרו לה אחתנו את היי",
+   "literal": "And they blessed Rivkah and said to her, Our sister, you, become",
+   "note": ""
+  },
+  {
+   "id": "59.1",
+   "unit": "59",
+   "seg": 59,
+   "from": 7,
+   "to": 14,
+   "he": "לאלפי רבבה ויירש זרעך את שער שנאיו",
+   "literal": "thousands of ten thousands, and may your seed inherit the gate of its haters.",
+   "note": ""
+  },
+  {
+   "id": "60.0",
+   "unit": "60",
+   "seg": 60,
+   "from": 0,
+   "to": 7,
+   "he": "ותקם רבקה ונערתיה ותרכבנה עלהגמלים ותלכנה אחרי",
+   "literal": "And Rivkah rose, and her maidens, and they rode upon the camels and went after",
+   "note": ""
+  },
+  {
+   "id": "60.1",
+   "unit": "60",
+   "seg": 60,
+   "from": 7,
+   "to": 12,
+   "he": "האיש ויקח העבד אתרבקה וילך",
+   "literal": "the man; and the servant took Rivkah and went.",
+   "note": ""
+  },
+  {
+   "id": "61.0",
+   "unit": "61",
+   "seg": 61,
+   "from": 0,
+   "to": 7,
+   "he": "ויצחק בא מבוא באר לחי ראי והוא",
+   "literal": "And Yitzchak came from coming from Be'er Lachai Ro'i, and he",
+   "note": ""
+  },
+  {
+   "id": "61.1",
+   "unit": "61",
+   "seg": 61,
+   "from": 7,
+   "to": 10,
+   "he": "יושב בארץ הנגב",
+   "literal": "was dwelling in the land of the south.",
+   "note": ""
+  },
+  {
+   "id": "62.0",
+   "unit": "62",
+   "seg": 62,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא יצחק לשוח בשדה לפנות ערב וישא",
+   "literal": "And Yitzchak went out to converse in the field toward evening, and he lifted",
+   "note": ""
+  },
+  {
+   "id": "62.1",
+   "unit": "62",
+   "seg": 62,
+   "from": 7,
+   "to": 12,
+   "he": "עיניו וירא והנה גמלים באים",
+   "literal": "his eyes and saw, and behold, camels were coming.",
+   "note": ""
+  },
+  {
+   "id": "63.0",
+   "unit": "63",
+   "seg": 63,
+   "from": 0,
+   "to": 8,
+   "he": "ותשא רבקה אתעיניה ותרא אתיצחק ותפל מעל הגמל",
+   "literal": "And Rivkah lifted her eyes and saw Yitzchak, and she fell from upon the camel.",
+   "note": ""
+  },
+  {
+   "id": "64.0",
+   "unit": "64",
+   "seg": 64,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר אלהעבד מיהאיש הלזה ההלך בשדה לקראתנו",
+   "literal": "And she said to the servant, Who is that man who is walking in the field toward us?",
+   "note": ""
+  },
+  {
+   "id": "64.1",
+   "unit": "64",
+   "seg": 64,
+   "from": 7,
+   "to": 14,
+   "he": "ויאמר העבד הוא אדני ותקח הצעיף ותתכס",
+   "literal": "And the servant said, He is my master; and she took the veil and covered herself.",
+   "note": ""
+  },
+  {
+   "id": "65.0",
+   "unit": "65",
+   "seg": 65,
+   "from": 0,
+   "to": 7,
+   "he": "ויספר העבד ליצחק את כלהדברים אשר עשה",
+   "literal": "And the servant told Yitzchak all the things that he had done.",
+   "note": ""
+  },
+  {
+   "id": "66.0",
+   "unit": "66",
+   "seg": 66,
+   "from": 0,
+   "to": 7,
+   "he": "ויבאה יצחק האהלה שרה אמו ויקח אתרבקה",
+   "literal": "And Yitzchak brought her into the tent of Sarah his mother, and he took Rivkah,",
+   "note": ""
+  },
+  {
+   "id": "66.1",
+   "unit": "66",
+   "seg": 66,
+   "from": 7,
+   "to": 15,
+   "he": "ותהילו לאשה ויאהבה וינחם יצחק אחרי אמו {פ}",
+   "literal": "and she became his wife, and he loved her; and Yitzchak was comforted after his mother.",
+   "note": ""
+  }
+ ]
+}

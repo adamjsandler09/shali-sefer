@@ -1,0 +1,584 @@
+{
+ "ref": "Tosafot on Berakhot 21b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "עד שלא יגיע שליח צבור למודים -",
+   "literal": "Before the shaliach tzibbur reaches Modim –",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "וטעמא לפי שצריך לשוח עם הצבור שלא",
+   "literal": "and the reason is because he must bow with the tzibbur, so that he not",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "יראה ככופר במי שהצבור משתחוין לו והוא",
+   "literal": "appear as a denier of the One to whom the tzibbur bows; and the same",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "הדין נמי אם יגיע למודים כששליח צבור",
+   "literal": "is true too if he will reach Modim when the shaliach tzibbur",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "יגיע למודים דשפיר דמי כיון שהוא משתחוה",
+   "literal": "reaches Modim, that it is fine, since he bows",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "עם חביריו אבל אין גמרא פסיקא ליה",
+   "literal": "with his fellows; but the Gemara does not state it definitively",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "כי האי גוונא אבל אין נראה דמשום",
+   "literal": "in such a case. But it does not appear that because of",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "מודים דרבנן נקט הכי שמצוה לענות שזה",
+   "literal": "Modim d'Rabbanan it took so, that it is a mitzvah to answer, for this",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 63,
+   "he": "לא מצינו לו עיקר בגמ' ור\"ת היה",
+   "literal": "we have not found a basis for in the Gemara. And Rabbeinu Tam was",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 63,
+   "to": 70,
+   "he": "רגיל כשהיה מתפלל ביחיד כשהחזן מגיע למודים",
+   "literal": "accustomed, when he was praying individually, when the chazzan reached Modim,",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 70,
+   "to": 77,
+   "he": "היה כורע עם הקהל בלא אמירה כלל",
+   "literal": "to bow with the congregation without saying anything at all,",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 77,
+   "to": 84,
+   "he": "ודוקא באמצע ברכה אבל בסוף ברכה לא",
+   "literal": "and specifically in the middle of a berachah, but at the end of a berachah not,",
+   "note": ""
+  },
+  {
+   "id": "1_0.12",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 84,
+   "to": 89,
+   "he": "דאמר לקמן (ברכות דף לד.)",
+   "literal": "for it says below (Berakhot 34a)",
+   "note": ""
+  },
+  {
+   "id": "1_0.13",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 89,
+   "to": 96,
+   "he": "דאסור לשחות בסוף כל ברכה וברכה מיהו",
+   "literal": "that it is forbidden to bow at the end of each and every berachah. However,",
+   "note": ""
+  },
+  {
+   "id": "1_0.14",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 96,
+   "to": 103,
+   "he": "לכתחלה אין לעשות כן כדמשמע הכא וכתב",
+   "literal": "at the outset one should not do so, as is implied here. And Rashi",
+   "note": ""
+  },
+  {
+   "id": "1_0.15",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 103,
+   "to": 110,
+   "he": "רש\"י בסוכה פרק לולב הגזול (סוכה דף",
+   "literal": "wrote in Sukkah, perek Lulav Hagazul (Sukkah",
+   "note": ""
+  },
+  {
+   "id": "1_0.16",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 110,
+   "to": 117,
+   "he": "לח:) דאדם המתפלל ושמע מפי החזן קדיש",
+   "literal": "38b), that a person who is praying and heard from the chazzan Kaddish",
+   "note": ""
+  },
+  {
+   "id": "1_0.17",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 117,
+   "to": 124,
+   "he": "או קדושה אינו יכול להפסיק ולענות עם",
+   "literal": "or Kedushah cannot interrupt and answer with",
+   "note": ""
+  },
+  {
+   "id": "1_0.18",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 124,
+   "to": 131,
+   "he": "הצבור אלא ישתוק וימתין מעט דשומע כעונה",
+   "literal": "the tzibbur, but should be silent and wait a little, for one who hears is like one who answers.",
+   "note": ""
+  },
+  {
+   "id": "1_0.19",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 131,
+   "to": 138,
+   "he": "וי\"ל דלכתחלה אין לעשות כן דענייה חשיבא",
+   "literal": "And one can say that at the outset one should not do so, for answering is considered",
+   "note": ""
+  },
+  {
+   "id": "1_0.20",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 138,
+   "to": 141,
+   "he": "טפי הדור מצוה.",
+   "literal": "more, a beautification of the mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "1_0.21",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 141,
+   "to": 148,
+   "he": "ור\"ת ור\"י היו אומרים דאדרבה אי שומע",
+   "literal": "And Rabbeinu Tam and the Ri would say that on the contrary, if one who hears",
+   "note": ""
+  },
+  {
+   "id": "1_0.22",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 148,
+   "to": 153,
+   "he": "כעונה הוי הפסקה אם שותק.",
+   "literal": "is like one who answers, it is an interruption if he is silent.",
+   "note": ""
+  },
+  {
+   "id": "1_0.23",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 153,
+   "to": 160,
+   "he": "ומ\"מ נהגו העם לשתוק ולשמוע וגדול המנהג.",
+   "literal": "And nevertheless the people are accustomed to be silent and listen, and great is the custom.",
+   "note": ""
+  },
+  {
+   "id": "1_0.24",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 160,
+   "to": 167,
+   "he": "בירושלמי פרק תפלת השחר קאמר לא התפלל",
+   "literal": "In the Yerushalmi, perek Tefillas Hashachar, it says: if he did not pray",
+   "note": ""
+  },
+  {
+   "id": "1_0.25",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 167,
+   "to": 174,
+   "he": "ובא ומצאן מתפללין מוסף אם היה יודע",
+   "literal": "and came and found them praying Mussaf, if he knew",
+   "note": ""
+  },
+  {
+   "id": "1_0.26",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 174,
+   "to": 181,
+   "he": "שיהיה מתפלל וגומר עד שלא יתחיל ש\"ץ",
+   "literal": "that he would pray and finish before the chazzan begins,",
+   "note": ""
+  },
+  {
+   "id": "1_0.27",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 181,
+   "to": 188,
+   "he": "כדי לענות אמן מתפלל אם לאו לא",
+   "literal": "in order to answer amen, he prays; if not, he should not",
+   "note": ""
+  },
+  {
+   "id": "1_0.28",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 188,
+   "to": 195,
+   "he": "יתפלל. באיזה אמן אמרו פליגי ביה תרי",
+   "literal": "pray. Regarding which amen did they say? Two Amoraim dispute it:",
+   "note": ""
+  },
+  {
+   "id": "1_0.29",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 195,
+   "to": 202,
+   "he": "אמוראי חד אמר באמן של האל הקדוש",
+   "literal": "one said, the amen of \"Ha'Kel Hakadosh,\"",
+   "note": ""
+  },
+  {
+   "id": "1_0.30",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 202,
+   "to": 209,
+   "he": "וחד אמר באמן של שומע תפלה ולא",
+   "literal": "and one said, the amen of \"Shomea Tefillah\"; and they do not",
+   "note": ""
+  },
+  {
+   "id": "1_0.31",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 209,
+   "to": 216,
+   "he": "פליגי כאן בחול כאן בשבת והא דאמרינן",
+   "literal": "dispute: here on a weekday, here on Shabbos; and that which we say",
+   "note": ""
+  },
+  {
+   "id": "1_0.32",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 216,
+   "to": 223,
+   "he": "באמן של שומע תפלה היינו בחול לכך",
+   "literal": "the amen of \"Shomea Tefillah,\" this is on a weekday. Therefore",
+   "note": ""
+  },
+  {
+   "id": "1_0.33",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 223,
+   "to": 230,
+   "he": "יש ליזהר לענות אמן בהאל הקדוש וגם",
+   "literal": "one should be careful to answer amen at \"Ha'Kel Hakadosh\" and also",
+   "note": ""
+  },
+  {
+   "id": "1_0.34",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 230,
+   "to": 237,
+   "he": "לענות אמן בשומע תפלה ומתוך הירושלמי משמע",
+   "literal": "to answer amen at \"Shomea Tefillah.\" And from the Yerushalmi it is implied",
+   "note": ""
+  },
+  {
+   "id": "1_0.35",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 237,
+   "to": 244,
+   "he": "שהיו רגילין לומר י\"ח ברכות שלמות במוסף",
+   "literal": "that they were accustomed to say eighteen complete berachos in Mussaf",
+   "note": ""
+  },
+  {
+   "id": "1_0.36",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 244,
+   "to": 251,
+   "he": "של חול כגון בר\"ח ובחול המועד ומיהו",
+   "literal": "of a weekday, such as on Rosh Chodesh and Chol Hamoed; however",
+   "note": ""
+  },
+  {
+   "id": "1_0.37",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 251,
+   "to": 258,
+   "he": "אנן סמכינן אהא דאמר פרק תפלת השחר",
+   "literal": "we rely on this that it says in perek Tefillas Hashachar",
+   "note": ""
+  },
+  {
+   "id": "1_0.38",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 258,
+   "to": 262,
+   "he": "(לקמן ברכות דף כט.)",
+   "literal": "(below Berakhot 29a),",
+   "note": ""
+  },
+  {
+   "id": "1_0.39",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 262,
+   "to": 269,
+   "he": "דקאמר תמני סרי תקון תשסרי לא תקון",
+   "literal": "that it says: eighteen they instituted, nineteen they did not institute.",
+   "note": ""
+  },
+  {
+   "id": "1_0.40",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 269,
+   "to": 276,
+   "he": "ומה שאנו אומרים עננו בין גואל לרופא",
+   "literal": "And that we say Aneinu between Go'el and Rofei",
+   "note": ""
+  },
+  {
+   "id": "1_0.41",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 276,
+   "to": 283,
+   "he": "לא קשה שאינו אלא לש\"ץ אבל יחיד",
+   "literal": "is not difficult, for it is only for the chazzan, but an individual",
+   "note": ""
+  },
+  {
+   "id": "1_0.42",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 283,
+   "to": 290,
+   "he": "כוללה בש\"ת ועוד אומר הר\"ר חיים דאיתא",
+   "literal": "includes it in Shomea Tefillah. And furthermore the Rav Rabbi Chaim says that it is",
+   "note": ""
+  },
+  {
+   "id": "1_0.43",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 290,
+   "to": 297,
+   "he": "בתוספתא (דפ' ת\"ה) בהדיא כמנהגנו דקאמר התם",
+   "literal": "in the Tosefta (of perek Tefillas Hashachar) explicitly like our custom, for it says there:",
+   "note": ""
+  },
+  {
+   "id": "1_0.44",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 297,
+   "to": 304,
+   "he": "ימים שיש בהן קרבן מוסף כגון ר\"ח",
+   "literal": "days on which there is a Mussaf offering, such as Rosh Chodesh",
+   "note": ""
+  },
+  {
+   "id": "1_0.45",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 304,
+   "to": 311,
+   "he": "וח\"ה ערבית ושחרית מתפלל י\"ח שלמות ואומר",
+   "literal": "and Chol Hamoed, at Arvis and Shacharis one prays eighteen complete and says",
+   "note": ""
+  },
+  {
+   "id": "1_0.46",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 311,
+   "to": 318,
+   "he": "מעין המאורע בעבודה ואם לא אמר מחזירים",
+   "literal": "something of the event in Avodah, and if he did not say it they make him",
+   "note": ""
+  },
+  {
+   "id": "1_0.47",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 318,
+   "to": 325,
+   "he": "אותו ובמוספים מתפלל שבע ואומר קדושת היום",
+   "literal": "go back; and in the Mussafim he prays seven and says the holiness of the day",
+   "note": ""
+  },
+  {
+   "id": "1_0.48",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 325,
+   "to": 332,
+   "he": "באמצע ובירושלמי נמי י\"ל דטעות סופר הוא",
+   "literal": "in the middle. And in the Yerushalmi too one can say it is a scribal error,",
+   "note": ""
+  },
+  {
+   "id": "1_0.49",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 332,
+   "to": 339,
+   "he": "ול\"ג של מוסף אלא בא ומצאן מתפללים",
+   "literal": "and we do not read \"of Mussaf,\" but \"came and found them praying\";",
+   "note": ""
+  },
+  {
+   "id": "1_0.50",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 339,
+   "to": 346,
+   "he": "וכן משמע בירושלמי פרק מי שמתו דגם",
+   "literal": "and so it is implied in the Yerushalmi, perek Mi Shemeiso, for also",
+   "note": ""
+  },
+  {
+   "id": "1_0.51",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 346,
+   "to": 355,
+   "he": "זו המימרא כתובה שם ולא הזכיר של מוסף כלל:",
+   "literal": "this statement is written there and it did not mention Mussaf at all.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אין יחיד מתפלל קדושה - וכן הלכה",
+   "literal": "An individual does not say Kedushah – and so is the halachah;",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "אבל המתפלל י\"ח עם החזן לכשיגיע ש\"ץ",
+   "literal": "but one who prays Shemoneh Esrei with the chazzan, when the chazzan reaches",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "לקדושה יאמר עם השליח צבור נקדש וכל",
+   "literal": "Kedushah, should say with the shaliach tzibbur \"Nekadesh\" and all",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "הקדושה משלם יכול לענות עם הצבור דאין",
+   "literal": "the Kedushah, from that he can answer with the tzibbur, for",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 31,
+   "he": "זה קרוי יחיד:",
+   "literal": "this is not called an individual.",
+   "note": ""
+  }
+ ]
+}

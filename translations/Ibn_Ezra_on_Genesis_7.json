@@ -1,0 +1,944 @@
+{
+ "ref": "Ibn Ezra on Genesis 7",
+ "hebrew_source": {
+  "version": "Piotrkow, 1907-1911",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "כי לימים עוד שבעה.",
+   "literal": "For in yet seven days.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 11,
+   "he": "כי ביום השביעי ימטיר עד סוף ארבעים",
+   "literal": "For on the seventh day He will make it rain until the end of forty",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "יום , הנה זה היה בעשור לחדש",
+   "literal": "days; behold this was on the tenth of the",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 18,
+   "to": 25,
+   "he": "השני ובסוף המ\"ם יום מהתחלה ישוב האמצעי",
+   "literal": "second month, and at the end of the forty days from the beginning the middle one returns",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 25,
+   "to": 30,
+   "he": "אל הנכח והוא סוד ,",
+   "literal": "to the opposite, and it is a secret.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ומלת היקום, לא מצאנוה כי אם בפרשה",
+   "literal": "And the word \"hayekum,\" we did not find it except in this passage,",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "הזאת ושרשו מהפעלים שהפ\"א שלהם איננו שלם",
+   "literal": "and its root is from the verbs whose first letter is not whole,",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "על משקל כרוב וי\"א שהוא מהפעלים נחי",
+   "literal": "on the pattern of keruv; and some say that it is from the verbs of resting",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "העין והוא הפוך \"כמו ריבה ד' את",
+   "literal": "middle letter, and it is reversed, like \"contend, Hashem, with",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "יריבי\" (תהלים לה א) ומלת יקום כלל",
+   "literal": "those who contend with me\" (Tehillim 35:1). And the word yekum is a general term",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 35,
+   "to": 41,
+   "he": "לכל חי שהוא על האדמה :",
+   "literal": "for every living thing that is on the ground.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויעש נח, כאשר צוה ובא עם ביתו",
+   "literal": "And Noach did, as He commanded, and came with his household",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "קרוב אל התיבה :",
+   "literal": "near to the ark.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "מפני מי המבול.",
+   "literal": "Because of the waters of the flood.",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 3,
+   "to": 10,
+   "he": "מפני פחד מי המבול והנה באותם השבעה",
+   "literal": "Because of fear of the waters of the flood; and behold in those seven",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 10,
+   "to": 17,
+   "he": "ימים באו מעצמם מן הבהמה הטהורה רבות",
+   "literal": "days there came by themselves from the pure cattle many,",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 17,
+   "to": 23,
+   "he": "וכן מהעוף הטהור ומהאחרים וכל רמש,",
+   "literal": "and so from the pure bird and from the others and every creeping thing,",
+   "note": ""
+  },
+  {
+   "id": "6_0.4",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 23,
+   "to": 27,
+   "he": "זכר ונקבה באו :",
+   "literal": "male and female they came.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "נבקעו כל מעינות תהום רבה.",
+   "literal": "All the fountains of the great deep were split.",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 5,
+   "to": 11,
+   "he": "מעינות סמוך \"באין מעינות\" (משלי ח,",
+   "literal": "Ma'ynot is construct; \"when there were no fountains\" (Mishlei 8:",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 11,
+   "to": 14,
+   "he": "כד) מוכרת :",
+   "literal": "24) is absolute.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "תהום. לשון זכר ונקבה וכן תהום רוממתהו",
+   "literal": "Tehom. Masculine and feminine, and so \"the deep raised it up\"",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "(יחז' לא ד) ,",
+   "literal": "(Yechezkel 31:4).",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 11,
+   "to": 17,
+   "he": "ולא הזכיר הנחלים כי מהמעינות יצאו,",
+   "literal": "And it did not mention the streams, for from the fountains they go out.",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 17,
+   "to": 22,
+   "he": "וכאשר נבקעו עלו המים ,",
+   "literal": "And when they were split the waters rose,",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 22,
+   "to": 26,
+   "he": "ונפתהו חלונות האוצרות בשמים,",
+   "literal": "and the windows of the storehouses in the heavens were opened,",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 26,
+   "to": 31,
+   "he": "וירדו המים ונתבלבלה הארץ ,",
+   "literal": "and the waters came down and the earth was confounded,",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 31,
+   "to": 38,
+   "he": "ואין מבדיל בין יום ובין לילה והעד",
+   "literal": "and there was no distinguishing between day and between night; and the witness:",
+   "note": ""
+  },
+  {
+   "id": "10_1.7",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 38,
+   "to": 45,
+   "he": "שאמר \"יום ולילה לא ישבותו\" (בראשית ח",
+   "literal": "that it said \"day and night shall not cease\" (Bereshit 8:",
+   "note": ""
+  },
+  {
+   "id": "10_1.8",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 45,
+   "to": 52,
+   "he": "כב) וכאשר נפסקו מימי השמים אז ידע",
+   "literal": "22). And when the waters of the heavens stopped, then Noach knew",
+   "note": ""
+  },
+  {
+   "id": "10_1.9",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 52,
+   "to": 59,
+   "he": "נח כי עברו ארבעים יום וארבעים לילה",
+   "literal": "that forty days and forty nights had passed,",
+   "note": ""
+  },
+  {
+   "id": "10_1.10",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 59,
+   "to": 66,
+   "he": "כי השם גילה לו זה הסוד :",
+   "literal": "for Hashem revealed to him this secret.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "וארבות. כמו \"הנה ד' עושה ארבות\" (מ\"ב,",
+   "literal": "And arubot. Like \"behold Hashem makes arubot\" (II Melachim",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "ז, ב) והאוצר והחלון כלשון בני אדם",
+   "literal": "7:2); and the storehouse and the window are like the language of men",
+   "note": ""
+  },
+  {
+   "id": "10_2.2",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "ומשפטם ויש אומר שהאל\"ף שרש כמו כבודות",
+   "literal": "and their manner. And there is one who says that the alef is root, like kevudot,",
+   "note": ""
+  },
+  {
+   "id": "10_2.3",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "וי\"א שהאל\"ף נוסף כמו אלף \"אגורת\" (ש\"א",
+   "literal": "and some say that the alef is added, like the alef of \"agorat\" (I Shmuel",
+   "note": ""
+  },
+  {
+   "id": "10_2.4",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 28,
+   "to": 34,
+   "he": "ב לו) והם מפעלי הכפל ,",
+   "literal": "2:36), and they are from the doubled verbs.",
+   "note": ""
+  },
+  {
+   "id": "10_2.5",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 34,
+   "to": 41,
+   "he": "וביום י\"ז שהחל המבול נכנס נח וביתו",
+   "literal": "And on the seventeenth day, when the flood began, Noach and his household entered",
+   "note": ""
+  },
+  {
+   "id": "10_2.6",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 41,
+   "to": 48,
+   "he": "בתיבה והכניס בתוכה החיה והבהמה והרמש והעוף",
+   "literal": "into the ark, and he brought into it the beast and the cattle and the creeping thing and the bird.",
+   "note": ""
+  },
+  {
+   "id": "10_2.7",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 48,
+   "to": 51,
+   "he": "ומלת צפור .",
+   "literal": "And the word tzipor",
+   "note": ""
+  },
+  {
+   "id": "10_2.8",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 51,
+   "to": 58,
+   "he": "שם כלל לאשר יש לו כנף והפלא",
+   "literal": "is a general name for whatever has a wing; and the wonder",
+   "note": ""
+  },
+  {
+   "id": "10_2.9",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 58,
+   "to": 64,
+   "he": "שבאו כולם מעצמם שנים שנים :",
+   "literal": "is that all of them came by themselves, two by two.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "והבאים זכר ונקבה,",
+   "literal": "And those that came, male and female —",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 3,
+   "to": 6,
+   "he": "טעמו הבאים בתיבה",
+   "literal": "its meaning: those that came into the ark.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "וטעם ויסגור ד' בעדו,",
+   "literal": "And the meaning of \"and Hashem shut him in\":",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 4,
+   "to": 11,
+   "he": "הוא לשבח שהסגירה בעת הזאת טובה יותר",
+   "literal": "it is for praise, for the shutting at this time is better",
+   "note": ""
+  },
+  {
+   "id": "15_1.2",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 11,
+   "to": 15,
+   "he": "מהפתיחה, ובעת אחרת לגנאי,",
+   "literal": "than the opening, and at another time it is for disgrace:",
+   "note": ""
+  },
+  {
+   "id": "15_1.3",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 15,
+   "to": 22,
+   "he": "\"יסגור על איש\" (איוב יב יד) \"ויסך",
+   "literal": "\"He shuts in upon a man\" (Iyov 12:14), \"and",
+   "note": ""
+  },
+  {
+   "id": "15_1.4",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 22,
+   "to": 26,
+   "he": "אלוה בעדו\" (שם ג,",
+   "literal": "God has hedged him in\" (ibid. 3:",
+   "note": ""
+  },
+  {
+   "id": "15_1.5",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 26,
+   "to": 31,
+   "he": "כב) והעד ראש הפסוק ,",
+   "literal": "23); and the witness is the beginning of the verse.",
+   "note": ""
+  },
+  {
+   "id": "15_1.6",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 31,
+   "to": 34,
+   "he": "והנה סגר הפתח,",
+   "literal": "And behold He shut the opening,",
+   "note": ""
+  },
+  {
+   "id": "15_1.7",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 34,
+   "to": 41,
+   "he": "והשם עזרו שלא נפתח בתיבה מקום ,",
+   "literal": "and Hashem helped him that no place in the ark was opened,",
+   "note": ""
+  },
+  {
+   "id": "15_1.8",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 41,
+   "to": 47,
+   "he": "כי מיד הי' כולם מתים ,",
+   "literal": "for at once all of them would have been dead.",
+   "note": ""
+  },
+  {
+   "id": "15_1.9",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 47,
+   "to": 54,
+   "he": "וכבר נכתב ויהי הגשם על הארץ ארבעים",
+   "literal": "And it was already written \"and the rain was upon the earth forty",
+   "note": ""
+  },
+  {
+   "id": "15_1.10",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 54,
+   "to": 57,
+   "he": "יום וארבעים לילה,",
+   "literal": "days and forty nights\";",
+   "note": ""
+  },
+  {
+   "id": "15_1.11",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 57,
+   "to": 64,
+   "he": "אם כן מה טעם ויהי המבול על",
+   "literal": "if so, what is the meaning of \"and the flood was upon",
+   "note": ""
+  },
+  {
+   "id": "15_1.12",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 64,
+   "to": 67,
+   "he": "הארץ ארבעים יום,",
+   "literal": "the earth forty days\"?",
+   "note": ""
+  },
+  {
+   "id": "15_1.13",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 67,
+   "to": 74,
+   "he": "וכן פירושו כאשר היה המבול ארבעים יום",
+   "literal": "And so is its explanation: when the flood was forty days",
+   "note": ""
+  },
+  {
+   "id": "15_1.14",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 74,
+   "to": 81,
+   "he": "על הארץ רבו המים ונשאו התיבה וגבהה",
+   "literal": "upon the earth, the waters increased and lifted the ark, and it was raised",
+   "note": ""
+  },
+  {
+   "id": "15_1.15",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 81,
+   "to": 88,
+   "he": "מעל הארץ וזה אות כי עד ארבעים",
+   "literal": "above the earth; and this is a sign that until forty",
+   "note": ""
+  },
+  {
+   "id": "15_1.16",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 88,
+   "to": 93,
+   "he": "יום לא זזה ממקומה :",
+   "literal": "days it did not move from its place.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מאד מאד. פעמים שאין לרוב ממנו וכן",
+   "literal": "Very, very. Sometimes there is no more than it; and so,",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "אחר שאמר ויכסו כל ההרים הגבוהים,",
+   "literal": "after it said \"and all the high mountains were covered,\"",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 13,
+   "to": 17,
+   "he": "למה אמר ויכסו ההרים,",
+   "literal": "why did it say \"and the mountains were covered\"?",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 17,
+   "to": 24,
+   "he": "וכן פירושו, כל הר גבוה כסה במים,",
+   "literal": "And so is its explanation: every high mountain was covered with water,",
+   "note": ""
+  },
+  {
+   "id": "18_0.4",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 24,
+   "to": 31,
+   "he": "וחמש עשרה אמה כסו ההרים הנזכרים ,",
+   "literal": "and fifteen cubits they covered the mountains mentioned.",
+   "note": ""
+  },
+  {
+   "id": "18_0.5",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 31,
+   "to": 35,
+   "he": "ואנחנו נאמין בדברי אלהינו,",
+   "literal": "And we believe the words of our God,",
+   "note": ""
+  },
+  {
+   "id": "18_0.6",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 35,
+   "to": 42,
+   "he": "ונעזוב הבלי בני האדם שיאמרו על הר",
+   "literal": "and leave the vanities of men who say about a high",
+   "note": ""
+  },
+  {
+   "id": "18_0.7",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 42,
+   "to": 46,
+   "he": "גבוה שהוא במלכות יון",
+   "literal": "mountain that is in the kingdom of Yavan.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ופי' ויגוע וכבר גוע ורבים בתורה כמוהו",
+   "literal": "And the explanation of \"and expired\": and had already expired, and many in the Torah like it,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "כמו ואתחנן (דבר' ג כג) וכן \"וימטר",
+   "literal": "like \"va'etchanan\" (Devarim 3:23), and so \"and He rained",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 22,
+   "he": "עליהם מן\" (תהלים עח כד) על פי' האמת",
+   "literal": "upon them manna\" (Tehillim 78:24), according to the true explanation.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ומלת ויגוע מיתה ובפסוק \"ויגוע וימת\" (בראשית",
+   "literal": "And the word vayigva is death, and in the verse \"and he expired and died\" (Bereshit",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "כה ה) אבאר לך זה ,",
+   "literal": "25:8) I will explain this to you.",
+   "note": ""
+  },
+  {
+   "id": "20_1.2",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 13,
+   "to": 20,
+   "he": "והנה ברור לך שמלת רמש כלל לעוף",
+   "literal": "And behold it is clear to you that the word remes is a general term for the bird",
+   "note": ""
+  },
+  {
+   "id": "20_1.3",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 20,
+   "to": 27,
+   "he": "ולבהמה ולחיה ולשרץ שהוא דק ולאדם ויתכן",
+   "literal": "and for the cattle and for the beast and for the swarming thing that is fine, and for man. And it is possible",
+   "note": ""
+  },
+  {
+   "id": "20_1.4",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 27,
+   "to": 34,
+   "he": "להיות כל אשר נשמת רוח חיים באפיו",
+   "literal": "that \"all in whose nostrils was the breath of the spirit of life\"",
+   "note": ""
+  },
+  {
+   "id": "20_1.5",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 34,
+   "to": 41,
+   "he": "שב אל האדם כי לא מצאנו נשמה",
+   "literal": "returns to man, for we did not find neshamah",
+   "note": ""
+  },
+  {
+   "id": "20_1.6",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 41,
+   "to": 48,
+   "he": "הוץ מנשמת האדם ורבים אמרו שנקראת כן",
+   "literal": "except the neshamah of man; and many said that it is called so",
+   "note": ""
+  },
+  {
+   "id": "20_1.7",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 48,
+   "to": 52,
+   "he": "בעבור שהיא מן השמים,",
+   "literal": "because it is from the heavens (shamayim);",
+   "note": ""
+  },
+  {
+   "id": "20_1.8",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 52,
+   "to": 59,
+   "he": "ואם הם שני שרשים ימצא כמוהו :",
+   "literal": "and if they are two roots, like it is found.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "וימחו מן הארץ .",
+   "literal": "And they were wiped out from the earth —",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 4,
+   "to": 9,
+   "he": ", נמחה שמם מן הארץ,",
+   "literal": "their name was wiped out from the earth,",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 9,
+   "to": 14,
+   "he": "כי אין להם זרע :",
+   "literal": "for they have no seed.",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "וישאר. ונשאר רק נח לבדו ואשר אתו",
+   "literal": "And remained. And there remained only Noach alone, and those who were with him.",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 21,
+   "to": 28,
+   "he": "והנה זאת תשובה גמורה על חסירי דעת",
+   "literal": "And behold this is a complete answer to those lacking knowledge",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 28,
+   "to": 36,
+   "he": "מאחינו שאומרים שלא היה המבול בכל הארץ :",
+   "literal": "among our brothers, who say that the flood was not in all the earth.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויגברו המים חמשים ומאת יום בעבור שנבקעו",
+   "literal": "And the waters prevailed a hundred and fifty days, because the fountains",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "המעינות גם היה גשם יורד יום אחד,",
+   "literal": "were split; also rain was coming down one day,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 17,
+   "he": "ופוסק יום אחד,",
+   "literal": "and stopping one day,",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 17,
+   "to": 24,
+   "he": "כי פי' \"אנכי ממטיר\" (בראשית ז ד)",
+   "literal": "for the explanation of \"I am making it rain\" (Bereshit 7:4) is",
+   "note": ""
+  },
+  {
+   "id": "23_0.4",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 24,
+   "to": 31,
+   "he": "תמיד בלי הפסקה והעד שאמר ויכלא הגשם",
+   "literal": "constantly, without stopping; and the witness: that it said \"and the rain was withheld\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.5",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 31,
+   "to": 35,
+   "he": "(בראשית ח ב) :",
+   "literal": "(Bereshit 8:2).",
+   "note": ""
+  }
+ ]
+}

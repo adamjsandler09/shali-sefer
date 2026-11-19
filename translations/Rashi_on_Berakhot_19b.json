@@ -1,0 +1,754 @@
+{
+ "ref": "Rashi on Berakhot 19b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הרואה פנימה – את חלל ההקף אחורי",
+   "literal": "One who sees inward – the hollow of the circle behind",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "שורה הפנימית והאבל יושב שם:",
+   "literal": "the inner row, and the mourner sits there.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מחמת עצמן – ולא מחמת כבוד שלא",
+   "literal": "Because of themselves – and not because of honor, for they did not",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "באו לנחם אלא לראות את המאורע:",
+   "literal": "come to comfort but to see the event.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "אין חכמה – חשובה נגד ה':",
+   "literal": "There is no wisdom – significant against Hashem.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 6,
+   "he": "אחת טמאה – שיש בה קבר:",
+   "literal": "One is tamei – that there is a grave in it.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 4,
+   "he": "בא בטהורה – האבל:",
+   "literal": "He came by the tahor one – the mourner.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "בבית הפרס – דלא מטמא אלא מדרבנן",
+   "literal": "In a beis hapras – which is tamei only Rabbinically,",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "והוא שדה שנחרש בו קבר וחשו חכמים",
+   "literal": "and it is a field in which a grave was plowed, and the Chachamim were concerned",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "שמא דלדלו כלי המחרישה את העצמות והדורס",
+   "literal": "lest the plowing implements dragged the bones, and one who treads",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "עליהן מסיטן ועצם כשעורה מטמא במגע ובמשא",
+   "literal": "on them moves them, and a bone the size of a barley grain makes tamei by touching and by carrying",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "ולא באהל וכיון דמדרבנן הוא דאסור רבנן",
+   "literal": "and not by tent; and since it is Rabbinic that it is forbidden, the Rabbanan",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 40,
+   "he": "הוא דאחלוה ליקרייהו גבי אבל:",
+   "literal": "are the ones who waived it for their honor regarding a mourner.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מנפח אדם – לפניו שאם הי' שם",
+   "literal": "A person blows – before him, so that if there was there",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "עצם יראנו דאי דאורייתא הוא לא הוינן",
+   "literal": "a bone he will see it; for if it were from the Torah we would not",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "מזלזלינן ביה כולי האי למיסמך אנפיחה והך",
+   "literal": "treat it so lightly to rely on blowing; and this",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "בדיקה לעושה פסח אישתרי ולא לאוכלי תרומה",
+   "literal": "examination was permitted for one who makes the Pesach and not for those who eat terumah,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 34,
+   "he": "כדאמרינן בחומר בקדש (חגיגה דף כה:):",
+   "literal": "as we say in Chomer Bakodesh (Chagigah 25b).",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 3,
+   "he": "שנדש – ברגלים:",
+   "literal": "That was trodden – with feet.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 4,
+   "he": "מדלגין – מארון לארון:",
+   "literal": "They would leap – from coffin to coffin.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לקראת מלכי ישראל – הרי לכבוד הבריות",
+   "literal": "Toward the kings of Yisrael – behold, for the honor of people",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "עוברים על נפש לא יטמא (ויקרא כ״א:א׳)",
+   "literal": "they transgress \"he shall not become tamei for a soul\" (Vayikra 21:1),",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "דהא ר' אלעזר בר צדוק כהן הוה",
+   "literal": "for Rabbi Elazar bar Tzadok was a kohen,",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 25,
+   "he": "כדאמרינן בבכורות (דף לו.):",
+   "literal": "as we say in Bechoros (36a).",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "דבר תורה – הלכה למשה מסיני:",
+   "literal": "A Torah law – a halachah to Moshe from Sinai.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "אינו חוצץ בפני הטומאה – דנקראת טומא'",
+   "literal": "It does not interpose before the tumah – for it is called tumah",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "רצוצה ובוקעת ועולה:",
+   "literal": "that is compressed and splits through and rises.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "את לא תעשה – קס\"ד כל ל\"ת קאמר:",
+   "literal": "A negative commandment – it entered our mind that he says any negative commandment.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "בלאו דלא תסור וגו'.",
+   "literal": "With the prohibition of \"Do not turn aside\" etc.",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 4,
+   "to": 11,
+   "he": "אחיכו עליה – אינהו סבור דאפי' אמרו",
+   "literal": "They laughed at him – they thought that even if they said",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 11,
+   "to": 18,
+   "he": "לו דבר תורה והוא עומד בפני הכבוד",
+   "literal": "to him a Torah law and he stands before honor,",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 18,
+   "to": 25,
+   "he": "יעבור עליו והא האי נמי דאורייתא הוא:",
+   "literal": "he should transgress it, but this too is from the Torah.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כל מילי דרבנן וכו' – והכי קאמר",
+   "literal": "All Rabbinic matters etc. – and this is what he says",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "להו דבר שהוא מדברי סופרים נדחה מפני",
+   "literal": "to them: a thing that is from the words of the Soferim is pushed aside before",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "כבוד הבריות וקרי ליה ל\"ת משום דכתיב",
+   "literal": "the honor of people, and he calls it a negative commandment because it is written",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "לא תסור. ודקא קשיא לכו דאורייתא הוא.",
+   "literal": "\"Do not turn aside.\" And what is difficult for you, that it is from the Torah –",
+   "note": ""
+  },
+  {
+   "id": "10_0.4",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "רבנן אחלוה ליקרייהו לעבור על דבריהם היכא",
+   "literal": "the Rabbanan waived it for their honor, to transgress their words where",
+   "note": ""
+  },
+  {
+   "id": "10_0.5",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "דאיכא כבוד הבריות כגון לטלטל בשבת אבנים",
+   "literal": "there is the honor of people, such as to move on Shabbos stones",
+   "note": ""
+  },
+  {
+   "id": "10_0.6",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 42,
+   "to": 49,
+   "he": "של בית הכסא לקנוח (שבת דף פא:)",
+   "literal": "of the privy for wiping (Shabbos 81b),",
+   "note": ""
+  },
+  {
+   "id": "10_0.7",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 49,
+   "to": 56,
+   "he": "או מי שנפסקה ציצית טליתו בכרמלית לא",
+   "literal": "or one whose tzitzis of his garment tore in a karmelis, they did not",
+   "note": ""
+  },
+  {
+   "id": "10_0.8",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 56,
+   "to": 63,
+   "he": "הצריכו להניח טליתו שם וליכנס לביתו ערום",
+   "literal": "require him to leave his garment there and enter his house naked",
+   "note": ""
+  },
+  {
+   "id": "10_0.9",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 63,
+   "to": 66,
+   "he": "(מנחות דף לח.):",
+   "literal": "(Menachos 38a).",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "והיא בבית הקברות – האבדה:",
+   "literal": "And it is in the cemetery – the lost object.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואינה לפי כבודו – אין האבדה חשובה",
+   "literal": "And it is not according to his honor – the lost object is not significant",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 10,
+   "he": "לפי כבודו להשיבה:",
+   "literal": "according to his honor to return it.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "או שהיתה מלאכתו מרובה – שדמי בטול",
+   "literal": "Or his work was great – that the value of the loss",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "מלאכתו לרדוף אחריה יתרים על דמי האבדה",
+   "literal": "of his work in chasing after it is more than the value of the lost object,",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "ולא ירצו הבעלים להשיב לו יותר ממה",
+   "literal": "and the owners will not want to return to him more than what",
+   "note": ""
+  },
+  {
+   "id": "12_2.3",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 21,
+   "to": 26,
+   "he": "שמשיב להם ונמצא הוא מפסיד:",
+   "literal": "he returns to them, and he turns out to lose.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "ונגמר מינה – לגבי כלאים דאמרן פושטן אפילו בשוק:",
+   "literal": "And let us derive from it – regarding kilayim, of which we said he takes them off even in the market.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "ממונא – קל מאיסורא:",
+   "literal": "Money – is lighter than a prohibition.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ולאחותו מה תלמוד לומר – בנזיר כתיב",
+   "literal": "\"And for his sister\" – what does it teach – with a nazir it is written",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "כל ימי הזירו לה' על נפש מת",
+   "literal": "\"All the days of his nezirus to Hashem, to a dead soul",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "לא יבא וסמיך ליה לאביו ולאמו לאחיו",
+   "literal": "he shall not come,\" and adjacent to it \"for his father and for his mother, for his brother",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "ולאחותו לא יטמא להם דהא כולהו בכלל",
+   "literal": "and for his sister he shall not become tamei for them,\" for all of them were included",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "על נפש מת לא יבא היו ולמה",
+   "literal": "in \"to a dead soul he shall not come,\" and why",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "יצאו לאביו פרט למת מצוה לאמו מה",
+   "literal": "did they go out? \"For his father\" excludes a mes mitzvah; \"for his mother,\" what",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "תלמוד לומר משום מת מצוה לא איצטריך",
+   "literal": "does it teach? For a mes mitzvah it is not needed,",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 49,
+   "to": 56,
+   "he": "דמלאביו נפקא ודרשי ליה בספרי ללמוד שאם",
+   "literal": "for it is derived from \"for his father\"; and they expound it in the Sifri to teach that if",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 63,
+   "he": "היה נזיר זה כהן דהוו עליה שתי",
+   "literal": "this nazir was a kohen, for there are upon him two",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 63,
+   "to": 70,
+   "he": "קדושות אף הוא לאמו הוא דלא יטמא",
+   "literal": "holinesses, even he, for his mother is it that he may not become tamei,",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 70,
+   "to": 77,
+   "he": "אבל מטמא הוא למת מצוה לאחיו מה",
+   "literal": "but he does become tamei for a mes mitzvah; \"for his brother,\" what",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 77,
+   "to": 84,
+   "he": "תלמוד לומר הרי שהיה כ\"ג והוא נזיר",
+   "literal": "does it teach? Behold, he was a Kohen Gadol and he is a nazir,",
+   "note": ""
+  },
+  {
+   "id": "15_0.12",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 84,
+   "to": 91,
+   "he": "אף הוא לאחיו לא יטמא אבל מטמא",
+   "literal": "even he, for his brother he may not become tamei, but he becomes tamei",
+   "note": ""
+  },
+  {
+   "id": "15_0.13",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 91,
+   "to": 98,
+   "he": "למת מצוה ולאחותו מה תלמוד לומר אם",
+   "literal": "for a mes mitzvah; \"and for his sister,\" what does it teach? If",
+   "note": ""
+  },
+  {
+   "id": "15_0.14",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 98,
+   "to": 105,
+   "he": "אינו ענין לזה תנהו ענין למי שהולך",
+   "literal": "it is not relevant to this, give it relevance to one who goes",
+   "note": ""
+  },
+  {
+   "id": "15_0.15",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 105,
+   "to": 114,
+   "he": "לשחוט את פסחו ולמול את בנו שמטמא למת מצוה:",
+   "literal": "to slaughter his Pesach and to circumcise his son, that he becomes tamei for a mes mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "ושמע שמת לו מת – מקרוביו יכול יטמא להם:",
+   "literal": "And he heard that a dead one of his died – of his relatives, I might think he may become tamei for them.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אמרת לא יטמא – הואיל ועונת שחיטת",
+   "literal": "You say he may not become tamei – since it is the time of slaughtering",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הפסח היא וחלה עליו חובת הפסח שהוא",
+   "literal": "the Pesach, and the obligation of the Pesach has taken effect on him, which is",
+   "note": ""
+  },
+  {
+   "id": "15_2.2",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "בכרת אם יטמא בטל מלעשות פסח ולמול",
+   "literal": "with kares; if he becomes tamei he is prevented from making the Pesach; and to circumcise",
+   "note": ""
+  },
+  {
+   "id": "15_2.3",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 21,
+   "to": 27,
+   "he": "את בנו נמי מצות כרת היא.",
+   "literal": "his son is also a mitzvah of kares.",
+   "note": ""
+  },
+  {
+   "id": "15_2.4",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 27,
+   "to": 34,
+   "he": "ואית דאמרי בערבי פסחים נמי קאמר דמילת",
+   "literal": "And there are those who say: on the eve of Pesach too it says, for the circumcision",
+   "note": ""
+  },
+  {
+   "id": "15_2.5",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 34,
+   "to": 37,
+   "he": "זכריו מעכב הפסח:",
+   "literal": "of his males holds back the Pesach.",
+   "note": ""
+  }
+ ]
+}

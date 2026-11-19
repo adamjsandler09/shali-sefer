@@ -1,0 +1,364 @@
+{
+ "ref": "Tosafot on Berakhot 29a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לייט עלה אביי אמאן דמצלי הביננו -",
+   "literal": "Abaye cursed about it, about one who prays Havineinu -",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "והכי קי\"ל ויש ספרים דמסיק ה\"מ במתא",
+   "literal": "and so we hold; and there are books that conclude: these words are in the city,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 23,
+   "he": "אבל בדרך שרי כדמשמע במכילתין גבי רבי יוסי וכו':",
+   "literal": "but on the road it is permitted, as is implied in our Maseches regarding Rabbi Yosi etc.:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ונכללה בהביננו - והא דאמרינן בפ\"ק דנדה",
+   "literal": "And let us include it in Havineinu - and that which we say in the first chapter of Niddah",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "(דף ח:) כל השנה כולה מתפלל אדם",
+   "literal": "(8b): all the whole year a person prays",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "י\"ח חוץ ממוצאי יה\"כ מפני טורח צבור",
+   "literal": "eighteen except on Motzaei Yom Kippur, because of the trouble of the congregation,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "מפני התענית וי\"א שמתפללים י\"ח שלימות מפני",
+   "literal": "because of the fast; and some say that they pray the full eighteen because",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "שצ\"ל הבדלה בחונן הדעת ותימה אמאי לא",
+   "literal": "he needs to say Havdalah in Chonen HaDa'as. And it is astonishing, why does it not",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "פריך ונכללה בהביננו וי\"ל דלא דמי דהתם",
+   "literal": "ask: and let us include it in Havineinu? And one can say that it is not comparable, for there",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "כל השנה כולה מתפלל י\"ח ואין לנו",
+   "literal": "all the whole year he prays eighteen, and we do not have",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "להקשות ונכללה מכלל כדי לשנות המנהג של",
+   "literal": "to ask \"let us include it\" in order to change the custom of",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 63,
+   "he": "כל השנה אבל הכא שכל השנה מתפלל",
+   "literal": "all the year; but here, where all the year he prays",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 63,
+   "to": 70,
+   "he": "הביננו פריך שפיר למה לי לשנות המנהג",
+   "literal": "Havineinu, it asks well: why do I need to change the custom",
+   "note": ""
+  },
+  {
+   "id": "17_0.10",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 70,
+   "to": 75,
+   "he": "בשביל אתה חוננתנו ונכללה בהביננו:",
+   "literal": "for the sake of Atah Chonantanu; let us include it in Havineinu:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "מפני שיכול לאומרה בשו\"ת - כדאמר [לקמן",
+   "literal": "Because he can say it in Shomea Tefillah - as it says [later",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "(ברכות לא.)] (עו\"ג דף ח) שואל אדם",
+   "literal": "(Berakhot 31a)] (Avodah Zarah 8a): a person may request",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "צרכיו בשו\"ת ודוקא צרכיו כגון שיש לו",
+   "literal": "his needs in Shomea Tefillah; and specifically his needs, such as where he has",
+   "note": ""
+  },
+  {
+   "id": "21_0.3",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 21,
+   "to": 28,
+   "he": "חולה בתוך ביתו או שצריך שדהו מים",
+   "literal": "a sick person in his house or that his field needs water,",
+   "note": ""
+  },
+  {
+   "id": "21_0.4",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 28,
+   "to": 35,
+   "he": "דהוא מעין תפלה וכן שאלה אבל הזכרה",
+   "literal": "for it is akin to a request, and so a request; but a mention",
+   "note": ""
+  },
+  {
+   "id": "21_0.5",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 35,
+   "to": 42,
+   "he": "והבדלה ושאר שבחים אסור שאינה מעין שו\"ת",
+   "literal": "and Havdalah and other praises are forbidden, for it is not akin to Shomea Tefillah.",
+   "note": ""
+  },
+  {
+   "id": "21_0.6",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 42,
+   "to": 49,
+   "he": "ונראה שכל האומר ברוך אתה ה' שו\"ת",
+   "literal": "And it seems that anyone who says \"Baruch Atah Hashem Shomea Tefillah\"",
+   "note": ""
+  },
+  {
+   "id": "21_0.7",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 49,
+   "to": 56,
+   "he": "אחר שסיים דברי תחנונים מיושב מגונה כדאמרי'",
+   "literal": "after he finished words of supplication while sitting is disgraceful, as we say",
+   "note": ""
+  },
+  {
+   "id": "21_0.8",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 56,
+   "to": 59,
+   "he": "(מגילה דף יח.)",
+   "literal": "(Megillah 18a):",
+   "note": ""
+  },
+  {
+   "id": "21_0.9",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 59,
+   "to": 66,
+   "he": "מכאן ואילך אסור לספר בשבחו של מקום",
+   "literal": "from here on it is forbidden to relate the praise of the Omnipresent,",
+   "note": ""
+  },
+  {
+   "id": "21_0.10",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 66,
+   "to": 73,
+   "he": "כלומר להוסיף ברכות על אלו ואפילו אם",
+   "literal": "that is to say, to add berachos on these; and even if",
+   "note": ""
+  },
+  {
+   "id": "21_0.11",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 73,
+   "to": 80,
+   "he": "בא להתפלל שמנה עשרה עוד פעם אחרת",
+   "literal": "he comes to pray Shemoneh Esrei again another time,",
+   "note": ""
+  },
+  {
+   "id": "21_0.12",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 80,
+   "to": 87,
+   "he": "אסור שנראה כמוסיף על הברכות והא דאמר",
+   "literal": "it is forbidden, for it appears as adding on the berachos. And that which it says",
+   "note": ""
+  },
+  {
+   "id": "21_0.13",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 87,
+   "to": 91,
+   "he": "לעיל (ברכות דף כא.)",
+   "literal": "above (Berakhot 21a):",
+   "note": ""
+  },
+  {
+   "id": "21_0.14",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 91,
+   "to": 98,
+   "he": "ולואי שיתפלל אדם כל היום היינו דוקא",
+   "literal": "and would that a person would pray all the day, that is specifically",
+   "note": ""
+  },
+  {
+   "id": "21_0.15",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 98,
+   "to": 105,
+   "he": "ספק התפלל אבל ודאי אוקמינן לעיל שפוסק",
+   "literal": "where in doubt whether he prayed; but certainly, we established above that he stops",
+   "note": ""
+  },
+  {
+   "id": "21_0.16",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 105,
+   "to": 112,
+   "he": "אפי' באמצע ברכה כשמואל בפרק מי שמתו",
+   "literal": "even in the middle of a berachah, like Shmuel in Perek Mi Shemeso",
+   "note": ""
+  },
+  {
+   "id": "21_0.17",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 112,
+   "to": 119,
+   "he": "(שה) ומה ששליח צבור שונה בהן היינו",
+   "literal": "(there). And that which the shliach tzibbur repeats them, that is",
+   "note": ""
+  },
+  {
+   "id": "21_0.18",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 119,
+   "to": 126,
+   "he": "להוציא רבים ידי חובתן ומה שמתפלל בלחש",
+   "literal": "to exempt the many from their obligation; and that which he prays in a whisper,",
+   "note": ""
+  },
+  {
+   "id": "21_0.19",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 126,
+   "to": 133,
+   "he": "היינו כדי להסדיר תפלתו כדמוקמינן בפרק בתרא",
+   "literal": "that is in order to arrange his Tefillah, as we establish in the last chapter",
+   "note": ""
+  },
+  {
+   "id": "21_0.20",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 133,
+   "to": 136,
+   "he": "דר\"ה (דף לד:):",
+   "literal": "of Rosh Hashanah (34b):",
+   "note": ""
+  }
+ ]
+}

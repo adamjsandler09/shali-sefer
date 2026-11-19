@@ -1,0 +1,714 @@
+{
+ "ref": "Rashi on Berakhot 59a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כטרפא דטריף – דבר שהוא חסר וסתמוהו",
+   "literal": "Like a piece that was torn – a thing that is lacking and they closed it",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "מגופו שעשאוהו כנוס ומתחזי כמכה בקורנס טרפא",
+   "literal": "from its body, that they made it gathered, and it looks like struck with a hammer; \"tarpa",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 20,
+   "he": "דטריף מוכה בהכאות כמו ביצה טרופה.",
+   "literal": "d'terif\" – struck with blows, like a beaten egg.",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 20,
+   "to": 27,
+   "he": "ל\"א דמתחזיא כדטרפא מטרף נדבק יחד ועשאו",
+   "literal": "Another version: that it looks like a piece torn off, stuck together, and they made it",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 27,
+   "to": 30,
+   "he": "סניפין כמין חיבור:",
+   "literal": "patches, like a kind of joining.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "והאי דאזלא – עיש אחר כימה:",
+   "literal": "And this that goes – Ayish after Kimah.",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "דאמרה לה הב לי בני – שני כוכבים שלי:",
+   "literal": "That she says to her: give me my children – my two stars.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "וליהדר – לכימה אותן כוכבים עצמן שנטל הימנה:",
+   "literal": "And let it return – to Kimah those same stars that it took from her.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גוהא – בלשונם קורין רעידת הארץ גוהא:",
+   "literal": "Guha – in their language they call an earthquake \"guha\".",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אובא טמיא – בעל אוב של עצמות",
+   "literal": "Ova tamya – a necromancer of bones,",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "שעושה כשוף בעצמות המת.",
+   "literal": "who does sorcery with the bones of the dead.",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "טמיא עצמות ודומה לו במסכת כלים בית",
+   "literal": "\"Tamya\" is bones, and similar to it in Maseches Keilim: \"a house",
+   "note": ""
+  },
+  {
+   "id": "3_1.3",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 18,
+   "to": 25,
+   "he": "מלא טמיא ופי' רב האי מלא טמיא",
+   "literal": "full of tamya\", and Rav Hai explained \"full of tamya\":",
+   "note": ""
+  },
+  {
+   "id": "3_1.4",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 25,
+   "to": 32,
+   "he": "בית שהוא מלא עצמות והביא ראיה על",
+   "literal": "a house that is full of bones; and he brought a proof for",
+   "note": ""
+  },
+  {
+   "id": "3_1.5",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 32,
+   "to": 39,
+   "he": "זה מבראשית רבה דקתני אדרינוס שחיק טמיא",
+   "literal": "this from Bereshit Rabbah, which teaches: \"Hadrian, shechik tamya\",",
+   "note": ""
+  },
+  {
+   "id": "3_1.6",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 39,
+   "to": 46,
+   "he": "דהיינו שחיק עצמות ואין לפרש אוב טמא",
+   "literal": "which is \"crushed of bones\"; and one cannot explain \"a tamei ov\",",
+   "note": ""
+  },
+  {
+   "id": "3_1.7",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 46,
+   "to": 49,
+   "he": "שאין זה הלשון:",
+   "literal": "for this is not the expression.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גנח גוהא – ותגעש ותרעש כלומר נזדעזעת",
+   "literal": "It groaned, the earth quaked – \"and it shook and quaked\"; that is to say, the earth",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "הארץ מאד מאד.",
+   "literal": "trembled very, very much.",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 10,
+   "to": 17,
+   "he": "גנח גוהא חדא מילתא היא וכן הלשון:",
+   "literal": "\"Ganach guha\" is one matter, and so is the expression.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "גוהא גוהא מיבעי ליה – שני פעמים",
+   "literal": "It should have said \"guha, guha\" – twice",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "היה לו להזדעזע כנגד שתי דמעות:",
+   "literal": "it should have trembled, corresponding to the two tears.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "סופק כפיו – ומאותו קול מזדעזעת הארץ",
+   "literal": "He claps His hands – and from that sound the earth trembles,",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "שמצינו שכפיו סופק שנאמר גם אני אכה",
+   "literal": "for we find that He claps His hands, as it says \"I too will strike",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 19,
+   "he": "כפי אל כפי (יחזקאל כ״א:כ״ב):",
+   "literal": "My hand against My hand\" (Yechezkel 21:22).",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "אנחה מתאנח – ומאותה אנחה מרעיד הקרקע",
+   "literal": "He sighs a sigh – and with that sigh He shakes the ground;",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ומצינו שמתאנח שנאמר והניחותי חמתי בם (יחזקאל",
+   "literal": "and we find that He sighs, as it says \"and I will rest My fury on them\" (Yechezkel",
+   "note": ""
+  },
+  {
+   "id": "5_1.2",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "ה׳:י״ג) כביכול כאדם שיש לו חימה ומתאנח",
+   "literal": "5:13); as it were, like a person who has fury and sighs,",
+   "note": ""
+  },
+  {
+   "id": "5_1.3",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 21,
+   "to": 27,
+   "he": "ומתנחם דעתו ועושה לו נחת רוח:",
+   "literal": "and his mind is consoled, and it gives him satisfaction.",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והנחמתי – אנחם על הרעה שעשיתי להן:",
+   "literal": "\"And I will be consoled\" – I will be consoled over the evil that I did to them.",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "הידד כדורכים יענה – שדורך ובועט ברקיע:",
+   "literal": "\"A shout, like those who tread, He will call out\" – that He treads and kicks in the sky.",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והארץ הדום רגלי – כגון שדחה תחת",
+   "literal": "\"And the earth is My footstool\" – as if He pushes under",
+   "note": ""
+  },
+  {
+   "id": "5_4.1",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 7,
+   "to": 16,
+   "he": "כסא הכבוד ומגיע בעוטו עד לארץ שהיא הדום רגליו:",
+   "literal": "the Throne of Glory, and His kick reaches to the earth, which is His footstool.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ענני בגלגלא – עננים מתחופפין ומתחככין ונשמע",
+   "literal": "Clouds in the sphere – clouds rub and scrape against each other and the sound",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "הקול לשון אחר העננים פוגעין בגלגל ומתגלגלות",
+   "literal": "is heard. Another version: the clouds strike the sphere and roll",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 22,
+   "he": "עם הגלגל בעל כרחם ואותו הקול היינו רעמים:",
+   "literal": "with the sphere against their will, and that sound is thunder.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "ברקא – ברקים של אש:",
+   "literal": "Barka – lightning of fire.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ומתבר גזיזי דברזא – ואותו הקול היינו",
+   "literal": "And breaks pieces of hail – and that sound is",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "רעמים. גזיזי גלציי\"ש חתיכות של ברד:",
+   "literal": "thunder. \"Gezizei\" – \"glaçons\", pieces of hail.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "חלחולי מחלחלי – ענני ומנשב זיקא עלייהו והיינו רעמים:",
+   "literal": "They shake, they shake – clouds, and the wind blows on them, and this is thunder.",
+   "note": ""
+  },
+  {
+   "id": "6_4.0",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "מנהמי ענני – הומות העננים:",
+   "literal": "The clouds roar – the clouds rumble.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "זעפא – סופטורביי\"ל:",
+   "literal": "Za'afa – \"estorbeillon\".",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ברקא – אישלוזיר\"א לשון מבריק נהר:",
+   "literal": "Barka – \"esloise\", an expression of \"the river gleams\".",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "ברקא יחידאה – שלא הבריק אלא פעם אחד:",
+   "literal": "A single lightning – that flashed only once.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "וברקא חיורא וברקא ירוקתא כולהו קשיין –",
+   "literal": "And white lightning and green lightning, all of them are harmful –",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "שאינם של ברכה:",
+   "literal": "for they are not of blessing.",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "דסלקן חדא לאפי חברתה – ששני עננים",
+   "literal": "That rise, one toward the face of the other – that two clouds",
+   "note": ""
+  },
+  {
+   "id": "8_3.1",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "פוגעים זה את זה:",
+   "literal": "strike each other.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "ענן בקר – לא קבוע:",
+   "literal": "A morning cloud – not fixed.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "כד מפתח בבי מטרא בר חמרא מוך",
+   "literal": "When you open the doors, rain; donkey driver, lower",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "שקיך וגני – אם כשתפתח דלתיך בבקר",
+   "literal": "your sack and sleep – if, when you open your doors in the morning,",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "ירד לך מטר לך אני אומר חמר",
+   "literal": "rain falls for you, to you I say: donkey driver,",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "ההולך ממקום למקום להביא תבואה מוך שקיך",
+   "literal": "who goes from place to place to bring grain, lower your sack",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "וגני כפול שקך תחתיך ותישן עליו ולא",
+   "literal": "and sleep; fold your sack under you and sleep on it, and do not",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "תלך אנה ואנה להביא תבואה לפי שיהיו",
+   "literal": "go here and there to bring grain, for",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 42,
+   "to": 46,
+   "he": "החטים בזול בשביל הגשם:",
+   "literal": "the wheat will be cheap because of the rain.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג הא דקטר בעיבא – נתקשרו השמים",
+   "literal": "This is the reading: This is where it is tied up with thick cloud – the sky was tied up",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 15,
+   "he": "בעב עבה אז טוב כי ירד גשם רב:",
+   "literal": "with a thick cloud; then it is good, for much rain will fall.",
+   "note": ""
+  },
+  {
+   "id": "10_3.0",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "הא דקטיר בעננא – ענן קלוש הוא",
+   "literal": "That is where it is tied up with a cloud – it is a thin cloud,",
+   "note": ""
+  },
+  {
+   "id": "10_3.1",
+   "unit": "10_3",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "ענן בקר שאין בו ממש:",
+   "literal": "a morning cloud, which has no substance.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "צריך שיפול על פניו – לפי שהוא",
+   "literal": "He must fall on his face – because it is",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "מראה כבוד ה':",
+   "literal": "the appearance of the glory of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "על ההרים – לא מצי לברוכי מלא",
+   "literal": "On the mountains – he cannot bless \"fills",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 16,
+   "he": "עולם שאינן במקום אחד אלא כל אחד ואחד במקומו:",
+   "literal": "the world\", for they are not in one place but each one in its place.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "כרוך ותני – בכולהו ברוך עושה בראשית",
+   "literal": "Join and teach – for all of them \"Blessed is He who makes the work of creation\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "וברוך שכחו מלא עולם כרוך ותני לכולהו",
+   "literal": "and \"Blessed is He whose strength fills the world\"; join and teach all of them",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "בחדא בבא ועל כולם שתי ברכות הללו:",
+   "literal": "in one clause, and on all of them these two brachos.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אומר ברוך עושה בראשית – שכך היתה",
+   "literal": "He says \"Blessed is He who makes the work of creation\" – for so was",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "ברייתו ואחר כך כסוהו עננים:",
+   "literal": "its creation, and afterward clouds covered it.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "אסתנא – רוח צפונית:",
+   "literal": "Istana – the north wind.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "ref": "Rashi on Berakhot 38a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כעבין – ערוכה ומקוטפת כגלוסקאות נאות גלי",
+   "literal": "Like thick loaves – arranged and shaped like fine rolls; he revealed",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "דעתיה דללחם עשאה:",
+   "literal": "his intention that he made it for bread:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כלמודין – כנסרים בעלמא שלא הקפיד על",
+   "literal": "Like boards – like mere planks, for he was not particular about",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "עריסתם ודוגמתו שנינו במועד קטן (פ\"ב דף",
+   "literal": "their dough; and its example we learned in Moed Katan (chapter 2,",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 23,
+   "he": "יב.) עושה לו למודין לוחין לבור של יין לכסותו:",
+   "literal": "12a): he makes for it boards, planks for a pit of wine, to cover it:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "זיעה בעלמא הוא – ואינו פרי לברך",
+   "literal": "It is mere sap – and it is not a fruit to bless",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "עליו בורא פרי העץ:",
+   "literal": "over it \"Who creates the fruit of the tree\":",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "וחומץ ספוניות – סופי ענבים שאין מתבשלים",
+   "literal": "And vinegar of sefuniyos – the last grapes that never",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "עולמית ועושים מהן חומץ:",
+   "literal": "ripen, and they make from them vinegar:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מחייב קרן וחומש – לשותה ממנו בשוגג:",
+   "literal": "Obligates principal and fifth – for one who drinks from it unintentionally:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ור' יהושע פוטר – דזיעה בעלמא הוא",
+   "literal": "And Rabbi Yehoshua exempts – for it is mere sap,",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ואין שם תרומה חל עליו ואין לך",
+   "literal": "and the name terumah does not take effect on it, and you have no",
+   "note": ""
+  },
+  {
+   "id": "4_2.2",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "פרי הניתן למשקה אלא זיתים וענבים בלבד",
+   "literal": "fruit that is given for drink except olives and grapes alone;",
+   "note": ""
+  },
+  {
+   "id": "4_2.3",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 21,
+   "to": 26,
+   "he": "והיינו כמר בר רב אשי:",
+   "literal": "and this is like Mar bar Rav Ashi:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "טרימא מהו – מה מברכין עליו ושם",
+   "literal": "Trima, what is it – what do we bless over it; and the name",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "טרימא כל דבר הכתוש קצת ואינו מרוסק:",
+   "literal": "trima is anything that is pounded a little and is not crushed:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "לא הוה אדעתא דרבא – לא היה",
+   "literal": "It was not in Rava's mind – he did not",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "מבין מהו שואל:",
+   "literal": "understand what he was asking:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "א\"ל – רבינא לההוא מרבנן איזו טרימא אתה שואל:",
+   "literal": "He said to him – Ravina to that one of the Rabbanan: which trima are you asking about:",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "דקורטמי – כרכום שכותשים אותו ונותנין בו יין ושותין:",
+   "literal": "Of safflower – saffron that they pound and put wine in it and drink:",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "או דשומשמי – להוציא שמנן:",
+   "literal": "Or of sesame – to extract their oil:",
+   "note": ""
+  },
+  {
+   "id": "5_5.0",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "או דפורצני – כתישת ענבים לתת לתוך",
+   "literal": "Or of grape pulp – pounding of grapes, to put into",
+   "note": ""
+  },
+  {
+   "id": "5_5.1",
+   "unit": "5_5",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "החרצנים מים לעשות תמד:",
+   "literal": "the pits water to make tamad:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "א\"ל רבא חשילתא קא אמרת – מתוך",
+   "literal": "Rava said to him: you are saying chashilta – from",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "דברי רבינא הבין רבא את השאלה א\"ל",
+   "literal": "the words of Ravina, Rava understood the question; he said to him:",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "דבר מעוך שאלתני כמו ביעי חשילתא דשחיטת",
+   "literal": "you asked me about a mashed thing, like \"beitzei chashilta\" of the slaughtering of",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 24,
+   "he": "חולין (דף צג.):",
+   "literal": "Chullin (93a):",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מותר לעשות מהן טרימא – שאינו מפסידה",
+   "literal": "It is permitted to make trima from them – for he does not ruin it;",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אלמא דבמילת' קאי וכיון דהכי הוא מברכין",
+   "literal": "evidently it stays in its state, and since it is so we bless",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 17,
+   "he": "עליה ב\"פ העץ:",
+   "literal": "over it \"Who creates the fruit of the tree\":",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שתיתא – מאכל העשוי מקמח קליות שנתיבשו",
+   "literal": "Shesisa – a food made from flour of roasted kernels that were dried",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 11,
+   "he": "בתנור בעוד שהשבלים לחים:",
+   "literal": "in the oven while the ears were moist:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "עבה לאכילה עבידא – ובמילת' קיימא:",
+   "literal": "Thick is made for eating – and it stays in its state:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שבוחשין – מגיסין בכף לערבו יפה במימיו:",
+   "literal": "That they stir – they stir with a spoon to mix it well with its water:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "זיתום המצרי – מפורש במסכת פסחים (דף מב:):",
+   "literal": "Egyptian zisom – explained in Tractate Pesachim (42b):",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "וכל המשקים שותה – אלמא לאכילה מכוין",
+   "literal": "And all liquids he drinks – evidently he intends for eating",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 15,
+   "he": "ורפואה ממילא הויא הכא נמי לאכילה מכוין כו':",
+   "literal": "and the healing comes by itself; here too he intends for eating etc.:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג וצריכא דרב ושמואל – ואע\"ג דתניא",
+   "literal": "This is the reading: \"And it was necessary for Rav and Shmuel\" – and even though it is taught",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "לענין שבת דאוכל הוא ומותר לאכלו בשבת",
+   "literal": "regarding Shabbos that it is a food and is permitted to eat on Shabbos,",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 18,
+   "he": "איצטריך למימר דטעון ברכה:",
+   "literal": "it was needed to say that it requires a bracha:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג דסד\"א כיון דלרפואה קא מכוין לא",
+   "literal": "This is the reading: \"For it would enter your mind: since he intends for healing, it should",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "לבעי ברכה קמ\"ל כיון דמתהני מיניה.",
+   "literal": "not require a bracha; it teaches us: since he benefits from it.\"",
+   "note": ""
+  },
+  {
+   "id": "12_1.2",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 13,
+   "to": 18,
+   "he": "שהרי מאכל הוא בעי ברוכי:",
+   "literal": "For it is a food, he needs to bless:",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "והלכתא – ל״ג ומהלכות גדולות הוא:",
+   "literal": "\"And the halacha\" – we do not have in the reading, and it is from the Halachos Gedolos:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "דאפיק משמע – שהוציא כבר והא ודאי",
+   "literal": "\"That brought forth\" is implied – that He already brought forth; and this is certainly",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ברכה הגונה דלשעבר בעינן שהרי כבר הוציא",
+   "literal": "a proper bracha, for we require past tense, for He already brought forth",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "הלחם הזה מן הארץ שהוא בא ליהנות הימנו:",
+   "literal": "this bread from the ground, that he comes to benefit from it:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "דכתיב אל מוציאם ממצרים – וכשנאמרה פרשת",
+   "literal": "As it is written, \"God Who brings them out of Egypt\" – and when the parsha of",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "בלעם כבר יצאו:",
+   "literal": "Bilam was said, they had already gone out:",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "המוציא לך מים – וכבר הוציא:",
+   "literal": "\"Who brings forth water for you\" – and He had already brought it forth:",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי נחמיה סבר דמפיק משמע – שעתיד",
+   "literal": "And Rabbi Nechemiah holds \"brings forth\" is implied – that He will in the future",
+   "note": ""
+  },
+  {
+   "id": "13_3.1",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "להוציא דכתיב המוציא אתכם וכשנאמר פסוק זה",
+   "literal": "bring forth, as it is written \"Who brings you out,\" and when this verse was said",
+   "note": ""
+  },
+  {
+   "id": "13_3.2",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "למשה עדיין לא יצאו והמוציא לך מים",
+   "literal": "to Moshe they had not yet gone out; and \"Who brings forth water for you\" –",
+   "note": ""
+  },
+  {
+   "id": "13_3.3",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "עדיין היה מוציא כל ימי היותם במדבר:",
+   "literal": "He was still bringing it forth all the days of their being in the wilderness:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דאפיקית יתכון – שאני הוא שהוצאתי אתכם:",
+   "literal": "That I brought you out – that I am the One Who brought you out:",
+   "note": ""
+  }
+ ]
+}

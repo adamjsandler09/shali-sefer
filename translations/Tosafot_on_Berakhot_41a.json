@@ -1,0 +1,624 @@
+{
+ "ref": "Tosafot on Berakhot 41a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אבל בשאין ברכותיהן שוות - פירש\"י כגון",
+   "literal": "But when their brachos are not equal - Rashi explained: for example",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "צנון וזית ושוב אין כאן מחלוקת כיון",
+   "literal": "a radish and an olive, and then there is no dispute here, since",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "שאין האחד פוטר את חבירו אפי' ר'",
+   "literal": "one does not exempt the other; even Rabbi",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "יהודה מודה דאין עדיפות בשבעת המינים אלא",
+   "literal": "Yehuda agrees that there is no preference for the seven species, but",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "מברך על איזה שירצה תחלה החביב לו",
+   "literal": "he blesses first over whichever he wishes, the one dear to him,",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "ואחר כך יברך על השני וכן יש",
+   "literal": "and afterward he blesses over the second. And so one can",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "לפרש דרבי יהודה מודה לחכמים הואיל ולא",
+   "literal": "explain that Rabbi Yehuda agrees with the Sages, since",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "פי' הגמ' מוטב שנאמר שיחיד מודה לרבים",
+   "literal": "the Gemara did not explain; it is better that we say the individual agrees with the many",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 63,
+   "he": "ולא רבים מודים ליחיד והקשה רש\"י ולבריך",
+   "literal": "and not the many agree with the individual. And Rashi asked: let him bless",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 63,
+   "to": 70,
+   "he": "על הצנון ולפטר את הזית דהא תנן",
+   "literal": "over the radish and exempt the olive, for we learned",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 70,
+   "to": 77,
+   "he": "לעיל בירך על פירות האילן ב\"פ האדמה",
+   "literal": "above \"he blessed over the fruits of the tree 'Who creates the fruit of the ground,'",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 77,
+   "to": 84,
+   "he": "יצא ותירץ דשאני התם שאין שם אלא",
+   "literal": "he fulfilled\"? And he answered that it is different there, for there is only",
+   "note": ""
+  },
+  {
+   "id": "1_0.12",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 84,
+   "to": 91,
+   "he": "חד מינא וטעה ובירך ב\"פ האדמה אבל",
+   "literal": "one kind, and he erred and blessed \"Who creates the fruit of the ground\"; but",
+   "note": ""
+  },
+  {
+   "id": "1_0.13",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 91,
+   "to": 98,
+   "he": "הכא כשבירך ב\"פ האדמה על הצנון לא",
+   "literal": "here, when he blessed \"Who creates the fruit of the ground\" over the radish, he did not",
+   "note": ""
+  },
+  {
+   "id": "1_0.14",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 98,
+   "to": 105,
+   "he": "פטר את חברו שהוא ב\"פ העץ אפי'",
+   "literal": "exempt the other, which is \"Who creates the fruit of the tree,\" even",
+   "note": ""
+  },
+  {
+   "id": "1_0.15",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 105,
+   "to": 112,
+   "he": "בדיעבד וא\"ת הא אמרי' לעיל (ברכות דף",
+   "literal": "after the fact. And if you will say: but we say above (Berakhot",
+   "note": ""
+  },
+  {
+   "id": "1_0.16",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 112,
+   "to": 119,
+   "he": "לט.) גבי עובדא דבר קפרא דברכת בורא",
+   "literal": "39a) regarding the incident of Bar Kappara that the bracha \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "1_0.17",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 119,
+   "to": 126,
+   "he": "פרי האדמה חשיבא טפי משהכל לפי שמבוררת",
+   "literal": "the fruit of the ground\" is more important than \"shehakol\" because it is more",
+   "note": ""
+  },
+  {
+   "id": "1_0.18",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 126,
+   "to": 133,
+   "he": "טפי א\"כ גם ב\"פ העץ חשיבא טפי",
+   "literal": "specific; if so, also \"Who creates the fruit of the tree\" is more important",
+   "note": ""
+  },
+  {
+   "id": "1_0.19",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 133,
+   "to": 140,
+   "he": "מברכת ב\"פ האדמה וי\"ל דלא חשיב ב\"פ",
+   "literal": "than the bracha \"Who creates the fruit of the ground\"? And one can say that \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "1_0.20",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 140,
+   "to": 147,
+   "he": "העץ כל כך מב\"פ האדמה כמו שחשוב",
+   "literal": "of the tree\" is not so much more important than \"Who creates the fruit of the ground\" as",
+   "note": ""
+  },
+  {
+   "id": "1_0.21",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 147,
+   "to": 154,
+   "he": "ב\"פ האדמה משהכל ומ\"ש בהלכות גדולות דב\"פ",
+   "literal": "\"Who creates the fruit of the ground\" is more important than \"shehakol.\" And what is written in the Halachos Gedolos, that \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "1_0.22",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 154,
+   "to": 161,
+   "he": "העץ תקדים לב\"פ האדמה דמבוררת טפי היינו",
+   "literal": "of the tree\" should precede \"Who creates the fruit of the ground\" because it is more specific, that is",
+   "note": ""
+  },
+  {
+   "id": "1_0.23",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 161,
+   "to": 168,
+   "he": "לפי המסקנא דלקמן דפליגי בשאין ברכותיהן שוות",
+   "literal": "according to the conclusion below, that they dispute when their brachos are not equal,",
+   "note": ""
+  },
+  {
+   "id": "1_0.24",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 168,
+   "to": 175,
+   "he": "וקי\"ל כר' יהודה אבל להאי לישנא דאמרי'",
+   "literal": "and we hold like Rabbi Yehuda; but according to this version that says",
+   "note": ""
+  },
+  {
+   "id": "1_0.25",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 175,
+   "to": 182,
+   "he": "דלא פליגי בשאין ברכותיהן שוות לא מתוקם",
+   "literal": "that they do not dispute when their brachos are not equal, the ruling of the Halachos Gedolos",
+   "note": ""
+  },
+  {
+   "id": "1_0.26",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 182,
+   "to": 187,
+   "he": "פסק דהלכות גדולות כדפירשנו לעיל:",
+   "literal": "cannot be established, as we explained above:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מיתיבי היו לפניו צנון וזית מברך על",
+   "literal": "They raised an objection: there were before him a radish and an olive, he blesses over",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הצנון וכו' - ופריך אלמא דמברך ב\"פ",
+   "literal": "the radish etc. - and it asks: evidently he blesses \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "האדמה אפילו לפטור ב\"פ העץ אפילו לגבי",
+   "literal": "of the ground\" even to exempt \"Who creates the fruit of the tree,\" even regarding",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "זית שהוא משבעת המינים וכ\"ש קליות שהן",
+   "literal": "an olive, which is of the seven species; and all the more so roasted kernels, which are",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "כמו כן משבעת המינין דמברך עליהן ב\"פ",
+   "literal": "likewise of the seven species, that he blesses over them \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "האדמה לפטור את התפוחים לכן צריך להנהיג",
+   "literal": "of the ground\" to exempt the apples. Therefore one must conduct oneself",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 51,
+   "he": "הכי כדפרישית לעיל באין ברכותיהן שוות כמו תפוחים וקליות:",
+   "literal": "thus, as I explained above, when their brachos are not equal, like apples and roasted kernels:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "במאי פליגי - כלומר מאי טעמא דר'",
+   "literal": "In what do they dispute - that is to say, what is the reason of Rabbi",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "יהודה דאמר שבעת המינין עדיף מאי עדיפות",
+   "literal": "Yehuda, who says the seven species are preferred? What preference",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "שייכא בהו אחר שאינן יכולין לפטור שאר",
+   "literal": "applies to them, since they cannot exempt other",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 27,
+   "he": "מינין ומשני דהעדיפות הוי מן ההקדמה:",
+   "literal": "kinds? And it answers that the preference is from the putting first:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "א\"ר ירמיה להקדים דא\"ר יוסף וכו' -פירש\"י",
+   "literal": "Rabbi Yirmiyah said: to put first, for Rav Yosef said etc. - Rashi explained,",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "והר\"י לפי גרסא זו אתיא הא דאמר",
+   "literal": "and the Ri: according to this reading, this that Rav Yosef said,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "רב יוסף כל המוקדם כר' יהודה דוקא",
+   "literal": "\"whatever is put first,\" comes specifically like Rabbi Yehuda.",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "אבל ר' שמעיה גריס אמר רב יוסף",
+   "literal": "But Rabbi Shemayah has the reading \"Rav Yosef said",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "וכו' ואתיא אליבא דרבנן ומיירי שאין חביבין",
+   "literal": "etc.,\" and it comes according to the Rabbanan, and it speaks where they are not dearer",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "זה מזה דהא אזלינן בתר מוקדם דאי",
+   "literal": "one than the other, for then we go after what is put first; for if",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "בחביבין פשיטא דחביב קודם דהא אפי' בשאר",
+   "literal": "where they are dear, it is obvious that the dear one comes first, for even regarding other",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "מינין לגבי שבעת המינין אמרי רבנן דמברך",
+   "literal": "kinds relative to the seven species the Rabbanan say he blesses",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "על איזה שירצה ומילתא דרב יוסף מילתא",
+   "literal": "over whichever he wishes; and the matter of Rav Yosef is a matter",
+   "note": ""
+  },
+  {
+   "id": "7_0.9",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 63,
+   "to": 70,
+   "he": "באפי נפשה ולא נהירא דבסמוך משמע דגרס",
+   "literal": "by itself. And this is not clear, for shortly it is implied that he has the reading",
+   "note": ""
+  },
+  {
+   "id": "7_0.10",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 70,
+   "to": 77,
+   "he": "דאמר רב יוסף ואתיא כר' יהודה דוקא",
+   "literal": "\"for Rav Yosef said,\" and it comes specifically like Rabbi Yehuda,",
+   "note": ""
+  },
+  {
+   "id": "7_0.11",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 77,
+   "to": 84,
+   "he": "דקאמר רב חסדא ורב המנונא הוו יתבי",
+   "literal": "for it says: Rav Chisda and Rav Hamnuna were sitting",
+   "note": ""
+  },
+  {
+   "id": "7_0.12",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 84,
+   "to": 91,
+   "he": "בסעודתא וכו' א\"ל לא סבר לה מר",
+   "literal": "at a meal etc.; he said to him: does the master not hold",
+   "note": ""
+  },
+  {
+   "id": "7_0.13",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 91,
+   "to": 98,
+   "he": "להא דרב יוסף דאמר כל המוקדם וכו':",
+   "literal": "this of Rav Yosef, who said \"whatever is put first\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "גפן כדי רביעית יין וכו' - פי'",
+   "literal": "The vine – the volume of a revi'is of wine etc. - explained:",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "אם אכל עלין או לולבין כדי רביעית",
+   "literal": "if he ate leaves or shoots of the volume of a revi'is",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "יין חייב אבל אם אכל מהן כדי",
+   "literal": "of wine he is liable; but if he ate of them the volume of a",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 28,
+   "he": "רביעית מים לא מחייב דקלישי והולכין בקל",
+   "literal": "revi'is of water he is not liable, for they are thin and go easily",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 28,
+   "to": 35,
+   "he": "חוץ מן הכלי אבל כי משערין ביין",
+   "literal": "out of the vessel; but when we measure with wine",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 35,
+   "to": 42,
+   "he": "צריך שיעורא טפי שהיין הוא עב ומחזיק",
+   "literal": "it needs more measure, for the wine is thick and holds",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 42,
+   "to": 49,
+   "he": "גודש קצת קודם שיפול מן הכוס רביעית",
+   "literal": "a slight heap before a revi'is of wine falls from the cup,",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 49,
+   "to": 57,
+   "he": "יין ואם היה מים היה יוצא יותר מרביעית:",
+   "literal": "and if it were water, more than a revi'is would come out:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 8,
+   "he": "כלי בעלי בתים - גבי כלי עץ מתניא:",
+   "literal": "Vessels of householders - it is taught regarding wooden vessels:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "ref": "Rashi on Berakhot 21b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "או צבור וצבור – בין בראשונה בין",
+   "literal": "Or tzibbur and tzibbur – whether in the first or",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "בשניה היה עם הצבור כגון עשרה אחר",
+   "literal": "in the second he was with the tzibbur, such as ten after",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 22,
+   "he": "עשרה וזה עמהם בשתיהן ששכח שהתפלל עם הראשונים:",
+   "literal": "ten, and this one with them in both, for he forgot that he prayed with the first ones.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "רב הונא סבר – יחיד המתפלל עם",
+   "literal": "Rav Huna held – an individual who prays with",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הצבור אומר קדוש הלכך אם לא גמר",
+   "literal": "the tzibbur says Kadosh; therefore if he did not finish",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "עד שלא יגיע ש\"ץ לקדוש לית לן",
+   "literal": "before the chazzan reaches Kadosh, we have no problem",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "בה אבל מודים אף על פי שיחיד",
+   "literal": "with it; but Modim, even though an individual",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "אומר מודים אם אינו אומרו עם הצבור",
+   "literal": "says Modim, if he does not say it with the tzibbur,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "הרואה את כולם כורעים והוא אינו כורע",
+   "literal": "one who sees all of them bowing and he does not bow,",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 48,
+   "he": "נראה ככופר במי שחבריו משתחוין לו:",
+   "literal": "he appears as a denier of the One to whom his fellows bow.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מפסק לא פסיק – תפלתו לקדושה לענות",
+   "literal": "He does not stop – his Tefillah for Kedushah, to answer",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "עם הצבור וכן למודים:",
+   "literal": "with the tzibbur, and so for Modim.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "במשנה תורה דריש – והאי קרא במשנה",
+   "literal": "In Mishneh Torah he expounds – and this verse is said in Mishneh",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "תורה הוא נאמר:",
+   "literal": "Torah.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מכשפה לא תחיה – ולא פירש באיזו",
+   "literal": "\"A sorceress you shall not let live\" – and it did not explain by which",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "מיתה תמות ונאמר אצלו כל שוכב עם",
+   "literal": "death she dies, and it is said next to it \"Whoever lies with",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 17,
+   "he": "בהמה מות יומת:",
+   "literal": "an animal shall surely be put to death.\"",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "סמכו ענין לו – סמכתו פרשת מכשפה",
+   "literal": "They juxtaposed a matter to it – they juxtaposed the parsha of \"a sorceress",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "לא תחיה לשוכב עם בהמה:",
+   "literal": "you shall not let live\" to one who lies with an animal.",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מה שוכב עם בהמה בסקילה – כדאמרינן",
+   "literal": "Just as one who lies with an animal is with stoning – as we say",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "לה בסנהדרין פרק ד' מיתות (סנהדרין דף",
+   "literal": "it in Sanhedrin perek Arba Misos (Sanhedrin",
+   "note": ""
+  },
+  {
+   "id": "9_2.2",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "נד:) בגזרה שוה דתהרוגו דהכא מכי הרוג",
+   "literal": "54b) by a gezeirah shavah of \"tahargu\" here from \"harog",
+   "note": ""
+  },
+  {
+   "id": "9_2.3",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 21,
+   "to": 26,
+   "he": "תהרגנו דמסית אף מכשף בסקילה:",
+   "literal": "tahargenu\" of the inciter; so too a sorcerer is with stoning.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אמר ליה רבי יהודה וכי מפני שסמכו",
+   "literal": "Rabbi Yehuda said to him: and because they juxtaposed",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "הענין – לשוכב עם בהמה נוציא זה",
+   "literal": "the matter – to one who lies with an animal, shall we take out this",
+   "note": ""
+  },
+  {
+   "id": "10_0.2",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "המכשף לסקילה שהיא חמורה מכל מיתות שבתורה",
+   "literal": "sorcerer to stoning, which is more severe than all deaths in the Torah?",
+   "note": ""
+  },
+  {
+   "id": "10_0.3",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 21,
+   "to": 30,
+   "he": "אלא מקרא מפורש יש לו במקום אחר שהוא בסקילה:",
+   "literal": "Rather it has an explicit verse in another place that it is with stoning.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אוב וידעוני בכלל – לא תחיה דכל",
+   "literal": "Ov and yidoni were included – in \"you shall not let live,\" for all",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "המכשפים היו ולמה יצאו בפני עצמן כשהפרישן",
+   "literal": "of them were sorcerers; and why did they go out by themselves, when He separated them",
+   "note": ""
+  },
+  {
+   "id": "10_1.2",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 14,
+   "to": 21,
+   "he": "לסקילה כדכתיב באבן ירגמו אותם דמיהם בם",
+   "literal": "for stoning, as it is written \"with stone they shall stone them, their blood is upon them\"?",
+   "note": ""
+  },
+  {
+   "id": "10_1.3",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 21,
+   "to": 28,
+   "he": "להקיש אליהם את כל הכלל שזו מדה",
+   "literal": "To compare to them the whole general category, for this is a rule",
+   "note": ""
+  },
+  {
+   "id": "10_1.4",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 28,
+   "to": 35,
+   "he": "בתורה שכל דבר שהיה בכלל ויצא מן",
+   "literal": "in the Torah, that any thing that was in the general category and went out from",
+   "note": ""
+  },
+  {
+   "id": "10_1.5",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 35,
+   "to": 42,
+   "he": "הכלל ללמד לא ללמד על עצמו יצא",
+   "literal": "the general category to teach, not to teach about itself did it go out",
+   "note": ""
+  },
+  {
+   "id": "10_1.6",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 42,
+   "to": 48,
+   "he": "אלא ללמד על הכלל כולו יצא:",
+   "literal": "but to teach about the whole general category did it go out.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "זב שראה קרי וכו' – לענין טבילה",
+   "literal": "A zav who saw keri etc. – regarding the immersion",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "שתקן עזרא לבעלי קריין לעסוק בתורה קאי",
+   "literal": "that Ezra instituted for baalei keri to engage in Torah it stands,",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "ולשאר טמאים לא הצריך וקאמר הכא דאם",
+   "literal": "and for other tamei people he did not require; and it says here that if",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "יש לו טומאה אחרת עם הקרי שאינו",
+   "literal": "he has another tumah with the keri that he cannot",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "יכול לצאת ממנה בטבילה זו כגון זב",
+   "literal": "leave by this immersion, such as a zav",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "ונדה שהם טמאים טומאת שבעה אפילו הכי",
+   "literal": "and a niddah, who are tamei with seven-day tumah, even so",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 48,
+   "he": "צריך לטבול לקריו קודם שיעסוק בתורה:",
+   "literal": "he must immerse for his keri before he engages in Torah.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "פולטת שכבת זרע – הרי היא כבעל קרי:",
+   "literal": "Who discharges semen – she is like a baal keri.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ורבי יהודה פוטר – קס\"ד דאין טבילה",
+   "literal": "And Rabbi Yehuda exempts – it entered our mind that this immersion",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "זו מטהרתו מכל וכל:",
+   "literal": "does not purify him entirely.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "המשמשת למאן קתני לה – להשמיענו כח",
+   "literal": "One who had relations – for whom does it teach it – to inform us the strength",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 11,
+   "he": "מי הוצרכו לחלוק בה:",
+   "literal": "of whom did they need to dispute about it?",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אילימא לרבנן – להודיעך כחן דמחייבי בה:",
+   "literal": "If you say for the Rabbanan – to inform you of their strength, that they obligate in it.",
+   "note": ""
+  },
+  {
+   "id": "18_2.0",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "השתא זב שראה קרי – שקדמתו טומאת הזיבה מעיקרא:",
+   "literal": "Now a zav who saw keri – that the tumah of zivah preceded him from the start.",
+   "note": ""
+  },
+  {
+   "id": "18_3.0",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "דמעיקרא – בשעה שראה קרי לאו בר",
+   "literal": "For from the start – at the time that he saw keri, he is not fit",
+   "note": ""
+  },
+  {
+   "id": "18_3.1",
+   "unit": "18_3",
+   "seg": 18,
+   "from": 7,
+   "to": 16,
+   "he": "טבילה הוא ומחייבי ליה רבנן טבילה לקרי לדברי תורה:",
+   "literal": "for immersion, and the Rabbanan obligate him immersion for keri for words of Torah.",
+   "note": ""
+  },
+  {
+   "id": "18_4.0",
+   "unit": "18_4",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "משמשת וראתה נדה – דטומאת קרי קדמה",
+   "literal": "One who had relations and saw niddah – for the tumah of keri preceded,",
+   "note": ""
+  },
+  {
+   "id": "18_4.1",
+   "unit": "18_4",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "וכשראתה הקרי ראויה היתה לטבול מיד:",
+   "literal": "and when she saw the keri she was fit to immerse immediately.",
+   "note": ""
+  },
+  {
+   "id": "18_5.0",
+   "unit": "18_5",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "לא כ\"ש – דלא אתיא טומאת נדה",
+   "literal": "Is it not all the more so – for the tumah of niddah does not come,",
+   "note": ""
+  },
+  {
+   "id": "18_5.1",
+   "unit": "18_5",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "שהיא אחרונה ומפקעה לטבילה שנתחייבה בה כבר:",
+   "literal": "which is last, and cancel the immersion in which she was already obligated.",
+   "note": ""
+  },
+  {
+   "id": "18_6.0",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לאו רבי יהודה – קתני להודיעך",
+   "literal": "Rather is it not Rabbi Yehuda – it teaches, to inform you",
+   "note": ""
+  },
+  {
+   "id": "18_6.1",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "דאפי' היכא דקדם הקרי אתיא טומאת נדה",
+   "literal": "that even where the keri preceded, the tumah of niddah comes",
+   "note": ""
+  },
+  {
+   "id": "18_6.2",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "ומפקעה טבילה דאין טבילה אלא המטהרת ואי",
+   "literal": "and cancels the immersion, for immersion is only one that purifies; and if",
+   "note": ""
+  },
+  {
+   "id": "18_6.3",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 21,
+   "to": 28,
+   "he": "לרבי יהודה לית ליה תקנת עזרא למה",
+   "literal": "Rabbi Yehuda does not hold the decree of Ezra, why does",
+   "note": ""
+  },
+  {
+   "id": "18_6.4",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 28,
+   "to": 35,
+   "he": "ליה לאשמעינן בהא כל בעלי קריין נמי",
+   "literal": "he need to inform us in this? All baalei keri too",
+   "note": ""
+  },
+  {
+   "id": "18_6.5",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 35,
+   "to": 42,
+   "he": "לא בעו טבילה לדברי תורה הלכך על",
+   "literal": "do not require immersion for words of Torah; therefore",
+   "note": ""
+  },
+  {
+   "id": "18_6.6",
+   "unit": "18_6",
+   "seg": 18,
+   "from": 42,
+   "to": 46,
+   "he": "כרחך דוקא קתני לה:",
+   "literal": "perforce it teaches it specifically.",
+   "note": ""
+  }
+ ]
+}

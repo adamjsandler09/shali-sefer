@@ -1,0 +1,434 @@
+{
+ "ref": "Tosafot on Berakhot 54a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "הרואה וכו' אומר ברוך שעשה נסים לאבותינו",
+   "literal": "One who sees etc. says \"Blessed is He who did miracles for our fathers\"",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "וכו' – פירש רבי' שמעיה דכל הני",
+   "literal": "etc. – Rabbeinu Shemaya explained that all these",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "ברכות צריכות להזכרת שם ומלכות ברוך אתה",
+   "literal": "brachos require mention of the Name and kingship: \"Blessed are You,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "ה' אלהינו מלך העולם וכן כתב רבינו",
+   "literal": "Hashem our God, King of the universe\"; and so wrote Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "שמשון מקוצי כי הר\"י היה רגיל לברך",
+   "literal": "Shimshon of Coucy, that the Ri was accustomed to bless",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 42,
+   "he": "על הברקים ברוך אתה ה' אלהינו מלך",
+   "literal": "on lightning: \"Blessed are You, Hashem our God, King",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "העולם שכחו וגבורתו מלא עולם וכן פר\"י",
+   "literal": "of the universe, whose strength and might fill the world\"; and so the Ri explained,",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "ומייתי ירושלמי דפירקין (ירושלמי ברכות דף סב",
+   "literal": "and he brings the Yerushalmi of our chapter (Yerushalmi Berakhot page 62",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "ב) רבי זעירא כו' כל ברכה שאין",
+   "literal": "b): Rabbi Ze'ira etc.: every bracha that does not have",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 70,
+   "he": "בה וכו' ונראה לרבינו דדוקא לרואה משלשים",
+   "literal": "in it etc. And it seems to Rabbeinu that it is only for one who sees from thirty",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 70,
+   "to": 77,
+   "he": "יום לשלשים יום דומיא דרואה ים הגדול",
+   "literal": "days to thirty days, similar to one who sees the Great Sea",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 77,
+   "to": 84,
+   "he": "לפרקים דאמר בירושלמי (ירושלמי ברכות דף סד",
+   "literal": "at intervals, for it says in the Yerushalmi (Yerushalmi Berakhot page 64",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 84,
+   "to": 89,
+   "he": "ב) דפרקים היינו שלשים יום:",
+   "literal": "b) that intervals means thirty days.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "שעקר עכו\"ם מארצנו - בירושלמי (ירושלמי ברכות",
+   "literal": "Who uprooted idolatry from our land - in the Yerushalmi (Yerushalmi Berakhot",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 16,
+   "he": "דף סג ב) מתני כשנעקרה עכו\"ם מכל ארץ ישראל:",
+   "literal": "page 63b) it teaches: when idolatry was uprooted from all of Eretz Yisrael.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "על הרוחות אומר שכחו וגבורתו מלא עולם",
+   "literal": "On the winds one says \"whose strength and might fill the world\"",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "- ירושלמי מתני' כשבאים בזעם אבל כשבאין",
+   "literal": "- the Yerushalmi teaches: when they come in fury; but when they come",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "בנחת אומר ברוך עושה בראשית:",
+   "literal": "gently one says \"Blessed is He who makes the work of creation\".",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "על הנהרות - לאו על כל נהרות",
+   "literal": "On the rivers - it does not speak of all rivers,",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 16,
+   "he": "איירי אלא ארבע נהרות דכתיבי בקרא כמו חדקל ופרת:",
+   "literal": "but of the four rivers written in the verse, such as Chidekel and Perat.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "הרואה וכו' אומר ברוך שעשה נסים לאבותינו",
+   "literal": "One who sees etc. says \"Blessed is He who did miracles for our fathers\"",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "וכו' – פירש רבי' שמעיה דכל הני",
+   "literal": "etc. – Rabbeinu Shemaya explained that all these",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "ברכות צריכות להזכרת שם ומלכות ברוך אתה",
+   "literal": "brachos require mention of the Name and kingship: \"Blessed are You,",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ה' אלהינו מלך העולם וכן כתב רבינו",
+   "literal": "Hashem our God, King of the universe\"; and so wrote Rabbeinu",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "שמשון מקוצי כי הר\"י היה רגיל לברך",
+   "literal": "Shimshon of Coucy, that the Ri was accustomed to bless",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "על הברקים ברוך אתה ה' אלהינו מלך",
+   "literal": "on lightning: \"Blessed are You, Hashem our God, King",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "העולם שכחו וגבורתו מלא עולם וכן פר\"י",
+   "literal": "of the universe, whose strength and might fill the world\"; and so the Ri explained,",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 56,
+   "he": "ומייתי ירושלמי דפירקין (ירושלמי ברכות דף סב",
+   "literal": "and he brings the Yerushalmi of our chapter (Yerushalmi Berakhot page 62",
+   "note": ""
+  },
+  {
+   "id": "8_0.8",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 56,
+   "to": 63,
+   "he": "ב) רבי זעירא כו' כל ברכה שאין",
+   "literal": "b): Rabbi Ze'ira etc.: every bracha that does not have",
+   "note": ""
+  },
+  {
+   "id": "8_0.9",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 63,
+   "to": 70,
+   "he": "בה וכו' ונראה לרבינו דדוקא לרואה משלשים",
+   "literal": "in it etc. And it seems to Rabbeinu that it is only for one who sees from thirty",
+   "note": ""
+  },
+  {
+   "id": "8_0.10",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 70,
+   "to": 77,
+   "he": "יום לשלשים יום דומיא דרואה ים הגדול",
+   "literal": "days to thirty days, similar to one who sees the Great Sea",
+   "note": ""
+  },
+  {
+   "id": "8_0.11",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 77,
+   "to": 84,
+   "he": "לפרקים דאמר בירושלמי (ירושלמי ברכות דף סד",
+   "literal": "at intervals, for it says in the Yerushalmi (Yerushalmi Berakhot page 64",
+   "note": ""
+  },
+  {
+   "id": "8_0.12",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 84,
+   "to": 89,
+   "he": "ב) דפרקים היינו שלשים יום:",
+   "literal": "b) that intervals means thirty days.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אבני אלגביש במורד בית חורון - וה\"ה",
+   "literal": "Hailstones at the descent of Beis Choron - and the same is true of",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "מקום שנפל שם מחנה סנחריב דלא גרע",
+   "literal": "the place where the camp of Sancheriv fell, for Chizkiyahu is not less",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "חזקיה מאדם המסוים אלא לא חש לפרש",
+   "literal": "than a distinguished person; but he did not bother to explain,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 26,
+   "he": "לפי שידוע המקום סביב ירושלים.",
+   "literal": "since the place around Yerushalayim is known.",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 26,
+   "to": 33,
+   "he": "ושוב היה נראה לרבינו יהודה כיון שאין",
+   "literal": "And later it seemed to Rabbeinu Yehuda that since",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 33,
+   "to": 40,
+   "he": "הנס ידוע ע\"פ המקום כי הנך אין",
+   "literal": "the miracle is not known by the place, like these, one does not",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 40,
+   "to": 47,
+   "he": "מברכין עליו אלא אותם שנעשה להם הנס.",
+   "literal": "bless over it, except those for whom the miracle was done.",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 47,
+   "to": 54,
+   "he": "וכן כל אדם מברך על ניסו אף",
+   "literal": "And likewise every person blesses on his own miracle, even",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 54,
+   "to": 60,
+   "he": "על פי שאינו ניכר מתוך המקום:",
+   "literal": "though it is not recognizable from the place.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "ref": "Rashi on Berakhot 56a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "קיסר – מלך רומי והיה לו תגר עם פרסיים:",
+   "literal": "The Caesar – the king of Rome, and he had a quarrel with the Persians.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "מאי חזינא – מאי אראה בלילה בחלום:",
+   "literal": "What will I see – what will I see at night in a dream?",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "משחרי לך פרסאי – עושים בך עבודת",
+   "literal": "The Persians will press you into service – they will make you do the service",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "המלך כמו לא חמרא דחד מנהון שחרית",
+   "literal": "of the king, like \"not a donkey of one of them did I take into service\"",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "(תרגום במדבר יו) ולשון חכמים (ספרי פ'",
+   "literal": "(Targum Bamidbar 16), and the language of the Sages (Sifrei, section",
+   "note": ""
+  },
+  {
+   "id": "0_2.3",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 21,
+   "to": 26,
+   "he": "דברים) הדבק לשחוור וישתחוו לך:",
+   "literal": "Devarim): attach yourself to the service-bearer and they will bow to you.",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "שבור – מלך פרס:",
+   "literal": "Shvor – the king of Persia.",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 5,
+   "he": "ושבו לך – ישללוך בשבי:",
+   "literal": "And they will capture you – they will take you in captivity.",
+   "note": ""
+  },
+  {
+   "id": "0_5.0",
+   "unit": "0_5",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "וטחנו בך קשייתא – יכופו אותך לטחון גרעיני תמרים:",
+   "literal": "And they will make you grind date pits – they will force you to grind kernels of dates.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "פסיד עסקך – תתקלקל פרקמטיא שלך:",
+   "literal": "Your business will be lost – your merchandise will be ruined.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ולא אהני לך למיכל – מתוך צערך",
+   "literal": "And you will not enjoy eating – out of your distress",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "לא יטעם לך שום מאכל:",
+   "literal": "no food will taste good to you.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מרווח עסקך – ומתוך שמחתך לא תתאוה",
+   "literal": "Your business will profit – and out of your joy you will not desire",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 11,
+   "he": "לאכול שתהיה שבע בשמחתך:",
+   "literal": "to eat, for you will be sated in your joy.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 3,
+   "he": "והיא – אשתך:",
+   "literal": "And she – your wife.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "לפכוחי פחדך – להפיג דאגתך:",
+   "literal": "To dispel your fear – to ease your worry.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "מרישיה – זרע רב תוציא השדה:",
+   "literal": "From its start – the field will produce much seed.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "בדיינא דמלכא – אוצר שתכשיטי המלך שם",
+   "literal": "In the treasure-house of the king – the storehouse where the king's jewelry is",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "ישבר על ידי גנבים ויעלילו עליך לומר שאתה גנבתם:",
+   "literal": "will be broken into by thieves, and they will accuse you, saying that you stole them.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "קל וחומר מינך – אם רבא נחשד",
+   "literal": "A kal vachomer from you – if Rava is suspected,",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "כל שכן שיחשדונו וזהו וייראו ממך:",
+   "literal": "all the more so they will suspect us; and this is \"and they shall fear you\".",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 3,
+   "he": "חסא – חזרת:",
+   "literal": "Chasa – lettuce.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "עיף עסקך – כפול בריוח כחזרת שהיא רחבה וכפולה:",
+   "literal": "Your business will be doubled – doubled in profit, like lettuce, which is wide and folded.",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "מריר עסקך – שנאוי לכל ומר יהיה הסחורה שלך:",
+   "literal": "Your business will be bitter – hateful to all and bitter will your merchandise be.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "חביתא – הם היו משתכרים ביין:",
+   "literal": "A barrel – they were dealers in wine.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "חלי עסקך – מתוק כלומר שתתן סחורתך בזול:",
+   "literal": "Your business will be sweet – that is to say, you will sell your merchandise cheaply.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "דקדחי – גדלה:",
+   "literal": "That was cracked – it grew.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "עשיק עסקך – ביוקר תמכרנו כמו עשיק",
+   "literal": "Your business will be pressed – you will sell it at a high price, like \"it is pressing",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "לגבך (ב\"מ ד' נב.):",
+   "literal": "upon you\" (Bava Metzia 52a).",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "לרבא א\"ל קאוי עסקך – לשון קהוי הכל ישנאוהו:",
+   "literal": "To Rava he said: your business will be spoiled – an expression of \"kahui\": all will hate it.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "מתבעי עסקך – יתבקש עסקך ויחזרו אחריו לקנות:",
+   "literal": "Your business will be sought – your business will be sought and they will search for it to buy.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "דקאי אאיסדן – מראשותיו כדמתרגמינן מראשותיו אסדוהי (בראשית כח):",
+   "literal": "That stood at my head – \"at his head\", as we translate \"mera'ashosav\" as \"isadohi\" (Bereshit 28).",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מלכא הוית – ראש ישיבה הדורש דרשות",
+   "literal": "You will be a king – a Rosh Yeshivah who expounds expositions,",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "והמתורגמן עומד עליו באמורא להשמיע בקול רם",
+   "literal": "and the meturgeman stands over him as an amora to make heard in a loud voice",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 18,
+   "he": "לרבים כקול חמור הנוער:",
+   "literal": "to the many, like the voice of a braying donkey.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וי\"ו דפטר חמור גהיט מתפילך – בפרשת",
+   "literal": "The vav of \"petter chamor\" is erased from your tefillin – in the section",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "והיה כי יביאך וכל פטר חמר תפדה",
+   "literal": "\"V'hayah ki yeviacha\": \"and every firstling of a donkey you shall redeem",
+   "note": ""
+  },
+  {
+   "id": "13_2.2",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "בשה והוא חסר וי\"ו ובתפילין של רבא",
+   "literal": "with a lamb\", and it lacks a vav; and in the tefillin of Rava",
+   "note": ""
+  },
+  {
+   "id": "13_2.3",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 21,
+   "to": 29,
+   "he": "כתבו הכותב מלא ואח\"כ מחקו והיינו גהיט מחוק:",
+   "literal": "the scribe wrote it full and afterward erased it, and this is \"gahit\": erased.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "דשא ברייתא – דלת חיצון שבבית:",
+   "literal": "The outer door – the outer door of the house.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "אתתך מתה – השומרת את הבית:",
+   "literal": "Your wife will die – who guards the house.",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "ככי – שינים הפנימיות שקורין משילאר\"י:",
+   "literal": "Kakei – the inner teeth, which are called \"maxillaires\".",
+   "note": ""
+  },
+  {
+   "id": "14_3.0",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "תרתי נשי מגרשת – שאשתו של אדם",
+   "literal": "You will divorce two wives – for a person's wife",
+   "note": ""
+  },
+  {
+   "id": "14_3.1",
+   "unit": "14_3",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "קרויה יונה דכתיב יונתי תמתי:",
+   "literal": "is called a dove, as it is written \"My dove, my perfect one\".",
+   "note": ""
+  },
+  {
+   "id": "14_4.0",
+   "unit": "14_4",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "תרין קולפי בלעת – מכת מקל עב",
+   "literal": "You will absorb two blows – blows of a thick stick",
+   "note": ""
+  },
+  {
+   "id": "14_4.1",
+   "unit": "14_4",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "בראשו כראשי לפתות:",
+   "literal": "on his head, like heads of turnips.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "בלא מצרים – נחלה בלא מצרים כלומר",
+   "literal": "Without boundaries – an inheritance without boundaries; that is to say,",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "קרקעות רחבים ורבים:",
+   "literal": "wide and many lands.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "וכסיין אבקיה – כסוי עפר הפורח ממפולת החומה:",
+   "literal": "And its dust covered him – a covering of dust that flies from the collapse of the wall.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 5,
+   "he": "ונתר מוקרי – נשר מוחו:",
+   "literal": "And his brain fell out – his brain fell out.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "אודרא מבי סדיא – המוכין יוצאין מן הכר שבמראשותיו:",
+   "literal": "Wool from the pillow – the stuffing comes out of the pillow at his head.",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "הללא מצראה – הלל שאנו קורין בפסח",
+   "literal": "The Egyptian Hallel – the Hallel that we read on Pesach;",
+   "note": ""
+  },
+  {
+   "id": "15_4.1",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שיש הלל אחר הקרוי הלל הגדול",
+   "literal": "since there is another Hallel called the Great Hallel,",
+   "note": ""
+  },
+  {
+   "id": "15_4.2",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 14,
+   "to": 18,
+   "he": "קורין לזה הלל המצרי:",
+   "literal": "they call this one the Egyptian Hallel.",
+   "note": ""
+  },
+  {
+   "id": "15_5.0",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ניסי מתרחשי לך – שע\"י נסים נקרא",
+   "literal": "Miracles will happen to you – for through miracles it is called",
+   "note": ""
+  },
+  {
+   "id": "15_5.1",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ניסן שעל כל צרה הבאה לישראל אומרים",
+   "literal": "Nissan; for over every trouble that comes upon Israel they say",
+   "note": ""
+  },
+  {
+   "id": "15_5.2",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 14,
+   "to": 17,
+   "he": "אותו על גאולתן:",
+   "literal": "it on their redemption.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "הוה קא אזיל – בר הדיא בהדיה דרבא:",
+   "literal": "Was going – Bar Hedya with Rava.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "בארבא – בספינה:",
+   "literal": "In a boat – in a ship.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אמר בהדי גברא דמתרחיש ליה ניסא למה",
+   "literal": "He said: why do I need to be with a man for whom a miracle",
+   "note": ""
+  },
+  {
+   "id": "16_2.1",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "לי – שמא כאן יארע לו הנס",
+   "literal": "happens? – perhaps here the miracle will happen to him,",
+   "note": ""
+  },
+  {
+   "id": "16_2.2",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 14,
+   "to": 18,
+   "he": "שתטבע הספינה והוא ינצל:",
+   "literal": "that the ship will sink and he will be saved.",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "בדידך קיימא – בך הוא תלוי הפתרון",
+   "literal": "It depends on you – on you the interpretation depends,",
+   "note": ""
+  },
+  {
+   "id": "16_3.1",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "אם לטובה אם לרעה והפכת לי לרעה:",
+   "literal": "whether for good or for bad, and you turned it for me to bad.",
+   "note": ""
+  },
+  {
+   "id": "16_4.0",
+   "unit": "16_4",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "אשתו של רבא – בת רב חסדא היתה:",
+   "literal": "The wife of Rava – was the daughter of Rav Chisda.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "טורזינא דמלכא – שומר אוצר המלך:",
+   "literal": "The treasurer of the king – the guard of the king's treasury.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "נפל תכלא – תולע:",
+   "literal": "Tichla fell – a worm.",
+   "note": ""
+  }
+ ]
+}
