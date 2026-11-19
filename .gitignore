@@ -1,0 +1,13 @@
+# Reference material stays private and out of the app (Merkava screenshots, the Shali Special site file, page scans)
+reference/
+# Earlier web prototype, not part of this project
+sefer/
+# Build output — run `python3 preview/build.py`
+preview/dist/
+# Local tooling and macOS clutter
+.claude/
+.DS_Store
+__pycache__/
+*.xcuserstate
+xcuserdata/
+DerivedData/
