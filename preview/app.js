@@ -218,86 +218,110 @@
   // =====================================================================
   // Sources: build page models
   // =====================================================================
-  function buildDafPage(daf) {
-    const he = ver("gemara_" + daf, "he").text, en = ver("gemara_" + daf, "en").text;
-    const rashiHe = ver("rashi_" + daf, "he").text, rashiEn = ver("rashi_" + daf, "en")?.text || [];
-    const tosHe = ver("tosafot_" + daf, "he").text, tosEn = ver("tosafot_" + daf, "en")?.text || [];
+  /** A Vilna amud from a loaded bundle: { daf, book, heBook, perekHe, gem, voc, rashi, tosafot, links2, literal } */
+  function buildDafPage(D) {
+    const daf = D.daf;
+    const he = D.gem.he || [], en = D.gem.en || [];
+    const rashiHe = D.rashi?.he || [], rashiEn = D.rashi?.en || [];
+    const tosHe = D.tosafot?.he || [], tosEn = D.tosafot?.en || [];
     const streams = { gemara: [], rashi: [], tosafot: [] };
     let mainHtml = "";
-    const voc = DATA["gemara_" + daf].voc || he;
+    const voc = D.voc || he;
+    const gemLit = D.pipeline?.gemara;
     voc.forEach((seg, s) => {
-      // one token per word printed on the daf: the punctuated text, without vowels or punctuation
+      // one token per word printed on the daf: the punctuated text, without vowels or punctuation;
       // a stand-alone dash ends a clause too: mark the word before it
-      const rawT = heWords(seg), tokens = [];
-      rawT.forEach((t) => { if (plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += ","; });
+      const rawT = heWords(seg), tokens = [], rawMap = [];
+      rawT.forEach((t) => {
+        rawMap.push(tokens.length);
+        if (plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += ",";
+      });
+      rawMap.push(tokens.length);
       const words = tokens.map(plainHe);
-      buildPhrases(tokens, en[s] || "", { maxHe: 6 }).forEach((p) =>
-        streams.gemara.push({ key: `g${s}`, seg: s, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, lead: p.lead, src: "Gemara" }));
+      const ours = gemLit?.filter((l) => l.unit === String(s));
+      const parts = ours?.length
+        ? ours.map((l) => ({ from: rawMap[l.from], to: rawMap[l.to], html: esc(l.literal), literal: l.literal, note: l.note }))
+        : buildPhrases(tokens, en[s] || "", { maxHe: 6 });
+      parts.forEach((p) => streams.gemara.push({ key: `g${s}`, seg: s, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, note: p.note, lead: p.lead, src: "Gemara" }));
       let html = spanWords(words, `g${s}`);
-      if (s === 0 && daf === "2a") html = html.replace(/^<span class="w ([^"]*)"([^>]*)>([^<]*)<\/span>/, '<span class="petach-box"><span class="w petach $1"$2>$3</span></span>');
+      // the opening word of a perek (Sefaria marks it large) stands alone in its frame
+      if (s === 0 && /^\s*<big>/.test(seg)) html = html.replace(/^<span class="w ([^"]*)"([^>]*)>([^<]*)<\/span>/, '<span class="petach-box"><span class="w petach $1"$2>$3</span></span>');
       mainHtml += `<span class="seg-span" data-seg="${s}">${html}</span>${s < voc.length - 1 ? '<span class="colon">:</span> ' : ""}`;
     });
-    const commentary = (heArr, enArr, kind, label, perClause) => {
+    const commentary = (heArr, enArr, kind, label, perClause, pipe) => {
       let html = "";
-      heArr.forEach((cms, s) => (cms || []).forEach((c, j) => {
+      (heArr || []).forEach((cms, s) => (Array.isArray(cms) ? cms : [cms]).forEach((c, j) => {
+        if (!c) return;
         const { dh, body } = splitDibur(c);
         const dhW = dh ? dh.split(" ") : [], bodyW = body.split(" ").filter(Boolean);
         const key = `${kind[0]}${s}_${j}`;
         const all = [...dhW, ...bodyW];
         const enC = (enArr[s] || [])[j] || "";
-        const lit = (DATA.literal || {})[daf]?.[key];
-        // literal lines were split on the raw comment (which counts the "–" after the dibur as a word)
+        // our literal lines (hand-written, or from tools/translate.py) were split on the raw comment
+        const lit = (D.literal || {})[key] || pipe?.filter((l) => l.unit === `${s}_${j}`).map((l) => [l.from, l.to, l.literal]);
         const raw = stripTags(c).split(" ").filter(Boolean), map = []; let jsI = 0;
         raw.forEach((t) => { map.push(jsI); if (!/^[–-]$/.test(t)) jsI++; }); map.push(jsI);
-        const parts = lit
+        const parts = lit?.length
           ? lit.map(([a, b, e]) => ({ from: map[a], to: map[b], html: esc(e), literal: e }))
           : perClause ? buildPhrases(all, enC, { maxHe: 8 }) : [{ from: 0, to: all.length, html: phraseHtml(enWords(enC)), literal: "" }];
         parts.forEach((p) => streams[kind].push({ key, seg: s, from: p.from, to: p.to, he: all.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, src: label, dh: dh }));
-        html += `<span class="cm" data-key="${key}" data-seg="${s}">${spanWords(dhW, key, 0, "dh")} ${spanWords(bodyW, key, dhW.length)}</span> `;
+        html += `<span class="cm" data-key="${key}" data-seg="${s}" data-ref="">${spanWords(dhW, key, 0, "dh")}<span class="gap"> </span>${spanWords(bodyW, key, dhW.length)}</span> `;
       }));
       return html;
     };
-    const innerHtml = commentary(rashiHe, rashiEn, "rashi", "Rashi", false);
-    const outerHtml = commentary(tosHe, tosEn, "tosafot", "Tosafot", true);
+    const innerHtml = commentary(rashiHe, rashiEn, "rashi", "Rashi", false, D.pipeline?.rashi);
+    const outerHtml = commentary(tosHe, tosEn, "tosafot", "Tosafot", true, D.pipeline?.tosafot);
     const n = parseInt(daf, 10);
     return {
-      id: "berakhot-" + daf, kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
-      title: "ברכות " + hebNum(n) + (daf.endsWith("a") ? "." : ":"), sub: "Berakhot " + daf, short: daf,
-      head: { c: "מאימתי פרק ראשון ברכות", daf: hebNum(n) },
-      mainHtml, innerHtml, outerHtml, streams, links: DATA.links[daf] || {}, links2: (DATA.links2 || {})[daf] || {},
+      id: `${D.book}-${daf}`.toLowerCase().replace(/\s+/g, "-"), kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
+      ref: `${D.book} ${daf}`,
+      title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: daf,
+      head: { c: `${D.perekHe ? D.perekHe + " " : ""}${D.heBook}`, daf: hebNum(n) },
+      mainHtml, innerHtml, outerHtml, streams, links2: D.links2 || {}, conntext: D.conntext || {}, pesukim: D.pesukim || {},
+      license: [D.gem.heLic, D.gem.enLic].filter(Boolean).join(" · "),
     };
   }
 
-  function buildChumashPages() {
-    const ps = ver("gen28", "he").text, en = ver("gen28", "en").text;
-    const onk = ver("onkelos28", "he").text, onkEn = ver("onkelos28", "en")?.text || [];
-    const coms = [
-      ["rashi28", "רש״י", "Rashi", "rashi"],
-      ["ramban28", "רמב״ן", "Ramban", "other"],
-      ["ibnezra28", "אבן עזרא", "Ibn Ezra", "other"],
-      ["sforno28", "ספורנו", "Sforno", "other"],
-    ].map(([key, he, name, place]) => ({ key, he, name, place, heT: ver(key, "he").text, enT: ver(key, "en")?.text || [] }));
-    // Parashas Vayetzei begins at 28:10
+  /** Mikraos Gedolos units from a loaded perek: { book, heBook, chapter, he, en, targum, coms[], from } */
+  function buildChumashPages(D) {
+    const ps = D.he, en = D.en || [];
+    const onk = D.targum?.he || [], onkEn = D.targum?.en || [];
+    const head = `${D.heBook} · פרק ${hebNum(D.chapter)}${D.parashaHe ? " · " + D.parashaHe : ""}`;
     const verses = [];
-    for (let v = 9; v < ps.length; v++) verses.push(v);
-    const lic = { pasuk: "Miqra according to the Masorah · CC BY-SA", en: "JPS Gender-Sensitive Edition · CC BY-NC" };
+    for (let v = D.from || 0; v < ps.length; v++) verses.push(v);
     return verses.map((v) => {
       const units = [];
       const pW = heWords(ps[v]);
-      units.push({ type: "pasuk", v, html: `<span class="ps" data-key="p${v}"><span class="pasuk-num">${hebNum(v + 1)}</span>${spanWords(pW, "p" + v)}</span> `, stream: buildPhrases(heWords(ps[v]).filter((t) => !/^[׀|]$/.test(t)), en[v] || "", { maxHe: 9 }).map((p) => ({ key: "p" + v, seg: v, from: p.from, to: p.to, he: pW.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, src: "Pasuk" })) });
-      const oW = heWords(onk[v] || "");
-      units.push({ type: "onk", v, html: `<span class="cm" data-key="o${v}"><span class="cm-ref">(${hebNum(v + 1)})</span>${spanWords(oW, "o" + v)}</span> `, stream: [{ key: "o" + v, seg: v, from: 0, to: oW.length, he: oW.join(" "), html: phraseHtml(enWords(onkEn[v] || "")), src: "Onkelos" }] });
-      coms.forEach((c) => (c.heT[v] || []).forEach((cm, j) => {
+      units.push({ type: "pasuk", v, head, html: `<span class="ps" data-key="p${v}"><span class="pasuk-num">${hebNum(v + 1)}</span>${spanWords(pW, "p" + v)}</span> `, stream: buildPhrases(heWords(ps[v]).filter((t) => !/^[׀|]$/.test(t)).map((t) => (/[\u0591\u0592\u0594\u0595]/.test(t) ? t + "," : t)), en[v] || "", { maxHe: 7 }).map((p) => ({ key: "p" + v, seg: v, from: p.from, to: p.to, he: pW.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, src: "Pasuk" })) });
+      if (onk[v]) {
+        const oW = heWords(onk[v]);
+        units.push({ type: "onk", v, head, html: `<span class="cm" data-key="o${v}"><span class="cm-ref">(${hebNum(v + 1)})</span>${spanWords(oW, "o" + v)}</span> `, stream: [{ key: "o" + v, seg: v, from: 0, to: oW.length, he: oW.join(" "), html: phraseHtml(enWords(onkEn[v] || "")), src: D.targum.name }] });
+      }
+      (D.coms || []).forEach((c) => (Array.isArray(c.heT[v]) ? c.heT[v] : c.heT[v] ? [c.heT[v]] : []).forEach((cm, j) => {
         // meforshim are printed without vowels, in Rashi script
         const { dh, body } = splitDibur(stripTags(cm).replace(NIKUD, ""));
         const dhW = dh ? dh.split(" ") : [], bodyW = body.split(" ").filter(Boolean);
         const key = `${c.key}-${v}-${j}`;
         const all = [...dhW, ...bodyW];
         const stream = [{ key, seg: v, from: 0, to: all.length, he: all.join(" "), html: phraseHtml(enWords((c.enT[v] || [])[j] || "")), src: c.name, dh }];
-        units.push({ type: "com", com: c, v, html: `<span class="cm" data-key="${key}"><span class="cm-ref">(${hebNum(v + 1)})</span>${spanWords(dhW, key, 0, "dh")} ${spanWords(bodyW, key, dhW.length)}</span> `, stream });
+        units.push({ type: "com", com: c, v, head, html: `<span class="cm" data-key="${key}"><span class="cm-ref">(${hebNum(v + 1)})</span>${spanWords(dhW, key, 0, "dh")} ${spanWords(bodyW, key, dhW.length)}</span> `, stream });
       }));
       return { v, units };
     });
+  }
+
+  /** Any other sefer: numbered paragraphs, one unit per segment. */
+  function buildSeferUnits(D) {
+    return D.he.map((seg, i) => {
+      const tokens = heWords(seg), words = tokens.map((t) => t.replace(/[״"“”]/g, ""));
+      const stream = buildPhrases(tokens, D.en[i] || "", { maxHe: 8 }).map((p) => ({ key: "s" + i, seg: i, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, src: "Text" }));
+      return { v: i, units: [{ type: "seg", v: i, head: D.head, html: `<p class="sf-seg"><span class="seg-num">${D.he.length > 1 ? hebNum(i + 1) : ""}</span>${spanWords(words, "s" + i)}</p>`, stream }] };
+    });
+  }
+  function seferHtml(units) {
+    const head = units[0]?.head || "";
+    return `<div class="running-head"><span class="r"></span><span class="c">${esc(head)}</span><span class="l"></span></div>
+      <div class="mg sf">${units.map((u) => u.html).join("")}</div>`;
   }
 
   // =====================================================================
@@ -367,8 +391,8 @@
     const m = /^(.+?) ([א-ת׳״]+) ([אב])/.exec(r);
     return m ? `${m[1]} ${unq(m[2])}${m[3] === "א" ? "." : ":"}` : r;
   }
-  function formatPasuk(l) {
-    const words = (DATA.pesukim || {})[l.ref];
+  function formatPasuk(l, page) {
+    const words = (page?.pesukim || {})[l.ref];
     const m = /^(.+?) ([א-ת׳״]+):([א-ת׳״]+)/.exec(l.heRef);
     const where = m ? `[${m[1]} ${unq(m[2])}, ${unq(m[3])}]` : `[${l.heRef}]`;
     return words ? `${words} וגו׳ ${where}` : where;
@@ -398,13 +422,13 @@
     let k = 0;
     const toh = segs.map(([, ls]) => {
       const seen = new Set();
-      return ls.filter((l) => l.cat === "Tanakh" && !seen.has(l.ref) && seen.add(l.ref)).map((l) => `<div><b>${hebNum(++k)})</b> ${mnRef(l, esc(formatPasuk(l)))}</div>`).join("");
+      return ls.filter((l) => l.cat === "Tanakh" && !seen.has(l.ref) && seen.add(l.ref)).map((l) => `<div><b>${hebNum(++k)})</b> ${mnRef(l, esc(formatPasuk(l, page)))}</div>`).join("");
     }).join("");
     return `<div class="t">מסורת הש״ס</div>${mes}${toh ? `<div class="t" style="margin-top:8px">תורה אור</div>${toh}` : ""}`;
   }
 
   /** Mikraot Gedolot pages: fill pesukim with their meforshim until the page is full. */
-  function paginateChumash(verses) {
+  function paginateChumash(verses, toHtml = chumashHtml) {
     const measure = document.createElement("div");
     measure.className = "leaf"; measure.style.cssText = "visibility:hidden;left:-9999px;top:0;position:absolute";
     document.body.appendChild(measure);
@@ -414,7 +438,7 @@
       let taken = 0;
       while (i + taken < verses.length) {
         const trial = units.concat(verses[i + taken].units);
-        measure.innerHTML = chumashHtml(trial);
+        measure.innerHTML = toHtml(trial);
         if (overflows(measure) && taken > 0) break;
         units = trial; taken++;
         if (overflows(measure)) {
@@ -422,7 +446,7 @@
           while (overflows(measure) && units.some((u) => u.type === "com")) {
             const idx = units.map((u) => u.type).lastIndexOf("com");
             carry.unshift(units.splice(idx, 1)[0]);
-            measure.innerHTML = chumashHtml(units);
+            measure.innerHTML = toHtml(units);
           }
           break;
         }
@@ -440,14 +464,14 @@
     const onk = units.filter((u) => u.type === "onk").map((u) => u.html).join("");
     const byCom = new Map();
     units.filter((u) => u.type === "com").forEach((u) => { if (!byCom.has(u.com.key)) byCom.set(u.com.key, { c: u.com, html: "" }); byCom.get(u.com.key).html += u.html; });
-    const rashi = byCom.get("rashi28");
-    const others = [...byCom.values()].filter((x) => x.c.key !== "rashi28");
+    const rashi = [...byCom.values()].find((x) => x.c.place === "rashi");
+    const others = [...byCom.values()].filter((x) => x !== rashi);
     const vs = units.map((u) => u.v);
     const lo = Math.min(...vs), hi = Math.max(...vs);
     return `
-      <div class="running-head"><span class="r">${hebNum(lo + 1)}</span><span class="c">בראשית · פרשת ויצא · פרק כח</span><span class="l">${hebNum(hi + 1)}</span></div>
+      <div class="running-head"><span class="r">${hebNum(lo + 1)}</span><span class="c">${esc(units[0]?.head || "")}</span><span class="l">${hebNum(hi + 1)}</span></div>
       <div class="mg">
-        ${pas || onk ? `<div class="mg-top"><div class="pasuk-text">${pas}</div><div>${onk ? `<div class="onk-title">אונקלוס</div><div class="onk">${onk}</div>` : ""}</div></div>` : `<div class="blk-title" style="border:0">המשך</div>`}
+        ${pas || onk ? `<div class="mg-top"><div class="pasuk-text">${pas}</div><div>${onk ? `<div class="onk-title">${units.find((u) => u.type === "onk")?.stream[0].src === "Onkelos" ? "אונקלוס" : "תרגום"}</div><div class="onk">${onk}</div>` : ""}</div></div>` : `<div class="blk-title" style="border:0">המשך</div>`}
         ${rashi ? `<hr class="mg-rule"><div class="mg-rashi"><div class="mg-blk"><div class="blk-title">רש״י</div><div class="rashi-txt">${rashi.html}</div></div></div>` : ""}
         ${others.length ? `<hr class="mg-rule"><div class="mg-others">${others.map((o) => `<div class="mg-blk"><div class="blk-title">${o.c.he}</div><div class="rashi-txt">${o.html}</div></div>`).join("")}</div>` : ""}
       </div>
@@ -466,36 +490,219 @@
     explain: false, settings: false, zoom: 1, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
   };
 
-  function openBook(id, startPage = 0) {
-    if (id === "berakhot") {
-      state.book = { id, kind: "daf", pages: ["2a", "2b"].map(buildDafPage), page: startPage, label: "Talmud Bavli · Berakhot" };
-      state.book.pages[0].catchword = (state.book.pages[1].streams.gemara[0]?.he || "").split(" ")[0];
-      state.book.pages.forEach(autoTag);
-      state.stream = "gemara";
-    } else {
-      const verses = buildChumashPages();
-      const unitsPages = paginateChumash(verses);
-      state.book = {
-        id, kind: "chumash", label: "Chumash · Bereshit 28 · Parashas Vayetzei",
-        pages: unitsPages.map((units, i) => {
-          const streams = { pasuk: [], onkelos: [], rashi: [], other: [] };
-          units.forEach((u) => {
-            if (u.type === "pasuk") streams.pasuk.push(...u.stream);
-            else if (u.type === "onk") streams.onkelos.push(...u.stream);
-            else if (u.com.place === "rashi") streams.rashi.push(...u.stream);
-            else streams.other.push(...u.stream);
-          });
-          const vs = units.map((u) => u.v);
-          return { id: "bereshit-28-p" + i, kind: "chumash", units, streams, title: "בראשית כח", sub: `Bereshit 28:${Math.min(...vs) + 1}–${Math.max(...vs) + 1}`, short: `${i + 1}` };
-        }),
-        page: startPage,
-      };
-      state.book.pages.forEach((pg, i) => { const nx = state.book.pages[i + 1]; if (nx) pg.catchword = (nx.streams.pasuk[0]?.he || nx.streams.rashi[0]?.he || "").replace(NIKUD, "").split(" ")[0]; });
-      state.stream = state.book.pages[0].streams.pasuk.length ? "pasuk" : "rashi";
+  // =====================================================================
+  // Loading any text from Sefaria (live), with the built-in texts as the offline fallback
+  // =====================================================================
+  const SEF = "https://www.sefaria.org";
+  const memo = new Map();
+  async function sget(path) {
+    if (!memo.has(path)) memo.set(path, fetch(SEF + path).then((r) => { if (!r.ok) throw new Error("Sefaria " + r.status); return r.json(); }));
+    try { return await memo.get(path); } catch (e) { memo.delete(path); throw e; }
+  }
+  const opt = (p) => p.catch(() => null);
+  const flat = (x) => (Array.isArray(x) ? x.flatMap((y) => (Array.isArray(y) ? flat(y) : [y])) : x ? [x] : []);
+  async function stext(ref, heVersion) {
+    const q = "version=hebrew" + (heVersion ? "|" + encodeURIComponent(heVersion) : "") + "&version=english";
+    const d = await sget(`/api/v3/texts/${encodeURIComponent(ref)}?${q}`);
+    if (d.error) throw new Error(d.error);
+    const H = d.versions.find((v) => v.language === "he"), E = d.versions.find((v) => v.language === "en");
+    return {
+      ref: d.ref, heRef: d.heRef, sectionRef: d.sectionRef, he: H?.text ?? [], en: E?.text ?? [],
+      heLic: H ? `${H.versionTitle} · ${H.license || "license not stated"}` : "", enLic: E ? `${E.versionTitle} · ${E.license || "license not stated"}` : "",
+      next: d.next, prev: d.prev, sections: d.sections || [], book: d.book, heBook: d.heIndexTitle || d.heTitle,
+      indexTitle: d.indexTitle, categories: d.categories || [], alts: d.alts || [],
+    };
+  }
+  // literal translations made by tools/translate.py, when this page is served next to them
+  async function ourTranslation(ref) {
+    const slug = ref.replace(/[^\w]+/g, "_").replace(/^_|_$/g, "");
+    for (const base of ["../../translations/", "translations/", "../translations/"]) {
+      try { const r = await fetch(base + slug + ".json"); if (r.ok) return (await r.json()).lines; } catch { /* not served here */ }
     }
-    state.idx = 0; state.explain = false;
-    state.view = "reader";
+    return null;
+  }
+  const ORD = ["", "ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי", "שביעי", "שמיני", "תשיעי", "עשירי"];
+  function linksBySeg(links) {
+    const out = {};
+    (links || []).forEach((l) => {
+      const m = /:(\d+)/.exec(l.anchorRef); if (!m) return;
+      const cd = Array.isArray(l.compDate) ? l.compDate[0] : l.compDate;
+      (out[+m[1] - 1] ||= []).push({ t: l.collectiveTitle?.en || l.index_title, he: l.collectiveTitle?.he || "", cat: l.category, ref: l.sourceRef, heRef: l.sourceHeRef, y: cd ?? null });
+    });
+    return out;
+  }
+
+  async function loadDaf(book, daf) {
+    const ref = `${book} ${daf}`;
+    try {
+      const [g, v, r, t, links, pg, pr, pt] = await Promise.all([
+        stext(ref), opt(stext(ref, "William Davidson Edition - Vocalized Aramaic")),
+        opt(stext("Rashi on " + ref)), opt(stext("Tosafot on " + ref)), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
+        ourTranslation(ref), ourTranslation("Rashi on " + ref), ourTranslation("Tosafot on " + ref),
+      ]);
+      const alt = g.alts.find((a) => a?.he?.length) || {};
+      const num = parseInt(/Chapter (\d+)/.exec(alt.en?.[0] || "")?.[1] || "0", 10);
+      return {
+        book: g.book || book, daf, heBook: g.heBook, perekHe: alt.he?.[0] ? `${alt.he[0]} פרק ${ORD[num] || hebNum(num)}` : "",
+        gem: { he: g.he, en: g.en, heLic: g.heLic, enLic: g.enLic }, voc: v?.he?.length ? v.he : g.he,
+        rashi: r && { he: r.he, en: r.en }, tosafot: t && { he: t.he, en: t.en }, links2: linksBySeg(links),
+        pipeline: { gemara: pg, rashi: pr, tosafot: pt }, next: g.next, prev: g.prev,
+      };
+    } catch (e) {
+      if (book === "Berakhot" && DATA["gemara_" + daf]) return embeddedDaf(daf);
+      throw e;
+    }
+  }
+  function embeddedDaf(daf) {
+    const v = (k, l) => ver(k, l)?.text || [];
+    return {
+      book: "Berakhot", daf, heBook: "ברכות", perekHe: "מאימתי פרק ראשון",
+      gem: { he: v("gemara_" + daf, "he"), en: v("gemara_" + daf, "en") }, voc: DATA["gemara_" + daf].voc,
+      rashi: { he: v("rashi_" + daf, "he"), en: v("rashi_" + daf, "en") }, tosafot: { he: v("tosafot_" + daf, "he"), en: v("tosafot_" + daf, "en") },
+      links2: (DATA.links2 || {})[daf] || {}, conntext: DATA.conntext, pesukim: DATA.pesukim, literal: (DATA.literal || {})[daf] || {},
+      next: daf === "2a" ? "Berakhot 2b" : null, prev: daf === "2b" ? "Berakhot 2a" : null,
+    };
+  }
+
+  const MEFORSHIM = {
+    torah: [["Rashi", "רש״י", "rashi"], ["Ramban", "רמב״ן"], ["Ibn Ezra", "אבן עזרא"], ["Sforno", "ספורנו"]],
+    nach: [["Rashi", "רש״י", "rashi"], ["Radak", "רד״ק"], ["Metzudat David", "מצודת דוד"], ["Malbim", "מלבי״ם"]],
+  };
+  async function loadChapter(book, chapter, isTorah) {
+    const ref = `${book} ${chapter}`;
+    try {
+      const g = await stext(ref);
+      const set = isTorah ? MEFORSHIM.torah : MEFORSHIM.nach;
+      const [targ, ...coms] = await Promise.all([
+        opt(stext(isTorah ? `Onkelos ${ref}` : `Targum Jonathan on ${ref}`)),
+        ...set.map(([n]) => opt(stext(`${n} on ${ref}`))),
+      ]);
+      return {
+        book: g.book || book, heBook: g.heBook, chapter, he: g.he, en: g.en, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "),
+        targum: targ && { he: targ.he, en: targ.en, name: isTorah ? "Onkelos" : "Targum Yonasan" },
+        coms: coms.map((c, i) => c && { key: set[i][0].toLowerCase().replace(/\W/g, ""), name: set[i][0], he: set[i][1], place: set[i][2] || "other", heT: c.he, enT: c.en }).filter(Boolean),
+        next: g.next, prev: g.prev,
+      };
+    } catch (e) {
+      if (book === "Genesis" && +chapter === 28) return embeddedChapter();
+      throw e;
+    }
+  }
+  function embeddedChapter() {
+    const v = (k, l) => ver(k, l)?.text || [];
+    return {
+      book: "Genesis", heBook: "בראשית", chapter: 28, he: v("gen28", "he"), en: v("gen28", "en"), parashaHe: "פרשת ויצא",
+      targum: { he: v("onkelos28", "he"), en: v("onkelos28", "en"), name: "Onkelos" },
+      coms: [["rashi28", "Rashi", "רש״י", "rashi"], ["ramban28", "Ramban", "רמב״ן"], ["ibnezra28", "Ibn Ezra", "אבן עזרא"], ["sforno28", "Sforno", "ספורנו"]]
+        .map(([k, name, he, place]) => ({ key: k, name, he, place: place || "other", heT: v(k, "he"), enT: v(k, "en") })),
+      next: null, prev: null,
+    };
+  }
+
+  async function loadSection(ref) {
+    const g = await stext(ref);
+    const he = flat(g.he), en = flat(g.en);
+    return { ref: g.ref, he, en, head: g.heRef, label: g.indexTitle || g.book, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "), next: g.next, prev: g.prev, categories: g.categories };
+  }
+
+  // ---------- turning loaded text into pages ----------
+  function dafPages(D) {
+    const pg = buildDafPage(D); autoTag(pg);
+    return { pages: [pg], next: D.next, prev: D.prev };
+  }
+  function chapterPages(D) {
+    const unitsPages = paginateChumash(buildChumashPages(D));
+    const pages = unitsPages.map((units, i) => {
+      const streams = { pasuk: [], onkelos: [], rashi: [], other: [] };
+      units.forEach((u) => {
+        if (u.type === "pasuk") streams.pasuk.push(...u.stream);
+        else if (u.type === "onk") streams.onkelos.push(...u.stream);
+        else if (u.com.place === "rashi") streams.rashi.push(...u.stream);
+        else streams.other.push(...u.stream);
+      });
+      const vs = units.map((u) => u.v);
+      return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}–${Math.max(...vs) + 1}`, short: `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
+    });
+    return { pages, next: D.next, prev: D.prev };
+  }
+  function sectionPages(D) {
+    const unitsPages = paginateChumash(buildSeferUnits(D), seferHtml);
+    const pages = unitsPages.map((units, i) => ({
+      id: `${D.ref}-p${i}`.toLowerCase().replace(/\W+/g, "-"), kind: "sefer", units, streams: { main: units.flatMap((u) => u.stream) },
+      title: D.head, sub: D.ref, short: `${i + 1}`, license: D.lic,
+    }));
+    return { pages, next: D.next, prev: D.prev };
+  }
+  function linkCatchwords(pages) {
+    pages.forEach((pg, i) => {
+      const nx = pages[i + 1]; if (!nx || pg.catchword) return;
+      const first = (nx.streams.gemara || nx.streams.pasuk || nx.streams.main || nx.streams.rashi || [])[0];
+      if (first) pg.catchword = first.he.replace(NIKUD, "").split(" ")[0];
+    });
+  }
+
+  /** Where a reference opens: a Vilna daf, a Mikraos Gedolos perek, or a sefer page. */
+  async function routeOf(ref) {
+    const m = /^(Berakhot)[ .](2[ab])$/i.exec(ref.trim());
+    try {
+      const g = await stext(ref);
+      const [top, sub] = g.categories;
+      if (top === "Talmud" && sub === "Bavli" && g.sections[0]) return { kind: "daf", book: g.book, sec: String(g.sections[0]) };
+      if (top === "Tanakh" && g.sections[0]) return { kind: "chumash", book: g.book, sec: +g.sections[0], verse: +(g.sections[1] || 1), torah: g.categories.includes("Torah") };
+      return { kind: "sefer", ref: g.sectionRef || g.ref };
+    } catch (e) {
+      if (m) return { kind: "daf", book: "Berakhot", sec: m[2].toLowerCase() };
+      if (/^(Genesis|Bereshit)[ .]28/i.test(ref)) return { kind: "chumash", book: "Genesis", sec: 28, verse: +(/28[.:](\d+)/.exec(ref)?.[1] || 1), torah: true };
+      throw e;
+    }
+  }
+  async function loadRoute(r) {
+    if (r.kind === "daf") return dafPages(await loadDaf(r.book, r.sec));
+    if (r.kind === "chumash") return chapterPages(await loadChapter(r.book, r.sec, r.torah));
+    return sectionPages(await loadSection(r.ref));
+  }
+
+  async function openRef(ref) {
+    toast("Opening " + ref + "…", 1400);
+    let r, chunk;
+    try { r = await routeOf(ref); chunk = await loadRoute(r); }
+    catch { toast("Couldn't load that text. The full library needs the internet version of the app; here, try Berakhot 2a or Bereshit 28."); return; }
+    const label = r.kind === "daf" ? `Talmud Bavli · ${r.book}` : r.kind === "chumash" ? `Tanach · ${r.book}` : chunk.pages[0]?.sub || ref;
+    state.book = { kind: r.kind, route: r, pages: chunk.pages, page: 0, next: chunk.next, prev: chunk.prev, label };
+    if (r.kind === "chumash") {
+      const at = chunk.pages.findIndex((pg) => pg.units.some((u) => u.v === r.verse - 1));
+      if (at > 0) state.book.page = at;
+    }
+    linkCatchwords(state.book.pages);
+    const pg = state.book.pages[state.book.page];
+    state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
+    state.idx = 0; state.explain = false; state.view = "reader";
     render();
+    prefetch(1);
+  }
+
+  /** Load the section after (or before) the ones open now, and add its pages to the book. */
+  async function extend(dir) {
+    const b = state.book; const ref = dir > 0 ? b.next : b.prev;
+    if (!ref || b.loading) return false;
+    b.loading = true;
+    try {
+      const r = await routeOf(ref);
+      const chunk = await loadRoute(r);
+      if (dir > 0) { b.pages.push(...chunk.pages); b.next = chunk.next; }
+      else { b.pages.unshift(...chunk.pages); b.page += chunk.pages.length; b.prev = chunk.prev; }
+      linkCatchwords(b.pages);
+      return true;
+    } catch { return false; } finally { b.loading = false; }
+  }
+  // quietly fetch the next section so the page turn (and the catchword) is ready
+  async function prefetch(dir) {
+    const b = state.book;
+    if (b && dir > 0 && b.page >= b.pages.length - 1 && b.next && await extend(1) && state.view === "reader") {
+      const leaf = document.querySelector(".leaf:not(.turning) .leaf-inner");
+      const pg = b.pages[b.page];
+      if (leaf && pg.catchword && !leaf.querySelector(".catchword")) leaf.insertAdjacentHTML("beforeend", `<div class="catchword">${esc(pg.catchword)}</div>`);
+    }
   }
 
   // ---------- views ----------
@@ -521,17 +728,22 @@
     const bar = h(`<header class="bar">
       <div class="brand"><span class="mark">ש</span><span class="name">THE SHALI <span class="red">SEFER</span></span></div>
       <span class="pill">PREVIEW</span><span class="sp"></span>
-      ${state.view === "reader" ? `<button class="icon-btn" data-act="home">${ICON.home}<span class="lbl">Home</span></button>` : ""}
+      ${state.view !== "home" ? `<button class="icon-btn" data-act="home">${ICON.home}<span class="lbl">Home</span></button>` : ""}
+      <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
       <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">Sources</span></button>
     </header>`);
     if (state.view !== "reader") root.appendChild(bar);
     const view = h(`<main class="view"></main>`);
     root.appendChild(view);
-    if (state.view === "home") view.appendChild(homeView()); else view.appendChild(readerView());
+    if (state.view === "home") view.appendChild(homeView());
+    else if (state.view === "library") view.appendChild(libraryView());
+    else if (state.view === "toc") view.appendChild(tocView());
+    else view.appendChild(readerView());
     bar.addEventListener("click", (e) => {
       const a = e.target.closest("[data-act]")?.dataset.act;
       if (a === "home") { state.view = "home"; render(); }
+      if (a === "library") { state.view = "library"; state.libPath = []; render(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "licenses") showLicenses();
     });
@@ -554,26 +766,26 @@
         <input id="goto-in" aria-label="Go to a reference" placeholder="Go to… Berakhot 2a · Bereshit 28:10 · ברכות ב" autocomplete="off">
         <button class="btn-red" type="submit">Open</button>
       </form>
-      <div class="chips">Try: <button class="chip" data-open="berakhot">Berakhot 2a</button><button class="chip" data-open="bereshit">Bereshit 28:10</button><button class="chip" data-open="berakhot" data-page="1">Berakhot 2b</button></div>
+      <div class="chips">Try: ${["Berakhot 2a", "Bereshit 28:10", "Mishnah Berakhot 1", "Mishneh Torah, Repentance 3", "Shulchan Arukh, Orach Chayim 1", "Bava Metzia 21a"].map((r) => `<button class="chip" data-ref="${esc(r)}">${esc(r)}</button>`).join("")}</div>
 
       <div class="grid">
         <div class="card">
-          <div class="card-h"><span class="label">This week's parasha</span><button class="link" data-open="bereshit">Open →</button></div>
+          <div class="card-h"><span class="label">This week's parasha</span><button class="link" data-ref="${esc((cal["Parashat Hashavua"]?.url || "Genesis.28.10").replace(/-.*$/, ""))}">Open →</button></div>
           <div class="big-he">פרשת ויצא</div>
           <div class="sub">${esc(cal["Parashat Hashavua"]?.displayValue.en || "Vayetzei")} · Bereshit 28:10 – 32:3</div>
           <div class="sub">Haftarah: ${esc(cal["Haftarah"]?.displayValue.en || "")}</div>
         </div>
         <div class="card">
-          <div class="card-h"><span class="label">Today's Daf Yomi</span><button class="link" data-open="berakhot">Open →</button></div>
+          <div class="card-h"><span class="label">Today's Daf Yomi</span><button class="link" data-ref="${esc(cal["Daf Yomi"]?.url || "Berakhot.2a")}">Open →</button></div>
           <div class="big-he">${esc(cal["Daf Yomi"]?.displayValue.he || "")}</div>
-          <div class="sub">${esc(cal["Daf Yomi"]?.displayValue.en || "")} · <span class="example">PREVIEW OPENS BERAKHOT 2A</span></div>
+          <div class="sub">${esc(cal["Daf Yomi"]?.displayValue.en || "")}</div>
           <div class="sub">Mishnah Yomis: ${esc(cal["Daily Mishnah"]?.displayValue.en || "")}</div>
         </div>
         <div class="card">
           <div class="card-h"><span class="label">Continue learning</span><span class="example">EXAMPLE</span></div>
           <div class="list">
-            <button class="row" data-open="berakhot" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Berakhot 2a<span class="he">ברכות ב.</span></button>
-            <button class="row" data-open="bereshit" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Bereshit 28<span class="he">בראשית כח</span></button>
+            <button class="row" data-ref="Berakhot 2a" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Berakhot 2a<span class="he">ברכות ב.</span></button>
+            <button class="row" data-ref="Genesis 28:10" style="background:none;border-left:0;border-right:0;border-top:0;text-align:start"><span class="dot"></span>Bereshit 28<span class="he">בראשית כח</span></button>
           </div>
         </div>
         <div class="card">
@@ -586,20 +798,104 @@
       </div>
 
       <div class="section-title">The library</div>
-      <div class="shelves">${(DATA.shelves || []).map((s) => `<button class="shelf" data-shelf="${esc(s.cat)}"><span class="he">${shelfHe[s.cat] || ""}</span><strong>${esc(s.cat)}</strong><span class="n">${s.count.toLocaleString()} texts on Sefaria</span></button>`).join("")}</div>
-      <p class="footnote">Texts from Sefaria. In this preview only Berakhot 2a–2b and Parashas Vayetzei open; the real app opens the whole library.</p>
+      <div class="shelves">${(DATA.shelves || []).map((s) => `<button class="shelf" data-shelf="${esc(s.cat)}"><span class="he">${shelfHe[s.cat] || ""}</span><strong>${esc(s.cat)}</strong><span class="n">${s.count.toLocaleString()} sefarim</span></button>`).join("")}</div>
+      <p class="footnote">Texts from Sefaria, each under its own license. Without an internet connection, Berakhot 2a–2b and Parashas Vayetzei still open.</p>
     </div></div>`);
     el.addEventListener("click", (e) => {
-      const o = e.target.closest("[data-open]");
-      if (o) openBook(o.dataset.open, Number(o.dataset.page || 0));
-      if (e.target.closest("[data-shelf]")) toast("The full library opens in the real app. Try Berakhot 2a or Parashas Vayetzei.");
+      const o = e.target.closest("[data-ref]");
+      if (o) openRef(o.dataset.ref);
+      const sh = e.target.closest("[data-shelf]");
+      if (sh) { state.view = "library"; state.libPath = [sh.dataset.shelf]; render(); }
     });
     $("#goto", el).addEventListener("submit", (e) => {
       e.preventDefault();
-      const q = $("#goto-in", el).value.toLowerCase();
-      if (/ber(a|e)?kh?ot|ברכות/.test(q)) openBook("berakhot", /2b|ב:/.test(q) ? 1 : 0);
-      else if (/bere?sh|genesis|בראשית|vayet|ויצא/.test(q)) openBook("bereshit");
-      else toast("In the preview, try “Berakhot 2a” or “Bereshit 28:10”.");
+      const q = $("#goto-in", el).value.trim();
+      if (q) goTo(q);
+    });
+    return el;
+  }
+
+  // ---------- go to any reference (English or Hebrew) ----------
+  async function goTo(q) {
+    try {
+      const n = await sget(`/api/name/${encodeURIComponent(q)}?limit=5`);
+      if (n.is_ref && n.ref) {
+        if (n.is_book && !n.is_section) { state.view = "toc"; state.tocTitle = n.index || n.ref; render(); return; }
+        return openRef(n.ref);
+      }
+      const book = (n.completion_objects || []).find((c) => c.type === "ref");
+      if (book) { state.view = "toc"; state.tocTitle = book.key; render(); return; }
+      toast(`No sefer found for “${q}”.`);
+    } catch { openRef(q); }
+  }
+
+  // ---------- the library: every shelf of Sefaria's catalog ----------
+  const SHELF_HE = { Tanakh: "תנ״ך", Mishnah: "משנה", Talmud: "תלמוד", Midrash: "מדרש", Halakhah: "הלכה", Kabbalah: "קבלה", Liturgy: "תפילה", "Jewish Thought": "מחשבה", Tosefta: "תוספתא", Chasidut: "חסידות", Musar: "מוסר", Responsa: "שו״ת", "Second Temple": "בית שני", Reference: "עזר" };
+  const countBooks = (n) => (n.title ? 1 : 0) + (n.contents || []).reduce((a, c) => a + countBooks(c), 0);
+  function libraryView() {
+    const el = h(`<div class="home"><div class="home-in lib"><div class="loading-s">Opening the library…</div></div></div>`);
+    const inner = $(".lib", el);
+    (async () => {
+      let toc;
+      try { toc = await sget("/api/index"); }
+      catch { inner.innerHTML = `<p class="sub">The library catalog needs an internet connection. Berakhot 2a–2b and Parashas Vayetzei open offline from the home screen.</p>`; return; }
+      let nodes = toc, here = null; const path = state.libPath || [];
+      for (const c of path) { here = nodes.find((x) => x.category === c); if (!here) break; nodes = here.contents || []; }
+      const cats = nodes.filter((x) => x.category), books = nodes.filter((x) => x.title);
+      inner.innerHTML = `
+        <nav class="crumbs-l"><button data-lib="">Library</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
+        <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : "The library"}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>Every sefer on Sefaria, shelf by shelf.</p>`}</div>
+        ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong><span class="n">${countBooks(c).toLocaleString()} sefarim</span></button>`).join("")}</div>` : ""}
+        ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span>${b.enShortDesc ? `<span class="d">${esc(b.enShortDesc)}</span>` : ""}</button>`).join("")}</div>` : ""}`;
+    })();
+    el.addEventListener("click", (e) => {
+      const l = e.target.closest("[data-lib]"); if (l) { state.libPath = l.dataset.lib ? l.dataset.lib.split("/") : []; render(); return; }
+      const t = e.target.closest("[data-toc]"); if (t) { state.view = "toc"; state.tocTitle = t.dataset.toc; render(); }
+    });
+    return el;
+  }
+
+  // ---------- a sefer's table of contents: dapim, perakim, simanim ----------
+  function tocView() {
+    const title = state.tocTitle;
+    const el = h(`<div class="home"><div class="home-in lib"><div class="loading-s">Opening ${esc(title)}…</div></div></div>`);
+    const inner = $(".lib", el);
+    (async () => {
+      let idx, shape;
+      try { [idx, shape] = await Promise.all([sget(`/api/index/${encodeURIComponent(title)}`), sget(`/api/shape/${encodeURIComponent(title)}`)]); }
+      catch { inner.innerHTML = `<p class="sub">This sefer's contents need an internet connection.</p>`; return; }
+      const sh = Array.isArray(shape) ? shape[0] : shape;
+      const isBavli = idx.categories?.[0] === "Talmud" && idx.categories?.[1] === "Bavli";
+      const amud = (i) => `${Math.floor(i / 2) + 1}${i % 2 ? "b" : "a"}`;
+      const amudHe = (i) => `${hebNum(Math.floor(i / 2) + 1)}${i % 2 ? ":" : "."}`;
+      const cells = (base, arr, talmud) => `<div class="toc-cells">${arr.map((len, i) => (!len || (Array.isArray(len) && !len.length)) ? "" :
+        `<button class="toc-c" data-ref="${esc(`${base} ${talmud ? amud(i) : i + 1}`)}">${talmud ? amudHe(i) : hebNum(i + 1)}</button>`).join("")}</div>`;
+      let body = "";
+      const ch = sh?.chapters;
+      if (isBavli && Array.isArray(ch)) {
+        const perakim = idx.alts?.Chapters?.nodes || [];
+        if (perakim.length) {
+          const toI = (d) => (parseInt(d, 10) - 1) * 2 + (/b/.test(d) ? 1 : 0);
+          body = perakim.map((n, pi) => {
+            const m = /(\d+[ab])(?::\d+)?-(\d+[ab])/.exec(n.wholeRef || "") || /(\d+[ab])/.exec(n.wholeRef || "");
+            const a = m ? toI(m[1]) : 0, b = m && m[2] ? toI(m[2]) : a;
+            const list = Array.from({ length: b - a + 1 }, (_, k) => a + k);
+            return `<div class="toc-n"><div class="toc-t"><span class="he">פרק ${hebNum(pi + 1)} · ${esc(n.heTitle || "")}</span><span>${esc((n.title || "").replace(/^Chapter \d+;\s*/, ""))}</span></div><div class="toc-cells">${list.map((i) => `<button class="toc-c" data-ref="${esc(`${idx.title} ${amud(i)}`)}">${amudHe(i)}</button>`).join("")}</div></div>`;
+          }).join("");
+        } else body = cells(idx.title, ch, true);
+      } else if (Array.isArray(ch) && ch.length && typeof ch[0] === "object" && !Array.isArray(ch[0])) {
+        body = ch.map((leaf) => `<div class="toc-n"><div class="toc-t"><span class="he">${esc(leaf.heTitle || "")}</span><span>${esc((leaf.title || "").replace(idx.title + ", ", ""))}</span></div>${Array.isArray(leaf.chapters) ? cells(leaf.title, leaf.chapters, false) : `<div class="toc-cells"><button class="toc-c wide" data-ref="${esc(leaf.title)}">פתח · Open</button></div>`}</div>`).join("");
+      } else if (Array.isArray(ch)) body = cells(idx.title, ch, false);
+      else body = `<div class="toc-cells"><button class="toc-c wide" data-ref="${esc(idx.title)}">פתח · Open</button></div>`;
+      const path = idx.categories || [];
+      inner.innerHTML = `
+        <nav class="crumbs-l"><button data-lib="">Library</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
+        <div class="greet"><h1>${esc(idx.title)} <span class="he">${esc(idx.heTitle || "")}</span></h1>${idx.enShortDesc || idx.enDesc ? `<p>${esc(stripTags(idx.enShortDesc || idx.enDesc).slice(0, 320))}</p>` : ""}</div>
+        ${body}`;
+    })();
+    el.addEventListener("click", (e) => {
+      const l = e.target.closest("[data-lib]"); if (l) { state.view = "library"; state.libPath = l.dataset.lib ? l.dataset.lib.split("/") : []; render(); return; }
+      const r = e.target.closest("[data-ref]"); if (r) openRef(r.dataset.ref);
     });
     return el;
   }
@@ -720,7 +1016,8 @@
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
-      if (page.kind === "daf") renderDaf(inner, page); else inner.innerHTML = chumashHtml(page.units) + (page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : "");
+      if (page.kind === "daf") renderDaf(inner, page);
+      else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units)) + (page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : "");
       bindText(inner);
       paintTags(inner, page);
       ink.attach($("canvas", leaf), page.id);
@@ -821,7 +1118,7 @@
     if (!t) return;
     t.style.fontSize = 19 * state.tSize + "px";
     if (!p) { t.innerHTML = ""; return; }
-    const label = p.src === "Gemara" || p.src === "Pasuk" ? "" : `<span class="tsrc">${esc(p.src)}:</span> `;
+    const label = ["Gemara", "Pasuk", "Text"].includes(p.src) ? "" : `<span class="tsrc">${esc(p.src)}:</span> `;
     let body;
     if (state.tLang === "he") body = `<span class="he" dir="rtl">${esc(p.he)}</span>`;
     else if (state.level === 0) body = "";
@@ -850,14 +1147,16 @@
     else if (d < 0 && state.book.page > 0) turnPage(-1, true, true);
   }
 
-  function turnPage(d, keepStream, toEnd) {
-    const b = state.book; const np = b.page + d;
-    if (np < 0 || np >= b.pages.length) { toast(d > 0 ? "End of the preview text." : "This is the first page."); return; }
+  async function turnPage(d, keepStream, toEnd) {
+    const b = state.book;
+    if (b.page + d >= b.pages.length && !(await extend(1))) { toast(b.next ? "Couldn't load the next page." : "End of this sefer."); return; }
+    if (b.page + d < 0 && !(await extend(-1))) { toast(b.prev ? "Couldn't load the previous page." : "This is the first page."); return; }
+    const np = b.page + d;
     const old = document.querySelector(".leaf");
     const ghost = old && !matchMedia("(prefers-reduced-motion: reduce)").matches ? old.cloneNode(true) : null;
     b.page = np;
     const page = b.pages[np];
-    if (!keepStream || !page.streams[state.stream]?.length) state.stream = page.kind === "daf" ? "gemara" : (page.streams.pasuk.length ? "pasuk" : "rashi");
+    if (!keepStream || !page.streams[state.stream]?.length) state.stream = Object.keys(page.streams).find((k) => page.streams[k].length) || "main";
     state.idx = toEnd ? Math.max(0, (page.streams[state.stream] || []).length - 1) : 0;
     const fresh = readerView();
     document.querySelector(".reader").replaceWith(fresh);
@@ -871,6 +1170,7 @@
         { transform: `scale(${fit.scale}) perspective(2400px) rotateY(${d > 0 ? -95 : 95}deg)`, opacity: 0.1 },
       ], { duration: 480, easing: "cubic-bezier(.3,.1,.2,1)", fill: "forwards" }).onfinish = () => ghost.remove();
     }
+    if (d > 0) prefetch(1);
   }
 
   // ---------- Connections: Rishonim, Acharonim, halachah and parallels for this line ----------
@@ -929,8 +1229,12 @@
     });
     document.querySelector(".mk-stage").appendChild(sheet);
   }
-  function openSource(ref) {
-    const t = (DATA.conntext || {})[ref];
+  async function openSource(ref) {
+    let t = (state.book.pages[state.book.page].conntext || {})[ref];
+    if (!t) {
+      try { const g = await stext(ref); t = { he: stripTags(flat(g.he).join(" ")).slice(0, 3000), en: stripTags(flat(g.en).join(" ")).slice(0, 3000), heRef: g.heRef, t: g.indexTitle }; }
+      catch { t = null; }
+    }
     document.querySelector(".src-pane")?.remove();
     const page = state.book.pages[state.book.page];
     const pane = h(`<section class="src-pane" aria-label="${esc(ref)}">
@@ -1046,9 +1350,9 @@
   })();
 
   // ---------- small UI ----------
-  function toast(msg) {
+  function toast(msg, ms = 2600) {
     const t = h(`<div role="status" style="position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--surface);border:1px solid var(--line-2);color:var(--text);padding:10px 16px;border-radius:12px;z-index:60;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)">${esc(msg)}</div>`);
-    document.body.appendChild(t); setTimeout(() => t.remove(), 2600);
+    document.querySelectorAll("[data-toast]").forEach((x) => x.remove()); t.dataset.toast = ""; document.body.appendChild(t); setTimeout(() => t.remove(), ms);
   }
   function showLicenses() {
     const rows = [];
@@ -1082,4 +1386,3 @@
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   render();
 })();
-

@@ -385,3 +385,28 @@ details.book .ref:hover .he { color: var(--accent); }
 .gap.hl { background: var(--rd-hl); }
 .w.hl { border-radius: 0; }
 
+/* ===================== library & table of contents (Shali style) ===================== */
+.lib { gap: 18px; }
+.loading-s { color: var(--muted); padding: 40px 0; }
+.crumbs-l { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; }
+.crumbs-l button { border: 0; background: none; color: var(--muted); padding: 2px 0; font-size: 13px; }
+.crumbs-l button:hover { color: var(--accent-hi); }
+.greet h1 .he { font-family: var(--font-he); font-weight: 700; margin-inline-start: 10px; }
+.booklist { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.bookrow { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; text-align: start; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 12px 14px; }
+.bookrow:hover { border-color: var(--accent); }
+.bookrow .he { grid-column: 2; grid-row: 1; font-size: 19px; font-weight: 700; text-align: right; }
+.bookrow .t { grid-column: 1; grid-row: 1; font-weight: 700; font-size: 14px; align-self: center; }
+.bookrow .d { grid-column: 1 / -1; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.toc-n { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: grid; gap: 10px; }
+.toc-t { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-size: 13px; color: var(--muted); }
+.toc-t .he { font-size: 18px; color: var(--text); font-weight: 700; }
+.toc-cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 6px; direction: rtl; }
+.toc-c { height: 40px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--bg); font-family: var(--font-he); font-size: 17px; }
+.toc-c:hover { border-color: var(--accent); color: var(--accent-hi); }
+.toc-c.wide { grid-column: span 3; font-family: var(--font-ui); font-size: 14px; font-weight: 600; }
+
+/* plain sefer page */
+.mg.sf { font-family: var(--font-he); font-size: 20px; line-height: 1.75; text-align: justify; color: var(--ink); }
+.sf-seg { margin: 0 0 10px; }
+.sf-seg .seg-num { font-weight: 700; font-size: 14px; color: var(--ink-soft); margin-inline-end: 6px; }
