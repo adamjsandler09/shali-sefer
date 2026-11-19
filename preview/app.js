@@ -637,7 +637,7 @@
           <div class="ttext" dir="ltr"></div>
           <button class="tnav" data-step="1" aria-label="Next phrase">${ICON.right}</button>
         </div>
-        <div class="tags">
+        <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
           <div class="seg-l">${["All", "Single", "Multiple"].map((m, i) => `<button class="${i === 1 ? "on" : ""}">${m}</button>`).join("")}</div>
           <span class="sp"></span>
           ${TAGS.map(([t, c]) => `<button class="tag" data-tag="${c}" style="--c:${c}">${t}</button>`).join("")}

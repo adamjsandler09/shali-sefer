@@ -11,3 +11,6 @@ __pycache__/
 *.xcuserstate
 xcuserdata/
 DerivedData/
+
+# Python environment for tools/
+.venv/

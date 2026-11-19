@@ -29,6 +29,22 @@ open preview/dist/index.html
 `build.py` puts everything (fonts, data, code) into one self-contained HTML file.
 Live shared preview: https://claude.ai/artifact/7ZgsCPot2NX8v4za9L7hwJ (ask Adam for access).
 
+## Translations
+
+No free literal translation exists for most of the library, so we make our own:
+`tools/translate.py` splits each section into the reader's short lines and has Claude
+translate every line literally (checked, then saved to `translations/`, once per section).
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt
+export ANTHROPIC_API_KEY=...            # from console.anthropic.com
+.venv/bin/python tools/translate.py "Berakhot 2b" --dry-run   # see the lines, free
+.venv/bin/python tools/translate.py "Berakhot 2b"             # Gemara + Rashi + Tosafot
+.venv/bin/python tools/translate.py "Berakhot 3a" "Berakhot 3b" --batch   # half price, ~1 hour
+```
+
+Each saved file records the Hebrew edition and its license, the model, and the date.
+
 ## How we work together
 
 1. Clone the repo, make a branch for your change: `git checkout -b your-name/what-you-are-doing`
