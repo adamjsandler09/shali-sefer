@@ -67,5 +67,5 @@ Each saved file records the Hebrew edition and its license, the model, and the d
 
 Then open http://localhost:8767/preview/dist/index.html.
 
-- **Our own literal translations:** start the server with `ANTHROPIC_API_KEY` set. Any line without our translation is translated the first time someone opens it, and the result is cached in `translations/cache/`.
+- **Our own literal translations** are written ahead of time into `translations/*.json` (see `tools/manual.py`). No API key is used.
 - **Suggested edits:** readers tap **Edit** on the translation strip. Each edit waits in `translations/edits.json` until an admin approves it at *Review edits* on the home page (or `#admin`). The admin token is printed when the server starts and kept in `translations/.admin-token`, which is not committed.

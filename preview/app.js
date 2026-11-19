@@ -1210,7 +1210,7 @@
   }
 
   const translator = {
-    pending: false, done: new Set(), off: !/^https?:$/.test(location.protocol),
+    pending: false, done: new Set(), off: true, // translations are written ahead of time into translations/*.json; no API
     async request() {
       const b = state.book; if (!b || this.off || this.pending) return;
       const page = b.pages[b.page]; if (this.done.has(page.id)) return;
@@ -1223,7 +1223,7 @@
         if (!r.ok) {
           const data = await r.json().catch(() => ({}));
           this.off = true;
-          if (data.error === "no_key") toast("Our own translations need an Anthropic API key on this Mac (see README).", 4500);
+          
           return;
         }
         const data = await r.json();
