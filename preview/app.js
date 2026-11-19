@@ -209,7 +209,13 @@
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
     for (let k = 0; k < cuts.length - 1; k++) {
-      while (cuts[k][1] - cuts[k][0] > 1 && JOIN.test((ew[cuts[k][1] - 1].w || "").replace(/[^A-Za-z]/g, ""))) { cuts[k][1]--; cuts[k + 1][0]--; }
+      for (;;) {
+        // the last word the reader sees: with a literal (bold) layer, skip the plain explanation words after it
+        let j = cuts[k][1] - 1;
+        while (anyBold && j > cuts[k][0] && !ew[j].b) j--;
+        if (j <= cuts[k][0] || !JOIN.test((ew[j].w || "").replace(/[^A-Za-z]/g, ""))) break;
+        cuts[k][1] = j; cuts[k + 1][0] = j;
+      }
     }
     return steps.map((s, k) => {
       const ws = ew.slice(cuts[k][0], cuts[k][1]);
