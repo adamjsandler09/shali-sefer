@@ -1,0 +1,604 @@
+{
+ "ref": "Rashi on Berakhot 35b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לאחר ברכה – הרי היא לבני אדם:",
+   "literal": "After the bracha – it belongs to people:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "גוזל להקב\"ה – את ברכתו:",
+   "literal": "Robs the Holy One, Blessed is He – of His bracha:",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "וכנסת ישראל – שכשחטאו הפירות לוקין:",
+   "literal": "And the Congregation of Israel – for when they sin, the fruits are stricken:",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "אין פשע – ולפי שהוא מיקל רואים",
+   "literal": "It is no transgression – and because he is lenient, others see",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "האחרים ולמדין ממנו לעשות כן ליהנות מן",
+   "literal": "and learn from him to do so, to benefit from",
+   "note": ""
+  },
+  {
+   "id": "1_2.2",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "העולם בלא ברכה ולכך נקרא זה המיקל",
+   "literal": "the world without a bracha; and therefore this lenient one is called",
+   "note": ""
+  },
+  {
+   "id": "1_2.3",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 21,
+   "to": 24,
+   "he": "חבר לאיש משחית:",
+   "literal": "\"a companion to a destroyer\":",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לירבעם בן נבט – שחטא והחטיא את",
+   "literal": "To Yeravam ben Nevat – who sinned and caused Israel",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "ישראל כך הוא חוטא ומחטיא:",
+   "literal": "to sin; so this one sins and causes others to sin:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "בזמן שעושין רצונו – הדגן שלהם וכשאין",
+   "literal": "At the time that they do His will – the grain is theirs, and when they do not",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "עושים רצונו נוטלו ומראה להם שהוא שלו:",
+   "literal": "do His will, He takes it and shows them that it is His:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דברים ככתבן – שלא יעסוק בדרך ארץ:",
+   "literal": "The words as they are written – that he should not engage in worldly occupation:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 6,
+   "he": "הנהג בהם – עם דברי תורה:",
+   "literal": "Conduct yourself with them – with words of Torah:",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "מנהג דרך ארץ – שאם תבא לידי",
+   "literal": "The manner of worldly conduct – for if you come to",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "צורך הבריות סופך ליבטל מדברי תורה:",
+   "literal": "need people, in the end you will be idle from words of Torah:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "אפשר – בתמיה אפשר כדבריך:",
+   "literal": "Is it possible – in astonishment: is it possible as your words:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "ביומי ניסן – ימי הקציר:",
+   "literal": "In the days of Nissan – the days of harvest:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ביומי תשרי – דריכת הגתות והבדים:",
+   "literal": "In the days of Tishrei – the treading of the winepresses and olive presses:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "דרך טרקסמון – דרך שערי החצר והבית:",
+   "literal": "By way of the traksmon – by way of the gates of the courtyard and the house:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אין הטבל מתחייב במעשר – מן התורה",
+   "literal": "Tevel does not become obligated in maaser – from the Torah,",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "אבל אכילת קבע אסור לאכול מדרבנן:",
+   "literal": "but a fixed meal is forbidden to eat by Rabbinic law:",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "פני הבית – פתח כניסה ויציאה:",
+   "literal": "The face of the house – the entrance for coming in and going out:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "זית אקרי – והוה ליה בורא פרי",
+   "literal": "It is called olive – and it would be \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "הפרי שהפרי קרוי זית ואין זו בריאת",
+   "literal": "of the fruit,\" for the fruit is called olive, and this is not a creation",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "שמים כי בידי אדם היא בריאה זו",
+   "literal": "of Heaven, for this creation is by the hands of man;",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "אבל גבי גפן הגפן היא העץ והענבים",
+   "literal": "but regarding the vine, the vine is the tree and the grapes",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 31,
+   "he": "הם פרי הגפן:",
+   "literal": "are the fruit of the vine:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 9,
+   "he": "חמרא זיין – להכי חשיב לקבוע לו ברכה לעצמו:",
+   "literal": "Wine nourishes – therefore it is significant to establish a bracha of its own for it:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואמר רב הונא – הא דקתני מותר",
+   "literal": "And Rav Huna said – that which it teaches \"permitted",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "במים ובמלח ואסור בשאר אוכלין ומשקין לאו",
+   "literal": "in water and salt and forbidden in other foods and drinks\" is not",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "באומר קונם מזון עלי דאין מזון אלא",
+   "literal": "in one who says \"Konam food upon me,\" for food is only",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "מה' מיני דגן חטין ושעורין וכוסמין ושבולת",
+   "literal": "from the five species of grain: wheat and barley and spelt and oats",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 28,
+   "to": 35,
+   "he": "שועל ושיפון אלא באומר כל הזן עלי",
+   "literal": "and rye; but in one who says \"Everything that nourishes is konam",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 35,
+   "to": 42,
+   "he": "קונם וכל מילי נהי דלא אקרו מזון",
+   "literal": "upon me\"; and all things, granted that they are not called food,",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 42,
+   "to": 51,
+   "he": "מיהו מיזן זייני בר ממים ומלח אלמא משחא זיין:",
+   "literal": "however they nourish, except water and salt; evidently oil nourishes:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "סעיד – חשיב טפי ממזון:",
+   "literal": "Sustains – is more significant than food:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "והכתיב ויין ישמח לבב אנוש – וסיפא",
+   "literal": "But it is written, \"And wine gladdens the heart of man\" – and the end",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "דקרא ולחם לבב אנוש יסעד משמע אבל",
+   "literal": "of the verse, \"and bread sustains the heart of man,\" implies but",
+   "note": ""
+  },
+  {
+   "id": "18_0.2",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "יין אינו אלא משמח ומשני לאו כדקאמרת",
+   "literal": "wine only gladdens; and it answers: not as you said,",
+   "note": ""
+  },
+  {
+   "id": "18_0.3",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 21,
+   "to": 30,
+   "he": "אלא לחם יסעד ולא ישמח אבל יין סועד ומשמח:",
+   "literal": "but bread sustains and does not gladden, but wine sustains and gladdens:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "אי הכי – דזיין וסעיד מזון הוא",
+   "literal": "If so – that it nourishes and sustains, it is food,",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "ולבריך עליה שלש ברכות לאחריו ואנן אמרינן",
+   "literal": "so let him bless over it three brachos after it; and we say",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 19,
+   "he": "לקמן בפרקין (ברכות דף לז.)",
+   "literal": "later in our chapter (Berakhot 37a):",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 19,
+   "to": 26,
+   "he": "כל שהוא משבעת המינין ולא מין דגן",
+   "literal": "anything that is of the seven species and not a species of grain,",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 26,
+   "to": 30,
+   "he": "חכמים אומרים ברכה אחת:",
+   "literal": "the Sages say one bracha:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אוזוקי מזיק – לגופיה ואין זו אכילה",
+   "literal": "It harms – his body, and this is not eating",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 13,
+   "he": "שטעונה ברכה דגבי ברכה ואכלת כתיב:",
+   "literal": "that requires a bracha, for regarding bracha \"and you shall eat\" is written:",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "דתני' – דלאו בר אכילה היא:",
+   "literal": "As it is taught – that it is not fit for eating:",
+   "note": ""
+  },
+  {
+   "id": "21_2.0",
+   "unit": "21_2",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "השותה שמן של תרומה – בשוגג:",
+   "literal": "One who drinks oil of terumah – unintentionally:",
+   "note": ""
+  },
+  {
+   "id": "21_3.0",
+   "unit": "21_3",
+   "seg": 21,
+   "from": 0,
+   "to": 9,
+   "he": "משלם את הקרן – כשאחד מזיק את חבירו בממונו:",
+   "literal": "Pays the principal – as when one damages his fellow's property:",
+   "note": ""
+  },
+  {
+   "id": "21_4.0",
+   "unit": "21_4",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ואין משלם חומש – דגבי חומש אכילה",
+   "literal": "And does not pay the fifth – for regarding the fifth eating",
+   "note": ""
+  },
+  {
+   "id": "21_4.1",
+   "unit": "21_4",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "כתיב ואיש כי יאכל קדש בשגגה (ויקרא",
+   "literal": "is written, \"And a man who eats a holy thing unintentionally\" (Vayikra",
+   "note": ""
+  },
+  {
+   "id": "21_4.2",
+   "unit": "21_4",
+   "seg": 21,
+   "from": 14,
+   "to": 17,
+   "he": "כ״ב:י״ד) פרט למזיק:",
+   "literal": "22:14), excluding one who damages:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 5,
+   "he": "ע\"י הפת – משום לפתן:",
+   "literal": "By means of bread – as a relish:",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ע\"י אניגרון – מין מאכל הוא ונותנים",
+   "literal": "By means of anigron – it is a kind of dish, and they put",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 7,
+   "to": 13,
+   "he": "לתוכו שמן ושנוי במשנה בכמה מקומות:",
+   "literal": "oil into it, and it is taught in the Mishnah in several places:",
+   "note": ""
+  },
+  {
+   "id": "22_2.0",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "דאמר רבה בר שמואל – לא אתא",
+   "literal": "For Rabbah bar Shmuel said – he came",
+   "note": ""
+  },
+  {
+   "id": "22_2.1",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 7,
+   "to": 13,
+   "he": "הכא אלא לפרושי לן מאי ניהו:",
+   "literal": "here only to explain to us what it is:",
+   "note": ""
+  },
+  {
+   "id": "22_3.0",
+   "unit": "22_3",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "מיא דסלקא – מים ששלקו בהן תרדין:",
+   "literal": "Beet water – water in which they cooked beets:",
+   "note": ""
+  }
+ ]
+}

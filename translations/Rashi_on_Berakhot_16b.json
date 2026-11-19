@@ -1,0 +1,514 @@
+{
+ "ref": "Rashi on Berakhot 16b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "רחץ לילה הראשון שמתה אשתו – ונקברה",
+   "literal": "He bathed on the first night that his wife died – and she was buried",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "בו ביום ואע\"פ שאבל אסור ברחיצה הוא",
+   "literal": "on that day; and even though a mourner is forbidden in bathing, he",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 23,
+   "he": "רחץ כדאמר טעמא אסטניס אני והוא אדם מעונג ומפונק:",
+   "literal": "bathed, as he said the reason: I am delicate, and he was a person pampered and indulged.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "לא כל הרוצה וכו' – אם לא",
+   "literal": "Not everyone who wishes etc. – if he has not",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "הוחזק חכם וחסיד לרבים אין זה אלא",
+   "literal": "been established as a chacham and chassid to the public, this is only",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 20,
+   "he": "גאוה שמראה בעצמו שיכול לכוין לבו:",
+   "literal": "arrogance, that he shows of himself that he can direct his heart.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' קסבר אנינות לילה דרבנן – ואע\"פ",
+   "literal": "Gemara: He holds that aninus of the night is Rabbinic – and even though",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה ליל יום המיתה וכתיבא אנינות באורייתא",
+   "literal": "it was the night of the day of death, and aninus is written in the Torah,",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "דכתיב לא אכלתי באוני ממנו (דברים כ״ו:י״ד)",
+   "literal": "as it is written \"I did not eat of it in my aninus\" (Devarim 26:14),",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "ופחות מיום אחד אינו אנינות דילפי רבנן",
+   "literal": "and less than one day is not aninus, for the Rabbanan derive",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "מואחריתה כיום מר קסבר ר\"ג אין לילה",
+   "literal": "from \"and its end like a bitter day,\" Rabban Gamliel holds that the night",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "של אחריו עם היום אלא מדרבנן הוא",
+   "literal": "after it is not with the day except Rabbinically,",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 49,
+   "he": "כשאר ימי האבל וגבי אסטניס לא גזור",
+   "literal": "like the other days of mourning, and regarding a delicate person the Rabbanan did not decree",
+   "note": ""
+  },
+  {
+   "id": "7_0.7",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 49,
+   "to": 56,
+   "he": "בה רבנן פלוגתייהו דתנאי היא בזבחים (ד'",
+   "literal": "on it. It is a dispute of Tannaim in Zevachim",
+   "note": ""
+  },
+  {
+   "id": "7_0.8",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 56,
+   "to": 63,
+   "he": "צט:) באנינות לילה אי מדאורייתא אי מדרבנן:",
+   "literal": "(99b) about aninus of the night, whether from the Torah or Rabbinic.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אין עומדין עליהם בשורה – כשחוזרים מבית",
+   "literal": "One does not stand for them in a row – when they return from the",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הקברות היו עושים שורות סביב האבל ומנחמין",
+   "literal": "cemetery they would make rows around the mourner and comfort",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 19,
+   "he": "אותו ואין שורה פחותה מעשרה:",
+   "literal": "him, and a row is not less than ten.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ברכת אבלים – ברכת רחבה שמברין אותו",
+   "literal": "The berachah of mourners – the berachah of the plaza, for they give him",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "סעודה ראשונה משל אחרים ומברכין שם ברכת",
+   "literal": "the first meal from others, and they recite there the berachah",
+   "note": ""
+  },
+  {
+   "id": "9_1.2",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 14,
+   "to": 22,
+   "he": "אבלים והיא מפורשת בכתובות פרק ראשון (ד' ח.):",
+   "literal": "of mourners, and it is explained in Kesubos, the first perek (8a).",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לאנפילון – בית קטן שלפני טרקלין הגדול:",
+   "literal": "To the anteroom – a small room that is before the great hall.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "נכוים בפושרים – כלומר סבור הייתי שתבינו",
+   "literal": "Scalded with lukewarm water – that is to say, I thought that you would understand",
+   "note": ""
+  },
+  {
+   "id": "10_1.1",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 7,
+   "to": 16,
+   "he": "דבר ברמז מועט שראיתם אותי סר מעליכם ליכנס לאנפילון:",
+   "literal": "the matter with a small hint, when you saw me withdraw from you to enter the anteroom.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "הוי – לשון גניחה וצעקה:",
+   "literal": "Woe – an expression of groaning and crying out.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "אין קורין אבות – לישראל:",
+   "literal": "One does not call \"fathers\" – for Yisrael.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "אלא לשלשה – אברהם יצחק ויעקב לאפוקי שבטים:",
+   "literal": "Except for three – Avraham, Yitzchak and Yaakov, to exclude the tribes.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אלא לארבע – שרה רבקה רחל ולאה:",
+   "literal": "Except for four – Sarah, Rivkah, Rachel and Leah.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אבא פלוני אמא פלונית – לא בבניהם",
+   "literal": "Abba so-and-so, Imma so-and-so – it does not say about their children,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "קאמר אלא בשאר בני אדם כעין שאנו",
+   "literal": "but about other people, like what we",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "קורין עכשיו מר פלוני מרת פלונית כך",
+   "literal": "call now \"Mar so-and-so,\" \"Maras so-and-so\"; so",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "היו רגילין לומר אבא פלוני ואמא פלונית:",
+   "literal": "they were accustomed to say \"Abba so-and-so\" and \"Imma so-and-so.\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 6,
+   "he": "כן אברכך – וכמו חלב ודשן.",
+   "literal": "\"So I will bless You\" – and \"as with fat and richness.\"",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 6,
+   "to": 10,
+   "he": "תרי קראי דסמיכי להדדי:",
+   "literal": "Two verses that are adjacent to each other.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "רננות – שתים:",
+   "literal": "Rejoicings – two.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "בפורינו – בגורלנו:",
+   "literal": "In our lot – in our portion.",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 9,
+   "he": "אחרית ותקוה – שתהא אחריתנו טובה ונראה מה שקוינו:",
+   "literal": "An end and hope – that our end be good and we see what we hoped for.",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 4,
+   "he": "ותקננו – לשון תקון:",
+   "literal": "And establish us – an expression of setting right.",
+   "note": ""
+  },
+  {
+   "id": "17_3.0",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ונשכים ונמצא יחול לבבנו ליראה את שמך",
+   "literal": "And may we rise early and find our heart hoping to fear Your Name",
+   "note": ""
+  },
+  {
+   "id": "17_3.1",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "– שלא יתגבר עלינו יצר הרע בהרהור",
+   "literal": "– that the yetzer hara not overpower us with thoughts",
+   "note": ""
+  },
+  {
+   "id": "17_3.2",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "הלילה לסור מאחריך ביום אלא כשנשכים בכל",
+   "literal": "of the night to turn away from You by day, but when we rise early every",
+   "note": ""
+  },
+  {
+   "id": "17_3.3",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 21,
+   "to": 26,
+   "he": "בקר נמצא לבבנו מייחל לך:",
+   "literal": "morning we find our heart hoping to You.",
+   "note": ""
+  },
+  {
+   "id": "17_4.0",
+   "unit": "17_4",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ותבא לפניך קורת נפשנו – כלומר ספוק",
+   "literal": "And may the satisfaction of our soul come before You – that is to say, the supply",
+   "note": ""
+  },
+  {
+   "id": "17_4.1",
+   "unit": "17_4",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "צרכנו וקורת רוחנו:",
+   "literal": "of our needs and the satisfaction of our spirit.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "ותביט ברעתנו – תדע ותתן לבך ברעה הבאה עלינו:",
+   "literal": "And look at our evil – know and set Your heart to the evil that comes upon us.",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "מעזי פנים – שלא יתגרו בי:",
+   "literal": "From brazen men – that they not provoke me.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "ומעזות פנים – שלא יוציאו עלי לעז ממזרות:",
+   "literal": "And from brazen women – that they not spread a slander of mamzerus upon me.",
+   "note": ""
+  },
+  {
+   "id": "22_2.0",
+   "unit": "22_2",
+   "seg": 22,
+   "from": 0,
+   "to": 6,
+   "he": "שאינו בן ברית – שאינו מהול:",
+   "literal": "Who is not a son of the covenant – who is not circumcised.",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ואע\"ג דקיימי קצוצי עליה דרבי – שהיו",
+   "literal": "And even though the officers stand over Rebbi – for there were",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 16,
+   "he": "שוטרים עומדין במצות אנטונינוס להכות ולהנקם בכל העומדים עליו:",
+   "literal": "officers standing by order of Antoninus to strike and take vengeance on all who stand against him.",
+   "note": ""
+  }
+ ]
+}

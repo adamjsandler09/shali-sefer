@@ -1,0 +1,464 @@
+{
+ "ref": "Genesis 14",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי בימי אמרפל מלךשנער אריוך מלך אלסר",
+   "literal": "And it was in the days of Amrafel king of Shinar, Aryoch king of Ellasar,",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "כדרלעמר מלך עילם ותדעל מלך גוים",
+   "literal": "Kedorlaomer king of Eilam, and Tidal king of Goyim,",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "עשו מלחמה אתברע מלך סדם ואתברשע מלך",
+   "literal": "they made war with Bera king of Sedom, and with Birsha king",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "עמרה שנאב  מלך אדמה ושמאבר מלך",
+   "literal": "of Amorah, Shinav king of Admah, and Shemever king",
+   "note": ""
+  },
+  {
+   "id": "1.2",
+   "unit": "1",
+   "seg": 1,
+   "from": 14,
+   "to": 19,
+   "he": "(צביים) [צבוים] ומלך בלע היאצער",
+   "literal": "of Tzevoyim, and the king of Bela, which is Tzoar.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כלאלה חברו אלעמק השדים הוא ים המלח",
+   "literal": "All these joined together at the valley of Siddim, which is the Salt Sea.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "שתים עשרה שנה עבדו אתכדרלעמר ושלשעשרה שנה מרדו",
+   "literal": "Twelve years they served Kedorlaomer, and thirteen years they rebelled.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ובארבע עשרה שנה בא כדרלעמר והמלכים אשר",
+   "literal": "And in the fourteenth year came Kedorlaomer and the kings who were",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אתו ויכו אתרפאים בעשתרת קרנים ואתהזוזים בהם",
+   "literal": "with him, and they struck the Refaim in Ashteros Karnayim, and the Zuzim in Ham,",
+   "note": ""
+  },
+  {
+   "id": "4.2",
+   "unit": "4",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "ואת האימים בשוה קריתים",
+   "literal": "and the Eimim in Shaveh Kiryasayim,",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "ואתהחרי בהררם שעיר עד איל פארן אשר עלהמדבר",
+   "literal": "and the Chori in their mountain Seir, until Eil Paran which is by the wilderness.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וישבו ויבאו אלעין משפט הוא קדש ויכו",
+   "literal": "And they returned and came to Ein Mishpat, which is Kadesh, and they struck",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "אתכלשדה העמלקי וגם אתהאמרי הישב בחצצן תמר",
+   "literal": "all the field of the Amaleki, and also the Emori who dwelt in Chatzatzon Tamar.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא מלךסדם ומלך עמרה ומלך אדמה ומלך",
+   "literal": "And the king of Sedom went out, and the king of Amorah, and the king of Admah, and the king",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "(צביים) [צבוים] ומלך בלע הואצער ויערכו אתם",
+   "literal": "of Tzevoyim, and the king of Bela, which is Tzoar, and they arrayed with them",
+   "note": ""
+  },
+  {
+   "id": "7.2",
+   "unit": "7",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "מלחמה בעמק השדים",
+   "literal": "war in the valley of Siddim,",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "את כדרלעמר מלך עילם ותדעל מלך גוים",
+   "literal": "with Kedorlaomer king of Eilam, and Tidal king of Goyim,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 16,
+   "he": "ואמרפל מלך שנער ואריוך מלך אלסר ארבעה מלכים אתהחמשה",
+   "literal": "and Amrafel king of Shinar, and Aryoch king of Ellasar; four kings against the five.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ועמק השדים בארת בארת חמר וינסו מלךסדם",
+   "literal": "And the valley of Siddim was pits, pits of tar; and the king of Sedom fled",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "ועמרה ויפלושמה והנשארים הרה נסו",
+   "literal": "and of Amorah, and they fell there, and those who remained fled to the mountain.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "ויקחו אתכלרכש סדם ועמרה ואתכלאכלם וילכו",
+   "literal": "And they took all the possessions of Sedom and Amorah and all their food, and they went.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "ויקחו אתלוט ואתרכשו בןאחי אברם וילכו והוא ישב בסדם",
+   "literal": "And they took Lot and his possessions, the son of the brother of Avram, and they went; and he was dwelling in Sedom.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויבא הפליט ויגד לאברם העברי והוא שכן",
+   "literal": "And the fugitive came and told Avram the Ivri; and he was dwelling",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "באלני ממרא האמרי אחי אשכל ואחי ענר",
+   "literal": "in the plains of Mamre the Emori, the brother of Eshkol and the brother of Aner,",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "והם בעלי בריתאברם",
+   "literal": "and they were masters of the covenant of Avram.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וישמע אברם כי נשבה אחיו וירק אתחניכיו",
+   "literal": "And Avram heard that his brother was taken captive, and he armed his trained men,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 15,
+   "he": "ילידי ביתו שמנה עשר ושלש מאות וירדף עדדן",
+   "literal": "those born of his house, eighteen and three hundred, and he pursued until Dan.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויחלק עליהם  לילה הוא ועבדיו ויכם",
+   "literal": "And he divided himself against them by night, he and his servants, and he struck them",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "וירדפם עדחובה אשר משמאל לדמשק",
+   "literal": "and pursued them until Chovah, which is on the left of Dammesek.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וישב את כלהרכש וגם אתלוט אחיו ורכשו",
+   "literal": "And he brought back all the possessions, and also Lot his brother and his possessions",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 11,
+   "he": "השיב וגם אתהנשים ואתהעם",
+   "literal": "he brought back, and also the women and the people.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויצא מלךסדם לקראתו אחרי שובו מהכות אתכדרלעמר",
+   "literal": "And the king of Sedom went out to meet him, after his return from striking Kedorlaomer",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "ואתהמלכים אשר אתו אלעמק שוה הוא עמק המלך",
+   "literal": "and the kings who were with him, to the valley of Shaveh, which is the valley of the king.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ומלכיצדק מלך שלם הוציא לחם ויין והוא",
+   "literal": "And Malki-Tzedek king of Shalem brought out bread and wine, and he",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "כהן לאל עליון",
+   "literal": "was a kohen to the Most High G-d.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 9,
+   "he": "ויברכהו ויאמר ברוך אברם לאל עליון קנה שמים וארץ",
+   "literal": "And he blessed him and said, Blessed is Avram to the Most High G-d, Acquirer of heavens and earth.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 9,
+   "he": "וברוך אל עליון אשרמגן צריך בידך ויתןלו מעשר מכל",
+   "literal": "And blessed is the Most High G-d who delivered your enemies into your hand; and he gave him a tenth of all.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר מלךסדם אלאברם תןלי הנפש והרכש קחלך",
+   "literal": "And the king of Sedom said to Avram, Give me the souls, and the possessions take for yourself.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברם אלמלך סדם הרמתי ידי אליהוה",
+   "literal": "And Avram said to the king of Sedom, I have lifted my hand to Hashem,",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 12,
+   "he": "אל עליון קנה שמים וארץ",
+   "literal": "the Most High G-d, Acquirer of heavens and earth,",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "אםמחוט ועד שרוךנעל ואםאקח מכלאשרלך ולא תאמר",
+   "literal": "if from a thread and until a shoe strap, and if I will take from all that is yours; and you shall not say,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 10,
+   "he": "אני העשרתי אתאברם",
+   "literal": "I made Avram rich.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "בלעדי רק אשר אכלו הנערים וחלק האנשים",
+   "literal": "Apart from me; only what the lads have eaten, and the portion of the men",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "אשר הלכו אתי ענר אשכל וממרא הם",
+   "literal": "who went with me, Aner, Eshkol, and Mamre, they",
+   "note": ""
+  },
+  {
+   "id": "23.2",
+   "unit": "23",
+   "seg": 23,
+   "from": 14,
+   "to": 17,
+   "he": "יקחו חלקם {ס}",
+   "literal": "shall take their portion.",
+   "note": ""
+  }
+ ]
+}

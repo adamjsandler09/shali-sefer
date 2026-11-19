@@ -1,0 +1,514 @@
+{
+ "ref": "Rashi on Berakhot 28a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "מעברין לך – יורידוך מן הנשיאות בשביל אחר:",
+   "literal": "They will remove you – they will bring you down from the Nesius for the sake of another:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג דלמא מעברין לך אמר לה יומא",
+   "literal": "This is the reading: \"perhaps they will remove you\"; she said to him: one day",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 15,
+   "he": "חדא בכסא דמוקרא ולמחר ליתבר ול\"ג מעלין בקדש:",
+   "literal": "with a precious cup and tomorrow let it break; and we do not read \"they raise up in holiness\":",
+   "note": ""
+  },
+  {
+   "id": "0_2.0",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כסא דמוקרא – כוס זכוכית יקרה שקורין",
+   "literal": "A precious cup – a precious glass cup that they call",
+   "note": ""
+  },
+  {
+   "id": "0_2.1",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "לה בלשון ישמעאל ערקי\"א ואומרים בני אדם",
+   "literal": "in the language of Yishmael arkiya, and people say",
+   "note": ""
+  },
+  {
+   "id": "0_2.2",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "במשל הדיוט יום אחד ישתמש בו בעליו",
+   "literal": "in a common proverb: one day its owner will use it",
+   "note": ""
+  },
+  {
+   "id": "0_2.3",
+   "unit": "0_2",
+   "seg": 0,
+   "from": 21,
+   "to": 26,
+   "he": "ויתכבד בו ואם ישבר ישבר:",
+   "literal": "and be honored by it, and if it breaks, let it break:",
+   "note": ""
+  },
+  {
+   "id": "0_3.0",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לית לך חיורתא – אין לך שערות",
+   "literal": "You do not have white – you do not have hairs,",
+   "note": ""
+  },
+  {
+   "id": "0_3.1",
+   "unit": "0_3",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "לבנות של זקנה ונאה לדרשן להיות זקן:",
+   "literal": "white ones of old age, and it is fitting for a preacher to be old:",
+   "note": ""
+  },
+  {
+   "id": "0_4.0",
+   "unit": "0_4",
+   "seg": 0,
+   "from": 0,
+   "to": 8,
+   "he": "י\"ח דרי חיורתא – י\"ח שורות של זקנה:",
+   "literal": "Eighteen rows of white – eighteen rows of old age:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "קא חלשא דעתיה דר\"ג – כשראה שנתוספו",
+   "literal": "The mind of Rabban Gamliel was weakened – when he saw that there were added",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "היום תלמידים רבים והיה דואג שלא יענש",
+   "literal": "today many students, and he was worried lest he be punished",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 18,
+   "he": "במה שמנעם בימיו מלבא:",
+   "literal": "for having prevented them in his days from coming:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "דמליין קטמא – כלומר אף אלו אינם ראויים:",
+   "literal": "That are filled with ashes – that is to say, these too are not fit:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "תלויה – בספק שלא פירשוה מתוך שרבו",
+   "literal": "Hung – in doubt, that they had not explained it, until there increased",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "התלמידים רב החדוד והפלפול:",
+   "literal": "the students, much sharpness and pilpul:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "לאשיתא דביתיה דמשחרן – כותלי ביתו של",
+   "literal": "The walls of his house that are blackened – the walls of the house of",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "ר' יהושע שהיו שחורות:",
+   "literal": "Rabbi Yehoshua that were black:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שפחמי אתה – עושה פחמים וי\"א נפח:",
+   "literal": "That you are a charcoal maker – you make charcoal; and some say a smith:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "נעניתי לך – דברתי למולך יותר מן הראוי:",
+   "literal": "I have spoken against you – I spoke toward you more than is fitting:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "דלביש מדא – הרגיל ללבוש המעיל ילבש",
+   "literal": "That wears the garment – the one accustomed to wear the robe shall wear it,",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "כלומר הרגיל בנשיאות יהיה נשיא:",
+   "literal": "that is to say, the one accustomed to the Nesius shall be Nasi:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מזה בן מזה – כהן בן כהן",
+   "literal": "A sprinkler son of a sprinkler – a kohen son of a kohen",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "יזה את מי חטאת:",
+   "literal": "shall sprinkle the waters of purification:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אפר מקלה – אפר הקלוי בתנורים ובכירות",
+   "literal": "Ash of the oven – ash that is burnt in ovens and stoves,",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "כלומר אפר סתם:",
+   "literal": "that is to say, ordinary ash:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שבת של מי היתה – במסכת חגיגה:",
+   "literal": "Whose Shabbos was it – in Maseches Chagigah:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואותו תלמיד – ששאל תפלת ערבית רשות",
+   "literal": "And that student – who asked whether the Tefillah of Maariv is optional",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "או חובה רשב\"י הוא:",
+   "literal": "or obligatory, was Rabbi Shimon bar Yochai:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "ונקרא פושע – המאחר כ\"כ:",
+   "literal": "And he is called a sinner – one who delays so much:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "מתפלל של מנחה – מאחר שהגיע זמנה",
+   "literal": "He prays that of Minchah – since its time has arrived,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 16,
+   "he": "כדי להקדימה בתחלת זמנה שלא יקרא פושע גם עליה:",
+   "literal": "in order to bring it early at the beginning of its time, so that he not be called a sinner on it too:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ואח\"כ של מוספין – הואיל ואיחר זמנה",
+   "literal": "And afterward that of Mussaf – since he delayed its time,",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 16,
+   "he": "אינו עובר דהא אמרי רבנן ושל מוספים כל היום:",
+   "literal": "he does not transgress, for the Rabbanan said: and that of Mussaf all the day:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "שזו מצוה עוברת – ר' יהודה לטעמיה",
+   "literal": "For this is a passing mitzvah – Rabbi Yehuda follows his reasoning,",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "דאמר עד שבע שעות ותו לא:",
+   "literal": "who said until seven hours and no more:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "כי חלפי רבנן – תלמידים היוצאים מבית ר' נתן:",
+   "literal": "When the Rabbanan passed by – students going out from the house of Rabbi Nasan:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מאן אמר הלכה בי מדרשא – מי",
+   "literal": "Who said the halachah in the beis midrash – who",
+   "note": ""
+  },
+  {
+   "id": "15_1.1",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "מבני הישיבה אמר בבית המדרש שהלכה כר' יהודה:",
+   "literal": "of the members of the yeshivah said in the beis midrash that the halachah is like Rabbi Yehuda:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "חדא היא לך או חדת היא לך",
+   "literal": "Is it one to you or is it new to you",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "– אחת היא לך שלא למדת דבר",
+   "literal": "– is it one to you, that you did not learn a thing",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "משמו של ר' יוחנן אלא זו בלבד",
+   "literal": "in the name of Rabbi Yochanan but this alone,",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "לכך חביבה היא לך או חדשה היא",
+   "literal": "therefore it is beloved to you; or is it new",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 28,
+   "to": 35,
+   "he": "לך שהיית סבור שאחד מן האחרים אמרה:",
+   "literal": "to you, that you thought that one of the others said it:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ה\"ג א\"ל חדת היא לי דמספקא לי",
+   "literal": "This is the reading: he said to him, it is new to me, for I was in doubt",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "בר' יהושע בן לוי – סבור הייתי",
+   "literal": "about Rabbi Yehoshua ben Levi – I thought",
+   "note": ""
+  },
+  {
+   "id": "16_1.2",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 14,
+   "to": 19,
+   "he": "שרבי יהושע בן לוי אמרה:",
+   "literal": "that Rabbi Yehoshua ben Levi said it:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "אמר ריב\"ל גרסי' ול\"ג דאמר:",
+   "literal": "\"Rabbi Yehoshua ben Levi said\" we read, and we do not read \"who said\":",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ממועד – מחמת שהעבירו מועדי התפלות וחגים",
+   "literal": "\"From the appointed time\" – because they passed the appointed times of the Tefillos, the festivals",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 11,
+   "he": "יהיו נוגים ואסופים וכלים:",
+   "literal": "will be grieving and gathered and finished:",
+   "note": ""
+  }
+ ]
+}

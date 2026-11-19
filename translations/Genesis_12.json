@@ -1,0 +1,384 @@
+{
+ "ref": "Genesis 12",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלאברם לךלך מארצך וממולדתך ומבית",
+   "literal": "And Hashem said to Avram, Go for yourself from your land and from your birthplace and from the house",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "אביך אלהארץ אשר אראך",
+   "literal": "of your father, to the land which I will show you.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "ואעשך לגוי גדול ואברכך ואגדלה שמך והיה ברכה",
+   "literal": "And I will make you into a great nation, and I will bless you, and I will make great your name, and be a blessing.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 9,
+   "he": "ואברכה מברכיך ומקללך אאר ונברכו בך כל משפחת האדמה",
+   "literal": "And I will bless those who bless you, and the one who curses you I will curse; and in you shall be blessed all the families of the ground.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וילך אברם כאשר דבר אליו יהוה וילך",
+   "literal": "And Avram went as Hashem had spoken to him, and went",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 16,
+   "he": "אתו לוט ואברם בןחמש שנים ושבעים שנה בצאתו מחרן",
+   "literal": "with him Lot; and Avram was a son of five years and seventy years when he went out from Charan.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח אברם אתשרי אשתו ואתלוט בןאחיו ואתכלרכושם",
+   "literal": "And Avram took Sarai his wife and Lot his brother's son and all their possessions",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "אשר רכשו ואתהנפש אשרעשו בחרן ויצאו ללכת",
+   "literal": "which they had acquired, and the souls which they had made in Charan, and they went out to go",
+   "note": ""
+  },
+  {
+   "id": "4.2",
+   "unit": "4",
+   "seg": 4,
+   "from": 14,
+   "to": 19,
+   "he": "ארצה כנען ויבאו ארצה כנען",
+   "literal": "to the land of Canaan, and they came to the land of Canaan.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויעבר אברם בארץ עד מקום שכם עד",
+   "literal": "And Avram passed through the land until the place of Shechem, until",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "אלון מורה והכנעני אז בארץ",
+   "literal": "Elon Moreh; and the Canaani was then in the land.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "וירא יהוה אלאברם ויאמר לזרעך אתן אתהארץ",
+   "literal": "And Hashem appeared to Avram and said, To your seed I will give this",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "הזאת ויבן שם מזבח ליהוה הנראה אליו",
+   "literal": "land; and he built there an altar to Hashem who appeared to him.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויעתק משם ההרה מקדם לביתאל ויט אהלה",
+   "literal": "And he moved from there to the mountain east of Beis El, and he pitched his tent,",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "ביתאל מים והעי מקדם ויבןשם מזבח ליהוה",
+   "literal": "Beis El on the west and the Ai on the east; and he built there an altar to Hashem,",
+   "note": ""
+  },
+  {
+   "id": "7.2",
+   "unit": "7",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "ויקרא בשם יהוה",
+   "literal": "and he called in the name of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ויסע אברם הלוך ונסוע הנגבה {פ}",
+   "literal": "And Avram traveled, going and traveling toward the south.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי רעב בארץ וירד אברם מצרימה לגור",
+   "literal": "And there was a famine in the land, and Avram went down to Mitzrayim to sojourn",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "שם כיכבד הרעב בארץ",
+   "literal": "there, for the famine was heavy in the land.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כאשר הקריב לבוא מצרימה ויאמר אלשרי",
+   "literal": "And it was when he came near to come to Mitzrayim, and he said to Sarai",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "אשתו הנהנא ידעתי כי אשה יפתמראה את",
+   "literal": "his wife, Behold now, I know that a woman fair of appearance are you.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "והיה כייראו אתך המצרים ואמרו אשתו זאת",
+   "literal": "And it will be when the Mitzrim see you, and they will say, This is his wife,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "והרגו אתי ואתך יחיו",
+   "literal": "and they will kill me, and you they will keep alive.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "אמרינא אחתי את למען ייטבלי בעבורך וחיתה נפשי בגללך",
+   "literal": "Say, please, you are my sister, so that it may be good for me for your sake, and my soul will live because of you.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי כבוא אברם מצרימה ויראו המצרים אתהאשה",
+   "literal": "And it was when Avram came to Mitzrayim, and the Mitzrim saw the woman,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "כייפה הוא מאד",
+   "literal": "that she was very fair.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויראו אתה שרי פרעה ויהללו אתה אלפרעה",
+   "literal": "And the officers of Paroh saw her, and they praised her to Paroh,",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "ותקח האשה בית פרעה",
+   "literal": "and the woman was taken to the house of Paroh.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ולאברם היטיב בעבורה ויהילו צאןובקר וחמרים ועבדים",
+   "literal": "And to Avram he did good for her sake, and he had flock and cattle and donkeys and servants",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "ושפחת ואתנת וגמלים",
+   "literal": "and maidservants and she-donkeys and camels.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "וינגע יהוה  אתפרעה נגעים גדלים ואתביתו",
+   "literal": "And Hashem afflicted Paroh with great afflictions, and his house,",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 11,
+   "he": "עלדבר שרי אשת אברם",
+   "literal": "on account of Sarai, the wife of Avram.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויקרא פרעה לאברם ויאמר מהזאת עשית לי",
+   "literal": "And Paroh called to Avram and said, What is this you have done to me?",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 13,
+   "he": "למה לאהגדת לי כי אשתך הוא",
+   "literal": "Why did you not tell me that she is your wife?",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "למה אמרת אחתי הוא ואקח אתה לי",
+   "literal": "Why did you say, She is my sister, and I took her for me",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 13,
+   "he": "לאשה ועתה הנה אשתך קח ולך",
+   "literal": "for a wife? And now, behold your wife; take and go.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "ויצו עליו פרעה אנשים וישלחו אתו ואתאשתו ואתכלאשרלו",
+   "literal": "And Paroh commanded men concerning him, and they sent him away, and his wife, and all that he had.",
+   "note": ""
+  }
+ ]
+}

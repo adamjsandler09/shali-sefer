@@ -1,0 +1,324 @@
+{
+ "ref": "Genesis 13",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ויעל אברם ממצרים הוא ואשתו וכלאשרלו ולוט עמו הנגבה",
+   "literal": "And Avram went up from Mitzrayim, he and his wife and all that he had, and Lot with him, toward the south.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 6,
+   "he": "ואברם כבד מאד במקנה בכסף ובזהב",
+   "literal": "And Avram was very heavy with cattle, with silver and with gold.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "וילך למסעיו מנגב ועדביתאל עדהמקום אשרהיה שם",
+   "literal": "And he went on his journeys from the south and until Beis El, until the place where had been there",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "אהלה בתחלה בין ביתאל ובין העי",
+   "literal": "his tent at the beginning, between Beis El and between the Ai,",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אלמקום המזבח אשרעשה שם בראשנה ויקרא שם",
+   "literal": "to the place of the altar which he had made there at first; and called there",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "אברם בשם יהוה",
+   "literal": "Avram in the name of Hashem.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 6,
+   "he": "וגםללוט ההלך אתאברם היה צאןובקר ואהלים",
+   "literal": "And also to Lot, who went with Avram, there were flock and cattle and tents.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ולאנשא אתם הארץ לשבת יחדו כיהיה רכושם",
+   "literal": "And the land did not bear them to dwell together, for their possessions were",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "רב ולא יכלו לשבת יחדו",
+   "literal": "great, and they could not dwell together.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיריב בין רעי מקנהאברם ובין רעי מקנהלוט",
+   "literal": "And there was a quarrel between the herdsmen of the cattle of Avram and between the herdsmen of the cattle of Lot;",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "והכנעני והפרזי אז ישב בארץ",
+   "literal": "and the Canaani and the Perizzi then dwelt in the land.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברם אללוט אלנא תהי מריבה ביני",
+   "literal": "And Avram said to Lot, Let there not be, please, a quarrel between me",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "ובינך ובין רעי ובין רעיך כיאנשים אחים אנחנו",
+   "literal": "and between you, and between my herdsmen and between your herdsmen, for men brothers are we.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "הלא כלהארץ לפניך הפרד נא מעלי אםהשמאל",
+   "literal": "Is not all the land before you? Separate, please, from me; if the left,",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "ואימנה ואםהימין ואשמאילה",
+   "literal": "then I will go right, and if the right, then I will go left.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וישאלוט אתעיניו וירא אתכלככר הירדן כי כלה",
+   "literal": "And Lot lifted his eyes and saw all the plain of the Yarden, that all of it",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "משקה לפני  שחת יהוה אתסדם ואתעמרה",
+   "literal": "was well watered, before Hashem destroyed Sedom and Amorah,",
+   "note": ""
+  },
+  {
+   "id": "9.2",
+   "unit": "9",
+   "seg": 9,
+   "from": 14,
+   "to": 19,
+   "he": "כגןיהוה כארץ מצרים באכה צער",
+   "literal": "like the garden of Hashem, like the land of Mitzrayim, as you come to Tzoar.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויבחרלו לוט את כלככר הירדן ויסע לוט",
+   "literal": "And Lot chose for himself all the plain of the Yarden, and Lot traveled",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 12,
+   "he": "מקדם ויפרדו איש מעל אחיו",
+   "literal": "from the east, and they separated, each man from his brother.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 9,
+   "he": "אברם ישב בארץכנען ולוט ישב בערי הככר ויאהל עדסדם",
+   "literal": "Avram dwelt in the land of Canaan, and Lot dwelt in the cities of the plain, and he pitched tent until Sedom.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "ואנשי סדם רעים וחטאים ליהוה מאד",
+   "literal": "And the men of Sedom were evil and sinners to Hashem, very.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ויהוה אמר אלאברם אחרי הפרדלוט מעמו שא",
+   "literal": "And Hashem said to Avram, after Lot separated from with him, Lift,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "נא עיניך וראה מןהמקום אשראתה שם צפנה",
+   "literal": "please, your eyes and see, from the place where you are there, northward",
+   "note": ""
+  },
+  {
+   "id": "13.2",
+   "unit": "13",
+   "seg": 13,
+   "from": 14,
+   "to": 17,
+   "he": "ונגבה וקדמה וימה",
+   "literal": "and southward and eastward and westward.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "כי אתכלהארץ אשראתה ראה לך אתננה ולזרעך עדעולם",
+   "literal": "For all the land which you see, to you I will give it, and to your seed until forever.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ושמתי אתזרעך כעפר הארץ אשר  אםיוכל",
+   "literal": "And I will make your seed like the dust of the earth, so that if can",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "איש למנות אתעפר הארץ גםזרעך ימנה",
+   "literal": "a man count the dust of the earth, also your seed will be counted.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "קום התהלך בארץ לארכה ולרחבה כי לך אתננה",
+   "literal": "Arise, walk about in the land, to its length and to its width, for to you I will give it.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויאהל אברם ויבא וישב באלני ממרא אשר",
+   "literal": "And Avram pitched tent, and he came and dwelt in the plains of Mamre which are",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 12,
+   "he": "בחברון ויבןשם מזבח ליהוה {פ}",
+   "literal": "in Chevron, and he built there an altar to Hashem.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "ref": "Rashi on Berakhot 50b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ולא אמרן אלא דלא אקדימו הנך –",
+   "literal": "And we only said this where those had not first –",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "חבורות שפרשו אלו מהן ואזמון עלייהו דהני",
+   "literal": "the groups from which these separated – made a zimun on these;",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "כגון אם היו ארבעה בכל חבורה ונשאר",
+   "literal": "for example, if there were four in each group, and there remained",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "בכל אחת כדי זימון והפורשים הללו היו",
+   "literal": "in each one enough for a zimun, and these who separated",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 36,
+   "he": "צריכים לצאת לשוק קודם שגמרו החבורות את סעודתם:",
+   "literal": "needed to go out to the market before the groups finished their meal.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אבל אזמון עלייהו – דהני כגון שנצטרפו",
+   "literal": "But if they made a zimun on them – on these; for example, these joined",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אלו עמהם לזימון כדאמ' לעיל קורין לו",
+   "literal": "with them for zimun, as it says above: they call him",
+   "note": ""
+  },
+  {
+   "id": "0_1.2",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "ומזמנים עליו וברכו החבורות ואלו לא היו",
+   "literal": "and make a zimun over him, and the groups blessed, and these were not",
+   "note": ""
+  },
+  {
+   "id": "0_1.3",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "שם אלא כדי נברך וברוך הוא ועכשיו",
+   "literal": "there except long enough for \"Nevarech\" and \"Baruch Hu\", and now",
+   "note": ""
+  },
+  {
+   "id": "0_1.4",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "הם באים לברך לא מזמני דפרח מינייהו",
+   "literal": "they come to bless, they do not make a zimun, for there flew away from them",
+   "note": ""
+  },
+  {
+   "id": "0_1.5",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 35,
+   "to": 41,
+   "he": "חובת זימון ותו לא הדר עלייהו:",
+   "literal": "the obligation of zimun and it does not return to them again.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "מטה – טמאה שנגנבה חציה:",
+   "literal": "A bed – that is tamei, half of which was stolen.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אלמא כיון דפלגוה – פקע שם מטה",
+   "literal": "Evidently, since they divided it – the name \"bed\" ceased",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "מינה ושם טומאה אע\"ג דהדר הדרוה והרי",
+   "literal": "from it, and the name of tumah; even though they went back and restored it and it",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "היא מטה לא הדרה טומאתה הכא נמי",
+   "literal": "is a bed, its tumah does not return. Here too,",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "כיון דפקע שם שלשה מינייהו בהפרדם ושם",
+   "literal": "since the name \"three\" ceased from them when they separated, and the name",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "זימון ע\"י שזימנו הראשונים עליהם אע\"ג דהדרי",
+   "literal": "of zimun through the first ones having made a zimun on them, even though they return",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "לכלל שם שלשה לא הדרי לכלל זימון",
+   "literal": "to the category of the name \"three\", they do not return to the category of zimun.",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "אבל כי לא אזמון לא פקע חובת",
+   "literal": "But when they did not make a zimun, the obligation of",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 54,
+   "he": "זימון מהן אף לפי פרידתם:",
+   "literal": "zimun does not cease from them even upon their separating.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אם יש שמש ביניהם – שמשמש לשתיהם:",
+   "literal": "If there is an attendant between them – who serves both of them.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "שמש מצרפן – אע\"פ שאין אלו רואין",
+   "literal": "The attendant joins them – even though these do not see",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "את אלו כגון יריעה פרוסה ביניהם:",
+   "literal": "those, for example a curtain spread between them.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אין מברכין עליו ב\"פ הגפן – לפי",
+   "literal": "One does not bless over it \"Borei pri hagafen\" – because",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "שהיה יינם חזק מאד ואין ראוי לשתיה",
+   "literal": "their wine was very strong and not fit for drinking",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "בלא מים הלכך אכתי לא אשתני למעליותא",
+   "literal": "without water; therefore it has not yet changed for the better",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "ולא זז מברכתו הראשונה והרי הוא כענבים",
+   "literal": "and has not moved from its first bracha, and it is like grapes,",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 31,
+   "he": "וברכתו ב\"פ העץ:",
+   "literal": "and its bracha is \"Borei pri ha'etz\".",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ונוטלין ממנו לידים – דשם מים עליו",
+   "literal": "And one washes the hands with it – for the name \"water\" is on it,",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "דמי פירות בעלמא מקרי:",
+   "literal": "for it is merely called fruit juice.",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "משנתן לתוכו מים – שם יין עליו",
+   "literal": "Once he put water into it – the name \"wine\" is on it,",
+   "note": ""
+  },
+  {
+   "id": "4_2.1",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "ואין נוטלין אלא במים.",
+   "literal": "and one washes only with water.",
+   "note": ""
+  },
+  {
+   "id": "4_2.2",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 11,
+   "to": 18,
+   "he": "לשון אחר הכי גרסי' יין עד שלא",
+   "literal": "Another version: this is the reading: Wine, before",
+   "note": ""
+  },
+  {
+   "id": "4_2.3",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 18,
+   "to": 25,
+   "he": "נתן לתוכו מים מברכין עליו ב\"פ העץ",
+   "literal": "he put water into it, one blesses over it \"Borei pri ha'etz\"",
+   "note": ""
+  },
+  {
+   "id": "4_2.4",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 25,
+   "to": 32,
+   "he": "ואין נוטלין הימנו לידים משנתן לתוכו מים",
+   "literal": "and one does not wash the hands with it; once he put water into it,",
+   "note": ""
+  },
+  {
+   "id": "4_2.5",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 32,
+   "to": 39,
+   "he": "מברכין עליו בורא פרי הגפן ונוטלין הימנו",
+   "literal": "one blesses over it \"Borei pri hagafen\" and one washes with it",
+   "note": ""
+  },
+  {
+   "id": "4_2.6",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 39,
+   "to": 46,
+   "he": "לידים דברי רבי אליעזר וחכ\"א בין כך",
+   "literal": "the hands – the words of Rabbi Eliezer. And the Sages say: whether this way",
+   "note": ""
+  },
+  {
+   "id": "4_2.7",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 46,
+   "to": 53,
+   "he": "ובין כך מברכין עליו ב\"פ הגפן ואין",
+   "literal": "or that way one blesses over it \"Borei pri hagafen\" and one does not",
+   "note": ""
+  },
+  {
+   "id": "4_2.8",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 53,
+   "to": 60,
+   "he": "נוטלין ממנו לידים וטעמייהו דרבנן משום הפסד",
+   "literal": "wash the hands with it; and the reason of the Rabbanan is because of waste",
+   "note": ""
+  },
+  {
+   "id": "4_2.9",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 60,
+   "to": 67,
+   "he": "אוכלין כך מצאתי בהלכות גדולות אצל קידוש",
+   "literal": "of food. So I found in the Halachos Gedolos regarding Kiddush",
+   "note": ""
+  },
+  {
+   "id": "4_2.10",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 67,
+   "to": 74,
+   "he": "והבדלה ובדקתי בתוספתא ולא גרסינן בה הכי",
+   "literal": "and Havdalah; and I checked in the Tosefta and we do not read it so there,",
+   "note": ""
+  },
+  {
+   "id": "4_2.11",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 74,
+   "to": 78,
+   "he": "אלא כמו שהוא בספרים:",
+   "literal": "but rather as it is in the books.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "כר\"א – דאמר נוטלין הימנו לידים ולא",
+   "literal": "Like Rabbi Eliezer – who said one washes the hands with it and is not",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 10,
+   "he": "חייש להפסד אוכלין:",
+   "literal": "concerned about waste of food.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "למאי חזי – לשתיה דמברכין עליו ברכת היין:",
+   "literal": "For what is it fit – for drinking, that one blesses over it the bracha of wine.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "לקורייטי – פיישו\"ן בלע\"ז ובלשון חכמים אנומלית ואלונתית:",
+   "literal": "For koraitei – \"poison\" in the vernacular, and in the language of the Sages anomalin and alontis.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אין מעבירים כוס מלא על הפת –",
+   "literal": "One does not pass a full cup over the bread –",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "שלא ישפך על הפת ותהא הפת בזויה:",
+   "literal": "lest it spill on the bread and the bread be disgraced.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 3,
+   "he": "פתק – זרק:",
+   "literal": "Patak – he threw.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 8,
+   "he": "דסתנא – אמינישטרישו\"ן בלע\"ז מנה של בשר מבושל:",
+   "literal": "Dastana – \"amenistrison\" in the vernacular, a portion of cooked meat.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "מידי דממאיס – שמתמעך בזריקתו כגון תאנים",
+   "literal": "Something that becomes repulsive – that is crushed by its being thrown, such as figs",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "שבשלו כל צרכם ותותים:",
+   "literal": "that ripened fully, and mulberries.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "דלא ממאיס – רמון ואגוז וכל דבר קשה:",
+   "literal": "That does not become repulsive – a pomegranate and a nut and any hard thing.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ממשיכין יין בצנורות – משום סימן טוב",
+   "literal": "One draws wine through pipes – as a good sign,",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "ואין כאן משום בזיון והפסד לפי שמקבלים",
+   "literal": "and there is no issue here of disgrace and waste, since they receive",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 19,
+   "he": "אותו בראש פי הצנור בכלי:",
+   "literal": "it at the mouth of the pipe in a vessel.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 6,
+   "he": "בימות החמה – שאין טיט בדרכים:",
+   "literal": "In the summer days – when there is no mud on the roads.",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אבל לא גלוסקאות – שהרי אף בימות",
+   "literal": "But not rolls – for even in the days",
+   "note": ""
+  },
+  {
+   "id": "11_2.1",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "החמה הן נמאסין בזריקתן:",
+   "literal": "of summer they become repulsive by their being thrown.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 4,
+   "he": "בולען – בלא ברכה:",
+   "literal": "He swallows them – without a bracha.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 5,
+   "he": "פולטן – ומברך וחוזר ואוכלן:",
+   "literal": "He spits them out – and blesses and goes back and eats them.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "משקין – בולען שאי אפשר לסלקן לאחד",
+   "literal": "Liquids – he swallows them, for it is impossible to move them to one",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 12,
+   "he": "מלוגמיו ולברך ולא לפולטם שמפסידן:",
+   "literal": "of his cheeks and bless, and not to spit them out, for he wastes them.",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "פולטן במידי דלא ממאיס – במה שנתנו",
+   "literal": "He spits them out onto something that is not repulsive – onto that which was placed",
+   "note": ""
+  },
+  {
+   "id": "14_1.1",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "בפיו ויכול לחזור ולאוכלו:",
+   "literal": "in his mouth, and he can go back and eat it.",
+   "note": ""
+  }
+ ]
+}

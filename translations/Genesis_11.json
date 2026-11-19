@@ -1,0 +1,544 @@
+{
+ "ref": "Genesis 11",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "ויהי כלהארץ שפה אחת ודברים אחדים",
+   "literal": "And all the earth was of one language and of united words.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 9,
+   "he": "ויהי בנסעם מקדם וימצאו בקעה בארץ שנער וישבו שם",
+   "literal": "And it was when they traveled from the east, and they found a valley in the land of Shinar, and they settled there.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו איש אלרעהו הבה נלבנה לבנים ונשרפה",
+   "literal": "And they said, each man to his fellow, Come, let us make bricks and burn them",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 16,
+   "he": "לשרפה ותהי להם הלבנה לאבן והחמר היה להם לחמר",
+   "literal": "for burning; and the brick was to them for stone, and the clay was to them for mortar.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמרו הבה  נבנהלנו עיר ומגדל וראשו",
+   "literal": "And they said, Come, let us build for ourselves a city and a tower, and its top",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "בשמים ונעשהלנו שם פןנפוץ עלפני כלהארץ",
+   "literal": "in the heavens, and let us make for ourselves a name, lest we be scattered upon the face of all the earth.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 9,
+   "he": "וירד יהוה לראת אתהעיר ואתהמגדל אשר בנו בני האדם",
+   "literal": "And Hashem went down to see the city and the tower which the sons of man had built.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה הן עם אחד ושפה אחת",
+   "literal": "And Hashem said, Behold, one people and one language",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לכלם וזה החלם לעשות ועתה לאיבצר מהם",
+   "literal": "to all of them, and this is what they begin to do; and now, nothing will be withheld from them",
+   "note": ""
+  },
+  {
+   "id": "5.2",
+   "unit": "5",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "כל אשר יזמו לעשות",
+   "literal": "of all that they plot to do.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הבה נרדה ונבלה שם שפתם אשר לא",
+   "literal": "Come, let Us go down and confuse there their language, so that they will not",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "ישמעו איש שפת רעהו",
+   "literal": "understand, each man, the language of his fellow.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 9,
+   "he": "ויפץ יהוה אתם משם עלפני כלהארץ ויחדלו לבנת העיר",
+   "literal": "And Hashem scattered them from there upon the face of all the earth, and they ceased to build the city.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "עלכן קרא שמה בבל כישם בלל יהוה",
+   "literal": "Therefore its name was called Bavel, for there Hashem confused",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "שפת כלהארץ ומשם הפיצם יהוה עלפני כלהארץ {פ}",
+   "literal": "the language of all the earth, and from there Hashem scattered them upon the face of all the earth.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אלה תולדת שם שם בןמאת שנה ויולד",
+   "literal": "These are the generations of Shem: Shem was a son of a hundred years, and he begot",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "אתארפכשד שנתים אחר המבול",
+   "literal": "Arpachshad two years after the flood.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויחישם אחרי הולידו אתארפכשד חמש מאות שנה",
+   "literal": "And Shem lived after he begot Arpachshad five hundred years,",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "ויולד בנים ובנות {ס}",
+   "literal": "and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "וארפכשד חי חמש ושלשים שנה ויולד אתשלח",
+   "literal": "And Arpachshad lived five and thirty years, and he begot Shelach.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי ארפכשד אחרי הולידו אתשלח שלש שנים",
+   "literal": "And Arpachshad lived after he begot Shelach three years",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "וארבע מאות שנה ויולד בנים ובנות {ס}",
+   "literal": "and four hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 6,
+   "he": "ושלח חי שלשים שנה ויולד אתעבר",
+   "literal": "And Shelach lived thirty years, and he begot Ever.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויחישלח אחרי הולידו אתעבר שלש שנים וארבע",
+   "literal": "And Shelach lived after he begot Ever three years and four",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "מאות שנה ויולד בנים ובנות {ס}",
+   "literal": "hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "ויחיעבר ארבע ושלשים שנה ויולד אתפלג",
+   "literal": "And Ever lived four and thirty years, and he begot Peleg.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויחיעבר אחרי הולידו אתפלג שלשים שנה וארבע",
+   "literal": "And Ever lived after he begot Peleg thirty years and four",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "מאות שנה ויולד בנים ובנות {ס}",
+   "literal": "hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 5,
+   "he": "ויחיפלג שלשים שנה ויולד אתרעו",
+   "literal": "And Peleg lived thirty years, and he begot Reu.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויחיפלג אחרי הולידו אתרעו תשע שנים ומאתים",
+   "literal": "And Peleg lived after he begot Reu nine years and two hundred",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "שנה ויולד בנים ובנות {ס}",
+   "literal": "years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי רעו שתים ושלשים שנה ויולד אתשרוג",
+   "literal": "And Reu lived two and thirty years, and he begot Serug.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי רעו אחרי הולידו אתשרוג שבע שנים",
+   "literal": "And Reu lived after he begot Serug seven years",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 13,
+   "he": "ומאתים שנה ויולד בנים ובנות {ס}",
+   "literal": "and two hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 6,
+   "he": "ויחי שרוג שלשים שנה ויולד אתנחור",
+   "literal": "And Serug lived thirty years, and he begot Nachor.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי שרוג אחרי הולידו אתנחור מאתים שנה",
+   "literal": "And Serug lived after he begot Nachor two hundred years,",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 11,
+   "he": "ויולד בנים ובנות {ס}",
+   "literal": "and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי נחור תשע ועשרים שנה ויולד אתתרח",
+   "literal": "And Nachor lived nine and twenty years, and he begot Terach.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "ויחי נחור אחרי הולידו אתתרח תשעעשרה שנה",
+   "literal": "And Nachor lived after he begot Terach nineteen years",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 13,
+   "he": "ומאת שנה ויולד בנים ובנות {ס}",
+   "literal": "and a hundred years, and he begot sons and daughters.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויחיתרח שבעים שנה ויולד אתאברם אתנחור ואתהרן",
+   "literal": "And Terach lived seventy years, and he begot Avram, Nachor, and Haran.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ואלה תולדת תרח תרח הוליד אתאברם אתנחור",
+   "literal": "And these are the generations of Terach: Terach begot Avram, Nachor,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 11,
+   "he": "ואתהרן והרן הוליד אתלוט",
+   "literal": "and Haran; and Haran begot Lot.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 9,
+   "he": "וימת הרן עלפני תרח אביו בארץ מולדתו באור כשדים",
+   "literal": "And Haran died in the presence of Terach his father, in the land of his birth, in Ur Kasdim.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח אברם ונחור להם נשים שם אשתאברם",
+   "literal": "And Avram and Nachor took for themselves wives; the name of the wife of Avram",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 15,
+   "he": "שרי ושם אשתנחור מלכה בתהרן אבימלכה ואבי יסכה",
+   "literal": "was Sarai, and the name of the wife of Nachor was Milkah, the daughter of Haran, the father of Milkah and the father of Yiskah.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 6,
+   "he": "ותהי שרי עקרה אין לה ולד",
+   "literal": "And Sarai was barren; she had no child.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח תרח אתאברם בנו ואתלוט בןהרן בןבנו",
+   "literal": "And Terach took Avram his son, and Lot the son of Haran, his son's son,",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "ואת שרי כלתו אשת אברם בנו ויצאו",
+   "literal": "and Sarai his daughter-in-law, the wife of Avram his son, and they went out",
+   "note": ""
+  },
+  {
+   "id": "30.2",
+   "unit": "30",
+   "seg": 30,
+   "from": 14,
+   "to": 21,
+   "he": "אתם מאור כשדים ללכת ארצה כנען ויבאו",
+   "literal": "with them from Ur Kasdim to go to the land of Canaan, and they came",
+   "note": ""
+  },
+  {
+   "id": "30.3",
+   "unit": "30",
+   "seg": 30,
+   "from": 21,
+   "to": 24,
+   "he": "עדחרן וישבו שם",
+   "literal": "until Charan, and they settled there.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויהיו ימיתרח חמש שנים ומאתים שנה וימת",
+   "literal": "And the days of Terach were five years and two hundred years, and died",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 10,
+   "he": "תרח בחרן {פ}",
+   "literal": "Terach in Charan.",
+   "note": ""
+  }
+ ]
+}

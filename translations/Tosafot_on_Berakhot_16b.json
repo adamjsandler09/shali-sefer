@@ -1,0 +1,254 @@
+{
+ "ref": "Tosafot on Berakhot 16b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אי הכי מאי איריא בתולה - אי",
+   "literal": "If so, why specifically a virgin – if",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אמרת בשלמא דטעמא משום טרדא שפיר אלא",
+   "literal": "you say granted the reason is because of distraction, fine; but",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "מאחר שהוא תולה הטעם במצוה אלמנה נמי:",
+   "literal": "since he attributes the reason to the mitzvah, a widow too.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אסטניס אני - ואיכא צער אם לא",
+   "literal": "I am delicate – and there is pain if he did not",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "היה רוחץ דאינו אסור לרחוץ בימי אבלו",
+   "literal": "bathe, for it is not forbidden to bathe in the days of his mourning",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "אלא משום תענוג וגם לחוף ראשו אי",
+   "literal": "except because of pleasure; and also to wash his head, if",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "אית ליה ערבוביא ברישיה שרי אפי' תוך",
+   "literal": "he has a disturbance in his head it is permitted even within",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "שבעה וכן התיר רבינו שמואל ליולדת אבלה",
+   "literal": "the seven; and so Rabbeinu Shmuel permitted a woman after childbirth who is a mourner",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "לרחוץ תוך שבעה ולרחוץ נמי בתשעה באב",
+   "literal": "to bathe within the seven, and also to bathe on Tishah b'Av;",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "וכן משמע נמי במס' יומא (ד' עז:)",
+   "literal": "and so it is implied too in Maseches Yoma (77b):",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "מי שיש לו חטטין בראשו סך כדרכו",
+   "literal": "one who has sores on his head anoints in his usual way",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 63,
+   "he": "ביום הכפורים ואינו חושש אע\"ג דסיכה כשתיה",
+   "literal": "on Yom Kippur and is not concerned, even though anointing is like drinking",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 63,
+   "to": 70,
+   "he": "ביוה\"כ וכן משמע בירושלמי אבל אסור ברחיצה",
+   "literal": "on Yom Kippur; and so it is implied in the Yerushalmi: a mourner is forbidden in bathing –",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 70,
+   "to": 77,
+   "he": "הדא דתימא ברחיצה של תענוג אבל ברחיצה",
+   "literal": "this that you say is with bathing of pleasure, but with bathing",
+   "note": ""
+  },
+  {
+   "id": "4_0.11",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 77,
+   "to": 84,
+   "he": "שאינה של תענוג מותר כהדא דאיתמר מי",
+   "literal": "that is not of pleasure it is permitted, like this that was said: one",
+   "note": ""
+  },
+  {
+   "id": "4_0.12",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 84,
+   "to": 89,
+   "he": "שיש לו חטטין ברישיה וכו':",
+   "literal": "who has sores on his head etc.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אנינות לילה דרבנן - וא\"ת והרי אונן",
+   "literal": "Aninus of the night is Rabbinic – and if you will say, but an onen",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "נמי אינו נוהג אלא במעשר אבל לענין",
+   "literal": "too applies only with maaser, but regarding",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "רחיצה דאבילות דרבנן הוא וא\"כ לעולם אימא",
+   "literal": "bathing, the mourning is Rabbinic; and if so, really I will say",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "לך דאנינות לילה דאורייתא הוי גבי מעשר.",
+   "literal": "to you that aninus of the night is from the Torah regarding maaser.",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 35,
+   "he": "ויש לומר דאי איתא דהוי דאורייתא גבי",
+   "literal": "And one can say that if it were so that it is from the Torah regarding",
+   "note": ""
+  },
+  {
+   "id": "7_0.5",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 35,
+   "to": 42,
+   "he": "מעשר. גבי שאר דברים דרבנן נמי הוה",
+   "literal": "maaser, regarding other things that are Rabbinic too we would have",
+   "note": ""
+  },
+  {
+   "id": "7_0.6",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 42,
+   "to": 50,
+   "he": "לן למגזר דכל דתקון רבנן כעין דאורייתא תקון:",
+   "literal": "to decree, for whatever the Rabbanan instituted, they instituted like the Torah's.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "אין עומדין עליהם בשורה - דילמא אתי לאסוקי ליוחסין:",
+   "literal": "One does not stand for them in a row – perhaps it will come to raising them to lineage.",
+   "note": ""
+  }
+ ]
+}

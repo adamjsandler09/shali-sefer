@@ -1,0 +1,374 @@
+{
+ "ref": "Tosafot on Berakhot 9a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לעולם יממא הוא - ואם תאמר ליתני",
+   "literal": "Really it is day – and if you will say, let it teach",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "שתי פעמים קודם הנץ החמה והוי רבותא",
+   "literal": "twice before sunrise, and it would be a greater",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "טפי דאפילו קודם הנץ הוי זמן דקריאת",
+   "literal": "novelty, that even before sunrise is the time of Kriyas",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 24,
+   "he": "שמע של שחרית.",
+   "literal": "Shema of Shacharis?",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 24,
+   "to": 31,
+   "he": "וי\"ל כדפרישנא דהאי יממא לענין שאר מצות.",
+   "literal": "And one can say, as we explained, that this \"day\" is regarding other mitzvos.",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 31,
+   "to": 38,
+   "he": "אבל לענין ק\"ש הואיל ואיכא אינשי דגנו",
+   "literal": "But regarding Kriyas Shema, since there are people who sleep,",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 38,
+   "to": 42,
+   "he": "לאו זמן קימה הוא.",
+   "literal": "it is not the time of rising.",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 42,
+   "to": 49,
+   "he": "ותימא דקשיא דרבי עקיבא אדר' עקיבא דהכא",
+   "literal": "And it is astonishing, for it is difficult, Rabbi Akiva against Rabbi Akiva, for here",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 49,
+   "to": 56,
+   "he": "קאמר אחר הנץ ולקמן (עמוד ב) קאמר",
+   "literal": "he says after sunrise, and below (amud b) he says",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 56,
+   "to": 63,
+   "he": "משיכיר בין חמור לערוד דהיינו אפילו קודם.",
+   "literal": "from when one can distinguish between a donkey and a wild donkey, which is even before.",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 63,
+   "to": 69,
+   "he": "וי\"ל דתרי תנאי אליבא דרבי עקיבא.",
+   "literal": "And one can say, they are two Tannaim according to Rabbi Akiva.",
+   "note": ""
+  },
+  {
+   "id": "0_0.11",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 69,
+   "to": 76,
+   "he": "אי נמי יש לומר יממא הוא אפילו",
+   "literal": "Alternatively, one can say, it is day even",
+   "note": ""
+  },
+  {
+   "id": "0_0.12",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 76,
+   "to": 83,
+   "he": "גבי קרית שמע דהא זמן קימה הוא",
+   "literal": "regarding Kriyas Shema, for it is the time of rising,",
+   "note": ""
+  },
+  {
+   "id": "0_0.13",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 83,
+   "to": 90,
+   "he": "והא דלא נקט ב' פעמים קודם הנץ",
+   "literal": "and that which he did not mention twice before sunrise",
+   "note": ""
+  },
+  {
+   "id": "0_0.14",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 90,
+   "to": 99,
+   "he": "משום דבעי לאשמועינן שאינו יוצא בשל לילה אחר הנץ:",
+   "literal": "is because he wants to teach us that one does not fulfill that of night after sunrise:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ובלבד שלא יאמר השכיבנו - פירש בקונטרס",
+   "literal": "Provided that he not say Hashkiveinu – Rashi explained",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "אמילתא דר\"ש בן יוחי דקורא קודם שיעלה",
+   "literal": "that it refers to the statement of Rabbi Shimon ben Yochai, that he reads before",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 17,
+   "he": "עמוד השחר קאי.",
+   "literal": "dawn rises.",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 17,
+   "to": 24,
+   "he": "ונראה לי דאז ודאי זמן שכיבה הוא",
+   "literal": "And it seems to me that then it is certainly the time of lying down,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 24,
+   "to": 27,
+   "he": "ומצי למימר השכיבנו.",
+   "literal": "and he can say Hashkiveinu.",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 27,
+   "to": 34,
+   "he": "ועוד דהוה ליה למימר אמאי דסליק מיניה.",
+   "literal": "And furthermore, he should have said it on what he concluded with.",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 34,
+   "to": 41,
+   "he": "ופי' השר מקוצי דקאי אקודם הנץ דסליק",
+   "literal": "And the Sar of Coucy explained that it refers to \"before sunrise,\" which he concluded",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 41,
+   "to": 48,
+   "he": "מיניה ולכך קאמר דלא מצי למימר השכיבנו",
+   "literal": "with, and therefore he says that he cannot say Hashkiveinu,",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 48,
+   "to": 55,
+   "he": "דלאו זמן שכיבה הוא כיון שעלה כבר",
+   "literal": "for it is not the time of lying down, since dawn has already",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 55,
+   "to": 60,
+   "he": "עמוד השחר אפילו קודם הנץ:",
+   "literal": "risen, even before sunrise:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ר' אלעזר בן עזריה אומר נאמר כאן",
+   "literal": "Rabbi Elazar ben Azaryah says: it says here",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "בלילה הזה וכו' - וא\"ת היכי מצי",
+   "literal": "\"on this night,\" etc. – and if you will say, how can",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "למימר רבי אלעזר בן עזריה עד חצות",
+   "literal": "Rabbi Elazar ben Azaryah say until midnight,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 28,
+   "he": "והכתיב לא תותירו ממנו עד בקר (שמות",
+   "literal": "but it is written, \"you shall not leave over of it until morning\" (Shemos",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 28,
+   "to": 35,
+   "he": "י״ב:י׳) דמשמע עד בקר מיהא מצי לאכלו.",
+   "literal": "12:10), which implies that until morning at least one can eat it?",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 35,
+   "to": 42,
+   "he": "ויש לומר דמצי למימר דהכי קאמר לא",
+   "literal": "And one can say, he can say that this is what it means: do not",
+   "note": ""
+  },
+  {
+   "id": "13_0.6",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 42,
+   "to": 49,
+   "he": "תעשו דבר שיבא לידי נותר עד הבקר.",
+   "literal": "do something that will come to nossar until the morning,",
+   "note": ""
+  },
+  {
+   "id": "13_0.7",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 49,
+   "to": 56,
+   "he": "שאם לא יהא נאכל עד חצות לא",
+   "literal": "for if it will not be eaten by midnight, you will not",
+   "note": ""
+  },
+  {
+   "id": "13_0.8",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 56,
+   "to": 63,
+   "he": "תוכל לאוכלו ולא לשורפו בלילה כדקא אמרינן",
+   "literal": "be able to eat it, nor burn it at night, as we say:",
+   "note": ""
+  },
+  {
+   "id": "13_0.9",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 63,
+   "to": 70,
+   "he": "ביום אתה שורפו ואי אתה שורפו בלילה",
+   "literal": "by day you burn it, and you do not burn it at night,",
+   "note": ""
+  },
+  {
+   "id": "13_0.10",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 70,
+   "to": 75,
+   "he": "ואם כן ישאר עד הבקר:",
+   "literal": "and if so it will remain until the morning:",
+   "note": ""
+  }
+ ]
+}

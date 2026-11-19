@@ -1,0 +1,424 @@
+{
+ "ref": "Rashi on Genesis 5",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 4,
+   "he": "זה ספר תולדות אדם.",
+   "literal": "This is the book of the generations of Adam.",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 4,
+   "to": 9,
+   "he": "זו היא ספירת תולדות אדם,",
+   "literal": "This is the counting of the generations of Adam,",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 9,
+   "to": 13,
+   "he": "ומדרשי אגדה יש רבים:",
+   "literal": "and there are many Midrashei Aggadah.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 3,
+   "he": "ביום ברא וגו'.",
+   "literal": "On the day He created etc.",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 3,
+   "to": 7,
+   "he": "מגיד שביום שנברא הוליד:",
+   "literal": "It tells that on the day he was created he begot.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 3,
+   "he": "שלשים ומאת שנה.",
+   "literal": "A hundred and thirty years.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 3,
+   "to": 10,
+   "he": "עד כאן פרש מן האשה (בראשית רבה):",
+   "literal": "Until here he separated from the woman (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ויתהלך חנוך. צדיק היה וקל בדעתו לשוב",
+   "literal": "And Chanoch walked. He was righteous, and light in his mind to turn back",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "להרשיע, לפיכך מהר הקב\"ה וסלקו והמיתו קדם",
+   "literal": "to do wickedness; therefore the Holy One, blessed be He, hastened and removed him and caused him to die before",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "זמנו, וזהו ששנה הכתוב במיתתו לכתב ואיננו",
+   "literal": "his time, and this is why the verse changed in his death to write \"and he was not\"",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 21,
+   "to": 27,
+   "he": "בעולם – למלאות שנותיו ‏(בראשית רבה):",
+   "literal": "in the world – to fill out his years (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 3,
+   "he": "כי לקח אותו.",
+   "literal": "For He took him.",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 3,
+   "to": 10,
+   "he": "לפני זמנו, כמו הנני לקח ממך את",
+   "literal": "Before his time, like \"Behold I take from you",
+   "note": ""
+  },
+  {
+   "id": "23_1.2",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 10,
+   "to": 14,
+   "he": "מחמד עיניך (יחזקאל כ\"ד):",
+   "literal": "the delight of your eyes\" (Yechezkel 24).",
+   "note": ""
+  },
+  {
+   "id": "27_0.0",
+   "unit": "27_0",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "ויולד בן. שממנו נבנה העולם (בראשית רבה):",
+   "literal": "And he begot a son. From whom the world was built (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "זה ינחמנו. ינח ממנו את עצבון ידינו.",
+   "literal": "This one will comfort us. He will give us rest from the pain of our hands.",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "עד שלא בא נח לא היה להם",
+   "literal": "Until Noach came they did not have",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 14,
+   "to": 21,
+   "he": "כלי מחרשה והוא הכין להם והיתה הארץ",
+   "literal": "plowing tools, and he prepared them for them; and the earth would",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 21,
+   "to": 26,
+   "he": "מוציאה קוצים ודרדרים כשזורעים חטים,",
+   "literal": "bring forth thorns and thistles when they sowed wheat,",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 26,
+   "to": 30,
+   "he": "מקללתו של אדם הראשון,",
+   "literal": "from the curse of the first Adam,",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 30,
+   "to": 33,
+   "he": "ובימי נח נחה,",
+   "literal": "and in the days of Noach it rested;",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 33,
+   "to": 40,
+   "he": "וזהו ינחמנו, ואם לא תפרשהו כך אין",
+   "literal": "and this is \"yenachamenu\"; and if you do not explain it so, there is no",
+   "note": ""
+  },
+  {
+   "id": "28_0.7",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 40,
+   "to": 47,
+   "he": "טעם הלשון נופל על השם ואתה צריך",
+   "literal": "sense of the word falling on the name, and you would need",
+   "note": ""
+  },
+  {
+   "id": "28_0.8",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 47,
+   "to": 50,
+   "he": "לקרות שמו מנחם:",
+   "literal": "to call his name Menachem.",
+   "note": ""
+  },
+  {
+   "id": "31_0.0",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 0,
+   "to": 4,
+   "he": "בן חמש מאות שנה.",
+   "literal": "Five hundred years old.",
+   "note": ""
+  },
+  {
+   "id": "31_0.1",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 4,
+   "to": 11,
+   "he": "אמר רבי יודן מה טעם כל הדורות",
+   "literal": "Rabbi Yudan said: What is the reason all the generations",
+   "note": ""
+  },
+  {
+   "id": "31_0.2",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 11,
+   "to": 17,
+   "he": "הולידו לק' שנה וזה לחמש מאות?",
+   "literal": "begot at a hundred years, and this one at five hundred?",
+   "note": ""
+  },
+  {
+   "id": "31_0.3",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 17,
+   "to": 24,
+   "he": "אמר הקב\"ה אם רשעים הם יאבדו במים",
+   "literal": "The Holy One, blessed be He, said: If they are wicked, they will perish in the water,",
+   "note": ""
+  },
+  {
+   "id": "31_0.4",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 24,
+   "to": 27,
+   "he": "ורע לצדיק זה,",
+   "literal": "and it is bad for this righteous one;",
+   "note": ""
+  },
+  {
+   "id": "31_0.5",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 27,
+   "to": 34,
+   "he": "ואם צדיקים הם אטריח עליו לעשות תבות",
+   "literal": "and if they are righteous, I will trouble him to make many",
+   "note": ""
+  },
+  {
+   "id": "31_0.6",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 34,
+   "to": 41,
+   "he": "הרבה, כבש את מעינו ולא הוליד עד",
+   "literal": "arks. He held back his fountain, and he did not beget until",
+   "note": ""
+  },
+  {
+   "id": "31_0.7",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 41,
+   "to": 44,
+   "he": "חמש מאות שנה,",
+   "literal": "five hundred years,",
+   "note": ""
+  },
+  {
+   "id": "31_0.8",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 44,
+   "to": 51,
+   "he": "כדי שלא יהא יפת הגדול שבבניו ראוי",
+   "literal": "so that Yefet, the eldest of his sons, should not be fit",
+   "note": ""
+  },
+  {
+   "id": "31_0.9",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 51,
+   "to": 56,
+   "he": "לענשין לפני המבול (בראשית רבה),",
+   "literal": "for punishments before the Flood (Bereishit Rabbah),",
+   "note": ""
+  },
+  {
+   "id": "31_0.10",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 56,
+   "to": 63,
+   "he": "דכתיב כי הנער בן מאה שנה ימות",
+   "literal": "as it is written: \"For the youth shall die a hundred years old\"",
+   "note": ""
+  },
+  {
+   "id": "31_0.11",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 63,
+   "to": 68,
+   "he": "(ישעיהו ס\"ה) ראוי לענש לעתיד,",
+   "literal": "(Yeshayahu 65), fit for punishment in the future,",
+   "note": ""
+  },
+  {
+   "id": "31_0.12",
+   "unit": "31_0",
+   "seg": 31,
+   "from": 68,
+   "to": 72,
+   "he": "וכן לפני מתן תורה:",
+   "literal": "and so before the giving of the Torah.",
+   "note": ""
+  },
+  {
+   "id": "31_1.0",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 0,
+   "to": 6,
+   "he": "את שם את חם ואת יפת.",
+   "literal": "Shem, Cham and Yefet.",
+   "note": ""
+  },
+  {
+   "id": "31_1.1",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 6,
+   "to": 10,
+   "he": "והלא יפת הגדול הוא?",
+   "literal": "But is not Yefet the eldest?",
+   "note": ""
+  },
+  {
+   "id": "31_1.2",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 10,
+   "to": 17,
+   "he": "אלא בתחלה אתה דורש את שהוא צדיק",
+   "literal": "But first you expound the one who is righteous",
+   "note": ""
+  },
+  {
+   "id": "31_1.3",
+   "unit": "31_1",
+   "seg": 31,
+   "from": 17,
+   "to": 26,
+   "he": "ונולד כשהוא מהול ושאברהם יצא ממנו וכו' בבראשית רבה:",
+   "literal": "and was born circumcised and from whom Avraham came etc., in Bereishit Rabbah.",
+   "note": ""
+  }
+ ]
+}

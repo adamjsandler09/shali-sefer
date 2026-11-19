@@ -1,0 +1,434 @@
+{
+ "ref": "Rashi on Berakhot 17b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "כל העולם כולו נזונין בצדקה – בצדקתו",
+   "literal": "The whole world is sustained through tzedakah – through the tzedakah",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "של הקב\"ה ולא בזכות שבידן:",
+   "literal": "of Hakadosh Baruch Hu, and not through the merit in their hands.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והם נזונין בזרוע – בזכות שבידם ובצדיקים",
+   "literal": "And they are sustained through the arm – through the merit in their hands; and about tzaddikim",
+   "note": ""
+  },
+  {
+   "id": "1_1.1",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 7,
+   "to": 16,
+   "he": "משתעי קרא וקרי להו רחוקים מצדקתו של הקדוש ב\"ה:",
+   "literal": "the verse speaks, and it calls them far from the tzedakah of Hakadosh Baruch Hu.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ופליגא דרב יהודה – דאיהו אמר אבירי",
+   "literal": "And it disputes Rav Yehuda – for he said \"stubborn",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "לב היינו רשעים:",
+   "literal": "of heart\" are the wicked.",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "גובאי – שם אומה היא בבבל ובמסכת",
+   "literal": "Govai – it is the name of a nation in Bavel, and in Maseches",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "קדושין (פ\"ד דף ע:)",
+   "literal": "Kiddushin (fourth perek, 70b)",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 11,
+   "to": 15,
+   "he": "אמרינן שהיו מן הנתינים:",
+   "literal": "we say that they were from the Nesinim.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "שבחא דאורייתא תרי זימני בשתא – שהיו",
+   "literal": "The praise of Torah twice a year – for",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "נאספים שם ישראל באדר לשמוע בהלכות הפסח",
+   "literal": "Yisrael would gather there in Adar to hear the laws of Pesach,",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "מדרש דרב אשי ובאלול לשמוע הלכות החג:",
+   "literal": "the exposition of Rav Ashi, and in Elul to hear the laws of the Chag.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "אמרי אינשי עבידתא הוא דלית ליה –",
+   "literal": "People will say he is one who has no work –",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הרואה אותו שאינו עושה מלאכה אינו מבין",
+   "literal": "one who sees him not doing work does not understand",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "שמחמת תשעה באב הוא בטל אלא אין",
+   "literal": "that because of Tishah b'Av he is idle, but that he has",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 24,
+   "he": "לו מלאכה לעשות:",
+   "literal": "no work to do.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "פוק חזי כמה בטלני איכא בשוקא –",
+   "literal": "Go out and see how many idle people there are in the market –",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "אף בימי מלאכה:",
+   "literal": "even on work days.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך היה קורא",
+   "literal": "We will return to you, Haya Korei.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מי שמתו כו' פטור מלקרות ק\"ש –",
+   "literal": "One whose dead etc. is exempt from reading Kriyas Shema –",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "לפי שהוא טרוד במחשבת קבורתו והויא דומיא",
+   "literal": "since he is busy with the thought of its burial, and it is similar",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 19,
+   "he": "דחתן דפטור משום טירדא דמצוה:",
+   "literal": "to a chassan, who is exempt because of the distraction of a mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וחלופיהן – שכן דרך שמתחלפין לשאת לפי",
+   "literal": "And their replacements – for so is the way, that they replace each other to carry, since",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 11,
+   "he": "שהכל חפצין לזכות בו:",
+   "literal": "all want to merit in it.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 9,
+   "he": "את שלפני המטה – שיתעסקו בו כשתגיע המטה אצלם:",
+   "literal": "Those who are before the bier – who will engage in it when the bier reaches them.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "ושלאחר המטה – שנשאוהו כבר:",
+   "literal": "And those who are after the bier – who carried it already.",
+   "note": ""
+  },
+  {
+   "id": "12_3.0",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שלפני המטה צורך בהם פטורים – אם",
+   "literal": "Those before the bier who are needed are exempt – if",
+   "note": ""
+  },
+  {
+   "id": "12_3.1",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 7,
+   "to": 10,
+   "he": "צריכים לשאתו פטורים:",
+   "literal": "they are needed to carry it, they are exempt.",
+   "note": ""
+  },
+  {
+   "id": "12_4.0",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ושלאחר המטה – אף אם צורך בהם",
+   "literal": "And those after the bier – even if they are needed,",
+   "note": ""
+  },
+  {
+   "id": "12_4.1",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "חייבים הואיל שכבר יצאו ידי חובתן מן המת:",
+   "literal": "they are obligated, since they have already fulfilled their obligation to the dead.",
+   "note": ""
+  },
+  {
+   "id": "12_5.0",
+   "unit": "12_5",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואלו ואלו פטורין מן התפלה – דלאו",
+   "literal": "And these and those are exempt from Tefillah – for it is not",
+   "note": ""
+  },
+  {
+   "id": "12_5.1",
+   "unit": "12_5",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "דאורייתא היא ורבותינו פירשו לפי שיש להם",
+   "literal": "from the Torah; and our teachers explained: because they have",
+   "note": ""
+  },
+  {
+   "id": "12_5.2",
+   "unit": "12_5",
+   "seg": 12,
+   "from": 14,
+   "to": 22,
+   "he": "עוד שהות ולי נראה שאין זה לשון פטור:",
+   "literal": "more time; and to me it appears that this is not an expression of exemption.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לשורה – שהיו מנחמין את האבל בהקף",
+   "literal": "To the row – for they would comfort the mourner by surrounding",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 12,
+   "he": "שורה סביבותיו בשובם מן הקבר:",
+   "literal": "him in a row around him when they returned from the grave.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' שאינו מוטל לפניו – כגון הוא",
+   "literal": "Gemara: That is not lying before him – such as he is",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 12,
+   "he": "בבית אחד והמת בבית אחר:",
+   "literal": "in one house and the dead in another house.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "אוכל בבית אחר – דנראה כלועג לרש וכו':",
+   "literal": "He eats in another house – for it appears like mocking the poor etc.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ואינו מיסב – כדרך המסובים בחשיבות על",
+   "literal": "And he does not recline – in the way of those reclining in importance on",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 10,
+   "he": "צדו השמאלית ובמטה:",
+   "literal": "their left side and on a couch.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "ואינו מברך – ואינו צריך לברך ברכת המוציא:",
+   "literal": "And he does not bless – and he need not make the berachah of Hamotzi.",
+   "note": ""
+  },
+  {
+   "id": "16_3.0",
+   "unit": "16_3",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "ואינו מזמן – אינו צריך לברך ברכת המזון:",
+   "literal": "And he does not make a zimun – he need not make Birkas Hamazon.",
+   "note": ""
+  }
+ ]
+}

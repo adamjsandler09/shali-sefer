@@ -1,0 +1,364 @@
+{
+ "ref": "Tosafot on Berakhot 51a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "מעיקרא גברא לא חזי - תימה והלא",
+   "literal": "From the start the man was not fit - it is astonishing: but",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "טמא אינו אסור לברך ובקונטרס פירש דבעלי",
+   "literal": "one who is tamei is not forbidden to bless! And Rashi explained that those who had",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "קריין אסורים בדברי תורה וי\"ל דמיירי בטבילת",
+   "literal": "a keri are forbidden in words of Torah. And one can say that it speaks of the immersion",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "גרים ומפני אותה טבילה הצריכו לכל שאר",
+   "literal": "of converts, and because of that immersion they required for all other",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 35,
+   "he": "טבילות לברך לאחר טבילה וכן בנט\"י שפעמים",
+   "literal": "immersions to bless after the immersion. And likewise with washing the hands, since sometimes",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 35,
+   "to": 42,
+   "he": "אדם בא מבית הכסא ואין אדם ראוי",
+   "literal": "a person comes from the bathroom and a person is not fit",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 42,
+   "to": 49,
+   "he": "לברך עד לאחר הנטילה נהגו העם לברך",
+   "literal": "to bless until after the washing, the people were accustomed to bless",
+   "note": ""
+  },
+  {
+   "id": "3_0.7",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 49,
+   "to": 55,
+   "he": "כל שאר ברכת ידים לאחר נטילה:",
+   "literal": "all other brachos of the hands after washing.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אין לנו אלא ארבעה דברים - ומיהו",
+   "literal": "We have only four things - however",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "לא משמע (כן) דפליג ר' יוחנן אההיא",
+   "literal": "it does not imply (so) that Rabbi Yochanan argues on that one,",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "דנותנו לימינו כדאמרי' לקמן א\"ר יוחנן ראשונים",
+   "literal": "that he places it in his right hand, as we say below: Rabbi Yochanan said: the early ones",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "שאלו מהו שתסייע שמאל לימין משמע שכן",
+   "literal": "asked: what is the law, may the left assist the right? This implies that so",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 28,
+   "to": 35,
+   "he": "היו נוהגים. ומיהו מדהאמוראים היו עושים עיטור",
+   "literal": "they were accustomed. However, since the Amoraim would do crowning",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 35,
+   "to": 42,
+   "he": "ועיטוף משמע שהיו מחמירים על עצמן והיו",
+   "literal": "and wrapping, it implies that they were stringent on themselves and were",
+   "note": ""
+  },
+  {
+   "id": "16_0.6",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 42,
+   "to": 50,
+   "he": "נזהרים בכולן ולפיכך יש להחמיר בכוס של ברכה:",
+   "literal": "careful in all of them, and therefore one should be stringent with the cup of bracha.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "שטיפה חי ומלא - ירושלמי דסוף פירקין",
+   "literal": "Washing, chai and full - the Yerushalmi at the end of our chapter:",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "א\"ר אחא שלשה דברים נאמרו בכוס של",
+   "literal": "Rabbi Acha said: three things were said about the cup of",
+   "note": ""
+  },
+  {
+   "id": "16_1.2",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "ברכה מלא עיטור ומודח ושלשתן מקרא נפתלי",
+   "literal": "bracha: full, crowned and rinsed, and all three are from the verse \"Naftali,",
+   "note": ""
+  },
+  {
+   "id": "16_1.3",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "שבע רצון ומלא ברכת ה' שבע עיטור",
+   "literal": "sated with favor and full of the bracha of Hashem\": \"sated\" is crowned,",
+   "note": ""
+  },
+  {
+   "id": "16_1.4",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 28,
+   "to": 32,
+   "he": "רצון מודח ומלא כמשמעו:",
+   "literal": "\"favor\" is rinsed, and \"full\" is as it implies.",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "שטיפה מבחוץ והדחה מבפנים - ופי' ר\"י",
+   "literal": "Washing on the outside and rinsing on the inside - and the Ri explained",
+   "note": ""
+  },
+  {
+   "id": "16_2.1",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "דוקא שאין הכוס יפה שיש בו שיורי",
+   "literal": "specifically when the cup is not nice, that there are in it remnants",
+   "note": ""
+  },
+  {
+   "id": "16_2.2",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "כוסות אבל אם הוא יפה בלאו הכי",
+   "literal": "of cups; but if it is nice without this,",
+   "note": ""
+  },
+  {
+   "id": "16_2.3",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 21,
+   "to": 28,
+   "he": "שפיר דמי דלא בעינן אלא שיהא כוס",
+   "literal": "it is fine, for we require only that the cup",
+   "note": ""
+  },
+  {
+   "id": "16_2.4",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 28,
+   "to": 31,
+   "he": "של ברכה יפה:",
+   "literal": "of bracha be nice.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "זוכה לשני עולמות - פי' הרב רבי",
+   "literal": "He merits two worlds - the Rav Rabbi",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "יוסף ממרשיליי\"א מדהוה ליה למכתב ים ודרום",
+   "literal": "Yosef of Marseille explained: since it should have written \"the sea and the south",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "רש וכתב ירשה הרי יו\"ד ה\"א יתירה",
+   "literal": "possess\" (resh), and it wrote \"yerashah\", there is an extra yud and heh,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "וביו\"ד ה\"א נבראו שני עולמות כדאמרינן בהתכלת",
+   "literal": "and with yud and heh two worlds were created, as we say in HaTecheles",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 31,
+   "he": "(מנחות ד' כט:)",
+   "literal": "(Menachos 29b):",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 31,
+   "to": 38,
+   "he": "כי ביה ה' צור עולמים (אל תקרי",
+   "literal": "\"for with Yah Hashem is the Rock of worlds\" (do not read",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 38,
+   "to": 42,
+   "he": "צור אלא צר וכו'):",
+   "literal": "\"tzur\" but \"tzar\" etc.).",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "שמאל מהו שתסייע לימין - בכוסות גדולות",
+   "literal": "The left, what is the law, may it assist the right - with large cups",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "מיירי או בראש חדש טבת שחל להיות",
+   "literal": "it speaks, or on Rosh Chodesh Teves that falls",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 23,
+   "he": "בשבת שהוא בחנוכה או בנישואין וצריך להאריך בברכת המזון:",
+   "literal": "on Shabbos, which is in Chanukah, or at a wedding, and one must lengthen Birkas HaMazon.",
+   "note": ""
+  }
+ ]
+}

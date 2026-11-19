@@ -1,0 +1,494 @@
+{
+ "ref": "Rashi on Berakhot 27b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "כנגד רבו – אצל רבו ומראה כאילו הם שוים:",
+   "literal": "Opposite his teacher – beside his teacher, and he shows as if they are equal:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "אחורי רבו – נמי יוהרא הוא:",
+   "literal": "Behind his teacher – is also arrogance:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "שלום לרבו – כשאר כל אדם שלום",
+   "literal": "Peace to his teacher – like any other person, \"peace",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "עליך ולא אמר לו שלום עליך רבי:",
+   "literal": "upon you,\" and he did not say to him \"peace upon you, my teacher\":",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "והיינו דקאמר ליה – אותו היום שהתפלל",
+   "literal": "And this is what he said to him – that day that",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "רב של שבת בערב שבת אמר ליה",
+   "literal": "Rav prayed that of Shabbos on Erev Shabbos, there said to him",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "רבי ירמיה מי בדלת מן המלאכה הואיל",
+   "literal": "Rabbi Yirmiyah: did you separate from work, since",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 25,
+   "he": "וקבלת עליך שבת בתפלתך:",
+   "literal": "you accepted Shabbos upon yourself in your Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ולא אמר ליה מי בדיל מר –",
+   "literal": "And he did not say to him \"did the master separate\" –",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "שמע מינה תלמיד חבר הוי ליה:",
+   "literal": "learn from it that he was a student-colleague to him:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "לבית המרחץ – סלקא דעתך לאחר שגזרו",
+   "literal": "To the bathhouse – it entered your mind, after they decreed",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "על הזיעה ועל הרחיצה בשבת כדאמרי' במסכת",
+   "literal": "on sweating and on washing on Shabbos, as we say in Maseches",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 20,
+   "he": "שבת בפרק כירה שהסיקוה (ד' מ.)",
+   "literal": "Shabbos in Perek Kirah SheHisikuha (40a);",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 20,
+   "to": 27,
+   "he": "אלמא אע\"ג דצלי לא בדיל מאיסורי שבת:",
+   "literal": "evidently even though he prayed, he did not separate from the prohibitions of Shabbos:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "אמר רבא להזיע – נכנס להזיע מחמת",
+   "literal": "Rava said: to sweat – he entered to sweat because of the",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "חום בית המרחץ ולא נתן עליו מים:",
+   "literal": "heat of the bathhouse, and did not put water on himself:",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "וקודם גזרה – עד שלא גזרו על",
+   "literal": "And before the decree – before they decreed on",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "הזיעה ובכל דוכתא דאמרינן כדאמר רבא להזיע",
+   "literal": "sweating; and in every place that we say \"as Rava said, to sweat",
+   "note": ""
+  },
+  {
+   "id": "3_2.2",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 14,
+   "to": 17,
+   "he": "כו' מהכא אמרינן:",
+   "literal": "etc.,\" from here we say it:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "לכברויי סלי – לעשן אותן בגפרית לאחר",
+   "literal": "To fumigate baskets – to smoke them with sulfur after",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 12,
+   "he": "שהתפלל של שבת בערב שבת:",
+   "literal": "he prayed that of Shabbos on Erev Shabbos:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "טעותא הואי – לא קבל עליו תוספת",
+   "literal": "It was a mistake – he did not accept upon himself the addition",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "שבת משעת תפלה מדעת אלא יום המעונן",
+   "literal": "of Shabbos from the time of Tefillah knowingly, but it was a cloudy day",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "היה וכסבור חשכה ואחר כך זרחה חמה:",
+   "literal": "and he thought it was dark, and afterward the sun shone:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הואיל והתפללו התפללו – ולא הצריכם להתפלל",
+   "literal": "Since they prayed, they prayed – and he did not require them to pray",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "משתחשך אלמא תפלה היא ואע\"פ שלא הותרו",
+   "literal": "after it grew dark; evidently it is a Tefillah, and even though they were not permitted",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "במלאכה התם הוא דלא לעבור על ד\"ת",
+   "literal": "in work, there it is so as not to transgress words of Torah,",
+   "note": ""
+  },
+  {
+   "id": "7_0.3",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 21,
+   "to": 28,
+   "he": "אבל לענין תוספת אע\"ג דבטעות הוה תוספת",
+   "literal": "but regarding the addition, even though it was in error, it is an addition",
+   "note": ""
+  },
+  {
+   "id": "7_0.4",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 28,
+   "to": 36,
+   "he": "הוא ע\"י תפלה הואיל ואמר תפלה קבלה היא:",
+   "literal": "through the Tefillah, since he said Tefillah is an acceptance:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "בעלי תריסין – חכמים המנצחים זה את זה בהלכה:",
+   "literal": "Shield-bearers – Sages who defeat one another in halachah:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "היאך יכול החי להכחיש את החי –",
+   "literal": "How can the living contradict the living –",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 15,
+   "he": "על כרחי אני צריך להודות שאמרתי לו רשות:",
+   "literal": "perforce I must admit that I told him optional:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "התורגמן – שהיה עומד לפני רבן גמליאל",
+   "literal": "The meturgeman – who was standing before Rabban Gamliel",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "ומשמיע לרבים את הדרשה מפי רבן גמליאל:",
+   "literal": "and making the derashah heard to the many from the mouth of Rabban Gamliel:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "עמוד – שתוק:",
+   "literal": "Stand – be quiet:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "בראש השנה – במסכת ראש השנה (דף",
+   "literal": "On Rosh Hashanah – in Maseches Rosh Hashanah (",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "כה.) שאמר לו גוזר אני עליך שתבא",
+   "literal": "25a), that he said to him: I decree upon you that you come",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 22,
+   "he": "אצלי במקלך ובמעותיך ביום הכפורים שחל להיות בחשבונך:",
+   "literal": "to me with your staff and your money on Yom Kippur that falls by your reckoning:",
+   "note": ""
+  },
+  {
+   "id": "19_1.0",
+   "unit": "19_1",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "אשתקד – שנה שעברה:",
+   "literal": "Last year – the year that passed:",
+   "note": ""
+  },
+  {
+   "id": "19_2.0",
+   "unit": "19_2",
+   "seg": 19,
+   "from": 0,
+   "to": 6,
+   "he": "בבכורות – במסכת בכורות (דף לו.):",
+   "literal": "In Bechoros – in Maseches Bechoros (36a):",
+   "note": ""
+  },
+  {
+   "id": "19_3.0",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "במעשה דרבי צדוק – בבכורות הוא ר'",
+   "literal": "In the incident of Rabbi Tzadok – in Bechoros it is; Rabbi",
+   "note": ""
+  },
+  {
+   "id": "19_3.1",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "צדוק הוה ליה בוכרא ואמר ליה רבן",
+   "literal": "Tzadok had a firstborn animal, and Rabban",
+   "note": ""
+  },
+  {
+   "id": "19_3.2",
+   "unit": "19_3",
+   "seg": 19,
+   "from": 14,
+   "to": 23,
+   "he": "גמליאל לר' יהושע עמוד על רגליך כו' כי הכא:",
+   "literal": "Gamliel said to Rabbi Yehoshua: stand on your feet etc., as here:",
+   "note": ""
+  },
+  {
+   "id": "19_4.0",
+   "unit": "19_4",
+   "seg": 19,
+   "from": 0,
+   "to": 8,
+   "he": "תא ונעבריה – בואו ונעביר אותו מן הנשיאות:",
+   "literal": "Come and let us remove him – come and let us remove him from the Nesius:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "בעל מעשה הוא – והוה ליה לרבן",
+   "literal": "He is a party to the incident – and Rabban",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "גמליאל צערא טפי:",
+   "literal": "Gamliel would have more pain:",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "לית ליה זכות אבות – ודילמא עניש",
+   "literal": "He does not have merit of the fathers – and perhaps Rabban Gamliel",
+   "note": ""
+  },
+  {
+   "id": "20_1.1",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "ליה רבן גמליאל:",
+   "literal": "would punish him:",
+   "note": ""
+  }
+ ]
+}

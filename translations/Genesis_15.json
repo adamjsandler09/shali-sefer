@@ -1,0 +1,374 @@
+{
+ "ref": "Genesis 15",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אחר  הדברים האלה היה דבריהוה אלאברם",
+   "literal": "After these things the word of Hashem was to Avram",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "במחזה לאמר אלתירא אברם אנכי מגן לך",
+   "literal": "in a vision, saying, Do not fear, Avram; I am a shield to you;",
+   "note": ""
+  },
+  {
+   "id": "0.2",
+   "unit": "0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "שכרך הרבה מאד",
+   "literal": "your reward is very great.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברם אדני יהוה מהתתןלי ואנכי הולך",
+   "literal": "And Avram said, My L-rd Elokim, what will You give me, and I am going",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 13,
+   "he": "ערירי ובןמשק ביתי הוא דמשק אליעזר",
+   "literal": "childless, and the steward of my house is Dammesek Eliezer.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברם הן לי לא נתתה זרע",
+   "literal": "And Avram said, Behold, to me You have not given seed,",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "והנה בןביתי יורש אתי",
+   "literal": "and behold, a son of my house inherits me.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והנה דבריהוה אליו לאמר לא יירשך זה",
+   "literal": "And behold, the word of Hashem was to him, saying, This one shall not inherit you,",
+   "note": ""
+  },
+  {
+   "id": "3.1",
+   "unit": "3",
+   "seg": 3,
+   "from": 7,
+   "to": 13,
+   "he": "כיאם אשר יצא ממעיך הוא יירשך",
+   "literal": "but rather one who will come out from your innards, he shall inherit you.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ויוצא אתו החוצה ויאמר הבטנא השמימה וספר",
+   "literal": "And He brought him outside and said, Look, please, toward the heavens and count",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 16,
+   "he": "הכוכבים אםתוכל לספר אתם ויאמר לו כה יהיה זרעך",
+   "literal": "the stars, if you are able to count them; and He said to him, So shall be your seed.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 5,
+   "he": "והאמן ביהוה ויחשבה לו צדקה",
+   "literal": "And he believed in Hashem, and He reckoned it to him as righteousness.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו אני יהוה אשר הוצאתיך מאור",
+   "literal": "And He said to him, I am Hashem who brought you out from Ur",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "כשדים לתת לך אתהארץ הזאת לרשתה",
+   "literal": "Kasdim, to give you this land to inherit it.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אדני יהוה במה אדע כי אירשנה",
+   "literal": "And he said, My L-rd Elokim, by what shall I know that I will inherit it?",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אליו קחה לי עגלה משלשת ועז",
+   "literal": "And He said to him, Take for Me a calf three years old, and a goat",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 12,
+   "he": "משלשת ואיל משלש ותר וגוזל",
+   "literal": "three years old, and a ram three years old, and a turtledove and a young pigeon.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויקחלו אתכלאלה ויבתר אתם בתוך ויתן אישבתרו",
+   "literal": "And he took for Him all these, and he cut them in the middle, and he placed each piece of it",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "לקראת רעהו ואתהצפר לא בתר",
+   "literal": "opposite its fellow; and the bird he did not cut.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 6,
+   "he": "וירד העיט עלהפגרים וישב אתם אברם",
+   "literal": "And the bird of prey came down upon the carcasses, and Avram drove them away.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי השמש לבוא ותרדמה נפלה עלאברם והנה",
+   "literal": "And it was, the sun was about to set, and a deep sleep fell upon Avram, and behold,",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "אימה חשכה גדלה נפלת עליו",
+   "literal": "a dread, a great darkness, fell upon him.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לאברם ידע תדע כיגר  יהיה",
+   "literal": "And He said to Avram, Know you shall know that a stranger shall be",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "זרעך בארץ לא להם ועבדום וענו אתם",
+   "literal": "your seed in a land not theirs, and they shall enslave them and afflict them",
+   "note": ""
+  },
+  {
+   "id": "12.2",
+   "unit": "12",
+   "seg": 12,
+   "from": 14,
+   "to": 17,
+   "he": "ארבע מאות שנה",
+   "literal": "four hundred years.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וגם אתהגוי אשר יעבדו דן אנכי ואחריכן",
+   "literal": "And also the nation which they shall serve I judge, and afterwards",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "יצאו ברכש גדול",
+   "literal": "they shall go out with great possessions.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ואתה תבוא אלאבתיך בשלום תקבר בשיבה טובה",
+   "literal": "And you shall come to your fathers in peace; you shall be buried in a good old age.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "ודור רביעי ישובו הנה כי לאשלם עון האמרי עדהנה",
+   "literal": "And the fourth generation shall return here, for not complete is the sin of the Emori until now.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי השמש באה ועלטה היה והנה תנור",
+   "literal": "And it was, the sun had set, and there was thick darkness, and behold, an oven",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "עשן ולפיד אש אשר עבר בין הגזרים האלה",
+   "literal": "of smoke and a torch of fire which passed between these pieces.",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ביום ההוא כרת יהוה אתאברם ברית לאמר",
+   "literal": "On that day Hashem cut with Avram a covenant, saying,",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 16,
+   "he": "לזרעך נתתי אתהארץ הזאת מנהר מצרים עדהנהר הגדל נהרפרת",
+   "literal": "To your seed I have given this land, from the river of Mitzrayim until the great river, the river Perat:",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 4,
+   "he": "אתהקיני ואתהקנזי ואת הקדמני",
+   "literal": "the Keini and the Kenizzi and the Kadmoni,",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 3,
+   "he": "ואתהחתי ואתהפרזי ואתהרפאים",
+   "literal": "and the Chitti and the Perizzi and the Refaim,",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 5,
+   "he": "ואתהאמרי ואתהכנעני ואתהגרגשי ואתהיבוסי {ס}",
+   "literal": "and the Emori and the Canaani and the Girgashi and the Yevusi.",
+   "note": ""
+  }
+ ]
+}

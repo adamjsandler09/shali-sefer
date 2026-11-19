@@ -1,0 +1,894 @@
+{
+ "ref": "Rashi on Genesis 7",
+ "hebrew_source": {
+  "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 6,
+   "he": "ראיתי צדיק. ולא נאמר צדיק תמים,",
+   "literal": "I have seen righteous. And \"righteous, perfect\" is not said;",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 6,
+   "to": 13,
+   "he": "מכאן שאומרים מקצת שבחו של אדם בפניו",
+   "literal": "from here, that one says part of a person's praise in his presence",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 13,
+   "to": 17,
+   "he": "וכלו שלא בפניו (ב\"ר):",
+   "literal": "and all of it not in his presence (Bereishit Rabbah).",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 5,
+   "he": "הטהורה. העתידה להיות טהורה לישראל;",
+   "literal": "The pure. That which is destined to be pure for Israel;",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 5,
+   "to": 12,
+   "he": "למדנו שלמד נח תורה (שם פ' כ\"ו):",
+   "literal": "we learned that Noach learned Torah (ibid. Parashah 26).",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "שבעה שבעה. כדי שיקריב מהם קרבן בצאתו:",
+   "literal": "Seven seven. So that he could offer from them a sacrifice when he went out.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 4,
+   "he": "גם מעוף השמים וגו'.",
+   "literal": "Also of the fowl of the heavens etc.",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 4,
+   "to": 7,
+   "he": "בטהורים הכתוב מדבר,",
+   "literal": "Of the pure ones the verse speaks,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "ולמד סתום מן המפרש:",
+   "literal": "and the unstated is learned from the explicit.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 4,
+   "he": "כי לימים עוד שבעה.",
+   "literal": "For in yet seven days.",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 4,
+   "to": 11,
+   "he": "אלו ז' ימי אבלו של מתושלח הצדיק",
+   "literal": "These are the seven days of mourning for Metushelach the righteous,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 11,
+   "to": 18,
+   "he": "שחס הקב\"ה על כבודו ועכב את הפרענות.",
+   "literal": "for the Holy One, blessed be He, had regard for his honor and held back the retribution.",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 18,
+   "to": 25,
+   "he": "צא וחשב שנותיו של מתושלח ותמצא שהם",
+   "literal": "Go out and calculate the years of Metushelach, and you will find that they",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 25,
+   "to": 33,
+   "he": "כלים בשנת ת\"ר שנה לחיי נח (סנה' ק\"ח):",
+   "literal": "end in the six hundredth year of the life of Noach (Sanhedrin 108).",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 3,
+   "he": "כי לימים עוד.",
+   "literal": "For in yet days.",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 3,
+   "to": 10,
+   "he": "מהו עוד? זמן אחר זמן זה נוסף",
+   "literal": "What is \"yet\"? This is a time after a time, added",
+   "note": ""
+  },
+  {
+   "id": "3_1.2",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 10,
+   "to": 13,
+   "he": "על ק\"כ שנה:",
+   "literal": "onto the hundred and twenty years.",
+   "note": ""
+  },
+  {
+   "id": "3_2.0",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 0,
+   "to": 5,
+   "he": "ארבעים יום. כנגד יצירת הולד,",
+   "literal": "Forty days. Corresponding to the formation of the embryo,",
+   "note": ""
+  },
+  {
+   "id": "3_2.1",
+   "unit": "3_2",
+   "seg": 3,
+   "from": 5,
+   "to": 11,
+   "he": "שקלקלו להטריח ליוצרם לצור צורת ממזרים:",
+   "literal": "for they corrupted, to trouble their Creator to form the form of mamzerim.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "ויעש נח. זה ביאתו לתבה:",
+   "literal": "And Noach did. This is his entry into the ark.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "נח ובניו. האנשים לבד והנשים לבד,",
+   "literal": "Noach and his sons. The men separately and the women separately,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 6,
+   "to": 14,
+   "he": "לפי שנאסרו בתשמיש המטה מפני שהעולם שרוי בצער:",
+   "literal": "because they were forbidden in marital relations since the world was steeped in suffering.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 3,
+   "he": "מפני מי המבול.",
+   "literal": "Because of the waters of the Flood.",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 3,
+   "to": 8,
+   "he": "אף נח מקטני אמנה היה,",
+   "literal": "Noach too was of those small in faith:",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 8,
+   "to": 13,
+   "he": "מאמין ואינו מאמין שיבא המבול,",
+   "literal": "believing and not believing that the Flood would come,",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 13,
+   "to": 19,
+   "he": "ולא נכנס לתבה עד שדחקוהו המים:",
+   "literal": "and he did not enter the ark until the waters pressed him.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "שנים שנים. כלם השוו במנין זה –",
+   "literal": "Two two. All of them were equal in this number –",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 11,
+   "he": "מן הפחות היו שנים:",
+   "literal": "of the least there were two.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "באו אל נח. מאליהן:",
+   "literal": "They came to Noach. On their own.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "בחודש השני. רבי אליעזר אומר זה מרחשון;",
+   "literal": "In the second month. Rabbi Eliezer says: This is Marcheshvan;",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "רבי יהושע אומר זה איר (ר\"ה י\"א):",
+   "literal": "Rabbi Yehoshua says: This is Iyar (Rosh Hashanah 11).",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "נבקעו. להוציא מימיהן:",
+   "literal": "Were split. To bring out their waters.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "תהום רבה. מדה כנגד מדה,",
+   "literal": "The great deep. Measure for measure:",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 5,
+   "to": 13,
+   "he": "הם חטאו ברבה רעת האדם ולקו בתהום רבה:",
+   "literal": "they sinned with \"great was the evil of man,\" and were smitten with the great deep.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "ויהי הגשם על הארץ.",
+   "literal": "And the rain was on the earth.",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 4,
+   "to": 9,
+   "he": "ולהלן הוא אומר ויהי המבול?",
+   "literal": "And further on it says \"and the flood was\"?",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 9,
+   "to": 13,
+   "he": "אלא כשהורידן הורידן ברחמים,",
+   "literal": "But when He brought them down, He brought them down with mercy,",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 13,
+   "to": 18,
+   "he": "שאם יחזרו יהיו גשמי ברכה;",
+   "literal": "that if they would return they would be rains of blessing;",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 18,
+   "to": 22,
+   "he": "כשלא חזרו היו למבול:",
+   "literal": "when they did not return they became a flood.",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "ארבעים יום וגו'.",
+   "literal": "Forty days etc.",
+   "note": ""
+  },
+  {
+   "id": "11_1.1",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 3,
+   "to": 8,
+   "he": "אין יום ראשון מן המנין,",
+   "literal": "The first day is not part of the count,",
+   "note": ""
+  },
+  {
+   "id": "11_1.2",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 8,
+   "to": 15,
+   "he": "לפי שאין לילו עמו שהרי כתיב ביום",
+   "literal": "because its night is not with it, for behold it is written \"on this",
+   "note": ""
+  },
+  {
+   "id": "11_1.3",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 15,
+   "to": 19,
+   "he": "הזה נבקעו כל מעינת,",
+   "literal": "day all the fountains were split\";",
+   "note": ""
+  },
+  {
+   "id": "11_1.4",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 19,
+   "to": 26,
+   "he": "נמצאו ארבעים יום כלים בכ\"ח בכסלו לרבי",
+   "literal": "it turns out the forty days end on the twenty-eighth of Kislev according to Rabbi",
+   "note": ""
+  },
+  {
+   "id": "11_1.5",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 26,
+   "to": 33,
+   "he": "אליעזר, שהחדשים נמנין כסדרן אחד מלא ואחד",
+   "literal": "Eliezer, for the months are counted in their order, one full and one",
+   "note": ""
+  },
+  {
+   "id": "11_1.6",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 33,
+   "to": 39,
+   "he": "חסר, הרי י\"ב ממרחשון וכ\"ח מכסלו:",
+   "literal": "lacking: behold twelve of Marcheshvan and twenty-eight of Kislev.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "בעצם היום הזה.",
+   "literal": "On this very day.",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 3,
+   "to": 10,
+   "he": "למדך הכתוב שהיו בני דורו אומרים אלו",
+   "literal": "The verse taught you that the people of his generation were saying: If",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 10,
+   "to": 15,
+   "he": "אנו רואים אותו נכנס לתבה,",
+   "literal": "we see him entering the ark,",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 15,
+   "to": 20,
+   "he": "אנו שוברין אותה והורגין אותו,",
+   "literal": "we will break it and kill him.",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 20,
+   "to": 27,
+   "he": "אמר הקב\"ה אני מכניסו לעיני כלם ונראה",
+   "literal": "The Holy One, blessed be He, said: I bring him in before the eyes of all, and we will see",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 27,
+   "to": 30,
+   "he": "דבר מי יקום:",
+   "literal": "whose word will stand.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "צפור כל כנף.",
+   "literal": "Bird of every wing.",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 3,
+   "to": 10,
+   "he": "דבוק הוא, צפור של כל מין כנף,",
+   "literal": "It is construct: a bird of every kind of wing,",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 10,
+   "to": 15,
+   "he": "לרבות חגבים (כנף לשון נוצה,",
+   "literal": "to include locusts (\"wing\" is a term of feather,",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 15,
+   "to": 19,
+   "he": "כמו ושסע אתו בכנפיו,",
+   "literal": "like \"and he shall tear it by its wings,\"",
+   "note": ""
+  },
+  {
+   "id": "13_0.4",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 19,
+   "to": 22,
+   "he": "שאפלו נוצתה עולה,",
+   "literal": "that even its feathers go up;",
+   "note": ""
+  },
+  {
+   "id": "13_0.5",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 22,
+   "to": 29,
+   "he": "אף כאן צפור כל מין מראית נוצה):",
+   "literal": "here too, a bird of every kind of appearance of feathers).",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 3,
+   "he": "ויסגור ה' בעדו.",
+   "literal": "And Hashem shut him in.",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 3,
+   "to": 7,
+   "he": "הגן עליו שלא ישברוה,",
+   "literal": "He protected him so that they should not break it:",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "הקיף התבה דבים ואריות והיו הורגים בהם;",
+   "literal": "He surrounded the ark with bears and lions, and they would kill among them;",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "ופשוטו של מקרא סגר כנגדו מן המים,",
+   "literal": "and the plain meaning of the verse: He shut against him from the waters;",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "וכן כל בעד שבמקרא לשון כנגד הוא,",
+   "literal": "and so every \"be'ad\" in Scripture is a term of \"against\":",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 33,
+   "he": "בעד כל רחם (בראשית כ׳:י״ח),",
+   "literal": "\"be'ad every womb\" (Bereishit 20:18),",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 33,
+   "to": 38,
+   "he": "בעדך ובעד בניך (מ\"ב ד'),",
+   "literal": "\"be'ad you and be'ad your sons\" (Melachim II 4),",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 38,
+   "to": 43,
+   "he": "עור בעד עור (איוב ב'),",
+   "literal": "\"skin be'ad skin\" (Iyov 2),",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 43,
+   "to": 47,
+   "he": "מגן בעדי (תהלים ג'),",
+   "literal": "\"a shield be'adi\" (Tehillim 3),",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 47,
+   "to": 56,
+   "he": "התפלל בעד עבדיך (שמואל א' י\"ב) – כנגד עבדיך:",
+   "literal": "\"pray be'ad your servants\" (Shmuel I 12) – against your servants.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "ותרם מעל הארץ.",
+   "literal": "And it was raised above the earth.",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 3,
+   "to": 10,
+   "he": "משקעת היתה במים י\"א אמה כספינה טעונה",
+   "literal": "It was sunk in the water eleven cubits, like a laden ship",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 10,
+   "to": 13,
+   "he": "המשקעת מקצתה במים;",
+   "literal": "that sinks part of it in the water;",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 13,
+   "to": 16,
+   "he": "ומקראות שלפנינו יוכיחו:",
+   "literal": "and the verses before us will prove it.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 2,
+   "he": "ויגברו. מאליהן:",
+   "literal": "And they prevailed. On their own.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 4,
+   "he": "חמש עשרה אמה מלמעלה.",
+   "literal": "Fifteen cubits above.",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 4,
+   "to": 9,
+   "he": "למעלה של גבה כל ההרים,",
+   "literal": "Above the height of all the mountains,",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 9,
+   "to": 14,
+   "he": "לאחר שהשוו המים לראשי ההרים:",
+   "literal": "after the waters had leveled with the tops of the mountains.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 3,
+   "he": "נשמת רוח חיים.",
+   "literal": "The breath of the spirit of life.",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 3,
+   "to": 7,
+   "he": "נשמה של רוח חיים:",
+   "literal": "A breath of the spirit of life.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "אשר בחרבה. ולא דגים שבים (סנה' ק\"ח):",
+   "literal": "That was on the dry land. And not the fish that are in the sea (Sanhedrin 108).",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "וימח. לשון ויפעל הוא ואינו לשון ויפעל,",
+   "literal": "And He wiped out. It is the active form \"vayif'al,\" and not the passive \"vayif'al,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "והוא מגזרת ויפן ויבן כל תבה שסופה",
+   "literal": "and it is of the pattern of \"vayifen,\" \"vayiven\": every word whose end",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "ה\"א, כגון בנה,",
+   "literal": "is heh, such as \"banah,\"",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 17,
+   "to": 24,
+   "he": "מחה, קנה, כשהוא נותן וי\"ו יו\"ד בראשה,",
+   "literal": "\"machah,\" \"kanah,\" when it puts vav-yud at its head,",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 24,
+   "to": 28,
+   "he": "נקוד בחירק תחת היו\"ד:",
+   "literal": "it is pointed with chirik under the yud.",
+   "note": ""
+  },
+  {
+   "id": "22_1.0",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 0,
+   "to": 4,
+   "he": "אך נח. לבד נח,",
+   "literal": "Only Noach. Noach alone;",
+   "note": ""
+  },
+  {
+   "id": "22_1.1",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 4,
+   "to": 11,
+   "he": "זהו פשוטו; ומ\"א גונח וכוהה דם מטרח",
+   "literal": "this is its plain meaning. And a Midrash Aggadah: he groaned and coughed blood from the toil of",
+   "note": ""
+  },
+  {
+   "id": "22_1.2",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 11,
+   "to": 18,
+   "he": "הבהמות והחיות. וי\"א שאחר מזונות לארי והכישו,",
+   "literal": "the animals and the beasts. And some say that he was late with food for the lion and it struck him,",
+   "note": ""
+  },
+  {
+   "id": "22_1.3",
+   "unit": "22_1",
+   "seg": 22,
+   "from": 18,
+   "to": 26,
+   "he": "ועליו נאמר הן צדיק בארץ ישלם (משלי יא):",
+   "literal": "and about him it is said: \"Behold, the righteous is paid in the land\" (Mishlei 11).",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "ref": "Tosafot on Berakhot 36a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא יערענו - פירש\"י להשהותו וא\"ת א\"כ",
+   "literal": "He should not gargle it - Rashi explained: to hold it. And if you will say: if so,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "לפלוג וליתני בדידה מאי איריא ע\"י אניגרון",
+   "literal": "let it distinguish and teach in the case itself; why specifically by means of anigron?",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "אפילו בעיניה שרי לבלעו לאלתר דהא אינו",
+   "literal": "Even by itself it is permitted to swallow it immediately, for it is not",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "אסור אלא לערער דהיינו להשהותו ע\"כ פי'",
+   "literal": "forbidden except to gargle, that is, to hold it. Therefore the Ri",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "הר\"י לא יערענו אפי' בבליעה בלא שהייה",
+   "literal": "explained: he should not gargle it even by swallowing without holding,",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 35,
+   "to": 42,
+   "he": "שכל שתייה שאינה אלא לרפואה קרי ליה",
+   "literal": "for any drinking that is only for healing it calls",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 42,
+   "to": 49,
+   "he": "ערעור ואפי' כשבולעו והיינו טעמא דמתסר משום",
+   "literal": "gargling, even when he swallows it; and this is the reason it is forbidden, because",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 49,
+   "to": 56,
+   "he": "דקא מוכחא מילתא דלרפואה קא מכוין א\"נ",
+   "literal": "the matter is evident that he intends for healing. Alternatively",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 56,
+   "to": 63,
+   "he": "יש ליישב פירוש רש\"י לא יערענו להשהותו",
+   "literal": "one can settle Rashi's explanation: he should not gargle it, to hold it,",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 63,
+   "to": 70,
+   "he": "אבל נותן הוא לתוך אניגרון ואפילו להשהותו",
+   "literal": "but he puts it into anigron, and even to hold it,",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 70,
+   "to": 75,
+   "he": "או בולעו בעיניה בלא שהייה:",
+   "literal": "or swallows it by itself without holding:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "כיון דאית ליה הנאה מיניה בעי ברוכי",
+   "literal": "Since he has benefit from it, he needs to bless",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "- ונראין הדברים דאם אדם שותה משקין",
+   "literal": "- and the words seem that if a person drinks liquids,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "אם המשקין רעים לשתות דלית ליה הנאה",
+   "literal": "if the liquids are bad to drink, so that he has no benefit",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 28,
+   "he": "מיניה לא בעי ברוכי ואי אית ליה",
+   "literal": "from them, he need not bless; and if he has",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 28,
+   "to": 34,
+   "he": "הנאה מיניה בלא הרפואה בעי ברוכי:",
+   "literal": "benefit from them apart from the healing, he needs to bless:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא שכתוב בספרים לא גרסי' דלשון ה\"ג",
+   "literal": "\"And the halacha\" which is written in the books we do not have in the reading, for it is the language of the Halachos Gedolos,",
+   "note": ""
+  },
+  {
+   "id": "3_1.1",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "הוא עד קמחא וכו':",
+   "literal": "until \"flour\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "קמחא דחיטי - נראה דלא מיירי בקמחא",
+   "literal": "Wheat flour - it seems that it does not speak of actual",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "ממש דאם כן לא שייכא ביה ברכה",
+   "literal": "flour, for if so the bracha of \"Who creates the fruit of the ground\"",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "דבורא פרי האדמה אלא מיירי בקמחא שקורין",
+   "literal": "would not apply to it; rather it speaks of flour that they call",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 29,
+   "he": "אישקלא\"טיר או בקמח שעושין משבולת שועל שמייבשין בתנור:",
+   "literal": "eshkaletir, or of flour that they make from oats that they dry in the oven:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "לא נטעי אינשי אדעתא דקורא - וסבר",
+   "literal": "People do not plant it with the intention of kura - and the",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "גמ' כוותיה דשמואל וא\"כ אותן לולבי גפנים",
+   "literal": "Gemara holds like Shmuel; and if so, those vine shoots",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 21,
+   "he": "דלא נטעי אינשי אדעתא דהכי מברכינן עלייהו",
+   "literal": "that people do not plant with this intention, we bless over them",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 21,
+   "to": 28,
+   "he": "שהכל נהיה בדברו ואותן שקדי' כשהם רכים",
+   "literal": "\"shehakol nihyeh bidvaro\"; and those almonds, when they are soft,",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 28,
+   "to": 35,
+   "he": "אוכלים קליפתם החיצונה ולא נטעי להו אדעתא",
+   "literal": "they eat their outer shell, and they do not plant them with the intention",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 35,
+   "to": 42,
+   "he": "דהכי למיכל להו כשהן רכים כי אם",
+   "literal": "to eat them when they are soft, but",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 42,
+   "to": 50,
+   "he": "לאכול הגרעינין שלהן כשיתבשלו מברך עלייהו נמי שהכל:",
+   "literal": "to eat their kernels when they ripen – one blesses over them too \"shehakol\":",
+   "note": ""
+  }
+ ]
+}

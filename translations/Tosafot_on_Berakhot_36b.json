@@ -1,0 +1,464 @@
+{
+ "ref": "Tosafot on Berakhot 36b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "קליפי אגוזים והגרעינין חייבין בערלה - דפירי",
+   "literal": "Shells of nuts and the kernels are obligated in orlah - for they are fruit;",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "נינהו מכאן שיש לברך על הגרעינין של",
+   "literal": "from here, that one should bless over the kernels of",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "גודגדניות וגרעיני אפרסקין ושל תפוחים וכל מיני",
+   "literal": "cherries and peach kernels and of apples and all kinds",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 27,
+   "he": "גרעינים של פירות בורא פרי העץ:",
+   "literal": "of kernels of fruits \"Who creates the fruit of the tree\":",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "אין קוצצין אילנות בשביעית - וא\"ת בלא",
+   "literal": "They do not cut trees in shevi'is - and if you will say: without",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "שביעית נמי תיפוק ליה דאסור משום לא",
+   "literal": "shevi'is too, let him derive that it is forbidden because of \"Do not",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "תשחית את עצה (דברים כ׳:י״ט) וי\"ל דלא",
+   "literal": "destroy its trees\" (Devarim 20:19)? And one can say that it does not",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "טעין קבא דלא שייך ביה לא תשחית",
+   "literal": "bear a kav, so that \"do not destroy\" does not apply to it,",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 34,
+   "he": "כדאיתא פ' לא יחפור (ב\"ב כו.)",
+   "literal": "as it is in chapter Lo Yachpor (Bava Basra 26a);",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 34,
+   "to": 41,
+   "he": "אי נמי איירי דמעולה בדמים לעשות ממנה",
+   "literal": "alternatively it speaks where it is more valuable in money to make from it",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 41,
+   "to": 48,
+   "he": "קורות דאז לא שייך לא תשחית ומיהו",
+   "literal": "beams, for then \"do not destroy\" does not apply; however",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 48,
+   "to": 57,
+   "he": "משום איסורא דשביעית איכא לאכלה ולא לסחורה ולא להפסד:",
+   "literal": "because of the prohibition of shevi'is there is: \"for eating\" and not for trade and not for loss:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "שיעורו כפול הלבן - ופחות מכאן לא",
+   "literal": "Its measure is like the white bean - and less than this it is not",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הוי פירא מכאן יש ללמוד דעל בוסר",
+   "literal": "fruit; from here one can learn that over boser",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "פחות מפול לא מברכינן עליה בורא פרי",
+   "literal": "less than a bean we do not bless over it \"Who creates the fruit",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 26,
+   "he": "העץ אלא בורא פרי האדמה:",
+   "literal": "of the tree\" but \"Who creates the fruit of the ground\":",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "לשון ה\"ג והלכתא כמר בר רב אשי",
+   "literal": "The language of the Halachos Gedolos: \"And the halacha is like Mar bar Rav Ashi,",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "מדלגבי ערלה לאו פירא הוא וכו' -",
+   "literal": "since regarding orlah it is not fruit\" etc. -",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "והיה אומר הר\"מ דלגבי ערלה לאו פירא",
+   "literal": "and the Rabbeinu Meir would say that regarding orlah it is not fruit,",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "הוא היינו משום דכל המיקל בארץ הלכה",
+   "literal": "that is because whoever is lenient in the Land, the halacha",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "כמותו בח\"ל אבל בארץ ודאי הוי פירא",
+   "literal": "is like him outside the Land; but in the Land certainly it is fruit,",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "ומברכין עליו בורא פרי העץ ובברכות ליכא",
+   "literal": "and we bless over it \"Who creates the fruit of the tree\"; and in brachos there is no",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 46,
+   "he": "חלוק בין בארץ לח\"ל:",
+   "literal": "distinction between in the Land and outside the Land:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ברטיבא - כגון ליטוארי\"ו בלע\"ז מברכינן עליה",
+   "literal": "When moist - for example letuario in the vernacular, we bless over it",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "בורא פרי האדמה אבל יבישתא לא מברכינן",
+   "literal": "\"Who creates the fruit of the ground,\" but dry we do not bless",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "עליה וכן הלכה בזנגבילא שקורין זינזי\"ברו בלע\"ז",
+   "literal": "over it; and so is the halacha with ginger, which they call zinzibro in the vernacular,",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "וכן קל\"ו של גרופל\"י שאין רגילים לאכול",
+   "literal": "and so cloves of girofle, which they are not accustomed to eat",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 35,
+   "he": "[אלא] ברטיבא כגון בליטוארי\"ו אין מברכין עליהם",
+   "literal": "[except] moist, for example in letuario – we do not bless over them",
+   "note": ""
+  },
+  {
+   "id": "15_0.5",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 35,
+   "to": 42,
+   "he": "כלל ביבשתא אבל עץ של קנמון שקורין",
+   "literal": "at all when dry; but the wood of cinnamon, which they call",
+   "note": ""
+  },
+  {
+   "id": "15_0.6",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 42,
+   "to": 49,
+   "he": "קניל\"א מברכינן עליו בורא פרי האדמה מפני",
+   "literal": "canela, we bless over it \"Who creates the fruit of the ground,\" because",
+   "note": ""
+  },
+  {
+   "id": "15_0.7",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 49,
+   "to": 56,
+   "he": "שרגילין לאכלו ביובש וגם הוא גדל על",
+   "literal": "they are accustomed to eat it dry, and also it grows on",
+   "note": ""
+  },
+  {
+   "id": "15_0.8",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 56,
+   "to": 63,
+   "he": "הארץ כמו קנים ועל צוקר\"ו מברכינן בורא",
+   "literal": "the ground like reeds; and over sucro we bless \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "15_0.9",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 63,
+   "to": 70,
+   "he": "פרי העץ כי יערי עם דבשי (שיר",
+   "literal": "the fruit of the tree,\" for \"my honeycomb with my honey\" (Shir",
+   "note": ""
+  },
+  {
+   "id": "15_0.10",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 70,
+   "to": 77,
+   "he": "ה) זה צוקר\"ו ואגוז שקורין מושקד\"א מברכינן",
+   "literal": "HaShirim 5) – this is sucro; and the nut that they call muscada we bless",
+   "note": ""
+  },
+  {
+   "id": "15_0.11",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 77,
+   "to": 85,
+   "he": "בורא פרי העץ שגם נוהגין לאכול אותו ביובש:",
+   "literal": "\"Who creates the fruit of the tree,\" for also they are accustomed to eat it dry:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "כל שיש בו מחמשת המינין מברכין עליו",
+   "literal": "Anything that has in it of the five species, we bless over it",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "בורא מיני מזונות - וכן קלייריט\"ש בלע\"ז",
+   "literal": "\"Who creates kinds of nourishment\" - and so cleirets in the vernacular,",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "שעושים מקמח ומים או מחלב מברכין עליהם",
+   "literal": "which they make from flour and water or from milk, we bless over them",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "בורא מיני מזונות וכן כשנותנים קמח לתוך",
+   "literal": "\"Who creates kinds of nourishment\"; and so when they put flour into",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "פולין או לתוך עדשים או כרישים וכן",
+   "literal": "beans or into lentils or leeks, and so",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "לתוך שקדים שעושין לחולה אם עושין אותו",
+   "literal": "into almonds that they make for a sick person: if they make it",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "כדי שיסעוד הלב אז צריך לברך בורא",
+   "literal": "so that it should sustain the heart, then one must bless \"Who creates",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 56,
+   "he": "מ\"מ ואם לדבק בעלמא אינו צריך לברך",
+   "literal": "kinds of nourishment,\" and if merely to bind, he need not bless",
+   "note": ""
+  },
+  {
+   "id": "17_0.8",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 56,
+   "to": 63,
+   "he": "בורא מ\"מ וטוב להחמיר ולגמעו בתוך הסעודה",
+   "literal": "\"Who creates kinds of nourishment\"; and it is good to be stringent and sip it within the meal",
+   "note": ""
+  },
+  {
+   "id": "17_0.9",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 63,
+   "to": 69,
+   "he": "לאחר ברכת המוציא ופטור ממה נפשך:",
+   "literal": "after the bracha of HaMotzi, and he is exempt either way:",
+   "note": ""
+  }
+ ]
+}

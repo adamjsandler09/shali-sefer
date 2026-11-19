@@ -1,0 +1,704 @@
+{
+ "ref": "Rashi on Berakhot 9a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "והאי דקרו ליה ליליא – דקאמר יוצא",
+   "literal": "And this that he calls it night – that he says one fulfills",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "בו ק\"ש של לילה:",
+   "literal": "with it Kriyas Shema of the night:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "משום דאיכא דגנו – וקרינא ביה ובשכבך:",
+   "literal": "Because there are those who sleep – and we call it \"and when you lie down\":",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ובלבד שלא יאמר השכיבנו – הקורא ק\"ש",
+   "literal": "Provided that he not say Hashkiveinu – one who reads Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "של לילה שחרית סמוך לעמוד השחר לא",
+   "literal": "of the night in the morning, near dawn, should not",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "יאמר השכיבנו שאין עוד זמן תחלת שכיבה",
+   "literal": "say Hashkiveinu, for it is no longer the time of the beginning of lying down,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 25,
+   "he": "אלא זמן סוף שכיבה:",
+   "literal": "but the time of the end of lying down:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "דאשתכור – וישנו ונרדמו עד לאחר עמוד השחר:",
+   "literal": "That they became drunk – and slept and fell into deep sleep until after dawn:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "בשעת הדחק – אבל שלא בשעת הדחק לא:",
+   "literal": "In a time of pressing need – but not in a time of pressing need, no:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הכי קא אמרי ליה – לרבן גמליאל",
+   "literal": "This is what they said to him – to Rabban Gamliel,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 10,
+   "he": "ולא גרס אלא:",
+   "literal": "and we do not read \"rather\":",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "רבנן פליגי עילווך – כלומר מי פליגי",
+   "literal": "The Rabbanan disagree with you – that is, do",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "רבנן עליך דהא דאמרי עד חצות דוקא",
+   "literal": "the Rabbanan disagree with you? For that which they say \"until midnight,\" specifically",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "קאמרי דלא משמע להו ובשכבך כל זמן",
+   "literal": "they mean, for it does not imply to them \"and when you lie down\" all the time",
+   "note": ""
+  },
+  {
+   "id": "6_1.3",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "שכיבה אלא כל זמן שדרך בני אדם",
+   "literal": "of lying down, but all the time that the way of people is",
+   "note": ""
+  },
+  {
+   "id": "6_1.4",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 28,
+   "to": 35,
+   "he": "להתעסק לילך ולשכב ומיהו בהא פליגי אדר'",
+   "literal": "to be occupied going to lie down; however, in this they disagree with Rabbi",
+   "note": ""
+  },
+  {
+   "id": "6_1.5",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 35,
+   "to": 42,
+   "he": "אליעזר דאלו רבי אליעזר סבירא ליה זמן",
+   "literal": "Eliezer, for Rabbi Eliezer holds the time",
+   "note": ""
+  },
+  {
+   "id": "6_1.6",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 42,
+   "to": 49,
+   "he": "עסק שכיבה אינו אלא עד האשמורה הראשונה",
+   "literal": "of being occupied with lying down is only until the first watch,",
+   "note": ""
+  },
+  {
+   "id": "6_1.7",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 49,
+   "to": 52,
+   "he": "ולרבנן עד חצות.",
+   "literal": "and for the Rabbanan until midnight.",
+   "note": ""
+  },
+  {
+   "id": "6_1.8",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 52,
+   "to": 59,
+   "he": "ואת סבירא לך ובשכבך כל זמן שבני",
+   "literal": "And you hold \"and when you lie down\" is all the time that",
+   "note": ""
+  },
+  {
+   "id": "6_1.9",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 59,
+   "to": 68,
+   "he": "אדם שוכבים והיינו כל הלילה ויחיד ורבים הלכה כרבים:",
+   "literal": "people are lying down, which is the whole night, and an individual and the many, the halachah is like the many:",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "או דילמא כוותך סבירא להו – ומשמע",
+   "literal": "Or perhaps they hold like you – and it implies",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "להו ובשכבך כל זמן שכיבה והא דקאמרי",
+   "literal": "to them \"and when you lie down\" is all the time of lying down, and that which they say",
+   "note": ""
+  },
+  {
+   "id": "6_2.2",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "עד חצות הרחקה הוא כדי לזרז ומיהו",
+   "literal": "\"until midnight\" is a distancing in order to urge on; however,",
+   "note": ""
+  },
+  {
+   "id": "6_2.3",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 21,
+   "to": 28,
+   "he": "היכא דאתניס ולא קרא קודם חצות עדיין",
+   "literal": "where one was prevented and did not read before midnight, it is still",
+   "note": ""
+  },
+  {
+   "id": "6_2.4",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 28,
+   "to": 36,
+   "he": "זמן חיובא הוא ומחייבי ונפקי ידי ק\"ש בזמנו:",
+   "literal": "the time of obligation, and they are obligated and fulfill Kriyas Shema in its time:",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כוותי סבירא להו – וחייבין אתם לקרות",
+   "literal": "They hold like me – \"and you are obligated to read\"",
+   "note": ""
+  },
+  {
+   "id": "6_3.1",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "גרסינן ולא גרסינן מותרים דאפילו שלא בזמנו",
+   "literal": "we read, and we do not read \"permitted,\" for even not in its time",
+   "note": ""
+  },
+  {
+   "id": "6_3.2",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "תנן (עמוד ב) הקורא מכאן ואילך לא",
+   "literal": "we learned (amud b): one who reads from here onward does not",
+   "note": ""
+  },
+  {
+   "id": "6_3.3",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 21,
+   "to": 25,
+   "he": "הפסיד כאדם הקורא בתורה:",
+   "literal": "lose, like a person who reads in the Torah:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "שעת חפזון – שנחפזו לצאת והיינו עמוד",
+   "literal": "The time of haste – that they hurried to go out, and that is dawn,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "השחר כדכתיב לא תצאו איש מפתח ביתו",
+   "literal": "as it is written, \"no man shall go out of the door of his house",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 18,
+   "he": "עד בקר (שמות י״ב:כ״ב):",
+   "literal": "until morning\" (Shemos 12:22):",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "יכול יהא נאכל – כשאר קדשים ביום",
+   "literal": "I might think it is eaten – like other kodashim, on the day",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "שחיטתו כדרך תודה שאף היא זמן אכילתה",
+   "literal": "of its slaughter, in the manner of a todah, whose time of eating too",
+   "note": ""
+  },
+  {
+   "id": "15_0.2",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 14,
+   "to": 21,
+   "he": "יום א' ואוכל והולך כל יום שחיטתה",
+   "literal": "is one day, and he eats on through the whole day of its slaughter",
+   "note": ""
+  },
+  {
+   "id": "15_0.3",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 21,
+   "to": 28,
+   "he": "והלילה עד הבקר כדין תודה דכתיב ביום",
+   "literal": "and the night until morning, like the law of todah, as it is written, \"on the day",
+   "note": ""
+  },
+  {
+   "id": "15_0.4",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 28,
+   "to": 32,
+   "he": "קרבנו יאכל (ויקרא ז׳:ט״ו):",
+   "literal": "of his offering it shall be eaten\" (Vayikra 7:15):",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "מה שלמים נאכלין לשני ימים ולילה אחד",
+   "literal": "Just as shelamim are eaten for two days and one night",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "– שבינתים דכתיב ביום זבחכם יאכל וממחרת",
+   "literal": "– in between, as it is written, \"on the day of your slaughter it shall be eaten, and on the next day\"",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "(שם יט) אף פסח נמי הואיל ואינו",
+   "literal": "(there 19), so too the Pesach, since it is not",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "נאכל אלא בלילה נוקים שני לילות במקום",
+   "literal": "eaten except at night, let us establish two nights in place of",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "שני ימים דשלמים ויהא נאכל בשני לילות",
+   "literal": "the two days of shelamim, and it will be eaten for two nights",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 42,
+   "he": "ויום א' לא שיאכלנו ביום אלא שיהא",
+   "literal": "and one day – not that he eat it by day, but that there be",
+   "note": ""
+  },
+  {
+   "id": "17_0.6",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 42,
+   "to": 49,
+   "he": "שהות זמן שלא יפסל באכילה בשביל המתנת",
+   "literal": "time so that it not become disqualified from eating because of waiting",
+   "note": ""
+  },
+  {
+   "id": "17_0.7",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 49,
+   "to": 54,
+   "he": "היום ויאכלנו בלילה השנית קמ\"ל:",
+   "literal": "through the day, and he eat it on the second night – it teaches us:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "שם תזבח את הפסח בערב כבא השמש",
+   "literal": "There you shall slaughter the Pesach in the evening, as the sun sets,",
+   "note": ""
+  },
+  {
+   "id": "22_0.1",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "מועד צאתך ממצרים – הרי לך שלשה",
+   "literal": "the time of your going out of Egypt – here you have three",
+   "note": ""
+  },
+  {
+   "id": "22_0.2",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 14,
+   "to": 17,
+   "he": "זמנים שאינם שוים.",
+   "literal": "times that are not equal.",
+   "note": ""
+  },
+  {
+   "id": "22_0.3",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 17,
+   "to": 24,
+   "he": "בערב כי ינטו צללי ערב היינו לאחר",
+   "literal": "\"In the evening,\" when the shadows of evening lengthen, that is, after",
+   "note": ""
+  },
+  {
+   "id": "22_0.4",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 24,
+   "to": 31,
+   "he": "חצות שנסתלקה חמה מראש כל אדם ונטתה",
+   "literal": "midday, when the sun has moved away from above every person and turned",
+   "note": ""
+  },
+  {
+   "id": "22_0.5",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 31,
+   "to": 35,
+   "he": "למערב. כבא השמש משחשכה.",
+   "literal": "to the west. \"As the sun sets\" – from when it gets dark.",
+   "note": ""
+  },
+  {
+   "id": "22_0.6",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 35,
+   "to": 39,
+   "he": "מועד צאתך ממצרים בבקר.",
+   "literal": "\"The time of your going out of Egypt\" – in the morning.",
+   "note": ""
+  },
+  {
+   "id": "22_0.7",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 39,
+   "to": 42,
+   "he": "כיצד יתקיימו כולם.",
+   "literal": "How will they all be fulfilled?",
+   "note": ""
+  },
+  {
+   "id": "22_0.8",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 42,
+   "to": 49,
+   "he": "בערב לזמן שחיטה כבא השמש התחלת זמן",
+   "literal": "\"In the evening\" for the time of slaughter; \"as the sun sets\" the beginning of the time",
+   "note": ""
+  },
+  {
+   "id": "22_0.9",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 49,
+   "to": 56,
+   "he": "אכילה מועד צאתך זמן שריפה כלומר בבקר",
+   "literal": "of eating; \"the time of your going out\" the time of burning, that is, in the morning",
+   "note": ""
+  },
+  {
+   "id": "22_0.10",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 56,
+   "to": 63,
+   "he": "הוא נעשה נותר שהגיע זמן שריפה אלא",
+   "literal": "it becomes nossar, for the time of burning has arrived, but",
+   "note": ""
+  },
+  {
+   "id": "22_0.11",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 63,
+   "to": 70,
+   "he": "לפי שאין שורפין קדשים ביום טוב ממתינין",
+   "literal": "because one does not burn kodashim on Yom Tov, they wait",
+   "note": ""
+  },
+  {
+   "id": "22_0.12",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 70,
+   "to": 74,
+   "he": "לו עד בקר שני:",
+   "literal": "for it until the second morning:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "עד מתי אתה אוכל – היינו כר\"ע",
+   "literal": "Until when do you eat – that is like Rabbi Akiva,",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "אבל לתנא קמא עד חצות לילה הוי",
+   "literal": "but according to the Tanna Kamma, until midnight is",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 22,
+   "he": "זמן אכילה ותו לא דאי לא מאי בינייהו:",
+   "literal": "the time of eating and no more, for if not, what is between them?",
+   "note": ""
+  },
+  {
+   "id": "24_0.0",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "הכל מודים – רבי עקיבא גופיה מודה",
+   "literal": "All agree – Rabbi Akiva himself agrees",
+   "note": ""
+  },
+  {
+   "id": "24_0.1",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "שהלילה מחצות ואילך היתה שעת חפזון למצרים",
+   "literal": "that the night from midnight onward was the time of haste for the Egyptians,",
+   "note": ""
+  },
+  {
+   "id": "24_0.2",
+   "unit": "24_0",
+   "seg": 24,
+   "from": 14,
+   "to": 17,
+   "he": "לשלחם מן הארץ:",
+   "literal": "to send them from the land:",
+   "note": ""
+  },
+  {
+   "id": "24_1.0",
+   "unit": "24_1",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "מערב נגאלו – נתנו להם רשות לצאת:",
+   "literal": "From the evening they were redeemed – they gave them permission to go out:",
+   "note": ""
+  },
+  {
+   "id": "25_0.0",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "חפזון דמצרים – מכת הבכורים שעל ידם",
+   "literal": "The haste of the Egyptians – the plague of the firstborn, through which",
+   "note": ""
+  },
+  {
+   "id": "25_0.1",
+   "unit": "25_0",
+   "seg": 25,
+   "from": 7,
+   "to": 10,
+   "he": "נחפזו למהר לשלחם:",
+   "literal": "they hurried to rush to send them:",
+   "note": ""
+  },
+  {
+   "id": "26_0.0",
+   "unit": "26_0",
+   "seg": 26,
+   "from": 0,
+   "to": 9,
+   "he": "חפזון דישראל – לא שמעו להם לצאת עד בקר:",
+   "literal": "The haste of Israel – they did not listen to them to go out until morning:",
+   "note": ""
+  }
+ ]
+}

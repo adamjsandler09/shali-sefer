@@ -1,0 +1,584 @@
+{
+ "ref": "Rashi on Berakhot 28b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "לא על לפרקא דרב יוסף – שהיה",
+   "literal": "He did not go to the lecture of Rav Yosef – who was",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "ראש הישיבה בפומבדיתא והיה דורש בשבת קודם",
+   "literal": "head of the yeshivah in Pumbedisa, and he would expound on Shabbos before",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "תפלת המוספין ולאחר הדרשה היו הולכים לבית",
+   "literal": "the Tefillah of Mussaf, and after the derashah they would go to the beis",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 25,
+   "he": "הכנסת ומתפללים תפלת המוספין:",
+   "literal": "knesses and pray the Tefillah of Mussaf:",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "בצבור שנו – אם הוא בבהכ\"נ עם",
+   "literal": "They taught it with a congregation – if he is in the beis knesses with",
+   "note": ""
+  },
+  {
+   "id": "0_1.1",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "הצבור לא יקדים להתפלל:",
+   "literal": "the congregation, he should not pray early:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' מה מקום – כלומר מה טיבה:",
+   "literal": "Mishnah. What place – that is to say, what is its nature:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "ולא אכשל – וישמחו חברי על כשלוני",
+   "literal": "And that I not stumble – and my colleagues will rejoice over my stumbling;",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 16,
+   "he": "הרי רעות שתים שיבאו על ידי שאגרום להם שיענשו:",
+   "literal": "behold two evils that will come through me, that I will cause them to be punished:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "מיושבי קרנות – חנוונים או עמי הארץ",
+   "literal": "From those who sit in corners – shopkeepers or amei ha'aretz",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "שעוסקים בדבר שיחה:",
+   "literal": "who occupy themselves with matters of conversation:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מההגיון – לא תרגילום במקרא יותר מדאי",
+   "literal": "From higayon – do not accustom them in Scripture too much,",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 13,
+   "he": "משום דמשכא. לשון אחר משיחת ילדים:",
+   "literal": "because it draws. Another explanation: from children's talk:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "דעו לפני מי וכו' – כדי שתתפללו ביראה ובכוונה:",
+   "literal": "Know before Whom etc. – so that you will pray with awe and with intention:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "עמוד הימיני – שני עמודים העמיד שלמה",
+   "literal": "The right pillar – two pillars Shlomo set up",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "באולם שם הימני יכין ושם השמאלי בועז",
+   "literal": "in the Ulam; the name of the right one Yachin and the name of the left one Boaz",
+   "note": ""
+  },
+  {
+   "id": "7_0.2",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 14,
+   "to": 20,
+   "he": "(מלכים א ז׳:ט״ו) הימיני לעולם חשוב:",
+   "literal": "(Melachim I 7:15); the right one is always important:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 5,
+   "he": "פטיש – המפוצץ פי\"ק בלע\"ז:",
+   "literal": "Hammer – that shatters, pic in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "אוסרני – חובש אותי:",
+   "literal": "Imprisons me – locks me up:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "מיתת עולם – לעוה\"ב:",
+   "literal": "An eternal death – for the World to Come:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "הייתי בוכה – מאימת משפטו אם לדין",
+   "literal": "I would be crying – from fear of His judgment, if to judgment",
+   "note": ""
+  },
+  {
+   "id": "8_2.1",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "מוליכין אותי לפניו:",
+   "literal": "they are leading me before Him:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "עד כאן – בתמיה כלומר ולא יותר",
+   "literal": "Until here – in astonishment, that is to say, and not more",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "ממורא בשר ודם:",
+   "literal": "than the fear of flesh and blood:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ולואי – שיהא כמורא בשר ודם שאם",
+   "literal": "And would that – it be like the fear of flesh and blood, for if",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "כן תחדלו מעבירות הרבה:",
+   "literal": "so you would cease from many transgressions:",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "עבירה – בסתר ממורא הבריות ויודע שהכל",
+   "literal": "A transgression – in secret, from fear of the creatures, and he knows that all",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 13,
+   "he": "הוא גלוי להקב\"ה ואינו מניח בכך:",
+   "literal": "is revealed to HaKadosh Baruch Hu, and he does not refrain because of that:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "מפני הטומאה – טומאת אהל המת בכל הבית:",
+   "literal": "Because of the tumah – the tumah of the tent of the dead in the whole house:",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 5,
+   "he": "לחזקיהו שבא – אלי ללוותי:",
+   "literal": "For Chizkiyahu who is coming – to me, to accompany me:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מתני' מעין שמנה עשרה – בגמרא מפרש:",
+   "literal": "Mishnah. An abridgment of the eighteen – in the Gemara it explains:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הושע ה' וכו' – זו תפלה קצרה:",
+   "literal": "Save, Hashem etc. – this is a short Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "בכל פרשת העבור כו' – מפרש בגמרא:",
+   "literal": "In every parashah of the crossing etc. – it explains in the Gemara:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "אם אינו יכול לירד – שאין לו",
+   "literal": "If he cannot dismount – that he has no",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "מי שיאחז את חמורו:",
+   "literal": "one who will hold his donkey:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 6,
+   "he": "יחזיר את פניו – לצד ירושלים:",
+   "literal": "He should turn his face – to the side of Yerushalayim:",
+   "note": ""
+  },
+  {
+   "id": "14_2.0",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "באסדא – כמו ותשם בסד רגלי (איוב",
+   "literal": "On an asda – like \"and You put my feet in the stocks\" (Iyov",
+   "note": ""
+  },
+  {
+   "id": "14_2.1",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 7,
+   "to": 13,
+   "he": "י״ג:כ״ז) בית הסהר שקורין ציפ\"ש בלע\"ז.",
+   "literal": "13:27), a prison, that they call cippes in the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "14_2.2",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 13,
+   "to": 20,
+   "he": "לשון אחר עצים הקשורים זה עם זה",
+   "literal": "Another explanation: pieces of wood tied to each other,",
+   "note": ""
+  },
+  {
+   "id": "14_2.3",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 20,
+   "to": 27,
+   "he": "הרבה יחד ובלשון מקרא קורא אותם רפסודות",
+   "literal": "many together, and in the language of Scripture it calls them rafsodos",
+   "note": ""
+  },
+  {
+   "id": "14_2.4",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 27,
+   "to": 34,
+   "he": "(ד\"ה ב) ובלע\"ז רדיי\"ל ובלשון אשכנז ולו\"ס",
+   "literal": "(Divrei HaYamim II), and in the vernacular radeil, and in the language of Ashkenaz vlos,",
+   "note": ""
+  },
+  {
+   "id": "14_2.5",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 34,
+   "to": 41,
+   "he": "ומשיטן בנהר להוליכן ממקום למקום ויכולין להלך",
+   "literal": "and they float them on the river to carry them from place to place, and they can walk",
+   "note": ""
+  },
+  {
+   "id": "14_2.6",
+   "unit": "14_2",
+   "seg": 14,
+   "from": 41,
+   "to": 44,
+   "he": "עליהן כמו בספינה:",
+   "literal": "on them as on a ship:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' הבו לה' בני אלים – שהוא",
+   "literal": "Gemara. \"Give to Hashem, sons of the mighty\" – which is",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "רמז לאבות וגבורות וקדושת השם כדאמרינן בראש",
+   "literal": "a hint to Avos and Gevuros and Kedushas HaShem, as we say in Rosh",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 17,
+   "he": "השנה (דף לב.)",
+   "literal": "Hashanah (32a):",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 17,
+   "to": 26,
+   "he": "מנין שאומרים אבות ת\"ל הבו לה' בני אלים כו':",
+   "literal": "from where that we say Avos? The verse says \"give to Hashem, sons of the mighty\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "שיתפקקו – שיראו הפקקים הם הקשרים כמו",
+   "literal": "That they protrude – that the pekakim be seen; they are the knots, as",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "ששנינו (ב\"ב פ:)",
+   "literal": "we learned (Bava Basra 80b):",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 10,
+   "to": 17,
+   "he": "בקנים ובגפנים מן הפקק שלמעלה והיא הקשר",
+   "literal": "with reeds and with vines, from the pekak above; and that is the knot,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 17,
+   "to": 22,
+   "he": "שחלל הקנה פקוק וסתום שם:",
+   "literal": "where the hollow of the reed is plugged and closed there:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "איסר – שני קמטים אחד מלמטה ואחד",
+   "literal": "An issar – two folds, one below and one",
+   "note": ""
+  },
+  {
+   "id": "18_0.1",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 7,
+   "to": 12,
+   "he": "מלמעלה וכאיסר רוחב בשר באמצע:",
+   "literal": "above, and like an issar the width of flesh in the middle:",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "דמצער נפשיה – שהוא ניכר שחפץ לכרוע",
+   "literal": "That he pains himself – that it is recognizable that he wants to bow,",
+   "note": ""
+  },
+  {
+   "id": "18_1.1",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 7,
+   "to": 10,
+   "he": "אלא שהוא מצטער:",
+   "literal": "but he is in pain:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 6,
+   "he": "ביבנה תקנוה – לאחר זמן מרובה:",
+   "literal": "In Yavneh they enacted it – after a long time:",
+   "note": ""
+  },
+  {
+   "id": "22_0.0",
+   "unit": "22_0",
+   "seg": 22,
+   "from": 0,
+   "to": 8,
+   "he": "הפקולי – מוכר פקולי צמר גפן שקורין קיטו\"ן:",
+   "literal": "HaPakuli – a seller of pakuli of cotton, that they call coton:",
+   "note": ""
+  }
+ ]
+}

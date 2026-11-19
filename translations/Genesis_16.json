@@ -1,0 +1,314 @@
+{
+ "ref": "Genesis 16",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ושרי אשת אברם לא ילדה לו ולה",
+   "literal": "And Sarai the wife of Avram did not bear to him; and she had",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "שפחה מצרית ושמה הגר",
+   "literal": "a Mitzri maidservant, and her name was Hagar.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר שרי אלאברם הנהנא עצרני יהוה מלדת",
+   "literal": "And Sarai said to Avram, Behold now, Hashem has restrained me from bearing;",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 16,
+   "he": "באנא אלשפחתי אולי אבנה ממנה וישמע אברם לקול שרי",
+   "literal": "come, please, to my maidservant; perhaps I will be built from her; and Avram listened to the voice of Sarai.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ותקח שרי אשתאברם אתהגר המצרית שפחתה מקץ",
+   "literal": "And Sarai the wife of Avram took Hagar the Mitzri, her maidservant, at the end",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "עשר שנים לשבת אברם בארץ כנען ותתן",
+   "literal": "of ten years of the dwelling of Avram in the land of Canaan, and she gave",
+   "note": ""
+  },
+  {
+   "id": "2.2",
+   "unit": "2",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "אתה לאברם אישה לו לאשה",
+   "literal": "her to Avram her husband, to him for a wife.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "ויבא אלהגר ותהר ותרא כי הרתה ותקל גברתה בעיניה",
+   "literal": "And he came to Hagar, and she conceived; and she saw that she had conceived, and her mistress was lightened in her eyes.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ותאמר שרי אלאברם חמסי עליך אנכי נתתי",
+   "literal": "And Sarai said to Avram, My wrong is upon you; I gave",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "שפחתי בחיקך ותרא כי הרתה ואקל בעיניה",
+   "literal": "my maidservant into your bosom, and she saw that she had conceived, and I was lightened in her eyes;",
+   "note": ""
+  },
+  {
+   "id": "4.2",
+   "unit": "4",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "ישפט יהוה ביני וביניך",
+   "literal": "may Hashem judge between me and between you.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברם אלשרי הנה שפחתך בידך עשילה",
+   "literal": "And Avram said to Sarai, Behold, your maidservant is in your hand; do to her",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "הטוב בעיניך ותענה שרי ותברח מפניה",
+   "literal": "what is good in your eyes; and Sarai afflicted her, and she fled from before her.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "וימצאה מלאך יהוה עלעין המים במדבר עלהעין בדרך שור",
+   "literal": "And an angel of Hashem found her by the spring of water in the wilderness, by the spring on the way to Shur.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הגר שפחת שרי אימזה באת ואנה",
+   "literal": "And he said, Hagar, maidservant of Sarai, from where have you come, and where",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "תלכי ותאמר מפני שרי גברתי אנכי ברחת",
+   "literal": "are you going? And she said, From before Sarai my mistress I am fleeing.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "ויאמר לה מלאך יהוה שובי אלגברתך והתעני תחת ידיה",
+   "literal": "And the angel of Hashem said to her, Return to your mistress, and be afflicted under her hands.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לה מלאך יהוה הרבה ארבה אתזרעך",
+   "literal": "And the angel of Hashem said to her, I will greatly increase your seed,",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "ולא יספר מרב",
+   "literal": "and it will not be counted from abundance.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר לה מלאך יהוה הנך הרה וילדת",
+   "literal": "And the angel of Hashem said to her, Behold, you are pregnant and will bear",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "בן וקראת שמו ישמעאל כישמע יהוה אלעניך",
+   "literal": "a son, and you shall call his name Yishmael, for Hashem has heard your affliction.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "והוא יהיה פרא אדם ידו בכל ויד",
+   "literal": "And he will be a wild man; his hand against all, and the hand",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 12,
+   "he": "כל בו ועלפני כלאחיו ישכן",
+   "literal": "of all against him; and upon the face of all his brothers he will dwell.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ותקרא שםיהוה הדבר אליה אתה אל ראי",
+   "literal": "And she called the name of Hashem who spoke to her, You are the G-d of seeing;",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "כי אמרה הגם הלם ראיתי אחרי ראי",
+   "literal": "for she said, Have I also here seen after the One who sees me?",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "עלכן קרא לבאר באר לחי ראי הנה",
+   "literal": "Therefore the well was called Be'er Lachai Ro'i; behold, it is",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "ביןקדש ובין ברד",
+   "literal": "between Kadesh and between Bered.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותלד הגר לאברם בן ויקרא אברם שםבנו",
+   "literal": "And Hagar bore to Avram a son, and Avram called the name of his son",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 10,
+   "he": "אשרילדה הגר ישמעאל",
+   "literal": "whom Hagar bore, Yishmael.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 9,
+   "he": "ואברם בןשמנים שנה ושש שנים בלדתהגר אתישמעאל לאברם {ס}",
+   "literal": "And Avram was a son of eighty years and six years when Hagar bore Yishmael to Avram.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "ref": "Tosafot on Berakhot 18a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וספר תורה בזרועו וקורא - והוא הדין",
+   "literal": "And a Sefer Torah in his arm, and he reads – and the same is true",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "דעל פה אסור לקרות:",
+   "literal": "that by heart it is forbidden to read.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "וירכב עליהם - אבל אי מפשילן לאחוריו",
+   "literal": "And he rides on them – but if he slings them behind him",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "על החמור שפיר דמי וכן בס\"ת ואפילו",
+   "literal": "on the donkey it is fine; and so with a Sefer Torah; and even",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "אם בדעתך לאסור ס\"ת אבל בנביאים ובכתובים",
+   "literal": "if you have in mind to forbid a Sefer Torah, but with Nevi'im and Kesuvim",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "שפיר דמי מדנקט ס\"ת ולא מסתבר לומר",
+   "literal": "it is fine, since it took Sefer Torah; and it is not reasonable to say",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "משום שריותא דנכרים ולסטים דהא פשיטא דמותר",
+   "literal": "because of a troop of gentiles and bandits, for it is obvious that it is permitted,",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 42,
+   "he": "דלמה יהיה אסור ועוד דבהדיא אמר בירושלמי",
+   "literal": "for why would it be forbidden? And furthermore, explicitly it says in the Yerushalmi:",
+   "note": ""
+  },
+  {
+   "id": "9_0.6",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 42,
+   "to": 49,
+   "he": "דסקיא מלאה ספרים או שהיו בה עצמות",
+   "literal": "a saddlebag full of books, or that there were in it bones",
+   "note": ""
+  },
+  {
+   "id": "9_0.7",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 49,
+   "to": 57,
+   "he": "של מת הרי זה מפשילן לאחוריו ורוכב עליו:",
+   "literal": "of a dead person, he slings them behind him and rides on it.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אסיפא משום לסטים מותר לרכוב עליהם",
+   "literal": "Rather on the end: because of bandits it is permitted to ride on them",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 14,
+   "he": "- וה\"ה לאחוריו מותר אפילו בלא לסטים:",
+   "literal": "– and the same is true behind him, it is permitted even without bandits.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "למחר באין אצלנו ועכשיו מחרפין אותנו -",
+   "literal": "Tomorrow they come to us, and now they insult us –",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "ותימה והא אמרי' בפ' התכלת (מנחות דף",
+   "literal": "and it is astonishing, for we say in perek Hatecheles (Menachos",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "מא.) ההיא שעתא ודאי רמינן ליה פי'",
+   "literal": "41a): at that time certainly we put it on him, explained:",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "נותנין ציצית בטליתותיהן משום לועג לרש וי\"ל",
+   "literal": "we put tzitzis on their garments because of mocking the poor. And one can say",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "דה\"פ הכא דמביישין אותם במה שהחיים מצווים",
+   "literal": "that this is the explanation here: that they shame them in that the living are commanded",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 42,
+   "he": "והמתים אינם מצווים וגדול המצווה וכו' וההיא",
+   "literal": "and the dead are not commanded, and greater is one who is commanded etc.; and that",
+   "note": ""
+  },
+  {
+   "id": "12_0.6",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 42,
+   "to": 49,
+   "he": "דהתכלת היינו דרמו חוטים למתים ועכשיו אנו",
+   "literal": "of Hatecheles is that we put threads on the dead; and now we",
+   "note": ""
+  },
+  {
+   "id": "12_0.7",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 49,
+   "to": 56,
+   "he": "מסלקין אותן ומאי שנא אומר ר\"ת דוקא",
+   "literal": "remove them, and what is the difference? Rabbeinu Tam says: specifically",
+   "note": ""
+  },
+  {
+   "id": "12_0.8",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 56,
+   "to": 63,
+   "he": "הם שהיו רגילים כולם בחייהם ללבוש טלית",
+   "literal": "they, who were all accustomed in their lifetime to wear a garment",
+   "note": ""
+  },
+  {
+   "id": "12_0.9",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 63,
+   "to": 70,
+   "he": "בד' כנפות וללבוש ציצית וגם לכל העוסקים",
+   "literal": "with four corners and to wear tzitzis, and also all who engage",
+   "note": ""
+  },
+  {
+   "id": "12_0.10",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 70,
+   "to": 77,
+   "he": "בהם יש להם ציצית והוה לועג לרש",
+   "literal": "with them have tzitzis, and it would be mocking the poor",
+   "note": ""
+  },
+  {
+   "id": "12_0.11",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 77,
+   "to": 84,
+   "he": "אם לא היה להם ציצית או משום",
+   "literal": "if they did not have tzitzis; or because",
+   "note": ""
+  },
+  {
+   "id": "12_0.12",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 84,
+   "to": 91,
+   "he": "דכתיב לדורתם לדור תם אבל אנו שגם",
+   "literal": "it is written \"ledorosam\" – \"for a perfect generation\"; but we, who also",
+   "note": ""
+  },
+  {
+   "id": "12_0.13",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 91,
+   "to": 98,
+   "he": "בחיינו אין מנהגינו ללבוש תמיד ציצית אי",
+   "literal": "in our lifetime it is not our custom to always wear tzitzis, if",
+   "note": ""
+  },
+  {
+   "id": "12_0.14",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 98,
+   "to": 105,
+   "he": "הוי רמינן להו הוי כמו לועג לרש",
+   "literal": "we were to put them on them it would be like mocking the poor.",
+   "note": ""
+  },
+  {
+   "id": "12_0.15",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 105,
+   "to": 112,
+   "he": "וכ\"ת נשים לאותם שהיה להם בחייהם א\"כ",
+   "literal": "And if you will say, let us put on those who had them in their lifetime, if so",
+   "note": ""
+  },
+  {
+   "id": "12_0.16",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 112,
+   "to": 119,
+   "he": "יהיה לועג לרש לאחרים ועוד אר\"ת ששמע",
+   "literal": "it would be mocking the poor for the others. And furthermore Rabbeinu Tam said that he heard",
+   "note": ""
+  },
+  {
+   "id": "12_0.17",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 119,
+   "to": 126,
+   "he": "מאנשי לותי\"ר דמסירים הציצית דציצית עולה למנין",
+   "literal": "from the people of Lotir that they remove the tzitzis, for tzitzis amounts in number",
+   "note": ""
+  },
+  {
+   "id": "12_0.18",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 126,
+   "to": 133,
+   "he": "תרי\"ג עם ח' חוטין וחמשה קשרים ואם",
+   "literal": "to 613 with eight threads and five knots, and if",
+   "note": ""
+  },
+  {
+   "id": "12_0.19",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 133,
+   "to": 140,
+   "he": "לובש ציצית נראה כאילו קיים כל התורה",
+   "literal": "he wears tzitzis it appears as if he fulfilled the whole Torah,",
+   "note": ""
+  },
+  {
+   "id": "12_0.20",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 140,
+   "to": 147,
+   "he": "ומיחזי כשיקרא וזה לא נהירא דגם חיים",
+   "literal": "and it looks like a falsehood; and this is not clear, for the living too",
+   "note": ""
+  },
+  {
+   "id": "12_0.21",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 147,
+   "to": 154,
+   "he": "עתה למה לובשים הלא לא קיימו כל",
+   "literal": "now, why do they wear them? They have not fulfilled all",
+   "note": ""
+  },
+  {
+   "id": "12_0.22",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 154,
+   "to": 161,
+   "he": "התורה כולה ומיהו י\"ל דאנו סומכים על",
+   "literal": "of the whole Torah. However, one can say that we rely on",
+   "note": ""
+  },
+  {
+   "id": "12_0.23",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 161,
+   "to": 168,
+   "he": "מסכת שמחות (פי\"ב) שצוה אבא שאול לבניו",
+   "literal": "Maseches Semachos (twelfth perek), that Abba Shaul commanded his sons:",
+   "note": ""
+  },
+  {
+   "id": "12_0.24",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 168,
+   "to": 175,
+   "he": "הטילו תכלת מאפיליוני ואע\"פ שהגמרא חולק עליו",
+   "literal": "remove the techeles from my cloak; and even though the Gemara disputes him,",
+   "note": ""
+  },
+  {
+   "id": "12_0.25",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 175,
+   "to": 182,
+   "he": "יש דברים שאנו מניחין הגמ' שלנו ואנו",
+   "literal": "there are things in which we set aside our Gemara and we",
+   "note": ""
+  },
+  {
+   "id": "12_0.26",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 182,
+   "to": 189,
+   "he": "עושין כספרים החיצונים כמו מחזון ישעיהו כפסיקתא",
+   "literal": "act like the external books, like \"Chazon Yeshayahu\" like the Pesikta,",
+   "note": ""
+  },
+  {
+   "id": "12_0.27",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 189,
+   "to": 196,
+   "he": "וכמו ויחל שיש בגמ' (מגילה דף לא.)",
+   "literal": "and like \"Vayechal,\" for there is in the Gemara (Megillah 31a)",
+   "note": ""
+  },
+  {
+   "id": "12_0.28",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 196,
+   "to": 203,
+   "he": "דבתענית קורין ברכות וקללות ובמס' סופרים (פי\"ז)",
+   "literal": "that on a fast they read berachos and curses, and in Maseches Soferim (seventeenth perek)",
+   "note": ""
+  },
+  {
+   "id": "12_0.29",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 203,
+   "to": 210,
+   "he": "מפרש ויחל והריצב\"א היה רגיל שלא להסירם",
+   "literal": "it explains \"Vayechal\"; and the Ritzba was accustomed not to remove them",
+   "note": ""
+  },
+  {
+   "id": "12_0.30",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 210,
+   "to": 217,
+   "he": "מן הכנף אלא לקושרם ולהדקם בתוך הכנף",
+   "literal": "from the corner, but to tie them and press them inside the corner,",
+   "note": ""
+  },
+  {
+   "id": "12_0.31",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 217,
+   "to": 224,
+   "he": "לאפוקי נפשיה מפלוגתא אם הם חייבין בציצית",
+   "literal": "to take himself out of the dispute: if they are obligated in tzitzis,",
+   "note": ""
+  },
+  {
+   "id": "12_0.32",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 224,
+   "to": 232,
+   "he": "יש להם ציצית ואם לאו הרי הם מכוסין:",
+   "literal": "they have tzitzis, and if not, they are covered.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "שני אריאל מואב - על שם דוד",
+   "literal": "The two Ariels of Moav – on account of David",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ושלמה שבנו את הבית ובאו מרות המואביה:",
+   "literal": "and Shlomo, who built the House and came from Rus the Moabite.",
+   "note": ""
+  }
+ ]
+}

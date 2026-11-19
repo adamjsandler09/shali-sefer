@@ -1,0 +1,624 @@
+{
+ "ref": "Rashi on Berakhot 36b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ובלבד שלא יראנו – החבר כשהוא לוקט מן הנטיעות:",
+   "literal": "Provided that he does not see him – the chaver, when he picks from the new plantings:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "אינה משנה – ואין זה ספק אלא ודאי:",
+   "literal": "It is not a Mishnah – and this is not a doubt but certain:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ותיפוק ליה – דאי נמי ר' עקיבא",
+   "literal": "And let him derive it – that even according to Rabbi Akiva,",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "דאמר לענין מעשר דלאו פירא נינהו לענין",
+   "literal": "who says regarding maaser that they are not fruit, regarding",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 20,
+   "he": "ערלה אסירי קפריסין דהוה ליה שומר:",
+   "literal": "orlah the kafrisin are forbidden, for it is a protector:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "בתלוש ליתיה – סופו שנופל הימנו כשמגיע להתבשל:",
+   "literal": "When detached it is not there – in the end it falls from it when it comes to ripen:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "פיטמא של רמון – הפרח שבראשו כעין",
+   "literal": "The tip of a pomegranate – the blossom at its head, like",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "שיש לתפוחים ולספרגלין:",
+   "literal": "that which apples and quinces have:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 5,
+   "he": "מצטרפת – לכביצה לטומאת אוכלין:",
+   "literal": "Combines – to an egg's volume for the impurity of foods:",
+   "note": ""
+  },
+  {
+   "id": "4_2.0",
+   "unit": "4_2",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "והנץ שלו – נץ ברמון כקפרס באביונות:",
+   "literal": "And its netz – the netz in a pomegranate is like the kafras in the aviyonos:",
+   "note": ""
+  },
+  {
+   "id": "4_3.0",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אין מצטרף – אע\"ג דקי\"ל בהעור והרוטב",
+   "literal": "Does not combine – even though we hold in HaOr v'HaRotev",
+   "note": ""
+  },
+  {
+   "id": "4_3.1",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "(ד' קיז:) שומרים מצטרפין לטומאה קלה דהיינו",
+   "literal": "(117b) that protectors combine for light impurity, that is,",
+   "note": ""
+  },
+  {
+   "id": "4_3.2",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "טומאת אוכלין הני מילי קליפת האגוז והרמון",
+   "literal": "the impurity of foods, these words apply to the shell of the nut and the pomegranate,",
+   "note": ""
+  },
+  {
+   "id": "4_3.3",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "אבל הנץ שומר על גבי שומר הוא",
+   "literal": "but the netz is a protector on top of a protector",
+   "note": ""
+  },
+  {
+   "id": "4_3.4",
+   "unit": "4_3",
+   "seg": 4,
+   "from": 28,
+   "to": 36,
+   "he": "ואין מצטרף והכי אמרינן בהעור והרוטב (ד' קיט:):",
+   "literal": "and does not combine; and so we say in HaOr v'HaRotev (119b):",
+   "note": ""
+  },
+  {
+   "id": "4_4.0",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "חייבים בערלה – דרחמנא רבינהו מאת פריו",
+   "literal": "Obligated in orlah – for the Merciful One included them from \"es piryo,\"",
+   "note": ""
+  },
+  {
+   "id": "4_4.1",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "הטפל לפריו והא נץ ליתיה שומר בתלוש",
+   "literal": "what is secondary to its fruit; but the netz is not a protector when detached,",
+   "note": ""
+  },
+  {
+   "id": "4_4.2",
+   "unit": "4_4",
+   "seg": 4,
+   "from": 14,
+   "to": 18,
+   "he": "שכשמתיבש נופל מעל הקליפה:",
+   "literal": "for when it dries it falls from upon the peel:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "קפרס ליתיה בגמר פירא – כשמגיע סמוך",
+   "literal": "The kafras is not there at the completion of the fruit – when it comes close",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 11,
+   "he": "לבשולו הוא נופל ממנו:",
+   "literal": "to its ripening it falls from it:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "מתחלי – בתמרי כקפרס בצלף:",
+   "literal": "Bands – on dates, like the kafras on the caper:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 6,
+   "he": "בכופרא – כשהתמרים קטנים קודם בשולם:",
+   "literal": "In the kufra stage – when the dates are small, before their ripening:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "סבר לה כר' יוסי – דכופרא הוי",
+   "literal": "He holds like Rabbi Yosi – that the kufra is",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "פרי ואע\"פ שלא נגמר לפיכך שומר שלו חשוב שומר:",
+   "literal": "a fruit even though it is not completed; therefore its protector is considered a protector:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "סמדר אסור – ענבים כיון שנפל הפרח",
+   "literal": "Smadar is forbidden – grapes, once the blossom fell",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "וכל גרגיר נראה לעצמו קרוי סמדר וקאמר",
+   "literal": "and each grape is seen by itself, are called smadar; and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 21,
+   "he": "ר' יוסי כיון שבא לכלל סמדר קרוי",
+   "literal": "Yosi says: once it comes to the stage of smadar it is called",
+   "note": ""
+  },
+  {
+   "id": "7_1.3",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 21,
+   "to": 25,
+   "he": "פרי ואסור משום ערלה:",
+   "literal": "fruit and is forbidden because of orlah:",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ופליגי רבנן עליה – והלכה כרבים הלכך",
+   "literal": "And the Rabbanan dispute him – and the halacha is like the many; therefore",
+   "note": ""
+  },
+  {
+   "id": "7_2.1",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אביונות בעוד שהקפריסין בהן לאו פירי נינהו",
+   "literal": "the aviyonos while the kafrisin are on them are not fruit,",
+   "note": ""
+  },
+  {
+   "id": "7_2.2",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 14,
+   "to": 19,
+   "he": "ולא מיקרו קפריסין שומר לפרי:",
+   "literal": "and the kafrisin are not called a protector of the fruit:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "בשאר אילנות – חוץ מן הענבים:",
+   "literal": "In other trees – except for the grapes:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "אין קוצצין בשביעית – דרחמנא אמר לאכלה ולא להפסד:",
+   "literal": "They do not cut in shevi'is – for the Merciful One said \"for eating\" and not for loss:",
+   "note": ""
+  },
+  {
+   "id": "8_2.0",
+   "unit": "8_2",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "משיוציאו – את הפרי:",
+   "literal": "From when they put out – the fruit:",
+   "note": ""
+  },
+  {
+   "id": "8_3.0",
+   "unit": "8_3",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "משישרשרו – משיראו בהן כמין שרשרות של חרובין:",
+   "literal": "From when they form chains – from when there are seen on them something like chains of carobs:",
+   "note": ""
+  },
+  {
+   "id": "8_4.0",
+   "unit": "8_4",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "משיגרעו – שהענבים גסים כגרוע ולקמן מפרש לה:",
+   "literal": "From when they become garua – that the grapes are as large as a garua bean, and later it explains it:",
+   "note": ""
+  },
+  {
+   "id": "8_5.0",
+   "unit": "8_5",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "משיניצו – משיגדל הנץ סביב:",
+   "literal": "From when they bud – from when the netz grows around:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הוא בוסר הוא גרוע – כל מקום",
+   "literal": "It is boser, it is garua – every place",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 11,
+   "he": "שהזכירו בוסר הוא גרוע:",
+   "literal": "that they mentioned boser, it is garua:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "פול הלבן ס\"ד – הא בענבים קיימינן:",
+   "literal": "The white bean, does it enter your mind – but we are dealing with grapes:",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מאן שמעת ליה דאמר – גבי ענבים",
+   "literal": "Whom did you hear say – regarding grapes,",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "בוסר הוא דהוי פרי אבל סמדר לא:",
+   "literal": "that boser is what is fruit, but smadar not:",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "רבנן – הוא דפליגי עליה דר' יוסי",
+   "literal": "The Rabbanan – it is they who dispute Rabbi Yosi",
+   "note": ""
+  },
+  {
+   "id": "9_3.1",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "במסכת ערלה וקאמרי בשאר אילנות דמשיוציאו הוי פרי הראוי:",
+   "literal": "in Tractate Orlah, and they say regarding other trees that from when they put out it is fit fruit:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "ביטיתא – אביונות:",
+   "literal": "Bitisa – aviyonos:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "כס פלפלי – כל דבר שאדם אוכל",
+   "literal": "He chewed peppers – anything that a person eats",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "שלא כדרכו מקרי כסיסה:",
+   "literal": "not in its normal way is called chewing:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 3,
+   "he": "פטור – מכרת:",
+   "literal": "Exempt – from kares:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 4,
+   "he": "המלתא – ליטואר\"יו בלעז:",
+   "literal": "Hamalta – letuario in the vernacular:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "שריא – אין בה לא משום בשול",
+   "literal": "Is permitted – there is in it no issue of cooking",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 12,
+   "he": "נכרים ולא משום געול נכרים:",
+   "literal": "of gentiles and no issue of the kashering of gentiles:",
+   "note": ""
+  },
+  {
+   "id": "16_2.0",
+   "unit": "16_2",
+   "seg": 16,
+   "from": 0,
+   "to": 3,
+   "he": "הנדואי – כושיים:",
+   "literal": "The Hindus – Kushites:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "חביץ קדרה – מין מאכל קפוי כמו",
+   "literal": "Pot-pudding – a kind of congealed food, like",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "חלב שחבצוהו בקיבה כך עושין מאכל קפוי",
+   "literal": "milk that they curdled with rennet; so they make a congealed food",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "בקדרה ולקמן מפרש לה קמחא ודובשא ומשחא",
+   "literal": "in a pot; and later it explains it: flour and honey and oil,",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 24,
+   "he": "וקרו ליה אברושד\"י:",
+   "literal": "and they call it abroshdi:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 6,
+   "he": "דייסא – של חטים כתושות במכתשת:",
+   "literal": "Daysa – of wheat pounded in a mortar:",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "דייסא כעין חביץ קדרה – לקמן מפרש",
+   "literal": "Daysa like pot-pudding – later it explains",
+   "note": ""
+  },
+  {
+   "id": "17_2.1",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "לה חטי דמתברי באשיתא ויהבו בהו דובשא",
+   "literal": "it: wheat that is broken in a mortar and they put honey in it",
+   "note": ""
+  },
+  {
+   "id": "17_2.2",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 14,
+   "to": 17,
+   "he": "ועביד להו בקדירה:",
+   "literal": "and make them in a pot:",
+   "note": ""
+  },
+  {
+   "id": "17_3.0",
+   "unit": "17_3",
+   "seg": 17,
+   "from": 0,
+   "to": 3,
+   "he": "סמידא – סלת:",
+   "literal": "Semida – fine flour:",
+   "note": ""
+  }
+ ]
+}

@@ -562,3 +562,11 @@ details.book .ref:hover .he { color: var(--accent); }
 /* on the page: marks are underlines under the words, the text keeps its ink */
 .w[data-auto] { color: inherit; text-decoration: underline; text-decoration-color: var(--tag); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .w.ut { color: inherit; background: color-mix(in srgb, var(--ut) 18%, transparent); box-shadow: inset 0 -2px 0 var(--ut); }
+
+/* library shelves: separate cards, like the recent ones */
+.shelf-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; border: 0; border-radius: 0; overflow: visible; background: none; }
+.shelf-row { display: grid; grid-template-columns: 1fr; gap: 2px; text-align: start; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px 14px; min-width: 0; }
+.shelf-row:hover { background: var(--surface); border-color: var(--accent); }
+.shelf-row .he { order: 0; font-size: 20px; text-align: start; }
+.shelf-row .t { order: 1; font-weight: 600; font-size: 13px; color: var(--muted); }
+.shelf-row .n { order: 2; font-size: 11px; color: var(--faint); }

@@ -1,0 +1,294 @@
+{
+ "ref": "Tosafot on Berakhot 8a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "28_0.0",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "רב ששת מהדר אפיה וגריס - וא\"ת",
+   "literal": "Rav Sheshes would turn his face and learn – and if you will say,",
+   "note": ""
+  },
+  {
+   "id": "28_0.1",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 7,
+   "to": 13,
+   "he": "והא אמרינן בסוטה (פ\"ז ד' לט.)",
+   "literal": "but we say in Sotah (chapter 7, 39a):",
+   "note": ""
+  },
+  {
+   "id": "28_0.2",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 13,
+   "to": 20,
+   "he": "מאי דכתי' וכפתחו עמדו כל העם (נחמיה",
+   "literal": "what is it that is written, \"and when he opened it, all the people stood\" (Nechemiah",
+   "note": ""
+  },
+  {
+   "id": "28_0.3",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 20,
+   "to": 27,
+   "he": "ח׳:ה׳) כיון שנפתח ספר תורה אסור לספר",
+   "literal": "8:5)? Once the Sefer Torah is opened, it is forbidden to speak",
+   "note": ""
+  },
+  {
+   "id": "28_0.4",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 27,
+   "to": 30,
+   "he": "אפי' בדבר הלכה.",
+   "literal": "even in a matter of halachah.",
+   "note": ""
+  },
+  {
+   "id": "28_0.5",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 30,
+   "to": 37,
+   "he": "ויש לומר התם איירי בקול רם כדי",
+   "literal": "And one can say, there it deals with a loud voice, so",
+   "note": ""
+  },
+  {
+   "id": "28_0.6",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 37,
+   "to": 44,
+   "he": "שלא יבטלו קול קריאת התורה והכא איירי",
+   "literal": "that they not nullify the voice of the reading of the Torah, and here it deals",
+   "note": ""
+  },
+  {
+   "id": "28_0.7",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 44,
+   "to": 51,
+   "he": "בנחת. והאי דקא מהדר אפיה רבותא משמע",
+   "literal": "with quietly. And that which he turns his face, it implies a novelty:",
+   "note": ""
+  },
+  {
+   "id": "28_0.8",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 51,
+   "to": 58,
+   "he": "אע\"ג דמהדר אפיה שנראה כמניח ספר תורה",
+   "literal": "even though he turns his face, which appears as if abandoning the Sefer Torah,",
+   "note": ""
+  },
+  {
+   "id": "28_0.9",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 58,
+   "to": 65,
+   "he": "שפיר דמי והאי דאהדר אפיה כדי שיכוון",
+   "literal": "it is fine. And that he turned his face was in order to concentrate on",
+   "note": ""
+  },
+  {
+   "id": "28_0.10",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 65,
+   "to": 72,
+   "he": "גרסתו. ורב אלפס (מגילה פ\"ד) כתב דה\"ג",
+   "literal": "his learning. And Rav Alfas (Megillah chapter 4) wrote that the Halachos Gedolos",
+   "note": ""
+  },
+  {
+   "id": "28_0.11",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 72,
+   "to": 79,
+   "he": "מפרשי דוקא שיש שם עשרה אחריני אז",
+   "literal": "explains: specifically where there are ten others there, then",
+   "note": ""
+  },
+  {
+   "id": "28_0.12",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 79,
+   "to": 86,
+   "he": "יכול ללמוד. אבל אין שם עשרה כי",
+   "literal": "he may learn, but if there are not ten there except",
+   "note": ""
+  },
+  {
+   "id": "28_0.13",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 86,
+   "to": 89,
+   "he": "אם עמו לא.",
+   "literal": "with him, no.",
+   "note": ""
+  },
+  {
+   "id": "28_0.14",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 89,
+   "to": 96,
+   "he": "והכא מיירי שהיו שם עשרה בלא הוא",
+   "literal": "And here it deals where there were ten there without him.",
+   "note": ""
+  },
+  {
+   "id": "28_0.15",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 96,
+   "to": 103,
+   "he": "ועוד תירץ האלפסי שאני רב ששת שתורתו",
+   "literal": "And the Alfasi answered further that Rav Sheshes is different, for his Torah",
+   "note": ""
+  },
+  {
+   "id": "28_0.16",
+   "unit": "28_0",
+   "seg": 28,
+   "from": 103,
+   "to": 111,
+   "he": "אומנתו הוא. ואנן מסתבר לן כי האי תירוצא:",
+   "literal": "is his occupation. And to us this answer seems reasonable:",
+   "note": ""
+  },
+  {
+   "id": "29_0.0",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 0,
+   "to": 4,
+   "he": "שנים מקרא ואחד תרגום.",
+   "literal": "Twice Mikra and once Targum.",
+   "note": ""
+  },
+  {
+   "id": "29_0.1",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 4,
+   "to": 11,
+   "he": "יש מפרשים והוא הדין ללועזות בלע\"ז שלהן",
+   "literal": "Some explain, and the same is true for vernacular speakers, in their vernacular",
+   "note": ""
+  },
+  {
+   "id": "29_0.2",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 11,
+   "to": 16,
+   "he": "הוי כמו תרגום שמפרש לפעמים.",
+   "literal": "it is like Targum, which sometimes explains.",
+   "note": ""
+  },
+  {
+   "id": "29_0.3",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 16,
+   "to": 23,
+   "he": "כי כמו שהתרגום מפרש לע\"ה כך הם",
+   "literal": "For just as the Targum explains for the ignorant, so they",
+   "note": ""
+  },
+  {
+   "id": "29_0.4",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 23,
+   "to": 26,
+   "he": "מבינים מתוך הלע\"ז.",
+   "literal": "understand from the vernacular.",
+   "note": ""
+  },
+  {
+   "id": "29_0.5",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 26,
+   "to": 33,
+   "he": "ולא נהירא שהרי התרגום מפרש במה שאין",
+   "literal": "And this is not clear, for the Targum explains in what one cannot",
+   "note": ""
+  },
+  {
+   "id": "29_0.6",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 33,
+   "to": 40,
+   "he": "ללמוד מן העברי כדאשכחן בכמה דוכתי דאמר",
+   "literal": "learn from the Hebrew, as we find in many places that Rav",
+   "note": ""
+  },
+  {
+   "id": "29_0.7",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 40,
+   "to": 45,
+   "he": "רב יוסף (מגילה ד' ג.)",
+   "literal": "Yosef said (Megillah 3a):",
+   "note": ""
+  },
+  {
+   "id": "29_0.8",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 45,
+   "to": 52,
+   "he": "אלמלא תרגומא דהאי קרא לא ידענא מאי",
+   "literal": "were it not for the Targum of this verse, I would not know what",
+   "note": ""
+  },
+  {
+   "id": "29_0.9",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 52,
+   "to": 59,
+   "he": "קאמר ע\"כ אין לומר בשום לשון פעם",
+   "literal": "it says. Therefore one should not say in any language the third",
+   "note": ""
+  },
+  {
+   "id": "29_0.10",
+   "unit": "29_0",
+   "seg": 29,
+   "from": 59,
+   "to": 64,
+   "he": "שלישית כי אם בלשון תרגום:",
+   "literal": "time except in the language of Targum:",
+   "note": ""
+  }
+ ]
+}

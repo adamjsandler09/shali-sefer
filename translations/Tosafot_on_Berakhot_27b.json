@@ -1,0 +1,284 @@
+{
+ "ref": "Tosafot on Berakhot 27b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ולא אחורי רבו - פירש רש\"י משום",
+   "literal": "And not behind his teacher - Rashi explained because of",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 13,
+   "he": "יוהרא ויש מפרש שנראה כמשתחוה לרבו:",
+   "literal": "arrogance; and some explain that he appears as bowing to his teacher:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "והנותן שלום לרבו והמחזיר שלום - פירוש",
+   "literal": "And one who gives peace to his teacher and one who returns peace - explained,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "כשאר בני אדם שאינו אומר שלום עליך",
+   "literal": "like other people, that he does not say \"peace upon you,",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 20,
+   "he": "רבי והיינו דאמרינן (ב\"ק דף עג:)",
+   "literal": "my teacher\"; and this is what we say (Bava Kamma 73b):",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 20,
+   "to": 27,
+   "he": "כדי שאילת תלמיד לרב אי נמי ההוא",
+   "literal": "the time of a student's greeting to the teacher; or also, that one",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 27,
+   "to": 35,
+   "he": "לכתחלה קאמר ובתלמיד חבר דשרי ככל הני דלקמן:",
+   "literal": "speaks of the outset, and with a student-colleague it is permitted, like all these later ones:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הואיל והתפללו וכו' - הכא נמי נימא",
+   "literal": "Since they prayed etc. - here too let us say",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "לענין חומרא ואמאי שרי ליה ובקונטרס פי'בפנים אחר:",
+   "literal": "regarding stringency, and why does he permit him? And in the Kuntres he explained it in another way:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "שאני צבור - אע\"ג דלא מטא זמן",
+   "literal": "A congregation is different - even though the time has not arrived,",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 14,
+   "he": "אין איסורה איסור בעשיית מלאכה אף על",
+   "literal": "its prohibition is not a prohibition in doing work, even",
+   "note": ""
+  },
+  {
+   "id": "7_1.2",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 14,
+   "to": 17,
+   "he": "גב דטעותא הוא:",
+   "literal": "though it is a mistake:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "צלי של מוצאי שבת וכו' - יש",
+   "literal": "He prayed that of Motzaei Shabbos etc. - one can",
+   "note": ""
+  },
+  {
+   "id": "8_0.1",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 7,
+   "to": 14,
+   "he": "לומר דהכא מיירי שיש לו צורך מצוה",
+   "literal": "say that here it speaks where he has a need of a mitzvah",
+   "note": ""
+  },
+  {
+   "id": "8_0.2",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 14,
+   "to": 21,
+   "he": "לעשות במוצאי שבת כגון ללכת למול תינוק",
+   "literal": "to do on Motzaei Shabbos, such as to go to circumcise a baby,",
+   "note": ""
+  },
+  {
+   "id": "8_0.3",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 21,
+   "to": 28,
+   "he": "ולא יהיה לו יין להבדלה אם לא",
+   "literal": "and he will not have wine for Havdalah if he does not",
+   "note": ""
+  },
+  {
+   "id": "8_0.4",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 28,
+   "to": 35,
+   "he": "יקדים דודאי צריך להוסיף מחול על הקדש",
+   "literal": "do it early; for certainly one must add from the weekday onto the holy,",
+   "note": ""
+  },
+  {
+   "id": "8_0.5",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 35,
+   "to": 42,
+   "he": "דאורייתא אבל בחנם לא ופשיטא שלא היו",
+   "literal": "by Torah law, but for nothing, no; and it is obvious that they were not",
+   "note": ""
+  },
+  {
+   "id": "8_0.6",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 42,
+   "to": 49,
+   "he": "ממהרים להבדיל ולהתפלל של מוצאי שבת בשבת",
+   "literal": "hurrying to make Havdalah and pray that of Motzaei Shabbos on Shabbos,",
+   "note": ""
+  },
+  {
+   "id": "8_0.7",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 49,
+   "to": 54,
+   "he": "דגם במלאכה אסור עם חשיכה:",
+   "literal": "for also in work it is forbidden close to dark:",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה כדברי האומר רשות - לאו דוקא",
+   "literal": "The halachah is like the words of the one who says optional - not specifically",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "רשות אלא כדפרישית לעיל (ברכות ד' כו.)",
+   "literal": "optional, but as I explained above (Berakhot 26a),",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 22,
+   "he": "ולכך נקרא רשות לבטלה עבור מצוה אחרת העוברת:",
+   "literal": "and therefore it is called optional, to void it for another mitzvah that is passing:",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "והלכתא כוותיה דרב - ונראה דלכך תקנו",
+   "literal": "And the halachah is like Rav - and it seems that therefore they enacted",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "פסוקים וקדיש בין גאולה לתפלה דרשות היא",
+   "literal": "verses and Kaddish between Geulah and Tefillah, because it is optional",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 17,
+   "he": "[ע' תוס' ד:",
+   "literal": "[see Tosafot 4b,",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 17,
+   "to": 20,
+   "he": "ד״ה אמר ר״י]:",
+   "literal": "s.v. Amar Rabbi Yochanan]:",
+   "note": ""
+  }
+ ]
+}

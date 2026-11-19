@@ -1,0 +1,504 @@
+{
+ "ref": "Genesis 17",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ויהי אברם בןתשעים שנה ותשע שנים וירא",
+   "literal": "And Avram was a son of ninety years and nine years, and appeared",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "יהוה אלאברם ויאמר אליו אניאל שדי התהלך",
+   "literal": "Hashem to Avram and said to him, I am Kel Shakkai; walk",
+   "note": ""
+  },
+  {
+   "id": "0.2",
+   "unit": "0",
+   "seg": 0,
+   "from": 14,
+   "to": 17,
+   "he": "לפני והיה תמים",
+   "literal": "before Me and be perfect.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 8,
+   "he": "ואתנה בריתי ביני ובינך וארבה אותך במאד מאד",
+   "literal": "And I will place My covenant between Me and between you, and I will multiply you very very much.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויפל אברם עלפניו וידבר אתו אלהים לאמר",
+   "literal": "And Avram fell upon his face, and Elokim spoke with him, saying,",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "אני הנה בריתי אתך והיית לאב המון גוים",
+   "literal": "I, behold, My covenant is with you, and you shall be a father of a multitude of nations.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ולאיקרא עוד אתשמך אברם והיה שמך אברהם",
+   "literal": "And your name shall not be called anymore Avram, and your name shall be Avraham,",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 11,
+   "he": "כי אבהמון גוים נתתיך",
+   "literal": "for a father of a multitude of nations I have made you.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 9,
+   "he": "והפרתי אתך במאד מאד ונתתיך לגוים ומלכים ממך יצאו",
+   "literal": "And I will make you fruitful very very much, and I will make you into nations, and kings shall come out from you.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "והקמתי אתבריתי ביני ובינך ובין זרעך אחריך",
+   "literal": "And I will establish My covenant between Me and between you and between your seed after you",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "לדרתם לברית עולם להיות לך לאלהים ולזרעך אחריך",
+   "literal": "for their generations, for a covenant of the world, to be to you for Elokim and to your seed after you.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ונתתי לך ולזרעך אחריך את  ארץ",
+   "literal": "And I will give to you and to your seed after you the land",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 16,
+   "he": "מגריך את כלארץ כנען לאחזת עולם והייתי להם לאלהים",
+   "literal": "of your sojournings, all the land of Canaan, for a possession of the world; and I will be to them for Elokim.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אלאברהם ואתה אתבריתי תשמר אתה",
+   "literal": "And Elokim said to Avraham, And you, My covenant you shall keep, you",
+   "note": ""
+  },
+  {
+   "id": "8.1",
+   "unit": "8",
+   "seg": 8,
+   "from": 7,
+   "to": 10,
+   "he": "וזרעך אחריך לדרתם",
+   "literal": "and your seed after you, for their generations.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "זאת בריתי אשר תשמרו ביני וביניכם ובין",
+   "literal": "This is My covenant which you shall keep, between Me and between you and between",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "זרעך אחריך המול לכם כלזכר",
+   "literal": "your seed after you: every male among you shall be circumcised.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 9,
+   "he": "ונמלתם את בשר ערלתכם והיה לאות ברית ביני וביניכם",
+   "literal": "And you shall circumcise the flesh of your foreskin, and it shall be for a sign of a covenant between Me and between you.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ובןשמנת ימים ימול לכם כלזכר לדרתיכם יליד",
+   "literal": "And a son of eight days shall be circumcised among you, every male for your generations; one born",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 15,
+   "he": "בית ומקנתכסף מכל בןנכר אשר לא מזרעך הוא",
+   "literal": "of the house, and one bought with silver from any son of a stranger who is not of your seed.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "המול  ימול יליד ביתך ומקנת כספך",
+   "literal": "Circumcised, he shall be circumcised, one born of your house and one bought with your silver;",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 12,
+   "he": "והיתה בריתי בבשרכם לברית עולם",
+   "literal": "and My covenant shall be in your flesh for a covenant of the world.",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "וערל  זכר אשר לאימול אתבשר ערלתו",
+   "literal": "And an uncircumcised male who will not circumcise the flesh of his foreskin,",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "ונכרתה הנפש ההוא מעמיה אתבריתי הפר {ס}",
+   "literal": "and that soul shall be cut off from its people; My covenant he has broken.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אלאברהם שרי אשתך לאתקרא אתשמה",
+   "literal": "And Elokim said to Avraham, Sarai your wife, you shall not call her name",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "שרי כי שרה שמה",
+   "literal": "Sarai, for Sarah is her name.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "וברכתי אתה וגם נתתי ממנה לך בן",
+   "literal": "And I will bless her, and also I will give from her to you a son;",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "וברכתיה והיתה לגוים מלכי עמים ממנה יהיו",
+   "literal": "and I will bless her, and she shall become nations; kings of peoples shall be from her.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "ויפל אברהם עלפניו ויצחק ויאמר בלבו הלבן",
+   "literal": "And Avraham fell upon his face and laughed, and he said in his heart, To a son",
+   "note": ""
+  },
+  {
+   "id": "16.1",
+   "unit": "16",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "מאהשנה יולד ואםשרה הבתתשעים שנה תלד",
+   "literal": "of a hundred years will one be born? And shall Sarah, a daughter of ninety years, bear?",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אברהם אלהאלהים לו ישמעאל יחיה לפניך",
+   "literal": "And Avraham said to the Elokim, If only Yishmael may live before You.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלהים אבל שרה אשתך ילדת לך",
+   "literal": "And Elokim said, Indeed, Sarah your wife will bear to you",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "בן וקראת אתשמו יצחק והקמתי אתבריתי אתו",
+   "literal": "a son, and you shall call his name Yitzchak, and I will establish My covenant with him",
+   "note": ""
+  },
+  {
+   "id": "18.2",
+   "unit": "18",
+   "seg": 18,
+   "from": 14,
+   "to": 18,
+   "he": "לברית עולם לזרעו אחריו",
+   "literal": "for a covenant of the world, to his seed after him.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ולישמעאל שמעתיך הנה  ברכתי אתו והפריתי",
+   "literal": "And as to Yishmael, I have heard you; behold, I have blessed him and I will make fruitful",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "אתו והרביתי אתו במאד מאד שניםעשר נשיאם",
+   "literal": "him, and I will multiply him very very much; twelve princes",
+   "note": ""
+  },
+  {
+   "id": "19.2",
+   "unit": "19",
+   "seg": 19,
+   "from": 14,
+   "to": 18,
+   "he": "יוליד ונתתיו לגוי גדול",
+   "literal": "he shall beget, and I will make him into a great nation.",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ואתבריתי אקים אתיצחק אשר תלד לך שרה",
+   "literal": "And My covenant I will establish with Yitzchak, whom Sarah will bear to you",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 11,
+   "he": "למועד הזה בשנה האחרת",
+   "literal": "at this appointed time in the next year.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויכל לדבר אתו ויעל אלהים מעל אברהם",
+   "literal": "And He finished speaking with him, and Elokim went up from upon Avraham.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח אברהם אתישמעאל בנו ואת כלילידי ביתו",
+   "literal": "And Avraham took Yishmael his son and all those born of his house",
+   "note": ""
+  },
+  {
+   "id": "22.1",
+   "unit": "22",
+   "seg": 22,
+   "from": 7,
+   "to": 14,
+   "he": "ואת כלמקנת כספו כלזכר באנשי בית אברהם",
+   "literal": "and all those bought with his silver, every male among the men of the house of Avraham,",
+   "note": ""
+  },
+  {
+   "id": "22.2",
+   "unit": "22",
+   "seg": 22,
+   "from": 14,
+   "to": 21,
+   "he": "וימל אתבשר ערלתם בעצם היום הזה כאשר",
+   "literal": "and he circumcised the flesh of their foreskin in the essence of this very day, as",
+   "note": ""
+  },
+  {
+   "id": "22.3",
+   "unit": "22",
+   "seg": 22,
+   "from": 21,
+   "to": 24,
+   "he": "דבר אתו אלהים",
+   "literal": "Elokim had spoken with him.",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ואברהם בןתשעים ותשע שנה בהמלו בשר ערלתו",
+   "literal": "And Avraham was a son of ninety and nine years when he was circumcised in the flesh of his foreskin.",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 9,
+   "he": "וישמעאל בנו בןשלש עשרה שנה בהמלו את בשר ערלתו",
+   "literal": "And Yishmael his son was a son of thirteen years when he was circumcised in the flesh of his foreskin.",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "בעצם היום הזה נמול אברהם וישמעאל בנו",
+   "literal": "In the essence of this very day were circumcised Avraham and Yishmael his son.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "וכלאנשי ביתו יליד בית ומקנתכסף מאת בןנכר",
+   "literal": "And all the men of his house, one born of the house and one bought with silver from a son of a stranger,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 10,
+   "he": "נמלו אתו {פ}",
+   "literal": "were circumcised with him.",
+   "note": ""
+  }
+ ]
+}

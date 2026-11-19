@@ -1,0 +1,904 @@
+{
+ "ref": "Rashi on Berakhot 27a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "היינו רבנן – דקס\"ד רבי יהודה פלג",
+   "literal": "That is the Rabbanan – for it entered our mind that Rabbi Yehuda says the latter plag",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 12,
+   "he": "אחרון של מנחה אחרונה קאמר:",
+   "literal": "of the latter Minchah:",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מתפלל של מנחה וכו' – רבנן לטעמייהו",
+   "literal": "He prays that of Minchah etc. – the Rabbanan follow their reasoning,",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "דאמרי תפלת המוספים כל היום כמו של",
+   "literal": "who say the Tefillah of Mussaf is all the day, like that of",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "מנחה הלכך תדיר קודם ור' יהודה לטעמיה",
+   "literal": "Minchah, therefore the frequent one comes first; and Rabbi Yehuda follows his reasoning,",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "דאמר מוספין עד שבע שעות ותו לא",
+   "literal": "who said Mussaf until seven hours and no more,",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "והויא לה מצוה עוברת ושל מנחה יש",
+   "literal": "and it is a passing mitzvah, and that of Minchah has",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 41,
+   "he": "לה עוד שהות עד פלג המנחה:",
+   "literal": "more time until plag haMinchah:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שתי תפלות בהדי הדדי – חצי האחרון",
+   "literal": "Two Tefillos together – the latter half",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "של שעה שביעית הוא זמן לשתיהן דהא",
+   "literal": "of the seventh hour is a time for both of them, for",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "אמר מנחה גדולה משש שעות ומחצה ולמעלה:",
+   "literal": "he said minchah gedolah is from six and a half hours and onward:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "היכי משכחת לה – הרי עבר זמן",
+   "literal": "How do you find it – but the time",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "המוספים משעברה שעה ששית:",
+   "literal": "of Mussaf has passed once the sixth hour has passed:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "פלג ראשונה – של מנחה אחרונה ועד",
+   "literal": "The first plag – of the latter Minchah, and \"until\"",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "בכלל ואף על גב דתנא יהב סימנא",
+   "literal": "inclusive; and even though the Tanna gave a sign",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "לפלג אחרונה דקתני איזו פלג מנחה מי\"א",
+   "literal": "for the latter plag, as it teaches \"which is plag haMinchah, from eleven",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 26,
+   "he": "שעות חסר רביע ה\"ק כו':",
+   "literal": "hours less a quarter,\" this is what it says etc.:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אף אנן נמי תנינא – לרבי יהודה",
+   "literal": "We too have also learned it – according to Rabbi Yehuda,",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "עד ועד בכלל:",
+   "literal": "\"until\" and \"until\" inclusive:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שממאנין את הקטנ' – קטנה שהשיאתה אמה",
+   "literal": "That they make the minor refuse – a minor whose mother married her off",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "לאחר מיתת אביה דמדאורייתא אין קדושיה כלום",
+   "literal": "after her father's death, for by Torah law her kiddushin are nothing,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "שהרי קטנה אינה בת דעת ואת אמה",
+   "literal": "since a minor does not have understanding, and her mother",
+   "note": ""
+  },
+  {
+   "id": "5_0.3",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "לא זכתה תורה להיות לה כח לקדשה",
+   "literal": "the Torah did not grant power to betroth her,",
+   "note": ""
+  },
+  {
+   "id": "5_0.4",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "אלא לאב שנאמר את בתי נתתי לאיש",
+   "literal": "but only the father, as it is said \"my daughter I gave to this",
+   "note": ""
+  },
+  {
+   "id": "5_0.5",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 35,
+   "to": 42,
+   "he": "הזה (דברי' כב) ומיהו רבנן תקינו לה",
+   "literal": "man\" (Devarim 22); however the Rabbanan enacted for her",
+   "note": ""
+  },
+  {
+   "id": "5_0.6",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 42,
+   "to": 49,
+   "he": "קדושין להצריכה מיאון כדי שישאוה ולא תצא",
+   "literal": "kiddushin to require her refusal, so that they will marry her and she will not go out",
+   "note": ""
+  },
+  {
+   "id": "5_0.7",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 49,
+   "to": 56,
+   "he": "לזנות לפיכך אם מיאנה לאחר זמן ואמרה",
+   "literal": "to promiscuity; therefore if she refused after a time and said",
+   "note": ""
+  },
+  {
+   "id": "5_0.8",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 56,
+   "to": 63,
+   "he": "אי אפשי בו יוצאת ומותרת לכל אדם",
+   "literal": "\"I do not want him,\" she goes out and is permitted to anyone,",
+   "note": ""
+  },
+  {
+   "id": "5_0.9",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 63,
+   "to": 70,
+   "he": "ואינה צריכה הימנו גט והעיד ר' יהודה",
+   "literal": "and she does not need a get from him. And Rabbi Yehuda",
+   "note": ""
+  },
+  {
+   "id": "5_0.10",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 70,
+   "to": 77,
+   "he": "בן בבא שפעמים שמצוה על בית דין",
+   "literal": "ben Bava testified that sometimes it is a mitzvah on the beis din",
+   "note": ""
+  },
+  {
+   "id": "5_0.11",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 77,
+   "to": 84,
+   "he": "ללמדה שתמאן בו כגון שני אחים נשואין",
+   "literal": "to teach her to refuse him, such as two brothers married to",
+   "note": ""
+  },
+  {
+   "id": "5_0.12",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 84,
+   "to": 91,
+   "he": "שתי אחיות יתומות אחת גדולה וקדושיה קדושי",
+   "literal": "two orphan sisters, one an adult whose kiddushin are kiddushin",
+   "note": ""
+  },
+  {
+   "id": "5_0.13",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 91,
+   "to": 98,
+   "he": "תורה ואחת קטנה שאין קדושיה אלא מדרבנן",
+   "literal": "of Torah, and one a minor whose kiddushin are only rabbinic,",
+   "note": ""
+  },
+  {
+   "id": "5_0.14",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 98,
+   "to": 105,
+   "he": "ומת בעלה של גדולה בלא בנים ונפלה",
+   "literal": "and the husband of the adult died without children and she fell",
+   "note": ""
+  },
+  {
+   "id": "5_0.15",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 105,
+   "to": 112,
+   "he": "לפני אחיו ליבום ונמצאת זקוקה לו מן",
+   "literal": "before his brother for yibum, and she is found bound to him by",
+   "note": ""
+  },
+  {
+   "id": "5_0.16",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 112,
+   "to": 119,
+   "he": "התורה וזיקה זו אוסרת את אשתו עליו",
+   "literal": "the Torah, and this bond forbids his wife to him",
+   "note": ""
+  },
+  {
+   "id": "5_0.17",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 119,
+   "to": 126,
+   "he": "משום אחות זקוקה שהיא כאחות אשתו וא\"ר",
+   "literal": "because of the sister of a bound woman, who is like his wife's sister; and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "5_0.18",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 126,
+   "to": 131,
+   "he": "אליעזר במסכת יבמות (דף קט.)",
+   "literal": "Eliezer said in Maseches Yevamos (109a):",
+   "note": ""
+  },
+  {
+   "id": "5_0.19",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 131,
+   "to": 138,
+   "he": "מלמדין קטנה זו שתמאן בבעלה ותעקור קדושיה",
+   "literal": "they teach this minor to refuse her husband and uproot her kiddushin",
+   "note": ""
+  },
+  {
+   "id": "5_0.20",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 138,
+   "to": 145,
+   "he": "למפרע ותעשה כל בעילותיה כאלו הן של",
+   "literal": "retroactively, and make all her relations as if they were of",
+   "note": ""
+  },
+  {
+   "id": "5_0.21",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 145,
+   "to": 152,
+   "he": "זנות כדי להתיר את בעלה ליבם את",
+   "literal": "promiscuity, in order to permit her husband to do yibum with",
+   "note": ""
+  },
+  {
+   "id": "5_0.22",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 152,
+   "to": 159,
+   "he": "אחותה דתנן נושאין על האנוסה ועל המפותה",
+   "literal": "her sister, for we learned: one may marry the sister of one he raped or seduced",
+   "note": ""
+  },
+  {
+   "id": "5_0.23",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 159,
+   "to": 162,
+   "he": "(יבמות דף צז.)",
+   "literal": "(Yevamos 97a).",
+   "note": ""
+  },
+  {
+   "id": "5_0.24",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 162,
+   "to": 169,
+   "he": "והעיד רבי יהודה בן בבא ביום שנשנית",
+   "literal": "And Rabbi Yehuda ben Bava testified on the day that Eduyos",
+   "note": ""
+  },
+  {
+   "id": "5_0.25",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 169,
+   "to": 172,
+   "he": "עדיות שהלכה כר\"א:",
+   "literal": "was taught that the halachah is like Rabbi Eliezer:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ע\"פ עד אחד – שאמר לה מת",
+   "literal": "On the word of one witness – who told her \"your husband",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "בעליך במדינת הים (יבמות דף קכב.):",
+   "literal": "died in a country overseas\" (Yevamos 122a):",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "שנסקל תרנגול – שניקר קדקדו של תינוק",
+   "literal": "That a rooster was stoned – that it pecked the skull of a baby",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "במקום שהמוח רופף וניקב את מוחו וסקלוהו",
+   "literal": "in the place where the brain is soft, and pierced his brain, and they stoned it",
+   "note": ""
+  },
+  {
+   "id": "5_2.2",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 14,
+   "to": 21,
+   "he": "כמשפט שור שנגח את האדם דכתיב (שמות",
+   "literal": "as the law of an ox that gored a person, as it is written (Shemos",
+   "note": ""
+  },
+  {
+   "id": "5_2.3",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 21,
+   "to": 28,
+   "he": "כא) השור יסקל וגמרינן בג\"ש שור שור",
+   "literal": "21) \"the ox shall be stoned,\" and we derive by gezeirah shavah \"ox\" \"ox\"",
+   "note": ""
+  },
+  {
+   "id": "5_2.4",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 28,
+   "to": 35,
+   "he": "משבת לעשות כל בהמה חיה ועוף כשור",
+   "literal": "from Shabbos, to make every animal, beast and bird like an ox",
+   "note": ""
+  },
+  {
+   "id": "5_2.5",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 35,
+   "to": 38,
+   "he": "(ב\"ק ד' נד:):",
+   "literal": "(Bava Kamma 54b):",
+   "note": ""
+  },
+  {
+   "id": "5_3.0",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "ועל יין בן ארבעים יום – שיצא",
+   "literal": "And about wine forty days old – that it went out",
+   "note": ""
+  },
+  {
+   "id": "5_3.1",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "מכלל יין מגתו ובא לכלל יין גמור",
+   "literal": "of the category of wine from its vat and came to the category of complete wine,",
+   "note": ""
+  },
+  {
+   "id": "5_3.2",
+   "unit": "5_3",
+   "seg": 5,
+   "from": 14,
+   "to": 20,
+   "he": "וקרינן ביה נסך שכר (במדבר כח):",
+   "literal": "and we read about it \"pour a libation of strong drink\" (Bamidbar 28):",
+   "note": ""
+  },
+  {
+   "id": "5_4.0",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "בארבע שעות – ותו לא אלמא כרבי",
+   "literal": "At four hours – and no more; evidently he holds like Rabbi",
+   "note": ""
+  },
+  {
+   "id": "5_4.1",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "יהודה ס\"ל וקאמר בארבע שעות אלמא לרבי",
+   "literal": "Yehuda, and he says \"at four hours\"; evidently according to Rabbi",
+   "note": ""
+  },
+  {
+   "id": "5_4.2",
+   "unit": "5_4",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "יהודה עד ועד בכלל:",
+   "literal": "Yehuda, \"until\" and \"until\" inclusive:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "הלכה כרבי יהודה – דמתני' דאין תמיד",
+   "literal": "The halachah is like Rabbi Yehuda – of the Mishnah, that the tamid",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "של שחר קרב לאחר ארבע שעות וה\"ה לתפלה:",
+   "literal": "of the morning is not offered after four hours, and the same is true for Tefillah:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "בבחירתא – עדיות קרי בחירתא שהלכה כאותן עדיות:",
+   "literal": "In Bechirta – Eduyos is called Bechirta, for the halachah is like those testimonies:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "כשהוא אומר כחום היום הרי שש שעות",
+   "literal": "When it says \"in the heat of the day,\" behold six hours",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "אמור – כלומר מצינו במקום אחר ששינה",
+   "literal": "are said – that is to say, we find in another place that",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "הכתוב בלשונו ואמר והוא יושב פתח האוהל",
+   "literal": "the verse changed its language and said \"and he was sitting at the door of the tent",
+   "note": ""
+  },
+  {
+   "id": "9_0.3",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 21,
+   "to": 28,
+   "he": "כחום היום ולא אמר כחום השמש אלא",
+   "literal": "in the heat of the day,\" and did not say \"in the heat of the sun\" but",
+   "note": ""
+  },
+  {
+   "id": "9_0.4",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 28,
+   "to": 35,
+   "he": "היום משמע כל המקומות חמין בין חמה",
+   "literal": "\"the day,\" implying all the places are hot, whether sun",
+   "note": ""
+  },
+  {
+   "id": "9_0.5",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 35,
+   "to": 41,
+   "he": "בין צל הוא מדבר בשעה ששית:",
+   "literal": "or shade; it speaks of the sixth hour:",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "הא מה אני מקיים וחם השמש –",
+   "literal": "How then do I fulfill \"and the sun grew hot\" –",
+   "note": ""
+  },
+  {
+   "id": "9_1.1",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 7,
+   "to": 12,
+   "he": "דמשמע השמש חם והצל צונן:",
+   "literal": "which implies the sun is hot and the shade is cool:",
+   "note": ""
+  },
+  {
+   "id": "9_2.0",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "בארבע שעות – דאילו קודם ארבע שעות",
+   "literal": "At four hours – for before four hours",
+   "note": ""
+  },
+  {
+   "id": "9_2.1",
+   "unit": "9_2",
+   "seg": 9,
+   "from": 7,
+   "to": 10,
+   "he": "אף השמש צונן:",
+   "literal": "even the sun is cool:",
+   "note": ""
+  },
+  {
+   "id": "9_3.0",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מני – הא דמשמע דארבע לאו בקר",
+   "literal": "Who is it – this which implies that four is not morning,",
+   "note": ""
+  },
+  {
+   "id": "9_3.1",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "הוא דהא כתיב וילקטו אותו בבקר בבקר",
+   "literal": "for it is written \"and they gathered it morning by morning,",
+   "note": ""
+  },
+  {
+   "id": "9_3.2",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 14,
+   "to": 21,
+   "he": "וחם השמש ונמס הנותר ומדמוקי ונמס בארבע",
+   "literal": "and the sun grew hot and it melted\"; and since it establishes \"it melted\" at four",
+   "note": ""
+  },
+  {
+   "id": "9_3.3",
+   "unit": "9_3",
+   "seg": 9,
+   "from": 21,
+   "to": 30,
+   "he": "שעות מכלל דלאו זמן לקיטה הוא ולאו בקר מיקרי:",
+   "literal": "hours, by implication it is not the time of gathering and is not called morning:",
+   "note": ""
+  },
+  {
+   "id": "9_4.0",
+   "unit": "9_4",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ארבע שעות נמי צפרא הוא – דהא",
+   "literal": "Four hours too is morning – for",
+   "note": ""
+  },
+  {
+   "id": "9_4.1",
+   "unit": "9_4",
+   "seg": 9,
+   "from": 7,
+   "to": 16,
+   "he": "אמרת עד ועד בכלל וגבי תמיד כתיב תעשה בבקר:",
+   "literal": "you said \"until\" and \"until\" inclusive, and regarding the tamid it is written \"you shall do in the morning\":",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "לשני בקרים – שלא היו לוקטים אלא",
+   "literal": "For two mornings – that they would only gather",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 13,
+   "he": "בשלש שעות ראשונות שהוא בקר ראשון:",
+   "literal": "in the first three hours, which is the first morning:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 8,
+   "he": "התם אמר רב כהנא – גבי תפלת השחר:",
+   "literal": "There Rav Kahana said – regarding the Tefillah of Shacharis:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "של שבת בערב שבת – שקבל עליו",
+   "literal": "That of Shabbos on Erev Shabbos – that he accepted upon himself",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 10,
+   "he": "שבת מבעוד יום:",
+   "literal": "Shabbos while it was still day:",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "שמע מינה – כרבי יהודה ס\"ל דאמר",
+   "literal": "Learn from it – he holds like Rabbi Yehuda, who said",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "מפלג המנחה אזיל ליה זמן תפלת המנחה",
+   "literal": "from plag haMinchah the time of the Tefillah of Minchah goes away",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 14,
+   "to": 19,
+   "he": "ועייל ליה זמן תפלת ערבית:",
+   "literal": "and the time of the Tefillah of Maariv enters:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ולא פסקיה לצלותיה – כלומר לא הפסיק",
+   "literal": "And he did not interrupt his prayer – that is to say, he did not interrupt",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "בין רבי ירמיה ולכותל לעבור לפניו ולישב",
+   "literal": "between Rabbi Yirmiyah and the wall to pass before him and sit",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 19,
+   "he": "במקומו אלא עמד על עמדו:",
+   "literal": "in his place, but stood in his position:",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "ref": "Tosafot on Berakhot 27a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "תא שמע ושל מוספין כל היום ורבי",
+   "literal": "Come and hear: and that of Mussaf all the day, and Rabbi",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 14,
+   "he": "יהודה אומר עד שבע שעות ותניא היו",
+   "literal": "Yehuda says until seven hours; and it was taught: there were",
+   "note": ""
+  },
+  {
+   "id": "1_0.2",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 14,
+   "to": 21,
+   "he": "לפניו וכו' - ולא גרסי' אימא סיפא",
+   "literal": "before him etc. - and we do not read \"say the end:",
+   "note": ""
+  },
+  {
+   "id": "1_0.3",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 21,
+   "to": 28,
+   "he": "ושל וכו' שאינו במשנה שדברי רבי יהודה",
+   "literal": "and that of etc.,\" for it is not in the Mishnah, since the words of Rabbi Yehuda",
+   "note": ""
+  },
+  {
+   "id": "1_0.4",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 28,
+   "to": 35,
+   "he": "שאמר עד שבע שעות אינו במשנה ויש",
+   "literal": "who said until seven hours are not in the Mishnah; and there are",
+   "note": ""
+  },
+  {
+   "id": "1_0.5",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 35,
+   "to": 42,
+   "he": "ספרים שהגיהו אותו במשנה ומיהו בכל הספרים",
+   "literal": "books that inserted it into the Mishnah, but in all the old",
+   "note": ""
+  },
+  {
+   "id": "1_0.6",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 42,
+   "to": 49,
+   "he": "הישנים אינו. וא\"ת ורבי למה לא הזכיר",
+   "literal": "books it is not. And if you will say, and Rebbi, why did he not mention",
+   "note": ""
+  },
+  {
+   "id": "1_0.7",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 49,
+   "to": 56,
+   "he": "אותו במשנה וי\"ל משום דלא ס\"ל כוותיה",
+   "literal": "it in the Mishnah? And one can say, because he does not hold like him",
+   "note": ""
+  },
+  {
+   "id": "1_0.8",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 56,
+   "to": 63,
+   "he": "בהא דאמר עד שבע שעות אבל בהא",
+   "literal": "in this, that he said until seven hours; but in this",
+   "note": ""
+  },
+  {
+   "id": "1_0.9",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 63,
+   "to": 70,
+   "he": "דקאמר עד ארבע שעות ס\"ל כוותיה משום",
+   "literal": "that he says until four hours he holds like him, because",
+   "note": ""
+  },
+  {
+   "id": "1_0.10",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 70,
+   "to": 77,
+   "he": "דתנן בבחירתא כוותיה ובההיא דפלג המנחה נמי",
+   "literal": "we learned in Bechirta like him; and in that of plag haMinchah too,",
+   "note": ""
+  },
+  {
+   "id": "1_0.11",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 77,
+   "to": 84,
+   "he": "משום דאמרינן לקמן דעבד כמר עבד ודעבד",
+   "literal": "because we say later \"one who did like this master did, and one who did",
+   "note": ""
+  },
+  {
+   "id": "1_0.12",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 84,
+   "to": 91,
+   "he": "כמר עבד דהכי פירושא דעבד כר' יהודה",
+   "literal": "like this master did,\" for this is the explanation: one who did like Rabbi Yehuda",
+   "note": ""
+  },
+  {
+   "id": "1_0.13",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 91,
+   "to": 98,
+   "he": "(עבד) דאמר מפלג המנחה ליליא הוא עבד",
+   "literal": "(did), who said from plag haMinchah it is night, did,",
+   "note": ""
+  },
+  {
+   "id": "1_0.14",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 98,
+   "to": 105,
+   "he": "ומשום הכי מנחה לא אבל אין לפרש",
+   "literal": "and because of this not Minchah; but one cannot explain",
+   "note": ""
+  },
+  {
+   "id": "1_0.15",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 105,
+   "to": 112,
+   "he": "הכל בתפלת המנחה ועבד כרבי יהודה שהתפלל",
+   "literal": "all of it about the Tefillah of Minchah and \"did like Rabbi Yehuda\" that he prayed",
+   "note": ""
+  },
+  {
+   "id": "1_0.16",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 112,
+   "to": 121,
+   "he": "מנחה קודם פלג דפשיטא דרבנן מודו בשיעורו דרבי יהודה:",
+   "literal": "Minchah before plag, for it is obvious that the Rabbanan agree to the measure of Rabbi Yehuda:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "דרב צלי של שבת בע\"ש - תימה",
+   "literal": "For Rav prayed that of Shabbos on Erev Shabbos - it is astonishing,",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "דהא אמרינן בפרק במה מדליקין (שבת ד'",
+   "literal": "for we say in Perek Bameh Madlikin (Shabbos",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 20,
+   "he": "כג:) ובלבד שלא יקדים ושלא יאחר.",
+   "literal": "23b): and provided that he not be early and not be late.",
+   "note": ""
+  },
+  {
+   "id": "14_0.3",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 20,
+   "to": 27,
+   "he": "ויש לומר דהתם בשאינו מקבל עליו שבת",
+   "literal": "And one can say that there is where he does not accept Shabbos upon himself",
+   "note": ""
+  },
+  {
+   "id": "14_0.4",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 27,
+   "to": 34,
+   "he": "מיד אבל הכא מיירי שמקבל עליו שבת",
+   "literal": "immediately, but here it speaks where he accepts Shabbos upon himself",
+   "note": ""
+  },
+  {
+   "id": "14_0.5",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 34,
+   "to": 41,
+   "he": "מיד הלכך לא הויא הקדמה וטעמא משום",
+   "literal": "immediately; therefore it is not being early. And the reason is because",
+   "note": ""
+  },
+  {
+   "id": "14_0.6",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 41,
+   "to": 48,
+   "he": "דס\"ל כרבי יהודה וכן הנך דלקמן שהתפללו",
+   "literal": "he holds like Rabbi Yehuda; and so these later ones who prayed",
+   "note": ""
+  },
+  {
+   "id": "14_0.7",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 48,
+   "to": 55,
+   "he": "של מ\"ש בשבת היינו משום דסבירא להו",
+   "literal": "that of Motzaei Shabbos on Shabbos, that is because they hold",
+   "note": ""
+  },
+  {
+   "id": "14_0.8",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 55,
+   "to": 62,
+   "he": "כרבי יהודה לענין תפלת הערב שהיא שעה",
+   "literal": "like Rabbi Yehuda regarding the evening Tefillah, which is an hour",
+   "note": ""
+  },
+  {
+   "id": "14_0.9",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 62,
+   "to": 69,
+   "he": "ורביע קודם הלילה אעפ\"כ [אין] אסור לעשות",
+   "literal": "and a quarter before night; even so it is [not] forbidden to do",
+   "note": ""
+  },
+  {
+   "id": "14_0.10",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 69,
+   "to": 76,
+   "he": "מלאכה במ\"ש מיד לאחר פלג המנחה וכן",
+   "literal": "work on Motzaei Shabbos immediately after plag haMinchah. And so",
+   "note": ""
+  },
+  {
+   "id": "14_0.11",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 76,
+   "to": 83,
+   "he": "לענין תוספת שבת (וט' באב) וי\"ה דקי\"ל",
+   "literal": "regarding the addition of Shabbos (and Tisha B'Av) and Yom Kippur, which we hold",
+   "note": ""
+  },
+  {
+   "id": "14_0.12",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 83,
+   "to": 90,
+   "he": "שהוא מן התורה אם כן לא צריך",
+   "literal": "is from the Torah; if so it does not need",
+   "note": ""
+  },
+  {
+   "id": "14_0.13",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 90,
+   "to": 94,
+   "he": "שיעור גדול כל כך:",
+   "literal": "such a great measure:",
+   "note": ""
+  }
+ ]
+}

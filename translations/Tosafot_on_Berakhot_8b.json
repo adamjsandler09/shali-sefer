@@ -1,0 +1,464 @@
+{
+ "ref": "Tosafot on Berakhot 8b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואפילו עטרות ודיבון וכו' - פי' רש\"י",
+   "literal": "And even Ataros and Divon, etc. – Rashi explained:",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "אפי' עטרות ודיבון שאין בו תרגום שצריך",
+   "literal": "even Ataros and Divon, which has no Targum, that one needs",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 18,
+   "he": "לקרותו שלשה פעמים בעברי.",
+   "literal": "to read it three times in Hebrew.",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 18,
+   "to": 25,
+   "he": "וקשה אמאי נקט עטרות ודיבון שיש לו",
+   "literal": "And it is difficult, why did he mention Ataros and Divon, which has",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 25,
+   "to": 28,
+   "he": "מ\"מ תרגום ירושלמי.",
+   "literal": "nevertheless Targum Yerushalmi?",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "היה לו לומר ראובן ושמעון או פסוקא",
+   "literal": "He should have said Reuven and Shimon, or another verse",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 40,
+   "he": "אחרינא שאין בו תרגום כלל.",
+   "literal": "that has no Targum at all.",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 40,
+   "to": 47,
+   "he": "ויש לומר משום הכי נקט עטרות ודיבון",
+   "literal": "And one can say, for this reason he mentioned Ataros and Divon:",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 47,
+   "to": 54,
+   "he": "אע\"ג שאין בו תרגום ידוע אלא תרגום",
+   "literal": "even though it has no known Targum except Targum",
+   "note": ""
+  },
+  {
+   "id": "0_0.9",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 54,
+   "to": 61,
+   "he": "ירושלמי וצריך לקרות ג' פעמים העברי מ\"מ",
+   "literal": "Yerushalmi, and one needs to read the Hebrew three times, nevertheless",
+   "note": ""
+  },
+  {
+   "id": "0_0.10",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 61,
+   "to": 67,
+   "he": "יותר טוב לקרות פעם שלישית בתרגום:",
+   "literal": "it is better to read the third time in Targum:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "כאילו מתענה תשיעי ועשירי - ה\"פ אם",
+   "literal": "As if he fasts the ninth and the tenth – this is the explanation: as if",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 11,
+   "he": "נצטווה להתענות יום ט'.",
+   "literal": "he was commanded to fast on the ninth day.",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 11,
+   "to": 18,
+   "he": "והקשה רבינו שמואל ב\"ר אהרן מינבי\"ל מאי",
+   "literal": "And Rabbeinu Shmuel bar Aharon of Lunel asked: what",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 18,
+   "to": 25,
+   "he": "קשיא ליה והא כתיב בראשון בארבעה עשר",
+   "literal": "is difficult to him? But it is written, \"In the first month, on the fourteenth",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 25,
+   "to": 32,
+   "he": "יום לחדש בערב תאכלו מצות (שמות י״ב:י״ח)",
+   "literal": "day of the month, in the evening you shall eat matzos\" (Shemos 12:18),",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 32,
+   "to": 39,
+   "he": "ואותו ערב ר\"ל ערב של ט\"ו הכא",
+   "literal": "and that evening means the evening of the fifteenth; here",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 39,
+   "to": 46,
+   "he": "נמי נימא מאי ערב ערב של עשירי",
+   "literal": "too let us say, what is \"evening\"? The evening of the tenth.",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 46,
+   "to": 53,
+   "he": "ויש לומר דשאני התם דכתיב תאכלו לבסוף",
+   "literal": "And one can say, there is different, for it is written \"you shall eat\" at the end,",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 53,
+   "to": 60,
+   "he": "דמשמע הכי בראשון בי\"ד בלילה תאכלו מצות.",
+   "literal": "which implies thus: in the first month, on the fourteenth, at night you shall eat matzos.",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 60,
+   "to": 67,
+   "he": "אבל הכא כתיב ועניתם קודם בערב דמשמע",
+   "literal": "But here it is written \"and you shall afflict\" before \"in the evening,\" which implies",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 67,
+   "to": 71,
+   "he": "ועניתם מיד ביום התשיעי:",
+   "literal": "\"and you shall afflict\" immediately on the ninth day:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ישלים פרשיותיו עם הצבור - נראה דכל",
+   "literal": "He should complete his parshiyos with the congregation – it seems that the whole",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "השבוע מכיון דמתחילין לקרות הפרשה דהיינו ממנחת",
+   "literal": "week, since they begin to read the parshah, that is, from Minchah",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "שבת ואילך עד שבת הבאה נקראת עם",
+   "literal": "of Shabbos onward until the next Shabbos, it is called \"with",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "הצבור ואע\"ג דלענין גיטין לא נקרא קמי",
+   "literal": "the congregation\"; and even though regarding gittin it is not called before",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "שבת אלא מרביעי ואילך (בפסחים ד' קו.)",
+   "literal": "Shabbos except from Wednesday onward (in Pesachim 106a).",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "[וזמן השלמה יש] במדרש ג' דברים צוה",
+   "literal": "[And there is a time for completing:] in the Midrash, three things",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 49,
+   "he": "רבינו הקדוש לבניו בשעה שנפטר שלא תאכלו",
+   "literal": "Rabbeinu HaKadosh commanded his sons at the time he passed away: do not eat",
+   "note": ""
+  },
+  {
+   "id": "4_0.7",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 49,
+   "to": 56,
+   "he": "לחם בשבת עד שתגמרו כל הפרשה משמע",
+   "literal": "bread on Shabbos until you finish the whole parshah; it implies",
+   "note": ""
+  },
+  {
+   "id": "4_0.8",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 56,
+   "to": 60,
+   "he": "דקודם אכילה צריך להשלימה.",
+   "literal": "that before eating one needs to complete it.",
+   "note": ""
+  },
+  {
+   "id": "4_0.9",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 60,
+   "to": 67,
+   "he": "ומיהו אם השלימה לאחר אכילה שפיר דמי.",
+   "literal": "However, if he completed it after eating, it is fine.",
+   "note": ""
+  },
+  {
+   "id": "4_0.10",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 67,
+   "to": 73,
+   "he": "מ\"מ מצוה מן המובחר קודם אכילה:",
+   "literal": "Nevertheless, the choicest mitzvah is before eating:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "לא לעולם ליליא הוא - תימא אם",
+   "literal": "No, really it is night – it is astonishing: if",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "כן לימא רבותא שפעמים יש אדם קורא",
+   "literal": "so, let him say a novelty, that sometimes a person reads",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 21,
+   "he": "לאחר שיעלה עמוד השחר שני פעמים ויוצא",
+   "literal": "after dawn rises twice, and fulfills",
+   "note": ""
+  },
+  {
+   "id": "19_0.3",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 21,
+   "to": 26,
+   "he": "בו משום שחרית ומשום ערבית.",
+   "literal": "with it for Shacharis and for Maariv.",
+   "note": ""
+  },
+  {
+   "id": "19_0.4",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 26,
+   "to": 33,
+   "he": "וי\"ל דהכי קאמר לעולם לילא הוא בשאר",
+   "literal": "And one can say, this is what it means: really it is night regarding other",
+   "note": ""
+  },
+  {
+   "id": "19_0.5",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 33,
+   "to": 40,
+   "he": "מצות דבעינן בהו יום כמו תפילין וציצית.",
+   "literal": "mitzvos for which we require day, such as tefillin and tzitzis.",
+   "note": ""
+  },
+  {
+   "id": "19_0.6",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 40,
+   "to": 47,
+   "he": "אבל גבי ק\"ש לא הואיל ואיכא אינשי",
+   "literal": "But regarding Kriyas Shema, no, since there are people",
+   "note": ""
+  },
+  {
+   "id": "19_0.7",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 47,
+   "to": 54,
+   "he": "דקיימי בההיא שעתא לאו זמן שכיבה הוא.",
+   "literal": "who rise at that hour, it is not the time of lying down.",
+   "note": ""
+  },
+  {
+   "id": "19_0.8",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 54,
+   "to": 61,
+   "he": "והאי דנקט לאחר שיעלה עמוד השחר לאו",
+   "literal": "And that which he mentioned \"after dawn rises,\" it is not",
+   "note": ""
+  },
+  {
+   "id": "19_0.9",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 61,
+   "to": 68,
+   "he": "דוקא מיד הוא דהא צריך להמתין לכל",
+   "literal": "specifically immediately, for one must wait at",
+   "note": ""
+  },
+  {
+   "id": "19_0.10",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 68,
+   "to": 74,
+   "he": "הפחות שיעורא דמתניתין (לקמן ברכות ט:)",
+   "literal": "least the measure of our Mishnah (below, Berakhot 9b),",
+   "note": ""
+  },
+  {
+   "id": "19_0.11",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 74,
+   "to": 79,
+   "he": "עד שיכיר בין תכלת לכרתי:",
+   "literal": "until one can distinguish between techeles and leek-green:",
+   "note": ""
+  }
+ ]
+}

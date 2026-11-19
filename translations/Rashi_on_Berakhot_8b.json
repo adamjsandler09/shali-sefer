@@ -1,0 +1,334 @@
+{
+ "ref": "Rashi on Berakhot 8b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואפ' עטרות ודיבון – שאין בו תרגום:",
+   "literal": "And even Ataros and Divon – which has no Targum:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "מעלה עליו הכתוב כו' – והכי קאמר",
+   "literal": "The verse considers it, etc. – and this is what",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "קרא הכינו עצמכם בתשעה לחדש לענוי המחרת",
+   "literal": "the verse says: prepare yourselves on the ninth of the month for the affliction of the next day,",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 14,
+   "to": 19,
+   "he": "והרי הוא בעיני כענוי היום:",
+   "literal": "and it is in My eyes like the affliction of the day:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "לאקדומינהו – לסדר כל הפרשיות בשבת אחת",
+   "literal": "To do them earlier – to arrange all the parshiyos on one Shabbos",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 10,
+   "he": "או בשתי שבתות:",
+   "literal": "or on two Shabbosos:",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "עד שישחוט את הורידין – כדי שיצא",
+   "literal": "Until he slaughters the veins – so that",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "כל הדם ולא אמר כן אלא בעוף",
+   "literal": "all the blood goes out, and he only said so regarding a bird,",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 18,
+   "he": "הואיל וצולהו כולו כאחד:",
+   "literal": "since he roasts it whole as one:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "מחמת אונסו – שחלה או שנטרד בדוחק",
+   "literal": "Due to his compulsion – that he became ill or was driven away by the pressure",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "מזונות הזהרו בו לכבדו:",
+   "literal": "of sustenance, be careful with him to honor him:",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "שברי לוחות מונחות בארון – דכתיב (דברים",
+   "literal": "The broken pieces of the Luchos lie in the Aron – as it is written (Devarim",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 16,
+   "he": "י׳:ב׳) אשר שברת ושמתם בארון אף השברים תשים בארון:",
+   "literal": "10:2), \"which you broke, and you shall place them in the Aron\" – also the broken pieces you shall place in the Aron:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "משום סכנה – שלא יקוץ ידו:",
+   "literal": "Because of danger – lest he cut his hand:",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "משום קלקול סעודה – אף בחבורה קטנה",
+   "literal": "Because of spoiling the meal – even with a small wound",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "יצא דם וילכלך את המאכל וימאיס את המסובין:",
+   "literal": "blood will come out and soil the food and disgust those reclining:",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "בלא ק\"ש – שתהא מטתך דומה למטת ארמית:",
+   "literal": "Without Kriyas Shema – so that your bed be like the bed of an Aramean woman:",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 6,
+   "he": "ארמית ממש – על מטת ארמית:",
+   "literal": "An actual Aramean woman – on the bed of an Aramean woman:",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "מעשה דרב פפא – שאמרה לו שב",
+   "literal": "The incident of Rav Papa – that she told him, sit",
+   "note": ""
+  },
+  {
+   "id": "9_0.1",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 7,
+   "to": 14,
+   "he": "על המטה והיה בנה מת מוטל עליה",
+   "literal": "on the bed, and her son was lying dead on it,",
+   "note": ""
+  },
+  {
+   "id": "9_0.2",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 14,
+   "to": 22,
+   "he": "והיתה רוצה להעליל עליו ולומר שישב עליו והרגו:",
+   "literal": "and she wanted to bring a libel against him and say that he sat on him and killed him:",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אסור לעבור וכו' – שנראה כמבריח עצמו",
+   "literal": "It is forbidden to pass, etc. – for it appears as if he flees himself",
+   "note": ""
+  },
+  {
+   "id": "10_0.1",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 7,
+   "to": 11,
+   "he": "מפתח בית הכנסת שבמזרח:",
+   "literal": "from the door of the shul, which is in the east:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "על גב היד – את יד חברו",
+   "literal": "On the back of the hand – the hand of his friend",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "הוא נושק ודרך חשיבות הוא זה מפני הרוק:",
+   "literal": "he kisses, and this is a way of importance, because of the saliva:",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אלא בשדה – דאמרי אינשי אזנים לכותל:",
+   "literal": "Except in the field – for people say, ears to the wall:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 4,
+   "he": "בדבר אחר – תשמיש:",
+   "literal": "With another thing – relations:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "אני צויתי למקודשי – במפלת בבל כתיב",
+   "literal": "I commanded My sanctified ones – in the downfall of Bavel it is written:",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 15,
+   "he": "אני צויתי את מלכי פרס ומדי לבא ולהשחיתה:",
+   "literal": "I commanded the kings of Persia and Madai to come and destroy it:",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 6,
+   "he": "ליליא הוא – עד הנץ החמה:",
+   "literal": "It is night – until sunrise:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "דקיימי בההיא שעתא – הלכך זמן ק\"ש",
+   "literal": "For they rise at that hour – therefore it is the time of Kriyas Shema",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 16,
+   "he": "דיום הוא דגבי קרית שמע ובקומך כתיב והא קיימי:",
+   "literal": "of day, for regarding Kriyas Shema \"and when you rise\" is written, and they are rising:",
+   "note": ""
+  }
+ ]
+}

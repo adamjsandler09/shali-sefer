@@ -1,0 +1,644 @@
+{
+ "ref": "Genesis 18",
+ "hebrew_source": {
+  "version": "Miqra according to the Masorah",
+  "license": "CC-BY-SA",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0.0",
+   "unit": "0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "וירא אליו יהוה באלני ממרא והוא ישב",
+   "literal": "And Hashem appeared to him in the plains of Mamre, and he was sitting",
+   "note": ""
+  },
+  {
+   "id": "0.1",
+   "unit": "0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "פתחהאהל כחם היום",
+   "literal": "at the opening of the tent in the heat of the day.",
+   "note": ""
+  },
+  {
+   "id": "1.0",
+   "unit": "1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "וישא עיניו וירא והנה שלשה אנשים נצבים",
+   "literal": "And he lifted his eyes and saw, and behold, three men standing",
+   "note": ""
+  },
+  {
+   "id": "1.1",
+   "unit": "1",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "עליו וירא וירץ לקראתם מפתח האהל וישתחו ארצה",
+   "literal": "over him; and he saw, and he ran toward them from the opening of the tent, and he bowed toward the ground.",
+   "note": ""
+  },
+  {
+   "id": "2.0",
+   "unit": "2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אדני אםנא מצאתי חן בעיניך אלנא",
+   "literal": "And he said, My lords, if, please, I have found favor in your eyes, do not, please,",
+   "note": ""
+  },
+  {
+   "id": "2.1",
+   "unit": "2",
+   "seg": 2,
+   "from": 7,
+   "to": 10,
+   "he": "תעבר מעל עבדך",
+   "literal": "pass on from upon your servant.",
+   "note": ""
+  },
+  {
+   "id": "3.0",
+   "unit": "3",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "יקחנא מעטמים ורחצו רגליכם והשענו תחת העץ",
+   "literal": "Let, please, a little water be taken, and wash your feet, and recline under the tree.",
+   "note": ""
+  },
+  {
+   "id": "4.0",
+   "unit": "4",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ואקחה פתלחם וסעדו לבכם אחר תעברו כיעלכן",
+   "literal": "And I will take a piece of bread, and sustain your heart; afterwards you shall pass on, for therefore",
+   "note": ""
+  },
+  {
+   "id": "4.1",
+   "unit": "4",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "עברתם עלעבדכם ויאמרו כן תעשה כאשר דברת",
+   "literal": "have you passed by your servant. And they said, So shall you do, as you have spoken.",
+   "note": ""
+  },
+  {
+   "id": "5.0",
+   "unit": "5",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וימהר אברהם האהלה אלשרה ויאמר מהרי שלש",
+   "literal": "And Avraham hurried to the tent, to Sarah, and he said, Hurry, three",
+   "note": ""
+  },
+  {
+   "id": "5.1",
+   "unit": "5",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "סאים קמח סלת לושי ועשי עגות",
+   "literal": "se'ahs of meal, fine flour; knead and make cakes.",
+   "note": ""
+  },
+  {
+   "id": "6.0",
+   "unit": "6",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ואלהבקר רץ אברהם ויקח בןבקר רך וטוב",
+   "literal": "And to the cattle Avraham ran, and he took a calf, tender and good,",
+   "note": ""
+  },
+  {
+   "id": "6.1",
+   "unit": "6",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "ויתן אלהנער וימהר לעשות אתו",
+   "literal": "and he gave it to the lad, and he hurried to make it.",
+   "note": ""
+  },
+  {
+   "id": "7.0",
+   "unit": "7",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ויקח חמאה וחלב ובןהבקר אשר עשה ויתן",
+   "literal": "And he took butter and milk and the calf which he had made, and he placed",
+   "note": ""
+  },
+  {
+   "id": "7.1",
+   "unit": "7",
+   "seg": 7,
+   "from": 7,
+   "to": 13,
+   "he": "לפניהם והואעמד עליהם תחת העץ ויאכלו",
+   "literal": "before them; and he was standing over them under the tree, and they ate.",
+   "note": ""
+  },
+  {
+   "id": "8.0",
+   "unit": "8",
+   "seg": 8,
+   "from": 0,
+   "to": 8,
+   "he": "ויאמרו אליו איה שרה אשתך ויאמר הנה באהל",
+   "literal": "And they said to him, Where is Sarah your wife? And he said, Behold, in the tent.",
+   "note": ""
+  },
+  {
+   "id": "9.0",
+   "unit": "9",
+   "seg": 9,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר שוב אשוב אליך כעת חיה והנהבן",
+   "literal": "And he said, I will surely return to you at this time of life, and behold, a son",
+   "note": ""
+  },
+  {
+   "id": "9.1",
+   "unit": "9",
+   "seg": 9,
+   "from": 7,
+   "to": 15,
+   "he": "לשרה אשתך ושרה שמעת פתח האהל והוא אחריו",
+   "literal": "to Sarah your wife; and Sarah was listening at the opening of the tent, and it was behind him.",
+   "note": ""
+  },
+  {
+   "id": "10.0",
+   "unit": "10",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "ואברהם ושרה זקנים באים בימים חדל להיות",
+   "literal": "And Avraham and Sarah were old, coming in days; it had ceased to be",
+   "note": ""
+  },
+  {
+   "id": "10.1",
+   "unit": "10",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "לשרה ארח כנשים",
+   "literal": "to Sarah the way like women.",
+   "note": ""
+  },
+  {
+   "id": "11.0",
+   "unit": "11",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ותצחק שרה בקרבה לאמר אחרי בלתי היתהלי",
+   "literal": "And Sarah laughed within herself, saying, After I have become worn, shall I have",
+   "note": ""
+  },
+  {
+   "id": "11.1",
+   "unit": "11",
+   "seg": 11,
+   "from": 7,
+   "to": 10,
+   "he": "עדנה ואדני זקן",
+   "literal": "smoothness? And my lord is old.",
+   "note": ""
+  },
+  {
+   "id": "12.0",
+   "unit": "12",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אלאברהם למה זה צחקה שרה",
+   "literal": "And Hashem said to Avraham, Why is this that Sarah laughed,",
+   "note": ""
+  },
+  {
+   "id": "12.1",
+   "unit": "12",
+   "seg": 12,
+   "from": 7,
+   "to": 13,
+   "he": "לאמר האף אמנם אלד ואני זקנתי",
+   "literal": "saying, Shall I even truly bear, and I have become old?",
+   "note": ""
+  },
+  {
+   "id": "13.0",
+   "unit": "13",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "היפלא מיהוה דבר למועד אשוב אליך כעת",
+   "literal": "Is anything too wondrous for Hashem? At the appointed time I will return to you, at this time of",
+   "note": ""
+  },
+  {
+   "id": "13.1",
+   "unit": "13",
+   "seg": 13,
+   "from": 7,
+   "to": 10,
+   "he": "חיה ולשרה בן",
+   "literal": "life, and to Sarah a son.",
+   "note": ""
+  },
+  {
+   "id": "14.0",
+   "unit": "14",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "ותכחש שרה  לאמר לא צחקתי כי",
+   "literal": "And Sarah denied, saying, I did not laugh, for",
+   "note": ""
+  },
+  {
+   "id": "14.1",
+   "unit": "14",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": " יראה ויאמר  לא כי צחקת",
+   "literal": "she was afraid; and he said, No, for you did laugh.",
+   "note": ""
+  },
+  {
+   "id": "15.0",
+   "unit": "15",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "ויקמו משם האנשים וישקפו עלפני סדם ואברהם",
+   "literal": "And the men rose from there and looked out upon the face of Sedom; and Avraham",
+   "note": ""
+  },
+  {
+   "id": "15.1",
+   "unit": "15",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "הלך עמם לשלחם",
+   "literal": "was going with them to send them off.",
+   "note": ""
+  },
+  {
+   "id": "16.0",
+   "unit": "16",
+   "seg": 16,
+   "from": 0,
+   "to": 8,
+   "he": "ויהוה אמר המכסה אני מאברהם אשר אני עשה",
+   "literal": "And Hashem said, Shall I conceal from Avraham that which I am doing?",
+   "note": ""
+  },
+  {
+   "id": "17.0",
+   "unit": "17",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ואברהם היו יהיה לגוי גדול ועצום ונברכובו",
+   "literal": "And Avraham shall surely become a great and mighty nation, and shall be blessed in him",
+   "note": ""
+  },
+  {
+   "id": "17.1",
+   "unit": "17",
+   "seg": 17,
+   "from": 7,
+   "to": 10,
+   "he": "כל גויי הארץ",
+   "literal": "all the nations of the earth.",
+   "note": ""
+  },
+  {
+   "id": "18.0",
+   "unit": "18",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "כי ידעתיו למען אשר יצוה אתבניו ואתביתו",
+   "literal": "For I have known him, in order that he will command his sons and his house",
+   "note": ""
+  },
+  {
+   "id": "18.1",
+   "unit": "18",
+   "seg": 18,
+   "from": 7,
+   "to": 14,
+   "he": "אחריו ושמרו דרך יהוה לעשות צדקה ומשפט",
+   "literal": "after him, and they will keep the way of Hashem, to do righteousness and justice,",
+   "note": ""
+  },
+  {
+   "id": "18.2",
+   "unit": "18",
+   "seg": 18,
+   "from": 14,
+   "to": 21,
+   "he": "למען הביא יהוה עלאברהם את אשרדבר עליו",
+   "literal": "in order that Hashem may bring upon Avraham that which He has spoken concerning him.",
+   "note": ""
+  },
+  {
+   "id": "19.0",
+   "unit": "19",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה זעקת סדם ועמרה כירבה וחטאתם",
+   "literal": "And Hashem said, The outcry of Sedom and Amorah, because it is great, and their sin,",
+   "note": ""
+  },
+  {
+   "id": "19.1",
+   "unit": "19",
+   "seg": 19,
+   "from": 7,
+   "to": 10,
+   "he": "כי כבדה מאד",
+   "literal": "because it is very heavy,",
+   "note": ""
+  },
+  {
+   "id": "20.0",
+   "unit": "20",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ארדהנא ואראה הכצעקתה הבאה אלי עשו ",
+   "literal": "I will go down, please, and see whether according to its outcry which has come to Me they have done,",
+   "note": ""
+  },
+  {
+   "id": "20.1",
+   "unit": "20",
+   "seg": 20,
+   "from": 7,
+   "to": 10,
+   "he": "כלה ואםלא אדעה",
+   "literal": "destruction; and if not, I will know.",
+   "note": ""
+  },
+  {
+   "id": "21.0",
+   "unit": "21",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "ויפנו משם האנשים וילכו סדמה ואברהם עודנו",
+   "literal": "And the men turned from there and went toward Sedom; and Avraham was still",
+   "note": ""
+  },
+  {
+   "id": "21.1",
+   "unit": "21",
+   "seg": 21,
+   "from": 7,
+   "to": 10,
+   "he": "עמד לפני יהוה",
+   "literal": "standing before Hashem.",
+   "note": ""
+  },
+  {
+   "id": "22.0",
+   "unit": "22",
+   "seg": 22,
+   "from": 0,
+   "to": 7,
+   "he": "ויגש אברהם ויאמר האף תספה צדיק עםרשע",
+   "literal": "And Avraham approached and said, Will You even sweep away the righteous with the wicked?",
+   "note": ""
+  },
+  {
+   "id": "23.0",
+   "unit": "23",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "אולי יש חמשים צדיקם בתוך העיר האף",
+   "literal": "Perhaps there are fifty righteous in the midst of the city; will You even",
+   "note": ""
+  },
+  {
+   "id": "23.1",
+   "unit": "23",
+   "seg": 23,
+   "from": 7,
+   "to": 15,
+   "he": "תספה ולאתשא למקום למען חמשים הצדיקם אשר בקרבה",
+   "literal": "sweep away and not bear the place for the sake of the fifty righteous who are within it?",
+   "note": ""
+  },
+  {
+   "id": "24.0",
+   "unit": "24",
+   "seg": 24,
+   "from": 0,
+   "to": 7,
+   "he": "חללה לך מעשת  כדבר הזה להמית",
+   "literal": "It is profane for You to do a thing like this, to put to death",
+   "note": ""
+  },
+  {
+   "id": "24.1",
+   "unit": "24",
+   "seg": 24,
+   "from": 7,
+   "to": 14,
+   "he": "צדיק עםרשע והיה כצדיק כרשע חללה לך",
+   "literal": "the righteous with the wicked, and the righteous will be like the wicked; it is profane for You;",
+   "note": ""
+  },
+  {
+   "id": "24.2",
+   "unit": "24",
+   "seg": 24,
+   "from": 14,
+   "to": 19,
+   "he": "השפט כלהארץ לא יעשה משפט",
+   "literal": "shall the Judge of all the earth not do justice?",
+   "note": ""
+  },
+  {
+   "id": "25.0",
+   "unit": "25",
+   "seg": 25,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר יהוה אםאמצא בסדם חמשים צדיקם בתוך",
+   "literal": "And Hashem said, If I find in Sedom fifty righteous in the midst",
+   "note": ""
+  },
+  {
+   "id": "25.1",
+   "unit": "25",
+   "seg": 25,
+   "from": 7,
+   "to": 11,
+   "he": "העיר ונשאתי לכלהמקום בעבורם",
+   "literal": "of the city, I will bear all the place for their sake.",
+   "note": ""
+  },
+  {
+   "id": "26.0",
+   "unit": "26",
+   "seg": 26,
+   "from": 0,
+   "to": 7,
+   "he": "ויען אברהם ויאמר הנהנא הואלתי לדבר אלאדני",
+   "literal": "And Avraham answered and said, Behold now, I have undertaken to speak to my L-rd,",
+   "note": ""
+  },
+  {
+   "id": "26.1",
+   "unit": "26",
+   "seg": 26,
+   "from": 7,
+   "to": 10,
+   "he": "ואנכי עפר ואפר",
+   "literal": "and I am dust and ashes.",
+   "note": ""
+  },
+  {
+   "id": "27.0",
+   "unit": "27",
+   "seg": 27,
+   "from": 0,
+   "to": 7,
+   "he": "אולי יחסרון חמשים הצדיקם חמשה התשחית בחמשה",
+   "literal": "Perhaps the fifty righteous will lack five; will You destroy for the five",
+   "note": ""
+  },
+  {
+   "id": "27.1",
+   "unit": "27",
+   "seg": 27,
+   "from": 7,
+   "to": 15,
+   "he": "אתכלהעיר ויאמר לא אשחית אםאמצא שם ארבעים וחמשה",
+   "literal": "all the city? And He said, I will not destroy, if I find there forty and five.",
+   "note": ""
+  },
+  {
+   "id": "28.0",
+   "unit": "28",
+   "seg": 28,
+   "from": 0,
+   "to": 7,
+   "he": "ויסף עוד לדבר אליו ויאמר אולי ימצאון",
+   "literal": "And he continued again to speak to Him, and said, Perhaps there will be found",
+   "note": ""
+  },
+  {
+   "id": "28.1",
+   "unit": "28",
+   "seg": 28,
+   "from": 7,
+   "to": 14,
+   "he": "שם ארבעים ויאמר לא אעשה בעבור הארבעים",
+   "literal": "there forty. And He said, I will not do it for the sake of the forty.",
+   "note": ""
+  },
+  {
+   "id": "29.0",
+   "unit": "29",
+   "seg": 29,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלנא יחר לאדני ואדברה אולי ימצאון",
+   "literal": "And he said, Let it not, please, be hot to my L-rd, and I will speak: perhaps there will be found",
+   "note": ""
+  },
+  {
+   "id": "29.1",
+   "unit": "29",
+   "seg": 29,
+   "from": 7,
+   "to": 15,
+   "he": "שם שלשים ויאמר לא אעשה אםאמצא שם שלשים",
+   "literal": "there thirty. And He said, I will not do it, if I find there thirty.",
+   "note": ""
+  },
+  {
+   "id": "30.0",
+   "unit": "30",
+   "seg": 30,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר הנהנא הואלתי לדבר אלאדני אולי ימצאון",
+   "literal": "And he said, Behold now, I have undertaken to speak to my L-rd: perhaps there will be found",
+   "note": ""
+  },
+  {
+   "id": "30.1",
+   "unit": "30",
+   "seg": 30,
+   "from": 7,
+   "to": 14,
+   "he": "שם עשרים ויאמר לא אשחית בעבור העשרים",
+   "literal": "there twenty. And He said, I will not destroy for the sake of the twenty.",
+   "note": ""
+  },
+  {
+   "id": "31.0",
+   "unit": "31",
+   "seg": 31,
+   "from": 0,
+   "to": 7,
+   "he": "ויאמר אלנא יחר לאדני ואדברה אךהפעם אולי",
+   "literal": "And he said, Let it not, please, be hot to my L-rd, and I will speak only this time: perhaps",
+   "note": ""
+  },
+  {
+   "id": "31.1",
+   "unit": "31",
+   "seg": 31,
+   "from": 7,
+   "to": 15,
+   "he": "ימצאון שם עשרה ויאמר לא אשחית בעבור העשרה",
+   "literal": "there will be found there ten. And He said, I will not destroy for the sake of the ten.",
+   "note": ""
+  },
+  {
+   "id": "32.0",
+   "unit": "32",
+   "seg": 32,
+   "from": 0,
+   "to": 9,
+   "he": "וילך יהוה כאשר כלה לדבר אלאברהם ואברהם שב למקמו",
+   "literal": "And Hashem went when He finished speaking to Avraham, and Avraham returned to his place.",
+   "note": ""
+  }
+ ]
+}

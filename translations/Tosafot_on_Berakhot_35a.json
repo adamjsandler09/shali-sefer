@@ -1,0 +1,604 @@
+{
+ "ref": "Tosafot on Berakhot 35a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "כיצד מברכין - לא שייך להקשות תנא",
+   "literal": "How do we make brachos - it is not applicable to ask \"Where does the Tanna",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 14,
+   "he": "היכא קאי דקתני כיצד כדפריך בריש מכילתין",
+   "literal": "stand, that he teaches 'how'?\" as it asks at the beginning of our tractate",
+   "note": ""
+  },
+  {
+   "id": "0_0.2",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 14,
+   "to": 21,
+   "he": "(ד' ב) משום דהכא סברא הוא לברך",
+   "literal": "(2a), because here it is logic to bless,",
+   "note": ""
+  },
+  {
+   "id": "0_0.3",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 21,
+   "to": 28,
+   "he": "כדמסיק בגמרא דאסור ליהנות מן העולם הזה",
+   "literal": "as it concludes in the Gemara that it is forbidden to benefit from this world",
+   "note": ""
+  },
+  {
+   "id": "0_0.4",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 28,
+   "to": 35,
+   "he": "בלא ברכה אי נמי י\"ל דקאי אמתני'",
+   "literal": "without a bracha; alternatively one can say that it refers to the Mishnah",
+   "note": ""
+  },
+  {
+   "id": "0_0.5",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 35,
+   "to": 39,
+   "he": "דמי שמתו (ד' כ:)",
+   "literal": "of Mi She'meiso (20b),",
+   "note": ""
+  },
+  {
+   "id": "0_0.6",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 39,
+   "to": 46,
+   "he": "דקתני בעל קרי מברך לאחריו ואינו מברך",
+   "literal": "which teaches \"a ba'al keri blesses after it and does not bless",
+   "note": ""
+  },
+  {
+   "id": "0_0.7",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 46,
+   "to": 53,
+   "he": "לפניו והכי נמי שייך הכא לברך על",
+   "literal": "before it\"; and so too here it is applicable to bless over",
+   "note": ""
+  },
+  {
+   "id": "0_0.8",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 53,
+   "to": 61,
+   "he": "כל דבר ודבר ע\"כ קאמר הכא כיצד מברכין:",
+   "literal": "each and every thing; therefore it says here \"How do we make brachos\":",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "אחליה והדר אכליה - תימה למה לי",
+   "literal": "Redeem it and then eat it - it is astonishing: why do I need",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "קרא הא בפ\"ב דקדושין (ד' נד:)",
+   "literal": "a verse? But in chapter 2 of Kiddushin (54b)",
+   "note": ""
+  },
+  {
+   "id": "2_0.2",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 13,
+   "to": 20,
+   "he": "גמרינן קדש קדש ממעשר שני א\"כ נילף",
+   "literal": "we derive \"holy,\" \"holy\" from maaser sheni; if so let us derive it",
+   "note": ""
+  },
+  {
+   "id": "2_0.3",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 20,
+   "to": 27,
+   "he": "ממעשר שני וי\"ל אי לאו קרא דהלולים",
+   "literal": "from maaser sheni. And one can say: were it not for the verse of \"praises,\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.4",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 27,
+   "to": 34,
+   "he": "הוה אמינא דאדרבה נילף לחומרא קדש קדש",
+   "literal": "I would say that on the contrary, let us derive it stringently, \"holy,\" \"holy,\"",
+   "note": ""
+  },
+  {
+   "id": "2_0.5",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 34,
+   "to": 38,
+   "he": "משביעית ואין לו פדיון.",
+   "literal": "from shevi'is, and it has no redemption.",
+   "note": ""
+  },
+  {
+   "id": "2_0.6",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 38,
+   "to": 45,
+   "he": "עוד פי' רבינו חיים כהן אי מהתם",
+   "literal": "Further Rabbeinu Chaim Kohen explained: if from there,",
+   "note": ""
+  },
+  {
+   "id": "2_0.7",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 45,
+   "to": 52,
+   "he": "הוה אמינא כי מעשר שני ממש ודוקא",
+   "literal": "I would say it is exactly like maaser sheni, and specifically",
+   "note": ""
+  },
+  {
+   "id": "2_0.8",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 52,
+   "to": 59,
+   "he": "בזמן שמעשר שני נוהג כמו בשנה ראשונה",
+   "literal": "at the time that maaser sheni applies, as in the first year",
+   "note": ""
+  },
+  {
+   "id": "2_0.9",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 59,
+   "to": 66,
+   "he": "ושניה ורביעית וחמישית לשמטה נוהג חלול אבל",
+   "literal": "and second and fourth and fifth of the shemittah cycle, redemption applies, but",
+   "note": ""
+  },
+  {
+   "id": "2_0.10",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 66,
+   "to": 75,
+   "he": "שלישית וששית שמעשר עני דוקא אימא לא קמ\"ל חלולים:",
+   "literal": "the third and sixth, which are specifically maaser ani, say not; it teaches us \"redemptions\":",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "שאין אומרים שירה אלא על היין -",
+   "literal": "For they do not say song except over the wine -",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "פירוש אין אומרים שירה על שום אכילת",
+   "literal": "explained: they do not say song over any eating",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "מזבח כגון זריקת דמים ונסוך המים כי",
+   "literal": "of the altar, for example sprinkling of blood and the water libation,",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 28,
+   "he": "אם על היין אבל ודאי מצינו שירה",
+   "literal": "but only over the wine; but certainly we find song",
+   "note": ""
+  },
+  {
+   "id": "2_1.4",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 28,
+   "to": 35,
+   "he": "בלא יין כגון הלל שבשחיטת פסחים (תמיד",
+   "literal": "without wine, for example the Hallel at the slaughtering of the Pesach offerings (Tamid",
+   "note": ""
+  },
+  {
+   "id": "2_1.5",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 35,
+   "to": 41,
+   "he": "נשחט ד' סד א) [ע\"ש בתוספות]:",
+   "literal": "Nishchat, 64a) [see there in Tosafot]:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "ולמאן דתני כרם רבעי וכו' - ועתה",
+   "literal": "And for the one who teaches \"a fourth-year vineyard\" etc. - and now",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 14,
+   "he": "קיימא לן דרבעי נוהג אף בח\"ל מיהו",
+   "literal": "we hold that the fourth year applies even outside the Land; however",
+   "note": ""
+  },
+  {
+   "id": "4_0.2",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 14,
+   "to": 21,
+   "he": "בכרם נוהג ולא בשאר אילנות דכל המיקל",
+   "literal": "it applies to a vineyard and not to other trees, for whoever is lenient",
+   "note": ""
+  },
+  {
+   "id": "4_0.3",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 21,
+   "to": 28,
+   "he": "בארץ הלכה כמותו בח\"ל וכרם רבעי בזמן",
+   "literal": "in the Land, the halacha is like him outside the Land; and a fourth-year vineyard in this",
+   "note": ""
+  },
+  {
+   "id": "4_0.4",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 28,
+   "to": 35,
+   "he": "הזה מחללין על שוה פרוט' ושוחקו ומטילו",
+   "literal": "time, we redeem it on a perutah's worth, and grind it and throw it",
+   "note": ""
+  },
+  {
+   "id": "4_0.5",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 35,
+   "to": 42,
+   "he": "לנהר וכן מפורש בשאלתות דרב אחאי [פרשת",
+   "literal": "into the river; and so it is explained in the She'iltos of Rav Achai [Parshas",
+   "note": ""
+  },
+  {
+   "id": "4_0.6",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 42,
+   "to": 45,
+   "he": "קדושים סימן ק]:",
+   "literal": "Kedoshim, siman 100]:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ואתי נמי זית במה הצד - וא\"ת",
+   "literal": "And the olive also comes through the common aspect - and if you will say:",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "איכא למפרך מה להצד השוה שכן חייבים",
+   "literal": "one can refute: what about the common aspect, that they are obligated",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 21,
+   "he": "בלקט דפרט בכרם היינו לקט משא\"כ בזית",
+   "literal": "in leket, for \"peret\" in a vineyard is leket, which is not so with the olive,",
+   "note": ""
+  },
+  {
+   "id": "12_0.3",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 21,
+   "to": 28,
+   "he": "דאין בו לקט וי\"ל דניחא ליה למפרך",
+   "literal": "which has no leket? And one can say that it prefers to refute",
+   "note": ""
+  },
+  {
+   "id": "12_0.4",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 28,
+   "to": 35,
+   "he": "פירכא אפי' יהא הצד השוה חשוב למיתי",
+   "literal": "with a refutation: even if the common aspect were significant enough to bring",
+   "note": ""
+  },
+  {
+   "id": "12_0.5",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 35,
+   "to": 44,
+   "he": "זית מיניה מ\"מ קאמר דשאר מינים לא ידע מיניה:",
+   "literal": "the olive from it, in any case it says that the other species he does not know from it:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "תינח לאחריו - דעיקר ברכה לאחריו כדכתיב",
+   "literal": "This works well for after it - for the essence of the bracha is after it, as it is written",
+   "note": ""
+  },
+  {
+   "id": "15_0.1",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 7,
+   "to": 10,
+   "he": "ואכלת ושבעת וברכת:",
+   "literal": "\"And you shall eat and be satisfied and bless\":",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "לפניו לכ\"ש - לאו ק\"ו הוא דאם",
+   "literal": "Before it, all the more so - it is not a kal vachomer, for if",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "כן תהא ברכה דלפניו מדאורייתא ולעיל פרק",
+   "literal": "so the bracha before it would be from the Torah, and above in chapter",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 19,
+   "he": "מי שמתו (ברכות דף כא.)",
+   "literal": "Mi She'meiso (Berakhot 21a)",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 19,
+   "to": 26,
+   "he": "משמע גבי בעל קרי דלאו דאורייתא הוא",
+   "literal": "it implies regarding a ba'al keri that it is not from the Torah,",
+   "note": ""
+  },
+  {
+   "id": "16_0.4",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 26,
+   "to": 33,
+   "he": "ואפי' רבי יהודה לא פליג אלא משום",
+   "literal": "and even Rabbi Yehuda disputes only because",
+   "note": ""
+  },
+  {
+   "id": "16_0.5",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 33,
+   "to": 40,
+   "he": "דעשאן כהלכות דרך ארץ (שם ד' כב.):",
+   "literal": "he made them like the laws of derech eretz (there 22a):",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "דבר שאין גדולו מן הקרקע כגון בשר",
+   "literal": "A thing whose growth is not from the ground, for example meat",
+   "note": ""
+  },
+  {
+   "id": "17_0.1",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "וחלב - וא\"ת מאי איריא בשר אפילו",
+   "literal": "and milk - and if you will say: why specifically meat? Even",
+   "note": ""
+  },
+  {
+   "id": "17_0.2",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 14,
+   "to": 21,
+   "he": "ירקות נמי לא אתיא ליה וי\"ל דאיכא",
+   "literal": "vegetables also it does not derive. And one can say that there is",
+   "note": ""
+  },
+  {
+   "id": "17_0.3",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 21,
+   "to": 28,
+   "he": "למימר קמה תוכיח ולפי' רש\"י ניחא דגריס",
+   "literal": "to say \"standing grain will prove\"; and according to Rashi's explanation it works well, for he has the reading",
+   "note": ""
+  },
+  {
+   "id": "17_0.4",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 28,
+   "to": 35,
+   "he": "דלאו בר נטיעה מנין וליכא למימר דאתא",
+   "literal": "\"that which is not subject to planting, from where,\" and one cannot say that it comes",
+   "note": ""
+  },
+  {
+   "id": "17_0.5",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 35,
+   "to": 44,
+   "he": "משאר אילנות דאיכא למפרך מה להנך שכן חייבים בפיאה:",
+   "literal": "from the other trees, for one can refute: what about these, that they are obligated in pe'ah:",
+   "note": ""
+  },
+  {
+   "id": "17_1.0",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אלא סברא הוא אסור לאדם שיהנה כו'",
+   "literal": "Rather it is logic: it is forbidden for a person to benefit etc.",
+   "note": ""
+  },
+  {
+   "id": "17_1.1",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "- וקרא דנסיב לעיל אסמכתא בעלמא והגמרא",
+   "literal": "- and the verse that it took above is a mere asmachta, and the Gemara",
+   "note": ""
+  },
+  {
+   "id": "17_1.2",
+   "unit": "17_1",
+   "seg": 17,
+   "from": 14,
+   "to": 20,
+   "he": "היה סבור מתחלה דלמוד גמור הוא:",
+   "literal": "thought at first that it is a complete derivation:",
+   "note": ""
+  },
+  {
+   "id": "17_2.0",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "אלא סברא הוא אסור לאדם שיהנה כו'.",
+   "literal": "Rather it is logic: it is forbidden for a person to benefit etc.",
+   "note": ""
+  },
+  {
+   "id": "17_2.1",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 7,
+   "to": 14,
+   "he": "וקרא דנסיב לעיל אסמכתא בעלמא והגמרא היה",
+   "literal": "And the verse that it took above is a mere asmachta, and the Gemara",
+   "note": ""
+  },
+  {
+   "id": "17_2.2",
+   "unit": "17_2",
+   "seg": 17,
+   "from": 14,
+   "to": 19,
+   "he": "סבור מתחלה דלמוד גמור הוא:",
+   "literal": "thought at first that it is a complete derivation:",
+   "note": ""
+  }
+ ]
+}

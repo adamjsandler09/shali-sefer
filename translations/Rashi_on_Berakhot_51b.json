@@ -1,0 +1,664 @@
+{
+ "ref": "Rashi on Berakhot 51b",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "אנן נעבד לחומרא – שלא תסייע שמאל",
+   "literal": "We will act stringently – that the left should not assist",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 10,
+   "he": "לימין בשעת ברכה:",
+   "literal": "the right at the time of the bracha.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 9,
+   "he": "שמעה ילתא – שלא ישגר לה כוס של ברכה:",
+   "literal": "Yalta heard – that he would not send her the cup of bracha.",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 5,
+   "he": "קמה בזיהרא – עמדה בכעס:",
+   "literal": "She stood up in a rage – she stood in anger.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "כל האי נבגא דברכתא היא – כל",
+   "literal": "All this barrel is of bracha – all",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 15,
+   "he": "יין שבחבית ככוס של ברכה הוא שתי ממנו:",
+   "literal": "the wine in the barrel is like the cup of bracha; she drank from it.",
+   "note": ""
+  },
+  {
+   "id": "6_3.0",
+   "unit": "6_3",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "נבגא – כוס כמו לשתי מר אנבגא:",
+   "literal": "Nevga – a cup, like \"Mar drank from a nevga\".",
+   "note": ""
+  },
+  {
+   "id": "6_4.0",
+   "unit": "6_4",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "ממהדורי מילי – ממחזירי בעיירות ירבו תמיד דברים:",
+   "literal": "From peddlers, words – from those who go around in towns, words will always multiply.",
+   "note": ""
+  },
+  {
+   "id": "6_5.0",
+   "unit": "6_5",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ומסמרטוטי כלמי – וממשחקי בגדים בלויים וממורטים",
+   "literal": "And from rags, lice – and from worn-out and threadbare clothes",
+   "note": ""
+  },
+  {
+   "id": "6_5.1",
+   "unit": "6_5",
+   "seg": 6,
+   "from": 7,
+   "to": 12,
+   "he": "ירבו כנים. כנים מתרגמינ' כלמתא:",
+   "literal": "lice will multiply. \"Lice\" we translate as kalmasa.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "אין מסיחין – משאחזו עד שיברך:",
+   "literal": "One does not converse – from when he took hold of it until he blesses.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "כוס שני – שהוא של זוגות והעומד",
+   "literal": "The second cup – which is of pairs, and one who stands",
+   "note": ""
+  },
+  {
+   "id": "7_1.1",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 7,
+   "to": 15,
+   "he": "על שלחנו ושתי זוגות ניזוק על ידי שדים:",
+   "literal": "at his table and drinks pairs is harmed by demons.",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 3,
+   "he": "כפלים – זוגות:",
+   "literal": "Double – pairs.",
+   "note": ""
+  },
+  {
+   "id": "7_3.0",
+   "unit": "7_3",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "הכון לקראת – בדברים נאים ולא בדברי פורענות:",
+   "literal": "\"Prepare to meet\" – with pleasant words and not with words of punishment.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 5,
+   "he": "מסב – במטה דרך הסבה:",
+   "literal": "Reclines – on a couch in the manner of reclining.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "והלכתא בכולהו יושב ומברך:",
+   "literal": "And the halacha in all of them: he sits and blesses.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 4,
+   "he": "הדרן עלך שלשה שאכלו",
+   "literal": "We will return to you, Shlosha She'achlu.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "אלו דברים וכו' בסעודה – שנחלקו בהלכות סעודה:",
+   "literal": "These are the things etc. in a meal – that they disputed in the laws of a meal.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 8,
+   "he": "מברך על היום – בקידוש שבתות וימים טובים:",
+   "literal": "He blesses on the day – in the Kiddush of Shabbosos and Yamim Tovim.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ואחר כך מוזגין את הכוס – יין",
+   "literal": "And afterward they mix the cup – wine",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "הבא לפני המזון כדאמרינן בפרק כיצד מברכין",
+   "literal": "that comes before the meal, as we say in the chapter Keitzad Mevarchin",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 17,
+   "he": "(ברכות דף מג.)",
+   "literal": "(Berakhot 43a):",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 17,
+   "to": 24,
+   "he": "הסבו אע\"פ שנטל כו' הביאו להם יין",
+   "literal": "\"they reclined, even though he took\" etc., \"they brought them wine\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.4",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 24,
+   "to": 31,
+   "he": "וכו' וקאמרי ב\"ש נוטלין לידים ואחר כך",
+   "literal": "etc. And Beis Shammai say: one washes the hands and afterward",
+   "note": ""
+  },
+  {
+   "id": "11_0.5",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 31,
+   "to": 38,
+   "he": "שותים את הכוס ואוכלים סעודתם בההיא נטילה",
+   "literal": "they drink the cup and eat their meal with that washing;",
+   "note": ""
+  },
+  {
+   "id": "11_0.6",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 38,
+   "to": 45,
+   "he": "וב\"ה אומרים מוזגין את הכוס ושותין אותו",
+   "literal": "and Beis Hillel say: they mix the cup and drink it",
+   "note": ""
+  },
+  {
+   "id": "11_0.7",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 45,
+   "to": 53,
+   "he": "ואחר כך נוטלין לידים וטעמא דתרוייהו מפרש בגמרא:",
+   "literal": "and afterward wash the hands; and the reason of both is explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ומקנח ידיו במפה – מנטילת מים ראשונים:",
+   "literal": "And he wipes his hands with the cloth – from the washing of the first waters.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "ומניחה על השולחן – ומקנח בה ידיו",
+   "literal": "And places it on the table – and wipes his hands with it",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 10,
+   "he": "תמיד מזוהמת התבשיל:",
+   "literal": "constantly from the grease of the cooked food.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "וב\"ה אומרים – על הכר או על",
+   "literal": "And Beis Hillel say – on the cushion or on",
+   "note": ""
+  },
+  {
+   "id": "12_2.1",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "הכסת יניחנה אחרי כן ושם יקנח בה",
+   "literal": "the pillow he places it afterward, and there he wipes with it",
+   "note": ""
+  },
+  {
+   "id": "12_2.2",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 14,
+   "to": 19,
+   "he": "ידיו תמיד וטעמא מפרש בגמ':",
+   "literal": "his hands constantly; and the reason is explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "מכבדין את הבית – מקום שאכלו שם",
+   "literal": "They sweep the house – the place where they ate there;",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אם הסבו על גבי קרקע מכבדים את",
+   "literal": "if they reclined on the ground they sweep",
+   "note": ""
+  },
+  {
+   "id": "13_0.2",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "הקרקע או אם הסבו על השלחן מכבדין",
+   "literal": "the ground, or if they reclined at the table they sweep",
+   "note": ""
+  },
+  {
+   "id": "13_0.3",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 21,
+   "to": 27,
+   "he": "את השלחן משיורי אוכלין שנתפזרו עליו:",
+   "literal": "the table, from the leftover food that scattered on it.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "ואחר כך נוטלין לידים – מים אחרונים:",
+   "literal": "And afterward they wash the hands – the last waters.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "נר ומזון – מי שאין לו אלא",
+   "literal": "Candle and food – one who has only",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 14,
+   "he": "כוס אחד במוצאי שבת מניחו עד לאחר",
+   "literal": "one cup on Motzaei Shabbos leaves it until after",
+   "note": ""
+  },
+  {
+   "id": "14_0.2",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 14,
+   "to": 22,
+   "he": "המזון וסודר עליו נר ומזון ובשמים והבדלה כו':",
+   "literal": "the meal and arranges over it candle and food and spices and Havdalah etc.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "אין מברכים על הנר ועל הבשמים של",
+   "literal": "One does not bless on the candle and on the spices of",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 15,
+   "he": "עכו״ם ושל מתים – טעם דכולהו מפרש בגמרא:",
+   "literal": "idolaters and of the dead – the reason of all of them is explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 5,
+   "he": "שיאותו – שיהו נהנים ממנו:",
+   "literal": "That they benefit – that they have benefit from it.",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 8,
+   "he": "עד כדי שיתעכל המזון – מפרש שיעורא בגמרא:",
+   "literal": "Until enough time that the food is digested – the measure is explained in the Gemara.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 7,
+   "he": "מברך על היין – בגמרא מפרש פלוגתייהו:",
+   "literal": "He blesses on the wine – in the Gemara their dispute is explained.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "עונין אמן אחר ישראל המברך – אפילו",
+   "literal": "One answers Amen after a Jew who blesses – even",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 14,
+   "he": "לא שמע אלא סוף ברכה אבל לא",
+   "literal": "if he heard only the end of the bracha; but not",
+   "note": ""
+  },
+  {
+   "id": "19_0.2",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 14,
+   "to": 20,
+   "he": "לאחר כותי שמא ברך להר גרזים:",
+   "literal": "after a Kuti, lest he blessed toward Mount Gerizim.",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "גמ' שהיום גורם ליין שיבא – כוס",
+   "literal": "Gemara: For the day causes the wine to come – this cup",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "זה לא בא אלא בשביל שבת לקידוש:",
+   "literal": "came only because of Shabbos, for Kiddush.",
+   "note": ""
+  },
+  {
+   "id": "20_1.0",
+   "unit": "20_1",
+   "seg": 20,
+   "from": 0,
+   "to": 9,
+   "he": "וכבר קדש היום – משקבלו עליו או מצאת הכוכבים:",
+   "literal": "And the day has already become sanctified – once they accepted it, or from the emergence of the stars.",
+   "note": ""
+  },
+  {
+   "id": "20_2.0",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "ועדיין יין לא בא – לשלחן וכשם",
+   "literal": "And the wine has still not come – to the table; and just as",
+   "note": ""
+  },
+  {
+   "id": "20_2.1",
+   "unit": "20_2",
+   "seg": 20,
+   "from": 7,
+   "to": 12,
+   "he": "שקודם לכניסה כך קודם לברכה:",
+   "literal": "it precedes in entering, so it precedes in bracha.",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "שהיין גורם לקדושה שתאמר – שאם אין",
+   "literal": "For the wine causes the Kedushah to be said – for if there is no",
+   "note": ""
+  },
+  {
+   "id": "21_0.1",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "יין לא מקדשין והמקדש על הפת גם",
+   "literal": "wine, one does not make Kiddush; and one who makes Kiddush on bread, it too",
+   "note": ""
+  },
+  {
+   "id": "21_0.2",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 14,
+   "to": 20,
+   "he": "הוא במקום יין וברכת הפת קודמת:",
+   "literal": "is in place of wine, and the bracha of the bread precedes.",
+   "note": ""
+  },
+  {
+   "id": "21_1.0",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "תדיר קודם – נפקא לן במסכת זבחים",
+   "literal": "The frequent precedes – we derive it in Maseches Zevachim",
+   "note": ""
+  },
+  {
+   "id": "21_1.1",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 7,
+   "to": 14,
+   "he": "מהאי קרא דכתיב במוספין מלבד עולת הבקר",
+   "literal": "from this verse written about the Mussafin: \"besides the olah of the morning",
+   "note": ""
+  },
+  {
+   "id": "21_1.2",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 14,
+   "to": 21,
+   "he": "אשר לעולת התמיד תעשו את אלה מלבד",
+   "literal": "which is for the olas tamid, you shall do these\"; \"besides\"",
+   "note": ""
+  },
+  {
+   "id": "21_1.3",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 21,
+   "to": 28,
+   "he": "משמע לאחר שהקרבתם התמיד תקריבו המוספין וקא",
+   "literal": "implies after you offered the tamid you shall offer the Mussafin, and",
+   "note": ""
+  },
+  {
+   "id": "21_1.4",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 28,
+   "to": 35,
+   "he": "דרשינן אשר לעולת התמיד קרא יתירה למילף",
+   "literal": "we expound \"which is for the olas tamid\", an extra verse, to learn",
+   "note": ""
+  },
+  {
+   "id": "21_1.5",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 35,
+   "to": 42,
+   "he": "דבשביל שהיא תמיד הקדימה הכתוב ומכאן אתה",
+   "literal": "that because it is frequent the verse put it first, and from here you",
+   "note": ""
+  },
+  {
+   "id": "21_1.6",
+   "unit": "21_1",
+   "seg": 21,
+   "from": 42,
+   "to": 45,
+   "he": "למד לכל התמידין:",
+   "literal": "learn for all the frequent ones.",
+   "note": ""
+  }
+ ]
+}

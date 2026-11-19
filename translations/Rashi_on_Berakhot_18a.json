@@ -1,0 +1,394 @@
+{
+ "ref": "Rashi on Berakhot 18a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "ואין מברכין עליו – אין צריך שיברכו",
+   "literal": "And one does not bless for him – others need not bless",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "לו אחרים בברכת הלחם:",
+   "literal": "for him in the berachah over bread.",
+   "note": ""
+  },
+  {
+   "id": "0_1.0",
+   "unit": "0_1",
+   "seg": 0,
+   "from": 0,
+   "to": 9,
+   "he": "ואין מזמנין עליו – אין מצטרף עם שלשה לזימון:",
+   "literal": "And one does not make a zimun for him – he does not join with three for zimun.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "תשמיש המטה איכא בינייהו – לר\"ש חייב",
+   "literal": "Marital relations are the difference between them – according to Rabbi Shimon he is obligated",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 10,
+   "he": "אבל בעונה בשבת:",
+   "literal": "in the time of his onah on Shabbos.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "קתני מיהת פטור מק\"ש ומכל ברכות –",
+   "literal": "In any case it teaches: exempt from Kriyas Shema and from all berachos –",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 12,
+   "he": "ואפילו כשהוא אוכל בבית חבירו:",
+   "literal": "and even when he eats in his fellow's house.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "תרגמא – להא דתני פטור אמי שאין",
+   "literal": "He explained it – this that it teaches \"exempt\" as referring to one who has",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "לו בית אחר דקאמר מחזיר פניו ואוכל:",
+   "literal": "no other house, for it says he turns his face and eats.",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "רב אשי אמר – לעולם אכולא ומתניתין",
+   "literal": "Rav Ashi said – really it refers to all of it, and our Mishnah",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "נמי אפילו בבית אחר נמי פטר ליה",
+   "literal": "too, even in another house it also exempts him,",
+   "note": ""
+  },
+  {
+   "id": "2_2.2",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "דכל שמוטל עליו לקוברו קרי מוטל לפניו:",
+   "literal": "for whoever has the burial incumbent upon him is called \"lying before him.\"",
+   "note": ""
+  },
+  {
+   "id": "2_3.0",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "ויקם אברהם וגו' וכתיב ואקברה מתי מלפני",
+   "literal": "\"And Avraham rose\" etc., and it is written \"that I may bury my dead from before me\"",
+   "note": ""
+  },
+  {
+   "id": "2_3.1",
+   "unit": "2_3",
+   "seg": 2,
+   "from": 7,
+   "to": 13,
+   "he": "– וההיא שעתא לאו לפניו הוה:",
+   "literal": "– and at that time it was not before him.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 8,
+   "he": "משמרו – אדם אחר שאינו קרובו אלא משמרו:",
+   "literal": "He guards it – another person who is not his relative, but guards it.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "תופס ד' אמות לק\"ש – שאסור לקרות",
+   "literal": "He occupies four amos for Kriyas Shema – that it is forbidden to read",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "בתוך ארבע אמות שלו משום לועג לרש:",
+   "literal": "within its four amos because of mocking the poor.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 6,
+   "he": "פטור מק\"ש – משום דעוסק במצוה:",
+   "literal": "Exempt from Kriyas Shema – because he is engaged in a mitzvah.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 9,
+   "he": "חוששין לעכברים – תנא קמא חייש לעכברים אפילו בספינה:",
+   "literal": "We are concerned for mice – the Tanna Kamma is concerned for mice even on a ship.",
+   "note": ""
+  },
+  {
+   "id": "9_0.0",
+   "unit": "9_0",
+   "seg": 9,
+   "from": 0,
+   "to": 6,
+   "he": "דסקיא – מרצוף גדול של עור:",
+   "literal": "A saddlebag – a large leather bag.",
+   "note": ""
+  },
+  {
+   "id": "9_1.0",
+   "unit": "9_1",
+   "seg": 9,
+   "from": 0,
+   "to": 9,
+   "he": "ואם היה מתירא – וצריך לרכוב על הסוס ולרוץ:",
+   "literal": "And if he was afraid – and he must ride on the horse and run.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "אלא אסיפא – אם היה מתירא רוכב:",
+   "literal": "Rather on the end – \"if he was afraid, he rides.\"",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "מלוה ה' חונן דל – קרי ביה",
+   "literal": "\"One who lends to Hashem is gracious to the poor\" – read in it:",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 14,
+   "he": "מלוה את המקום מי שחונן את הדל",
+   "literal": "one who accompanies the Omnipresent is one who is gracious to the poor,",
+   "note": ""
+  },
+  {
+   "id": "11_0.2",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 14,
+   "to": 21,
+   "he": "ואין לך דל מן המת והמלוה אותו",
+   "literal": "and there is no one poorer than the dead, and one who accompanies him",
+   "note": ""
+  },
+  {
+   "id": "11_0.3",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 21,
+   "to": 25,
+   "he": "כאלו מלוה את המקום:",
+   "literal": "is as if he accompanies the Omnipresent.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 3,
+   "he": "דלייה – הגביהנו:",
+   "literal": "Lifted it – raised it up.",
+   "note": ""
+  },
+  {
+   "id": "13_0.0",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "לא שנית – לא חזרת עליו פעם",
+   "literal": "You did not repeat – you did not go over it a",
+   "note": ""
+  },
+  {
+   "id": "13_0.1",
+   "unit": "13_0",
+   "seg": 13,
+   "from": 7,
+   "to": 11,
+   "he": "שנית כדי שתתבונן בו:",
+   "literal": "second time so that you understand it.",
+   "note": ""
+  },
+  {
+   "id": "13_1.0",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אלו צדיקים – ומאי יודעים שימותו נותנים",
+   "literal": "These are tzaddikim – and what is \"know that they will die\"? They set",
+   "note": ""
+  },
+  {
+   "id": "13_1.1",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אל לבם יום המיתה ומושכים ידיהם מן",
+   "literal": "to their heart the day of death and withdraw their hands from",
+   "note": ""
+  },
+  {
+   "id": "13_1.2",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 14,
+   "to": 21,
+   "he": "העבירה ורשעים אינם יודעים מאומה שעושים עצמם",
+   "literal": "transgression; and the wicked \"do not know anything,\" for they make themselves",
+   "note": ""
+  },
+  {
+   "id": "13_1.3",
+   "unit": "13_1",
+   "seg": 13,
+   "from": 21,
+   "to": 24,
+   "he": "כאינם יודעים וחוטאים:",
+   "literal": "as if they do not know, and sin.",
+   "note": ""
+  },
+  {
+   "id": "13_2.0",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "הוא הכה – השפיל את השנים של",
+   "literal": "He struck – he lowered the two of",
+   "note": ""
+  },
+  {
+   "id": "13_2.1",
+   "unit": "13_2",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "דורות משני מקדשים שלא היה בהם כמותו:",
+   "literal": "the generations of the two Mikdashos, for there was none like him in them.",
+   "note": ""
+  },
+  {
+   "id": "13_3.0",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 0,
+   "to": 7,
+   "he": "אריאל – זה בית המקדש שנא' הוי",
+   "literal": "Ariel – this is the Beis Hamikdash, as it says \"Woe,",
+   "note": ""
+  },
+  {
+   "id": "13_3.1",
+   "unit": "13_3",
+   "seg": 13,
+   "from": 7,
+   "to": 14,
+   "he": "אריאל אריאל קרית חנה דוד (ישעיהו כ״ט:א׳):",
+   "literal": "Ariel, Ariel, the city where David camped\" (Yeshayahu 29:1).",
+   "note": ""
+  },
+  {
+   "id": "13_4.0",
+   "unit": "13_4",
+   "seg": 13,
+   "from": 0,
+   "to": 9,
+   "he": "מואב – על שם שבנאו דוד דאתי מרות המואביה:",
+   "literal": "Moav – on account that David built it, who came from Rus the Moabite.",
+   "note": ""
+  }
+ ]
+}

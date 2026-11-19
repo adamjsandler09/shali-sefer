@@ -1,0 +1,674 @@
+{
+ "ref": "Rashi on Berakhot 36a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "דכולהו שלקי – כל מיני ירק שלוק:",
+   "literal": "For all of them are cooked – all kinds of cooked vegetables:",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "החושש בגרונו – וצריך לתת בו שמן",
+   "literal": "One who has pain in his throat – and needs to put in it much",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "הרבה דהוה ליה שמן עיקר ואניגרון טפל:",
+   "literal": "oil, so that the oil is primary and the anigron secondary:",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "לא יערענו בשמן – בשבת דמשהי ליה",
+   "literal": "He should not gargle it with oil – on Shabbos, for he keeps it",
+   "note": ""
+  },
+  {
+   "id": "2_1.1",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "בתוך גרונו ואינו בולעו וכיון דלא בלע",
+   "literal": "in his throat and does not swallow it; and since he does not swallow",
+   "note": ""
+  },
+  {
+   "id": "2_1.2",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 14,
+   "to": 21,
+   "he": "ליה מוכחא מילתא דלרפואה הוא וחכמים גזרו",
+   "literal": "it, the matter is evident that it is for healing; and the Sages decreed",
+   "note": ""
+  },
+  {
+   "id": "2_1.3",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 21,
+   "to": 30,
+   "he": "על כל רפואות הנכרות משום שחיקת סמנים שהיא מלאכה:",
+   "literal": "on all evident remedies because of grinding herbs, which is a melachah:",
+   "note": ""
+  },
+  {
+   "id": "2_2.0",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "תחלה – כלומר לכתחלה לא יתן השמן",
+   "literal": "At first – that is to say, initially he should not put the oil",
+   "note": ""
+  },
+  {
+   "id": "2_2.1",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "בפיו לשם ערעור כי אם לשם בליעה",
+   "literal": "in his mouth for the sake of gargling but for the sake of swallowing,",
+   "note": ""
+  },
+  {
+   "id": "2_2.2",
+   "unit": "2_2",
+   "seg": 2,
+   "from": 14,
+   "to": 18,
+   "he": "ואם בא להשהותו ישהנו:",
+   "literal": "and if he comes to hold it, let him hold it:",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "דאית ליה הנאה מיניה – לבד הרפואה",
+   "literal": "For he has benefit from it – besides the healing",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 11,
+   "he": "יש לו הנאת אכילה:",
+   "literal": "he has the benefit of eating:",
+   "note": ""
+  },
+  {
+   "id": "3_1.0",
+   "unit": "3_1",
+   "seg": 3,
+   "from": 0,
+   "to": 9,
+   "he": "והלכתא וכו' עד פטר להו לא גרסינן ומה\"ג הוא:",
+   "literal": "\"And the halacha\" etc. until \"exempts them\" we do not have in the reading, and it is from the Halachos Gedolos:",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 8,
+   "he": "קמחא דחטי – אוכל קמח חטים כמות שהיא:",
+   "literal": "Wheat flour – he eats wheat flour as it is:",
+   "note": ""
+  },
+  {
+   "id": "4_1.0",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "בורא פרי האדמה – כשאר כוסס חטין",
+   "literal": "Who creates the fruit of the ground – like one who chews wheat kernels,",
+   "note": ""
+  },
+  {
+   "id": "4_1.1",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 7,
+   "to": 13,
+   "he": "דתניא לקמן בפרקין (ברכות ד' לז.)",
+   "literal": "as it is taught later in our chapter (Berakhot 37a)",
+   "note": ""
+  },
+  {
+   "id": "4_1.2",
+   "unit": "4_1",
+   "seg": 4,
+   "from": 13,
+   "to": 17,
+   "he": "שמברך בורא פרי האדמה:",
+   "literal": "that he blesses \"Who creates the fruit of the ground\":",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 8,
+   "he": "דאשתני – וגרע הואיל ולא אשתני לעלויא מעלייתא:",
+   "literal": "That it changed – and became worse, since it did not change for a real improvement:",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "במלתיה קאי – והוה ליה ככוסס חטין:",
+   "literal": "It stands in its state – and it is like one who chews wheat kernels:",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "הכא אית ליה עילויא אחרינא – הלכך",
+   "literal": "Here it has another improvement – therefore",
+   "note": ""
+  },
+  {
+   "id": "6_0.1",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 7,
+   "to": 14,
+   "he": "יצא מכלל פרי ולכלל דרך אכילתו לא",
+   "literal": "it left the category of fruit, and to the category of its manner of eating it has not",
+   "note": ""
+  },
+  {
+   "id": "6_0.2",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 14,
+   "to": 21,
+   "he": "בא אבל השמן מיד בא בשנויו לכלל",
+   "literal": "come; but the oil immediately comes with its change to the category",
+   "note": ""
+  },
+  {
+   "id": "6_0.3",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 21,
+   "to": 30,
+   "he": "דרך אכילתו ועיקר הפרי לכך נטעוהו הלכך פרי הוא:",
+   "literal": "of its manner of eating and the main use of the fruit; for this they planted it; therefore it is a fruit:",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "מאי לאו – מדאמר שערי מכלל דס\"ל",
+   "literal": "Is it not – since he said barley, by implication he holds",
+   "note": ""
+  },
+  {
+   "id": "7_0.1",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 7,
+   "to": 10,
+   "he": "בחטי בפה\"א דחשיב:",
+   "literal": "that for wheat it is \"the fruit of the ground,\" for it is significant:",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "ומי גרע ממלח וזמית – והיכי תיסק",
+   "literal": "And is it worse than salt and brine – and how could it enter",
+   "note": ""
+  },
+  {
+   "id": "11_0.1",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 7,
+   "to": 11,
+   "he": "אדעתין דלא תבעי ברכה:",
+   "literal": "our mind that it does not require a bracha:",
+   "note": ""
+  },
+  {
+   "id": "11_1.0",
+   "unit": "11_1",
+   "seg": 11,
+   "from": 0,
+   "to": 3,
+   "he": "זמית – שלמיר\"א:",
+   "literal": "Brine – salmuera:",
+   "note": ""
+  },
+  {
+   "id": "11_2.0",
+   "unit": "11_2",
+   "seg": 11,
+   "from": 0,
+   "to": 4,
+   "he": "קוקיאני – תולעים שבמעיים:",
+   "literal": "Kukyani – worms in the intestines:",
+   "note": ""
+  },
+  {
+   "id": "11_3.0",
+   "unit": "11_3",
+   "seg": 11,
+   "from": 0,
+   "to": 5,
+   "he": "דאית ליה הנאה – באכילה:",
+   "literal": "For he has benefit – in the eating:",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "קורא – רך של דקל כשענפיו גדלים",
+   "literal": "Kura – the soft part of the palm; when its branches grow",
+   "note": ""
+  },
+  {
+   "id": "12_0.1",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "בכל שנה ושנה כדרך כל האילנות הנוסף",
+   "literal": "each and every year, like the way of all trees, what is added",
+   "note": ""
+  },
+  {
+   "id": "12_0.2",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 14,
+   "to": 22,
+   "he": "בשנה זו רך ובשנה שניה מתקשה ונעשה עץ:",
+   "literal": "this year is soft, and in the second year it hardens and becomes wood:",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 7,
+   "he": "צנון סופו להקשות – שאם אינו תולשו",
+   "literal": "A radish ends up hardening – for if he does not pick it",
+   "note": ""
+  },
+  {
+   "id": "14_0.1",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 7,
+   "to": 11,
+   "he": "בעתו הוא מתקשה כעץ:",
+   "literal": "in its time, it hardens like wood:",
+   "note": ""
+  },
+  {
+   "id": "14_1.0",
+   "unit": "14_1",
+   "seg": 14,
+   "from": 0,
+   "to": 8,
+   "he": "אדעתא דפוגלא – לאכלו כשהוא רך ושמו פוגלא:",
+   "literal": "With the intention of pugla – to eat it when it is soft, and its name is pugla:",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "צלף – מין עץ:",
+   "literal": "Caper – a kind of tree:",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 5,
+   "he": "אדעתא דפרחא – שם פריו:",
+   "literal": "With the intention of the blossom – the name of its fruit:",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מיני נצפה – הוא צלף לפי שגדלים",
+   "literal": "Kinds of the caper bush – it is the caper; because there grow",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "בו כמה מיני אכילה קרי ליה מיני:",
+   "literal": "on it several kinds of food, it calls it \"kinds\":",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "תמרות – בתוך העלים גדלים כמין תמרות",
+   "literal": "Temaros – within the leaves there grow something like little dates,",
+   "note": ""
+  },
+  {
+   "id": "15_3.1",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "ובולטין בעלה כמו בעלין של ערבה:",
+   "literal": "and they protrude in the leaf like in the leaves of the willow:",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "אביונות – הוא הפרי:",
+   "literal": "Aviyonos – it is the fruit:",
+   "note": ""
+  },
+  {
+   "id": "15_5.0",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "קפריסין – הוא קליפה גדולה שסביבות הפרי",
+   "literal": "Kafrisin – it is a large peel that is around the fruit,",
+   "note": ""
+  },
+  {
+   "id": "15_5.1",
+   "unit": "15_5",
+   "seg": 15,
+   "from": 7,
+   "to": 13,
+   "he": "כעין קליפה הגדילה סביב אגוזים דקים:",
+   "literal": "like the peel that grows around small nuts:",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "צלף נטעי אינשי אדעתא דשותא – לאכול",
+   "literal": "A caper, people plant it with the intention of the shoots – to eat",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 16,
+   "he": "את העלים ואת התמרות שאינן ממעטין את האילן בכך:",
+   "literal": "the leaves and the temaros, for they do not diminish the tree by this:",
+   "note": ""
+  },
+  {
+   "id": "16_1.0",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "דקלא לא נטעי אינשי אדעתא – לאכול",
+   "literal": "A palm, people do not plant it with the intention – to eat",
+   "note": ""
+  },
+  {
+   "id": "16_1.1",
+   "unit": "16_1",
+   "seg": 16,
+   "from": 7,
+   "to": 13,
+   "he": "את הקורא שהאוכלו ממעט ענפי האילן:",
+   "literal": "the kura, for eating it diminishes the branches of the tree:",
+   "note": ""
+  },
+  {
+   "id": "17_0.0",
+   "unit": "17_0",
+   "seg": 17,
+   "from": 0,
+   "to": 7,
+   "he": "ערלה בחוצה לארץ – מדברי סופרים היא:",
+   "literal": "Orlah outside the Land – it is from the words of the Sofrim:",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 7,
+   "he": "דכל המיקל בארץ – בערלה הלכה כמותו",
+   "literal": "For whoever is lenient in the Land – regarding orlah, the halacha is like him",
+   "note": ""
+  },
+  {
+   "id": "19_0.1",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 7,
+   "to": 16,
+   "he": "בחוצה לארץ. דכיון דאינה מן התורה הלך אחר המיקל:",
+   "literal": "outside the Land; since it is not from the Torah, follow the lenient one:",
+   "note": ""
+  },
+  {
+   "id": "20_0.0",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 0,
+   "to": 7,
+   "he": "גבי מעשר – דהא דר\"ע לגבי מעשר",
+   "literal": "Regarding maaser – for that of Rabbi Akiva was stated regarding maaser,",
+   "note": ""
+  },
+  {
+   "id": "20_0.1",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 7,
+   "to": 14,
+   "he": "איתמר דמעשר פירות האילן דבארץ גופה דרבנן",
+   "literal": "and maaser of tree fruits in the Land itself is Rabbinic,",
+   "note": ""
+  },
+  {
+   "id": "20_0.2",
+   "unit": "20_0",
+   "seg": 20,
+   "from": 14,
+   "to": 22,
+   "he": "שהתורה לא חייבה לעשר אלא דגן תירוש ויצהר:",
+   "literal": "for the Torah obligated to tithe only grain, wine and oil:",
+   "note": ""
+  },
+  {
+   "id": "21_0.0",
+   "unit": "21_0",
+   "seg": 21,
+   "from": 0,
+   "to": 7,
+   "he": "כלאים בכרם – קסבר מין ירק הוא:",
+   "literal": "Kilayim in a vineyard – he holds it is a kind of vegetable:",
+   "note": ""
+  },
+  {
+   "id": "23_0.0",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "מ\"מ לב\"ש הוה ליה ספק ערלה וכו'",
+   "literal": "In any case, according to Beis Shammai it is a doubt of orlah etc.",
+   "note": ""
+  },
+  {
+   "id": "23_0.1",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "– האי מ\"מ מסקנא דפירכא דרבינא הוא",
+   "literal": "– this \"in any case\" is the conclusion of the question of Ravina,",
+   "note": ""
+  },
+  {
+   "id": "23_0.2",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 14,
+   "to": 21,
+   "he": "ולמימר שאף הפרי עצמו מותר בחוצה לארץ",
+   "literal": "and to say that even the fruit itself is permitted outside the Land,",
+   "note": ""
+  },
+  {
+   "id": "23_0.3",
+   "unit": "23_0",
+   "seg": 23,
+   "from": 21,
+   "to": 29,
+   "he": "דהא בארץ ספק הוא ותנן ספק ערלה כו':",
+   "literal": "for in the Land it is a doubt, and we learned \"a doubt of orlah\" etc.:",
+   "note": ""
+  },
+  {
+   "id": "23_1.0",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ובסוריא – ארם צובה שכבש דוד והוסיפה",
+   "literal": "And in Syria – Aram Tzovah, which David conquered and added",
+   "note": ""
+  },
+  {
+   "id": "23_1.1",
+   "unit": "23_1",
+   "seg": 23,
+   "from": 7,
+   "to": 11,
+   "he": "על גבול ארץ ישראל:",
+   "literal": "to the border of Eretz Yisrael:",
+   "note": ""
+  },
+  {
+   "id": "23_2.0",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "ובחוצה לארץ – הלוקח מן החשוד על",
+   "literal": "And outside the Land – one who buys from one suspected about",
+   "note": ""
+  },
+  {
+   "id": "23_2.1",
+   "unit": "23_2",
+   "seg": 23,
+   "from": 7,
+   "to": 14,
+   "he": "הערלה ויודע הוא שיש בפרדסו זקנות ונטיעות:",
+   "literal": "orlah, and he knows that there are in his orchard old trees and new plantings:",
+   "note": ""
+  },
+  {
+   "id": "23_3.0",
+   "unit": "23_3",
+   "seg": 23,
+   "from": 0,
+   "to": 7,
+   "he": "יורד ולוקח – הימנו אף על פי",
+   "literal": "He goes down and buys – from him, even though",
+   "note": ""
+  },
+  {
+   "id": "23_3.1",
+   "unit": "23_3",
+   "seg": 23,
+   "from": 7,
+   "to": 13,
+   "he": "שספק הוא אם יביא מן הנטיעות:",
+   "literal": "it is a doubt whether he brings from the new plantings:",
+   "note": ""
+  }
+ ]
+}

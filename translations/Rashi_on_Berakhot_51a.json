@@ -1,0 +1,674 @@
+{
+ "ref": "Rashi on Berakhot 51a",
+ "hebrew_source": {
+  "version": "Vilna Edition",
+  "license": "Public Domain",
+  "from": "Sefaria"
+ },
+ "translation": {
+  "by": "Otzar Shalhevet (written in Claude Code), literal line-by-line",
+  "created": "2026-11-19"
+ },
+ "lines": [
+  {
+   "id": "0_0.0",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 0,
+   "to": 7,
+   "he": "במידי דלא ממאיס נמי – למה לי",
+   "literal": "With something that does not become repulsive too – why do I need",
+   "note": ""
+  },
+  {
+   "id": "0_0.1",
+   "unit": "0_0",
+   "seg": 0,
+   "from": 7,
+   "to": 11,
+   "he": "פולטן לסלקינהו לצד אחד:",
+   "literal": "him to spit them out? Let him move them to one side.",
+   "note": ""
+  },
+  {
+   "id": "1_0.0",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מי שאכל ושתה ולא ברך – לפניהם",
+   "literal": "One who ate and drank and did not bless – before them;",
+   "note": ""
+  },
+  {
+   "id": "1_0.1",
+   "unit": "1_0",
+   "seg": 1,
+   "from": 7,
+   "to": 12,
+   "he": "קאי אברכת המוציא וברכת היין:",
+   "literal": "it refers to the bracha of HaMotzi and the bracha of wine.",
+   "note": ""
+  },
+  {
+   "id": "1_1.0",
+   "unit": "1_1",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "מהו שיחזור וכו' – לאחר אכילה ושתיה:",
+   "literal": "What is the law, may he go back etc. – after eating and drinking.",
+   "note": ""
+  },
+  {
+   "id": "1_2.0",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 0,
+   "to": 7,
+   "he": "יחזור ויאכל שום אחר – כדי שיסריח",
+   "literal": "Shall he go back and eat another garlic – so that he will stink",
+   "note": ""
+  },
+  {
+   "id": "1_2.1",
+   "unit": "1_2",
+   "seg": 1,
+   "from": 7,
+   "to": 15,
+   "he": "יותר כלומר יוסיף על סרחונו ויעשה ברכה לבטלה:",
+   "literal": "more; that is to say, he will add to his stench and make a bracha in vain.",
+   "note": ""
+  },
+  {
+   "id": "2_0.0",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 0,
+   "to": 7,
+   "he": "הלכך – כיון דאם נזכר באמצע יכול",
+   "literal": "Therefore – since if he remembered in the middle he can",
+   "note": ""
+  },
+  {
+   "id": "2_0.1",
+   "unit": "2_0",
+   "seg": 2,
+   "from": 7,
+   "to": 14,
+   "he": "לברך אפי' גמר סעודתו נמי יכול לברך:",
+   "literal": "bless, even if he finished his meal he can also bless.",
+   "note": ""
+  },
+  {
+   "id": "2_1.0",
+   "unit": "2_1",
+   "seg": 2,
+   "from": 0,
+   "to": 8,
+   "he": "על הטבילה – אלמא אע\"ג דטבל הויא ברכה:",
+   "literal": "On the immersion – evidently, even though he immersed, it is a bracha.",
+   "note": ""
+  },
+  {
+   "id": "3_0.0",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 0,
+   "to": 7,
+   "he": "התם מעיקרא לא חזי – דרוב טבילות",
+   "literal": "There, from the start he was not fit – for most immersions",
+   "note": ""
+  },
+  {
+   "id": "3_0.1",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 7,
+   "to": 14,
+   "he": "משום קרי הם ובעלי קריין אסורים בברכות",
+   "literal": "are because of keri, and those who had a keri are forbidden in brachos,",
+   "note": ""
+  },
+  {
+   "id": "3_0.2",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 14,
+   "to": 21,
+   "he": "שהם דברי תורה כדאמרינן בפרק מי שמתו",
+   "literal": "which are words of Torah, as we say in the chapter Mi She'meiso",
+   "note": ""
+  },
+  {
+   "id": "3_0.3",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 21,
+   "to": 24,
+   "he": "(ברכות ד' כ:)",
+   "literal": "(Berakhot 20b);",
+   "note": ""
+  },
+  {
+   "id": "3_0.4",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 24,
+   "to": 31,
+   "he": "ודחוי מעיקרא לאו דחוי הוא ולכי מתקן",
+   "literal": "and what is pushed off from the start is not pushed off, and when he is fixed",
+   "note": ""
+  },
+  {
+   "id": "3_0.5",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 31,
+   "to": 38,
+   "he": "הדר מברך אבל האי מעיקרא איחזי וכיון",
+   "literal": "he then blesses. But this one was fit from the start, and since",
+   "note": ""
+  },
+  {
+   "id": "3_0.6",
+   "unit": "3_0",
+   "seg": 3,
+   "from": 38,
+   "to": 43,
+   "he": "דגמ' אידחי והואיל ואידחי אידחי:",
+   "literal": "he finished, it was pushed off, and since it was pushed off it is pushed off.",
+   "note": ""
+  },
+  {
+   "id": "4_0.0",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 0,
+   "to": 7,
+   "he": "אספרגוס – כוס שהיו שותים בכל בקר",
+   "literal": "Asparagus – a cup that they would drink every morning",
+   "note": ""
+  },
+  {
+   "id": "4_0.1",
+   "unit": "4_0",
+   "seg": 4,
+   "from": 7,
+   "to": 10,
+   "he": "אליבא ריקנא לרפואה:",
+   "literal": "on an empty heart for healing.",
+   "note": ""
+  },
+  {
+   "id": "5_0.0",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "דבחמרא עסקינן – דאמרינן לקמן בשמעתין אספרגוס",
+   "literal": "That we are dealing with wine – for we say below in our sugya: asparagus",
+   "note": ""
+  },
+  {
+   "id": "5_0.1",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 7,
+   "to": 14,
+   "he": "ללע\"ט יפה ואוקמינן בשל יין וסימן לע\"ט",
+   "literal": "is good for \"la'at\", and we established it with that of wine, and the mnemonic \"la'at\" is",
+   "note": ""
+  },
+  {
+   "id": "5_0.2",
+   "unit": "5_0",
+   "seg": 5,
+   "from": 14,
+   "to": 17,
+   "he": "לב עין טחול:",
+   "literal": "heart, eye, spleen.",
+   "note": ""
+  },
+  {
+   "id": "5_1.0",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "וכ״ש לבני מעים – קושיא היא כלו'",
+   "literal": "And all the more so for the intestines – it is a question; that is to say,",
+   "note": ""
+  },
+  {
+   "id": "5_1.1",
+   "unit": "5_1",
+   "seg": 5,
+   "from": 7,
+   "to": 12,
+   "he": "בדחמרא קתני וכ״ש לבני מעים:",
+   "literal": "it teaches about that of wine, \"and all the more so for the intestines\".",
+   "note": ""
+  },
+  {
+   "id": "5_2.0",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 0,
+   "to": 7,
+   "he": "והתניא – לקמן לרמ\"ת קשה אספרגוס של",
+   "literal": "But it was taught – below: for \"ramat\" asparagus of",
+   "note": ""
+  },
+  {
+   "id": "5_2.1",
+   "unit": "5_2",
+   "seg": 5,
+   "from": 7,
+   "to": 13,
+   "he": "יין וסימן רמ\"ת ראש מעים תחתוניות:",
+   "literal": "wine is harmful, and the mnemonic \"ramat\" is head, intestines, hemorrhoids.",
+   "note": ""
+  },
+  {
+   "id": "6_0.0",
+   "unit": "6_0",
+   "seg": 6,
+   "from": 0,
+   "to": 8,
+   "he": "כי תניא ההיא – דקתני וכ\"ש לבני מעים:",
+   "literal": "When that was taught – that teaches \"and all the more so for the intestines\".",
+   "note": ""
+  },
+  {
+   "id": "6_1.0",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "ביין מיושן – של ג' שנים כדתנן",
+   "literal": "With aged wine – of three years, as we learned",
+   "note": ""
+  },
+  {
+   "id": "6_1.1",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "בבבא בתרא (ד' צח.)",
+   "literal": "in Bava Basra (98a):",
+   "note": ""
+  },
+  {
+   "id": "6_1.2",
+   "unit": "6_1",
+   "seg": 6,
+   "from": 11,
+   "to": 18,
+   "he": "ישן משל אשתקד מיושן של שלש שנים:",
+   "literal": "old is from last year, aged is of three years.",
+   "note": ""
+  },
+  {
+   "id": "6_2.0",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 0,
+   "to": 7,
+   "he": "קונם יין שאני טועם – כהקדש יהא",
+   "literal": "\"Konam, wine that I taste\" – like hekdesh shall be",
+   "note": ""
+  },
+  {
+   "id": "6_2.1",
+   "unit": "6_2",
+   "seg": 6,
+   "from": 7,
+   "to": 11,
+   "he": "עלי יין שאני טועם:",
+   "literal": "upon me wine that I taste.",
+   "note": ""
+  },
+  {
+   "id": "7_0.0",
+   "unit": "7_0",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "אלא חי – יין חי שאינו מזוג:",
+   "literal": "Rather undiluted – undiluted wine that is not mixed.",
+   "note": ""
+  },
+  {
+   "id": "7_1.0",
+   "unit": "7_1",
+   "seg": 7,
+   "from": 0,
+   "to": 8,
+   "he": "אין מפסיקין בו – אלא שותהו בבת אחת:",
+   "literal": "One does not interrupt in it – but drinks it at once.",
+   "note": ""
+  },
+  {
+   "id": "7_2.0",
+   "unit": "7_2",
+   "seg": 7,
+   "from": 0,
+   "to": 7,
+   "he": "ואין סומכין אותו – לאכול אחריו מיד:",
+   "literal": "And one does not lean it – to eat after it immediately.",
+   "note": ""
+  },
+  {
+   "id": "8_0.0",
+   "unit": "8_0",
+   "seg": 8,
+   "from": 0,
+   "to": 4,
+   "he": "בדחמרא – סמיכתו בפת:",
+   "literal": "Of wine – its leaning is with bread.",
+   "note": ""
+  },
+  {
+   "id": "8_1.0",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 0,
+   "to": 7,
+   "he": "בדשכרא – סמיכתו במינו אם שכר תאנים",
+   "literal": "Of beer – its leaning is with its own kind: if beer of figs",
+   "note": ""
+  },
+  {
+   "id": "8_1.1",
+   "unit": "8_1",
+   "seg": 8,
+   "from": 7,
+   "to": 15,
+   "he": "סומכו בתאנים ואם של תמרים הוא סומכו בתמרים:",
+   "literal": "he leans it with figs, and if it is of dates he leans it with dates.",
+   "note": ""
+  },
+  {
+   "id": "10_0.0",
+   "unit": "10_0",
+   "seg": 10,
+   "from": 0,
+   "to": 3,
+   "he": "לוקה – בחולי:",
+   "literal": "He is stricken – with illness.",
+   "note": ""
+  },
+  {
+   "id": "10_1.0",
+   "unit": "10_1",
+   "seg": 10,
+   "from": 0,
+   "to": 4,
+   "he": "בדחמרא – לא ירוק:",
+   "literal": "Of wine – he should not spit.",
+   "note": ""
+  },
+  {
+   "id": "10_2.0",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 0,
+   "to": 7,
+   "he": "בדשכרא – אם לא רק מים הבאים",
+   "literal": "Of beer – if he does not spit the water that comes",
+   "note": ""
+  },
+  {
+   "id": "10_2.1",
+   "unit": "10_2",
+   "seg": 10,
+   "from": 7,
+   "to": 10,
+   "he": "בפיו אחריו לוקה:",
+   "literal": "into his mouth after it, he is stricken.",
+   "note": ""
+  },
+  {
+   "id": "11_0.0",
+   "unit": "11_0",
+   "seg": 11,
+   "from": 0,
+   "to": 7,
+   "he": "אפילו בפני המלך – ירוק ואל יסתכן:",
+   "literal": "Even before the king – he should spit and not endanger himself.",
+   "note": ""
+  },
+  {
+   "id": "12_0.0",
+   "unit": "12_0",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "סוריאל – מלאך חשוב לבא לפני הקב\"ה:",
+   "literal": "Suriel – an important angel, who comes before the Holy One, blessed be He.",
+   "note": ""
+  },
+  {
+   "id": "12_1.0",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אל תטול חלוקך – שחרית מיד השמש",
+   "literal": "Do not take your shirt – in the morning from the hand of the attendant,",
+   "note": ""
+  },
+  {
+   "id": "12_1.1",
+   "unit": "12_1",
+   "seg": 12,
+   "from": 7,
+   "to": 15,
+   "he": "אלא אתה בעצמך טלהו ממקום שהוא שם ותלבשנו:",
+   "literal": "but you yourself take it from the place where it is and put it on.",
+   "note": ""
+  },
+  {
+   "id": "12_2.0",
+   "unit": "12_2",
+   "seg": 12,
+   "from": 0,
+   "to": 5,
+   "he": "תכספית – שם חבורת שדים:",
+   "literal": "Tachsefis – the name of a band of demons.",
+   "note": ""
+  },
+  {
+   "id": "12_3.0",
+   "unit": "12_3",
+   "seg": 12,
+   "from": 0,
+   "to": 6,
+   "he": "איסתלגנית – שם חבורת מלאכי חבלה:",
+   "literal": "Istalganis – the name of a band of angels of destruction.",
+   "note": ""
+  },
+  {
+   "id": "12_4.0",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 0,
+   "to": 7,
+   "he": "אימתי יבא אדם לידי אחד מן הדברים",
+   "literal": "When will a person come to one of these",
+   "note": ""
+  },
+  {
+   "id": "12_4.1",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 7,
+   "to": 14,
+   "he": "הללו וילכד – רבי ישמעאל עלה לרקיע",
+   "literal": "things and be caught? – Rabbi Yishmael ascended to the heaven",
+   "note": ""
+  },
+  {
+   "id": "12_4.2",
+   "unit": "12_4",
+   "seg": 12,
+   "from": 14,
+   "to": 20,
+   "he": "על ידי שם בברייתא דמעשה מרכבה:",
+   "literal": "by means of a Name, in the baraita of Maaseh Merkavah.",
+   "note": ""
+  },
+  {
+   "id": "14_0.0",
+   "unit": "14_0",
+   "seg": 14,
+   "from": 0,
+   "to": 3,
+   "he": "גודא – כותל:",
+   "literal": "Guda – a wall.",
+   "note": ""
+  },
+  {
+   "id": "15_0.0",
+   "unit": "15_0",
+   "seg": 15,
+   "from": 0,
+   "to": 6,
+   "he": "כוס של ברכה – ברכת המזון:",
+   "literal": "The cup of bracha – of Birkas HaMazon.",
+   "note": ""
+  },
+  {
+   "id": "15_1.0",
+   "unit": "15_1",
+   "seg": 15,
+   "from": 0,
+   "to": 8,
+   "he": "הדחה ושטיפה וכו' – כולהו מפרש להו ואזיל:",
+   "literal": "Rinsing and washing etc. – he goes on to explain all of them.",
+   "note": ""
+  },
+  {
+   "id": "15_2.0",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 0,
+   "to": 7,
+   "he": "מן הקרקע – אם ע\"ג קרקע הסב",
+   "literal": "From the ground – if he reclined on the ground;",
+   "note": ""
+  },
+  {
+   "id": "15_2.1",
+   "unit": "15_2",
+   "seg": 15,
+   "from": 7,
+   "to": 14,
+   "he": "ואם על גבי שלחן מגביהו מן השלחן:",
+   "literal": "and if at a table, he lifts it from the table.",
+   "note": ""
+  },
+  {
+   "id": "15_3.0",
+   "unit": "15_3",
+   "seg": 15,
+   "from": 0,
+   "to": 5,
+   "he": "במתנה – דרך דורון וחשיבות:",
+   "literal": "As a gift – in the manner of a present and of importance.",
+   "note": ""
+  },
+  {
+   "id": "15_4.0",
+   "unit": "15_4",
+   "seg": 15,
+   "from": 0,
+   "to": 4,
+   "he": "לאנשי ביתו – לאשתו:",
+   "literal": "To the members of his household – to his wife.",
+   "note": ""
+  },
+  {
+   "id": "16_0.0",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 0,
+   "to": 7,
+   "he": "חי – שמוזגו במים לאחר שנתנו בכוס",
+   "literal": "Chai – that he dilutes it with water after he put it in the cup",
+   "note": ""
+  },
+  {
+   "id": "16_0.1",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 7,
+   "to": 14,
+   "he": "חי אבל לברך עליו חי הא אמרן",
+   "literal": "undiluted; but to bless over it undiluted, we said",
+   "note": ""
+  },
+  {
+   "id": "16_0.2",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 14,
+   "to": 21,
+   "he": "במתני' אין מברכין אי נמי חי בלע\"ז",
+   "literal": "in the Mishnah that one does not bless. Alternatively, \"chai\" in the vernacular",
+   "note": ""
+  },
+  {
+   "id": "16_0.3",
+   "unit": "16_0",
+   "seg": 16,
+   "from": 21,
+   "to": 26,
+   "he": "פריש\"ק להביאו מן החבית לשמו:",
+   "literal": "\"fresh\": to bring it from the barrel for its sake.",
+   "note": ""
+  },
+  {
+   "id": "18_0.0",
+   "unit": "18_0",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "מעטרהו בתלמידים – תלמידיו סובבין אותו כשהוא מברך:",
+   "literal": "He crowns it with students – his students surround him when he blesses.",
+   "note": ""
+  },
+  {
+   "id": "18_1.0",
+   "unit": "18_1",
+   "seg": 18,
+   "from": 0,
+   "to": 3,
+   "he": "בנטלי – כוסות:",
+   "literal": "Bentalei – cups.",
+   "note": ""
+  },
+  {
+   "id": "18_2.0",
+   "unit": "18_2",
+   "seg": 18,
+   "from": 0,
+   "to": 8,
+   "he": "ובברכת הארץ – כשמגיע לברכת הארץ מוסיף עליה:",
+   "literal": "And in the bracha of the land – when he reaches the bracha of the land he adds to it.",
+   "note": ""
+  },
+  {
+   "id": "19_0.0",
+   "unit": "19_0",
+   "seg": 19,
+   "from": 0,
+   "to": 3,
+   "he": "מעטף – בטליתו:",
+   "literal": "He wraps – in his tallis.",
+   "note": ""
+  }
+ ]
+}
