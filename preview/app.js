@@ -1364,7 +1364,7 @@
     if (scope === "close") return;
     const page = state.book.pages[state.book.page];
     const p = currentStream()[state.idx];
-    if (page.kind !== "daf") return showMeforshim(page);
+    if (page.kind !== "daf") return showMeforshim(page, scope);
     const whole = scope === "amud" || !p;
     state.connScope = whole ? "amud" : "line";
     const by = connectionsFor(page, whole ? null : p.seg);
@@ -1418,14 +1418,25 @@
   }
 
   // Chumash: Merkava-style list of the meforshim on this page
-  function showMeforshim(page) {
+  // Commentaries on the current pasuk (they follow the reader pasuk by pasuk), or the whole page
+  function showMeforshim(page, scope) {
     const names = { rashi: "רש״י · Rashi", onkelos: "אונקלוס · Onkelos", other: "רמב״ן · אבן עזרא · ספורנו" };
-    const groups = Object.entries(page.streams).filter(([k, l]) => k !== "pasuk" && l.length);
+    const p = currentStream()[state.idx];
+    const whole = scope === "amud" || !p;
+    state.connScope = whole ? "amud" : "line";
+    const v = p?.seg;
+    const groups = Object.entries(page.streams).filter(([k]) => k !== "pasuk" && k !== "main")
+      .map(([k, l]) => [k, l.map((x, i) => [x, i]).filter(([x]) => whole || x.seg === v)]).filter(([, l]) => l.length);
     const sheet = h(`<aside class="sheet conn" aria-label="Commentaries">
       <div class="sheet-h"><h3>Commentaries</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
-      <div class="sheet-b">${groups.map(([k, l]) => `<div class="cgroup"><div class="cg-h"><strong>${names[k] || k}</strong><span class="n">${l.length}</span></div>${l.map((x, i) => `<button class="item" data-s="${k}" data-i="${i}"><span class="he">${esc((x.dh || x.he).split(" ").slice(0, 6).join(" "))}</span><span>${esc(x.src)}</span></button>`).join("")}</div>`).join("")}</div></aside>`);
+      <div class="scope"><button class="${whole ? "" : "on"}" data-scope="line">This pasuk</button><button class="${whole ? "on" : ""}" data-scope="amud">Whole page</button></div>
+      <div class="sheet-b">
+        ${!whole && v != null ? `<div class="conn-line he">פסוק ${hebNum(v + 1)}</div>` : ""}
+        ${groups.length ? groups.map(([k, l]) => `<div class="cgroup"><div class="cg-h"><strong>${names[k] || k}</strong><span class="n">${l.length}</span></div>${l.map(([x, i]) => `<button class="item ${state.stream === k && state.idx === i ? "on" : ""}" data-s="${k}" data-i="${i}"><span class="he">${esc((x.dh || x.he).split(" ").slice(0, 8).join(" "))}</span><span>${k === "other" ? esc(x.src) : ""}</span></button>`).join("")}</div>`).join("") : `<p class="sub">No commentary on this pasuk.</p>`}
+      </div></aside>`);
     sheet.addEventListener("click", (e) => {
-      if (e.target.closest("[data-close]")) sheet.remove();
+      if (e.target.closest("[data-close]")) { state.connScope = null; sheet.remove(); }
+      const sc = e.target.closest("[data-scope]"); if (sc) { showCommentaries(sc.dataset.scope); return; }
       const it = e.target.closest(".item"); if (it) { state.stream = it.dataset.s; state.idx = +it.dataset.i; showPhrase(); }
     });
     document.querySelector(".mk-stage").appendChild(sheet);
