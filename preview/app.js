@@ -997,7 +997,7 @@
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
           <div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
           <span class="sp"></span>
-          <span class="tag-k">סימן</span>${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}" title="${en}"><span class="he">${he}</span><small>${en}</small></button>`).join("")}
+          ${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}">${en}</button>`).join("")}
           <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
           <span class="sp"></span>
           <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Sugya colors ${state.autoTags ? "on" : "off"}</button>
@@ -1164,12 +1164,15 @@
   }
   const TAG_COLOR = { statement: "#475569", proof: "#0d9488", attack: "#ea580c", defense: "#16a34a", question: "#7c3aed", answer: "#0284c7" };
   function paintTags(root, page) {
-    root.querySelectorAll(".w[data-auto]").forEach((w) => { w.removeAttribute("data-auto"); w.style.removeProperty("--tag"); });
+    root.querySelectorAll("[data-auto]").forEach((w) => { w.removeAttribute("data-auto"); w.style.removeProperty("--tag"); });
     if (!state.autoTags || !page.streams.gemara) return;
     page.streams.gemara.forEach((p) => {
       for (let i = p.from; i < p.to; i++) {
         const w = root.querySelector(`.w[data-w="${p.key}:${i}"]`);
-        if (w) { w.dataset.auto = p.tag; w.style.setProperty("--tag", TAG_COLOR[p.tag]); }
+        if (!w) continue;
+        // the space after a word joins the highlight when the next word is in the same line: one continuous band
+        const gap = i < p.to - 1 && w.nextElementSibling?.classList.contains("gap") ? w.nextElementSibling : null;
+        [w, gap].forEach((x) => { if (x) { x.dataset.auto = p.tag; x.style.setProperty("--tag", TAG_COLOR[p.tag]); } });
       }
     });
   }
@@ -1324,7 +1327,13 @@
   function paintUserTags(root) {
     if (!root) return;
     const tags = store.get(tagKey(), {});
-    root.querySelectorAll(".w[data-w]").forEach((w) => { const c = tags[w.dataset.w]; w.classList.toggle("ut", !!c); if (c) w.style.setProperty("--ut", c); else w.style.removeProperty("--ut"); });
+    root.querySelectorAll(".w[data-w]").forEach((w) => {
+      const c = tags[w.dataset.w]; w.classList.toggle("ut", !!c); if (c) w.style.setProperty("--ut", c); else w.style.removeProperty("--ut");
+      // join the band across the space when the next word has the same tag
+      const gap = w.nextElementSibling?.classList.contains("gap") ? w.nextElementSibling : null;
+      const nx = gap?.nextElementSibling, same = c && nx?.dataset?.w && tags[nx.dataset.w] === c;
+      if (gap) { gap.classList.toggle("ut", !!same); if (same) gap.style.setProperty("--ut", c); else gap.style.removeProperty("--ut"); }
+    });
   }
   function tagPhrase(color) {
     const p = currentStream()[state.idx]; if (!p) return;

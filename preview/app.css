@@ -586,3 +586,14 @@ details.book .ref:hover .he { color: var(--accent); }
 .enp:hover { background: var(--accent-soft); }
 .enp.hl { background: var(--rd-hl); }
 .enp .g { font-family: var(--font-he); color: var(--ink-soft); direction: rtl; unicode-bidi: isolate; }
+
+/* ===== marks are highlights, one continuous band per line (words + the spaces between) ===== */
+.w[data-auto], .gap[data-auto] { text-decoration: none; color: inherit; background: color-mix(in srgb, var(--tag) 24%, transparent); }
+.w.ut, .gap.ut { text-decoration: none; box-shadow: none; color: inherit; background: color-mix(in srgb, var(--ut) 30%, transparent); }
+.w.hl, .gap.hl { background: var(--rd-hl) !important; }
+/* the key: plain English names on a swatch of the highlight color */
+.tags .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 6px; font: 600 13px var(--font-ui); color: var(--rd-text); background: color-mix(in srgb, var(--c) 18%, transparent); }
+.tags .tag::after { display: none; }
+.tags .tag:hover { background: color-mix(in srgb, var(--c) 30%, transparent); }
+.tags .tag.armed { background: var(--c); color: #fff; }
+.tags .tag.erase { background: transparent; }
