@@ -29,3 +29,18 @@ open(p("dist", "index.html"), "w", encoding="utf-8").write(
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>'
     + body + "</body></html>")
 print("built preview/dist/index.html")
+
+# The website (what Vercel serves): site/index.html + our translations, nothing else from the repo.
+import shutil, glob
+site = os.path.join(os.path.dirname(p("")), "..", "site")
+site = os.path.normpath(site)
+shutil.rmtree(site, ignore_errors=True)
+os.makedirs(os.path.join(site, "translations"))
+html = open(p("dist", "index.html"), encoding="utf-8").read().replace(
+    '<meta charset="utf-8">', '<meta charset="utf-8"><meta name="apple-mobile-web-app-capable" content="yes">'
+    '<meta name="theme-color" content="#f7f8fa"><meta name="description" content="Otzar Shalhevet: learn Gemara, Tanach and every sefer with a literal line-by-line translation.">', 1)
+open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
+for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
+    if os.path.basename(f) != "edits.json":
+        shutil.copy(f, os.path.join(site, "translations"))
+print(f"built site/ ({len(os.listdir(os.path.join(site, 'translations')))} translation files)")

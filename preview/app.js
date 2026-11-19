@@ -1598,6 +1598,8 @@
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
   dafRendererReady = (document.fonts ? document.fonts.ready : Promise.resolve()).then(() =>
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
+  // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
+  fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
   if (location.hash === "#admin") state.view = "admin";
   render();
 })();

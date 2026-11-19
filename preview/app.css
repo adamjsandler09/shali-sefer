@@ -570,3 +570,4 @@ details.book .ref:hover .he { color: var(--accent); }
 .shelf-row .he { order: 0; font-size: 20px; text-align: start; }
 .shelf-row .t { order: 1; font-weight: 600; font-size: 13px; color: var(--muted); }
 .shelf-row .n { order: 2; font-size: 11px; color: var(--faint); }
+:root:not([data-edits="on"]) .gl-edit, :root:not([data-edits="on"]) [data-admin] { display: none; }
