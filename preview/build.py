@@ -17,6 +17,7 @@ data = open(p("data", "sefaria-data.json"), encoding="utf-8").read().replace("</
 body = "".join([
     '<title>Otzar Shalhevet</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style>\n',
     open(p("app.css"), encoding="utf-8").read(), fonts_css,
+    '.brand .mark { background: url(data:image/png;base64,' + base64.b64encode(open(p("icons", "mark.png"), "rb").read()).decode() + ') center / cover no-repeat; color: transparent; font-size: 0; }\n',
     '\n</style>\n<div id="app" class="app"></div>\n',
     '<script src="https://cdn.jsdelivr.net/npm/daf-renderer@1.1.4/dist/daf-renderer.umd.js"></script>\n',
     '<script type="application/json" id="data">', data, '</script>\n<script>\n',
