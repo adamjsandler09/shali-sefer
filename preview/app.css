@@ -659,7 +659,7 @@ html, body, .app, .view, .home, .reader { overflow-x: hidden; max-width: 100vw; 
   .mk-top > .sp, .mk-top > span:empty { display: none; }
 }
 /* phone in landscape: page on one side, translation beside it */
-@media (max-height: 520px) and (orientation: landscape) {
+@media (max-height: 520px) and (orientation: landscape) and (pointer: coarse) {
   .reader.mk { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
   .reader.mk > .mk-top { grid-column: 1 / -1; }
   .reader.mk > .mk-stage { grid-column: 1; grid-row: 2; min-height: 0; }
@@ -669,3 +669,10 @@ html, body, .app, .view, .home, .reader { overflow-x: hidden; max-width: 100vw; 
   .gl-he { grid-column: 1 / -1; grid-row: 1; border: 0; padding: 0; }
   .gloss .ttext { max-height: none; }
 }
+
+/* edge to edge: the page fills the screen width and scrolls down; the dock spans the full width */
+.leaf-scroll { padding: 6px 6px 12px; }
+.mk-dock { max-width: none; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); }
+.amud-nav { right: max(4px, env(safe-area-inset-right, 0px)); z-index: 5; }
+.amud-nav button { background: color-mix(in srgb, var(--rd-card) 85%, transparent); box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+@media (max-width: 600px) { .leaf-scroll { padding: 4px 4px 10px; } }

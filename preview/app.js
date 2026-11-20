@@ -1100,7 +1100,7 @@
     // Merkava fits the page to the width; a tall daf scrolls a little inside its page
     const cs = getComputedStyle(area);
     const availW = area.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const s = Math.min(availW / PAGE_W, 1.35) * state.zoom;
+    const s = (availW / PAGE_W) * state.zoom;
     fit.scale = s;
     box.style.width = PAGE_W * s + "px"; box.style.height = PAGE_H * s + "px";
     const leaf = h(`<div class="leaf"><div class="leaf-inner"></div><canvas class="ink-layer ${state.showInk ? "" : "hidden-ink"}"></canvas></div>`);
