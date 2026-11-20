@@ -13,7 +13,7 @@
   // ---------- site language: English, Hebrew, or both ----------
   const uiLang = () => store.get("ui", "both");
   const L = (en, he) => `<span class="t-en">${en}</span><span class="t-he">${he}</span>`;
-  const Lp = (en, he) => ({ en, he, both: `${en} · ${he}` }[uiLang()]);   // for placeholders and titles
+  const Lp = (en, he) => (uiLang() === "he" ? he : en);   // for placeholders and titles; the default reads like the original site
   const applyUi = () => { document.documentElement.dataset.ui = uiLang(); };
 
   // ---------- Google sign-in: everything saved on this device also saves to the account (Firebase) ----------
@@ -1094,7 +1094,7 @@
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">${L("Library", "ספרייה")}</span></button>
       <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
-      <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "EN · עב" }[uiLang()]}</span></button>
+      <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
