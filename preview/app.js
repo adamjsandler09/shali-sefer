@@ -233,7 +233,13 @@
     // a comma inside a quotation (“Do not remember the former events, and do not ponder…”) is not a clause end
     let inQ = false;
     const quoted = toks.map((t) => { if (/^[(\[]*[“]/.test(t)) inQ = true; const q = inQ; if (/[”]["’)\]]*[.,;:?!]?["’)\]]*$/.test(t) && !/^[(\[]*[“]/.test(t) || /”/.test(t)) inQ = false; return q; });
-    let ec = clauses(toks, (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !(quoted[i] && /,$/.test(t)) && !/^\d/.test(toks[i + 1] || ""));
+    // soft breaks: a long clause may also split before "until", "because", "in order"… (the Hebrew often breaks there
+    // with a comma the English leaves out); the alignment can still keep the pieces together
+    const SOFT = /^(until|unless|because|although|except|whereas|lest)$/i;
+    let lastCut = -1;
+    const hard = (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !(quoted[i] && /,$/.test(t)) && !/^\d/.test(toks[i + 1] || "");
+    const soft = (i) => !open[i] && !quoted[i] && i - lastCut >= 4 && (SOFT.test((toks[i + 1] || "").replace(/[^A-Za-z]/g, "")) || (/^in$/i.test(toks[i + 1] || "") && /^order/i.test(toks[i + 2] || "")));
+    let ec = clauses(toks, (t, i) => { const c = hard(t, i) || soft(i); if (c) lastCut = i; return c; });
     ec = ec.map(([a, b]) => ({ a, b, lit: anyBold ? ew.slice(a, b).filter((t) => t.b).length : b - a }));
     let lead = [];
     while (anyBold && ec.length > 1 && ec[0].lit === 0) lead.push(ec.shift()); // an introduction before the Mishna/Gemara text
@@ -242,7 +248,9 @@
     // a one- or two-word lead-in ("a parable:", "As it is taught:") belongs with what it introduces
     for (let k = merged.length - 2; k >= 0; k--) if (ew.slice(merged[k].a, merged[k].b).filter((t) => /[A-Za-z]/.test(t.w)).length <= 2 && /:["”’]*$/.test(ew[merged[k].b - 1]?.w || "")) { merged[k].b = merged[k + 1].b; merged[k].lit += merged[k + 1].lit; merged.splice(k + 1, 1); }
         const heS = hc.map(([, b]) => { const t = heTokens[b - 1] || ""; return /[.?!;:]["״׳)\]]*$/.test(t) ? 2 : /,["״׳)\]]*$/.test(t) ? 1 : 0; });
-    const enS = merged.map((c) => /[.?!:;]["”’)\]]*$/.test(ew[c.b - 1]?.w || ""));
+    // "X says:" only introduces what X says: that colon is no sentence end
+    const SPEAK = /^(say|says|said|saying|taught|teaches|asked|answered|replied|states|stated|objected|raised)$/i;
+    const enS = merged.map((c) => { const w = ew[c.b - 1]?.w || ""; return /[.?!;]["”’)\]]*$/.test(w) || (/:["”’)\]]*$/.test(w) && !(opts.speechColon && SPEAK.test(w.replace(/[^A-Za-z]/g, "")))); });
     // a Hebrew line opening with ו ("and") should meet an English clause opening with "And"
     const heV = hc.map(([a]) => /^ו/.test(plainHe(heTokens[a] || "")) && !/^(ו|וה|וי)$/.test(plainHe(heTokens[a] || "")));
     // a Hebrew line opening with אבל ("but") should meet an English clause opening with "But"
@@ -383,7 +391,7 @@
   function buildSeferUnits(D) {
     return D.he.map((seg, i) => {
       const tokens = heWords(seg), words = tokens.map((t) => t.replace(/[״"“”]/g, ""));
-      const stream = buildPhrases(tokens, D.en[i] || "", { maxHe: 8 }).map((p) => ({ key: "s" + i, seg: i, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, src: "Text" }));
+      const stream = buildPhrases(tokens, D.en[i] || "", { maxHe: 8, speechColon: D.kulp }).map((p) => ({ key: "s" + i, seg: i, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, src: "Text" }));
       return { v: i, units: [{ type: "seg", v: i, head: D.head, html: `<p class="sf-seg"><span class="seg-num">${D.he.length > 1 ? hebNum(i + 1) : ""}</span>${spanWords(words, "s" + i)}</p>`, stream }] };
     });
   }
@@ -576,8 +584,8 @@
   }
   const opt = (p) => p.catch(() => null);
   const flat = (x) => (Array.isArray(x) ? x.flatMap((y) => (Array.isArray(y) ? flat(y) : [y])) : x ? [x] : []);
-  async function stext(ref, heVersion) {
-    const q = "version=hebrew" + (heVersion ? "|" + encodeURIComponent(heVersion) : "") + "&version=english";
+  async function stext(ref, heVersion, enVersion) {
+    const q = "version=hebrew" + (heVersion ? "|" + encodeURIComponent(heVersion) : "") + "&version=english" + (enVersion ? "|" + encodeURIComponent(enVersion) : "");
     const d = await sget(`/api/v3/texts/${encodeURIComponent(ref)}?${q}`);
     if (d.error) throw new Error(d.error);
     const H = d.versions.find((v) => v.language === "he"), E = d.versions.find((v) => v.language === "en");
@@ -717,11 +725,20 @@
     };
   }
 
+  // The Mishnah reads best in Kulp's Mishnah Yomit: close to the Hebrew, his additions in [brackets].
+  // The words outside brackets are the literal layer (bold); bracketed additions show as explanation.
+  const KULP = "Mishnah Yomit by Dr. Joshua Kulp";
+  const kulpHtml = (t) => ("<b>" + String(t).replace(/\[([^\]]*)\]/g, "</b>$1<b>") + "</b>").replace(/<b>\s*<\/b>/g, " ");
   async function loadSection(ref) {
     const g = await stext(ref);
-    const he = flat(g.he), en = flat(g.en);
+    let he = flat(g.he), en = flat(g.en);
+    if (g.categories[0] === "Mishnah" && /^Mishnah /.test(g.book || "")) {
+      const k = await opt(stext(ref, null, KULP));
+      const ke = k && flat(k.en);
+      if (ke?.length === he.length && ke.some(Boolean)) { en = ke.map(kulpHtml); g.enLic = k.enLic; g.kulp = true; }
+    }
     const ours = [await ourTranslation(g.ref)].filter(Boolean);
-    return { ours, ref: g.ref, he, en, head: g.heRef, label: g.indexTitle || g.book, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "), next: g.next, prev: g.prev, categories: g.categories };
+    return { ours, kulp: !!g.kulp, ref: g.ref, he, en, head: g.heRef, label: g.indexTitle || g.book, lic: [g.heLic, g.enLic].filter(Boolean).join(" · "), next: g.next, prev: g.prev, categories: g.categories };
   }
 
   // ---------- turning loaded text into pages ----------
@@ -1967,6 +1984,9 @@
 
   // iPad Safari ignores user-scalable=no: stop the pinch that zooms the whole site
   ["gesturestart", "gesturechange"].forEach((t) => document.addEventListener(t, (e) => e.preventDefault(), { passive: false }));
+
+  // for checking line alignment from the console: __otzar.lines(hebrew, englishHtml)
+  window.__otzar = { buildPhrases, heWords, kulpHtml, lines: (he, en, maxHe = 8, o = {}) => { const t = heWords(he); return buildPhrases(t, en, { maxHe, ...o }).map((p) => t.slice(p.from, p.to).join(" ").replace(NIKUD, "") + " = " + (p.literal || p.text)); } };
 
   // boot
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
