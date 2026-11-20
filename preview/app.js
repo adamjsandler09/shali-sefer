@@ -1264,7 +1264,8 @@
     fit.scale = s;
     box.style.width = PAGE_W * s + "px"; box.style.height = PAGE_H * s + "px";
     const leaf = h(`<div class="leaf"><div class="leaf-inner"></div><canvas class="ink-layer ${state.showInk ? "" : "hidden-ink"}"></canvas></div>`);
-    leaf.style.transform = `scale(${s})`;
+    // zoom, not transform: iPad Safari redraws zoomed text sharp, while a scaled-up transform is a blurry bitmap
+    if ("zoom" in leaf.style) leaf.style.zoom = s; else leaf.style.transform = `scale(${s})`;
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
@@ -1555,8 +1556,8 @@
       fresh.querySelector(".leaf-box").appendChild(ghost);
       ghost.style.transformOrigin = d > 0 ? "100% 50%" : "0% 50%";
       ghost.animate([
-        { transform: `scale(${fit.scale}) perspective(2400px) rotateY(0deg)`, opacity: 1 },
-        { transform: `scale(${fit.scale}) perspective(2400px) rotateY(${d > 0 ? 95 : -95}deg)`, opacity: 0.1 },
+        { transform: `${ghost.style.zoom ? "" : `scale(${fit.scale}) `}perspective(2400px) rotateY(0deg)`, opacity: 1 },
+        { transform: `${ghost.style.zoom ? "" : `scale(${fit.scale}) `}perspective(2400px) rotateY(${d > 0 ? 95 : -95}deg)`, opacity: 0.1 },
       ], { duration: 480, easing: "cubic-bezier(.3,.1,.2,1)", fill: "forwards" }).onfinish = () => ghost.remove();
     }
     if (d > 0) prefetch(1);
@@ -1891,6 +1892,9 @@
     state.view = "home"; render();
   }
   window.addEventListener("popstate", () => applyHash());
+
+  // iPad Safari ignores user-scalable=no: stop the pinch that zooms the whole site
+  ["gesturestart", "gesturechange"].forEach((t) => document.addEventListener(t, (e) => e.preventDefault(), { passive: false }));
 
   // boot
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
