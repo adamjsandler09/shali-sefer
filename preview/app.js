@@ -1532,7 +1532,7 @@
       canvas.addEventListener("pointercancel", up);
     }
     const toPage = (e) => { const r = canvas.getBoundingClientRect(); return [(e.clientX - r.left) / fit.scale, (e.clientY - r.top) / fit.scale, e.pressure || 0.5]; };
-    const writes = (e) => e.pointerType === "pen" || (state.pen && (e.pointerType === "mouse" || (e.pointerType === "touch" && state.fingerDraw)));
+    const writes = (e) => state.pen && (e.pointerType === "pen" || e.pointerType === "mouse" || (e.pointerType === "touch" && state.fingerDraw)); // only with the annotate tool on
     let tap = null;
     function down(e) {
       if (!state.showInk) return passThrough(e);
