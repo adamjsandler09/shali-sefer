@@ -10,6 +10,12 @@
     get(k, d) { try { const v = localStorage.getItem("shali-preview:" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem("shali-preview:" + k, JSON.stringify(v)); } catch { /* storage off */ } cloudSave(k, v); },
   };
+  // ---------- site language: English, Hebrew, or both ----------
+  const uiLang = () => store.get("ui", "both");
+  const L = (en, he) => `<span class="t-en">${en}</span><span class="t-he">${he}</span>`;
+  const Lp = (en, he) => ({ en, he, both: `${en} · ${he}` }[uiLang()]);   // for placeholders and titles
+  const applyUi = () => { document.documentElement.dataset.ui = uiLang(); };
+
   // ---------- Google sign-in: everything saved on this device also saves to the account (Firebase) ----------
   const FB_CONFIG = { apiKey: "AIzaSyBs6XY9G9Iy3Xla0XwfLmTJfgNMDffzE6w", authDomain: "otzar-shalhevet.firebaseapp.com", projectId: "otzar-shalhevet",
     storageBucket: "otzar-shalhevet.firebasestorage.app", messagingSenderId: "248031243967", appId: "1:248031243967:web:104e962860b767b201a00a", measurementId: "G-RD7Z96LRR0" };
@@ -926,6 +932,7 @@
 
   // ---------- views ----------
   const ICON = {
+    globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
     user: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>',
     bookmark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
     clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
@@ -951,12 +958,13 @@
     const bar = h(`<header class="bar">
       <button class="brand" data-act="home" title="Home"><span class="mark">א</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
-      <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
-      <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : "Sign in"}</span></button>
-      <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">Zemanim</span></button>
-      <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">Topics</span></button>
-      <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
-      <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">Sources</span></button>
+      <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">${L("Library", "ספרייה")}</span></button>
+      <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
+      <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "EN · עב" }[uiLang()]}</span></button>
+      <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
+      <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
+      <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
+      <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">${L("Sources", "מקורות")}</span></button>
     </header>`);
     if (state.view !== "reader") root.appendChild(bar);
     const view = h(`<main class="view"></main>`);
@@ -976,6 +984,7 @@
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "zmanim") showZmanim();
       if (a === "account") accountMenu();
+      if (a === "lang") { const order = ["both", "en", "he"]; store.set("ui", order[(order.indexOf(uiLang()) + 1) % 3]); applyUi(); render(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "licenses") showLicenses();
     });
@@ -989,25 +998,25 @@
     const el = h(`<div class="home"><div class="home-in home2">
       <section class="find">
         <form class="goto" id="goto">
-          <input id="goto-in" aria-label="Go to a reference" placeholder="Search or open a sefer" autocomplete="off">
-          <button class="btn-red" type="submit">Go</button>
+          <input id="goto-in" aria-label="Go to a reference" placeholder="${Lp("Search or open a sefer", "חיפוש או פתיחת ספר")}" autocomplete="off">
+          <button class="btn-red" type="submit">${L("Go", "חפש")}</button>
         </form>
       </section>
       <section>
-        <div class="section-title">Today</div>
+        <div class="section-title">${L("Today", "היום")}</div>
         <div class="today" id="today">${todayTiles(DATA.calendar || [])}</div>
       </section>
-      ${store.get("saved", []).length ? `<section><div class="section-title">Saved</div><div class="recent">${store.get("saved", []).map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
-      ${recent.length ? `<section><div class="section-title">Recently opened</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
+      ${store.get("saved", []).length ? `<section><div class="section-title">${L("Saved", "שמורים")}</div><div class="recent">${store.get("saved", []).map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
+      ${recent.length ? `<section><div class="section-title">${L("Recently opened", "נפתחו לאחרונה")}</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
       <section>
-        <div class="section-title">Library</div>
+        <div class="section-title">${L("Library", "ספרייה")}</div>
         <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span><span class="n">${s.count.toLocaleString()}</span></button>`).join("")}</div>
       </section>
       <section>
-        <div class="section-title">Topics</div>
+        <div class="section-title">${L("Topics", "נושאים")}</div>
         <div class="shelf-list">${TOPIC_CATS.map(([slug, en, he]) => `<button class="shelf-row" data-topic="${slug}"><span class="he">${he}</span><span class="t">${en}</span></button>`).join("")}</div>
       </section>
-      <p class="footnote"><button class="linkish" data-admin>Review edits</button></p>
+      <p class="footnote"><button class="linkish" data-admin>${L("Review edits", "עריכות לבדיקה")}</button></p>
     </div></div>`);
     // today's calendar, live when online
     sget("/api/calendars").then((c) => { const t = $("#today", el); if (t) t.innerHTML = todayTiles(c.calendar_items || []); }).catch(() => {});
@@ -1027,7 +1036,7 @@
     return el;
   }
   function todayTiles(items) {
-    const want = [["Daf Yomi", "Daf Yomi"], ["Parashat Hashavua", "Parasha"], ["Daily Mishnah", "Mishnah Yomis"], ["Daily Rambam", "Rambam"]];
+    const want = [["Daf Yomi", L("Daf Yomi", "דף יומי")], ["Parashat Hashavua", L("Parasha", "פרשת השבוע")], ["Daily Mishnah", L("Mishnah Yomis", "משנה יומית")], ["Daily Rambam", L("Rambam", "רמב״ם יומי")]];
     return want.map(([k, label]) => {
       const c = items.find((x) => x.title.en === k); if (!c) return "";
       return `<button class="tile" data-ref="${esc(c.url.replace(/-.*$/, ""))}"><span class="label">${label}</span><span class="he">${esc(c.displayValue.he)}</span><span class="t">${esc(c.displayValue.en)}</span></button>`;
@@ -1064,8 +1073,8 @@
       for (const c of path) { here = nodes.find((x) => x.category === c); if (!here) break; nodes = here.contents || []; }
       const cats = nodes.filter((x) => x.category), books = nodes.filter((x) => x.title);
       inner.innerHTML = `
-        <nav class="crumbs-l"><button data-lib="">Library</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
-        <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : "The library"}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>Every sefer, shelf by shelf.</p>`}</div>
+        <nav class="crumbs-l"><button data-lib="">${L("Library", "ספרייה")}</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
+        <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : L("The library", "הספרייה")}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>${L("Every sefer, shelf by shelf.", "כל הספרים, מדף אחר מדף.")}</p>`}</div>
         ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong><span class="n">${countBooks(c).toLocaleString()} sefarim</span></button>`).join("")}</div>` : ""}
         ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span>${b.enShortDesc ? `<span class="d">${esc(b.enShortDesc)}</span>` : ""}</button>`).join("")}</div>` : ""}`;
     })();
@@ -1088,7 +1097,7 @@
   function searchView() {
     const q = state.q || "";
     const el = h(`<div class="home"><div class="home-in lib">
-      <form class="goto" id="sgo"><input id="sq" value="${esc(q)}" aria-label="Search the library" autocomplete="off"><button class="btn-red" type="submit">Search</button></form>
+      <form class="goto" id="sgo"><input id="sq" value="${esc(q)}" aria-label="Search the library" autocomplete="off"><button class="btn-red" type="submit">${L("Search", "חפש")}</button></form>
       <div class="s-cats"></div><div class="s-res"><div class="loading-s">Searching the library…</div></div></div></div>`);
     const res = $(".s-res", el), catsBox = $(".s-cats", el);
     const seen = new Set(); let start = 0, total = 0;
@@ -1140,8 +1149,8 @@
     const inner = $(".lib", el);
     (async () => {
       if (!slug) {
-        inner.innerHTML = `<nav class="crumbs-l"><button data-topic="">Topics</button></nav>
-          <div class="greet"><h1>Topics <span class="he">נושאים</span></h1><p>Sources gathered by subject.</p></div>
+        inner.innerHTML = `<nav class="crumbs-l"><button data-topic="">${L("Topics", "נושאים")}</button></nav>
+          <div class="greet"><h1>${L("Topics", "נושאים")}</h1><p>${L("Sources gathered by subject.", "מקורות לפי נושא.")}</p></div>
           <div class="shelves">${TOPIC_CATS.map(([s, en, he]) => `<button class="shelf" data-topic="${s}"><span class="he">${he}</span><strong>${en}</strong></button>`).join("")}</div>`;
         return;
       }
@@ -1155,11 +1164,11 @@
         .sort((a, b) => (b.order?.curatedPrimacy?.en || 0) - (a.order?.curatedPrimacy?.en || 0) || (b.order?.pr || 0) - (a.order?.pr || 0));
       const desc = t.description?.en || t.categoryDescription?.en || "";
       inner.innerHTML = `
-        <nav class="crumbs-l"><button data-topic="">Topics</button><span>›</span><span>${esc(t.primaryTitle?.en || slug)}</span></nav>
+        <nav class="crumbs-l"><button data-topic="">${L("Topics", "נושאים")}</button><span>›</span><span>${esc(t.primaryTitle?.en || slug)}</span></nav>
         <div class="greet"><h1>${esc(t.primaryTitle?.en || slug)} <span class="he">${esc(t.primaryTitle?.he || "")}</span></h1>${desc ? `<p>${mdLinks(desc)}</p>` : ""}</div>
         ${kids.length ? `<div class="shelves">${kids.map((k) => `<button class="shelf" data-topic="${esc(k.topic)}"><span class="he">${esc(k.title?.he || "")}</span><strong>${esc(k.title?.en || k.topic)}</strong>${k.order?.numSources ? `<span class="n">${k.order.numSources} sources</span>` : ""}</button>`).join("")}</div>` : ""}
-        ${refs.length ? `<div class="section-title">Sources</div><div class="booklist">${refs.slice(0, 200).map((r) => { const d = r.descriptions?.en; return `<button class="bookrow" data-ref="${esc(r.ref)}"><span class="t">${esc(r.ref)}</span>${d?.title ? `<span class="d">${esc(d.title)}</span>` : ""}</button>`; }).join("")}</div>` : ""}
-        ${related.length ? `<div class="section-title">Related</div><div class="s-chips">${related.map((k) => `<button data-topic="${esc(k.topic)}">${esc(k.title?.en || k.topic)}</button>`).join("")}</div>` : ""}`;
+        ${refs.length ? `<div class="section-title">${L("Sources", "מקורות")}</div><div class="booklist">${refs.slice(0, 200).map((r) => { const d = r.descriptions?.en; return `<button class="bookrow" data-ref="${esc(r.ref)}"><span class="t">${esc(r.ref)}</span>${d?.title ? `<span class="d">${esc(d.title)}</span>` : ""}</button>`; }).join("")}</div>` : ""}
+        ${related.length ? `<div class="section-title">${L("Related", "נושאים קשורים")}</div><div class="s-chips">${related.map((k) => `<button data-topic="${esc(k.topic)}">${esc(k.title?.en || k.topic)}</button>`).join("")}</div>` : ""}`;
     })();
     el.addEventListener("click", (e) => {
       const tp = e.target.closest("[data-topic]"); if (tp) { state.topic = tp.dataset.topic; render(); $(".view .home")?.scrollTo(0, 0); return; }
@@ -1370,13 +1379,42 @@
       showPhrase();
     };
     if (page.kind === "daf" && state.mode !== "en") dafRendererReady.then(go); else go();
-    let sx = null, sy = null;
-    area.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch") { sx = e.clientX; sy = e.clientY; } });
-    area.addEventListener("pointerup", (e) => {
-      if (sx == null) return;
-      const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
-      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5 && !(state.pen && state.fingerDraw)) step(dx > 0 ? 1 : -1);
+    // swipe like a real page: the page follows the finger sideways; past a short pull (or a flick) it turns.
+    // A Hebrew sefer turns left-to-right: dragging toward the right is the next page.
+    let t0 = null, dragging = false;
+    const boxEl = $(".leaf-box", el);
+    const reset = (anim) => { boxEl.style.transition = anim ? "transform .22s ease, opacity .22s ease" : ""; boxEl.style.transform = ""; boxEl.style.opacity = ""; };
+    area.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1 || state.pen) { t0 = null; return; }
+      t0 = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() }; dragging = false;
+    }, { passive: true });
+    area.addEventListener("touchmove", (e) => {
+      if (!t0) return;
+      const dx = e.touches[0].clientX - t0.x, dy = e.touches[0].clientY - t0.y;
+      if (!dragging) { if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) { if (Math.abs(dy) > 12) t0 = null; return; } dragging = true; }
+      e.preventDefault();
+      const w = area.clientWidth || 1, f = Math.max(-1, Math.min(1, dx / w));
+      boxEl.style.transition = ""; boxEl.style.transformOrigin = dx > 0 ? "0% 50%" : "100% 50%";
+      boxEl.style.transform = `translateX(${dx * 0.6}px) perspective(1600px) rotateY(${f * 18}deg)`;
+      boxEl.style.opacity = String(1 - Math.abs(f) * 0.25);
+    }, { passive: false });
+    area.addEventListener("touchend", (e) => {
+      if (!t0) return;
+      const dx = (e.changedTouches[0]?.clientX ?? t0.x) - t0.x, dt = Date.now() - t0.t, was = dragging; t0 = null; dragging = false;
+      if (!was) return;
+      const go = Math.abs(dx) > Math.min(120, area.clientWidth * 0.18) || (Math.abs(dx) > 40 && dt < 250);
+      if (go) { reset(false); turnPage(dx > 0 ? 1 : -1); } else reset(true);
     });
+    area.addEventListener("touchcancel", () => { t0 = null; dragging = false; reset(true); });
+    // two-finger swipe on a trackpad: a sideways scroll turns the page, same direction as a finger on the iPad
+    let wx = 0, wlock = 0, wt;
+    area.addEventListener("wheel", (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) * 1.2 || state.pen) return;
+      e.preventDefault();
+      if (Date.now() < wlock) return;
+      wx += e.deltaX; clearTimeout(wt); wt = setTimeout(() => { wx = 0; }, 180);
+      if (Math.abs(wx) > 90) { const d = wx < 0 ? 1 : -1; wx = 0; wlock = Date.now() + 700; turnPage(d); }
+    }, { passive: false });
   }
 
   function showWord(w) {
@@ -2070,6 +2108,7 @@
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
+  applyUi();
   cloudInit();
   applyHash();
 })();

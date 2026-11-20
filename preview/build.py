@@ -41,7 +41,7 @@ shutil.rmtree(site, ignore_errors=True)
 os.makedirs(os.path.join(site, "translations"))
 html = open(p("dist", "index.html"), encoding="utf-8").read().replace(
     '<meta charset="utf-8">', '<meta charset="utf-8"><meta name="apple-mobile-web-app-capable" content="yes">'
-    '<meta name="theme-color" content="#f7f8fa"><meta name="description" content="Otzar Shalhevet: learn Gemara, Tanach and every sefer with a literal line-by-line translation.">', 1)
+    '<meta name="theme-color" content="#f4ecdb"><meta name="description" content="Otzar Shalhevet: learn Gemara, Tanach and every sefer with a literal line-by-line translation.">', 1)
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">'
     '<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Otzar">'
     '<meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
@@ -51,7 +51,7 @@ for f in ("apple-touch-icon.png", "icon-192.png", "icon-512.png"):
     shutil.copy(p("icons", f), os.path.join(site, f))
 open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
     "name": "Otzar Shalhevet", "short_name": "Otzar", "start_url": "/", "scope": "/", "display": "standalone",
-    "orientation": "any", "background_color": "#f7f8fa", "theme_color": "#f7f8fa",
+    "orientation": "any", "background_color": "#f4ecdb", "theme_color": "#f4ecdb",
     "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
               {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}))
 for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
