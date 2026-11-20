@@ -802,6 +802,7 @@
 
   // ---------- views ----------
   const ICON = {
+    tag: '<svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
     home: '<svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>',
     book: '<svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h8"/></svg>',
     pen: '<svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg>',
@@ -824,6 +825,7 @@
       <button class="brand" data-act="home" title="Home"><span class="mark">ש</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
+      <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">Topics</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
       <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">Sources</span></button>
     </header>`);
@@ -834,11 +836,14 @@
     else if (state.view === "library") view.appendChild(libraryView());
     else if (state.view === "toc") view.appendChild(tocView());
     else if (state.view === "admin") view.appendChild(adminView());
+    else if (state.view === "search") view.appendChild(searchView());
+    else if (state.view === "topics") view.appendChild(topicsView());
     else view.appendChild(readerView());
     bar.addEventListener("click", (e) => {
       const a = e.target.closest("[data-act]")?.dataset.act;
       if (a === "home") { state.view = "home"; render(); }
       if (a === "library") { state.view = "library"; state.libPath = []; render(); }
+      if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "licenses") showLicenses();
     });
@@ -851,10 +856,10 @@
     const shelves = DATA.shelves || [];
     const el = h(`<div class="home"><div class="home-in home2">
       <section class="find">
-        <div class="find-top"><span class="label">Open a sefer</span><span class="heb-date" dir="rtl">${esc(heDate)}</span></div>
+        <div class="find-top"><span class="label">Open a sefer or search a phrase</span><span class="heb-date" dir="rtl">${esc(heDate)}</span></div>
         <form class="goto" id="goto">
-          <input id="goto-in" aria-label="Go to a reference" placeholder="ברכות ב · Bava Metzia 21a · Bereshit 28:10 · Mishneh Torah, Teshuvah 3" autocomplete="off">
-          <button class="btn-red" type="submit">Open</button>
+          <input id="goto-in" aria-label="Go to a reference" placeholder="ברכות ב · Bava Metzia 21a · האשה נקנית · a woman is acquired" autocomplete="off">
+          <button class="btn-red" type="submit">Go</button>
         </form>
       </section>
       <section>
@@ -866,6 +871,10 @@
         <div class="section-title">Library</div>
         <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span><span class="n">${s.count.toLocaleString()}</span></button>`).join("")}</div>
       </section>
+      <section>
+        <div class="section-title">Topics</div>
+        <div class="shelf-list">${TOPIC_CATS.map(([slug, en, he]) => `<button class="shelf-row" data-topic="${slug}"><span class="he">${he}</span><span class="t">${en}</span></button>`).join("")}</div>
+      </section>
       <p class="footnote">Texts from Sefaria, each under its own license. Our own literal translations are reviewed by an admin. <button class="linkish" data-admin>Review edits</button></p>
     </div></div>`);
     // today's calendar, live when online
@@ -875,6 +884,7 @@
       if (o) openRef(o.dataset.ref);
       const sh = e.target.closest("[data-shelf]");
       if (sh) { state.view = "library"; state.libPath = [sh.dataset.shelf]; render(); }
+      const tp = e.target.closest("[data-topic]"); if (tp) { state.view = "topics"; state.topic = tp.dataset.topic; render(); }
       if (e.target.closest("[data-admin]")) { state.view = "admin"; render(); }
     });
     $("#goto", el).addEventListener("submit", (e) => {
@@ -893,6 +903,7 @@
   }
 
   // ---------- go to any reference (English or Hebrew) ----------
+  function search(q) { state.view = "search"; state.q = q; state.qStart = 0; state.qCat = ""; render(); }
   async function goTo(q) {
     try {
       const n = await sget(`/api/name/${encodeURIComponent(q)}?limit=5`);
@@ -900,10 +911,11 @@
         if (n.is_book && !n.is_section) { state.view = "toc"; state.tocTitle = n.index || n.ref; render(); return; }
         return openRef(n.ref);
       }
-      const book = (n.completion_objects || []).find((c) => c.type === "ref");
+      const norm = (x) => String(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+      const book = (n.completion_objects || []).find((c) => c.type === "ref" && norm(c.key) === norm(q));
       if (book) { state.view = "toc"; state.tocTitle = book.key; render(); return; }
-      toast(`No sefer found for “${q}”.`);
-    } catch { openRef(q); }
+      return search(q);
+    } catch { search(q); }
   }
 
   // ---------- the library: every shelf of Sefaria's catalog ----------
@@ -928,6 +940,89 @@
     el.addEventListener("click", (e) => {
       const l = e.target.closest("[data-lib]"); if (l) { state.libPath = l.dataset.lib ? l.dataset.lib.split("/") : []; render(); return; }
       const t = e.target.closest("[data-toc]"); if (t) { state.view = "toc"; state.tocTitle = t.dataset.toc; render(); }
+    });
+    return el;
+  }
+
+  // ---------- phrase search over the whole library (Sefaria's index) ----------
+  const hlHtml = (s) => esc(stripTags(String(s).replace(/<\/?b>/g, (m) => (m[1] === "/" ? "\u0002" : "\u0001")))).replace(/\u0001/g, "<b>").replace(/\u0002/g, "</b>");
+  async function sefariaSearch(q, start, cat) {
+    const body = { query: q, type: "text", field: "exact", slop: 0, size: cat ? 100 : 40, start, sort_type: "relevance", source_proj: true,
+      aggs: start ? [] : ["path"] };
+    const r = await fetch(SEF + "/api/search-wrapper", { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error("search " + r.status);
+    return r.json();
+  }
+  function searchView() {
+    const q = state.q || "";
+    const el = h(`<div class="home"><div class="home-in lib">
+      <form class="goto" id="sgo"><input id="sq" value="${esc(q)}" aria-label="Search the library" autocomplete="off"><button class="btn-red" type="submit">Search</button></form>
+      <div class="s-cats"></div><div class="s-res"><div class="loading-s">Searching the library…</div></div></div></div>`);
+    const res = $(".s-res", el), catsBox = $(".s-cats", el);
+    const seen = new Set(); let start = 0, total = 0;
+    async function more() {
+      let j;
+      try { j = await sefariaSearch(q, start, state.qCat); } catch { res.innerHTML = `<p class="sub">Search needs an internet connection.</p>`; return; }
+      $(".loading-s", res)?.remove(); $(".s-more", res)?.remove();
+      total = j.hits.total?.value ?? j.hits.total ?? 0;
+      if (start === 0) {
+        const b = j.aggregations?.path?.buckets || [];
+        const tops = {}; b.forEach((x) => { const t = x.key.split("/")[0]; tops[t] = (tops[t] || 0) + x.doc_count; });
+        const list = Object.entries(tops).filter(([t]) => t !== "Kabbalah").sort((a, b) => b[1] - a[1]);
+        catsBox.innerHTML = `<p class="sub">${(state.qCat ? tops[state.qCat] || 0 : total).toLocaleString()} places${state.qCat ? ` in ${esc(state.qCat)}` : ""} contain “${esc(q)}”.</p>` + (list.length || state.qCat ? `<div class="s-chips"><button class="${state.qCat ? "" : "on"}" data-cat="">All</button>${list.map(([t, n]) => `<button class="${state.qCat === t ? "on" : ""}" data-cat="${esc(t)}">${esc(t)} <span>${n.toLocaleString()}</span></button>`).join("")}</div>` : "");
+      }
+      // Sefaria's server ignores category filters, so the shelf filter is applied here
+      const rows = j.hits.hits.filter((x) => { const r = x._source.ref; if (seen.has(r) || (state.qCat && (x._source.categories || [])[0] !== state.qCat)) return false; seen.add(r); return true; });
+      res.insertAdjacentHTML("beforeend", rows.map((x) => {
+        const s = x._source, snip = (x.highlight?.exact || [])[0] || "";
+        return `<button class="hit" data-ref="${esc(s.ref)}"><span class="hit-ref"><span class="he">${esc(s.heRef || "")}</span><span class="t">${esc(s.ref)}</span></span><span class="hit-snip ${s.lang === "he" ? "he" : ""}" dir="${s.lang === "he" ? "rtl" : "ltr"}">${hlHtml(snip)}</span><span class="hit-cat">${esc((s.categories || []).slice(0, 2).join(" · "))}</span></button>`;
+      }).join("") || (start === 0 ? `<p class="sub">Nothing found. Try fewer words, or drop the nikud.</p>` : ""));
+      start += state.qCat ? 100 : 40;
+      if (state.qCat && rows.length < 10 && start < total) return more();
+      if (start < total) res.insertAdjacentHTML("beforeend", `<button class="btn-ghost s-more">Show more</button>`);
+    }
+    more();
+    el.addEventListener("submit", (e) => { e.preventDefault(); const v = $("#sq", el).value.trim(); if (v) goTo(v); });
+    el.addEventListener("click", (e) => {
+      const c = e.target.closest("[data-cat]"); if (c) { state.qCat = c.dataset.cat; render(); return; }
+      if (e.target.closest(".s-more")) { e.target.closest(".s-more").textContent = "Loading…"; more(); return; }
+      const o = e.target.closest("[data-ref]"); if (o) openRef(o.dataset.ref);
+    });
+    return el;
+  }
+
+  // ---------- topics: Sefaria's topic index (no Kabbalah) ----------
+  const TOPIC_CATS = [["torah-portions", "Torah Portions", "פרשות התורה"], ["laws", "Laws", "הלכות"], ["values", "Values", "ערכים"], ["beliefs", "Beliefs", "אמונות"], ["prayer", "Prayer", "תפילה"], ["places", "Places", "מקומות"]];
+  function topicsView() {
+    const slug = state.topic || "";
+    const el = h(`<div class="home"><div class="home-in lib"><div class="loading-s">Opening topics…</div></div></div>`);
+    const inner = $(".lib", el);
+    (async () => {
+      if (!slug) {
+        inner.innerHTML = `<nav class="crumbs-l"><button data-topic="">Topics</button></nav>
+          <div class="greet"><h1>Topics <span class="he">נושאים</span></h1><p>Sources gathered by subject.</p></div>
+          <div class="shelves">${TOPIC_CATS.map(([s, en, he]) => `<button class="shelf" data-topic="${s}"><span class="he">${he}</span><strong>${en}</strong></button>`).join("")}</div>`;
+        return;
+      }
+      let t;
+      try { t = await sget(`/api/topics/${encodeURIComponent(slug)}?with_links=1&annotate_links=1&with_refs=1&group_related=1`); }
+      catch { inner.innerHTML = `<p class="sub">Topics need an internet connection.</p>`; return; }
+      const L = t.links || {};
+      const kids = (L["displays-above"]?.links || []).filter((x) => x.isInverse !== false || true).sort((a, b) => (b.order?.numSources || 0) - (a.order?.numSources || 0));
+      const related = ["related-to", "is-a", "participates-in", "similar-to"].flatMap((k) => L[k]?.links || []).slice(0, 16);
+      const refs = (t.refs?.about?.refs || (Array.isArray(t.refs) ? t.refs : [])).filter((r) => !r.is_sheet && r.ref)
+        .sort((a, b) => (b.order?.curatedPrimacy?.en || 0) - (a.order?.curatedPrimacy?.en || 0) || (b.order?.pr || 0) - (a.order?.pr || 0));
+      const desc = t.description?.en || t.categoryDescription?.en || "";
+      inner.innerHTML = `
+        <nav class="crumbs-l"><button data-topic="">Topics</button><span>›</span><span>${esc(t.primaryTitle?.en || slug)}</span></nav>
+        <div class="greet"><h1>${esc(t.primaryTitle?.en || slug)} <span class="he">${esc(t.primaryTitle?.he || "")}</span></h1>${desc ? `<p>${esc(desc)}</p>` : ""}</div>
+        ${kids.length ? `<div class="shelves">${kids.map((k) => `<button class="shelf" data-topic="${esc(k.topic)}"><span class="he">${esc(k.title?.he || "")}</span><strong>${esc(k.title?.en || k.topic)}</strong>${k.order?.numSources ? `<span class="n">${k.order.numSources} sources</span>` : ""}</button>`).join("")}</div>` : ""}
+        ${refs.length ? `<div class="section-title">Sources</div><div class="booklist">${refs.slice(0, 200).map((r) => { const d = r.descriptions?.en; return `<button class="bookrow" data-ref="${esc(r.ref)}"><span class="t">${esc(r.ref)}</span>${d?.title ? `<span class="d">${esc(d.title)}</span>` : ""}</button>`; }).join("")}</div>` : ""}
+        ${related.length ? `<div class="section-title">Related</div><div class="s-chips">${related.map((k) => `<button data-topic="${esc(k.topic)}">${esc(k.title?.en || k.topic)}</button>`).join("")}</div>` : ""}`;
+    })();
+    el.addEventListener("click", (e) => {
+      const tp = e.target.closest("[data-topic]"); if (tp) { state.topic = tp.dataset.topic; render(); $(".view .home")?.scrollTo(0, 0); return; }
+      const o = e.target.closest("[data-ref]"); if (o) openRef(o.dataset.ref);
     });
     return el;
   }
