@@ -1496,8 +1496,8 @@
     fit.scale = s;
     box.style.width = PAGE_W * s + "px"; box.style.height = PAGE_H * s + "px";
     const leaf = h(`<div class="leaf"><div class="leaf-inner"></div><canvas class="ink-layer ${state.showInk ? "" : "hidden-ink"}"></canvas></div>`);
-    // zoom, not transform: iPad Safari redraws zoomed text sharp, while a scaled-up transform is a blurry bitmap
-    if ("zoom" in leaf.style) leaf.style.zoom = s; else leaf.style.transform = `scale(${s})`;
+    // a transform, not CSS zoom: the daf layout measures its own lines, and zoom skews those measurements (lines overlap)
+    leaf.style.transform = `scale(${s})`;
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
