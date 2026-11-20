@@ -764,3 +764,10 @@ html, body { touch-action: pan-x pan-y; }
 .bar, .mk-top { position: sticky; top: 0; z-index: 30; }
 .bar { background: var(--bg); }
 .reader.mk .mk-top { background: var(--rd-bg); }
+/* home-screen app on iPad: the system draws its frosted window controls in the top-left corner; keep our bar clear of it */
+@media (display-mode: standalone) {
+  .app { padding-top: calc(env(safe-area-inset-top, 0px) + 14px); }
+  .bar, .mk-top { padding-left: max(28px, env(safe-area-inset-left, 0px)); }
+}
+/* the Hebrew name next to the logo: full ink, not faded grey */
+.brand .brand-he { color: var(--text); }
