@@ -1563,6 +1563,7 @@
     const sheet = h(`<aside class="sheet conn" aria-label="Connections">
       <div class="sheet-h"><h3>Connections</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
       <div class="scope"><button class="${whole ? "" : "on"}" data-scope="line">This line</button><button class="${whole ? "on" : ""}" data-scope="amud">Whole amud</button></div>
+      <div class="conn-search"><input type="search" class="conn-q" placeholder="Search commentators and sources" aria-label="Search commentators and sources" autocomplete="off"></div>
       <div class="sheet-b">
         ${!whole && p ? `<div class="conn-line he">${esc(p.he)}</div>` : ""}
         <div class="sub">${total} sources</div>
@@ -1574,14 +1575,36 @@
               ${x.refs.map((l) => `<button class="ref" data-src-ref="${esc(l.ref)}"><span class="he">${esc(l.heRef)}</span><span>${esc(l.ref)}</span></button>`).join("")}</details>`).join("")}
           </div>`;
         }).join("") || `<p class="sub">No connections for this line.</p>`}
-        <p class="footnote">In the app, tapping a source opens it as its own page beside the daf.</p>
       </div></aside>`);
     sheet.addEventListener("click", (e) => {
       const rf = e.target.closest("[data-src-ref]"); if (rf) { openSource(rf.dataset.srcRef); return; }
       if (e.target.closest("[data-close]")) { state.connScope = null; showCommentaries("close"); }
       const sc = e.target.closest("[data-scope]"); if (sc) showCommentaries(sc.dataset.scope);
     });
+    connSearch(sheet);
     document.querySelector(".mk-stage").appendChild(sheet);
+  }
+  // filter the open sheet by commentator or source name (English or Hebrew, nikud ignored)
+  function connSearch(sheet) {
+    const q = $(".conn-q", sheet); if (!q) return;
+    const norm = (x) => String(x).toLowerCase().replace(NIKUD, "").replace(/[״"׳'’.,:()]/g, "");
+    q.value = state.connQ || "";
+    const run = () => {
+      const v = norm(q.value.trim()); state.connQ = q.value;
+      sheet.querySelectorAll(".cgroup").forEach((g) => {
+        let any = false;
+        g.querySelectorAll("details.book, .item").forEach((b) => {
+          const head = norm((b.querySelector("summary") || b).textContent), hitRefs = v && b.tagName === "DETAILS" ? [...b.querySelectorAll(".ref")].filter((r) => norm(r.textContent).includes(v)) : [];
+          const show = !v || head.includes(v) || hitRefs.length > 0;
+          b.hidden = !show; if (show) any = true;
+          if (b.tagName === "DETAILS") { b.open = !!v && !head.includes(v) && hitRefs.length > 0; b.querySelectorAll(".ref").forEach((r) => (r.hidden = !!v && !head.includes(v) && !norm(r.textContent).includes(v) && hitRefs.length > 0)); }
+        });
+        g.hidden = !any;
+      });
+      const none = sheet.querySelector(".conn-none"); if (none) none.remove();
+      if (v && ![...sheet.querySelectorAll(".cgroup")].some((g) => !g.hidden)) $(".sheet-b", sheet).insertAdjacentHTML("beforeend", `<p class="sub conn-none">Nothing here matches “${esc(q.value)}”.</p>`);
+    };
+    q.addEventListener("input", run); if (q.value) run();
   }
   async function openSource(ref) {
     let t = (state.book.pages[state.book.page].conntext || {})[ref];
@@ -1621,6 +1644,7 @@
     const sheet = h(`<aside class="sheet conn" aria-label="Commentaries">
       <div class="sheet-h"><h3>Commentaries</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
       <div class="scope"><button class="${whole ? "" : "on"}" data-scope="line">This pasuk</button><button class="${whole ? "on" : ""}" data-scope="amud">Whole page</button></div>
+      <div class="conn-search"><input type="search" class="conn-q" placeholder="Search commentators and sources" aria-label="Search commentators and sources" autocomplete="off"></div>
       <div class="sheet-b">
         ${!whole && v != null ? `<div class="conn-line he">פסוק ${hebNum(v + 1)}</div>` : ""}
         ${groups.length ? groups.map(([k, l]) => `<div class="cgroup"><div class="cg-h"><strong>${names[k] || k}</strong><span class="n">${l.length}</span></div>${l.map(([x, i]) => `<button class="item ${state.stream === k && state.idx === i ? "on" : ""}" data-s="${k}" data-i="${i}"><span class="he">${esc((x.dh || x.he).split(" ").slice(0, 8).join(" "))}</span><span>${k === "other" ? esc(x.src) : ""}</span></button>`).join("")}</div>`).join("") : `<p class="sub">No commentary on this pasuk.</p>`}
@@ -1630,6 +1654,7 @@
       const sc = e.target.closest("[data-scope]"); if (sc) { showCommentaries(sc.dataset.scope); return; }
       const it = e.target.closest(".item"); if (it) { state.stream = it.dataset.s; state.idx = +it.dataset.i; showPhrase(); }
     });
+    connSearch(sheet);
     document.querySelector(".mk-stage").appendChild(sheet);
   }
 
