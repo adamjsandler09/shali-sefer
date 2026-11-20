@@ -94,20 +94,43 @@ def words(html: str) -> list[str]:
     return text.split()
 
 
+STRONG = re.compile(r"[.?!:;]['\"״׳)\]]*$")
+WEAK = re.compile(r",['\"״׳)\]]*$")
+
+
 def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
-    """Same split as the reader: end a line at punctuation (3+ words) or after `longest` words."""
+    """Same split as the reader: a full stop always ends a line; a comma only when the sentence
+    doesn't fit on one line and the cut doesn't strand its last 1-2 words; a lone leftover word joins the line before."""
     out, a = [], 0
+
+    def cut(i):
+        nonlocal a
+        if i + 1 - a == 1 and out and STRONG.search(ws[i]) and out[-1][1] - out[-1][0] < longest + 1:
+            out[-1] = (out[-1][0], i + 1)
+        else:
+            out.append((a, i + 1))
+        a = i + 1
+
     for i, w in enumerate(ws):
         n = i - a + 1
-        if (END.search(w) and n >= 3) or n >= longest:
-            out.append((a, i + 1))
-            a = i + 1
+        if STRONG.search(w):
+            cut(i)
+            continue
+        if WEAK.search(w) and n >= 2:
+            k = i + 1
+            while k < len(ws) and not STRONG.search(ws[k]):
+                k += 1
+            if k - a + 1 > longest and not (k < len(ws) and k - i <= 2):
+                cut(i)
+                continue
+        if n >= longest + 2 or (n >= longest and not any(STRONG.search(x) or WEAK.search(x) for x in ws[i + 1:i + 3])):
+            cut(i)
     if a < len(ws):
-        if out and len(ws) - a <= 2:
+        if out and len(ws) - a <= 1:
             out[-1] = (out[-1][0], len(ws))
         else:
             out.append((a, len(ws)))
-    return out
+    return out or [(0, len(ws))]
 
 
 def units(text) -> list[dict]:

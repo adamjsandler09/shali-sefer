@@ -186,10 +186,29 @@
    * Phrases for one segment. `heTokens` are the punctuated (vocalized) words, one per
    * word shown on the page. Returns [{from,to,html,text,lead}] in Hebrew word indices.
    */
+  // Lines follow the Hebrew punctuation: a full stop / colon / question always ends a line; a comma ends one
+  // only when that doesn't strand the last word or two of the sentence; a lone leftover word joins the line before.
+  const HE_STRONG = /[.?!:;]["״׳)\]]*$/, HE_WEAK = /,["״׳)\]]*$/;
   function splitLines(tokens, longest = 7) {
     const out = []; let a = 0;
-    tokens.forEach((t, i) => { const n = i - a + 1; if ((HE_END.test(t) && n >= 3) || n >= longest) { out.push([a, i + 1]); a = i + 1; } });
-    if (a < tokens.length) { if (out.length && tokens.length - a <= 2) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
+    const cut = (i) => {
+      const n = i + 1 - a;
+      if (n === 1 && out.length && HE_STRONG.test(tokens[i]) && out[out.length - 1][1] - out[out.length - 1][0] < longest + 1) out[out.length - 1][1] = i + 1;
+      else out.push([a, i + 1]);
+      a = i + 1;
+    };
+    for (let i = 0; i < tokens.length; i++) {
+      const t = tokens[i], n = i - a + 1;
+      if (HE_STRONG.test(t)) { cut(i); continue; }
+      if (HE_WEAK.test(t) && n >= 2) {
+        // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
+        let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
+        const toEnd = k - i;
+        if (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2)) { cut(i); continue; }
+      }
+      if (n >= longest + 2 || (n >= longest && !tokens.slice(i + 1, i + 3).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) cut(i);
+    }
+    if (a < tokens.length) { if (out.length && tokens.length - a <= 1) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
     return out.length ? out : [[0, tokens.length]];
   }
   function buildPhrases(heTokens, enHtml, opts = {}) {
