@@ -72,7 +72,7 @@ async function units(sec) {
     if (!d || !Array.isArray(d.he) || !Array.isArray(d.en)) return out;
     d.he.forEach((seg, s) => {
       const rawT = A.heWords(seg), tokens = [];
-      rawT.forEach((t) => { if (A.plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !A.HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += ","; });
+      rawT.forEach((t) => { if (A.plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !A.HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += "–,"; });
       if (tokens.length && d.en[s]) out.push({ ref: `${sec.ref}:${s + 1}`, he: tokens, en: d.en[s], maxHe: 6, opts: {} });
     });
   } else if (sec.kind === "mishnah") {
