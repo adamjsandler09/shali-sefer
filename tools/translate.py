@@ -105,16 +105,14 @@ def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
 
     def cut(i):
         nonlocal a
-        if i + 1 - a == 1 and out and STRONG.search(ws[i]) and out[-1][1] - out[-1][0] < longest + 1:
-            out[-1] = (out[-1][0], i + 1)
-        else:
-            out.append((a, i + 1))
+        out.append((a, i + 1))
         a = i + 1
 
     for i, w in enumerate(ws):
         n = i - a + 1
         if STRONG.search(w):
-            cut(i)
+            if n > 1 or i == len(ws) - 1:  # a one-word sentence introduces what follows: it joins the next line
+                cut(i)
             continue
         if WEAK.search(w) and n >= 2:
             k = i + 1

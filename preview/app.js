@@ -161,7 +161,9 @@
         const dev = cH[i] / H - cE[j] / E;
         const heLen = cH[i] - cH[a], enLen = cE[j] - cE[b];
         const cost = dp[a][b] + 40 * dev * dev + 0.25 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
-          + (heLen < 3 && i < n ? 0.08 : 0);
+          + (heLen < 3 && i < n ? 0.08 : 0)
+          // sentence ends anchor each other: a Hebrew full stop should meet an English one
+          + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 0.45 : 0);
         if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
       }
     }
@@ -193,13 +195,13 @@
     const out = []; let a = 0;
     const cut = (i) => {
       const n = i + 1 - a;
-      if (n === 1 && out.length && HE_STRONG.test(tokens[i]) && out[out.length - 1][1] - out[out.length - 1][0] < longest + 1) out[out.length - 1][1] = i + 1;
-      else out.push([a, i + 1]);
+      out.push([a, i + 1]);
       a = i + 1;
     };
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i], n = i - a + 1;
-      if (HE_STRONG.test(t)) { cut(i); continue; }
+      // a one-word sentence ("בכסף:") introduces what follows: it joins the next line
+      if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1) cut(i); continue; }
       if (HE_WEAK.test(t) && n >= 2) {
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
@@ -223,7 +225,9 @@
     while (anyBold && ec.length > 1 && ec[0].lit === 0) lead.push(ec.shift()); // an introduction before the Mishna/Gemara text
     const merged = [];
     ec.forEach((c) => { if (c.lit === 0 && merged.length) { merged[merged.length - 1].b = c.b; } else merged.push({ ...c }); });
-    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), opts);
+    const heS = hc.map(([, b]) => (HE_STRONG.test(heTokens[b - 1] || "") ? 2 : HE_WEAK.test(heTokens[b - 1] || "") ? 1 : 0));
+    const enS = merged.map((c) => /[.?!:;]["”’)\]]*$/.test(ew[c.b - 1]?.w || ""));
+    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS });
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
