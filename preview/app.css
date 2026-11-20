@@ -683,3 +683,8 @@ html, body, .app, .view, .home, .reader { overflow-x: hidden; max-width: 100vw; 
 .mk-title .he, .mk-title small { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 600px) { .mk-title { order: -1; flex: 1 0 100%; } }
 .mk-top > .sp { display: none; }
+.w.marker { font-weight: 900; -webkit-text-stroke: .6px currentColor; font-size: 1.12em; letter-spacing: .02em; }
+/* fingers scroll the daf; only with the pen tool on does the page take every touch for writing */
+.ink-layer { touch-action: pan-y pinch-zoom; }
+.reader:has(.pen-tools.show) .ink-layer { touch-action: none; }
+.leaf-scroll { touch-action: pan-y pinch-zoom; }

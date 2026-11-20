@@ -259,8 +259,10 @@
   }
 
   // ---------- word-span HTML with stable ids for highlighting ----------
+  // מתני׳ / גמ׳ open the Mishna and the Gemara: printed heavier so they stand out on the daf
+  const MARKER = /^(מתני|מתניתין|גמ|גמרא)[׳'"״]*[:.]?$/;
   function spanWords(words, prefix, offset = 0, cls = "") {
-    return words.map((w, i) => `<span class="w ${cls}" data-w="${prefix}:${i + offset}">${esc(w)}</span>`).join('<span class="gap"> </span>');
+    return words.map((w, i) => `<span class="w ${cls}${MARKER.test(w) ? " marker" : ""}" data-w="${prefix}:${i + offset}">${esc(w)}</span>`).join('<span class="gap"> </span>');
   }
 
   // =====================================================================
