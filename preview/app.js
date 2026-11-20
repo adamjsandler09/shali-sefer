@@ -133,6 +133,7 @@
   const plainHe = (w) => w.replace(NIKUD, "").replace(/[.,:;?!״"“”—–()[\]]/g, "").replace(/׳$/, "׳");
   const HE_END = /[.,?!:;]["״׳)\]]*$/;
   const EN_END = /[.,?!:;]["”’)\]]*$/;
+  const EN_ABBR = /^\(?(gen|exod|ex|lev|num|deut|josh|judg|sam|kings|isa|jer|ezek|hos|ps|prov|eccl|chron|neh|dan|esth|comp|cf|ch|chap|v|vv|ver|p|pp|vol|e\.g|i\.e|viz|etc|mr|dr|st|r|rav|b|ibid|loc|op|cit|[a-z])\.$/i;
 
   /** Split word tokens into clauses at their punctuation. */
   function clauses(tokens, isEnd) {
@@ -221,7 +222,11 @@
     if (!ew.length) return hc.map(([a, b]) => ({ from: a, to: b, html: "", text: "" }));
     const anyBold = ew.some((t) => t.b);
     // English clauses; explanation-only clauses (no literal words) join the clause before them
-    let ec = clauses(ew.map((t) => t.w), (t) => EN_END.test(t));
+    const toks = ew.map((t) => t.w);
+    // no cut after an abbreviation ("Exod.", "Comp.", "R."), before a verse number, or inside brackets
+    let depth = 0;
+    const open = toks.map((t) => { depth = Math.max(0, depth + (t.match(/[(\[]/g) || []).length - (t.match(/[)\]]/g) || []).length); return depth > 0; });
+    let ec = clauses(toks, (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !/^\d/.test(toks[i + 1] || ""));
     ec = ec.map(([a, b]) => ({ a, b, lit: anyBold ? ew.slice(a, b).filter((t) => t.b).length : b - a }));
     let lead = [];
     while (anyBold && ec.length > 1 && ec[0].lit === 0) lead.push(ec.shift()); // an introduction before the Mishna/Gemara text
@@ -246,7 +251,7 @@
       const ws = ew.slice(cuts[k][0], cuts[k][1]);
       return {
         from: hc[s.h[0]][0], to: hc[s.h[1] - 1][1],
-        html: phraseHtml(ws), literal: ws.filter((t) => t.b).map((t) => t.w).join(" "), ws,
+        html: phraseHtml(ws), literal: (anyBold ? ws.filter((t) => t.b) : ws).map((t) => t.w).join(" "), ws,
         text: ws.map((t) => t.w).join(" "),
         lead: k === 0 && lead.length ? phraseHtml(ew.slice(lead[0].a, lead[lead.length - 1].b)) : "",
       };
@@ -1328,7 +1333,7 @@
     let body;
     if (state.tLang === "he") body = `<span class="he" dir="rtl">${esc(p.he)}</span>`;
     else if (state.level === 0) body = "";
-    else if (p.ws && state.level === 1) body = esc(p.literal || "");
+    else if (p.ws && state.level === 1) body = esc(p.literal || p.text || "");
     else if (p.ws && state.level === 2) {
       // literal words plus short glosses (up to four words); longer explanation is left out
       const runs = []; p.ws.forEach((t) => { const r = runs[runs.length - 1]; if (r && r.b === t.b) r.ws.push(t); else runs.push({ b: t.b, ws: [t] }); });

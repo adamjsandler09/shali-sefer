@@ -676,3 +676,10 @@ html, body, .app, .view, .home, .reader { overflow-x: hidden; max-width: 100vw; 
 .amud-nav { right: max(4px, env(safe-area-inset-right, 0px)); z-index: 5; }
 .amud-nav button { background: color-mix(in srgb, var(--rd-card) 85%, transparent); box-shadow: 0 1px 4px rgba(0,0,0,.15); }
 @media (max-width: 600px) { .leaf-scroll { padding: 4px 4px 10px; } }
+
+/* reader top bar: the title takes the space between the controls and never sits on them */
+.mk-top { display: flex; }
+.mk-title { position: static; transform: none; flex: 1 1 auto; min-width: 0; order: 0; overflow: hidden; }
+.mk-title .he, .mk-title small { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 600px) { .mk-title { order: -1; flex: 1 0 100%; } }
+.mk-top > .sp { display: none; }
