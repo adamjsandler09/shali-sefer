@@ -1517,7 +1517,8 @@
     // A Hebrew sefer turns left-to-right: dragging toward the right is the next page.
     let t0 = null, dragging = false;
     const boxEl = $(".leaf-box", el);
-    const reset = (anim) => { boxEl.style.transition = anim ? "transform .22s ease, opacity .22s ease" : ""; boxEl.style.transform = ""; boxEl.style.opacity = ""; };
+    const reset = (anim) => { boxEl.style.transition = anim ? "transform .2s cubic-bezier(.2,.7,.2,1)" : ""; boxEl.style.transform = ""; boxEl.style.willChange = ""; };
+    let raf = 0, lastDx = 0;
     area.addEventListener("touchstart", (e) => {
       if (e.touches.length !== 1 || state.pen) { t0 = null; return; }
       t0 = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() }; dragging = false;
@@ -1525,19 +1526,22 @@
     area.addEventListener("touchmove", (e) => {
       if (!t0) return;
       const dx = e.touches[0].clientX - t0.x, dy = e.touches[0].clientY - t0.y;
-      if (!dragging) { if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) { if (Math.abs(dy) > 12) t0 = null; return; } dragging = true; }
+      if (!dragging) { if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) { if (Math.abs(dy) > 12) t0 = null; return; } dragging = true; boxEl.style.transition = ""; boxEl.style.willChange = "transform"; }
       e.preventDefault();
-      const w = area.clientWidth || 1, f = Math.max(-1, Math.min(1, dx / w));
-      boxEl.style.transition = ""; boxEl.style.transformOrigin = dx > 0 ? "0% 50%" : "100% 50%";
-      boxEl.style.transform = `translateX(${dx * 0.6}px) perspective(1600px) rotateY(${f * 18}deg)`;
-      boxEl.style.opacity = String(1 - Math.abs(f) * 0.25);
+      lastDx = dx;
+      if (!raf) raf = requestAnimationFrame(() => { raf = 0; boxEl.style.transform = `translate3d(${lastDx}px,0,0)`; });
     }, { passive: false });
     area.addEventListener("touchend", (e) => {
       if (!t0) return;
       const dx = (e.changedTouches[0]?.clientX ?? t0.x) - t0.x, dt = Date.now() - t0.t, was = dragging; t0 = null; dragging = false;
       if (!was) return;
-      const go = Math.abs(dx) > Math.min(120, area.clientWidth * 0.18) || (Math.abs(dx) > 40 && dt < 250);
-      if (go) { reset(false); turnPage(dx > 0 ? 1 : -1); } else reset(true);
+      cancelAnimationFrame(raf); raf = 0;
+      const go = Math.abs(dx) > Math.min(110, area.clientWidth * 0.16) || (Math.abs(dx) > 35 && dt < 260);
+      if (!go) return reset(true);
+      const dir = dx > 0 ? 1 : -1;
+      boxEl.style.transition = "transform .16s cubic-bezier(.4,0,1,1)";
+      boxEl.style.transform = `translate3d(${dir * area.clientWidth}px,0,0)`;
+      setTimeout(() => turnPage(dir, false, false, true), 150);
     });
     area.addEventListener("touchcancel", () => { t0 = null; dragging = false; reset(true); });
     // two-finger swipe on a trackpad: a sideways scroll turns the page, same direction as a finger on the iPad
@@ -1799,19 +1803,21 @@
     else if (d < 0 && state.book.page > 0) turnPage(-1, true, true);
   }
 
-  async function turnPage(d, keepStream, toEnd) {
+  async function turnPage(d, keepStream, toEnd, slid) {
     const b = state.book;
     if (b.page + d >= b.pages.length && !(await extend(1))) { toast(b.next ? "Couldn't load the next page." : "End of this sefer."); return; }
     if (b.page + d < 0 && !(await extend(-1))) { toast(b.prev ? "Couldn't load the previous page." : "This is the first page."); return; }
     const np = b.page + d;
     const old = document.querySelector(".leaf");
-    const ghost = old && !matchMedia("(prefers-reduced-motion: reduce)").matches ? old.cloneNode(true) : null;
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ghost = old && !slid && !calm ? old.cloneNode(true) : null;
     b.page = np;
     const page = b.pages[np];
     if (!keepStream || !page.streams[state.stream]?.length) state.stream = Object.keys(page.streams).find((k) => page.streams[k].length) || "main";
     state.idx = toEnd ? Math.max(0, (page.streams[state.stream] || []).length - 1) : 0;
     const fresh = readerView();
     document.querySelector(".reader").replaceWith(fresh);
+    if (slid && !calm) fresh.querySelector(".leaf-box")?.animate([{ transform: `translate3d(${-d * 28}%,0,0)`, opacity: 0.2 }, { transform: "translate3d(0,0,0)", opacity: 1 }], { duration: 240, easing: "cubic-bezier(.2,.7,.2,1)" });
     if (ghost) {
       ghost.classList.add("turning");
       fresh.querySelector(".leaf-box").appendChild(ghost);
