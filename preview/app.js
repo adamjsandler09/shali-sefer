@@ -877,6 +877,7 @@
     else if (state.view === "search") view.appendChild(searchView());
     else if (state.view === "topics") view.appendChild(topicsView());
     else view.appendChild(readerView());
+    syncHash();
     bar.addEventListener("click", (e) => {
       const a = e.target.closest("[data-act]")?.dataset.act;
       if (a === "home") { state.view = "home"; render(); }
@@ -1444,6 +1445,7 @@
 
   // ---------- the one-phrase translation bar ----------
   function showPhrase() {
+    if (state.view === "reader") syncHash();
     const list = currentStream();
     const leaf = document.querySelector(".leaf:not(.turning)");
     if (!leaf) return;
@@ -1839,12 +1841,53 @@
   });
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => state.view === "reader" && render(), 200); });
 
+  // ---------- every screen has its own address, so a refresh (or a shared link) lands on the same page ----------
+  const enc = encodeURIComponent;
+  function hashOf() {
+    const v = state.view;
+    if (v === "library") return "#/library" + (state.libPath?.length ? "/" + state.libPath.map(enc).join("/") : "");
+    if (v === "toc") return "#/contents/" + enc(state.tocTitle || "");
+    if (v === "topics") return "#/topics" + (state.topic ? "/" + enc(state.topic) : "");
+    if (v === "search") return "#/search/" + enc(state.q || "") + (state.qCat ? "?in=" + enc(state.qCat) : "");
+    if (v === "admin") return "#admin";
+    if (v === "reader" && state.book) {
+      const pg = state.book.pages[state.book.page];
+      const ref = (pg?.sub || "").replace(/[–-]\d+(:\d+)?$/, "");
+      return ref ? "#/read/" + enc(ref) + "?at=" + enc(`${state.stream}.${state.idx}`) : "#/";
+    }
+    return "#/";
+  }
+  function syncHash() {
+    const h = hashOf(); if (location.hash === h) return;
+    const same = location.hash.split("?")[0] === h.split("?")[0];
+    try { history[same ? "replaceState" : "pushState"](null, "", h); } catch { /* sandboxed */ }
+  }
+  async function applyHash() {
+    const raw = location.hash.replace(/^#\/?/, ""), [path, query = ""] = raw.split("?");
+    const parts = path.split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
+    const qp = new URLSearchParams(query);
+    if (raw === "admin") { state.view = "admin"; return render(); }
+    if (parts[0] === "library") { state.view = "library"; state.libPath = parts.slice(1).filter(Boolean); return render(); }
+    if (parts[0] === "contents" && parts[1]) { state.view = "toc"; state.tocTitle = parts[1]; return render(); }
+    if (parts[0] === "topics") { state.view = "topics"; state.topic = parts[1] || ""; return render(); }
+    if (parts[0] === "search" && parts[1]) { state.view = "search"; state.q = parts[1]; state.qCat = qp.get("in") || ""; return render(); }
+    if (parts[0] === "read" && parts[1]) {
+      const cur = state.book?.pages[state.book.page]?.sub || "";
+      if (state.view !== "reader" || !cur.startsWith(parts[1])) await openRef(parts[1]);
+      const [st, i] = (qp.get("at") || "").split(".");
+      const list = state.book?.pages[state.book.page]?.streams?.[st];
+      if (list && +i < list.length) { state.stream = st; state.idx = +i; showPhrase(); }
+      return;
+    }
+    state.view = "home"; render();
+  }
+  window.addEventListener("popstate", () => applyHash());
+
   // boot
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
   dafRendererReady = (document.fonts ? document.fonts.ready : Promise.resolve()).then(() =>
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
-  if (location.hash === "#admin") state.view = "admin";
-  render();
+  applyHash();
 })();
