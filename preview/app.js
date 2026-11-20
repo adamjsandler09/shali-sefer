@@ -214,6 +214,7 @@
    * Weights are Hebrew word counts against English literal (bold) word counts.
    */
   const heBut_inside = (hb, a, i) => { for (let k = a + 1; k < i; k++) if (hb[k]) return true; return false; };
+  const keep_inside = (hk, a, i) => { let c = 0; for (let k = a; k < i - 1; k++) if (hk[k]) c++; return c; };
   // lexical anchors (a name, a number, a verse citation seen on both sides) that a step must keep together: [hLine, eClause, weight]
   const pairCost = (pairs, a, i, b, j) => { let c = 0; for (const p of pairs) { const inH = p[0] >= a && p[0] < i, inE = p[1] >= b && p[1] < j; if (inH !== inE) c += p[2]; } return c; };
   function alignClauses(heW, enW, opts = {}) {
@@ -237,6 +238,9 @@
           + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 1.0 : 0)
           + (opts.pairs ? pairCost(opts.pairs, a, i, b, j) : 0)
           + (opts.heBut && heBut_inside(opts.heBut, a, i) ? 3 : 0)
+          // the editors set this clause off (dash / comma after a dash): don't merge it into its neighbour while the English has the clause boundary
+          + (opts.heKeep && keep_inside(opts.heKeep, a, i) * 0.7)
+          + (opts.heEager && i < n && opts.heEager[i - 1] ? (opts.eagerPen ?? 0.6) : 0)
           + (opts.heBut && i < n && j < m && opts.heBut[i] && !opts.enBut[j] ? 3 : 0)
           + (opts.heV && i < n && j < m && opts.heV[i] !== opts.enAnd[j] ? (opts.heV[i] && opts.enAnd[j - 1] && !opts.enAnd[j] && enW[j - 1] <= 4 ? 1.2 : 0.25) : 0);
         if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
@@ -266,22 +270,26 @@
   // Lines follow the Hebrew punctuation: a full stop / colon / question always ends a line; a comma ends one
   // only when that doesn't strand the last word or two of the sentence; a lone leftover word joins the line before.
   const HE_STRONG = /[.?!:;]["״׳)\]]*$/, HE_WEAK = /,["״׳)\]]*$/;
-  function splitLines(tokens, longest = 7) {
-    const out = []; let a = 0;
-    const cut = (i) => {
-      const n = i + 1 - a;
+  function splitLines(tokens, longest = 7, eager = false) {
+    const out = []; let a = 0, afterDash = false;
+    const cut = (i, dash) => {
       out.push([a, i + 1]);
-      a = i + 1;
+      a = i + 1; afterDash = !!dash;
     };
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i], n = i - a + 1;
+      // the editors' dash ("אם יש לו דמים – חייב, …") ends a clause: a line of its own, however short; whatever the editors
+      // then set off with a comma ("חייב,") stands as a line too. Decided by the punctuation, never by the words.
+      if (/–,$/.test(t) && n >= 2) { cut(i, true); continue; }
+      if (afterDash && HE_WEAK.test(t)) { cut(i); continue; }
       // a one-word sentence ("בכסף:") introduces what follows: it joins the next line
       if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1 || /[.?!]["״׳)\]]*$/.test(t)) cut(i); continue; }
       if (HE_WEAK.test(t) && n >= 2 && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
         const toEnd = k - i;
-        if (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2)) { cut(i); continue; }
+        // eager: every comma is a candidate line end; the English clause boundaries decide which ones stay (see buildPhrases)
+        if (eager || (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2))) { cut(i); continue; }
       }
       // never cut after a title or "son of": the name that follows belongs on the same line
       if (/^(רב|רבי|רבן|מר|בר|בן|ר|אבא)$/.test(plainHe(t).replace(/[׳']/g, ""))) continue;
@@ -374,8 +382,19 @@
     return beads;
   }
   function buildPhrases(heTokens, enHtml, opts = {}) {
+    const r = buildPhrasesCore(heTokens, enHtml, opts);
+    if (opts.noEager) return r;
+    // the every-comma split is only trusted when no line swallows a Hebrew full stop / semicolon;
+    // otherwise the English had no clause boundary to confirm it, and the ordinary split stands
+    const swallowed = r.some((p) => heTokens.slice(p.from, p.to - 1).some((t) => HE_STRONG.test(t) && !/:["״׳)\]]*$/.test(t)));
+    return swallowed ? buildPhrasesCore(heTokens, enHtml, { ...opts, noEager: true }) : r;
+  }
+  function buildPhrasesCore(heTokens, enHtml, opts = {}) {
     const ew = enWords(enHtml);
-    const hc = splitLines(heTokens, Math.max(6, opts.maxHe || 7));
+    const hc = splitLines(heTokens, Math.max(6, opts.maxHe || 7), !opts.noEager);
+    // line ends that only the eager (every-comma) split makes: they stand only where the English has a clause boundary too
+    const stdEnds = new Set(opts.noEager ? [] : splitLines(heTokens, Math.max(6, opts.maxHe || 7)).map((r) => r[1]));
+    const heEager = hc.map(([, b]) => !stdEnds.has(b) && b < heTokens.length);
     if (!ew.length) return hc.map(([a, b]) => ({ from: a, to: b, html: "", text: "" }));
     const anyBold = ew.some((t) => t.b);
     // English clauses; explanation-only clauses (no literal words) join the clause before them
@@ -409,6 +428,8 @@
     const heV = hc.map(([a]) => /^ו/.test(plainHe(heTokens[a] || "")) && !/^(ו|וה|וי)$/.test(plainHe(heTokens[a] || "")));
     // a Hebrew line opening with אבל ("but") should meet an English clause opening with "But"
     const heBut = hc.map(([a]) => plainHe(heTokens[a] || "") === "אבל");
+    // lines the editors set off with a dash (and the short clause set off by a comma right after it)
+    const heKeep = hc.map(([a, b], k) => /–,$/.test(heTokens[b - 1] || "") || (k > 0 && /–,$/.test(heTokens[hc[k - 1][1] - 1] || "") && HE_WEAK.test(heTokens[b - 1] || "")));
     const enBut = merged.map((c) => /^but$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
     const enAnd = merged.map((c) => /^(and|but|or)$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
     const heLen = hc.map(([a, b]) => b - a), enLen = merged.map((c) => c.lit || 1);
@@ -416,7 +437,7 @@
     const lineOfTok = new Array(heTokens.length).fill(0); hc.forEach(([a, b], k) => { for (let t = a; t < b; t++) lineOfTok[t] = k; });
     const clauseOfWord = new Array(ew.length).fill(merged.length - 1); merged.forEach((c, k) => { for (let t = c.a; t < c.b; t++) clauseOfWord[t] = k; });
     const pairs = opts.noAnchors ? [] : anchorPairs(heTokens, ew).map((p) => [lineOfTok[p.h], clauseOfWord[p.e], p.w]);
-    const clauseOpts = { ...opts, heS, enS, heV, enAnd, heBut, enBut, pairs };
+    const clauseOpts = { ...opts, heS, enS, heV, enAnd, heBut, enBut, heKeep, heEager, pairs };
     let steps = null;
     if (!opts.noSentences && hc.length > 1 && merged.length > 1) {
       // sentences on both sides, aligned first; the clause alignment then runs inside each sentence pair
@@ -429,7 +450,7 @@
         beads.forEach((bd) => {
           const ha = hg[bd.h[0]].a, hb = hg[bd.h[1] - 1].b, ea = eg[bd.e[0]].a, eb = eg[bd.e[1] - 1].b;
           const sl = (x) => x && x.slice(ha, hb), sle = (x) => x && x.slice(ea, eb);
-          alignClauses(heLen.slice(ha, hb), enLen.slice(ea, eb), { ...opts, pairs: pairs.filter((p) => p[0] >= ha && p[0] < hb && p[1] >= ea && p[1] < eb).map((p) => [p[0] - ha, p[1] - ea, p[2]]), heS: sl(heS), enS: sle(enS), heV: sl(heV), enAnd: sle(enAnd), heBut: sl(heBut), enBut: sle(enBut) })
+          alignClauses(heLen.slice(ha, hb), enLen.slice(ea, eb), { ...opts, pairs: pairs.filter((p) => p[0] >= ha && p[0] < hb && p[1] >= ea && p[1] < eb).map((p) => [p[0] - ha, p[1] - ea, p[2]]), heS: sl(heS), enS: sle(enS), heV: sl(heV), enAnd: sle(enAnd), heBut: sl(heBut), enBut: sle(enBut), heKeep: sl(heKeep), heEager: sl(heEager) })
             .forEach((st) => steps.push({ h: [st.h[0] + ha, st.h[1] + ha], e: [st.e[0] + ea, st.e[1] + ea] }));
         });
       }
@@ -485,7 +506,7 @@
       const rawT = heWords(seg), tokens = [], rawMap = [];
       rawT.forEach((t) => {
         rawMap.push(tokens.length);
-        if (plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += ",";
+        if (plainHe(t)) tokens.push(t); else if (/[—–-]/.test(t) && tokens.length && !HE_END.test(tokens[tokens.length - 1])) tokens[tokens.length - 1] += "–,"; // "–," = the editors' dash (a clause boundary), still a comma for everything else
       });
       rawMap.push(tokens.length);
       const words = tokens.map(plainHe);

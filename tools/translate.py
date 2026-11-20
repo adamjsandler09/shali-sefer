@@ -98,18 +98,41 @@ STRONG = re.compile(r"[.?!:;]['\"״׳)\]]*$")
 WEAK = re.compile(r",['\"״׳)\]]*$")
 
 
-def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
-    """Same split as the reader: a full stop always ends a line; a comma only when the sentence
-    doesn't fit on one line and the cut doesn't strand its last 1-2 words; a lone leftover word joins the line before."""
-    out, a = [], 0
+def split_lines(raw: list[str], longest: int = 7) -> list[tuple[int, int]]:
+    """Same split as the reader (splitLines in preview/app.js, without its English-confirmed "every comma" pass).
+    A stand-alone dash is not a word: it marks the word before it ("–,") and stays with that word's line.
+    Returns ranges over `raw`."""
+    ws, idx = [], []
+    for k, w in enumerate(raw):
+        if NIKUD.sub("", re.sub(r"[.,:;?!״\"“”—–()\[\]]", "", w)):
+            ws.append(w)
+            idx.append(k)
+        elif re.search(r"[—–-]", w) and ws and not re.search(r"[.,?!:;]['\"״׳)\]]*$", ws[-1]):
+            ws[-1] += "–,"
+    idx.append(len(raw))
+    return [(idx[a], idx[b]) for a, b in _split(ws, longest)]
 
-    def cut(i):
-        nonlocal a
+
+def _split(ws: list[str], longest: int) -> list[tuple[int, int]]:
+    """A full stop always ends a line; a comma only when the sentence doesn't fit on one line and the cut doesn't
+    strand its last 1-2 words; a lone leftover word joins the line before. A dash always ends a clause (a line of its
+    own however short), and so does the comma-set-off clause right after it ("אם יש לו דמים – חייב, …")."""
+    out, a, after_dash = [], 0, False
+
+    def cut(i, dash=False):
+        nonlocal a, after_dash
         out.append((a, i + 1))
         a = i + 1
+        after_dash = dash
 
     for i, w in enumerate(ws):
         n = i - a + 1
+        if w.endswith("–,") and n >= 2:
+            cut(i, True)
+            continue
+        if after_dash and WEAK.search(w):
+            cut(i)
+            continue
         if STRONG.search(w):
             # a one-word colon ("בכסף:") introduces what follows: it joins the next line; a one-word full stop/question stands alone
             if n > 1 or i == len(ws) - 1 or re.search(r"[.?!][\"״׳)\]]*$", w):
