@@ -628,8 +628,9 @@
       mount.innerHTML = "";
       const r = window.dafRenderer(mount, {
         contentWidth: "600px", mainWidth: "47%",
-        padding: { vertical: Math.round(9 * scale) + "px", horizontal: Math.round(14 * scale) + "px" },
-        innerPadding: "3px", outerPadding: "3px",
+        // the gutters between the Gemara and Rashi/Tosafot never shrink with a crowded daf: the text shrinks instead
+        padding: { vertical: Math.max(11, Math.round(14 * scale)) + "px", horizontal: Math.max(20, Math.round(24 * scale)) + "px" },
+        innerPadding: "4px", outerPadding: "4px",
         fontFamily: { main: "'Mekorot Vilna', 'Frank Ruhl Libre', serif", inner: "'Mekorot Rashi', 'Noto Rashi Hebrew', serif", outer: "'Mekorot Rashi', 'Noto Rashi Hebrew', serif" },
         direction: "rtl",
         fontSize: { main: (15.5 * scale).toFixed(2) + "px", side: (10.2 * scale).toFixed(2) + "px" },
