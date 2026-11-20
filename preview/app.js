@@ -8,8 +8,67 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const store = {
     get(k, d) { try { const v = localStorage.getItem("shali-preview:" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
-    set(k, v) { try { localStorage.setItem("shali-preview:" + k, JSON.stringify(v)); } catch { /* storage off */ } },
+    set(k, v) { try { localStorage.setItem("shali-preview:" + k, JSON.stringify(v)); } catch { /* storage off */ } cloudSave(k, v); },
   };
+  // ---------- Google sign-in: everything saved on this device also saves to the account (Firebase) ----------
+  const FB_CONFIG = { apiKey: "AIzaSyBs6XY9G9Iy3Xla0XwfLmTJfgNMDffzE6w", authDomain: "otzar-shalhevet.firebaseapp.com", projectId: "otzar-shalhevet",
+    storageBucket: "otzar-shalhevet.firebasestorage.app", messagingSenderId: "248031243967", appId: "1:248031243967:web:104e962860b767b201a00a", measurementId: "G-RD7Z96LRR0" };
+  const FB = "https://www.gstatic.com/firebasejs/10.14.1/";
+  const cloud = { user: null, timers: {}, ready: null };
+  const NO_SYNC = /^(adminToken|editor)$/;
+  const kvId = (k) => k.replace(/\//g, "∕");
+  function cloudSave(k, v) {
+    if (!cloud.user || NO_SYNC.test(k)) return;
+    clearTimeout(cloud.timers[k]);
+    cloud.timers[k] = setTimeout(() => {
+      const { doc, setDoc } = cloud.fs;
+      setDoc(doc(cloud.db, "users", cloud.user.uid, "kv", kvId(k)), { v: JSON.stringify(v), at: Date.now() }).catch((e) => console.warn("save failed", k, e));
+    }, 800);
+  }
+  async function cloudPull() {
+    const { collection, getDocs, doc, setDoc } = cloud.fs, uid = cloud.user.uid;
+    const snap = await getDocs(collection(cloud.db, "users", uid, "kv"));
+    const remote = new Set();
+    snap.forEach((d) => { remote.add(d.id); try { localStorage.setItem("shali-preview:" + d.id.replace(/∕/g, "/"), d.data().v); } catch { /* full */ } });
+    // first sign-in on this device: send up what is only here
+    for (let i = 0; i < localStorage.length; i++) {
+      const full = localStorage.key(i); if (!full?.startsWith("shali-preview:")) continue;
+      const k = full.slice(14); if (NO_SYNC.test(k) || remote.has(kvId(k))) continue;
+      setDoc(doc(cloud.db, "users", uid, "kv", kvId(k)), { v: localStorage.getItem(full), at: Date.now() }).catch(() => {});
+    }
+  }
+  function cloudInit() {
+    cloud.ready = (async () => {
+      const [appM, authM, fsM] = await Promise.all(["firebase-app", "firebase-auth", "firebase-firestore"].map((n) => import(FB + n + ".js")));
+      const app = appM.initializeApp(FB_CONFIG);
+      import(FB + "firebase-analytics.js").then((a) => a.getAnalytics(app)).catch(() => {});
+      cloud.authM = authM; cloud.fs = fsM; cloud.auth = authM.getAuth(app); cloud.db = fsM.getFirestore(app);
+      authM.getRedirectResult(cloud.auth).catch(() => {});
+      authM.onAuthStateChanged(cloud.auth, async (u) => {
+        const was = cloud.user?.uid; cloud.user = u;
+        if (u && was !== u.uid) { try { await cloudPull(); } catch (e) { console.warn("sync failed", e); } toast(`Signed in as ${u.displayName || u.email}`, 2200); }
+        if (state.view !== "reader" || (u && was !== u.uid)) render();
+      });
+    })().catch((e) => console.warn("sign-in unavailable", e));
+  }
+  async function signIn() {
+    await cloud.ready; if (!cloud.auth) return toast("Sign-in needs an internet connection.");
+    const { GoogleAuthProvider, signInWithPopup, signInWithRedirect } = cloud.authM, p = new GoogleAuthProvider();
+    try { await signInWithPopup(cloud.auth, p); }
+    catch (e) { if (/popup-blocked|operation-not-supported/.test(e.code || "")) await signInWithRedirect(cloud.auth, p); else if (!/popup-closed|cancelled-popup/.test(e.code || "")) toast("Couldn't sign in: " + (e.code || e.message)); }
+  }
+  function accountMenu() {
+    const u = cloud.user; if (!u) return signIn();
+    const m = h(`<div class="modal-bg"><div class="modal acct" role="dialog" aria-label="Account">
+      <div class="acct-h">${u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : ""}<div><strong>${esc(u.displayName || "")}</strong><span>${esc(u.email || "")}</span></div></div>
+      <p class="sub">Your annotations, highlights, tags, saved texts and settings are saved to this account and follow you to every device.</p>
+      <div class="acct-b"><button class="btn-ghost" data-out>Sign out</button><button class="btn-red" data-close>Done</button></div></div></div>`);
+    m.addEventListener("click", async (e) => {
+      if (e.target.closest("[data-out]")) { await cloud.authM.signOut(cloud.auth); m.remove(); toast("Signed out"); return; }
+      if (e.target === m || e.target.closest("[data-close]")) m.remove();
+    });
+    document.body.appendChild(m);
+  }
   const ver = (key, lang) => (DATA[key]?.versions || []).find((v) => v.lang === lang);
 
   // ---------- text utilities ----------
@@ -866,6 +925,8 @@
 
   // ---------- views ----------
   const ICON = {
+    user: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>',
+    bookmark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
     clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
     tag: '<svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
     home: '<svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>',
@@ -890,6 +951,7 @@
       <button class="brand" data-act="home" title="Home"><span class="mark">א</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
+      <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : "Sign in"}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">Zemanim</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">Topics</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
@@ -912,6 +974,7 @@
       if (a === "library") { state.view = "library"; state.libPath = []; render(); }
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "zmanim") showZmanim();
+      if (a === "account") accountMenu();
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "licenses") showLicenses();
     });
@@ -933,6 +996,7 @@
         <div class="section-title">Today</div>
         <div class="today" id="today">${todayTiles(DATA.calendar || [])}</div>
       </section>
+      ${store.get("saved", []).length ? `<section><div class="section-title">Saved</div><div class="recent">${store.get("saved", []).map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
       ${recent.length ? `<section><div class="section-title">Recently opened</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
       <section>
         <div class="section-title">Library</div>
@@ -1168,6 +1232,7 @@
         <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+        <button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
         <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
@@ -1251,6 +1316,7 @@
       if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
       if (a === "pen") { state.pen = !state.pen; rerender(); }
+      if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
       if (a === "undo") ink.undo();
@@ -1873,6 +1939,15 @@
   });
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => state.view === "reader" && render(), 200); });
 
+  // ---------- saved texts ----------
+  const curRef = () => { const pg = state.book?.pages[state.book.page]; return { ref: (pg?.sub || "").replace(/[–-]\d+(:\d+)?$/, ""), title: pg?.title || "", sub: pg?.sub || "" }; };
+  const isSaved = () => store.get("saved", []).some((x) => x.ref === curRef().ref);
+  function toggleSaved() {
+    const c = curRef(), list = store.get("saved", []);
+    if (list.some((x) => x.ref === c.ref)) { store.set("saved", list.filter((x) => x.ref !== c.ref)); toast("Removed from Saved"); }
+    else { store.set("saved", [c, ...list].slice(0, 200)); toast(cloud.user ? "Saved to your account" : "Saved on this device · sign in to keep it everywhere", 2200); }
+  }
+
   // ---------- Zemanim (Hebcal) ----------
   const ZMANIM = [["alotHaShachar", "עלות השחר", "Dawn (Alos)"], ["misheyakir", "משיכיר", "Earliest tallis & tefillin"], ["sunrise", "הנץ החמה", "Sunrise"],
     ["sofZmanShmaMGA", "סוף זמן ק״ש · מג״א", "Latest Shema (Magen Avraham)"], ["sofZmanShma", "סוף זמן ק״ש · גר״א", "Latest Shema (Gra)"],
@@ -1994,5 +2069,6 @@
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
+  cloudInit();
   applyHash();
 })();
