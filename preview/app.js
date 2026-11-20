@@ -166,7 +166,8 @@
         const cost = dp[a][b] + 40 * dev * dev + 0.25 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
           + (heLen < 3 && i < n ? 0.08 : 0)
           // sentence ends anchor each other: a Hebrew full stop should meet an English one
-          + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 0.45 : 0);
+          + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 0.45 : 0)
+          + (opts.heV && i < n && j < m && opts.heV[i] !== opts.enAnd[j] ? 0.25 : 0);
         if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
       }
     }
@@ -211,7 +212,7 @@
         const toEnd = k - i;
         if (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2)) { cut(i); continue; }
       }
-      if (n >= longest + 2 || (n >= longest && !tokens.slice(i + 1, i + 3).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) cut(i);
+      if (n >= longest + 3 || (n >= longest && !tokens.slice(i + 1, i + 4).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) cut(i);
     }
     if (a < tokens.length) { if (out.length && tokens.length - a <= 1) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
     return out.length ? out : [[0, tokens.length]];
@@ -232,9 +233,14 @@
     while (anyBold && ec.length > 1 && ec[0].lit === 0) lead.push(ec.shift()); // an introduction before the Mishna/Gemara text
     const merged = [];
     ec.forEach((c) => { if (c.lit === 0 && merged.length) { merged[merged.length - 1].b = c.b; } else merged.push({ ...c }); });
-    const heS = hc.map(([, b]) => (HE_STRONG.test(heTokens[b - 1] || "") ? 2 : HE_WEAK.test(heTokens[b - 1] || "") ? 1 : 0));
+    // a one- or two-word lead-in ("a parable:", "As it is taught:") belongs with what it introduces
+    for (let k = merged.length - 2; k >= 0; k--) if (ew.slice(merged[k].a, merged[k].b).filter((t) => /[A-Za-z]/.test(t.w)).length <= 2 && /:["”’]*$/.test(ew[merged[k].b - 1]?.w || "")) { merged[k].b = merged[k + 1].b; merged[k].lit += merged[k + 1].lit; merged.splice(k + 1, 1); }
+        const heS = hc.map(([, b]) => { const t = heTokens[b - 1] || ""; return /[.?!;:]["״׳)\]]*$/.test(t) ? 2 : /,["״׳)\]]*$/.test(t) ? 1 : 0; });
     const enS = merged.map((c) => /[.?!:;]["”’)\]]*$/.test(ew[c.b - 1]?.w || ""));
-    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS });
+    // a Hebrew line opening with ו ("and") should meet an English clause opening with "And"
+    const heV = hc.map(([a]) => /^ו/.test(plainHe(heTokens[a] || "")) && !/^(ו|וה|וי)$/.test(plainHe(heTokens[a] || "")));
+    const enAnd = merged.map((c) => /^(and|but|or)$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
+    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS, heV, enAnd });
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
@@ -295,8 +301,12 @@
       parts.forEach((p) => streams.gemara.push({ key: `g${s}`, seg: s, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, note: p.note, lead: p.lead, src: "Gemara" }));
       let html = spanWords(words, `g${s}`);
       // the opening word of a perek (Sefaria marks it large) stands alone in its frame
-      if (s === 0 && /^\s*<big>/.test(seg)) html = html.replace(/^<span class="w ([^"]*)"([^>]*)>([^<]*)<\/span>/, '<span class="petach-box"><span class="w petach $1"$2>$3</span></span>');
-      mainHtml += `<span class="seg-span" data-seg="${s}">${html}</span>${s < voc.length - 1 ? '<span class="colon">:</span> ' : ""}`;
+      const isHadran = /^\s*הדרן/.test(stripTags(seg)), afterHadran = s > 0 && /^\s*הדרן/.test(stripTags(voc[s - 1] || ""));
+      if ((s === 0 && /^\s*<big>/.test(seg)) || afterHadran) html = html.replace(MARKER.test(words[0] || "") ? /(?<=^<span class="w [^"]*"[^>]*>[^<]*<\/span><span class="gap"> <\/span>)<span class="w ([^"]*)"([^>]*)>([^<]*)<\/span>/ : /^<span class="w ([^"]*)"([^>]*)>([^<]*)<\/span>/, '<span class="petach-box"><span class="w petach $1"$2>$3</span></span>');
+      const end = !voc.some((x) => /הדרן/.test(x)) && (D.perek?.ends || []).find((e) => e.seg === s || (e.seg >= voc.length && s === voc.length - 1));
+      const hadran = end ? `<span class="hadran">הדרן עלך ${esc(end.name)}${end.last ? ` וסליקא לה מסכת ${esc(D.heBook || "")}` : ""}</span>` : "";
+      if (isHadran) { mainHtml += `<span class="seg-span hadran" data-seg="${s}">${html}</span>`; return; }
+      mainHtml += `<span class="seg-span" data-seg="${s}">${html}</span>${hadran ? '<span class="colon">:</span> ' + hadran : s < voc.length - 1 ? '<span class="colon">:</span> ' : ""}`;
     });
     const commentary = (heArr, enArr, kind, label, perClause, pipe) => {
       let html = "";
@@ -393,7 +403,7 @@
       <div class="margin-notes" style="${page.amud === "a" ? "left:12px" : "right:12px"}">${marginNotes(page, "outer")}</div>
       <div class="daf-host"><div class="daf-mount"></div></div>
       <div class="folio">${page.title}</div>
-      ${page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : ""}`;
+`;
     const mount = $(".daf-mount", leafInner);
     const avail = PAGE_H - 86 - 70;
     let scale = 1;
@@ -599,7 +609,10 @@
         return m && at >= toI(m[1]) && at <= toI(m[2] || m[1]);
       });
       if (i < 0) return null;
-      return { name: (nodes[i].heTitle || "").replace(/^פרק\s+/, ""), ord: `פרק ${ORD[i + 1] || hebNum(i + 1)}` };
+      // perakim that end on this daf: "הדרן עלך" goes after their last line (0-based segment)
+      const ends = nodes.map((n, k) => { const m = /-(\d+[ab]):(\d+)\s*$/.exec(n.wholeRef || "") || /^[^\d]*(\d+[ab]):\d+-(\d+)$/.exec(n.wholeRef || "");
+        return m && m[1] === daf ? { seg: +m[2] - 1, name: (n.heTitle || "").replace(/^פרק\s+/, ""), last: k === nodes.length - 1 } : null; }).filter(Boolean);
+      return { name: (nodes[i].heTitle || "").replace(/^פרק\s+/, ""), ord: `פרק ${ORD[i + 1] || hebNum(i + 1)}`, ends };
     } catch { return null; }
   }
 
@@ -796,7 +809,7 @@
     if (b && dir > 0 && b.page >= b.pages.length - 1 && b.next && await extend(1) && state.view === "reader") {
       const leaf = document.querySelector(".leaf:not(.turning) .leaf-inner");
       const pg = b.pages[b.page];
-      if (leaf && pg.catchword && !leaf.querySelector(".catchword")) leaf.insertAdjacentHTML("beforeend", `<div class="catchword">${esc(pg.catchword)}</div>`);
+
     }
   }
 
@@ -856,9 +869,8 @@
     const shelves = DATA.shelves || [];
     const el = h(`<div class="home"><div class="home-in home2">
       <section class="find">
-        <div class="find-top"><span class="label">Open a sefer or search a phrase</span><span class="heb-date" dir="rtl">${esc(heDate)}</span></div>
         <form class="goto" id="goto">
-          <input id="goto-in" aria-label="Go to a reference" placeholder="ברכות ב · Bava Metzia 21a · האשה נקנית · a woman is acquired" autocomplete="off">
+          <input id="goto-in" aria-label="Go to a reference" placeholder="Search or open a sefer" autocomplete="off">
           <button class="btn-red" type="submit">Go</button>
         </form>
       </section>
@@ -875,7 +887,7 @@
         <div class="section-title">Topics</div>
         <div class="shelf-list">${TOPIC_CATS.map(([slug, en, he]) => `<button class="shelf-row" data-topic="${slug}"><span class="he">${he}</span><span class="t">${en}</span></button>`).join("")}</div>
       </section>
-      <p class="footnote">Texts from Sefaria, each under its own license. Our own literal translations are reviewed by an admin. <button class="linkish" data-admin>Review edits</button></p>
+      <p class="footnote"><button class="linkish" data-admin>Review edits</button></p>
     </div></div>`);
     // today's calendar, live when online
     sget("/api/calendars").then((c) => { const t = $("#today", el); if (t) t.innerHTML = todayTiles(c.calendar_items || []); }).catch(() => {});
@@ -933,7 +945,7 @@
       const cats = nodes.filter((x) => x.category), books = nodes.filter((x) => x.title);
       inner.innerHTML = `
         <nav class="crumbs-l"><button data-lib="">Library</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
-        <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : "The library"}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>Every sefer on Sefaria, shelf by shelf.</p>`}</div>
+        <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : "The library"}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>Every sefer, shelf by shelf.</p>`}</div>
         ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong><span class="n">${countBooks(c).toLocaleString()} sefarim</span></button>`).join("")}</div>` : ""}
         ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span>${b.enShortDesc ? `<span class="d">${esc(b.enShortDesc)}</span>` : ""}</button>`).join("")}</div>` : ""}`;
     })();
@@ -993,6 +1005,15 @@
 
   // ---------- topics: Sefaria's topic index (no Kabbalah) ----------
   const TOPIC_CATS = [["torah-portions", "Torah Portions", "פרשות התורה"], ["laws", "Laws", "הלכות"], ["values", "Values", "ערכים"], ["beliefs", "Beliefs", "אמונות"], ["prayer", "Prayer", "תפילה"], ["places", "Places", "מקומות"]];
+  // "[text](https://www.sefaria.org/Bava_Batra.8b.2?lang=bi)" → a link that opens it here
+  function mdLinks(t) {
+    return esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, txt, url) => {
+      const u = url.replace(/&amp;/g, "&"), tp = /\/topics\/([^?#/]+)/.exec(u), r = /sefaria\.org\/([^?#]+)/.exec(u);
+      if (tp) return `<button class="linkish" data-topic="${esc(tp[1])}">${txt}</button>`;
+      if (r) return `<button class="linkish" data-ref="${esc(decodeURIComponent(r[1]).replace(/_/g, " "))}">${txt}</button>`;
+      return txt;
+    });
+  }
   function topicsView() {
     const slug = state.topic || "";
     const el = h(`<div class="home"><div class="home-in lib"><div class="loading-s">Opening topics…</div></div></div>`);
@@ -1015,7 +1036,7 @@
       const desc = t.description?.en || t.categoryDescription?.en || "";
       inner.innerHTML = `
         <nav class="crumbs-l"><button data-topic="">Topics</button><span>›</span><span>${esc(t.primaryTitle?.en || slug)}</span></nav>
-        <div class="greet"><h1>${esc(t.primaryTitle?.en || slug)} <span class="he">${esc(t.primaryTitle?.he || "")}</span></h1>${desc ? `<p>${esc(desc)}</p>` : ""}</div>
+        <div class="greet"><h1>${esc(t.primaryTitle?.en || slug)} <span class="he">${esc(t.primaryTitle?.he || "")}</span></h1>${desc ? `<p>${mdLinks(desc)}</p>` : ""}</div>
         ${kids.length ? `<div class="shelves">${kids.map((k) => `<button class="shelf" data-topic="${esc(k.topic)}"><span class="he">${esc(k.title?.he || "")}</span><strong>${esc(k.title?.en || k.topic)}</strong>${k.order?.numSources ? `<span class="n">${k.order.numSources} sources</span>` : ""}</button>`).join("")}</div>` : ""}
         ${refs.length ? `<div class="section-title">Sources</div><div class="booklist">${refs.slice(0, 200).map((r) => { const d = r.descriptions?.en; return `<button class="bookrow" data-ref="${esc(r.ref)}"><span class="t">${esc(r.ref)}</span>${d?.title ? `<span class="d">${esc(d.title)}</span>` : ""}</button>`; }).join("")}</div>` : ""}
         ${related.length ? `<div class="section-title">Related</div><div class="s-chips">${related.map((k) => `<button data-topic="${esc(k.topic)}">${esc(k.title?.en || k.topic)}</button>`).join("")}</div>` : ""}`;
@@ -1088,6 +1109,7 @@
     const el = h(`<div class="reader mk">
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
+        <div class="pg-nav"><button data-act="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button></div>
         <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
@@ -1170,6 +1192,7 @@
       if (a === "home") { state.view = "home"; render(); }
       if (a === "next") turnPage(1);
       if (a === "prev") turnPage(-1);
+      if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
       if (a === "pen") { state.pen = !state.pen; rerender(); }
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
@@ -1212,7 +1235,7 @@
     const go = () => {
       if (state.mode === "en") inner.innerHTML = englishHtml(page);
       else if (page.kind === "daf") renderDaf(inner, page);
-      else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units)) + (page.catchword ? `<div class="catchword">${esc(page.catchword)}</div>` : "");
+      else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units));
       bindText(inner);
       paintTags(inner, page);
       paintUserTags(inner);

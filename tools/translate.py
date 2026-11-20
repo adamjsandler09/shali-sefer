@@ -121,7 +121,7 @@ def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
             if k - a + 1 > longest and not (k < len(ws) and k - i <= 2):
                 cut(i)
                 continue
-        if n >= longest + 2 or (n >= longest and not any(STRONG.search(x) or WEAK.search(x) for x in ws[i + 1:i + 3])):
+        if n >= longest + 3 or (n >= longest and not any(STRONG.search(x) or WEAK.search(x) for x in ws[i + 1:i + 4])):
             cut(i)
     if a < len(ws):
         if out and len(ws) - a <= 1:
