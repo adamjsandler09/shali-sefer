@@ -114,7 +114,9 @@ def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
             if n > 1 or i == len(ws) - 1:  # a one-word sentence introduces what follows: it joins the next line
                 cut(i)
             continue
-        if WEAK.search(w) and n >= 2:
+        plain = re.sub(r"[.,:;?!״\"“”—–()\[\]]", "", NIKUD.sub("", w))
+        # a coordinated pair ("X ואנדרוגינוס,") stays with what follows
+        if WEAK.search(w) and n >= 2 and not (n == 2 and re.match(r"ו.", plain)):
             k = i + 1
             while k < len(ws) and not STRONG.search(ws[k]):
                 k += 1

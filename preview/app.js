@@ -148,6 +148,7 @@
    * clauses, so every step reads as a complete thought on both sides.
    * Weights are Hebrew word counts against English literal (bold) word counts.
    */
+  const heBut_inside = (hb, a, i) => { for (let k = a + 1; k < i; k++) if (hb[k]) return true; return false; };
   function alignClauses(heW, enW, opts = {}) {
     const n = heW.length, m = enW.length;
     const H = heW.reduce((a, b) => a + b, 0) || 1, E = enW.reduce((a, b) => a + b, 0) || 1;
@@ -167,7 +168,9 @@
           + (heLen < 3 && i < n ? 0.08 : 0)
           // sentence ends anchor each other: a Hebrew full stop should meet an English one
           + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 0.45 : 0)
-          + (opts.heV && i < n && j < m && opts.heV[i] !== opts.enAnd[j] ? 0.25 : 0);
+          + (opts.heBut && heBut_inside(opts.heBut, a, i) ? 3 : 0)
+          + (opts.heBut && i < n && j < m && opts.heBut[i] && !opts.enBut[j] ? 3 : 0)
+          + (opts.heV && i < n && j < m && opts.heV[i] !== opts.enAnd[j] ? (opts.heV[i] && opts.enAnd[j - 1] && !opts.enAnd[j] && enW[j - 1] <= 4 ? 1.2 : 0.25) : 0);
         if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
       }
     }
@@ -206,7 +209,7 @@
       const t = tokens[i], n = i - a + 1;
       // a one-word sentence ("בכסף:") introduces what follows: it joins the next line
       if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1) cut(i); continue; }
-      if (HE_WEAK.test(t) && n >= 2) {
+      if (HE_WEAK.test(t) && n >= 2 && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
         const toEnd = k - i;
@@ -227,7 +230,10 @@
     // no cut after an abbreviation ("Exod.", "Comp.", "R."), before a verse number, or inside brackets
     let depth = 0;
     const open = toks.map((t) => { depth = Math.max(0, depth + (t.match(/[(\[]/g) || []).length - (t.match(/[)\]]/g) || []).length); return depth > 0; });
-    let ec = clauses(toks, (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !/^\d/.test(toks[i + 1] || ""));
+    // a comma inside a quotation (“Do not remember the former events, and do not ponder…”) is not a clause end
+    let inQ = false;
+    const quoted = toks.map((t) => { if (/^[(\[]*[“]/.test(t)) inQ = true; const q = inQ; if (/[”]["’)\]]*[.,;:?!]?["’)\]]*$/.test(t) && !/^[(\[]*[“]/.test(t) || /”/.test(t)) inQ = false; return q; });
+    let ec = clauses(toks, (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !(quoted[i] && /,$/.test(t)) && !/^\d/.test(toks[i + 1] || ""));
     ec = ec.map(([a, b]) => ({ a, b, lit: anyBold ? ew.slice(a, b).filter((t) => t.b).length : b - a }));
     let lead = [];
     while (anyBold && ec.length > 1 && ec[0].lit === 0) lead.push(ec.shift()); // an introduction before the Mishna/Gemara text
@@ -239,8 +245,11 @@
     const enS = merged.map((c) => /[.?!:;]["”’)\]]*$/.test(ew[c.b - 1]?.w || ""));
     // a Hebrew line opening with ו ("and") should meet an English clause opening with "And"
     const heV = hc.map(([a]) => /^ו/.test(plainHe(heTokens[a] || "")) && !/^(ו|וה|וי)$/.test(plainHe(heTokens[a] || "")));
+    // a Hebrew line opening with אבל ("but") should meet an English clause opening with "But"
+    const heBut = hc.map(([a]) => plainHe(heTokens[a] || "") === "אבל");
+    const enBut = merged.map((c) => /^but$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
     const enAnd = merged.map((c) => /^(and|but|or)$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
-    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS, heV, enAnd });
+    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS, heV, enAnd, heBut, enBut });
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
