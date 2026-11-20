@@ -13,7 +13,9 @@
   const ver = (key, lang) => (DATA[key]?.versions || []).find((v) => v.lang === lang);
 
   // ---------- text utilities ----------
-  const stripTags = (s) => String(s || "").replace(/<br\s*\/?>/gi, " ").replace(/<sup[^>]*>.*?<\/sup>/gi, "").replace(/<i class="footnote">[\s\S]*?<\/i>/gi, "").replace(/<[^>]+>/g, "").replace(/&nbsp;|&thinsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  const ENT = /&(#\d+|#x[\da-f]+|quot|apos|amp|lt|gt|rsquo|lsquo|rdquo|ldquo|ndash|mdash|hellip);/gi;
+  const deEnt = (m, e) => { e = e.toLowerCase(); return e[0] === "#" ? String.fromCodePoint(e[1] === "x" ? parseInt(e.slice(2), 16) : +e.slice(1)) : { quot: '"', apos: "'", amp: "&", lt: "<", gt: ">", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…" }[e]; };
+  const stripTags = (s) => String(s || "").replace(/<br\s*\/?>/gi, " ").replace(/<sup[^>]*>.*?<\/sup>/gi, "").replace(/<i class="footnote">[\s\S]*?<\/i>/gi, "").replace(/<[^>]+>/g, "").replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt).replace(/\s+/g, " ").trim();
   const heWords = (s) => stripTags(s).split(" ").filter(Boolean);
   const GERESH = /[׳״'"]/;
   const hebNum = (n) => {
@@ -40,7 +42,7 @@
         if (/^(i|em)$/i.test(m[2])) i = Math.max(0, i + d);
         continue;
       }
-      for (const w of part.replace(/&nbsp;|&thinsp;/g, " ").replace(/&amp;/g, "&").split(/\s+/)) if (w) out.push({ w, b: b > 0, i: i > 0 });
+      for (const w of part.replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt).split(/\s+/)) if (w) out.push({ w, b: b > 0, i: i > 0 });
     }
     return out;
   }

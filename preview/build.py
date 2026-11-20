@@ -2,7 +2,7 @@
 
 Run:  python3 preview/build.py      then open preview/dist/index.html in a browser.
 """
-import base64, os
+import base64, os, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 p = lambda *a: os.path.join(HERE, *a)
@@ -26,12 +26,14 @@ os.makedirs(p("dist"), exist_ok=True)
 open(p("dist", "shali-sefer-preview.html"), "w", encoding="utf-8").write(body)  # artifact body
 open(p("dist", "index.html"), "w", encoding="utf-8").write(
     '<!doctype html><html><head><meta charset="utf-8">'
-    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>'
+    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    + '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,' + urllib.parse.quote(open(p("icons", "icon.svg"), encoding="utf-8").read()) + '">'
+    + '</head><body>'
     + body + "</body></html>")
 print("built preview/dist/index.html")
 
 # The website (what Vercel serves): site/index.html + our translations, nothing else from the repo.
-import shutil, glob
+import shutil, glob, json
 site = os.path.join(os.path.dirname(p("")), "..", "site")
 site = os.path.normpath(site)
 shutil.rmtree(site, ignore_errors=True)
@@ -39,7 +41,18 @@ os.makedirs(os.path.join(site, "translations"))
 html = open(p("dist", "index.html"), encoding="utf-8").read().replace(
     '<meta charset="utf-8">', '<meta charset="utf-8"><meta name="apple-mobile-web-app-capable" content="yes">'
     '<meta name="theme-color" content="#f7f8fa"><meta name="description" content="Otzar Shalhevet: learn Gemara, Tanach and every sefer with a literal line-by-line translation.">', 1)
+html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">'
+    '<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Otzar">'
+    '<meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
+    '<link rel="icon" type="image/png" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest">', 1)
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
+for f in ("apple-touch-icon.png", "icon-192.png", "icon-512.png"):
+    shutil.copy(p("icons", f), os.path.join(site, f))
+open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
+    "name": "Otzar Shalhevet", "short_name": "Otzar", "start_url": "/", "scope": "/", "display": "standalone",
+    "orientation": "any", "background_color": "#f7f8fa", "theme_color": "#f7f8fa",
+    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+              {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}))
 for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
     if os.path.basename(f) != "edits.json":
         shutil.copy(f, os.path.join(site, "translations"))
