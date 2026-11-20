@@ -149,6 +149,8 @@
    * Weights are Hebrew word counts against English literal (bold) word counts.
    */
   const heBut_inside = (hb, a, i) => { for (let k = a + 1; k < i; k++) if (hb[k]) return true; return false; };
+  // lexical anchors (a name, a number, a verse citation seen on both sides) that a step must keep together: [hLine, eClause, weight]
+  const pairCost = (pairs, a, i, b, j) => { let c = 0; for (const p of pairs) { const inH = p[0] >= a && p[0] < i, inE = p[1] >= b && p[1] < j; if (inH !== inE) c += p[2]; } return c; };
   function alignClauses(heW, enW, opts = {}) {
     const n = heW.length, m = enW.length;
     const H = heW.reduce((a, b) => a + b, 0) || 1, E = enW.reduce((a, b) => a + b, 0) || 1;
@@ -164,10 +166,11 @@
         if (dp[a][b] >= INF) continue;
         const dev = cH[i] / H - cE[j] / E;
         const heLen = cH[i] - cH[a], enLen = cE[j] - cE[b];
-        const cost = dp[a][b] + 40 * dev * dev + 0.25 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
+        const cost = dp[a][b] + 40 * dev * dev + 0.10 * Math.max(0, heLen - maxHe) ** 2 + 0.02 * Math.max(0, enLen - maxHe * 1.5) ** 2 + 0.03
           + (heLen < 3 && i < n ? 0.08 : 0)
           // sentence ends anchor each other: a Hebrew full stop should meet an English one
-          + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 0.45 : 0)
+          + (opts.heS && opts.enS && i < n && j < m && ((opts.heS[i - 1] === 2 && !opts.enS[j - 1]) || (opts.heS[i - 1] === 0 && opts.enS[j - 1])) ? 1.0 : 0)
+          + (opts.pairs ? pairCost(opts.pairs, a, i, b, j) : 0)
           + (opts.heBut && heBut_inside(opts.heBut, a, i) ? 3 : 0)
           + (opts.heBut && i < n && j < m && opts.heBut[i] && !opts.enBut[j] ? 3 : 0)
           + (opts.heV && i < n && j < m && opts.heV[i] !== opts.enAnd[j] ? (opts.heV[i] && opts.enAnd[j - 1] && !opts.enAnd[j] && enW[j - 1] <= 4 ? 1.2 : 0.25) : 0);
@@ -208,17 +211,102 @@
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i], n = i - a + 1;
       // a one-word sentence ("בכסף:") introduces what follows: it joins the next line
-      if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1) cut(i); continue; }
+      if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1 || /[.?!]["״׳)\]]*$/.test(t)) cut(i); continue; }
       if (HE_WEAK.test(t) && n >= 2 && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
         const toEnd = k - i;
         if (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2)) { cut(i); continue; }
       }
+      // never cut after a title or "son of": the name that follows belongs on the same line
+      if (/^(רב|רבי|רבן|מר|בר|בן|ר|אבא)$/.test(plainHe(t).replace(/[׳']/g, ""))) continue;
       if (n >= longest + 3 || (n >= longest && !tokens.slice(i + 1, i + 4).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) cut(i);
     }
     if (a < tokens.length) { if (out.length && tokens.length - a <= 1) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
     return out.length ? out : [[0, tokens.length]];
+  }
+  // ---------- anchors: names, numbers, citations that must sit on the same line in both languages ----------
+  const A_HE_SK = { ב: "b", פ: "p", ף: "p", כ: "k", ך: "k", ק: "k", ג: "g", ד: "d", ט: "t", ת: "t", ס: "s", ש: "s", ז: "s", צ: "s", ץ: "s", ל: "l", מ: "m", ם: "m", נ: "n", ן: "n", ר: "r" };
+  const aCollapse = (x) => x.replace(/(.)\1+/g, "$1");
+  const heSkel = (w) => aCollapse([...w].map((c) => A_HE_SK[c] || "").join(""));
+  const enSkel = (w) => aCollapse(w.toLowerCase().replace(/[’']s$/, "").replace(/[^a-z]/g, "").replace(/ph/g, "p").replace(/kh|ch|sh/g, (m) => (m === "sh" ? "s" : "")).replace(/tz|ts|z/g, "s").replace(/ck|c|q/g, "k").replace(/th/g, "t").replace(/[wv]/g, "b").replace(/f/g, "p").replace(/[hjy]/g, "").replace(/[aeiou]/g, ""));
+  const A_STOP = new Set("the and but he she they it if when this that there where what why how who for as in on at so now then his her their our my your one some all any do does did is are was were be not no yes god lord said says say i you we a an of to from with by or also however thus therefore since because although once such these those other another each every both either neither mishnah gemara talmud scripture".split(" "));
+  const A_LEX = { דוד: "David", נח: "Noah", עשו: "Esau", לוט: "Lot", לאה: "Leah", דן: "Dan", יהודה: "Judah", אביי: "Abaye", בבל: "Babylon", מצרים: "Egypt", רומי: "Rome", פרעה: "Pharaoh", שמעון: "Simeon", לוי: "Levi", ראובן: "Reuben", יששכר: "Issachar", זבולון: "Zebulun", נפתלי: "Naphtali", בנימין: "Benjamin", אפרים: "Ephraim", מנשה: "Manasseh", יוסף: "Joseph", אהרן: "Aaron", שלמה: "Solomon", שמואל: "Samuel", ישעיהו: "Isaiah", ירמיהו: "Jeremiah", יחזקאל: "Ezekiel", דניאל: "Daniel", איוב: "Job", אסתר: "Esther", סיני: "Sinai", כנען: "Canaan", שאול: "Saul", אליהו: "Elijah", אלישע: "Elisha", חזקיהו: "Hezekiah", יאשיהו: "Josiah", המן: "Haman", מרדכי: "Mordecai", רבי: "Rabbi", רבן: "Rabban", רבה: "Rabbah", רבא: "Rava", רב: "Rav", יהושע: "Joshua", אלעזר: "Eleazar", קורח: "Korah" };
+  const A_LEX_SK = {}; Object.keys(A_LEX).forEach((k) => { A_LEX_SK[k] = enSkel(A_LEX[k]); });
+  const A_HE_NUM = { שתי: 2, שנים: 2, שתים: 2, שתיים: 2, שלש: 3, שלשה: 3, שלושה: 3, שלוש: 3, ארבע: 4, ארבעה: 4, חמש: 5, חמשה: 5, חמישה: 5, שש: 6, ששה: 6, שישה: 6, שבע: 7, שבעה: 7, שמונה: 8, תשע: 9, תשעה: 9, עשר: 10, עשרה: 10, עשרים: 20, שלשים: 30, שלושים: 30, ארבעים: 40, חמשים: 50, חמישים: 50, ששים: 60, שבעים: 70, שמונים: 80, תשעים: 90, מאה: 100, מאתים: 200, אלף: 1000, אלפים: 2000, שלשת: 3, ארבעת: 4, חמשת: 5, ששת: 6, שבעת: 7, שמונת: 8, תשעת: 9, עשרת: 10 };
+  const A_EN_NUM = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90, hundred: 100, thousand: 1000 };
+  /** [{h: Hebrew token, e: English word, w: weight}] for the names / numbers / citations that occur equally often on both sides. */
+  function anchorPairs(heTokens, ew) {
+    const H = [], E = [], hp = heTokens.map((t) => t.replace(NIKUD, "").replace(/[.,:;?!"“”—–()[\]׳״'\-׀|]/g, ""));
+    const enNames = new Map(); // skeleton -> the spellings seen (two different names with one skeleton are too ambiguous to anchor)
+    ew.forEach((t, k) => {
+      for (const part of t.w.split(/[-–—]/)) {
+        const bare = part.replace(/^[^A-Za-z]+/, ""); if (!/^[A-Z]/.test(bare)) continue;
+        const clean = bare.replace(/[^A-Za-z]/g, ""); if (clean.length < 2 || A_STOP.has(clean.toLowerCase())) continue;
+        const sk = enSkel(clean); if (sk) { E.push({ key: "n" + sk, i: k }); (enNames.get(sk) || enNames.set(sk, new Set()).get(sk)).add(clean.toLowerCase().replace(/s$/, "")); }
+      }
+      const raw = t.w.replace(/[“”"‘’(),.;:?!]/g, ""), lw = raw.toLowerCase().replace(/s$/, "");
+      const v = /^\d+$/.test(raw) && !/^\d+:\d+/.test(t.w) ? +raw : A_EN_NUM[lw] || null;
+      if (v > 1) E.push({ key: "#" + v, i: k });
+    });
+    hp.forEach((w, k) => {
+      if (!w) return;
+      let done = false;
+      const cands = [w]; if (/^[ובהלמכשד]/.test(w) && w.length > 3) { cands.push(w.slice(1)); if (/^[ובהלמכשד]/.test(w.slice(1)) && w.length > 4) cands.push(w.slice(2)); }
+      cands.forEach((c, ci) => {
+        if (done) return;
+        if (A_HE_NUM[c]) { H.push({ key: "#" + A_HE_NUM[c], i: k }); done = true; return; }
+        let key = A_LEX_SK[c];
+        if (key === undefined) { const sk = heSkel(c); if (sk.length >= 3 || (sk.length === 2 && ci === 0 && c.length >= 3)) key = sk; }
+        if (key !== undefined && enNames.has(key) && enNames.get(key).size === 1) { H.push({ key: "n" + key, i: k }); done = true; }
+      });
+    });
+    // parenthetical citations
+    let d = 0; heTokens.forEach((t, k) => { if (/\(/.test(t)) d = 1; if (d && /\)/.test(t)) { d = 0; H.push({ key: "c", i: k }); } });
+    let buf = []; ew.forEach((t, k) => { if (/\(/.test(t.w) && !d) { d = 1; buf = []; } if (d) buf.push(t.w); if (d && /\)/.test(t.w)) { d = 0; const x = buf.join(" "); if (/\d/.test(x) && /[A-Z][a-z]+/.test(x) && buf.length <= 8) E.push({ key: "c", i: k }); } });
+    const ambiguous = (o) => o.key[0] === "n" && enNames.get(o.key.slice(1)).size > 1;
+    for (let q = E.length - 1; q >= 0; q--) if (ambiguous(E[q])) E.splice(q, 1);
+    const by = (arr) => { const m = new Map(); arr.forEach((o) => { (m.get(o.key) || m.set(o.key, []).get(o.key)).push(o); }); return m; };
+    const hm = by(H), em = by(E), out = [];
+    hm.forEach((hs, k) => { const es = em.get(k); if (es && es.length === hs.length) hs.forEach((x, n) => out.push({ h: x.i, e: es[n].i, w: k[0] === "c" ? 1.5 : 1 })); });
+    return out;
+  }
+
+  // ---------- sentence layer ----------
+  // Lines are aligned inside each sentence pair, never across the whole paragraph, so one wrong guess cannot shift every later line.
+  const HE_SPEAK = /^(ו|ד|וד)?(אמר|אמרו|אמרי|אמרה|אמרת|אומר|אומרים|אומרת|תנן|תניא|תני|תנא|תנו|כתיב|שנאמר|נאמר|קרי|דרש|מתיב|שאל|שאלו|ענה|השיב|אמרינן|איתמר|לימא|מקשי|פריך|קתני|מנא)$/;
+  const EN_SPEAK = /^(say|says|said|saying|taught|teaches|teach|asked|asks|answered|answers|replied|states|stated|objected|raised|written|wrote|explained|explains|challenged|inquired|ruled|learned|quoted|continued|read|reads|called|cited|recited|asking|answering)$/i;
+  /** Group lines/clauses into sentences. words(k) = the words of unit k, kind of its last word: 3 "?", 2 "." / "!", 1 ":" / ";" (a speech colon is no end), 0 none. */
+  function sentenceGroups(n, lastWord, firstIdx, wordsIn, isSpeak) {
+    const groups = []; let a = 0, spoken = false, count = 0;
+    for (let k = 0; k < n; k++) {
+      const w = lastWord(k) || "", bare = w.replace(/["”’“‘)\]״׳]+$/, "");
+      const ws = wordsIn(k); count += ws.length; if (ws.some(isSpeak)) spoken = true;
+      let kind = /\?$/.test(bare) ? 3 : /[.!]$/.test(bare) ? 2 : /[:;]$/.test(bare) ? 1 : 0;
+      if (kind === 1 && /:$/.test(bare) && spoken && count <= 12 && k < n - 1) kind = 0; // "X said:" introduces what follows
+      if (kind || k === n - 1) { groups.push({ a, b: k + 1, kind }); a = k + 1; spoken = false; count = 0; }
+    }
+    return groups;
+  }
+  /** Gale-Church style bead alignment of sentences (1-1, 1-2, 2-1, 2-2, up to 3 merged); `h`/`e` = [{w, kind}] */
+  function alignSentences(h, e, pairs = []) {
+    const n = h.length, m = e.length, INF = 1e9;
+    const ch = [0], ce = [0]; h.forEach((x) => ch.push(ch[ch.length - 1] + x.w)); e.forEach((x) => ce.push(ce[ce.length - 1] + x.w));
+    const c = (ce[m] || 1) / (ch[n] || 1);
+    const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(INF)), back = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(null));
+    dp[0][0] = 0;
+    for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) for (let a = Math.max(0, i - 3); a < i; a++) for (let b = Math.max(0, j - 3); b < j; b++) {
+      if (dp[a][b] >= INF) continue;
+      const Hs = ch[i] - ch[a], Es = ce[j] - ce[b], d = Es - c * Hs, sd = Math.sqrt(Math.max(Hs, 3)) * 0.9 * Math.max(c, 0.6);
+      let cost = dp[a][b] + 0.5 * (d / sd) ** 2 + 0.9 * (i - a + j - b - 2);
+      if (pairs.length) cost += pairCost(pairs, a, i, b, j);
+      if (i < n && j < m) { const hk = h[i - 1].kind, ek = e[j - 1].kind; if ((hk === 3) !== (ek === 3)) cost += 1.4; else if (hk !== ek) cost += 0.2; }
+      if (cost < dp[i][j]) { dp[i][j] = cost; back[i][j] = [a, b]; }
+    }
+    if (dp[n][m] >= INF) return null;
+    const beads = []; let i = n, j = m;
+    while (i > 0 && j > 0 && back[i][j]) { const [a, b] = back[i][j]; beads.unshift({ h: [a, i], e: [b, j] }); i = a; j = b; }
+    return beads;
   }
   function buildPhrases(heTokens, enHtml, opts = {}) {
     const ew = enWords(enHtml);
@@ -228,8 +316,9 @@
     // English clauses; explanation-only clauses (no literal words) join the clause before them
     const toks = ew.map((t) => t.w);
     // no cut after an abbreviation ("Exod.", "Comp.", "R."), before a verse number, or inside brackets
-    let depth = 0;
-    const open = toks.map((t) => { depth = Math.max(0, depth + (t.match(/[(\[]/g) || []).length - (t.match(/[)\]]/g) || []).length); return depth > 0; });
+    // (a bracket left unclosed in the source must not swallow the rest of the text: it lapses after 25 words)
+    let depth = 0, openedAt = 0;
+    const open = toks.map((t, i) => { const was = depth; depth = Math.max(0, depth + (t.match(/[(\[]/g) || []).length - (t.match(/[)\]]/g) || []).length); if (!was && depth) openedAt = i; if (depth && i - openedAt > 25) depth = 0; return depth > 0; });
     // a comma inside a quotation (“Do not remember the former events, and do not ponder…”) is not a clause end
     let inQ = false;
     const quoted = toks.map((t) => { if (/^[(\[]*[“]/.test(t)) inQ = true; const q = inQ; if (/[”]["’)\]]*[.,;:?!]?["’)\]]*$/.test(t) && !/^[(\[]*[“]/.test(t) || /”/.test(t)) inQ = false; return q; });
@@ -237,7 +326,7 @@
     // with a comma the English leaves out); the alignment can still keep the pieces together
     const SOFT = /^(until|unless|because|although|except|whereas|lest)$/i;
     let lastCut = -1;
-    const hard = (t, i) => EN_END.test(t) && !open[i] && !EN_ABBR.test(t) && !(quoted[i] && /,$/.test(t)) && !/^\d/.test(toks[i + 1] || "");
+    const hard = (t, i) => (EN_END.test(t) || (/”["’)\]]*$/.test(t) && /^[“"\[(A-Z]/.test(toks[i + 1] || ""))) && !open[i] && !EN_ABBR.test(t) && !(quoted[i] && /,$/.test(t)) && !/^\d/.test(toks[i + 1] || "");
     const soft = (i) => !open[i] && !quoted[i] && i - lastCut >= 4 && (SOFT.test((toks[i + 1] || "").replace(/[^A-Za-z]/g, "")) || (/^in$/i.test(toks[i + 1] || "") && /^order/i.test(toks[i + 2] || "")));
     let ec = clauses(toks, (t, i) => { const c = hard(t, i) || soft(i); if (c) lastCut = i; return c; });
     ec = ec.map(([a, b]) => ({ a, b, lit: anyBold ? ew.slice(a, b).filter((t) => t.b).length : b - a }));
@@ -246,7 +335,7 @@
     const merged = [];
     ec.forEach((c) => { if (c.lit === 0 && merged.length) { merged[merged.length - 1].b = c.b; } else merged.push({ ...c }); });
     // a one- or two-word lead-in ("a parable:", "As it is taught:") belongs with what it introduces
-    for (let k = merged.length - 2; k >= 0; k--) if (ew.slice(merged[k].a, merged[k].b).filter((t) => /[A-Za-z]/.test(t.w)).length <= 2 && /:["”’]*$/.test(ew[merged[k].b - 1]?.w || "")) { merged[k].b = merged[k + 1].b; merged[k].lit += merged[k + 1].lit; merged.splice(k + 1, 1); }
+    for (let k = merged.length - 2; k >= 0; k--) if (ew.slice(merged[k].a, merged[k].b).filter((t) => /[A-Za-z]/.test(t.w)).length <= 2 && /:["”’]*$/.test(ew[merged[k].b - 1]?.w || "") && !EN_SPEAK.test((ew[merged[k].b - 1]?.w || "").replace(/[^A-Za-z]/g, ""))) { merged[k].b = merged[k + 1].b; merged[k].lit += merged[k + 1].lit; merged.splice(k + 1, 1); }
         const heS = hc.map(([, b]) => { const t = heTokens[b - 1] || ""; return /[.?!;:]["״׳)\]]*$/.test(t) ? 2 : /,["״׳)\]]*$/.test(t) ? 1 : 0; });
     // "X says:" only introduces what X says: that colon is no sentence end
     const SPEAK = /^(say|says|said|saying|taught|teaches|asked|answered|replied|states|stated|objected|raised)$/i;
@@ -257,12 +346,36 @@
     const heBut = hc.map(([a]) => plainHe(heTokens[a] || "") === "אבל");
     const enBut = merged.map((c) => /^but$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
     const enAnd = merged.map((c) => /^(and|but|or)$/i.test((ew[c.a]?.w || "").replace(/[^A-Za-z]/g, "")));
-    const steps = alignClauses(hc.map(([a, b]) => b - a), merged.map((c) => c.lit || 1), { ...opts, heS, enS, heV, enAnd, heBut, enBut });
+    const heLen = hc.map(([a, b]) => b - a), enLen = merged.map((c) => c.lit || 1);
+    // anchors in line / clause coordinates
+    const lineOfTok = new Array(heTokens.length).fill(0); hc.forEach(([a, b], k) => { for (let t = a; t < b; t++) lineOfTok[t] = k; });
+    const clauseOfWord = new Array(ew.length).fill(merged.length - 1); merged.forEach((c, k) => { for (let t = c.a; t < c.b; t++) clauseOfWord[t] = k; });
+    const pairs = opts.noAnchors ? [] : anchorPairs(heTokens, ew).map((p) => [lineOfTok[p.h], clauseOfWord[p.e], p.w]);
+    const clauseOpts = { ...opts, heS, enS, heV, enAnd, heBut, enBut, pairs };
+    let steps = null;
+    if (!opts.noSentences && hc.length > 1 && merged.length > 1) {
+      // sentences on both sides, aligned first; the clause alignment then runs inside each sentence pair
+      const hg = sentenceGroups(hc.length, (k) => heTokens[hc[k][1] - 1], 0, (k) => heTokens.slice(hc[k][0], hc[k][1]).map(plainHe), (t) => HE_SPEAK.test(t));
+      const eg = sentenceGroups(merged.length, (k) => ew[merged[k].b - 1]?.w, 0, (k) => ew.slice(merged[k].a, merged[k].b).map((t) => t.w.replace(/[^A-Za-z]/g, "")), (t) => EN_SPEAK.test(t));
+      const sum = (arr, g) => arr.slice(g.a, g.b).reduce((x, y) => x + y, 0);
+      const beads = hg.length > 1 && eg.length > 1 ? alignSentences(hg.map((g) => ({ w: sum(heLen, g), kind: g.kind })), eg.map((g) => ({ w: sum(enLen, g), kind: g.kind })), pairs.map((p) => [hg.findIndex((g) => p[0] >= g.a && p[0] < g.b), eg.findIndex((g) => p[1] >= g.a && p[1] < g.b), p[2]])) : null;
+      if (beads) {
+        steps = [];
+        beads.forEach((bd) => {
+          const ha = hg[bd.h[0]].a, hb = hg[bd.h[1] - 1].b, ea = eg[bd.e[0]].a, eb = eg[bd.e[1] - 1].b;
+          const sl = (x) => x && x.slice(ha, hb), sle = (x) => x && x.slice(ea, eb);
+          alignClauses(heLen.slice(ha, hb), enLen.slice(ea, eb), { ...opts, pairs: pairs.filter((p) => p[0] >= ha && p[0] < hb && p[1] >= ea && p[1] < eb).map((p) => [p[0] - ha, p[1] - ea, p[2]]), heS: sl(heS), enS: sle(enS), heV: sl(heV), enAnd: sle(enAnd), heBut: sl(heBut), enBut: sle(enBut) })
+            .forEach((st) => steps.push({ h: [st.h[0] + ha, st.h[1] + ha], e: [st.e[0] + ea, st.e[1] + ea] }));
+        });
+      }
+    }
+    if (!steps) steps = alignClauses(heLen, enLen, clauseOpts);
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
     for (let k = 0; k < cuts.length - 1; k++) {
       for (;;) {
+        if (/[.?!;:]["”’)\]]*$/.test(ew[cuts[k][1] - 1]?.w || "")) break; // a sentence really ends here (even if only in the grey explanation)
         // the last word the reader sees: with a literal (bold) layer, skip the plain explanation words after it
         let j = cuts[k][1] - 1;
         while (anyBold && j > cuts[k][0] && !ew[j].b) j--;
