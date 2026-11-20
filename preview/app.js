@@ -553,7 +553,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags", true), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1225,7 +1225,7 @@
       if (a === "ink") { state.showInk = !state.showInk; rerender(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "coms") showCommentaries();
-      if (a === "autotags") { state.autoTags = !state.autoTags; store.set("autoTags", state.autoTags); rerender(); }
+      if (a === "autotags") { state.autoTags = !state.autoTags; store.set("autoTags2", state.autoTags); rerender(); }
       if (a === "settings") { state.settings = !state.settings; rerender(); }
       if (a === "zoom-in") { state.zoom = Math.min(1.6, state.zoom + 0.1); rerender(); }
       if (a === "zoom-out") { state.zoom = Math.max(0.6, state.zoom - 0.1); rerender(); }
