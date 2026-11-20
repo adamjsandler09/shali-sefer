@@ -849,6 +849,7 @@
 
   // ---------- views ----------
   const ICON = {
+    clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
     tag: '<svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
     home: '<svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>',
     book: '<svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h8"/></svg>',
@@ -872,6 +873,7 @@
       <button class="brand" data-act="home" title="Home"><span class="mark">א</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
+      <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">Zemanim</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">Topics</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">Page</span></button>
       <button class="icon-btn" data-act="licenses" title="Sources and licenses">${ICON.info}<span class="lbl">Sources</span></button>
@@ -892,6 +894,7 @@
       if (a === "home") { state.view = "home"; render(); }
       if (a === "library") { state.view = "library"; state.libPath = []; render(); }
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
+      if (a === "zmanim") showZmanim();
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
       if (a === "licenses") showLicenses();
     });
@@ -1148,6 +1151,7 @@
         <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+        <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
         <button class="mk-ic" data-act="paper" title="Light or dark page">${ICON.moon}</button>
@@ -1230,6 +1234,7 @@
       if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
       if (a === "pen") { state.pen = !state.pen; rerender(); }
+      if (a === "zmanim") showZmanim();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
       if (a === "undo") ink.undo();
       if (a === "ink") { state.showInk = !state.showInk; rerender(); }
@@ -1850,6 +1855,73 @@
     if (e.key === "Escape") document.querySelector(".sheet")?.remove();
   });
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => state.view === "reader" && render(), 200); });
+
+  // ---------- Zemanim (Hebcal) ----------
+  const ZMANIM = [["alotHaShachar", "עלות השחר", "Dawn (Alos)"], ["misheyakir", "משיכיר", "Earliest tallis & tefillin"], ["sunrise", "הנץ החמה", "Sunrise"],
+    ["sofZmanShmaMGA", "סוף זמן ק״ש · מג״א", "Latest Shema (Magen Avraham)"], ["sofZmanShma", "סוף זמן ק״ש · גר״א", "Latest Shema (Gra)"],
+    ["sofZmanTfillaMGA", "סוף זמן תפילה · מג״א", "Latest Shacharis (Magen Avraham)"], ["sofZmanTfilla", "סוף זמן תפילה · גר״א", "Latest Shacharis (Gra)"],
+    ["chatzot", "חצות", "Midday"], ["minchaGedola", "מנחה גדולה", "Earliest Mincha"], ["minchaKetana", "מנחה קטנה", "Mincha Ketana"],
+    ["plagHaMincha", "פלג המנחה", "Plag HaMincha"], ["sunset", "שקיעה", "Sunset"], ["tzeit7083deg", "צאת הכוכבים", "Nightfall (3 stars)"], ["tzeit72min", "צאת · ר״ת", "Rabbeinu Tam (72 min)"]];
+  const ZM_CITIES = [["Jerusalem", { lat: 31.778, lon: 35.235, tzid: "Asia/Jerusalem" }], ["Bnei Brak", { lat: 32.084, lon: 34.834, tzid: "Asia/Jerusalem" }],
+    ["Brooklyn", { zip: "11230" }], ["Lakewood", { zip: "08701" }], ["Teaneck", { zip: "07666" }], ["Five Towns", { zip: "11516" }], ["Monsey", { zip: "10952" }],
+    ["Baltimore", { zip: "21215" }], ["Chicago", { zip: "60645" }], ["Los Angeles", { zip: "90035" }], ["Miami Beach", { zip: "33139" }],
+    ["London", { lat: 51.5074, lon: -0.1278, tzid: "Europe/London" }], ["Toronto", { lat: 43.6532, lon: -79.3832, tzid: "America/Toronto" }]];
+  const zmQuery = (l) => (l.zip ? `zip=${enc(l.zip)}` : `latitude=${l.lat}&longitude=${l.lon}&tzid=${enc(l.tzid)}`);
+  const hhmm = (iso) => { const m = /T(\d\d):(\d\d)/.exec(iso || ""); if (!m) return "–"; const h = +m[1]; return `${h % 12 || 12}:${m[2]} ${h < 12 ? "AM" : "PM"}`; };
+  const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  function showZmanim() {
+    document.querySelector(".zm-bg")?.remove();
+    let day = new Date();
+    const m = h(`<div class="modal-bg zm-bg"><div class="modal zm" role="dialog" aria-label="Zemanim">
+      <div class="zm-h"><h2>Zemanim <span class="he">זמנים</span></h2><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <div class="zm-body"></div></div></div>`);
+    const body = $(".zm-body", m);
+    const picker = (msg) => {
+      body.innerHTML = `${msg ? `<p class="sub">${esc(msg)}</p>` : ""}
+        <button class="btn-red zm-geo" data-geo>Use my location</button>
+        <form class="goto zm-zip"><input name="zip" inputmode="numeric" maxlength="5" placeholder="US ZIP code" aria-label="ZIP code"><button class="btn-red" type="submit">Set</button></form>
+        <div class="s-chips">${ZM_CITIES.map(([n], i) => `<button data-city="${i}">${esc(n)}</button>`).join("")}</div>`;
+    };
+    const setLoc = (l) => { store.set("zmanLoc", l); load(); };
+    async function load() {
+      const loc = store.get("zmanLoc", null);
+      if (!loc) return picker("Where are you? Zemanim depend on your location.");
+      body.innerHTML = `<p class="sub">Loading…</p>`;
+      try {
+        const q = zmQuery(loc), date = ymd(day);
+        const [z, sh] = await Promise.all([fetch(`https://www.hebcal.com/zmanim?cfg=json&${q}&date=${date}`).then((r) => r.json()),
+          fetch(`https://www.hebcal.com/shabbat?cfg=json&${q}&M=on&gy=${day.getFullYear()}&gm=${day.getMonth() + 1}&gd=${day.getDate()}`).then((r) => r.json()).catch(() => null)]);
+        if (!z.times) throw new Error(z.error || "no times");
+        const now = new Date(), isToday = ymd(now) === date;
+        const next = isToday ? ZMANIM.find(([k]) => z.times[k] && new Date(z.times[k]) > now)?.[0] : null;
+        let heDate = ""; try { heDate = new Intl.DateTimeFormat("he-u-ca-hebrew", { day: "numeric", month: "long" }).format(day); } catch { /* old browser */ }
+        const shab = (sh?.items || []).filter((i) => i.category === "candles" || i.category === "havdalah");
+        body.innerHTML = `
+          <div class="zm-loc"><span>${esc(loc.name || z.location?.title || "")}</span><button class="linkish" data-change>Change</button></div>
+          <div class="zm-day"><button class="mk-ic" data-day="-1" aria-label="Previous day">‹</button>
+            <div><strong>${day.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}</strong><span class="he">${esc(heDate)}</span></div>
+            <button class="mk-ic" data-day="1" aria-label="Next day">›</button></div>
+          <div class="zm-list">${ZMANIM.filter(([k]) => z.times[k]).map(([k, he, en]) => `<div class="zm-row ${k === next ? "next" : ""}"><span class="zm-en">${esc(en)}</span><span class="he">${he}</span><span class="zm-t">${hhmm(z.times[k])}</span></div>`).join("")}</div>
+          ${shab.length ? `<div class="section-title zm-st">Shabbos</div><div class="zm-list">${shab.map((i) => `<div class="zm-row"><span class="zm-en">${i.category === "candles" ? "Candle lighting" : "Havdalah"} · ${new Date(i.date).toLocaleDateString(undefined, { weekday: "short" })}</span><span class="he">${i.category === "candles" ? "הדלקת נרות" : "הבדלה"}</span><span class="zm-t">${hhmm(i.date)}</span></div>`).join("")}</div>` : ""}
+          <p class="footnote">Times from Hebcal.</p>`;
+      } catch { picker("Couldn't get zemanim for that place. Try another."); }
+    }
+    m.addEventListener("click", (e) => {
+      if (e.target === m || e.target.closest("[data-close]")) return m.remove();
+      const d = e.target.closest("[data-day]"); if (d) { day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + +d.dataset.day); return load(); }
+      if (e.target.closest("[data-change]")) return picker("");
+      const c = e.target.closest("[data-city]"); if (c) { const [n, l] = ZM_CITIES[+c.dataset.city]; return setLoc({ ...l, name: n }); }
+      if (e.target.closest("[data-geo]")) {
+        if (!navigator.geolocation) return picker("Location isn't available on this device.");
+        body.insertAdjacentHTML("afterbegin", `<p class="sub">Finding you…</p>`);
+        navigator.geolocation.getCurrentPosition((p) => setLoc({ lat: +p.coords.latitude.toFixed(4), lon: +p.coords.longitude.toFixed(4), tzid: Intl.DateTimeFormat().resolvedOptions().timeZone, name: "My location" }),
+          () => picker("Location was blocked. Pick a city or enter a ZIP code."), { timeout: 10000, maximumAge: 3600000 });
+      }
+    });
+    m.addEventListener("submit", (e) => { e.preventDefault(); const z = String(new FormData(e.target).get("zip") || "").trim(); if (/^\d{5}$/.test(z)) setLoc({ zip: z }); });
+    document.body.appendChild(m);
+    load();
+  }
 
   // ---------- every screen has its own address, so a refresh (or a shared link) lands on the same page ----------
   const enc = encodeURIComponent;
