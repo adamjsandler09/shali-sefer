@@ -412,7 +412,7 @@
       id: `${D.book}-${daf}`.toLowerCase().replace(/\s+/g, "-"), kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
       ref: `${D.book} ${daf}`,
       title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: daf,
-      head: { mas: D.heBook, ord: D.perek?.ord || "", name: D.perek?.name || "", daf: hebNum(n) + (daf.endsWith("a") ? "." : ":") },
+      head: { mas: D.heBook, ord: D.perek?.ord || "", name: D.perek?.name || "", daf: hebNum(n) + (daf.endsWith("a") ? "." : ":"), heDaf: hebNum(n).replace(/["״׳']/g, ""), latin: n + (daf.endsWith("a") ? "A" : "B") },
       mainHtml, innerHtml, outerHtml, streams, links2: D.links2 || {}, conntext: D.conntext || {}, pesukim: D.pesukim || {},
       license: [D.gem.heLic, D.gem.enLic].filter(Boolean).join(" · "),
     };
@@ -466,10 +466,11 @@
   // The Vilna running head: the daf number in the outer corner, then the masechta,
   // "perek N" and the perek's name toward the spine; no rule under it.
   function vilnaHead(page) {
+    // the daf in Hebrew at the outer edge, the perek and masechet centered as one group
     const h = page.head, b = page.amud === "b";
-    const parts = [`<span class="vh-daf">${esc(h.daf)}</span>`, `<span class="vh-mas">${esc(h.mas)}</span>`, `<span class="vh-ord">${esc(h.ord)}</span>`, `<span class="vh-name">${esc(h.name)}</span>`];
-    // amud b is a right-hand page: outer corner on the right, so read in order; amud a mirrors it
-    return `<div class="vilna-head ${b ? "vh-b" : "vh-a"}">${(b ? parts : parts.reverse()).join("")}</div>`;
+    const title = [h.name, h.ord, h.mas].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join("");
+    const he = `<span class="vh-daf">${esc(h.heDaf || h.daf)}</span>`, la = `<span class="vh-latin"></span>`; // an empty cell keeps the title centered
+    return `<div class="vilna-head">${b ? la : he}<div class="vh-title">${title}</div>${b ? he : la}</div>`;
   }
   let dafRendererReady = null;
   function renderDaf(leafInner, page) {

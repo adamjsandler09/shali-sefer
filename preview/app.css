@@ -780,3 +780,11 @@ html, body { touch-action: pan-x pan-y; }
 .acct-h div { display: grid; } .acct-h span { color: var(--muted); font-size: 14px; }
 .acct-b { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
 .acct-b button { height: 40px; padding: 0 16px; }
+
+/* the running head: daf number at the edge, perek + masechet centered as one group, folio number at the other edge */
+.vilna-head { display: grid !important; grid-template-columns: 1fr auto 1fr; align-items: baseline; justify-content: initial; }
+.vilna-head > :first-child { justify-self: start; } .vilna-head > :last-child { justify-self: end; }
+.vilna-head .vh-title { display: flex; gap: 22px; font-size: 21px; font-weight: 700; }
+.vilna-head .vh-title span { font-size: inherit; }
+.vilna-head .vh-daf { font-size: 30px; font-weight: 900; }
+.vilna-head .vh-latin { font-family: var(--font-en); font-size: 15px; font-weight: 700; direction: ltr; }
