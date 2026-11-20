@@ -647,6 +647,31 @@
     };
   }
 
+  // more meforshim for the Commentaries panel (not printed on the page); fetched when the panel opens
+  const on = (n) => (b) => `${n} on ${b}`, comma = (n) => (b) => `${n}, ${b}`;
+  const MORE_MEFORSHIM = {
+    torah: [["Rashbam", "רשב״ם", on("Rashbam")], ["Chizkuni", "חזקוני", comma("Chizkuni")], ["Bekhor Shor", "בכור שור", comma("Bekhor Shor")], ["Radak", "רד״ק", on("Radak")],
+      ["Abarbanel", "אברבנאל", (b) => `Abarbanel on Torah, ${b}`], ["Kli Yakar", "כלי יקר", on("Kli Yakar")], ["Or HaChaim", "אור החיים", on("Or HaChaim")],
+      ["Netziv · Haamek Davar", "העמק דבר", on("Haamek Davar")], ["Malbim", "מלבי״ם", on("Malbim")], ["Siftei Chakhamim", "שפתי חכמים", comma("Siftei Chakhamim")]],
+    nach: [["Abarbanel", "אברבנאל", on("Abarbanel")], ["Ralbag", "רלב״ג", on("Ralbag")], ["Metzudat Tzion", "מצודת ציון", on("Metzudat Tzion")]],
+  };
+  const TORAH_BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"];
+  async function moreMeforshim(sheet, page, v) {
+    const box = $(".more-mef", sheet); if (!box) return;
+    const m = /^(.+?) (\d+):/.exec(page.sub || ""); if (!m) { box.remove(); return; }
+    const [, book, ch] = m, set = TORAH_BOOKS.includes(book) ? MORE_MEFORSHIM.torah : MORE_MEFORSHIM.nach;
+    const res = await Promise.all(set.map(([, , t]) => opt(stext(`${t(book)} ${ch}`))));
+    const vs = v != null ? [v] : [...new Set((page.streams.pasuk || []).map((x) => x.seg))];
+    const groups = set.map(([en, he, t], k) => {
+      const g = res[k]; if (!g) return "";
+      const items = vs.flatMap((vv) => { const c = g.he?.[vv]; const arr = (Array.isArray(c) ? c : [c]).filter(Boolean); return arr.length ? [[vv, stripTags(arr.join(" "))]] : []; });
+      if (!items.length) return "";
+      return `<div class="cgroup"><div class="cg-h"><strong>${esc(en)}</strong><span class="he">${he}</span><span class="n">${items.length}</span></div>${items.map(([vv, txt]) => `<button class="item" data-src-ref="${esc(`${t(book)} ${ch}:${vv + 1}`)}"><span class="he">${esc(txt.split(" ").slice(0, 14).join(" "))}…</span><span>${v == null ? `${ch}:${vv + 1}` : ""}</span></button>`).join("")}</div>`;
+    }).join("");
+    box.innerHTML = groups ? `<div class="sub more-h">More meforshim</div>${groups}` : "";
+    sheet.querySelector(".conn-q")?.dispatchEvent(new Event("input"));
+  }
+
   const MEFORSHIM = {
     torah: [["Rashi", "רש״י", "rashi"], ["Ramban", "רמב״ן"], ["Ibn Ezra", "אבן עזרא"], ["Sforno", "ספורנו"]],
     nach: [["Rashi", "רש״י", "rashi"], ["Radak", "רד״ק"], ["Metzudat David", "מצודת דוד"], ["Malbim", "מלבי״ם"]],
@@ -835,7 +860,7 @@
     const root = $("#app");
     root.innerHTML = "";
     const bar = h(`<header class="bar">
-      <button class="brand" data-act="home" title="Home"><span class="mark">ש</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
+      <button class="brand" data-act="home" title="Home"><span class="mark">א</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">Library</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">Topics</span></button>
@@ -1595,7 +1620,7 @@
         let any = false;
         g.querySelectorAll("details.book, .item").forEach((b) => {
           const head = norm((b.querySelector("summary") || b).textContent), hitRefs = v && b.tagName === "DETAILS" ? [...b.querySelectorAll(".ref")].filter((r) => norm(r.textContent).includes(v)) : [];
-          const show = !v || head.includes(v) || hitRefs.length > 0;
+          const show = !v || head.includes(v) || hitRefs.length > 0 || (b.tagName !== "DETAILS" && norm(g.querySelector(".cg-h")?.textContent || "").includes(v));
           b.hidden = !show; if (show) any = true;
           if (b.tagName === "DETAILS") { b.open = !!v && !head.includes(v) && hitRefs.length > 0; b.querySelectorAll(".ref").forEach((r) => (r.hidden = !!v && !head.includes(v) && !norm(r.textContent).includes(v) && hitRefs.length > 0)); }
         });
@@ -1648,13 +1673,16 @@
       <div class="sheet-b">
         ${!whole && v != null ? `<div class="conn-line he">פסוק ${hebNum(v + 1)}</div>` : ""}
         ${groups.length ? groups.map(([k, l]) => `<div class="cgroup"><div class="cg-h"><strong>${names[k] || k}</strong><span class="n">${l.length}</span></div>${l.map(([x, i]) => `<button class="item ${state.stream === k && state.idx === i ? "on" : ""}" data-s="${k}" data-i="${i}"><span class="he">${esc((x.dh || x.he).split(" ").slice(0, 8).join(" "))}</span><span>${k === "other" ? esc(x.src) : ""}</span></button>`).join("")}</div>`).join("") : `<p class="sub">No commentary on this pasuk.</p>`}
+        <div class="more-mef"><p class="sub">Loading more meforshim…</p></div>
       </div></aside>`);
     sheet.addEventListener("click", (e) => {
       if (e.target.closest("[data-close]")) { state.connScope = null; sheet.remove(); }
       const sc = e.target.closest("[data-scope]"); if (sc) { showCommentaries(sc.dataset.scope); return; }
+      const rf = e.target.closest("[data-src-ref]"); if (rf) { openSource(rf.dataset.srcRef); return; }
       const it = e.target.closest(".item"); if (it) { state.stream = it.dataset.s; state.idx = +it.dataset.i; showPhrase(); }
     });
     connSearch(sheet);
+    moreMeforshim(sheet, page, whole ? null : v);
     document.querySelector(".mk-stage").appendChild(sheet);
   }
 

@@ -27,7 +27,7 @@ open(p("dist", "shali-sefer-preview.html"), "w", encoding="utf-8").write(body)  
 open(p("dist", "index.html"), "w", encoding="utf-8").write(
     '<!doctype html><html><head><meta charset="utf-8">'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-    + '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,' + urllib.parse.quote(open(p("icons", "icon.svg"), encoding="utf-8").read()) + '">'
+    + '<link rel="icon" type="image/png" href="data:image/png;base64,' + base64.b64encode(open(p("icons", "favicon.png"), "rb").read()).decode() + '">'
     + '</head><body>'
     + body + "</body></html>")
 print("built preview/dist/index.html")
@@ -44,7 +44,7 @@ html = open(p("dist", "index.html"), encoding="utf-8").read().replace(
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">'
     '<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Otzar">'
     '<meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
-    '<link rel="icon" type="image/png" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest">', 1)
+    '<link rel="manifest" href="/manifest.webmanifest">', 1)
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
 for f in ("apple-touch-icon.png", "icon-192.png", "icon-512.png"):
     shutil.copy(p("icons", f), os.path.join(site, f))
