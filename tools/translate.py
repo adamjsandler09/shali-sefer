@@ -111,7 +111,8 @@ def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
     for i, w in enumerate(ws):
         n = i - a + 1
         if STRONG.search(w):
-            if n > 1 or i == len(ws) - 1:  # a one-word sentence introduces what follows: it joins the next line
+            # a one-word colon ("בכסף:") introduces what follows: it joins the next line; a one-word full stop/question stands alone
+            if n > 1 or i == len(ws) - 1 or re.search(r"[.?!][\"״׳)\]]*$", w):
                 cut(i)
             continue
         plain = re.sub(r"[.,:;?!״\"“”—–()\[\]]", "", NIKUD.sub("", w))
@@ -123,6 +124,9 @@ def split_lines(ws: list[str], longest: int = 7) -> list[tuple[int, int]]:
             if k - a + 1 > longest and not (k < len(ws) and k - i <= 2):
                 cut(i)
                 continue
+        # never cut after a title or "son of": the name that follows belongs on the same line
+        if re.sub(r"[׳']", "", plain) in ("רב", "רבי", "רבן", "מר", "בר", "בן", "ר", "אבא"):
+            continue
         if n >= longest + 3 or (n >= longest and not any(STRONG.search(x) or WEAK.search(x) for x in ws[i + 1:i + 4])):
             cut(i)
     if a < len(ws):

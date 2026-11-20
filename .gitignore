@@ -16,3 +16,6 @@ DerivedData/
 .venv/
 translations/.admin-token
 site/
+
+# Sefaria response cache and results for tools/align-check
+.cache/
