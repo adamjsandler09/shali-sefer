@@ -80,7 +80,22 @@
   // ---------- text utilities ----------
   const ENT = /&(#\d+|#x[\da-f]+|quot|apos|amp|lt|gt|rsquo|lsquo|rdquo|ldquo|ndash|mdash|hellip);/gi;
   const deEnt = (m, e) => { e = e.toLowerCase(); return e[0] === "#" ? String.fromCodePoint(e[1] === "x" ? parseInt(e.slice(2), 16) : +e.slice(1)) : { quot: '"', apos: "'", amp: "&", lt: "<", gt: ">", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…" }[e]; };
-  const stripTags = (s) => String(s || "").replace(/<br\s*\/?>/gi, " ").replace(/<sup[^>]*>.*?<\/sup>/gi, "").replace(/<i class="footnote">[\s\S]*?<\/i>/gi, "").replace(/<[^>]+>/g, "").replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt).replace(/\s+/g, " ").trim();
+  // translators' footnotes (<i class="footnote">…</i>, which may hold italics of their own) and their markers
+  const cutNotes = (h) => {
+    h = String(h || "");
+    if (!/footnote|<sup/i.test(h)) return h;
+    h = h.replace(/<sup[^>]*>[\s\S]*?<\/sup>/gi, "");
+    let out = "", k = 0;
+    for (;;) {
+      const st = h.slice(k).search(/<i\b[^>]*class="[^"]*footnote[^"]*"[^>]*>/i);
+      if (st < 0) return out + h.slice(k);
+      out += h.slice(k, k + st);
+      const re = /<(\/?)i\b[^>]*>/gi; re.lastIndex = k + st; let depth = 0, m;
+      while ((m = re.exec(h))) { depth += m[1] ? -1 : 1; if (depth === 0) break; }
+      k = m ? re.lastIndex : h.length;
+    }
+  };
+  const stripTags = (s) => cutNotes(s).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt).replace(/\s+/g, " ").trim();
   const heWords = (s) => stripTags(s).split(" ").filter(Boolean);
   const GERESH = /[׳״'"]/;
   const hebNum = (n) => {
@@ -92,10 +107,7 @@
   /** English HTML → words, each flagged bold / italic, in order. */
   // translators' footnotes are not part of the translation
   function dropNotes(html) {
-    if (!/footnote/.test(html || "")) return String(html || "");
-    const t = document.createElement("template"); t.innerHTML = html;
-    t.content.querySelectorAll(".footnote, .footnote-marker, sup").forEach((n) => n.remove());
-    return t.innerHTML;
+    return cutNotes(html);
   }
   function enWords(html) {
     // text split by a tag with no space ("<i>peruta</i>," or "[<i>yevama</i>]") is still one word:
@@ -206,8 +218,9 @@
   }
 
   // ---------- clause-based phrases (the way a teacher reads a sugya) ----------
-  const NIKUD = /[֑-ׇ]/g;
-  const plainHe = (w) => w.replace(NIKUD, "").replace(/[.,:;?!״"“”—–()[\]]/g, "").replace(/׳$/, "׳");
+  // vowels and cantillation, but not the maqaf (U+05BE): without it, joined words run together (אתעיניו)
+  const NIKUD = /[\u0591-\u05BD\u05BF-\u05C7]/g;
+  const plainHe = (w) => w.replace(NIKUD, "").replace(/[.,:;?!״"“”—–()[\]\u05BE]/g, "").replace(/׳$/, "׳");
   const HE_END = /[.,?!:;]["״׳)\]]*$/;
   const EN_END = /[.,?!:;]["”’)\]]*$/;
   const EN_ABBR = /^\(?(gen|exod|ex|lev|num|deut|josh|judg|sam|kings|isa|jer|ezek|hos|ps|prov|eccl|chron|neh|dan|esth|comp|cf|ch|chap|v|vv|ver|p|pp|vol|e\.g|i\.e|viz|etc|mr|dr|st|r|rav|b|ibid|loc|op|cit|[a-z])\.$/i;
@@ -292,8 +305,16 @@
       out.push([a, i + 1]);
       a = i + 1; afterDash = !!dash;
     };
+    let paren = 0, citeEnd = false;
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i], n = i - a + 1;
+      // inside a parenthesised source citation ("(קהלת יב, ב)") no line ends: its comma is not a clause end
+      const was = paren;
+      paren = Math.max(0, paren + (t.match(/[(\[]/g) || []).length - (t.match(/[)\]]/g) || []).length);
+      if (paren > 0 && n < longest + 8) continue;
+      // a citation right after a clause end belongs to that clause: the line ends after it
+      if (was > 0 && paren === 0 && citeEnd) { citeEnd = false; cut(i); continue; }
+      if (paren === 0 && /^[(\[]/.test(tokens[i + 1] || "") && /[,;:.]["״׳]*$/.test(t) && n >= 2) { citeEnd = true; continue; }
       // the editors' dash ("אם יש לו דמים – חייב, …") ends a clause: a line of its own, however short; whatever the editors
       // then set off with a comma ("חייב,") stands as a line too. Decided by the punctuation, never by the words.
       if (/–,$/.test(t) && n >= 2) { cut(i, true); continue; }
@@ -341,7 +362,7 @@
   const A_EN_NUM = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90, hundred: 100, thousand: 1000 };
   /** [{h: Hebrew token, e: English word, w: weight}] for the names / numbers / citations that occur equally often on both sides. */
   function anchorPairs(heTokens, ew) {
-    const H = [], E = [], hp = heTokens.map((t) => t.replace(NIKUD, "").replace(/[.,:;?!"“”—–()[\]׳״'\-׀|]/g, ""));
+    const H = [], E = [], hp = heTokens.map((t) => t.replace(NIKUD, "").replace(/[.,:;?!"“”—–()[\]׳״'\-׀|\u05BE]/g, ""));
     const enNames = new Map(); // skeleton -> the spellings seen (two different names with one skeleton are too ambiguous to anchor)
     ew.forEach((t, k) => {
       for (const part of t.w.split(/[-–—]/)) {
@@ -735,10 +756,20 @@
   }
 
   /** Any other sefer: numbered paragraphs, one unit per segment. */
+  // a bold heading the Hebrew opens with ("<b>דין השכמת הבוקר. ובו ט סעיפים:</b><br>") that the English does not have:
+  // it stands as its own line with no English, so it cannot take the first English sentence and shift every line after it
+  function headingSplit(heHtml, enHtml) {
+    const m = /^\s*<b>([\s\S]*?)<\/b>\s*<br\s*\/?>/i.exec(String(heHtml || ""));
+    if (!m || /^\s*<b>[\s\S]*?<\/b>\s*<br/i.test(String(enHtml || ""))) return 0;
+    return heWords(m[1]).length;
+  }
   function buildSeferUnits(D) {
     return D.he.map((seg, i) => {
       const tokens = heWords(seg), words = tokens.map((t) => t.replace(/[״"“”]/g, ""));
-      const stream = buildPhrases(tokens, D.en[i] || "", { maxHe: 8, speechColon: D.kulp }).map((p) => ({ key: "s" + i, seg: i, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, src: "Text" }));
+      const hn = headingSplit(seg, D.en[i]);
+      const head = hn ? [{ from: 0, to: hn, html: "", literal: "", ws: null }] : [];
+      const body = buildPhrases(tokens.slice(hn), D.en[i] || "", { maxHe: 8, speechColon: D.kulp }).map((p) => ({ ...p, from: p.from + hn, to: p.to + hn }));
+      const stream = head.concat(body).map((p) => ({ key: "s" + i, seg: i, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, src: "Text" }));
       return { v: i, units: [{ type: "seg", v: i, head: D.head, html: `<p class="sf-seg"><span class="seg-num">${D.he.length > 1 ? hebNum(i + 1) : ""}</span>${spanWords(words, "s" + i)}</p>`, stream }] };
     });
   }

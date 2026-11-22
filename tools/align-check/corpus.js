@@ -88,7 +88,9 @@ async function units(sec) {
     if (!d || !Array.isArray(d.he) || !Array.isArray(d.en)) return out;
     const flat = (x) => (Array.isArray(x) ? x.flatMap(flat) : [x]);
     const he = d.he.length === d.en.length ? d.he : null; if (!he) return out;
-    he.forEach((seg, i) => { const e = d.en[i]; if (typeof seg === "string" && typeof e === "string" && seg && e) out.push({ ref: `${sec.ref}:${i + 1}`, he: A.heWords(seg), en: e, maxHe: 8, opts: {} }); });
+    // as the site does: an untranslated bold heading the Hebrew opens with stands apart (no English), so it is not aligned
+    const headN = (h, e) => { const m = /^\s*<b>([\s\S]*?)<\/b>\s*<br\s*\/?>/i.exec(h); return !m || /^\s*<b>[\s\S]*?<\/b>\s*<br/i.test(e) ? 0 : A.heWords(m[1]).length; };
+    he.forEach((seg, i) => { const e = d.en[i]; if (typeof seg === "string" && typeof e === "string" && seg && e) { const t = A.heWords(seg).slice(headN(seg, e)); if (t.length) out.push({ ref: `${sec.ref}:${i + 1}`, he: t, en: e, maxHe: 8, opts: {} }); } });
   }
   return out;
 }
