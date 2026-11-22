@@ -830,3 +830,11 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 .pg-nav { flex: none; white-space: nowrap; overflow: visible; }
 .pg-nav button { flex: none; white-space: nowrap; }
 .pg-nav .pg-at { min-width: max-content; padding: 0 8px; direction: rtl; }
+
+/* Select mode: the selection in English, then each word with its own English */
+.sel-flow { font-size: 1.05em; }
+.sel-words { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: .78em; }
+.sw { display: inline-flex; gap: 6px; align-items: baseline; }
+.sw .he { font-family: var(--font-he); font-size: 1.15em; }
+.sw-en { color: var(--ink-soft, var(--muted)); }
+.reader .leaf-inner .w { -webkit-user-select: text; user-select: text; }

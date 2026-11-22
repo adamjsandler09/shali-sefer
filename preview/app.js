@@ -783,7 +783,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all") === "multiple" ? "all" : store.get("tagMode", "all"), unit: store.get("unit", "line"), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: "all", unit: store.get("unit", "line"), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1422,7 +1422,7 @@
           </div>
         </div>
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
-          <span class="tag-lbl">Tag:</span><div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+
           <span class="sp"></span>
           ${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}">${en}</button>`).join("")}
           <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
@@ -1452,13 +1452,14 @@
       const md = e.target.closest("[data-mode]"); if (md) { state.tagMode = md.dataset.mode; state.pendingTag = null; store.set("tagMode", state.tagMode); rerender(); return; }
       const tg = e.target.closest("button[data-tag]");
       if (tg) {
-        if (state.tagMode === "all") tagPhrase(tg.dataset.tag);
-        else {
-          // Word / Range: arm the tag, then tap a word or drag across words on the page
-          state.pendingTag = state.pendingTag === tg.dataset.tag ? null : tg.dataset.tag;
-          el.querySelectorAll("button[data-tag]").forEach((b) => b.classList.toggle("armed", b.dataset.tag === state.pendingTag));
-          if (state.pendingTag !== null) toast(state.tagMode === "single" ? "Tap a word to tag it." : "Drag across the words to tag.", 1600);
-        }
+        // a tag marks whatever is highlighted: the line (Line), the word (Word), or the selected words (Select)
+        const leafT = document.querySelector(".leaf:not(.turning)");
+        if (state.unit === "select") {
+          const sl = window.getSelection(), rg = sl && !sl.isCollapsed && sl.rangeCount ? sl.getRangeAt(0) : null;
+          const ws = rg ? [...leafT.querySelectorAll(".w[data-w]")].filter((x) => rg.intersectsNode(x)) : [];
+          if (ws.length) setTag(ws, tg.dataset.tag); else toast("Select some words first.", 1500);
+        } else if (state.unit === "word") { const w = leafT?.querySelector(".w.hl"); if (w) setTag([w], tg.dataset.tag); }
+        else tagPhrase(tg.dataset.tag);
         return;
       }
       const lv = e.target.closest("[data-level]"); if (lv) { state.level = +lv.dataset.level; store.set("level", state.level); rerender(); return; }
@@ -1569,7 +1570,14 @@
     }, { passive: false });
   }
 
-  // Select mode: tap the first and last word (or drag) and see the English of exactly that stretch
+  // Select mode: select any words with the cursor (or a long-press drag on iPad); each selected word gets its English
+  // from this passage's translation, found with the word associations learned from Sefaria (data/lexalign.json),
+  // falling back to the dictionary; nothing depends on the preset line blocks.
+  let SEL_LEX = null, selLexLoad = null;
+  const loadSelLex = () => (selLexLoad ||= fetch("data/lexalign.json").then((r) => (r.ok ? r.json() : null)).then((d) => { if (d?.he) SEL_LEX = d.he; }).catch(() => {}));
+  const heForm = (t) => String(t).replace(NIKUD, "").replace(/[^א-ת]/g, "");
+  const enStem = (w) => { let x = String(w).toLowerCase().replace(/[’']s$/, "").replace(/[^a-z]/g, ""); if (x.length > 3 && /s$/.test(x) && !/ss$/.test(x)) x = x.slice(0, -1); return x; };
+  const heVariants = (w) => { const f = [w]; if (/^[ובהלמכשד]/.test(w) && w.length > 3) { f.push(w.slice(1)); if (/^[ובהלמכשד]/.test(w[1]) && w.length > 4) f.push(w.slice(2)); } return f; };
   function wordPos(w) {
     const [key, i] = w.dataset.w.split(":"), page = state.book.pages[state.book.page];
     for (const [name, list] of Object.entries(page.streams)) {
@@ -1578,37 +1586,67 @@
     }
     return null;
   }
-  function selectTap(w) {
-    const pos = wordPos(w); if (!pos) return;
-    if (!state.sel || state.sel.b || state.sel.a.stream !== pos.stream) { state.sel = { a: pos, b: null }; }
-    else { state.sel.b = pos; }
-    showSelection();
-  }
-  function showSelection() {
-    const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext"); if (!leaf || !t || !state.sel) return;
+  let selTimer = 0;
+  document.addEventListener("selectionchange", () => {
+    if (state.view !== "reader" || state.unit !== "select") return;
+    clearTimeout(selTimer); selTimer = setTimeout(glossSelection, 250);
+  });
+  async function glossSelection() {
+    const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext"); if (!leaf || !t) return;
+    const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+    const range = sel.getRangeAt(0), words = [...leaf.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
+    if (!words.length) return;
+    await loadSelLex();
     const page = state.book.pages[state.book.page];
-    let { a, b } = state.sel; const list = page.streams[a.stream] || [];
-    if (b && (b.idx < a.idx || (b.idx === a.idx && b.i < a.i))) [a, b] = [b, a];
-    const end = b || a;
-    leaf.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl"));
-    const parts = [];
-    for (let k = a.idx; k <= end.idx; k++) {
-      const p = list[k]; if (!p) continue;
-      const from = k === a.idx ? a.i : p.from, to = k === end.idx ? end.i + 1 : p.to;
-      for (let i = from; i < to; i++) {
-        const w = leaf.querySelector(`.w[data-w="${p.key}:${i}"]`); if (!w) continue;
-        w.classList.add("hl"); const gap = w.nextElementSibling;
-        if ((i < to - 1 || k < end.idx) && gap?.classList.contains("gap")) gap.classList.add("hl");
+    const used = new Set(), picks = [];   // picks: {he, en:[{seg,j,w}]}
+    words.forEach((w, n) => {
+      const pos = wordPos(w); const he = w.textContent.trim(); const out = { he, en: [] };
+      if (pos && SEL_LEX) {
+        const list = page.streams[pos.stream] || [];
+        // the translation around this word: its own line and the lines next to it (the preset blocks are not trusted)
+        const pool = [];
+        for (let k = Math.max(0, pos.idx - 1); k <= Math.min(list.length - 1, pos.idx + 1); k++) (list[k].ws || []).forEach((tk, j) => pool.push({ seg: k, j, tk, near: k === pos.idx ? 0 : 1 }));
+        const anyBold = pool.some((x) => x.tk.b);
+        const f = heForm(he), next = words[n + 1] ? heForm(words[n + 1].textContent) : "";
+        const cands = [...(next ? [f + " " + next] : []), ...heVariants(f)];
+        let best = null;
+        for (const c of cands) {
+          const arr = SEL_LEX[c]; if (!arr) continue;
+          for (let q = 0; q < arr.length; q += 2) {
+            const stem = arr[q], score = arr[q + 1] / 100 - (c.includes(" ") ? 0 : 0.02);
+            for (const x of pool) {
+              if ((anyBold && !x.tk.b) || used.has(x.seg + ":" + x.j) || enStem(x.tk.w) !== stem) continue;
+              const sc = score - x.near * 0.08;
+              if (!best || sc > best.sc) best = { sc, x, c };
+            }
+          }
+        }
+        if (best && best.sc > 0.08) {
+          out.en.push(best.x); used.add(best.x.seg + ":" + best.x.j);
+          // a two-word expression may own a second English word right next to the first ("the verse states")
+          if (best.c.includes(" ")) { const arr = SEL_LEX[best.c]; for (const y of pool) if (y.seg === best.x.seg && Math.abs(y.j - best.x.j) === 1 && !used.has(y.seg + ":" + y.j) && arr.some((v, q) => q % 2 === 0 && v === enStem(y.tk.w))) { out.en.push(y); used.add(y.seg + ":" + y.j); } }
+        }
       }
-      const full = from <= p.from && to >= p.to, en = p.literal || p.text || stripTags(p.html || "");
-      if (en) parts.push(full ? esc(en) : `<span class="g">${esc(en)}</span>`);
-    }
-    const heWords = [...leaf.querySelectorAll(".w.hl")].map((x) => x.textContent.trim());
-    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = heWords.join(" ");
-    const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = b ? `${heWords.length} words` : "tap the last word";
+      picks.push(out);
+    });
+    // the selection in English: the chosen words in the translator's own order, with the short connecting words between them
+    const chosen = picks.flatMap((p) => p.en).sort((a, b) => a.seg - b.seg || a.j - b.j);
+    const strm = page.streams[wordPos(words[0])?.stream] || [];
+    const bySeg = new Map(); chosen.forEach((x) => { const r = bySeg.get(x.seg) || { a: x.j, b: x.j, n: 0 }; r.a = Math.min(r.a, x.j); r.b = Math.max(r.b, x.j); r.n++; bySeg.set(x.seg, r); });
+    const flow = [...bySeg.entries()].sort((a, b) => a[0] - b[0]).map(([seg, r]) => {
+      const ws = strm[seg]?.ws || [];
+      // a short lead-in right before the first matched word belongs to the sentence ("the verse states:", "and")
+      let a = r.a; while (a > 0 && a > r.a - 3 && !/[.;:?!]$/.test(ws[a - 1].w) && !ws[a - 1].b) a--;
+      return ws.slice(a, r.b + 1).map((tk) => tk.w).join(" ");
+    }).join(" ");
+    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = words.map((w) => w.textContent.trim()).join(" ");
+    const posEl = document.querySelector(".gl-pos"); if (posEl) posEl.textContent = `${words.length} word${words.length > 1 ? "s" : ""}`;
+    const row = (p, en) => `<span class="sw"><span class="he" dir="rtl">${esc(p.he)}</span><span class="sw-en">${en}</span></span>`;
     t.classList.add("open");
-    t.innerHTML = b ? (parts.join(" ") || `<span class="g">No English for this stretch.</span>`) + (parts.some((x) => x.startsWith('<span class="g">')) ? `<div class="wm-ctx"><span class="g">Grey: lines only partly inside your selection, shown whole.</span></div>` : "")
-      : `<span class="g">Now tap the last word of the stretch.</span>`;
+    t.innerHTML = `<div class="sel-flow">${flow.trim() ? esc(flow.trim().replace(/\s+([,.;:?!])/g, "$1")) : `<span class="g">…</span>`}</div><div class="sel-words">${picks.map((p, k) => row(p, p.en.length ? esc(p.en.map((x) => x.tk.w.replace(/[,.;:?!]+$/, "")).join(" ")) : `<span class="g" data-dict="${k}">…</span>`)).join("")}</div>`;
+    // words the passage's translation doesn't cover: the dictionary's first sense
+    const ref = page.sub || "";
+    picks.forEach((p, k) => { if (p.en.length) return; lookupWord(heForm(p.he), ref).then((ents) => { const el = t.querySelector(`[data-dict="${k}"]`); if (el) el.textContent = ents[0] ? ents[0].def.split(/[;,.]/)[0].slice(0, 40) : "—"; }); });
   }
 
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
@@ -1657,13 +1695,6 @@
       showWord(w);
     });
     inner.addEventListener("mouseup", () => {
-      if (state.unit === "select") {
-        const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
-        const range = sel.getRangeAt(0), ws = [...inner.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
-        sel.removeAllRanges();
-        if (ws.length) { state.sel = { a: wordPos(ws[0]), b: wordPos(ws[ws.length - 1]) }; showSelection(); }
-        return;
-      }
       if (state.tagMode !== "multiple" || state.pendingTag == null) return;
       const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
       const range = sel.getRangeAt(0);
@@ -1675,7 +1706,7 @@
       const w = e.target.closest(".w[data-w]");
       if (!w) return;
       if (state.tagMode === "single" && state.pendingTag != null) { setTag([w], state.pendingTag); return; }
-      if (state.unit === "select") { selectTap(w); return; }
+      if (state.unit === "select") return;   // selecting with the cursor; the selectionchange handler translates it
       const [key, i] = w.dataset.w.split(":");
       const page = state.book.pages[state.book.page];
       for (const [name, list] of Object.entries(page.streams)) {
@@ -1814,7 +1845,7 @@
   // ---------- the one-phrase translation bar ----------
   function showPhrase() {
     if (state.view === "reader") syncHash();
-    if (state.unit === "select" && state.sel) return showSelection();
+    if (state.unit === "select") { const lf = document.querySelector(".leaf:not(.turning)"); lf?.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl")); const tt = document.querySelector(".ttext"); if (tt && !window.getSelection()?.toString()) tt.innerHTML = `<span class="g">Select any words on the page.</span>`; return; }
     const list = currentStream();
     const leaf = document.querySelector(".leaf:not(.turning)");
     if (!leaf) return;

@@ -47,6 +47,9 @@ html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">'
     '<meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
     '<link rel="manifest" href="/manifest.webmanifest">', 1)
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
+os.makedirs(os.path.join(site, "data"), exist_ok=True)
+if os.path.exists(p("data", "lexalign.json")):
+    shutil.copy(p("data", "lexalign.json"), os.path.join(site, "data", "lexalign.json"))
 for f in ("apple-touch-icon.png", "icon-192.png", "icon-512.png"):
     shutil.copy(p("icons", f), os.path.join(site, f))
 open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
