@@ -652,11 +652,11 @@
   // ---------- word-span HTML with stable ids for highlighting ----------
   // מתני׳ / גמ׳ open the Mishna and the Gemara: printed heavier so they stand out on the daf
   const MARKER = /^(מתני|מתניתין|גמ|גמרא)[׳'"״]*[:.]?$/;
-  // the section heading is the abbreviation (מתני׳, גמ׳); the words מתניתין / גמרא / מתני inside the text are ordinary words
-  // ("וקשיא נמי מתניתין אהדדי")
-  const isMarker = (w, pos) => /^(מתני|גמ)[׳'"״]+[:.]?$/.test(w) || (pos === 0 && /^(מתני|גמ)[:.]?$/.test(w));
+  // the section heading (מתני׳ / גמ׳) only where a section starts — at the start of the text or right after a full stop — never
+  // inside a clause ("וקשיא נמי מתניתין אהדדי", Rashi's "כלומר מתני׳ דקתני")
+  const isMarker = (w, pos, prev) => (pos === 0 || /[:.]$/.test(prev || "")) && /^(מתני|גמ)[׳'"״]*[:.]?$/.test(w);
   function spanWords(words, prefix, offset = 0, cls = "") {
-    return words.map((w, i) => `<span class="w ${cls}${isMarker(w, i + offset) ? " marker" : ""}" data-w="${prefix}:${i + offset}">${esc(w)}</span>`).join('<span class="gap"> </span>');
+    return words.map((w, i) => `<span class="w ${cls}${isMarker(w, i + offset, words[i - 1]) ? " marker" : ""}" data-w="${prefix}:${i + offset}">${esc(w)}</span>`).join('<span class="gap"> </span>');
   }
 
   // =====================================================================
