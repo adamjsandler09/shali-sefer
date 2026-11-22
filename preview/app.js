@@ -1654,15 +1654,25 @@
   const lexCache = new Map();
   async function lookupWord(word, ref) {
     const k = word + "|" + ref; if (lexCache.has(k)) return lexCache.get(k);
-    const pr = sget(`/api/words/${encodeURIComponent(word)}?lookup_ref=${encodeURIComponent(ref)}&never_split=1`).then((list) => {
-      const arr = Array.isArray(list) ? list : [];
-      const rank = (e) => (/Jastrow/i.test(e.parent_lexicon || "") ? 0 : /Klein/i.test(e.parent_lexicon || "") ? 2 : 1);
-      return arr.sort((a, b) => rank(a) - rank(b)).map((e) => {
-        const senses = []; const walk = (c) => (c || []).forEach((x) => { if (x.definition) senses.push(stripTags(x.definition)); walk(x.senses); });
-        walk(e.content?.senses);
-        return { hw: e.headword, lex: (e.parent_lexicon || "").replace(/ Dictionary| Lexicon/g, ""), def: senses.slice(0, 3).join("; ").slice(0, 320) };
-      }).filter((e) => e.def).slice(0, 2);
-    }).catch(() => []);
+    const fetchOne = (w) => sget(`/api/words/${encodeURIComponent(w)}?lookup_ref=${encodeURIComponent(ref)}&never_split=1`).then((list) => (Array.isArray(list) ? list : [])).catch(() => []);
+    const toEntry = (e) => {
+      const senses = []; const walk = (c) => (c || []).forEach((x) => { if (x.definition) senses.push(stripTags(x.definition)); walk(x.senses); });
+      walk(e.content?.senses);
+      return { hw: e.headword, lex: (e.parent_lexicon || "").replace(/ Dictionary| Lexicon/g, ""), def: senses.slice(0, 3).join("; ").slice(0, 360), jas: /Jastrow/i.test(e.parent_lexicon || "") };
+    };
+    const pr = (async () => {
+      // Jastrow always: the word as printed, then without its prefix letters (ו ה ב ל מ כ ש ד), until Jastrow has it
+      const forms = [word]; let w = word;
+      while (/^[ובהלמכשד]/.test(w) && w.length > 3) { w = w.slice(1); forms.push(w); }
+      let other = [];
+      for (const f of forms) {
+        const ents = (await fetchOne(f)).map(toEntry).filter((e) => e.def);
+        const jas = ents.filter((e) => e.jas);
+        if (jas.length) return jas.slice(0, 2);
+        if (!other.length) other = ents;
+      }
+      return other.slice(0, 1);   // only when Jastrow has nothing at all
+    })();
     lexCache.set(k, pr); return pr;
   }
   function showWordMeaning(w, p, t) {
