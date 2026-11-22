@@ -934,10 +934,14 @@
   const opt = (p) => p.catch(() => null);
   const flat = (x) => (Array.isArray(x) ? x.flatMap((y) => (Array.isArray(y) ? flat(y) : [y])) : x ? [x] : []);
   async function stext(ref, heVersion, enVersion) {
-    const q = "version=hebrew" + (heVersion ? "|" + encodeURIComponent(heVersion) : "") + "&version=english" + (enVersion ? "|" + encodeURIComponent(enVersion) : "");
+    // enVersion "best": every English edition, and the one that covers most of this passage (a tie keeps Sefaria's priority order)
+    const best = enVersion === "best";
+    const q = "version=hebrew" + (heVersion ? "|" + encodeURIComponent(heVersion) : "") + "&version=english" + (best ? "|all" : enVersion ? "|" + encodeURIComponent(enVersion) : "");
     const d = await sget(`/api/v3/texts/${encodeURIComponent(ref)}?${q}`);
     if (d.error) throw new Error(d.error);
-    const H = d.versions.find((v) => v.language === "he"), E = d.versions.find((v) => v.language === "en");
+    const filled = (v) => flat(v.text).filter((x) => x && String(x).trim()).length;
+    const H = d.versions.find((v) => v.language === "he");
+    const E = best ? d.versions.filter((v) => v.language === "en").reduce((m, v) => (!m || filled(v) > filled(m) ? v : m), null) : d.versions.find((v) => v.language === "en");
     return {
       ref: d.ref, heRef: d.heRef, sectionRef: d.sectionRef, he: H?.text ?? [], en: E?.text ?? [],
       heLic: H ? `${H.versionTitle} · ${H.license || "license not stated"}` : "", enLic: E ? `${E.versionTitle} · ${E.license || "license not stated"}` : "",
@@ -987,7 +991,7 @@
     try {
       const [g, v, r, t, links, pg, pr, pt] = await Promise.all([
         stext(ref), opt(stext(ref, "William Davidson Edition - Vocalized Aramaic")),
-        opt(stext("Rashi on " + ref)), opt(stext("Tosafot on " + ref)), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
+        opt(stext("Rashi on " + ref, null, "best")), opt(stext("Tosafot on " + ref, null, "best")), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
         ourTranslation(ref), ourTranslation("Rashi on " + ref), ourTranslation("Tosafot on " + ref),
       ]);
       const pk = await perekOf(g.book || book, daf);
@@ -1026,7 +1030,7 @@
     const box = $(".more-mef", sheet); if (!box) return;
     const m = /^(.+?) (\d+):/.exec(page.sub || ""); if (!m) { box.remove(); return; }
     const [, book, ch] = m, set = TORAH_BOOKS.includes(book) ? MORE_MEFORSHIM.torah : MORE_MEFORSHIM.nach;
-    const res = await Promise.all(set.map(([, , t]) => opt(stext(`${t(book)} ${ch}`))));
+    const res = await Promise.all(set.map(([, , t]) => opt(stext(`${t(book)} ${ch}`, null, "best"))));
     const vs = v != null ? [v] : [...new Set((page.streams.pasuk || []).map((x) => x.seg))];
     const groups = set.map(([en, he, t], k) => {
       const g = res[k]; if (!g) return "";
@@ -1049,7 +1053,7 @@
       const set = isTorah ? MEFORSHIM.torah : MEFORSHIM.nach;
       const [targ, ...coms] = await Promise.all([
         opt(stext(isTorah ? `Onkelos ${ref}` : `Targum Jonathan on ${ref}`)),
-        ...set.map(([n]) => opt(stext(`${n} on ${ref}`))),
+        ...set.map(([n]) => opt(stext(`${n} on ${ref}`, null, "best"))),
       ]);
       const ours = (await Promise.all([ref, isTorah ? `Onkelos ${ref}` : `Targum Jonathan on ${ref}`, ...set.map(([n]) => `${n} on ${ref}`)].map(ourTranslation))).filter(Boolean);
       return {
