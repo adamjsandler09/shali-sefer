@@ -6,6 +6,7 @@
 //   export GEMINI_API_KEY=...            (your key; never printed or saved by this script)
 //   node tools/gemini-lines/run.js                       # the three test amudim
 //   node tools/gemini-lines/run.js "Berakhot 2a" ...     # other amudim
+//   node tools/gemini-lines/run.js --all                 # all of Shas (skips amudim already done; stops at the daily limit)
 //   node tools/gemini-lines/run.js --list                # models your key can use
 //   GEMINI_MODEL=<name> node tools/gemini-lines/run.js   # pick a model (default below)
 "use strict";
@@ -27,6 +28,8 @@ async function call(pathq, body) {
     const r = await fetch(API + pathq, { method: body ? "POST" : "GET", headers: { "x-goog-api-key": KEY, "Content-Type": "application/json" }, body: body ? JSON.stringify(body) : undefined });
     if (r.ok) return r.json();
     const t = await r.text();
+    // the free daily allowance is used up: stop the whole run (rerun tomorrow; finished amudim are skipped)
+    if (r.status === 429 && /per.?day|PerDay|daily/i.test(t)) { const e = new Error("DAILY_LIMIT"); e.daily = true; throw e; }
     if (r.status === 429 || r.status >= 500) { const w = 30000 * (attempt + 1); console.log(`  busy/limit (${r.status}), waiting ${w / 1000}s…`); await sleep(w); continue; }
     throw new Error(`Gemini ${r.status}: ${t.slice(0, 300)}`);
   }
@@ -101,7 +104,7 @@ async function doAmud(ref) {
         const j = JSON.parse((r.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join(""));
         const seg = (j.segments || []).find((s) => s.seg === k) || (j.segments || [])[0];
         if (seg && !check(seg, u)) { got.byK.set(k, seg); console.log(`  segment ${k}: fixed on its own`); }
-      } catch { /* try again */ }
+      } catch (e) { if (e.daily) throw e; /* otherwise try again */ }
     }
   }
   problems = us.map((u, k) => (check(got.byK.get(k), u) ? k : null)).filter((k) => k !== null);
@@ -125,10 +128,20 @@ async function doAmud(ref) {
     (r.models || []).filter((m) => (m.supportedGenerationMethods || []).includes("generateContent")).forEach((m) => console.log(m.name.replace("models/", ""), "-", m.displayName));
     return;
   }
-  const refs = args.length ? args : DEFAULT_REFS;
+  let refs = args.filter((a) => !a.startsWith("--"));
+  const all = args.includes("--all");
+  if (all) {
+    const list = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../../.cache/list-bavli.json"), "utf8")).map((x) => x.ref);
+    const done = new Set(fs.existsSync(OUT) ? fs.readdirSync(OUT) : []);
+    refs = list.filter((r) => !done.has(r.replace(/[^\w]+/g, "_") + ".json"));
+    console.log(`All of Shas: ${list.length - refs.length} of ${list.length} amudim already done, ${refs.length} to go.`);
+  } else if (!refs.length) refs = DEFAULT_REFS;
   console.log(`Model: ${MODEL}. ${refs.length} amud(im).`);
   for (const [i, ref] of refs.entries()) {
-    try { await doAmud(ref); } catch (e) { console.log(`${ref}: ${e.message}`); if (/40[13]/.test(e.message)) return; }
+    try { await doAmud(ref); } catch (e) {
+      if (e.daily) { console.log(`\nGoogle's free daily limit is used up. Stopped at ${ref}. Run the same command tomorrow to continue.`); return; }
+      console.log(`${ref}: ${e.message}`); if (/40[13]/.test(e.message)) return;
+    }
     if (i < refs.length - 1) await sleep(GAP);
   }
 })();
