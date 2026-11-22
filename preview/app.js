@@ -2073,11 +2073,10 @@
     if (state.tLang === "he") body = `<span class="he" dir="rtl">${esc(p.he)}</span>`;
     else if (state.level === 0) body = "";
     else if (p.ws && state.level === 1) {
-      // the literal translation plus the short connecting words it needs to read as English ("is", "do we derive");
-      // longer explanations are left out
-      const runs = []; p.ws.forEach((t) => { const r = runs[runs.length - 1]; if (r && r.b === t.b) r.ws.push(t); else runs.push({ b: t.b, ws: [t] }); });
-      // one plain ink: no grey notes in Literal
-      body = esc((runs.some((r) => r.b) ? runs.filter((r) => r.b || r.ws.length <= 3).flatMap((r) => r.ws).map((x) => x.w).join(" ") : p.literal || p.text || ""));
+      // Literal: only the translator's literal (bold) words, the translation of the Hebrew itself; none of the explanation.
+      // One plain ink, no grey notes.
+      const lit = p.ws.filter((x) => x.b).map((x) => x.w).join(" ");
+      body = esc(lit || p.literal || p.text || "");
     }
     else if (p.ws && state.level === 2) {
       // literal words plus short glosses (up to four words); longer explanation is left out
