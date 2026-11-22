@@ -10,7 +10,7 @@ C.units({ kind: "bavli", ref }).then((us) => us.forEach((u) => {
   if (!g) return;
   for (const l of g.lines) {
     let en = ew.slice(l.en[0], l.en[1]).join(" ");
-    for (const [a, b] of l.swaps || []) if (en.includes(a)) en = en.replace(a, `${b} [${a}]`);
+    for (const [a, b] of l.swaps || []) if (en.includes(a)) { const pre = en.slice(0, en.indexOf(a)).trim().split(" ").pop(), bb = b.split(" ")[0] === pre && b.includes(" ") ? b.split(" ").slice(1).join(" ") : b; en = en.replace(a, `${bb} [${a}]`); }
     console.log("  " + u.he.slice(l.he[0], l.he[1]).join(" ").replace(A.NIKUD, "") + "\n      = " + (en || "—"));
   }
 }));

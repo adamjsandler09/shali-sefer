@@ -47,6 +47,7 @@ For EVERY segment, split it into short clause lines and pair each line with its 
 3. Simpler words: where Steinsaltz uses a hard or formal word or phrase, suggest an easier one that means the same in
    context ("invalidates" → "disqualifies", "penetrated the ultimate mind-set" → "understood where he would end up").
    Only real improvements; most lines need none. Each swap must quote words that appear in that line's English exactly.
+   The sentence must still read correctly with the swap in place (don't repeat a neighbouring word, keep the grammar).
 
 Coverage rules (checked by a program): within a segment, the Hebrew ranges must cover H0…Hlast in order with no gaps or
 overlaps, and the English ranges must cover E0…Elast in order with no gaps or overlaps. Ranges are [from, to) — "to" is

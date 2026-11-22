@@ -998,6 +998,8 @@
         if (!f.every((x, k) => norm(out[i + k].w) === x)) continue;
         const last = out[i + f.length - 1].w, tail = (last.match(/[^\w’']+$/) || [""])[0], b = out.slice(i, i + f.length).some((t) => t.b);
         const nw = String(to).split(/\s+/).filter(Boolean).map((w, k, a) => ({ w: k === a.length - 1 ? w + tail : w, b }));
+        // a swap that starts with the word right before it ("still" + "still intact") drops the repeat
+        while (nw.length > 1 && i > 0 && norm(nw[0].w) === norm(out[i - 1].w)) nw.shift();
         out = out.slice(0, i).concat(nw, out.slice(i + f.length)); break;
       }
     }
