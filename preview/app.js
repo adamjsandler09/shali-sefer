@@ -1879,6 +1879,7 @@
       if (r.top < sr.top + 20 || r.bottom > sr.bottom - 20) sc.scrollBy({ top: r.top - sr.top - sr.height * 0.35, behavior: "smooth" });
     }
     const t = document.querySelector(".ttext");
+    if (wordMode && first && t) return showWordMeaning(first, p, t);
     if (!t) return;
     t.style.fontSize = 20 * state.tSize + "px";
     const heBox = document.querySelector(".gl-he"), src = document.querySelector(".gl-src"), pos = document.querySelector(".gl-pos");
