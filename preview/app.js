@@ -1411,7 +1411,7 @@
       </div>
       <div class="mk-dock">
         <div class="gloss" ${state.translate ? "" : "hidden"}>
-          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button></div>
+          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button></div>
           <div class="gl-row">
             <div class="gl-nav">
               <button class="gl-next" data-step="1" aria-label="Next phrase" title="Next phrase (←)">${ICON.left}</button>
@@ -1444,7 +1444,7 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
-      const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
+      const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; state.sel = null; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
       const rm = e.target.closest("[data-rmode]");
       if (rm) { state.mode = rm.dataset.rmode; state.translate = state.mode !== "he"; store.set("mode", state.mode); store.set("translate", state.translate); rerender(); return; }
       const ep = e.target.closest(".enp"); if (ep) { state.stream = ep.dataset.s; state.idx = +ep.dataset.i; showPhrase(); return; }
@@ -1569,6 +1569,48 @@
     }, { passive: false });
   }
 
+  // Select mode: tap the first and last word (or drag) and see the English of exactly that stretch
+  function wordPos(w) {
+    const [key, i] = w.dataset.w.split(":"), page = state.book.pages[state.book.page];
+    for (const [name, list] of Object.entries(page.streams)) {
+      const idx = list.findIndex((p) => p.key === key && +i >= p.from && +i < p.to);
+      if (idx >= 0) return { stream: name, idx, i: +i };
+    }
+    return null;
+  }
+  function selectTap(w) {
+    const pos = wordPos(w); if (!pos) return;
+    if (!state.sel || state.sel.b || state.sel.a.stream !== pos.stream) { state.sel = { a: pos, b: null }; }
+    else { state.sel.b = pos; }
+    showSelection();
+  }
+  function showSelection() {
+    const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext"); if (!leaf || !t || !state.sel) return;
+    const page = state.book.pages[state.book.page];
+    let { a, b } = state.sel; const list = page.streams[a.stream] || [];
+    if (b && (b.idx < a.idx || (b.idx === a.idx && b.i < a.i))) [a, b] = [b, a];
+    const end = b || a;
+    leaf.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl"));
+    const parts = [];
+    for (let k = a.idx; k <= end.idx; k++) {
+      const p = list[k]; if (!p) continue;
+      const from = k === a.idx ? a.i : p.from, to = k === end.idx ? end.i + 1 : p.to;
+      for (let i = from; i < to; i++) {
+        const w = leaf.querySelector(`.w[data-w="${p.key}:${i}"]`); if (!w) continue;
+        w.classList.add("hl"); const gap = w.nextElementSibling;
+        if ((i < to - 1 || k < end.idx) && gap?.classList.contains("gap")) gap.classList.add("hl");
+      }
+      const full = from <= p.from && to >= p.to, en = p.literal || p.text || stripTags(p.html || "");
+      if (en) parts.push(full ? esc(en) : `<span class="g">${esc(en)}</span>`);
+    }
+    const heWords = [...leaf.querySelectorAll(".w.hl")].map((x) => x.textContent.trim());
+    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = heWords.join(" ");
+    const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = b ? `${heWords.length} words` : "tap the last word";
+    t.classList.add("open");
+    t.innerHTML = b ? (parts.join(" ") || `<span class="g">No English for this stretch.</span>`) + (parts.some((x) => x.startsWith('<span class="g">')) ? `<div class="wm-ctx"><span class="g">Grey: lines only partly inside your selection, shown whole.</span></div>` : "")
+      : `<span class="g">Now tap the last word of the stretch.</span>`;
+  }
+
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
   const lexCache = new Map();
   async function lookupWord(word, ref) {
@@ -1615,6 +1657,13 @@
       showWord(w);
     });
     inner.addEventListener("mouseup", () => {
+      if (state.unit === "select") {
+        const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+        const range = sel.getRangeAt(0), ws = [...inner.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
+        sel.removeAllRanges();
+        if (ws.length) { state.sel = { a: wordPos(ws[0]), b: wordPos(ws[ws.length - 1]) }; showSelection(); }
+        return;
+      }
       if (state.tagMode !== "multiple" || state.pendingTag == null) return;
       const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
       const range = sel.getRangeAt(0);
@@ -1626,6 +1675,7 @@
       const w = e.target.closest(".w[data-w]");
       if (!w) return;
       if (state.tagMode === "single" && state.pendingTag != null) { setTag([w], state.pendingTag); return; }
+      if (state.unit === "select") { selectTap(w); return; }
       const [key, i] = w.dataset.w.split(":");
       const page = state.book.pages[state.book.page];
       for (const [name, list] of Object.entries(page.streams)) {
@@ -1764,6 +1814,7 @@
   // ---------- the one-phrase translation bar ----------
   function showPhrase() {
     if (state.view === "reader") syncHash();
+    if (state.unit === "select" && state.sel) return showSelection();
     const list = currentStream();
     const leaf = document.querySelector(".leaf:not(.turning)");
     if (!leaf) return;
