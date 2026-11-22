@@ -814,6 +814,10 @@ html, body { touch-action: pan-x pan-y; }
   --text: #f0e6d6; --muted: #b3a28c; --faint: #8a7a66;
   --accent: #c25b6b; --accent-hi: #d97080; --accent-soft: rgba(194, 91, 107, .16);
   --rd-bg: #17120f; --rd-card: #211a16; --rd-line: #3a2f27; --rd-text: #f0e6d6; --rd-muted: #b3a28c; --rd-hl: rgba(194, 91, 107, .26);
+  /* the page itself (the cream block above sets these too, at the same specificity, so dark must restate them) */
+  --paper: #201a15; --paper-edge: #3a2f27; --panel-paper: #241d18; --ink: #ece2d0; --ink-soft: #b3a28c; --rule: #5b4d3f;
+  --hl: rgba(194, 91, 107, .24); --hl-line: rgba(217, 112, 128, .7);
+  color-scheme: dark;
 }
 body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg); }
 .reader.mk .leaf-scroll { background: var(--bg); }
