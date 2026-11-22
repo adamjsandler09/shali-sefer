@@ -90,7 +90,20 @@ async function doAmud(ref) {
     got = { j, byK };
     if (problems.length && attempt === 0) { console.log(`  ${problems.length} segment(s) failed the check, asking once more…`); got = null; await sleep(GAP); }
   }
-  if (!got) { console.log(`${ref}: FAILED (${problems.join("; ")})`); return; }
+  if (!got) got = { byK: new Map() };
+  // any segment that still fails: ask for it alone (a much smaller task), up to 3 times
+  for (const [k, u] of us.entries()) {
+    for (let attempt = 0; attempt < 3 && check(got.byK.get(k), u); attempt++) {
+      await sleep(GAP);
+      try {
+        const r = await call(`/models/${MODEL}:generateContent`, { contents: [{ role: "user", parts: [{ text: PROMPT + "\n\n" + segmentBlock(u, k) }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } });
+        const j = JSON.parse((r.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join(""));
+        const seg = (j.segments || []).find((s) => s.seg === k) || (j.segments || [])[0];
+        if (seg && !check(seg, u)) { got.byK.set(k, seg); console.log(`  segment ${k}: fixed on its own`); }
+      } catch { /* try again */ }
+    }
+  }
+  problems = us.map((u, k) => (check(got.byK.get(k), u) ? k : null)).filter((k) => k !== null);
   const segs = {};
   us.forEach((u, k) => {
     const s = Number(u.ref.split(":").pop()) - 1, seg = got.byK.get(k);

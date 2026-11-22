@@ -680,9 +680,12 @@
       rawMap.push(tokens.length);
       const words = tokens.map(plainHe);
       const ours = gemLit?.filter((l) => l.unit === String(s));
+      const gseg = D.gl?.segs?.[s];
       const parts = ours?.length
         ? ours.map((l) => ({ from: rawMap[l.from], to: rawMap[l.to], html: esc(l.literal), literal: l.literal, note: l.note }))
-        : buildPhrases(tokens, en[s] || "", { maxHe: 6 });
+        : gseg && gseg.n === tokens.length
+          ? (() => { const ew = enWords(en[s] || ""); return gseg.lines.map((l) => { const ws = swapWords(ew.slice(l.en[0], l.en[1]), l.swaps); return { from: l.he[0], to: l.he[1], html: phraseHtml(ws), ws, literal: ws.filter((x) => x.b).map((x) => x.w).join(" "), text: ws.map((x) => x.w).join(" ") }; }); })()
+          : buildPhrases(tokens, en[s] || "", { maxHe: 6 });
       parts.forEach((p) => streams.gemara.push({ key: `g${s}`, seg: s, from: p.from, to: p.to, he: words.slice(p.from, p.to).join(" "), html: p.html, literal: p.literal, ws: p.ws, note: p.note, lead: p.lead, src: "Gemara" }));
       let html = spanWords(words, `g${s}`);
       // the opening word of a perek (Sefaria marks it large) stands alone in its frame
@@ -981,6 +984,25 @@
     };
   }
   // literal translations made by tools/translate.py, when this page is served next to them
+  // Gemini line files (branch gemini-lines): per segment, the clause lines, the exact English span of each, simpler-word swaps
+  async function geminiLines(ref) {
+    try { const r = await fetch("data/gemini-lines/" + ref.replace(/[^\w]+/g, "_") + ".json"); return r.ok ? await r.json() : null; } catch { return null; }
+  }
+  // a line's English words with the suggested swaps applied (a swapped phrase keeps the bold/plain style of the words it replaces)
+  function swapWords(ws, swaps) {
+    const norm = (w) => w.toLowerCase().replace(/[^a-z0-9’']/g, "");
+    let out = ws.slice();
+    for (const [from, to] of swaps || []) {
+      const f = String(from).split(/\s+/).map(norm).filter(Boolean); if (!f.length) continue;
+      for (let i = 0; i + f.length <= out.length; i++) {
+        if (!f.every((x, k) => norm(out[i + k].w) === x)) continue;
+        const last = out[i + f.length - 1].w, tail = (last.match(/[^\w’']+$/) || [""])[0], b = out.slice(i, i + f.length).some((t) => t.b);
+        const nw = String(to).split(/\s+/).filter(Boolean).map((w, k, a) => ({ w: k === a.length - 1 ? w + tail : w, b }));
+        out = out.slice(0, i).concat(nw, out.slice(i + f.length)); break;
+      }
+    }
+    return out;
+  }
   async function ourTranslation(ref) {
     const slug = ref.replace(/[^\w]+/g, "_").replace(/^_|_$/g, "");
     for (const base of ["../../translations/", "translations/", "../translations/"]) {
@@ -1025,12 +1047,13 @@
         opt(stext("Rashi on " + ref, null, "best")), opt(stext("Tosafot on " + ref, null, "best")), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
         ourTranslation(ref), ourTranslation("Rashi on " + ref), ourTranslation("Tosafot on " + ref),
       ]);
+      const gl = await geminiLines(g.ref || ref);
       const pk = await perekOf(g.book || book, daf);
       return {
         book: g.book || book, daf, heBook: g.heBook, perek: pk, perekHe: pk ? `${pk.name} ${pk.ord}` : "",
         gem: { he: g.he, en: g.en, heLic: g.heLic, enLic: g.enLic }, voc: v?.he?.length ? v.he : g.he,
         rashi: r && { he: r.he, en: r.en }, tosafot: t && { he: t.he, en: t.en }, links2: linksBySeg(links),
-        pipeline: { gemara: pg, rashi: pr, tosafot: pt }, next: g.next, prev: g.prev,
+        pipeline: { gemara: pg, rashi: pr, tosafot: pt }, gl, next: g.next, prev: g.prev,
       };
     } catch (e) {
       if (book === "Berakhot" && DATA["gemara_" + daf]) return embeddedDaf(daf);

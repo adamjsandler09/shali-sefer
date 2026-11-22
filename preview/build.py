@@ -52,6 +52,10 @@ open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
 os.makedirs(os.path.join(site, "data"), exist_ok=True)
 if os.path.exists(p("data", "lexalign.json")):
     shutil.copy(p("data", "lexalign.json"), os.path.join(site, "data", "lexalign.json"))
+# Gemini line files (branch gemini-lines)
+gl = os.path.join(os.path.dirname(site), "data", "gemini-lines")
+if os.path.isdir(gl):
+    shutil.copytree(gl, os.path.join(site, "data", "gemini-lines"), dirs_exist_ok=True)
 for f in ("apple-touch-icon.png", "icon-192.png", "icon-512.png"):
     shutil.copy(p("icons", f), os.path.join(site, f))
 open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
