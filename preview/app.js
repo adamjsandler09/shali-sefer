@@ -98,7 +98,9 @@
     return t.innerHTML;
   }
   function enWords(html) {
-    const out = []; let b = 0, i = 0;
+    // text split by a tag with no space ("<i>peruta</i>," or "[<i>yevama</i>]") is still one word:
+    // glue it to the word before, so punctuation never stands alone with a space before it
+    const out = []; let b = 0, i = 0, glue = false;
     for (const part of dropNotes(html).replace(/<br\s*\/?>/gi, " ").split(/(<[^>]+>)/)) {
       if (part.startsWith("<")) {
         const m = /^<(\/?)(\w+)/.exec(part); if (!m) continue;
@@ -107,9 +109,19 @@
         if (/^(i|em)$/i.test(m[2])) i = Math.max(0, i + d);
         continue;
       }
-      for (const w of part.replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt).split(/\s+/)) if (w) out.push({ w, b: b > 0, i: i > 0 });
+      const txt = part.replace(/&nbsp;|&thinsp;/g, " ").replace(ENT, deEnt);
+      txt.split(/\s+/).forEach((w, k) => {
+        if (!w) return;
+        if (k === 0 && glue && out.length) { const last = out[out.length - 1]; last.w += w; if (b > 0 && /[A-Za-z]/.test(w)) last.b = true; return; }
+        out.push({ w, b: b > 0, i: i > 0 });
+      });
+      if (txt) glue = !/\s$/.test(txt);
     }
-    return out;
+    // punctuation that still stands alone (" , ") joins the word before; an opening bracket or quote joins the word after
+    const tidy = [];
+    out.forEach((t) => { if (/^[,.;:?!)\]”’]+$/.test(t.w) && tidy.length) tidy[tidy.length - 1].w += t.w; else tidy.push(t); });
+    for (let k = tidy.length - 2; k >= 0; k--) if (/^[(\[“‘]+$/.test(tidy[k].w)) { tidy[k + 1].w = tidy[k].w + tidy[k + 1].w; tidy.splice(k, 1); }
+    return tidy;
   }
 
   /** Hebrew word ranges about one printed line long, breaking at punctuation where possible. */
@@ -1756,11 +1768,16 @@
     let body;
     if (state.tLang === "he") body = `<span class="he" dir="rtl">${esc(p.he)}</span>`;
     else if (state.level === 0) body = "";
-    else if (p.ws && state.level === 1) body = esc(p.literal || p.text || "");
+    else if (p.ws && state.level === 1) {
+      // the literal translation plus the short connecting words it needs to read as English ("is", "do we derive");
+      // longer explanations are left out
+      const runs = []; p.ws.forEach((t) => { const r = runs[runs.length - 1]; if (r && r.b === t.b) r.ws.push(t); else runs.push({ b: t.b, ws: [t] }); });
+      body = runs.some((r) => r.b) ? phraseHtml(runs.filter((r) => r.b || r.ws.length <= 3).flatMap((r) => r.ws)) : esc(p.literal || p.text || "");
+    }
     else if (p.ws && state.level === 2) {
       // literal words plus short glosses (up to four words); longer explanation is left out
       const runs = []; p.ws.forEach((t) => { const r = runs[runs.length - 1]; if (r && r.b === t.b) r.ws.push(t); else runs.push({ b: t.b, ws: [t] }); });
-      body = phraseHtml(runs.filter((r) => r.b || r.ws.length <= 4).flatMap((r) => r.ws));
+      body = phraseHtml(runs.filter((r) => r.b || r.ws.length <= 8).flatMap((r) => r.ws));
     } else body = p.html || "";
     t.classList.remove("open");
     t.innerHTML = body ? `${label}${body}` : state.level === 0 ? `<span class="g">Translation off</span>` : `<span class="g">${translator.pending ? "Translating…" : ""}</span>`;
