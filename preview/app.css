@@ -852,3 +852,12 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 .gloss.folded .gl-fold svg { transform: none; }
 .gloss.folded > :not(.gl-meta) { display: none; }
 .gloss.folded .gl-meta { margin-bottom: 0; }
+
+/* collapsed options take the sugya tags with them: the dock is just the translation strip and the Connections row */
+.mk-dock:has(.mk-settings[hidden]) .tags { display: none; }
+.mk-dock { gap: 6px; }
+@media (max-height: 560px) {
+  .mk-dock { gap: 4px; padding-top: 4px; padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px)); }
+  .gloss { padding: 6px 10px 8px; }
+  .gloss.folded { padding: 4px 10px; }
+}
