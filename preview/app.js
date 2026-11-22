@@ -783,7 +783,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), unit: store.get("unit", "line"), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all") === "multiple" ? "all" : store.get("tagMode", "all"), unit: store.get("unit", "line"), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1422,7 +1422,7 @@
           </div>
         </div>
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
-          <span class="tag-lbl">Tag:</span><div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+          <span class="tag-lbl">Tag:</span><div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
           <span class="sp"></span>
           ${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}">${en}</button>`).join("")}
           <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
