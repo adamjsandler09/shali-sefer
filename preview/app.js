@@ -1165,8 +1165,12 @@
   // the learned word-association table: fetched once; the site works (with plainer line matching) if it can't be loaded
   const lexReady = (async () => { try { const r = await fetch("data/lexalign.json"); if (r.ok) setLex(await r.json()); } catch { /* optional */ } })();
   const lexWait = () => Promise.race([lexReady, new Promise((ok) => setTimeout(ok, 2500))]);
+  let builtNoLex = false;
+  // if the table arrives after the page was built without it, rebuild the page's lines (same place) with it
+  lexReady.then(() => { if (builtNoLex && LEX && state.view === "reader") { builtNoLex = false; state.view = "relex"; applyHash(); } });
   async function loadRoute(r) {
     await lexWait();
+    builtNoLex = !LEX;
     if (r.kind === "daf") return dafPages(await loadDaf(r.book, r.sec));
     if (r.kind === "chumash") return chapterPages(await loadChapter(r.book, r.sec, r.torah));
     return sectionPages(await loadSection(r.ref));
