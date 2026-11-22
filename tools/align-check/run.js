@@ -50,7 +50,7 @@ function evaluate(allPairs, lines, keep) {
 const MODES = { lex: (p) => p.type !== "send", all: () => true };
 function scoreUnit(u) {
   const ph = APP.buildPhrases(u.he, u.en, { maxHe: u.maxHe, ...u.opts, ...OPTS });
-  const lines = ph.map((p) => ({ from: p.from, to: p.to, words: (p.ws || []).map((t) => t.w), text: p.text, lit: p.literal }));
+  const lines = ph.map((p) => ({ from: p.from, to: p.to, ws: p.ws || [], words: (p.ws || []).map((t) => t.w), text: p.text, lit: p.literal }));
   const pairs = lines.length < 2 ? [] : pairsFor(u.he, lines);
   const out = { rows: lines, spill: spill(MET, u, lines) };
   for (const m of Object.keys(MODES)) out[m] = evaluate(pairs, lines, MODES[m]);
