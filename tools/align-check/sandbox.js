@@ -7,7 +7,7 @@ function load(file = path.resolve(__dirname, "../../preview/app.js")) {
   const cut = src.indexOf("// ---------- word-span HTML");
   if (cut < 0) throw new Error("marker not found in app.js");
   const body = "(" + src.slice(0, cut).replace(/^[\s\S]*?\(function \(\) \{/, "function () {") +
-    "\nreturn { splitLines, clauses, enWords, buildPhrases, alignClauses, heWords, stripTags, plainHe, NIKUD, HE_STRONG, HE_WEAK, EN_END, EN_ABBR, HE_END, setLex, lexHe, lexHeForms, lexEn, lexTriples, lexPairs, anchorPairs: typeof anchorPairs === 'function' ? anchorPairs : null };\n})";
+    "\nreturn { splitLines, clauses, enWords, buildPhrases, alignClauses, heWords, stripTags, plainHe, NIKUD, HE_STRONG, HE_WEAK, EN_END, EN_ABBR, HE_END, setLex: typeof setLex !== 'undefined' ? setLex : null, lexHe: typeof lexHe !== 'undefined' ? lexHe : null, lexHeForms: typeof lexHeForms !== 'undefined' ? lexHeForms : null, lexEn: typeof lexEn !== 'undefined' ? lexEn : null, lexTriples: typeof lexTriples !== 'undefined' ? lexTriples : null, lexPairs: typeof lexPairs !== 'undefined' ? lexPairs : null, anchorPairs: typeof anchorPairs !== 'undefined' ? anchorPairs : null };\n})";
   const document = {
     getElementById: () => ({ textContent: "{}" }),
     createElement: () => {

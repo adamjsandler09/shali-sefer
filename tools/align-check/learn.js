@@ -14,7 +14,7 @@ const A = C.A;
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf("--" + k); return i >= 0 ? args[i + 1] : d; };
-const ALL = args.includes("--all"), ITERS = +opt("iters", 6);
+const ALL = args.includes("--all"), HELDHALF = args.includes("--held"), ITERS = +opt("iters", 6);
 const OUT = path.resolve(opt("out", path.resolve(__dirname, "../../preview/data/lexalign.json")));
 const SEGS = path.resolve(__dirname, "../../.cache/lexsegs.json");
 
@@ -80,7 +80,8 @@ function model1(S, T, nS, nT, minSrc, iters, label) {
 
 (async () => {
   const all = await extract();
-  const segs = ALL ? all : all.filter((s) => !heldOut(s[1]));
+  // --held trains the independent EVALUATOR table on the held-out half (never used by the site)
+  const segs = ALL ? all : all.filter((s) => heldOut(s[1]) === HELDHALF);
   console.error(`segments: ${all.length} total, training on ${segs.length} (${ALL ? "all" : "train half"})`);
   // Hebrew forms
   const hId = new Map(), hName = [], eId = new Map(), eName = [];
@@ -129,7 +130,7 @@ function model1(S, T, nS, nT, minSrc, iters, label) {
   // keep only English words that occur in the table in the weight list
   const used = new Set(Object.values(table).flatMap((a) => a.filter((_, i) => i % 2 === 0)));
   for (const e of Object.keys(wtab)) if (!used.has(e)) delete wtab[e];
-  const json = { v: 1, trained: ALL ? "all" : "half", he: table, w: wtab };
+  const json = { v: 1, trained: ALL ? "all" : HELDHALF ? "held-half (evaluator)" : "half", he: table, w: wtab };
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(json));
   const zlib = require("zlib"), raw = fs.statSync(OUT).size, gz = zlib.gzipSync(fs.readFileSync(OUT)).length;

@@ -363,10 +363,12 @@
   const LEX_PRE = /^[ובהלמכשד]/;
   const lexHe = (t) => String(t).replace(NIKUD, "").replace(/[^א-ת]/g, "");
   /** the word itself and, when it starts with a one-letter prefix, the word without it (and without a second prefix) */
+  // plus, for a long word, its first four letters (truncation stem: נזירה / נזיר, אמרינן / אמרי share what they mean)
   function lexHeForms(w) {
     if (!w || w.length < 2) return [];
     const f = [w];
-    if (LEX_PRE.test(w) && w.length > 3) { f.push(w.slice(1)); if (LEX_PRE.test(w[1]) && w.length > 4) f.push(w.slice(2)); }
+    if (LEX_PRE.test(w) && w.length > 2) { f.push(w.slice(1)); if (LEX_PRE.test(w[1]) && w.length > 4) f.push(w.slice(2)); }
+    for (let i = 0, n = f.length; i < n; i++) if (f[i].length >= 5 && !f.includes(f[i].slice(0, 4))) f.push(f[i].slice(0, 4));
     return f;
   }
   const lexEn = (w) => { let x = String(w).toLowerCase().replace(/[’']s$/, "").replace(/[^a-z]/g, ""); if (x.length > 3 && /s$/.test(x) && !/ss$/.test(x)) x = x.slice(0, -1); return x; };
@@ -437,6 +439,58 @@
     const beads = []; let i = n, j = m;
     while (i > 0 && j > 0 && back[i][j]) { const [a, b] = back[i][j]; beads.unshift({ h: [a, i], e: [b, j] }); i = a; j = b; }
     return beads;
+  }
+  const RF = { W: 14, pComma: 0.25, pNone: 0.6, move: 0.02, wH: 1, wE: 1 };
+  /** cuts: [[a,b]] English word ranges per line (changed in place); groups: [from,to) Hebrew token ranges per line */
+  function refineCuts(cuts, groups, tr, ew, anyBold, open, quoted, opts) {
+    const P = { ...RF, ...(opts.rf || {}) }, K = cuts.length, M = ew.length;
+    const lineOfTok = new Map(); groups.forEach(([a, b], l) => { for (let t = a; t < b; t++) lineOfTok.set(t, l); });
+    const aff = new Map(); // English word -> best association with a Hebrew word of each line
+    const hByLine = groups.map(() => []);
+    for (const x of tr) {
+      const l = lineOfTok.get(x.k); if (l === undefined) continue;
+      let v = aff.get(x.j); if (!v) aff.set(x.j, (v = new Float64Array(K)));
+      if (x.a > v[l]) v[l] = x.a;
+      hByLine[l].push(x);
+    }
+    const STRONG = /[.?!;:]["”’)\]]*$/, WEAKP = /,["”’)\]]*$/;
+    const orig = cuts.map((c) => c[1]);
+    const allowed = (c, l) => {
+      if (c === orig[l]) return true;
+      if (c <= 0 || c >= M) return false;
+      if (open[c - 1] || quoted[c - 1]) return false;
+      if (anyBold && !ew[c].b && !(ew[c - 1].b && STRONG.test(ew[c - 1].w))) return false;
+      return true;
+    };
+    const prior = (c, l) => { const w = ew[c - 1].w; return (STRONG.test(w) ? 0 : WEAKP.test(w) ? P.pComma : P.pNone) + P.move * Math.abs(c - orig[l]); };
+    const hasLit = (a, b) => { if (b <= a) return false; if (!anyBold) return true; for (let t = a; t < b; t++) if (ew[t].b) return true; return false; };
+    const segScore = (l, a, b) => {
+      let v = 0;
+      for (let j = a; j < b; j++) { const r = aff.get(j); if (r) v += P.wE * r[l]; }
+      const best = new Map();
+      for (const x of hByLine[l]) if (x.j >= a && x.j < b && !(best.get(x.k) >= x.a)) best.set(x.k, x.a);
+      for (const a2 of best.values()) v += P.wH * a2;
+      return v;
+    };
+    const cand = [];
+    for (let l = 0; l < K - 1; l++) { const c0 = orig[l], xs = []; for (let c = c0 - P.W; c <= c0 + P.W; c++) if (allowed(c, l)) xs.push(c); cand.push(xs); }
+    const start = cuts[0][0], end = cuts[K - 1][1];
+    let prev = [{ c: start, v: 0, back: null }];
+    for (let l = 0; l < K; l++) {
+      const xs = l < K - 1 ? cand[l] : [end], cur = [];
+      for (const c of xs) {
+        let bestV = -Infinity, bestP = null;
+        for (const p of prev) {
+          if (p.v === -Infinity || c <= p.c || !hasLit(p.c, c)) continue;
+          const v = p.v + segScore(l, p.c, c) - (l < K - 1 ? prior(c, l) : 0);
+          if (v > bestV) { bestV = v; bestP = p; }
+        }
+        cur.push({ c, v: bestV, back: bestP });
+      }
+      prev = cur;
+    }
+    let node = prev[0]; if (!node || node.v === -Infinity) return;
+    for (let l = K - 1; l >= 0 && node; l--) { if (l < K - 1) { cuts[l][1] = node.c; cuts[l + 1][0] = node.c; } node = node.back; }
   }
   function buildPhrases(heTokens, enHtml, opts = {}) {
     const r = buildPhrasesCore(heTokens, enHtml, opts);
@@ -520,30 +574,14 @@
     if (!steps) steps = alignClauses(heLen, enLen, clauseOpts);
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
-    // word-level refinement: an English line may end where its Hebrew line ends even when the English has no punctuation there
-    // ("…a burnt offering. the verse states:" – the last words translate the NEXT Hebrew line); each boundary moves a few words
-    // toward the side where the learned associations say its words belong
-    if (lp.length && !opts.noRefine && cuts.length > 1) {
-      const stepOfTok = new Array(heTokens.length).fill(-1); steps.forEach((s, k) => { for (let t = hc[s.h[0]][0]; t < hc[s.h[1] - 1][1]; t++) stepOfTok[t] = k; });
-      const W = opts.refineW ?? REFINE_W, pen = opts.refinePen ?? REFINE_PEN, minGain = opts.refineGain ?? REFINE_GAIN;
-      const bolded = (a, b) => { if (!anyBold) return b > a; for (let t = a; t < b; t++) if (ew[t].b) return true; return false; };
-      for (let k = 0; k < cuts.length - 1; k++) {
-        const L = cuts[k][0], R = cuts[k + 1][1], c0 = cuts[k][1];
-        const mine = lp.filter((x) => x.j >= L && x.j < R && (stepOfTok[x.k] === k || stepOfTok[x.k] === k + 1));
-        if (!mine.length) continue;
-        const score = (c) => { let v = 0; for (const x of mine) { const left = x.j < c, inK = stepOfTok[x.k] === k; v += left === inK ? x.a : -x.a; } return v; };
-        const base = score(c0) - (EN_END.test(ew[c0 - 1]?.w || "") ? 0 : pen);
-        let best = c0, bestV = base;
-        for (let c = Math.max(L + 1, c0 - W); c <= Math.min(R - 1, c0 + W); c++) {
-          if (c === c0) continue;
-          if (anyBold && !ew[c].b) continue;
-          if (open[c - 1] || quoted[c - 1]) continue;
-          if (!bolded(L, c) || !bolded(c, R)) continue;
-          const v = score(c) - (EN_END.test(ew[c - 1].w) ? 0 : pen);
-          if (v > bestV + minGain) { best = c; bestV = v; }
-        }
-        if (best !== c0) { cuts[k][1] = best; cuts[k + 1][0] = best; }
-      }
+    // word-level boundaries (joint): the English cut between two lines may sit at any word, not only at the English punctuation.
+    // All cuts of the segment are chosen together by a dynamic program that maximises the learned word associations inside each
+    // line (each literal English word with the Hebrew of its own line, each Hebrew word with the English of its own line), with the
+    // English punctuation as a soft prior (a sentence end costs nothing, a comma a little, no punctuation more) and the
+    // translator's explanation (non-bold) kept with the literal words it follows unless a sentence ends before it.
+    if (LEX && !opts.noRefine && cuts.length > 1) {
+      const tr = lexTriples(heTokens, ew, anyBold);
+      if (tr.length) refineCuts(cuts, steps.map((s) => [hc[s.h[0]][0], hc[s.h[1] - 1][1]]), tr, ew, anyBold, open, quoted, opts);
     }
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
     for (let k = 0; k < cuts.length - 1; k++) {
