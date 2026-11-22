@@ -783,7 +783,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
+    explain: false, settings: false, zoom: 1, tagMode: store.get("tagMode", "all"), unit: store.get("unit", "line"), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1411,7 +1411,7 @@
       </div>
       <div class="mk-dock">
         <div class="gloss" ${state.translate ? "" : "hidden"}>
-          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button></div>
+          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button></div>
           <div class="gl-row">
             <div class="gl-nav">
               <button class="gl-next" data-step="1" aria-label="Next phrase" title="Next phrase (←)">${ICON.left}</button>
@@ -1422,7 +1422,7 @@
           </div>
         </div>
         <div class="tags" ${page.kind === "daf" ? "" : "hidden"}>
-          <div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+          <span class="tag-lbl">Tag:</span><div class="seg-l" role="radiogroup" aria-label="What a tag marks">${[["all", "Line", "Tag the whole highlighted line"], ["single", "Word", "Tag one word: pick a tag, then tap a word"], ["multiple", "Range", "Tag a stretch: pick a tag, then drag across words"]].map(([m, l, t]) => `<button data-mode="${m}" title="${t}" class="${state.tagMode === m ? "on" : ""}">${l}</button>`).join("")}</div>
           <span class="sp"></span>
           ${TAGS.map(([he, en, c]) => `<button class="tag ${state.pendingTag === c && state.tagMode !== "all" ? "armed" : ""}" data-tag="${c}" style="--c:${c}">${en}</button>`).join("")}
           <button class="tag erase ${state.pendingTag === "" && state.tagMode !== "all" ? "armed" : ""}" data-tag="" title="Remove tags">Clear</button>
@@ -1444,6 +1444,7 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
+      const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
       const rm = e.target.closest("[data-rmode]");
       if (rm) { state.mode = rm.dataset.rmode; state.translate = state.mode !== "he"; store.set("mode", state.mode); store.set("translate", state.translate); rerender(); return; }
       const ep = e.target.closest(".enp"); if (ep) { state.stream = ep.dataset.s; state.idx = +ep.dataset.i; showPhrase(); return; }
@@ -1568,13 +1569,42 @@
     }, { passive: false });
   }
 
+  // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
+  const lexCache = new Map();
+  async function lookupWord(word, ref) {
+    const k = word + "|" + ref; if (lexCache.has(k)) return lexCache.get(k);
+    const pr = sget(`/api/words/${encodeURIComponent(word)}?lookup_ref=${encodeURIComponent(ref)}&never_split=1`).then((list) => {
+      const arr = Array.isArray(list) ? list : [];
+      const rank = (e) => (/Jastrow/i.test(e.parent_lexicon || "") ? 0 : /Klein/i.test(e.parent_lexicon || "") ? 2 : 1);
+      return arr.sort((a, b) => rank(a) - rank(b)).map((e) => {
+        const senses = []; const walk = (c) => (c || []).forEach((x) => { if (x.definition) senses.push(stripTags(x.definition)); walk(x.senses); });
+        walk(e.content?.senses);
+        return { hw: e.headword, lex: (e.parent_lexicon || "").replace(/ Dictionary| Lexicon/g, ""), def: senses.slice(0, 3).join("; ").slice(0, 320) };
+      }).filter((e) => e.def).slice(0, 2);
+    }).catch(() => []);
+    lexCache.set(k, pr); return pr;
+  }
+  function showWordMeaning(w, p, t) {
+    const word = w.textContent.trim().replace(/[״"׳']/g, (c) => (c === "׳" || c === "'" ? c : ""));
+    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = w.textContent.trim();
+    const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = `${state.wi + 1} / ${p.to - p.from}`;
+    const ctx = p.literal || p.text || "";
+    t.innerHTML = `<span class="g">Looking up…</span>`;
+    const ref = state.book.pages[state.book.page].sub || "";
+    lookupWord(word, ref).then((ents) => {
+      if (document.querySelector(".gl-he")?.textContent !== w.textContent.trim()) return;   // moved on already
+      t.innerHTML = (ents.length ? ents.map((e) => `<span class="tsrc">${esc(e.lex)}:</span> <b>${esc(e.hw)}</b> ${esc(e.def)}`).join("<br>") : `<span class="g">No dictionary entry for this word.</span>`)
+        + (ctx ? `<div class="wm-ctx"><span class="g">In this line:</span> ${esc(ctx)}</div>` : "");
+    });
+  }
   function showWord(w) {
     const leaf = document.querySelector(".leaf:not(.turning)");
     leaf.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl"));
     w.classList.add("hl");
     const word = w.textContent.trim();
     const g = (DATA.gloss || {})[word] || (DATA.gloss || {})[word.replace(/[״"]/g, "")];
-    const t = document.querySelector(".ttext"); if (!t) return;
+    const t = document.querySelector(".ttext");
+    if (wordMode && first && t) return showWordMeaning(first, p, t); if (!t) return;
     const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = word;
     t.innerHTML = `${g ? (g.ctx ? esc(g.def) : `<span class="tsrc">Jastrow:</span> ${esc(g.hw)} <span class="g">${esc(g.def)}</span>`) : `<span class="g">No dictionary entry for this word yet.</span>`}`;
   }
@@ -1600,7 +1630,7 @@
       const page = state.book.pages[state.book.page];
       for (const [name, list] of Object.entries(page.streams)) {
         const idx = list.findIndex((p) => p.key === key && +i >= p.from && +i < p.to);
-        if (idx >= 0) { state.stream = name; state.idx = idx; showPhrase(); return; }
+        if (idx >= 0) { state.stream = name; state.idx = idx; state.wi = +i - list[idx].from; showPhrase(); return; }
       }
     });
   }
@@ -1742,7 +1772,9 @@
     state.word = null;
     const p = list[state.idx];
     let first = null;
-    if (p) for (let i = p.from; i < p.to; i++) {
+    const wordMode = state.unit === "word" && p;
+    if (wordMode) state.wi = Math.max(0, Math.min(state.wi, p.to - p.from - 1));
+    if (p) for (let i = wordMode ? p.from + state.wi : p.from; i < (wordMode ? p.from + state.wi + 1 : p.to); i++) {
       const w = leaf.querySelector(`.w[data-w="${p.key}:${i}"]`);
       if (!w) continue;
       w.classList.add("hl"); first ||= w;
@@ -1815,6 +1847,13 @@
 
   function step(d) {
     const list = currentStream();
+    if (state.unit === "word" && list[state.idx]) {
+      const p = list[state.idx], len = p.to - p.from, w = state.wi + d;
+      if (w >= 0 && w < len) { state.wi = w; showPhrase(); return; }
+      const n = state.idx + d;
+      if (n >= 0 && n < list.length) { state.idx = n; state.wi = d > 0 ? 0 : list[n].to - list[n].from - 1; showPhrase(); return; }
+      state.wi = 0;
+    }
     const n = state.idx + d;
     if (n >= 0 && n < list.length) { state.idx = n; showPhrase(); return; }
     if (d > 0 && state.book.page < state.book.pages.length - 1) turnPage(1, true);
