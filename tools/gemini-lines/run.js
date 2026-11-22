@@ -12,7 +12,7 @@
 const fs = require("fs"), path = require("path");
 const C = require("../align-check/corpus"), A = C.A;
 
-const KEY = process.env.GEMINI_API_KEY;
+const KEY = (process.env.GEMINI_API_KEY || "").trim();
 const MODEL = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
 const GAP = +(process.env.GEMINI_GAP_MS || 8000); // pause between requests (free tier limits)
 const API = "https://generativelanguage.googleapis.com/v1beta";
