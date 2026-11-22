@@ -463,29 +463,29 @@
       return true;
     };
     const prior = (c, l) => { const w = ew[c - 1].w; return (STRONG.test(w) ? 0 : WEAKP.test(w) ? P.pComma : P.pNone) + P.move * Math.abs(c - orig[l]); };
-    const hasLit = (a, b) => { if (b <= a) return false; if (!anyBold) return true; for (let t = a; t < b; t++) if (ew[t].b) return true; return false; };
-    const segScore = (l, a, b) => {
-      let v = 0;
-      for (let j = a; j < b; j++) { const r = aff.get(j); if (r) v += P.wE * r[l]; }
-      const best = new Map();
-      for (const x of hByLine[l]) if (x.j >= a && x.j < b && !(best.get(x.k) >= x.a)) best.set(x.k, x.a);
-      for (const a2 of best.values()) v += P.wH * a2;
-      return v;
-    };
+    // prefix sums: literal words, and each line's English association mass
+    const litC = new Int32Array(M + 1); for (let t = 0; t < M; t++) litC[t + 1] = litC[t] + (!anyBold || ew[t].b ? 1 : 0);
+    const eSum = groups.map((_, l) => { const q = new Float64Array(M + 1); for (let j = 0; j < M; j++) { const r = aff.get(j); q[j + 1] = q[j] + (r ? P.wE * r[l] : 0); } return q; });
+    hByLine.forEach((xs) => xs.sort((x, y) => x.j - y.j));
     const cand = [];
     for (let l = 0; l < K - 1; l++) { const c0 = orig[l], xs = []; for (let c = c0 - P.W; c <= c0 + P.W; c++) if (allowed(c, l)) xs.push(c); cand.push(xs); }
     const start = cuts[0][0], end = cuts[K - 1][1];
     let prev = [{ c: start, v: 0, back: null }];
     for (let l = 0; l < K; l++) {
-      const xs = l < K - 1 ? cand[l] : [end], cur = [];
-      for (const c of xs) {
-        let bestV = -Infinity, bestP = null;
-        for (const p of prev) {
-          if (p.v === -Infinity || c <= p.c || !hasLit(p.c, c)) continue;
-          const v = p.v + segScore(l, p.c, c) - (l < K - 1 ? prior(c, l) : 0);
-          if (v > bestV) { bestV = v; bestP = p; }
+      const xs = l < K - 1 ? cand[l] : [end], cur = xs.map((c) => ({ c, v: -Infinity, back: null, pr: l < K - 1 ? prior(c, l) : 0 }));
+      const hx = hByLine[l], es = eSum[l];
+      for (const p of prev) {
+        if (p.v === -Infinity) continue;
+        // sweep the line's end rightwards, adding each Hebrew word's best partner as it comes into the line
+        const best = new Map(); let hs = 0, q = 0;
+        while (q < hx.length && hx[q].j < p.c) q++;
+        for (const node of cur) {
+          const c = node.c; if (c <= p.c) continue;
+          for (; q < hx.length && hx[q].j < c; q++) { const x = hx[q], o = best.get(x.k) || 0; if (x.a > o) { hs += P.wH * (x.a - o); best.set(x.k, x.a); } }
+          if (litC[c] - litC[p.c] <= 0) continue;
+          const v = p.v + es[c] - es[p.c] + hs - node.pr;
+          if (v > node.v) { node.v = v; node.back = p; }
         }
-        cur.push({ c, v: bestV, back: bestP });
       }
       prev = cur;
     }
