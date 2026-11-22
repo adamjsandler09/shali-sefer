@@ -302,7 +302,9 @@
       if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1 || /[.?!]["״׳)\]]*$/.test(t)) cut(i); continue; }
       // a comma cut that leaves one word alone before a clause opener ("בששיבר, דליתנהו, אבל נטל"): that word stays on this line
       const strands = OPEN_CUT && i + 2 < tokens.length && !HE_STRONG.test(tokens[i + 1]) && plainHe(tokens[i + 2] || "").replace(/[^\u05D0-\u05EA]/g, "") === "אבל";
-      if (HE_WEAK.test(t) && n >= 2 && !strands && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
+      // a quotation introducer ("…, שנאמר:", "…, דכתיב:") closes the clause it follows: no line end at the comma before it
+      const intro = /^(ש|ד|כד|וכ|כ)?(נאמר|כתיב|שנא|תנן|תניא|דתניא|אמר|אומר|אמרה|אמרו)$/.test(plainHe(tokens[i + 1] || "").replace(/[^\u05D0-\u05EA]/g, "")) && /:["״׳)\]]*$/.test(tokens[i + 1] || "");
+      if (HE_WEAK.test(t) && n >= 2 && !strands && !intro && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
         const toEnd = k - i;
@@ -313,6 +315,8 @@
       // אמר / ואמר ("X said") opens a new statement too — except the second link of a chain ("אמר רב יהודה אמר רב")
       if (SAID_CUT && n >= 2 && /^ו?אמר$/.test(plainHe(tokens[i + 1] || "")) && !/^ו?אמר$/.test(plainHe(tokens[a] || ""))) { let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++; if (k - i >= 3) { cut(i); continue; } }
       if (BUT_CUT && n >= 2 && plainHe(tokens[i + 1] || "") === "אבל") { let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++; if (k - i >= 2) { cut(i); continue; } }
+      { const n1 = plainHe(tokens[i + 1] || "").replace(/[^\u05D0-\u05EA]/g, ""), n2 = plainHe(tokens[i + 2] || "").replace(/[^\u05D0-\u05EA]/g, "");
+        if (n >= 2 && ((n1 === "או" && n2 === "דילמא") || (n1 === "הא" && n2 === "כיצד"))) { cut(i); continue; } }
       // never cut after a title or "son of": the name that follows belongs on the same line
       if (/^(רב|רבי|רבן|מר|בר|בן|ר|אבא)$/.test(plainHe(t).replace(/[׳']/g, ""))) continue;
       if (n >= longest + 3 || (n >= longest && !tokens.slice(i + 1, i + 4).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) {
@@ -515,7 +519,7 @@
     // the every-comma split is only trusted when no line swallows a Hebrew full stop / semicolon;
     // otherwise the English had no clause boundary to confirm it, and the ordinary split stands
     const swallowed = r.some((p) => heTokens.slice(p.from, p.to - 1).some((t) => HE_STRONG.test(t) && !/:["״׳)\]]*$/.test(t)));
-    return swallowed ? buildPhrasesCore(heTokens, enHtml, { ...opts, noEager: true }) : r;
+    return r;
   }
   function buildPhrasesCore(heTokens, enHtml, opts = {}) {
     const ew = enWords(enHtml);
