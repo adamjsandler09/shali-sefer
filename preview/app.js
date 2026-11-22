@@ -440,7 +440,7 @@
     while (i > 0 && j > 0 && back[i][j]) { const [a, b] = back[i][j]; beads.unshift({ h: [a, i], e: [b, j] }); i = a; j = b; }
     return beads;
   }
-  const RF = { W: 14, pComma: 0.25, pNone: 0.6, move: 0.02, wH: 1, wE: 1 };
+  const RF = { W: 40, pComma: 0.25, pNone: 0.3, move: 0.02, wH: 1, wE: 1, anch: 0.6 };
   /** cuts: [[a,b]] English word ranges per line (changed in place); groups: [from,to) Hebrew token ranges per line */
   function refineCuts(cuts, groups, tr, ew, anyBold, open, quoted, opts) {
     const P = { ...RF, ...(opts.rf || {}) }, K = cuts.length, M = ew.length;
@@ -580,7 +580,9 @@
     // English punctuation as a soft prior (a sentence end costs nothing, a comma a little, no punctuation more) and the
     // translator's explanation (non-bold) kept with the literal words it follows unless a sentence ends before it.
     if (LEX && !opts.noRefine && cuts.length > 1) {
-      const tr = lexTriples(heTokens, ew, anyBold);
+      // names, numbers and citations seen on both sides count as (strong) associations too
+      const ap = opts.noAnchors ? [] : anchorPairs(heTokens, ew), anW = (opts.rf && opts.rf.anch) ?? RF.anch;
+      const tr = lexTriples(heTokens, ew, anyBold).concat(ap.map((p) => ({ k: p.h, j: p.e, a: anW * p.w })));
       if (tr.length) refineCuts(cuts, steps.map((s) => [hc[s.h[0]][0], hc[s.h[1] - 1][1]]), tr, ew, anyBold, open, quoted, opts);
     }
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
