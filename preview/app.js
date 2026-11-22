@@ -1897,7 +1897,8 @@
       // the literal translation plus the short connecting words it needs to read as English ("is", "do we derive");
       // longer explanations are left out
       const runs = []; p.ws.forEach((t) => { const r = runs[runs.length - 1]; if (r && r.b === t.b) r.ws.push(t); else runs.push({ b: t.b, ws: [t] }); });
-      body = runs.some((r) => r.b) ? phraseHtml(runs.filter((r) => r.b || r.ws.length <= 3).flatMap((r) => r.ws)) : esc(p.literal || p.text || "");
+      // one plain ink: no grey notes in Literal
+      body = esc((runs.some((r) => r.b) ? runs.filter((r) => r.b || r.ws.length <= 3).flatMap((r) => r.ws).map((x) => x.w).join(" ") : p.literal || p.text || ""));
     }
     else if (p.ws && state.level === 2) {
       // literal words plus short glosses (up to four words); longer explanation is left out
