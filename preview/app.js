@@ -376,7 +376,7 @@
     for (const [h, arr] of Object.entries(d.he)) for (let i = 0; i < arr.length; i += 2) { const e = arr[i]; (inv.get(e) || inv.set(e, []).get(e)).push([h, arr[i + 1] / 100]); }
     LEX = { inv, w };
   }
-  const LEX_MIN = 0.12, LEX_W = 1.0, REFINE_W = 6, REFINE_PEN = 0.5, REFINE_GAIN = 0.2;
+  const LEX_MIN = 0.12, LEX_W = 0, REFINE_W = 24, REFINE_PEN = 0.35, REFINE_GAIN = 0.2;
   /** every (Hebrew token k, English word j, association a) the learned table knows about in this segment */
   function lexTriples(heTokens, ew, anyBold) {
     if (!LEX) return [];
@@ -1101,7 +1101,11 @@
       throw e;
     }
   }
+  // the learned word-association table: fetched once; the site works (with plainer line matching) if it can't be loaded
+  const lexReady = (async () => { try { const r = await fetch("data/lexalign.json"); if (r.ok) setLex(await r.json()); } catch { /* optional */ } })();
+  const lexWait = () => Promise.race([lexReady, new Promise((ok) => setTimeout(ok, 2500))]);
   async function loadRoute(r) {
+    await lexWait();
     if (r.kind === "daf") return dafPages(await loadDaf(r.book, r.sec));
     if (r.kind === "chumash") return chapterPages(await loadChapter(r.book, r.sec, r.torah));
     return sectionPages(await loadSection(r.ref));
@@ -2343,5 +2347,5 @@
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
   applyUi();
   cloudInit();
-  applyHash();
+  lexWait().then(applyHash);
 })();
