@@ -1,0 +1,41 @@
+bavli BASE             segs  81455 lines  380927 | SPILL E  7.50% (far 2.41) H  7.02% (far 1.49) | confl 3.44% bad 5.79% drift 0.11% long 1.80% | correct 61.32% shifted 10.23% | sanity 1 (0/1/0/0/0/0)
+bavli NEW              segs  81455 lines  380927 | SPILL E  1.82% (far 2.14) H  1.39% (far 1.21) | confl 2.54% bad 4.00% drift 0.05% long 1.80% | correct 69.29% shifted 2.32% | sanity 1 (0/1/0/0/0/0)
+  per book: spill E base -> new | H base -> new | confl base -> new | correct base -> new
+  Berakhot           E 9.33 -> 2.14  H 9.02 -> 1.79  confl 4.89 -> 3.48  bad 7.58 -> 5.02  correct 56.50 -> 67.14
+  Shabbat            E 8.43 -> 1.78  H 8.23 -> 1.55  confl 3.63 -> 2.73  bad 6.14 -> 4.42  correct 60.81 -> 70.21
+  Eruvin             E 5.68 -> 1.37  H 5.37 -> 1.15  confl 3.46 -> 2.56  bad 4.81 -> 3.41  correct 64.95 -> 71.45
+  Pesachim           E 7.69 -> 1.76  H 7.41 -> 1.47  confl 3.21 -> 2.39  bad 5.51 -> 3.89  correct 62.06 -> 70.78
+  Rosh Hashanah      E 9.08 -> 2.53  H 8.46 -> 1.81  confl 5.20 -> 3.92  bad 7.36 -> 5.11  correct 59.92 -> 69.56
+  Yoma               E 8.97 -> 2.26  H 8.47 -> 1.88  confl 4.56 -> 3.25  bad 7.59 -> 4.90  correct 59.16 -> 68.41
+  Sukkah             E 7.55 -> 1.36  H 7.59 -> 1.24  confl 3.56 -> 2.54  bad 5.84 -> 3.89  correct 61.96 -> 70.87
+  Beitzah            E 6.15 -> 1.38  H 5.60 -> 1.08  confl 2.89 -> 2.08  bad 4.45 -> 2.99  correct 65.02 -> 71.82
+  Taanit             E 9.52 -> 2.16  H 9.16 -> 1.91  confl 4.57 -> 2.88  bad 7.78 -> 4.66  correct 56.74 -> 66.61
+  Megillah           E 9.05 -> 2.01  H 8.66 -> 1.56  confl 6.76 -> 3.99  bad 9.04 -> 4.69  correct 58.47 -> 67.96
+  Moed Katan         E 6.18 -> 1.77  H 6.44 -> 1.96  confl 3.61 -> 2.86  bad 5.35 -> 4.07  correct 59.87 -> 66.27
+  Chagigah           E 9.58 -> 1.94  H 8.99 -> 1.57  confl 3.63 -> 2.37  bad 6.88 -> 4.01  correct 57.75 -> 68.71
+  Yevamot            E 7.51 -> 1.96  H 7.08 -> 1.48  confl 2.68 -> 2.16  bad 4.97 -> 3.82  correct 61.36 -> 69.25
+  Ketubot            E 6.93 -> 1.56  H 6.52 -> 1.06  confl 3.11 -> 2.10  bad 4.82 -> 3.10  correct 60.72 -> 68.37
+  Nedarim            E 7.50 -> 1.98  H 6.93 -> 1.41  confl 2.79 -> 2.13  bad 5.22 -> 3.76  correct 63.28 -> 71.01
+  Nazir              E 7.16 -> 1.66  H 6.68 -> 1.36  confl 2.89 -> 2.23  bad 5.99 -> 4.15  correct 66.37 -> 74.38
+  Sotah              E 9.22 -> 2.23  H 8.54 -> 1.70  confl 3.74 -> 2.54  bad 5.72 -> 3.58  correct 57.92 -> 67.38
+  Gittin             E 6.25 -> 1.48  H 5.78 -> 1.06  confl 2.83 -> 2.07  bad 5.16 -> 3.49  correct 59.68 -> 65.46
+  Kiddushin          E 7.97 -> 1.70  H 7.73 -> 1.44  confl 4.04 -> 2.85  bad 7.11 -> 4.56  correct 59.54 -> 67.60
+  Bava Kamma         E 6.67 -> 1.64  H 6.08 -> 1.07  confl 2.35 -> 1.83  bad 4.71 -> 3.44  correct 62.09 -> 69.13
+  Bava Metzia        E 6.37 -> 1.59  H 6.03 -> 1.16  confl 2.53 -> 1.79  bad 4.81 -> 3.26  correct 59.89 -> 65.99
+  Bava Batra         E 6.38 -> 1.62  H 6.05 -> 1.29  confl 2.99 -> 2.39  bad 5.12 -> 3.90  correct 59.53 -> 65.94
+  Sanhedrin          E 7.89 -> 2.34  H 7.22 -> 1.79  confl 4.15 -> 3.44  bad 5.76 -> 4.54  correct 59.85 -> 68.09
+  Makkot             E 8.65 -> 1.70  H 8.68 -> 1.65  confl 3.26 -> 2.14  bad 5.33 -> 3.44  correct 59.47 -> 69.28
+  Shevuot            E 6.55 -> 1.73  H 6.24 -> 1.30  confl 2.66 -> 1.90  bad 5.05 -> 3.38  correct 65.11 -> 72.16
+  Avodah Zarah       E 7.78 -> 1.84  H 7.40 -> 1.31  confl 3.73 -> 2.75  bad 6.34 -> 4.25  correct 59.95 -> 68.06
+  Horayot            E 9.32 -> 2.43  H 8.63 -> 1.62  confl 5.38 -> 3.76  bad 10.35 -> 5.81  correct 63.52 -> 72.85
+  Zevachim           E 6.92 -> 2.00  H 6.00 -> 1.32  confl 3.06 -> 2.59  bad 5.52 -> 4.56  correct 64.88 -> 72.17
+  Menachot           E 7.80 -> 2.10  H 6.69 -> 1.30  confl 3.20 -> 2.57  bad 5.28 -> 4.03  correct 62.93 -> 70.98
+  Chullin            E 7.24 -> 1.53  H 6.78 -> 1.15  confl 3.76 -> 2.65  bad 6.12 -> 3.97  correct 62.66 -> 70.89
+  Bekhorot           E 6.74 -> 1.35  H 6.35 -> 0.97  confl 3.26 -> 2.42  bad 5.20 -> 3.36  correct 63.93 -> 71.56
+  Arakhin            E 9.33 -> 2.56  H 8.18 -> 1.54  confl 3.86 -> 3.00  bad 6.20 -> 4.52  correct 60.34 -> 69.43
+  Temurah            E 8.00 -> 1.93  H 7.47 -> 1.51  confl 3.15 -> 2.24  bad 5.77 -> 3.87  correct 63.24 -> 71.20
+  Keritot            E 7.58 -> 2.13  H 6.52 -> 1.21  confl 2.86 -> 2.08  bad 4.79 -> 3.40  correct 65.85 -> 74.04
+  Meilah             E 4.90 -> 1.08  H 4.82 -> 1.13  confl 0.44 -> 0.33  bad 0.93 -> 0.70  correct 63.89 -> 69.33
+  Tamid              E 9.14 -> 2.35  H 8.09 -> 1.33  confl 3.84 -> 2.80  bad 7.58 -> 5.30  correct 54.46 -> 62.66
+  Niddah             E 6.66 -> 1.71  H 6.04 -> 1.29  confl 3.35 -> 2.38  bad 5.55 -> 3.70  correct 63.73 -> 70.77
+  amudim with the most spill-over flags after (base -> new): Menachot 77b 51->35, Rosh Hashanah 3b 42->33, Moed Katan 9a 51->32, Shabbat 30a 81->29, Sanhedrin 93b 45->28, Sanhedrin 69b 29->25, Moed Katan 26a 44->23, Horayot 12a 42->22, Berakhot 55b 59->21, Shabbat 119b 53->21, Sanhedrin 102b 35->21, Berakhot 5a 76->20, Berakhot 7b 62->20, Rosh Hashanah 18b 31->20, Yoma 76b 35->20

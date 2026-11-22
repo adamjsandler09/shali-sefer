@@ -1,0 +1,215 @@
+== final-held: half=held; excluded Arakhin 5a, Kiddushin 2a; sanity = start-punct/" ,"/" ."/"[ "/" ]"/empty ==
+bavli BASE             segs  40740 lines  190973 | SPILL E  7.48% (far 2.41) H  7.02% (far 1.50) | confl 3.41% bad 5.73% drift 0.10% long 1.80% | correct 61.36% shifted 10.25% | sanity 0 (0/0/0/0/0/0)
+bavli NEW              segs  40740 lines  190973 | SPILL E  1.84% (far 2.14) H  1.41% (far 1.23) | confl 2.53% bad 3.98% drift 0.05% long 1.80% | correct 69.34% shifted 2.34% | sanity 0 (0/0/0/0/0/0)
+  per book: spill E base -> new | H base -> new | confl base -> new | correct base -> new
+  Berakhot           E 8.90 -> 2.04  H 8.71 -> 1.78  confl 5.15 -> 3.86  bad 7.59 -> 5.37  correct 57.90 -> 67.97
+  Shabbat            E 8.26 -> 1.75  H 7.97 -> 1.53  confl 3.70 -> 2.76  bad 6.36 -> 4.53  correct 60.92 -> 69.95
+  Eruvin             E 5.61 -> 1.37  H 5.28 -> 1.14  confl 3.42 -> 2.47  bad 4.83 -> 3.29  correct 65.15 -> 71.55
+  Pesachim           E 7.63 -> 1.94  H 7.40 -> 1.69  confl 2.92 -> 2.21  bad 5.09 -> 3.64  correct 62.16 -> 70.49
+  Rosh Hashanah      E 9.51 -> 2.57  H 8.99 -> 1.96  confl 4.86 -> 3.63  bad 6.85 -> 4.70  correct 60.22 -> 70.16
+  Yoma               E 9.10 -> 2.30  H 8.61 -> 2.02  confl 4.75 -> 3.35  bad 7.90 -> 5.00  correct 58.64 -> 68.23
+  Sukkah             E 7.99 -> 1.40  H 7.96 -> 1.29  confl 3.58 -> 2.53  bad 5.84 -> 3.73  correct 62.17 -> 71.69
+  Beitzah            E 5.48 -> 1.35  H 4.91 -> 1.05  confl 3.24 -> 2.30  bad 4.58 -> 3.16  correct 66.83 -> 72.78
+  Taanit             E 9.08 -> 2.32  H 8.72 -> 2.11  confl 5.24 -> 3.54  bad 8.01 -> 5.34  correct 58.00 -> 67.16
+  Megillah           E 9.38 -> 2.40  H 9.11 -> 1.82  confl 7.43 -> 4.55  bad 9.44 -> 5.56  correct 57.32 -> 67.01
+  Moed Katan         E 6.04 -> 1.45  H 6.40 -> 1.94  confl 3.57 -> 2.74  bad 4.83 -> 3.67  correct 60.28 -> 66.95
+  Chagigah           E 9.22 -> 2.07  H 8.29 -> 1.62  confl 4.44 -> 2.98  bad 8.66 -> 5.04  correct 58.20 -> 68.92
+  Yevamot            E 7.93 -> 2.03  H 7.44 -> 1.47  confl 2.91 -> 2.21  bad 5.51 -> 4.00  correct 60.83 -> 69.17
+  Ketubot            E 7.22 -> 1.55  H 7.01 -> 1.04  confl 3.33 -> 2.13  bad 5.25 -> 3.21  correct 59.94 -> 68.02
+  Nedarim            E 7.33 -> 1.89  H 6.44 -> 1.20  confl 2.40 -> 1.95  bad 4.74 -> 3.66  correct 63.43 -> 71.25
+  Nazir              E 6.68 -> 1.45  H 6.63 -> 1.52  confl 2.88 -> 2.23  bad 5.65 -> 4.02  correct 67.23 -> 74.64
+  Sotah              E 9.90 -> 2.27  H 9.36 -> 1.83  confl 3.28 -> 2.12  bad 5.44 -> 3.15  correct 56.60 -> 66.64
+  Gittin             E 6.14 -> 1.50  H 5.75 -> 1.04  confl 2.66 -> 1.95  bad 4.76 -> 3.17  correct 59.52 -> 65.31
+  Kiddushin          E 8.01 -> 1.85  H 7.66 -> 1.56  confl 3.86 -> 2.81  bad 7.49 -> 4.77  correct 59.27 -> 67.25
+  Bava Kamma         E 6.67 -> 1.70  H 6.10 -> 1.13  confl 2.25 -> 1.78  bad 4.44 -> 3.36  correct 61.82 -> 69.01
+  Bava Metzia        E 6.14 -> 1.66  H 5.84 -> 1.23  confl 2.37 -> 1.74  bad 4.51 -> 3.17  correct 60.20 -> 66.03
+  Bava Batra         E 6.10 -> 1.60  H 5.74 -> 1.18  confl 2.77 -> 2.23  bad 4.80 -> 3.58  correct 59.79 -> 66.03
+  Sanhedrin          E 8.19 -> 2.48  H 7.30 -> 1.75  confl 3.81 -> 3.18  bad 5.02 -> 4.05  correct 60.03 -> 68.21
+  Makkot             E 9.05 -> 1.87  H 9.00 -> 1.54  confl 3.45 -> 1.95  bad 5.37 -> 3.00  correct 58.56 -> 68.16
+  Shevuot            E 6.26 -> 1.63  H 6.25 -> 1.41  confl 2.54 -> 1.71  bad 4.79 -> 2.94  correct 64.66 -> 71.78
+  Avodah Zarah       E 7.66 -> 1.75  H 7.07 -> 1.34  confl 3.69 -> 2.92  bad 6.14 -> 4.42  correct 61.20 -> 69.19
+  Horayot            E 9.87 -> 2.20  H 9.45 -> 1.53  confl 4.81 -> 3.28  bad 9.64 -> 5.30  correct 62.32 -> 73.00
+  Zevachim           E 7.27 -> 2.08  H 6.27 -> 1.34  confl 3.35 -> 2.69  bad 6.31 -> 4.97  correct 65.10 -> 72.57
+  Menachot           E 8.00 -> 2.07  H 7.11 -> 1.39  confl 3.04 -> 2.46  bad 4.97 -> 3.87  correct 62.68 -> 71.07
+  Chullin            E 7.05 -> 1.42  H 6.75 -> 1.06  confl 3.76 -> 2.76  bad 5.98 -> 4.13  correct 61.82 -> 70.26
+  Bekhorot           E 6.52 -> 1.24  H 6.33 -> 0.94  confl 3.23 -> 2.55  bad 5.07 -> 3.58  correct 64.34 -> 72.40
+  Arakhin            E 8.78 -> 2.57  H 7.67 -> 1.59  confl 3.75 -> 3.06  bad 6.31 -> 4.82  correct 60.69 -> 69.64
+  Temurah            E 8.35 -> 2.05  H 7.65 -> 1.52  confl 3.17 -> 2.35  bad 6.52 -> 4.30  correct 63.07 -> 71.51
+  Keritot            E 7.03 -> 2.01  H 5.90 -> 1.10  confl 2.67 -> 2.12  bad 4.63 -> 3.56  correct 66.46 -> 73.64
+  Meilah             E 5.20 -> 1.28  H 5.23 -> 1.53  confl 0.87 -> 0.43  bad 1.78 -> 0.89  correct 64.02 -> 69.57
+  Tamid              E 8.30 -> 2.58  H 6.82 -> 1.33  confl 2.17 -> 1.30  bad 4.07 -> 2.44  correct 54.88 -> 61.82
+  Niddah             E 6.46 -> 1.73  H 5.73 -> 1.16  confl 3.24 -> 2.04  bad 5.11 -> 3.11  correct 64.18 -> 71.28
+  amudim with the most spill-over flags after (base -> new): Menachot 77b 41->29, Yoma 76b 29->20, Moed Katan 9a 24->20, Shabbat 119b 30->18, Sotah 34a 24->16, Shabbat 55b 27->15, Megillah 12b 19->15, Chagigah 14a 29->15, Sanhedrin 19b 27->15, Sanhedrin 90a 23->15, Rosh Hashanah 3b 23->14, Rosh Hashanah 7a 20->14, Yoma 3b 14->14, Sanhedrin 110b 34->14, Berakhot 7a 29->13
+mishnah BASE           segs   2095 lines   15624 | SPILL E  9.67% (far 9.05) H  8.57% (far 5.21) | confl 2.29% bad 3.99% drift 0.05% long 2.82% | correct 54.72% shifted 10.25% | sanity 1 (0/1/0/0/0/0)
+mishnah NEW            segs   2095 lines   15624 | SPILL E  3.86% (far 8.51) H  2.93% (far 4.58) | confl 1.17% bad 1.81% drift 0.01% long 2.82% | correct 60.97% shifted 3.92% | sanity 1 (0/1/0/0/0/0)
+  per book: spill E base -> new | H base -> new | confl base -> new | correct base -> new
+  Mishnah Berakhot   E 5.56 -> 2.22  H 6.49 -> 1.91  confl 2.79 -> 1.86  bad 3.57 -> 2.38  correct 58.60 -> 61.86
+  Mishnah Peah       E 6.10 -> 2.35  H 6.31 -> 2.43  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 58.60 -> 63.44
+  Mishnah Demai      E 10.20 -> 4.71  H 9.68 -> 3.63  confl 1.33 -> 1.33  bad 1.72 -> 1.72  correct 58.67 -> 68.00
+  Mishnah Kilayim    E 4.69 -> 2.08  H 4.29 -> 1.61  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 66.41 -> 69.50
+  Mishnah Sheviit    E 6.55 -> 2.76  H 7.14 -> 2.92  confl 1.49 -> 0.74  bad 1.64 -> 0.82  correct 51.30 -> 55.02
+  Mishnah Terumot    E 7.40 -> 3.56  H 4.55 -> 1.42  confl 0.64 -> 0.00  bad 1.03 -> 0.00  correct 57.37 -> 61.86
+  Mishnah Maasrot    E 16.57 -> 4.57  H 14.20 -> 3.09  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 49.24 -> 62.12
+  Mishnah Maaser Sheni E 9.91 -> 3.15  H 6.33 -> 3.17  confl 1.04 -> 1.04  bad 1.69 -> 1.69  correct 56.77 -> 63.02
+  Mishnah Challah    E 9.48 -> 3.45  H 7.89 -> 1.75  confl 3.70 -> 1.85  bad 4.35 -> 2.17  correct 58.33 -> 63.89
+  Mishnah Orlah      E 5.83 -> 0.83  H 5.69 -> 1.63  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 60.00 -> 64.21
+  Mishnah Bikkurim   E 6.71 -> 2.44  H 11.45 -> 3.61  confl 6.09 -> 3.48  bad 8.89 -> 4.44  correct 60.87 -> 71.30
+  Mishnah Shabbat    E 5.18 -> 1.92  H 5.44 -> 2.25  confl 1.35 -> 0.45  bad 1.94 -> 0.65  correct 59.91 -> 64.41
+  Mishnah Eruvin     E 7.04 -> 3.62  H 5.01 -> 1.37  confl 0.96 -> 0.96  bad 1.33 -> 1.33  correct 59.87 -> 65.92
+  Mishnah Pesachim   E 7.60 -> 2.38  H 7.18 -> 1.91  confl 2.65 -> 2.06  bad 4.72 -> 3.77  correct 57.65 -> 64.71
+  Mishnah Shekalim   E 12.50 -> 3.93  H 10.28 -> 3.55  confl 1.04 -> 2.08  bad 1.61 -> 3.23  correct 58.33 -> 64.06
+  Mishnah Yoma       E 9.41 -> 3.82  H 8.26 -> 3.42  confl 4.44 -> 1.78  bad 4.63 -> 1.85  correct 60.89 -> 65.78
+  Mishnah Sukkah     E 8.87 -> 3.07  H 7.61 -> 1.81  confl 4.37 -> 2.19  bad 4.60 -> 2.30  correct 61.75 -> 69.95
+  Mishnah Beitzah    E 3.87 -> 3.23  H 7.02 -> 6.43  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 56.49 -> 58.02
+  Mishnah Rosh Hashanah E 8.72 -> 2.33  H 7.43 -> 1.71  confl 4.42 -> 4.42  bad 4.00 -> 4.00  correct 64.60 -> 71.68
+  Mishnah Ta'anit    E 13.78 -> 5.33  H 12.86 -> 3.81  confl 6.11 -> 1.53  bad 6.25 -> 1.25  correct 58.78 -> 70.23
+  Mishnah Megillah   E 12.03 -> 3.76  H 14.81 -> 6.67  confl 14.81 -> 7.41  bad 16.39 -> 6.56  correct 49.07 -> 57.41
+  Mishnah Moed Katan E 9.62 -> 1.92  H 6.25 -> 2.08  confl 2.74 -> 2.74  bad 4.35 -> 4.35  correct 38.36 -> 42.47
+  Mishnah Chagigah   E 4.40 -> 1.10  H 4.08 -> 1.02  confl 2.44 -> 0.00  bad 3.03 -> 0.00  correct 56.10 -> 59.76
+  Mishnah Yevamot    E 13.08 -> 5.18  H 11.76 -> 4.32  confl 1.47 -> 0.73  bad 2.78 -> 1.39  correct 53.66 -> 62.27
+  Mishnah Ketubot    E 8.18 -> 3.90  H 5.48 -> 2.08  confl 1.92 -> 0.55  bad 3.70 -> 0.62  correct 59.89 -> 64.01
+  Mishnah Nedarim    E 7.86 -> 4.42  H 6.78 -> 4.07  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 53.87 -> 56.45
+  Mishnah Nazir      E 7.27 -> 2.60  H 9.11 -> 4.95  confl 0.85 -> 0.00  bad 2.15 -> 0.00  correct 65.11 -> 71.91
+  Mishnah Sotah      E 12.07 -> 6.13  H 12.73 -> 6.57  confl 5.57 -> 1.97  bad 10.81 -> 2.70  correct 53.77 -> 61.64
+  Mishnah Gittin     E 10.95 -> 2.92  H 13.30 -> 3.69  confl 3.46 -> 2.08  bad 5.56 -> 3.33  correct 52.25 -> 60.90
+  Mishnah Kiddushin  E 8.73 -> 5.45  H 6.32 -> 2.77  confl 1.52 -> 1.52  bad 3.23 -> 3.23  correct 55.84 -> 58.88
+  Mishnah Bava Kamma E 9.78 -> 6.07  H 7.11 -> 3.86  confl 1.73 -> 1.15  bad 4.76 -> 3.17  correct 48.70 -> 53.03
+  Mishnah Bava Metzia E 10.56 -> 5.18  H 10.38 -> 3.75  confl 2.13 -> 0.53  bad 4.44 -> 1.11  correct 52.80 -> 58.93
+  Mishnah Bava Batra E 11.17 -> 6.31  H 7.82 -> 2.61  confl 3.03 -> 0.61  bad 5.56 -> 0.79  correct 52.73 -> 58.48
+  Mishnah Sanhedrin  E 12.16 -> 6.08  H 12.50 -> 6.70  confl 5.82 -> 2.65  bad 10.09 -> 4.59  correct 41.53 -> 47.88
+  Mishnah Makkot     E 12.05 -> 7.23  H 11.73 -> 8.64  confl 5.30 -> 5.30  bad 8.70 -> 8.70  correct 42.38 -> 47.02
+  Mishnah Shevuot    E 11.98 -> 6.10  H 15.05 -> 6.94  confl 4.44 -> 2.42  bad 14.06 -> 7.81  correct 55.24 -> 64.52
+  Mishnah Eduyot     E 10.34 -> 2.99  H 10.61 -> 2.38  confl 4.05 -> 1.35  bad 3.77 -> 0.94  correct 56.76 -> 66.89
+  Mishnah Avodah Zarah E 10.99 -> 2.62  H 11.86 -> 3.95  confl 5.39 -> 5.39  bad 9.80 -> 9.80  correct 43.11 -> 52.10
+  Pirkei Avot        E 8.71 -> 3.06  H 6.14 -> 0.98  confl 4.32 -> 2.31  bad 4.49 -> 2.25  correct 51.30 -> 59.08
+  Mishnah Horayot    E 11.18 -> 6.47  H 11.66 -> 3.07  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 57.69 -> 65.38
+  Mishnah Zevachim   E 10.53 -> 3.06  H 8.99 -> 3.35  confl 2.63 -> 1.75  bad 7.77 -> 3.88  correct 53.39 -> 60.18
+  Mishnah Menachot   E 13.15 -> 5.49  H 10.08 -> 3.88  confl 3.00 -> 1.29  bad 6.92 -> 2.31  correct 57.51 -> 63.73
+  Mishnah Chullin    E 11.61 -> 2.90  H 10.56 -> 2.50  confl 2.33 -> 0.66  bad 8.79 -> 1.10  correct 51.83 -> 59.47
+  Mishnah Bekhorot   E 8.74 -> 2.56  H 5.72 -> 1.14  confl 2.73 -> 1.02  bad 9.09 -> 1.82  correct 53.24 -> 61.43
+  Mishnah Arakhin    E 12.65 -> 6.79  H 10.22 -> 3.19  confl 3.88 -> 0.97  bad 4.55 -> 1.14  correct 50.97 -> 58.25
+  Mishnah Temurah    E 8.00 -> 1.50  H 7.91 -> 2.82  confl 2.80 -> 0.00  bad 6.00 -> 0.00  correct 60.14 -> 67.83
+  Mishnah Keritot    E 16.40 -> 5.03  H 12.46 -> 1.74  confl 4.82 -> 3.61  bad 7.61 -> 5.43  correct 49.80 -> 60.64
+  Mishnah Meilah     E 5.76 -> 1.44  H 6.25 -> 1.56  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 52.24 -> 57.46
+  Mishnah Tamid      E 10.28 -> 3.55  H 10.29 -> 2.88  confl 8.99 -> 3.37  bad 20.51 -> 7.69  correct 51.69 -> 59.55
+  Mishnah Middot     E 8.82 -> 2.61  H 9.00 -> 3.00  confl 3.59 -> 3.59  bad 4.44 -> 5.56  correct 59.28 -> 71.86
+  Mishnah Kinnim     E 6.98 -> 6.98  H 1.20 -> 1.20  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 77.05 -> 77.05
+  Mishnah Kelim      E 8.63 -> 3.50  H 6.42 -> 1.82  confl 0.46 -> 0.00  bad 0.65 -> 0.00  correct 49.83 -> 53.77
+  Mishnah Oholot     E 9.42 -> 2.88  H 8.29 -> 2.07  confl 1.25 -> 0.42  bad 2.48 -> 0.83  correct 59.67 -> 66.53
+  Mishnah Negaim     E 10.52 -> 2.40  H 10.00 -> 1.76  confl 0.86 -> 0.43  bad 1.27 -> 0.63  correct 53.02 -> 61.21
+  Mishnah Parah      E 8.56 -> 3.42  H 5.59 -> 1.06  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 53.85 -> 58.40
+  Mishnah Tahorot    E 10.61 -> 3.63  H 8.76 -> 1.51  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 49.69 -> 54.35
+  Mishnah Mikvaot    E 10.16 -> 4.01  H 8.66 -> 1.79  confl 0.69 -> 0.00  bad 0.99 -> 0.00  correct 50.87 -> 58.13
+  Mishnah Niddah     E 7.80 -> 2.79  H 6.52 -> 1.55  confl 0.75 -> 0.75  bad 0.87 -> 0.87  correct 61.13 -> 66.04
+  Mishnah Makhshirin E 10.90 -> 3.32  H 7.26 -> 1.12  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 55.49 -> 59.54
+  Mishnah Zavim      E 8.18 -> 3.14  H 5.30 -> 1.32  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 55.46 -> 58.82
+  Mishnah Tevul Yom  E 6.32 -> 1.05  H 4.30 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 50.53 -> 54.74
+  Mishnah Yadayim    E 8.72 -> 5.64  H 5.13 -> 0.00  confl 5.26 -> 3.01  bad 5.63 -> 2.82  correct 51.13 -> 54.14
+  Mishnah Oktzin     E 5.06 -> 0.00  H 5.95 -> 2.38  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 55.95 -> 59.52
+tanach BASE            segs  11613 lines   23780 | SPILL E  8.00% (far 1.39) H  5.47% (far 0.54) | confl 2.03% bad 4.09% drift 0.03% long 2.67% | correct 48.67% shifted 5.10% | sanity 0 (0/0/0/0/0/0)
+tanach NEW             segs  11613 lines   23780 | SPILL E  3.78% (far 1.29) H  2.11% (far 0.49) | confl 1.11% bad 2.12% drift 0.00% long 2.67% | correct 51.57% shifted 2.22% | sanity 0 (0/0/0/0/0/0)
+  per book: spill E base -> new | H base -> new | confl base -> new | correct base -> new
+  Genesis            E 6.40 -> 2.98  H 3.76 -> 1.50  confl 2.53 -> 0.76  bad 3.50 -> 1.05  correct 51.48 -> 53.63
+  Exodus             E 6.27 -> 3.43  H 4.15 -> 2.34  confl 1.75 -> 1.11  bad 3.99 -> 2.15  correct 56.83 -> 58.65
+  Leviticus          E 10.73 -> 3.90  H 6.76 -> 1.66  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 53.22 -> 59.24
+  Numbers            E 7.47 -> 4.08  H 4.86 -> 1.91  confl 2.38 -> 1.11  bad 4.57 -> 2.00  correct 54.60 -> 57.94
+  Deuteronomy        E 9.15 -> 3.27  H 6.80 -> 2.15  confl 1.12 -> 0.75  bad 4.62 -> 2.31  correct 48.79 -> 51.96
+  Joshua             E 11.66 -> 5.67  H 7.41 -> 3.54  confl 3.78 -> 1.96  bad 5.02 -> 2.34  correct 44.40 -> 48.32
+  Judges             E 7.97 -> 4.47  H 5.89 -> 2.86  confl 3.78 -> 2.43  bad 4.45 -> 2.97  correct 49.39 -> 51.69
+  I Samuel           E 10.62 -> 5.78  H 8.03 -> 4.31  confl 3.01 -> 2.01  bad 4.18 -> 2.30  correct 55.27 -> 59.68
+  II Samuel          E 9.34 -> 5.46  H 6.30 -> 3.43  confl 3.77 -> 3.28  bad 4.10 -> 3.37  correct 59.25 -> 62.17
+  I Kings            E 8.73 -> 3.99  H 6.51 -> 2.59  confl 3.45 -> 2.27  bad 4.67 -> 2.70  correct 56.63 -> 60.95
+  II Kings           E 10.47 -> 5.08  H 5.93 -> 2.05  confl 2.09 -> 0.70  bad 2.68 -> 0.80  correct 55.63 -> 58.77
+  Isaiah             E 7.16 -> 2.79  H 5.23 -> 1.65  confl 1.34 -> 0.94  bad 4.15 -> 2.90  correct 41.03 -> 43.85
+  Jeremiah           E 8.21 -> 3.70  H 5.71 -> 1.47  confl 2.45 -> 1.00  bad 5.00 -> 2.00  correct 45.39 -> 48.84
+  Ezekiel            E 8.45 -> 3.14  H 6.53 -> 1.81  confl 1.02 -> 0.51  bad 3.79 -> 1.90  correct 48.08 -> 51.98
+  Hosea              E 8.28 -> 3.82  H 5.37 -> 0.67  confl 2.71 -> 0.90  bad 4.23 -> 1.41  correct 41.18 -> 44.80
+  Joel               E 8.96 -> 5.97  H 3.33 -> 1.67  confl 2.27 -> 2.27  bad 6.67 -> 6.67  correct 44.32 -> 45.45
+  Amos               E 6.88 -> 4.38  H 3.95 -> 1.32  confl 3.77 -> 1.26  bad 6.78 -> 3.39  correct 53.46 -> 56.60
+  Obadiah            E 15.38 -> 7.69  H 17.39 -> 8.70  confl 6.45 -> 6.45  bad 12.50 -> 12.50  correct 35.48 -> 38.71
+  Jonah              E 4.88 -> 0.00  H 5.00 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 45.76 -> 50.85
+  Micah              E 7.07 -> 3.03  H 3.19 -> 1.06  confl 3.15 -> 3.15  bad 5.00 -> 5.00  correct 49.61 -> 51.18
+  Nahum              E 5.56 -> 5.56  H 0.00 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 49.02 -> 49.02
+  Habakkuk           E 6.25 -> 3.13  H 10.00 -> 6.67  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 36.67 -> 36.67
+  Zephaniah          E 10.71 -> 3.57  H 2.00 -> 0.00  confl 3.39 -> 0.00  bad 9.09 -> 0.00  correct 55.93 -> 59.32
+  Haggai             E 15.79 -> 5.26  H 8.57 -> 2.86  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 37.78 -> 44.44
+  Zechariah          E 9.13 -> 5.02  H 7.11 -> 3.32  confl 3.81 -> 1.69  bad 12.82 -> 5.13  correct 48.31 -> 52.12
+  Malachi            E 8.33 -> 3.33  H 10.17 -> 1.69  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 43.24 -> 45.95
+  Psalms             E 3.65 -> 1.70  H 2.73 -> 1.41  confl 0.35 -> 0.35  bad 2.88 -> 2.88  correct 44.80 -> 45.67
+  Proverbs           E 1.38 -> 0.28  H 0.00 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 40.94 -> 40.94
+  Job                E 3.73 -> 2.37  H 2.08 -> 0.69  confl 0.28 -> 0.00  bad 4.76 -> 0.00  correct 30.69 -> 31.12
+  Song of Songs      E 3.66 -> 2.44  H 1.33 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 49.56 -> 50.44
+  Ruth               E 3.70 -> 3.70  H 2.50 -> 2.50  confl 1.98 -> 1.98  bad 2.50 -> 2.50  correct 48.51 -> 49.50
+  Lamentations       E 0.00 -> 0.00  H 0.00 -> 0.00  confl 0.00 -> 0.00  bad n/a -> n/a  correct 22.22 -> 22.22
+  Ecclesiastes       E 7.25 -> 1.45  H 6.52 -> 1.45  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 37.66 -> 40.59
+  Esther             E 7.55 -> 2.64  H 5.77 -> 2.69  confl 5.61 -> 3.74  bad 6.93 -> 3.96  correct 57.94 -> 63.08
+  Daniel             E 8.37 -> 3.94  H 4.23 -> 0.00  confl 2.76 -> 1.38  bad 7.23 -> 3.61  correct 29.43 -> 31.72
+  Ezra               E 12.61 -> 7.39  H 7.55 -> 3.30  confl 3.55 -> 1.42  bad 4.10 -> 1.64  correct 41.84 -> 45.39
+  Nehemiah           E 9.33 -> 5.67  H 6.45 -> 2.87  confl 1.97 -> 0.99  bad 3.17 -> 1.59  correct 40.64 -> 42.86
+  I Chronicles       E 5.25 -> 2.55  H 3.15 -> 1.05  confl 2.12 -> 0.71  bad 1.99 -> 0.66  correct 46.71 -> 48.82
+  II Chronicles      E 9.42 -> 4.36  H 7.24 -> 2.54  confl 3.79 -> 2.15  bad 4.56 -> 2.51  correct 58.67 -> 62.87
+other BASE             segs   1157 lines    7922 | SPILL E 23.29% (far 19.71) H 23.23% (far 15.03) | confl 10.30% bad 35.67% drift 0.39% long 6.13% | correct 32.28% shifted 26.24% | sanity 1 (0/0/1/0/0/0)
+other NEW              segs   1157 lines    7922 | SPILL E  6.86% (far 17.16) H  6.10% (far 11.96) | confl 5.98% bad 19.14% drift 0.04% long 6.13% | correct 49.43% shifted 8.43% | sanity 1 (1/0/0/0/0/0)
+  per book: spill E base -> new | H base -> new | confl base -> new | correct base -> new
+  Shulchan Arukh, Choshen Mishpat E 10.31 -> 4.32  H 20.00 -> 7.37  confl 2.78 -> 2.78  bad 25.00 -> 25.00  correct 13.89 -> 25.00
+  Mishneh Torah, Sanctification of the New Month E 21.74 -> 0.00  H 21.05 -> 0.00  confl 0.00 -> 0.00  bad n/a -> n/a  correct 42.86 -> 71.43
+  Mishneh Torah, Testimony E 4.41 -> 7.35  H 3.64 -> 3.64  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 72.73 -> 72.73  <-- WORSE
+  Shulchan Arukh, Orach Chayim E 27.44 -> 5.92  H 27.63 -> 4.82  confl 11.38 -> 4.49  bad 22.83 -> 9.13  correct 33.68 -> 58.08
+  Guide for the Perplexed, Part 3 E 22.08 -> 5.19  H 27.22 -> 11.24  confl 4.57 -> 3.65  bad 33.33 -> 26.67  correct 15.07 -> 21.92
+  Shulchan Arukh, Yoreh De'ah E 24.82 -> 6.79  H 26.04 -> 7.36  confl 9.39 -> 6.99  bad 55.32 -> 40.43  correct 25.33 -> 40.39
+  Mishneh Torah, Vessels E 22.43 -> 4.67  H 18.10 -> 3.81  confl 2.20 -> 0.00  bad 16.67 -> 0.00  correct 50.55 -> 62.64
+  Mishneh Torah, Sabbath E 28.26 -> 9.87  H 30.79 -> 7.64  confl 22.35 -> 12.12  bad 56.96 -> 24.05  correct 22.35 -> 47.35
+  Sefer HaChinukh    E 21.91 -> 5.50  H 21.22 -> 5.70  confl 14.72 -> 8.03  bad 39.26 -> 20.25  correct 32.64 -> 49.44
+  Mishneh Torah, Forbidden Intercourse E 18.01 -> 5.75  H 21.28 -> 8.51  confl 12.57 -> 8.20  bad 50.00 -> 33.33  correct 31.15 -> 46.45
+  Mishneh Torah, Fasts E 25.97 -> 9.39  H 23.84 -> 7.95  confl 13.51 -> 3.60  bad 39.29 -> 7.14  correct 34.23 -> 48.65
+  Guide for the Perplexed, Part 1 E 21.94 -> 3.87  H 25.15 -> 7.02  confl 4.46 -> 1.91  bad 46.67 -> 20.00  correct 12.10 -> 18.15
+  Mishneh Torah, Red Heifer E 25.00 -> 6.25  H 17.65 -> 3.53  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 46.67 -> 64.44
+  Mishneh Torah, Firstlings E 19.74 -> 3.95  H 15.07 -> 4.11  confl 4.26 -> 4.26  bad 25.00 -> 25.00  correct 44.68 -> 63.83
+  Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein E 35.37 -> 10.98  H 33.33 -> 7.94  confl 13.04 -> 4.35  bad 60.00 -> 20.00  correct 23.91 -> 47.83
+  Mishneh Torah, Paschal Offering E 14.29 -> 4.29  H 12.50 -> 1.56  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 58.82 -> 82.35
+  Mishneh Torah, Ritual Slaughter E 19.51 -> 14.63  H 16.00 -> 12.00  confl 6.52 -> 6.52  bad 66.67 -> 66.67  correct 17.39 -> 21.74
+  Mishneh Torah, Creditor and Debtor E 26.38 -> 6.75  H 28.06 -> 3.60  confl 3.36 -> 3.36  bad 20.00 -> 20.00  correct 31.93 -> 48.74
+  Mishneh Torah, Robbery and Lost Property E 12.56 -> 4.35  H 12.23 -> 5.32  confl 1.90 -> 1.90  bad 22.22 -> 22.22  correct 34.81 -> 42.41
+  Mishneh Torah, Defilement by a Corpse E 19.85 -> 5.15  H 19.38 -> 4.65  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 42.86 -> 63.49
+  Mishneh Torah, Slaves E 15.34 -> 6.75  H 11.84 -> 3.29  confl 5.62 -> 2.25  bad 33.33 -> 11.11  correct 47.19 -> 59.55
+  Mishneh Torah, Hiring E 27.69 -> 9.23  H 33.33 -> 6.67  confl 30.30 -> 6.06  bad 77.78 -> 11.11  correct 27.27 -> 54.55
+  Mishneh Torah, Those Who Defile Bed or Seat E 25.00 -> 7.14  H 23.53 -> 1.96  confl 3.67 -> 1.83  bad 18.18 -> 9.09  correct 36.70 -> 56.88
+  Mishneh Torah, Murderer and the Preservation of Life E 20.00 -> 4.17  H 22.32 -> 3.57  confl 9.18 -> 4.08  bad 55.56 -> 22.22  correct 34.69 -> 50.00
+  Mishneh Torah, Damages to Property E 20.76 -> 9.69  H 18.43 -> 6.45  confl 4.69 -> 1.56  bad 16.67 -> 5.56  correct 42.19 -> 56.25
+  Mishneh Torah, Ownerless Property and Gifts E 14.14 -> 9.09  H 10.99 -> 6.59  confl 0.00 -> 0.00  bad n/a -> n/a  correct 50.00 -> 58.00
+  Shulchan Arukh, Even HaEzer E 25.83 -> 4.70  H 28.72 -> 5.77  confl 8.19 -> 6.10  bad 35.78 -> 21.10  correct 31.30 -> 53.77
+  Mesillat Yesharim  E 19.03 -> 6.07  H 17.78 -> 4.00  confl 13.21 -> 10.94  bad 29.27 -> 20.73  correct 39.62 -> 50.94
+  Mishneh Torah, Gifts to the Poor E 31.53 -> 10.81  H 22.62 -> 2.38  confl 15.09 -> 11.32  bad 66.67 -> 50.00  correct 37.74 -> 60.38
+  Mishneh Torah, Prayer and the Priestly Blessing E 14.48 -> 4.96  H 15.23 -> 8.88  confl 20.10 -> 8.13  bad 20.00 -> 7.69  correct 46.89 -> 59.33
+  Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction E 19.35 -> 6.45  H 14.29 -> 1.10  confl 15.15 -> 3.03  bad 19.23 -> 3.85  correct 42.42 -> 56.06
+  Guide for the Perplexed, Part 2 E 26.09 -> 4.35  H 31.48 -> 12.96  confl 2.38 -> 0.00  bad 25.00 -> 0.00  correct 17.86 -> 27.38
+  Mishneh Torah, Mourning E 19.18 -> 4.11  H 19.35 -> 6.45  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 44.19 -> 62.79
+  Mishneh Torah, Levirate Marriage and Release E 22.99 -> 6.90  H 26.79 -> 5.36  confl 16.67 -> 8.33  bad 71.43 -> 28.57  correct 29.17 -> 52.08
+  Mishneh Torah, Sales E 22.76 -> 6.90  H 22.22 -> 7.41  confl 1.74 -> 1.74  bad 33.33 -> 33.33  correct 37.39 -> 52.17
+  Mishneh Torah, Heave Offerings E 28.33 -> 5.83  H 21.21 -> 1.01  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 30.86 -> 54.32
+  Mishneh Torah, The Order of Prayer E n/a -> n/a  H n/a -> n/a  confl n/a -> n/a  bad n/a -> n/a  correct n/a -> n/a
+  Mishneh Torah, Repentance E 18.52 -> 1.85  H 21.15 -> 3.85  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 37.21 -> 55.81
+  Mishneh Torah, Forbidden Foods E 27.94 -> 8.82  H 27.63 -> 8.55  confl 16.19 -> 15.24  bad 52.38 -> 42.86  correct 25.71 -> 45.71
+  Mishneh Torah, Overview of Mishneh Torah Contents E 34.43 -> 11.48  H 40.74 -> 12.96  confl 34.15 -> 21.95  bad 88.89 -> 66.67  correct 17.07 -> 43.90
+  Mishneh Torah, Immersion Pools E 13.99 -> 4.90  H 17.52 -> 6.57  confl 2.35 -> 2.35  bad 16.67 -> 16.67  correct 50.59 -> 65.88
+  Duties of the Heart E n/a -> n/a  H n/a -> n/a  confl n/a -> n/a  bad n/a -> n/a  correct n/a -> n/a
+  Mishneh Torah, Divorce E 30.47 -> 10.94  H 33.96 -> 7.55  confl 18.31 -> 14.08  bad 46.67 -> 33.33  correct 32.39 -> 60.56
+  Mishneh Torah, Other Sources of Defilement E 16.67 -> 6.41  H 15.12 -> 4.65  confl 0.00 -> 0.00  bad n/a -> n/a  correct 35.09 -> 43.86
+  Mishneh Torah, Sacrificial Procedure E 24.68 -> 9.49  H 17.78 -> 7.41  confl 11.49 -> 8.05  bad 58.33 -> 33.33  correct 41.38 -> 52.87
+  Mishneh Torah, Nazariteship E 23.83 -> 10.10  H 19.66 -> 5.42  confl 7.61 -> 3.26  bad 40.00 -> 15.00  correct 40.76 -> 60.33
+  Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary E 30.28 -> 9.17  H 26.14 -> 4.55  confl 15.38 -> 7.69  bad 60.00 -> 30.00  correct 35.38 -> 58.46
+  Mishneh Torah, Marriage E 32.70 -> 12.32  H 32.32 -> 10.37  confl 16.98 -> 10.38  bad 52.00 -> 28.00  correct 29.25 -> 43.40
+  Mishneh Torah, Woman Suspected of Infidelity E 22.58 -> 4.84  H 21.35 -> 4.49  confl 8.97 -> 8.97  bad 71.43 -> 71.43  correct 35.90 -> 56.41
+  Mishneh Torah, Sabbatical Year and the Jubilee E 25.00 -> 4.76  H 21.05 -> 5.26  confl 10.64 -> 0.00  bad 27.27 -> 0.00  correct 34.04 -> 63.83
+  Mishneh Torah, Offerings for Unintentional Transgressions E 27.17 -> 7.61  H 31.18 -> 3.23  confl 0.00 -> 0.00  bad n/a -> n/a  correct 27.45 -> 56.86
+  Mishneh Torah, Sheqel Dues E 51.22 -> 17.07  H 47.22 -> 19.44  confl 31.82 -> 9.09  bad 57.14 -> 14.29  correct 13.64 -> 45.45
+  Mishneh Torah, Oaths E 37.73 -> 18.18  H 25.19 -> 9.63  confl 2.60 -> 2.60  bad 20.00 -> 20.00  correct 27.27 -> 42.86
+  Mishneh Torah, Admission into the Sanctuary E 19.40 -> 11.94  H 21.82 -> 9.09  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 48.15 -> 62.96
+  Mishneh Torah, Tithes E 28.57 -> 7.14  H 20.83 -> 0.00  confl 11.76 -> 11.76  bad 100.00 -> 100.00  correct 35.29 -> 64.71
+  Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll E 26.87 -> 7.46  H 25.58 -> 6.98  confl 18.67 -> 17.33  bad 40.00 -> 40.00  correct 29.33 -> 49.33
+  Mishneh Torah, Defilement of Foods E 18.87 -> 3.77  H 10.53 -> 0.00  confl 0.00 -> 0.00  bad 0.00 -> 0.00  correct 47.37 -> 55.26
+  Mishneh Torah, Things Forbidden on the Altar E 30.30 -> 8.08  H 29.23 -> 7.69  confl 10.87 -> 10.87  bad 60.00 -> 60.00  correct 26.09 -> 47.83
+  Mishneh Torah, Daily Offerings and Additional Offerings E 28.57 -> 6.43  H 29.73 -> 3.60  confl 19.28 -> 13.25  bad 47.37 -> 31.58  correct 16.87 -> 43.37
+  Mishneh Torah, Second Tithes and Fourth Year's Fruit E 23.28 -> 5.17  H 28.57 -> 9.18  confl 10.17 -> 8.47  bad 50.00 -> 50.00  correct 33.90 -> 55.93
+  Mishneh Torah, Foundations of the Torah E 23.08 -> 7.69  H 20.83 -> 4.17  confl 5.88 -> 0.00  bad 12.50 -> 0.00  correct 32.35 -> 38.24
+
