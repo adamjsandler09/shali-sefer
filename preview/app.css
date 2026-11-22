@@ -838,3 +838,6 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 .sw .he { font-family: var(--font-he); font-size: 1.15em; }
 .sw-en { color: var(--ink-soft, var(--muted)); }
 .reader .leaf-inner .w { -webkit-user-select: text; user-select: text; }
+/* the ink layer only takes input with the pen tool on; otherwise the text under it is selectable, tappable and draggable */
+.reader:not(:has(.pen-tools.show)) .ink-layer { pointer-events: none; }
+.reader .leaf-inner, .reader .leaf-inner * { -webkit-user-select: text; user-select: text; }
