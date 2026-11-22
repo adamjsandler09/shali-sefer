@@ -825,3 +825,8 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 .gl-unit button.on { background: var(--accent); color: #fff; }
 .wm-ctx { margin-top: 4px; font-size: .8em; }
 .tag-lbl { font-size: 12px; font-weight: 700; color: var(--rd-muted); letter-spacing: .04em; flex: none; }
+
+/* Previous / daf / Next: never squeezed or clipped */
+.pg-nav { flex: none; white-space: nowrap; overflow: visible; }
+.pg-nav button { flex: none; white-space: nowrap; }
+.pg-nav .pg-at { min-width: max-content; padding: 0 8px; direction: rtl; }
