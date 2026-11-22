@@ -563,7 +563,7 @@
     return {
       id: `${D.book}-${daf}`.toLowerCase().replace(/\s+/g, "-"), kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
       ref: `${D.book} ${daf}`,
-      title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: "דף " + hebNum(n).replace(/["״׳']/g, "") + (daf.endsWith("a") ? "." : ":"),
+      title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: hebNum(n).replace(/["״׳']/g, "") + (daf.endsWith("a") ? "." : ":"),
       head: { mas: D.heBook, ord: D.perek?.ord || "", name: D.perek?.name || "", daf: hebNum(n) + (daf.endsWith("a") ? "." : ":"), heDaf: hebNum(n).replace(/["״׳']/g, "") + (daf.endsWith("a") ? "." : ":"), latin: n + (daf.endsWith("a") ? "A" : "B") },
       mainHtml, innerHtml, outerHtml, streams, links2: D.links2 || {}, conntext: D.conntext || {}, pesukim: D.pesukim || {},
       license: [D.gem.heLic, D.gem.enLic].filter(Boolean).join(" · "),
