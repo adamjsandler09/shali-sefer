@@ -1596,6 +1596,7 @@
     const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
     const range = sel.getRangeAt(0), words = [...leaf.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
     if (!words.length) return;
+    if (words.length === 1) return showWord(words[0]);   // one word: its dictionary entry
     await loadSelLex();
     const page = state.book.pages[state.book.page];
     const used = new Set(), picks = [];   // picks: {he, en:[{seg,j,w}]}
@@ -1667,7 +1668,7 @@
   function showWordMeaning(w, p, t) {
     const word = w.textContent.trim().replace(/[״"׳']/g, (c) => (c === "׳" || c === "'" ? c : ""));
     const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = w.textContent.trim();
-    const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = `${state.wi + 1} / ${p.to - p.from}`;
+    const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = state.unit === "word" ? `${state.wi + 1} / ${p.to - p.from}` : "";
     const ctx = p.literal || p.text || "";
     t.innerHTML = `<span class="g">Looking up…</span>`;
     const ref = state.book.pages[state.book.page].sub || "";
@@ -1677,17 +1678,16 @@
         + (ctx ? `<div class="wm-ctx"><span class="g">In this line:</span> ${esc(ctx)}</div>` : "");
     });
   }
+  // double-click (or select) one word: its dictionary entry, Jastrow first, in any mode
   function showWord(w) {
-    const leaf = document.querySelector(".leaf:not(.turning)");
+    const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext");
+    if (!leaf || !t) return;
     leaf.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl"));
     w.classList.add("hl");
-    const word = w.textContent.trim();
-    const g = (DATA.gloss || {})[word] || (DATA.gloss || {})[word.replace(/[״"]/g, "")];
-    const t = document.querySelector(".ttext");
-    if (wordMode && first && t) return showWordMeaning(first, p, t); if (!t) return;
-    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = word;
-    t.innerHTML = `${g ? (g.ctx ? esc(g.def) : `<span class="tsrc">Jastrow:</span> ${esc(g.hw)} <span class="g">${esc(g.def)}</span>`) : `<span class="g">No dictionary entry for this word yet.</span>`}`;
+    const pos = wordPos(w), p = pos ? (state.book.pages[state.book.page].streams[pos.stream] || [])[pos.idx] : null;
+    showWordMeaning(w, p || { from: 0, to: 1, literal: "" }, t);
   }
+
   function bindText(inner) {
     inner.addEventListener("dblclick", (e) => {
       const w = e.target.closest(".w[data-w]"); if (!w) return;
