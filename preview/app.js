@@ -282,6 +282,10 @@
   // Lines follow the Hebrew punctuation: a full stop / colon / question always ends a line; a comma ends one
   // only when that doesn't strand the last word or two of the sentence; a lone leftover word joins the line before.
   const HE_STRONG = /[.?!:;]["״׳)\]]*$/, HE_WEAK = /,["״׳)\]]*$/;
+  let BUT_CUT = true, SAID_CUT = true;
+  let OPEN_CUT = true;
+  // words that open a new clause: אבל ("but"), אמר ("said"), and a word carrying the conjunction ו ("and…")
+  const heOpens = (t) => { const w = plainHe(t || "").replace(/[^\u05D0-\u05EA]/g, ""); return w === "אבל" || /^ו?אמר$/.test(w) || (/^ו[\u05D0-\u05EA]{2,}/.test(w)); };
   function splitLines(tokens, longest = 7, eager = false) {
     const out = []; let a = 0, afterDash = false;
     const cut = (i, dash) => {
@@ -296,16 +300,27 @@
       if (afterDash && HE_WEAK.test(t)) { cut(i); continue; }
       // a one-word sentence ("בכסף:") introduces what follows: it joins the next line
       if (HE_STRONG.test(t)) { if (n > 1 || i === tokens.length - 1 || /[.?!]["״׳)\]]*$/.test(t)) cut(i); continue; }
-      if (HE_WEAK.test(t) && n >= 2 && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
+      // a comma cut that leaves one word alone before a clause opener ("בששיבר, דליתנהו, אבל נטל"): that word stays on this line
+      const strands = OPEN_CUT && i + 2 < tokens.length && !HE_STRONG.test(tokens[i + 1]) && plainHe(tokens[i + 2] || "").replace(/[^\u05D0-\u05EA]/g, "") === "אבל";
+      if (HE_WEAK.test(t) && n >= 2 && !strands && !(n === 2 && /^ו./.test(plainHe(t)))) { // a coordinated pair ("X ואנדרוגינוס,") stays with what follows
         // the whole sentence fits on one line: keep it together; otherwise cut here unless it strands 1–2 words
         let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++;
         const toEnd = k - i;
         // eager: every comma is a candidate line end; the English clause boundaries decide which ones stay (see buildPhrases)
         if (eager || (k - a + 1 > longest && !(k < tokens.length && toEnd <= 2))) { cut(i); continue; }
       }
+      // אבל ("but") opens a new clause: a line may end before it (unless that strands a word on either side)
+      // אמר / ואמר ("X said") opens a new statement too — except the second link of a chain ("אמר רב יהודה אמר רב")
+      if (SAID_CUT && n >= 2 && /^ו?אמר$/.test(plainHe(tokens[i + 1] || "")) && !/^ו?אמר$/.test(plainHe(tokens[a] || ""))) { let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++; if (k - i >= 3) { cut(i); continue; } }
+      if (BUT_CUT && n >= 2 && plainHe(tokens[i + 1] || "") === "אבל") { let k = i + 1; while (k < tokens.length && !HE_STRONG.test(tokens[k])) k++; if (k - i >= 2) { cut(i); continue; } }
       // never cut after a title or "son of": the name that follows belongs on the same line
       if (/^(רב|רבי|רבן|מר|בר|בן|ר|אבא)$/.test(plainHe(t).replace(/[׳']/g, ""))) continue;
-      if (n >= longest + 3 || (n >= longest && !tokens.slice(i + 1, i + 4).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) cut(i);
+      if (n >= longest + 3 || (n >= longest && !tokens.slice(i + 1, i + 4).some((x) => HE_STRONG.test(x) || HE_WEAK.test(x)))) {
+        // a cut forced by length: end the line before the nearest clause opener instead of at an arbitrary word
+        let j = i;
+        if (OPEN_CUT) for (let m = i; m >= a + 2; m--) if (heOpens(tokens[m + 1]) && !/^(רב|רבי|רבן|מר|בר|בן|ר|אבא)$/.test(plainHe(tokens[m]).replace(/[׳']/g, ""))) { j = m; break; }
+        cut(j); i = j;
+      }
     }
     if (a < tokens.length) { if (out.length && tokens.length - a <= 1) out[out.length - 1][1] = tokens.length; else out.push([a, tokens.length]); }
     return out.length ? out : [[0, tokens.length]];
@@ -380,7 +395,7 @@
   }
   const LEX_MIN = 0.12, LEX_W = 0, REFINE_W = 24, REFINE_PEN = 0.35, REFINE_GAIN = 0.2;
   /** every (Hebrew token k, English word j, association a) the learned table knows about in this segment */
-  function lexTriples(heTokens, ew, anyBold) {
+  function lexTriples(heTokens, ew, anyBold, min = LEX_MIN) {
     if (!LEX) return [];
     const hm = new Map(), push = (f, k) => { const l = hm.get(f); if (l) l.push(k); else hm.set(f, [k]); };
     const plain = heTokens.map(lexHe);
@@ -390,7 +405,7 @@
       if (anyBold && !t.b) return;
       const e = lexEn(t.w), list = e && LEX.inv.get(e); if (!list) return;
       const we = LEX.w.has(e) ? LEX.w.get(e) : 1;
-      for (const [f, s] of list) { const ks = hm.get(f); if (ks && s * we >= LEX_MIN) for (const k of ks) out.push({ k, j, a: s * we }); }
+      for (const [f, s] of list) { const ks = hm.get(f); if (ks && s * we >= min) for (const k of ks) out.push({ k, j, a: s * we }); }
     });
     return out;
   }
@@ -440,7 +455,7 @@
     while (i > 0 && j > 0 && back[i][j]) { const [a, b] = back[i][j]; beads.unshift({ h: [a, i], e: [b, j] }); i = a; j = b; }
     return beads;
   }
-  const RF = { W: 40, pComma: 0.25, pNone: 0.3, move: 0.02, wH: 1, wE: 1, anch: 0.6 };
+  const RF = { W: 40, pComma: 0.25, pNone: 0.3, move: 0.02, wH: 1, wE: 1, anch: 0.6, lead: 1, pIn: 0, min: 0.12 };
   /** cuts: [[a,b]] English word ranges per line (changed in place); groups: [from,to) Hebrew token ranges per line */
   function refineCuts(cuts, groups, tr, ew, anyBold, open, quoted, opts) {
     const P = { ...RF, ...(opts.rf || {}) }, K = cuts.length, M = ew.length;
@@ -459,10 +474,12 @@
       if (c === orig[l]) return true;
       if (c <= 0 || c >= M) return false;
       if (open[c - 1] || quoted[c - 1]) return false;
-      if (anyBold && !ew[c].b && !(ew[c - 1].b && STRONG.test(ew[c - 1].w))) return false;
+      // a line starts on a literal word, or (lead) on the explanation that introduces one, right after a clause end
+      if (anyBold && !ew[c].b && !(ew[c - 1].b && STRONG.test(ew[c - 1].w)) && !(P.lead && (STRONG.test(ew[c - 1].w) || WEAKP.test(ew[c - 1].w)))) return false;
       return true;
     };
-    const prior = (c, l) => { const w = ew[c - 1].w; return (STRONG.test(w) ? 0 : WEAKP.test(w) ? P.pComma : P.pNone) + P.move * Math.abs(c - orig[l]); };
+    // cutting inside an unpunctuated literal phrase ("with her | consent") costs more than at its edge
+    const prior = (c, l) => { const w = ew[c - 1].w; return (STRONG.test(w) ? 0 : WEAKP.test(w) ? P.pComma : P.pNone + (anyBold && ew[c - 1].b && ew[c].b ? P.pIn : 0)) + P.move * Math.abs(c - orig[l]); };
     // prefix sums: literal words, and each line's English association mass
     const litC = new Int32Array(M + 1); for (let t = 0; t < M; t++) litC[t + 1] = litC[t] + (!anyBold || ew[t].b ? 1 : 0);
     const eSum = groups.map((_, l) => { const q = new Float64Array(M + 1); for (let j = 0; j < M; j++) { const r = aff.get(j); q[j + 1] = q[j] + (r ? P.wE * r[l] : 0); } return q; });
@@ -582,7 +599,7 @@
     if (LEX && !opts.noRefine && cuts.length > 1) {
       // names, numbers and citations seen on both sides count as (strong) associations too
       const ap = opts.noAnchors ? [] : anchorPairs(heTokens, ew), anW = (opts.rf && opts.rf.anch) ?? RF.anch;
-      const tr = lexTriples(heTokens, ew, anyBold).concat(ap.map((p) => ({ k: p.h, j: p.e, a: anW * p.w })));
+      const tr = lexTriples(heTokens, ew, anyBold, (opts.rf && opts.rf.min) ?? RF.min).concat(ap.map((p) => ({ k: p.h, j: p.e, a: anW * p.w })));
       if (tr.length) refineCuts(cuts, steps.map((s) => [hc[s.h[0]][0], hc[s.h[1] - 1][1]]), tr, ew, anyBold, open, quoted, opts);
     }
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;

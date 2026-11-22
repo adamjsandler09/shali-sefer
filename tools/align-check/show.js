@@ -11,8 +11,8 @@ const si = a.indexOf("--seg"), only = si >= 0 ? +a[si + 1] : null;
   const us = await C.units({ kind, ref });
   us.forEach((u, i) => {
     if (only !== null && only !== i + 1) return;
-    const ph = APP.buildPhrases(u.he, u.en, { maxHe: u.maxHe, ...u.opts });
+    const ph = APP.buildPhrases(u.he, u.en, { maxHe: u.maxHe, ...u.opts, ...(process.env.OPTS ? JSON.parse(process.env.OPTS) : {}) });
     console.log(`--- ${u.ref}`);
-    ph.forEach((p) => console.log("  " + u.he.slice(p.from, p.to).join(" ").replace(APP.NIKUD, "") + "  =  " + (p.literal || p.text)));
+    ph.forEach((p) => console.log("  " + u.he.slice(p.from, p.to).join(" ").replace(APP.NIKUD, "") + "  =  " + (process.env.FULL ? p.text : (p.literal || p.text))));
   });
 })();
