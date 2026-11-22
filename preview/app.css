@@ -845,3 +845,10 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 /* the ink layer only takes input with the pen tool on; otherwise the text under it is selectable, tappable and draggable */
 .reader:not(:has(.pen-tools.show)) .ink-layer { pointer-events: none; }
 .reader .leaf-inner, .reader .leaf-inner * { -webkit-user-select: text; user-select: text; }
+
+/* the translation strip folds down to its header row, like Connections */
+.gl-fold { border: 0; background: none; width: 30px; height: 26px; display: inline-grid; place-items: center; color: var(--ink-soft, var(--muted)); margin-inline-start: 4px; flex: none; }
+.gl-fold svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; transition: transform .18s; transform: rotate(180deg); }
+.gloss.folded .gl-fold svg { transform: none; }
+.gloss.folded > :not(.gl-meta) { display: none; }
+.gloss.folded .gl-meta { margin-bottom: 0; }
