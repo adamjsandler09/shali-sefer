@@ -357,6 +357,51 @@
     return out;
   }
 
+  // ---------- learned word associations (Hebrew form -> English words), built by tools/align-check/learn.js ----------
+  // data/lexalign.json is learned from Sefaria's own segment pairs (IBM Model 1, both directions); the site works without it.
+  let LEX = null;
+  const LEX_PRE = /^[ובהלמכשד]/;
+  const lexHe = (t) => String(t).replace(NIKUD, "").replace(/[^א-ת]/g, "");
+  /** the word itself and, when it starts with a one-letter prefix, the word without it (and without a second prefix) */
+  function lexHeForms(w) {
+    if (!w || w.length < 2) return [];
+    const f = [w];
+    if (LEX_PRE.test(w) && w.length > 3) { f.push(w.slice(1)); if (LEX_PRE.test(w[1]) && w.length > 4) f.push(w.slice(2)); }
+    return f;
+  }
+  const lexEn = (w) => { let x = String(w).toLowerCase().replace(/[’']s$/, "").replace(/[^a-z]/g, ""); if (x.length > 3 && /s$/.test(x) && !/ss$/.test(x)) x = x.slice(0, -1); return x; };
+  function setLex(d) {
+    if (!d || !d.he) { LEX = null; return; }
+    const inv = new Map(), w = new Map(Object.entries(d.w || {}).map(([e, v]) => [e, v / 100]));
+    for (const [h, arr] of Object.entries(d.he)) for (let i = 0; i < arr.length; i += 2) { const e = arr[i]; (inv.get(e) || inv.set(e, []).get(e)).push([h, arr[i + 1] / 100]); }
+    LEX = { inv, w };
+  }
+  const LEX_MIN = 0.12, LEX_W = 0, REFINE_W = 24, REFINE_PEN = 0.35, REFINE_GAIN = 0.2;
+  /** every (Hebrew token k, English word j, association a) the learned table knows about in this segment */
+  function lexTriples(heTokens, ew, anyBold) {
+    if (!LEX) return [];
+    const hm = new Map(), push = (f, k) => { const l = hm.get(f); if (l) l.push(k); else hm.set(f, [k]); };
+    const plain = heTokens.map(lexHe);
+    plain.forEach((p, k) => { lexHeForms(p).forEach((f) => push(f, k)); if (k + 1 < plain.length && p && plain[k + 1]) { const key = p + " " + plain[k + 1]; push(key, k); push(key, k + 1); } });
+    const out = [];
+    ew.forEach((t, j) => {
+      if (anyBold && !t.b) return;
+      const e = lexEn(t.w), list = e && LEX.inv.get(e); if (!list) return;
+      const we = LEX.w.has(e) ? LEX.w.get(e) : 1;
+      for (const [f, s] of list) { const ks = hm.get(f); if (ks && s * we >= LEX_MIN) for (const k of ks) out.push({ k, j, a: s * we }); }
+    });
+    return out;
+  }
+  /** the strongest partner of each English word and of each Hebrew token (a repeated word: the occurrence nearest in relative position) */
+  function lexPairs(tr, n, m) {
+    const bestJ = new Map(), bestK = new Map(), d = (x) => Math.abs(x.k / n - x.j / m);
+    const better = (x, y) => !y || x.a > y.a + 1e-9 || (Math.abs(x.a - y.a) <= 1e-9 && d(x) < d(y));
+    tr.forEach((x) => { if (better(x, bestJ.get(x.j))) bestJ.set(x.j, x); if (better(x, bestK.get(x.k))) bestK.set(x.k, x); });
+    const seen = new Set(), out = [];
+    for (const x of [...bestJ.values(), ...bestK.values()]) { const id = x.k * 100000 + x.j; if (!seen.has(id)) { seen.add(id); out.push(x); } }
+    return out;
+  }
+
   // ---------- sentence layer ----------
   // Lines are aligned inside each sentence pair, never across the whole paragraph, so one wrong guess cannot shift every later line.
   const HE_SPEAK = /^(ו|ד|וד)?(אמר|אמרו|אמרי|אמרה|אמרת|אומר|אומרים|אומרת|תנן|תניא|תני|תנא|תנו|כתיב|שנאמר|נאמר|קרי|דרש|מתיב|שאל|שאלו|ענה|השיב|אמרינן|איתמר|לימא|מקשי|פריך|קתני|מנא)$/;
@@ -448,7 +493,12 @@
     // anchors in line / clause coordinates
     const lineOfTok = new Array(heTokens.length).fill(0); hc.forEach(([a, b], k) => { for (let t = a; t < b; t++) lineOfTok[t] = k; });
     const clauseOfWord = new Array(ew.length).fill(merged.length - 1); merged.forEach((c, k) => { for (let t = c.a; t < c.b; t++) clauseOfWord[t] = k; });
-    const pairs = opts.noAnchors ? [] : anchorPairs(heTokens, ew).map((p) => [lineOfTok[p.h], clauseOfWord[p.e], p.w]);
+    const anchors = opts.noAnchors ? [] : anchorPairs(heTokens, ew).map((p) => [lineOfTok[p.h], clauseOfWord[p.e], p.w]);
+    // learned word associations: each English word / Hebrew word and its strongest partner want to share a step
+    const lp = LEX && !opts.noLex ? lexPairs(lexTriples(heTokens, ew, anyBold), heTokens.length, ew.length) : [];
+    const cowLex = new Array(ew.length).fill(-1); merged.forEach((c, k) => { for (let t = c.a; t < c.b; t++) cowLex[t] = k; });
+    const lexW = opts.lexW ?? LEX_W;
+    const pairs = anchors.concat(lp.filter((x) => cowLex[x.j] >= 0).map((x) => [lineOfTok[x.k], cowLex[x.j], lexW * x.a]));
     const clauseOpts = { ...opts, heS, enS, heV, enAnd, heBut, enBut, heKeep, heEager, pairs };
     let steps = null;
     if (!opts.noSentences && hc.length > 1 && merged.length > 1) {
@@ -470,6 +520,31 @@
     if (!steps) steps = alignClauses(heLen, enLen, clauseOpts);
     // English cut points: a line must not end on a joining word ("and", "or", "that"…); it belongs to the next line
     const cuts = steps.map((s) => [merged[s.e[0]].a, merged[s.e[1] - 1].b]);
+    // word-level refinement: an English line may end where its Hebrew line ends even when the English has no punctuation there
+    // ("…a burnt offering. the verse states:" – the last words translate the NEXT Hebrew line); each boundary moves a few words
+    // toward the side where the learned associations say its words belong
+    if (lp.length && !opts.noRefine && cuts.length > 1) {
+      const stepOfTok = new Array(heTokens.length).fill(-1); steps.forEach((s, k) => { for (let t = hc[s.h[0]][0]; t < hc[s.h[1] - 1][1]; t++) stepOfTok[t] = k; });
+      const W = opts.refineW ?? REFINE_W, pen = opts.refinePen ?? REFINE_PEN, minGain = opts.refineGain ?? REFINE_GAIN;
+      const bolded = (a, b) => { if (!anyBold) return b > a; for (let t = a; t < b; t++) if (ew[t].b) return true; return false; };
+      for (let k = 0; k < cuts.length - 1; k++) {
+        const L = cuts[k][0], R = cuts[k + 1][1], c0 = cuts[k][1];
+        const mine = lp.filter((x) => x.j >= L && x.j < R && (stepOfTok[x.k] === k || stepOfTok[x.k] === k + 1));
+        if (!mine.length) continue;
+        const score = (c) => { let v = 0; for (const x of mine) { const left = x.j < c, inK = stepOfTok[x.k] === k; v += left === inK ? x.a : -x.a; } return v; };
+        const base = score(c0) - (EN_END.test(ew[c0 - 1]?.w || "") ? 0 : pen);
+        let best = c0, bestV = base;
+        for (let c = Math.max(L + 1, c0 - W); c <= Math.min(R - 1, c0 + W); c++) {
+          if (c === c0) continue;
+          if (anyBold && !ew[c].b) continue;
+          if (open[c - 1] || quoted[c - 1]) continue;
+          if (!bolded(L, c) || !bolded(c, R)) continue;
+          const v = score(c) - (EN_END.test(ew[c - 1].w) ? 0 : pen);
+          if (v > bestV + minGain) { best = c; bestV = v; }
+        }
+        if (best !== c0) { cuts[k][1] = best; cuts[k + 1][0] = best; }
+      }
+    }
     const JOIN = /^(and|or|but|that|which|who|the|a|an|of|to|for|from|with|in|on|by|as|is|was|if|when|then|so)$/i;
     for (let k = 0; k < cuts.length - 1; k++) {
       for (;;) {
@@ -1026,7 +1101,11 @@
       throw e;
     }
   }
+  // the learned word-association table: fetched once; the site works (with plainer line matching) if it can't be loaded
+  const lexReady = (async () => { try { const r = await fetch("data/lexalign.json"); if (r.ok) setLex(await r.json()); } catch { /* optional */ } })();
+  const lexWait = () => Promise.race([lexReady, new Promise((ok) => setTimeout(ok, 2500))]);
   async function loadRoute(r) {
+    await lexWait();
     if (r.kind === "daf") return dafPages(await loadDaf(r.book, r.sec));
     if (r.kind === "chumash") return chapterPages(await loadChapter(r.book, r.sec, r.torah));
     return sectionPages(await loadSection(r.ref));
@@ -2401,5 +2480,5 @@
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
   applyUi();
   cloudInit();
-  applyHash();
+  lexWait().then(applyHash);
 })();

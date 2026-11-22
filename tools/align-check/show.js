@@ -5,6 +5,7 @@ const C = require("./corpus");
 const { load } = require("./sandbox");
 const a = process.argv.slice(2), kind = a[0], ref = a[1];
 const ai = a.indexOf("--app"), APP = load(ai >= 0 ? a[ai + 1] : undefined);
+if (APP.setLex && !a.includes("--nolex")) APP.setLex(JSON.parse(require("fs").readFileSync(require("path").resolve(__dirname, "../../preview/data/lexalign.json"), "utf8")));
 const si = a.indexOf("--seg"), only = si >= 0 ? +a[si + 1] : null;
 (async () => {
   const us = await C.units({ kind, ref });

@@ -31,6 +31,8 @@ open(p("dist", "index.html"), "w", encoding="utf-8").write(
     + '<link rel="icon" type="image/png" href="data:image/png;base64,' + base64.b64encode(open(p("icons", "favicon.png"), "rb").read()).decode() + '">'
     + '</head><body>'
     + body + "</body></html>")
+os.makedirs(p("dist", "data"), exist_ok=True)
+open(p("dist", "data", "lexalign.json"), "wb").write(open(p("data", "lexalign.json"), "rb").read())
 print("built preview/dist/index.html")
 
 # The website (what Vercel serves): site/index.html + our translations, nothing else from the repo.
@@ -60,4 +62,6 @@ open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
 for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
     if os.path.basename(f) != "edits.json":
         shutil.copy(f, os.path.join(site, "translations"))
+os.makedirs(os.path.join(site, "data"), exist_ok=True)  # learned word-association table, fetched lazily by the page
+shutil.copy(p("data", "lexalign.json"), os.path.join(site, "data", "lexalign.json"))
 print(f"built site/ ({len(os.listdir(os.path.join(site, 'translations')))} translation files)")
