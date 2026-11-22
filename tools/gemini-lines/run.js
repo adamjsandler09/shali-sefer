@@ -6,6 +6,7 @@
 //   export GEMINI_API_KEY=...            (your key; never printed or saved by this script)
 //   node tools/gemini-lines/run.js                       # the three test amudim
 //   node tools/gemini-lines/run.js "Berakhot 2a" ...     # other amudim
+//   node tools/gemini-lines/run.js Berakhot              # one masechet (skips amudim already done; stops at the daily limit)
 //   node tools/gemini-lines/run.js --all                 # all of Shas (skips amudim already done; stops at the daily limit)
 //   node tools/gemini-lines/run.js --list                # models your key can use
 //   GEMINI_MODEL=<name> node tools/gemini-lines/run.js   # pick a model (default below)
@@ -136,6 +137,19 @@ async function doAmud(ref) {
     refs = list.filter((r) => !done.has(r.replace(/[^\w]+/g, "_") + ".json"));
     console.log(`All of Shas: ${list.length - refs.length} of ${list.length} amudim already done, ${refs.length} to go.`);
   } else if (!refs.length) refs = DEFAULT_REFS;
+  else if (refs.some((r) => !/ \d+[ab]$/.test(r))) {
+    // a masechet name ("Berakhot", "Bava Metzia"): every amud of it, skipping those already done
+    const list = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../../.cache/list-bavli.json"), "utf8"));
+    const done = new Set(fs.existsSync(OUT) ? fs.readdirSync(OUT) : []);
+    refs = refs.flatMap((r) => {
+      if (/ \d+[ab]$/.test(r)) return [r];
+      const mine = list.filter((x) => x.book.toLowerCase() === r.toLowerCase()).map((x) => x.ref);
+      if (!mine.length) { console.log(`No masechet called "${r}" (names as on Sefaria, e.g. "Bava Metzia").`); return []; }
+      const todo = mine.filter((x) => !done.has(x.replace(/[^\w]+/g, "_") + ".json"));
+      console.log(`${r}: ${mine.length - todo.length} of ${mine.length} amudim already done, ${todo.length} to go.`);
+      return todo;
+    });
+  }
   console.log(`Model: ${MODEL}. ${refs.length} amud(im).`);
   for (const [i, ref] of refs.entries()) {
     try { await doAmud(ref); } catch (e) {
