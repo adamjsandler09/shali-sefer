@@ -1381,3 +1381,28 @@ library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.
 
 */
+
+/* Alignment refinement. Straight Hebrew, regular-weight glyphs, consistent icon boxes. */
+.hero-he{transform:none!important;rotate:none!important;font-synthesis:none;font-style:normal;letter-spacing:0;border-radius:1.4rem;line-height:1.18;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.8rem 1.5rem;}
+.hero-he span{display:block;line-height:1.5;white-space:nowrap;}
+.he,.t-he,.readable-page,.ttext.he,.hero-he{font-synthesis:none;font-style:normal;letter-spacing:0;}
+.today .tile{display:flex;flex-direction:column;align-items:stretch;gap:.4rem;}
+.today .tile:before{margin-bottom:.25rem;flex:none;}
+.today .tile .he{font-weight:400;line-height:1.4;text-align:right;direction:rtl;margin:0;overflow-wrap:normal;word-break:normal;text-wrap:balance;}
+.today .tile .t{margin-top:auto;line-height:1.4;min-height:2.8em;}
+.today .tile .label{line-height:1.4;min-height:1.4em;}
+button svg{display:block;width:1.2rem;height:1.2rem;flex:none;overflow:visible;}
+.icon-btn{align-items:center;}.icon-btn .lbl{line-height:1.3;}
+.pg-nav{align-items:center;}.pg-nav button{display:inline-flex;align-items:center;justify-content:center;}
+@media(max-width:700px){
+.library-intro{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:.7rem;align-items:center;min-height:0;}
+.library-intro .hero-copy{max-width:none;min-width:0;}.library-intro h1{font-size:clamp(2rem,8.8vw,3rem);max-width:none;line-height:1.02;letter-spacing:-.05em;margin:.9rem 0;}
+.hero-he{position:static;min-width:0;width:100%;margin:0;font-size:clamp(2.5rem,10vw,3.5rem);padding:1.2rem .4rem;border-radius:1rem;opacity:1;}
+.hero-he span{font-size:.45rem;margin-top:.7rem;}.eyebrow{white-space:normal;line-height:1.5;letter-spacing:.08em;}
+.hero-open{white-space:nowrap;min-width:0;font-size:.6rem;padding:.55rem .65rem;gap:.45rem;}.hero-open svg{width:.9rem;height:.9rem;}
+.today .tile .he{font-size:1.45rem;}.today .tile{padding:.9rem;min-height:10rem;}
+.readable-page p{line-height:1.75;margin-bottom:1.1rem;text-align:right;}.bar .icon-btn{justify-content:center;gap:.35rem;}.bar .icon-btn svg{width:1.05rem;height:1.05rem;}
+}
+@media(max-width:350px){.library-intro{gap:.4rem;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);}.hero-he{font-size:2.6rem;padding:1rem .3rem;}.hero-he span{font-size:.4rem;}.hero-open{font-size:.52rem;gap:.25rem;padding-inline:.5rem;}.today .tile{padding:.75rem;}.today .tile .he{font-size:1.3rem;}.home-in{gap:1.4rem;}}
+@media(max-width:700px){.bar{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;padding:.4rem .2rem;overflow:visible;}.bar .brand,.bar>.sp{display:none;}.bar .icon-btn,.bar .acct-btn{width:100%;min-width:0!important;padding:.35rem .05rem!important;flex-direction:column;}.bar .icon-btn .lbl,.bar .icon-btn:not(.acct-btn) .lbl{font-size:.48rem!important;white-space:nowrap;}.today .tile .t{font-size:.68rem;}.hero-he{align-self:stretch;}.library-intro{align-items:stretch;}.hero-copy{align-self:center;}}
+@media(max-width:700px){.bar .icon-btn,.bar .icon-btn:not(.acct-btn),.bar .acct-btn{grid-column:auto;grid-row:1;}.hero-he{align-self:center;min-height:11rem;}.library-intro{align-items:center;}}
