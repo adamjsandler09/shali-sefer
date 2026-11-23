@@ -1326,14 +1326,14 @@
     const recent = store.get("recent", []);
     const shelves = DATA.shelves || [];
     const el = h(`<div class="home"><div class="home-in home2">
-      <section class="library-intro"><span class="eyebrow">אוצר שלהבת · OTZAR SHALHEVET</span><h1>A little more room<br>for learning.</h1><p>Open a sefer. Stay with the text.</p></section><section class="find">
+      <section class="library-intro"><div class="hero-copy"><span class="eyebrow">YOUR BEIT MIDRASH, ANYWHERE</span><h1>Make room<br>for Torah.</h1><p>A world of learning.<br>One page at a time.</p><button class="hero-open" data-ref="Berakhot 2a">Open Berakhot 2a <span aria-hidden="true">↗</span></button></div><div class="hero-he" lang="he" dir="rtl" aria-hidden="true">אוצר<br>שלהבת<span>ללמוד. להבין. להתחבר.</span></div></section><section class="find">
         <form class="goto" id="goto">
           <input id="goto-in" aria-label="Go to a reference" placeholder="${Lp("Search or open a sefer", "חיפוש או פתיחת ספר")}" autocomplete="off">
           <button class="btn-red" type="submit">${L("Go", "חפש")}</button>
         </form>
       </section>
       <section>
-        <div class="section-title">${L("Today", "היום")}</div>
+        <div class="section-title">${L("Daily learning", "לימוד יומי")}</div>
         <div class="today" id="today">${todayTiles(DATA.calendar || [])}</div>
       </section>
       ${store.get("saved", []).length ? `<section><div class="section-title">${L("Saved", "שמורים")}</div><div class="recent">${store.get("saved", []).map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
@@ -1569,7 +1569,7 @@
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
         <div class="pg-nav"><button data-act="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button></div>
-        <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
+        <div class="mk-title"><span class="workspace-kicker">OTZAR · STUDY</span><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
         <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">···</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
@@ -1593,7 +1593,7 @@
           <button data-act="next" aria-label="Next page">${ICON.down}</button>
         </div>
       </div>
-      <div class="mk-dock">
+      <div class="mk-dock"><div class="inspector-title"><span>Translation</span><small>Stay with the meaning.</small></div>
         <div class="gloss${state.glFold ? " folded" : ""}" ${state.translate ? "" : "hidden"}>
           <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
           <div class="gl-row">
