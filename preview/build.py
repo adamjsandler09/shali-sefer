@@ -27,7 +27,7 @@ os.makedirs(p("dist"), exist_ok=True)
 open(p("dist", "shali-sefer-preview.html"), "w", encoding="utf-8").write(body)  # artifact body
 open(p("dist", "index.html"), "w", encoding="utf-8").write(
     '<!doctype html><html><head><meta charset="utf-8">'
-    '<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">'
+    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<link rel="icon" type="image/png" href="data:image/png;base64,' + base64.b64encode(open(p("icons", "favicon.png"), "rb").read()).decode() + '">'
     + '</head><body>'
     + body + "</body></html>")
