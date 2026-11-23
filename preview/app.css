@@ -997,3 +997,5 @@ button:active {transform:scale(.97);filter:brightness(.95);}
 .reader.mk{--rd-hl:#c5d7fd;}
 :root:not([data-theme="dark"])[data-paper="dark"]{--paper:#222a36;--ink:#f3f0e8;--ink-soft:#c1cbd7;--paper-edge:#52617a;--hl:#405a86;}
 :root[data-paper="dark"] .gl-meta{color:#52667f;}
+:root[data-paper="dark"] .readable-page .hl,:root[data-paper="dark"] .w.hl{background:#405a86;box-shadow:none;color:#fff;}
+:root[data-paper="dark"] .reader.mk .readable-page .w.hl,:root[data-paper="dark"] .reader.mk .w.hl{background:#405a86!important;color:#fff!important;box-shadow:none!important;}
