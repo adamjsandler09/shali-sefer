@@ -953,7 +953,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: "all", unit: store.get("unit", "line"), glFold: store.get("glFold", false), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
+    explain: false, settings: false, layout: store.get("layout", "readable"), zoom: 1, tagMode: "all", unit: store.get("unit", "line"), glFold: store.get("glFold", false), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1325,7 +1325,7 @@
     const recent = store.get("recent", []);
     const shelves = DATA.shelves || [];
     const el = h(`<div class="home"><div class="home-in home2">
-      <section class="find">
+      <section class="library-intro"><span class="eyebrow">אוצר שלהבת · OTZAR SHALHEVET</span><h1>A little more room<br>for learning.</h1><p>Open a sefer. Stay with the text.</p></section><section class="find">
         <form class="goto" id="goto">
           <input id="goto-in" aria-label="Go to a reference" placeholder="${Lp("Search or open a sefer", "חיפוש או פתיחת ספר")}" autocomplete="off">
           <button class="btn-red" type="submit">${L("Go", "חפש")}</button>
@@ -1564,14 +1564,14 @@
   function readerView() {
     const b = state.book, page = b.pages[b.page];
     const comCount = page.kind === "daf" ? countConnections(page) : Object.values(page.streams).reduce((a, l, i) => a + (i ? new Set(l.map((x) => x.key)).size : 0), 0);
-    const el = h(`<div class="reader mk">
+    const el = h(`<div class="reader mk ${state.layout === "readable" ? "readable" : "full-daf"}">
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
         <div class="pg-nav"><button data-act="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button></div>
         <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
-        <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
-        <button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
+        <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+        <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">···</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
         <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
@@ -1583,6 +1583,7 @@
         <button data-act="undo">Undo</button>
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
+      <div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Full daf</button></div>
       <div class="mk-stage">
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
@@ -1625,6 +1626,8 @@
       </div>
     </div>`);
     el.addEventListener("click", (e) => {
+      const lay = e.target.closest("[data-layout]"); if (lay) { state.layout = lay.dataset.layout; store.set("layout", state.layout); rerender(); return; }
+      if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
       const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; state.sel = null; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
       const rm = e.target.closest("[data-rmode]");
@@ -1657,7 +1660,7 @@
       if (a === "prev") turnPage(-1);
       if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
-      if (a === "pen") { state.pen = !state.pen; rerender(); }
+      if (a === "pen") { state.layout = "daf"; state.pen = !state.pen; rerender(); }
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
@@ -1690,16 +1693,18 @@
     // Merkava fits the page to the width; a tall daf scrolls a little inside its page
     const cs = getComputedStyle(area);
     const availW = area.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const s = (availW / PAGE_W) * state.zoom;
+    const reflow = state.layout === "readable" && matchMedia("(max-width: 700px)").matches;
+    const s = reflow ? 1 : (availW / PAGE_W) * state.zoom;
     fit.scale = s;
-    box.style.width = PAGE_W * s + "px"; box.style.height = PAGE_H * s + "px";
+    box.style.width = reflow ? "100%" : PAGE_W * s + "px"; box.style.height = reflow ? "auto" : PAGE_H * s + "px";
     const leaf = h(`<div class="leaf"><div class="leaf-inner"></div><canvas class="ink-layer ${state.showInk ? "" : "hidden-ink"}"></canvas></div>`);
     // a transform, not CSS zoom: the daf layout measures its own lines, and zoom skews those measurements (lines overlap)
     leaf.style.transform = `scale(${s})`;
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
-      if (state.mode === "en") inner.innerHTML = englishHtml(page);
+      if (reflow && state.mode !== "en") inner.innerHTML = readableHtml(page);
+      else if (state.mode === "en") inner.innerHTML = englishHtml(page);
       else if (page.kind === "daf") renderDaf(inner, page);
       else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units));
       bindText(inner);
@@ -1711,46 +1716,12 @@
       showPhrase();
     };
     if (page.kind === "daf" && state.mode !== "en") dafRendererReady.then(go); else go();
-    // swipe like a real page: the page follows the finger sideways; past a short pull (or a flick) it turns.
-    // A Hebrew sefer turns left-to-right: dragging toward the right is the next page.
-    let t0 = null, dragging = false;
-    const boxEl = $(".leaf-box", el);
-    const reset = (anim) => { boxEl.style.transition = anim ? "transform .2s cubic-bezier(.2,.7,.2,1)" : ""; boxEl.style.transform = ""; boxEl.style.willChange = ""; };
-    let raf = 0, lastDx = 0;
-    area.addEventListener("touchstart", (e) => {
-      if (e.touches.length !== 1 || state.pen) { t0 = null; return; }
-      t0 = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() }; dragging = false;
-    }, { passive: true });
-    area.addEventListener("touchmove", (e) => {
-      if (!t0) return;
-      const dx = e.touches[0].clientX - t0.x, dy = e.touches[0].clientY - t0.y;
-      if (!dragging) { if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) { if (Math.abs(dy) > 12) t0 = null; return; } dragging = true; boxEl.style.transition = ""; boxEl.style.willChange = "transform"; }
-      e.preventDefault();
-      lastDx = dx;
-      if (!raf) raf = requestAnimationFrame(() => { raf = 0; boxEl.style.transform = `translate3d(${lastDx}px,0,0)`; });
-    }, { passive: false });
-    area.addEventListener("touchend", (e) => {
-      if (!t0) return;
-      const dx = (e.changedTouches[0]?.clientX ?? t0.x) - t0.x, dt = Date.now() - t0.t, was = dragging; t0 = null; dragging = false;
-      if (!was) return;
-      cancelAnimationFrame(raf); raf = 0;
-      const go = Math.abs(dx) > Math.min(110, area.clientWidth * 0.16) || (Math.abs(dx) > 35 && dt < 260);
-      if (!go) return reset(true);
-      const dir = dx > 0 ? 1 : -1;
-      boxEl.style.transition = "transform .16s cubic-bezier(.4,0,1,1)";
-      boxEl.style.transform = `translate3d(${dir * area.clientWidth}px,0,0)`;
-      setTimeout(() => turnPage(dir, false, false, true), 150);
-    });
-    area.addEventListener("touchcancel", () => { t0 = null; dragging = false; reset(true); });
-    // two-finger swipe on a trackpad: a sideways scroll turns the page, same direction as a finger on the iPad
-    let wx = 0, wlock = 0, wt;
-    area.addEventListener("wheel", (e) => {
-      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) * 1.2 || state.pen) return;
-      e.preventDefault();
-      if (Date.now() < wlock) return;
-      wx += e.deltaX; clearTimeout(wt); wt = setTimeout(() => { wx = 0; }, 180);
-      if (Math.abs(wx) > 90) { const d = wx < 0 ? 1 : -1; wx = 0; wlock = Date.now() + 700; turnPage(d); }
-    }, { passive: false });
+    // Keep native vertical scrolling, selection and pinch zoom. Page changes use
+    // explicit RTL navigation, without recognizers competing with reading.
+  }
+
+  function readableHtml(page) {
+    return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header>${Object.entries(page.streams).filter(([,v])=>v.length).map(([key,list])=>`<section><h3>${esc(STREAM_NAME[key] || list[0].src || '')}</h3>${list.map((q,i)=>`<p class="read-phrase" data-s="${esc(key)}" data-i="${i}">${spanWords(heWords(q.he), q.key, q.from)}</p>`).join('')}</section>`).join('')}</div>`;
   }
 
   // Select mode: select any words with the cursor (or a long-press drag on iPad); each selected word gets its English
@@ -2141,25 +2112,12 @@
     if (b.page + d >= b.pages.length && !(await extend(1))) { toast(b.next ? "Couldn't load the next page." : "End of this sefer."); return; }
     if (b.page + d < 0 && !(await extend(-1))) { toast(b.prev ? "Couldn't load the previous page." : "This is the first page."); return; }
     const np = b.page + d;
-    const old = document.querySelector(".leaf");
-    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const ghost = old && !slid && !calm ? old.cloneNode(true) : null;
     b.page = np;
     const page = b.pages[np];
     if (!keepStream || !page.streams[state.stream]?.length) state.stream = Object.keys(page.streams).find((k) => page.streams[k].length) || "main";
     state.idx = toEnd ? Math.max(0, (page.streams[state.stream] || []).length - 1) : 0;
     const fresh = readerView();
     document.querySelector(".reader").replaceWith(fresh);
-    if (slid && !calm) fresh.querySelector(".leaf-box")?.animate([{ transform: `translate3d(${-d * 28}%,0,0)`, opacity: 0.2 }, { transform: "translate3d(0,0,0)", opacity: 1 }], { duration: 240, easing: "cubic-bezier(.2,.7,.2,1)" });
-    if (ghost) {
-      ghost.classList.add("turning");
-      fresh.querySelector(".leaf-box").appendChild(ghost);
-      ghost.style.transformOrigin = d > 0 ? "100% 50%" : "0% 50%";
-      ghost.animate([
-        { transform: `${ghost.style.zoom ? "" : `scale(${fit.scale}) `}perspective(2400px) rotateY(0deg)`, opacity: 1 },
-        { transform: `${ghost.style.zoom ? "" : `scale(${fit.scale}) `}perspective(2400px) rotateY(${d > 0 ? 95 : -95}deg)`, opacity: 0.1 },
-      ], { duration: 480, easing: "cubic-bezier(.3,.1,.2,1)", fill: "forwards" }).onfinish = () => ghost.remove();
-    }
     if (d > 0) prefetch(1);
   }
 
@@ -2569,11 +2527,63 @@
   }
   window.addEventListener("popstate", () => applyHash());
 
-  // iPad Safari ignores user-scalable=no: stop the pinch that zooms the whole site
-  ["gesturestart", "gesturechange"].forEach((t) => document.addEventListener(t, (e) => e.preventDefault(), { passive: false }));
+  // Native browser zoom remains available.
 
   // for checking line alignment from the console: __otzar.lines(hebrew, englishHtml)
   window.__otzar = { buildPhrases, heWords, kulpHtml, lines: (he, en, maxHe = 8, o = {}) => { const t = heWords(he); return buildPhrases(t, en, { maxHe, ...o }).map((p) => t.slice(p.from, p.to).join(" ").replace(NIKUD, "") + " = " + (p.literal || p.text)); } };
+
+  // Retargetable one-axis spring. Position and velocity survive interruption.
+  function fluidAxis(paint, start=0) {
+    let x=start, v=0, target=start, id=0, last=0, done=null;
+    const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function frame(t) {
+      const dt=Math.min((t-last)/1000 || .016,.032);last=t;
+      const k=440,c=42;
+      v+=(-k*(x-target)-c*v)*dt;x+=v*dt;paint(x);
+      if(Math.abs(v)<.2&&Math.abs(x-target)<.2){x=target;v=0;paint(x);id=0;const cb=done;done=null;cb?.();}
+      else id=requestAnimationFrame(frame);
+    }
+    return { get value(){return x;}, get velocity(){return v;},
+      hold(){cancelAnimationFrame(id);id=0;done=null;return x;},
+      set(n){x=n;paint(x);},
+      to(n,velocity=v,cb=null){target=n;v=velocity;done=cb;if(reduced()){cancelAnimationFrame(id);id=0;x=n;v=0;paint(x);done=null;cb?.();return;}if(!id){last=performance.now();id=requestAnimationFrame(frame);}}
+    };
+  }
+  function installFluidPanels(){
+    const observe=new MutationObserver(()=>{
+      document.querySelectorAll('.sheet:not([data-fluid])').forEach(panel=>{
+        panel.dataset.fluid='true';
+        const mobile=matchMedia('(max-width: 700px)').matches;
+        const trigger=document.activeElement;
+        let scrim=null,closing=false;
+        const head=panel.querySelector('.sheet-h');
+        const grip=document.createElement('button');grip.className='sheet-grip';grip.type='button';grip.setAttribute('aria-label','Drag panel or press Escape to close');grip.innerHTML='<span></span>';
+        if(mobile) panel.prepend(grip);
+        panel.tabIndex=-1;panel.setAttribute('role',mobile?'dialog':'complementary');
+        if(mobile){panel.setAttribute('aria-modal','true');scrim=document.createElement('div');scrim.className='panel-scrim';panel.before(scrim);}
+        const dimension=()=>mobile?panel.clientHeight:panel.clientWidth;
+        const axis=fluidAxis(n=>panel.style.transform=mobile?`translate3d(0,${n}px,0)`:`translate3d(${n}px,0,0)`,matchMedia('(prefers-reduced-motion: reduce)').matches?0:dimension());
+        axis.to(0);
+        function close(){if(closing)return;closing=true;axis.to(dimension(),axis.velocity,()=>{panel.remove();scrim?.remove();if(trigger?.isConnected)trigger.focus();});}
+        scrim?.addEventListener('click',close);
+        panel.addEventListener('click',e=>{if(e.target.closest('[data-close]')){e.preventDefault();e.stopImmediatePropagation();close();}},true);
+        function key(e){if(!panel.isConnected){document.removeEventListener('keydown',key,true);return;}if(e.key==='Escape'){e.stopImmediatePropagation();e.preventDefault();close();}if(mobile&&e.key==='Tab'){const a=[...panel.querySelectorAll('button,input,select,textarea,a[href]')].filter(x=>!x.disabled&&x.getClientRects().length);const f=a[0],l=a[a.length-1];if(e.shiftKey&&(document.activeElement===f||document.activeElement===panel)){e.preventDefault();l?.focus();}else if(!e.shiftKey&&document.activeElement===l){e.preventDefault();f?.focus();}}}
+        document.addEventListener('keydown',key,true);
+        if(mobile)panel.focus({preventScroll:true});
+        let drag=null;
+        const handle=mobile?grip:head;
+        handle.style.touchAction='none';
+        handle.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('[data-close]'))return;closing=false;const current=axis.hold();drag={start:mobile?e.clientY:e.clientX,origin:current,active:false,history:[[performance.now(),current]]};handle.setPointerCapture(e.pointerId);});
+        handle.addEventListener('pointermove',e=>{if(!drag)return;const delta=(mobile?e.clientY:e.clientX)-drag.start;if(!drag.active&&Math.abs(delta)<10)return;drag.active=true;let n=drag.origin+delta;const d=dimension();if(n<0)n=(n*d*.55)/(d+.55*Math.abs(n));if(n>d)n=d+((n-d)*d*.55)/(d+.55*Math.abs(n-d));axis.set(n);const t=performance.now();drag.history.push([t,n]);drag.history=drag.history.filter(([at])=>t-at<90);});
+        function release(e,cancel=false){if(!drag)return;const d=drag;drag=null;if(!d.active){axis.to(0);return;}const hist=d.history;const first=hist[0],end=hist[hist.length-1];const v=(end[1]-first[1])/Math.max(.001,(end[0]-first[0])/1000);const projected=axis.value+(v/1000)*.998/(1-.998);if(!cancel&&projected>dimension()/2){closing=false;axis.to(dimension(),v,()=>{panel.remove();scrim?.remove();if(trigger?.isConnected)trigger.focus();});}else axis.to(0,cancel?0:v);}
+        handle.addEventListener('pointerup',e=>release(e,false));handle.addEventListener('pointercancel',e=>release(e,true));
+        const cleanup=new MutationObserver(()=>{if(!panel.isConnected){axis.hold();scrim?.remove();document.removeEventListener('keydown',key,true);cleanup.disconnect();}});cleanup.observe(document.getElementById('app'),{childList:true,subtree:true});
+      });
+      document.querySelectorAll('button[title]:not([aria-label])').forEach(b=>b.setAttribute('aria-label',b.title));
+      document.querySelectorAll('[data-unit]').forEach(b=>{b.setAttribute('role','radio');b.setAttribute('aria-checked',String(b.classList.contains('on')));});
+    });
+    observe.observe(document.getElementById('app'),{childList:true,subtree:true});
+  }
 
   // boot
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
@@ -2581,6 +2591,7 @@
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
+  installFluidPanels();
   applyUi();
   cloudInit();
   lexWait().then(applyHash);
