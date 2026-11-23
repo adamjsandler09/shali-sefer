@@ -1230,6 +1230,7 @@
     const recent = store.get("recent", []).filter((x) => x.ref !== ref);
     store.set("recent", [{ ref, title: pg.title, sub: pg.sub }, ...recent].slice(0, 8));
     state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
+    document.querySelectorAll("[data-toast]").forEach(n=>n.remove());
     state.idx = 0; state.explain = false; state.view = "reader";
     render();
     prefetch(1);
