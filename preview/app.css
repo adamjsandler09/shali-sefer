@@ -1610,3 +1610,29 @@ svg.chi.fig { fill: none !important; stroke: currentColor !important; stroke-wid
   .ch-print [data-ph]:empty::before { content: none !important; }
   .ch-print .chb-canvas { min-height: 0; height: 560px; }
 }
+
+/* ===================== dark mode, after the redesign (its light colors were set unconditionally) ===================== */
+html:root[data-paper="dark"] {
+  --bg: #17120f; --surface: #211a16; --surface-2: #2a221c; --line: #3a2f27; --line-2: #4a3c31;
+  --text: #f0e6d6; --muted: #b3a28c; --faint: #8a7a66;
+  --accent: #c25b6b; --accent-hi: #d97080; --accent-soft: rgba(194, 91, 107, .16);
+  --paper: #201a15; --paper-edge: #3a2f27; --panel-paper: #241d18; --ink: #ece2d0; --ink-soft: #b3a28c; --rule: #5b4d3f;
+  --hl: rgba(194, 91, 107, .24); --hl-line: rgba(217, 112, 128, .7);
+  --rd-bg: #17120f; --rd-card: #211a16; --rd-line: #3a2f27; --rd-text: #f0e6d6; --rd-muted: #b3a28c; --rd-hl: rgba(194, 91, 107, .26);
+  color-scheme: dark;
+}
+html:root[data-paper="dark"] body, html:root[data-paper="dark"] :is(.app, .home, .view, .reader.mk, .leaf-scroll) { background: var(--bg) !important; color: var(--text); }
+html:root[data-paper="dark"] :is(.find, .tile, .rec, .shelf-row, .shelf, .mk-top, .pg-nav, .modes, .gloss, .gl-unit, .tags, .mk-settings, .sheet, .modal, .zm, .src-pane, .reading-layout,
+  .ch-app, .ch-h, .ch-new button, .ch-saved, .cht, .chb-note, .chf-b, .chs-row input, .zm .zm-zip input, .goto input) {
+  background: var(--surface) !important; border-color: var(--line) !important; color: var(--text);
+}
+html:root[data-paper="dark"] .modes button.on, html:root[data-paper="dark"] .gl-unit button:not(.on) { background: var(--surface-2) !important; color: var(--text) !important; }
+html:root[data-paper="dark"] :is(.mk-title .he, .mk-title small, .lib-he, .tile .he, .rec .he, .shelf-row .he) { color: var(--text) !important; }
+html:root[data-paper="dark"] .lib-he { color: var(--accent-hi) !important; }
+html:root[data-paper="dark"] .ch-th { background: #2a221c; }
+html:root[data-paper="dark"] .ch-new button.wide .ch-th { background: #fbfaf6; }
+html:root[data-paper="dark"] .cht .rh { background: var(--surface-2); color: var(--text); }
+html:root[data-paper="dark"] .cht > * { color: var(--text); }
+html:root[data-paper="dark"] :is(.ttext, .gloss .ttext, .gl-he, .gloss .gl-he, .t-he, .tile .t-he, .pg-nav button, .pg-nav .pg-at) { color: var(--text) !important; }
+html:root[data-paper="dark"] :is(.gl-src, .pg-nav .pg-at) { color: var(--accent-hi) !important; }
+html:root[data-paper="dark"] .gloss .ttext .g { color: var(--muted) !important; }
