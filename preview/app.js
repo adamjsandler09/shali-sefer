@@ -2482,9 +2482,10 @@
     const body = $(".zm-body", m);
     const picker = (msg) => {
       body.innerHTML = `${msg ? `<p class="sub">${esc(msg)}</p>` : ""}
-        <button class="btn-red zm-geo" data-geo>Use my location</button>
-        <form class="goto zm-zip"><input name="zip" inputmode="numeric" maxlength="5" placeholder="US ZIP code" aria-label="ZIP code"><button class="btn-red" type="submit">Set</button></form>
-        <div class="s-chips">${ZM_CITIES.map(([n], i) => `<button data-city="${i}">${esc(n)}</button>`).join("")}</div>`;
+        <form class="zm-zip"><input name="zip" inputmode="numeric" maxlength="5" placeholder="US ZIP code" aria-label="ZIP code"><button class="btn-red" type="submit">Set</button></form>
+        <button class="zm-geo" data-geo>Use my location</button>
+        <p class="zm-lbl">Or pick a city</p>
+        <div class="s-chips zm-cities">${ZM_CITIES.map(([n], i) => `<button data-city="${i}">${esc(n)}</button>`).join("")}</div>`;
     };
     const setLoc = (l) => { store.set("zmanLoc", l); load(); };
     async function load() {
