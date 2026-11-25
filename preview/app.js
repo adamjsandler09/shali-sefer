@@ -2661,15 +2661,25 @@
   ];
   const CH_RULES = ["חייב", "פטור", "מותר", "אסור", "כשר", "פסול", "יצא", "לא יצא"];
   const CH_KINDS = {
+    whiteboard: ["Blank whiteboard", "Draw and write freely, like the board in shiur"],
     board: ["Board", "Place people, places and things; connect them with arrows"],
     table: ["Machlokes table", "Shitos across, cases down, a ruling row"],
     matrix: ["✓ / ✗ matrix", "Who holds what, at a glance"],
     flow: ["Sugya flow", "Numbered steps: question, answer, proof"],
   };
+  // small drawings that show what each kind of chart looks like
+  const CH_THUMB = {
+    whiteboard: '<svg viewBox="0 0 160 100"><path d="M22 62c10-22 22-30 30-18s-6 22 6 22 18-30 30-26 4 26 16 24 14-18 26-20" stroke="#7a1f2b" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M30 30h34M30 40h22" stroke="#2456a6" stroke-width="3" stroke-linecap="round"/><path d="M104 80l26-26" stroke="#1d1913" stroke-width="3" stroke-linecap="round"/></svg>',
+    board: '<svg viewBox="0 0 160 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="78" y="14" width="66" height="72" rx="10" stroke="#c9b597" stroke-width="2" stroke-dasharray="5 5" fill="#f1e6d2"/><g stroke="#4a1f26" stroke-width="3"><circle cx="34" cy="30" r="7"/><path d="M34 37v22M34 44l-9 8M34 44l9 8M34 59l-7 14M34 59l7 14"/><circle cx="112" cy="36" r="7"/><path d="M112 43v22M112 50l-9 8M112 50l9 8M112 65l-7 14M112 65l7 14"/></g><path d="M48 52h44" stroke="#7a1f2b" stroke-width="3"/><path d="M86 46l8 6-8 6" stroke="#7a1f2b" stroke-width="3"/></svg>',
+    table: '<svg viewBox="0 0 160 100"><rect x="14" y="14" width="132" height="72" rx="8" fill="#fffdf8" stroke="#d3c3a5" stroke-width="2"/><rect x="14" y="14" width="132" height="18" rx="8" fill="#4a1f26"/><path d="M14 50h132M14 68h132M58 14v72M102 14v72" stroke="#d3c3a5" stroke-width="2"/><rect x="15" y="69" width="130" height="16" fill="#7a1f2b" opacity=".12"/><path d="M68 41h24M112 41h24M68 59h18M112 59h22" stroke="#7b6957" stroke-width="3" stroke-linecap="round"/></svg>',
+    matrix: '<svg viewBox="0 0 160 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="132" height="72" rx="8" fill="#fffdf8" stroke="#d3c3a5" stroke-width="2"/><rect x="14" y="14" width="132" height="18" rx="8" fill="#4a1f26"/><path d="M14 50h132M14 68h132M58 14v72M102 14v72" stroke="#d3c3a5" stroke-width="2"/><path d="M72 41l5 5 10-10M118 59l5 5 10-10" stroke="#2f7d6d" stroke-width="3.4"/><path d="M118 36l12 10M130 36l-12 10M74 54l12 10M86 54l-12 10" stroke="#7a1f2b" stroke-width="3.4"/></svg>',
+    flow: '<svg viewBox="0 0 160 100" fill="none"><path d="M38 28v44" stroke="#c9b597" stroke-width="3"/><g fill="#4a1f26"><circle cx="38" cy="22" r="9"/><circle cx="38" cy="50" r="9"/><circle cx="38" cy="78" r="9"/></g><g stroke-linecap="round" stroke-width="4"><path d="M58 22h64" stroke="#b7798a"/><path d="M58 50h48" stroke="#2f7d6d"/><path d="M58 78h70" stroke="#5b7fa6"/></g><path d="M134 76c14-10 14-40 -4-52" stroke="#7a1f2b" stroke-width="2.4" stroke-dasharray="5 5"/></svg>',
+  };
   const chUid = () => Math.random().toString(36).slice(2, 9);
   const chIndex = () => store.get("charts", []);
   function chBlank(kind, ref) {
     const c = { id: chUid(), title: "", ref, kind, updated: Date.now() };
+    if (kind === "whiteboard") c.wb = { strokes: [], texts: [] };
     if (kind === "board") c.board = { items: [], links: [] };
     if (kind === "table") c.table = { cols: ["", ""], rows: [{ label: "", cells: ["", ""] }, { label: "", cells: ["", ""] }, { label: "", cells: ["", ""], v: true }] };
     if (kind === "matrix") c.table = { matrix: true, cols: ["", "", ""], rows: [{ label: "", cells: ["", "", ""] }, { label: "", cells: ["", "", ""] }] };
@@ -2705,15 +2715,15 @@
     function home() {
       const all = chIndex();
       const here = all.filter((x) => ref && x.ref === ref), rest = all.filter((x) => !(ref && x.ref === ref));
-      const card = (x) => `<button class="ch-card" data-open="${x.id}"><b>${esc(x.title || "Untitled chart")}</b><small>${esc(CH_KINDS[x.kind]?.[0] || "")}${x.ref ? " · " + esc(x.ref) : ""}</small></button>`;
-      app.innerHTML = `<div class="ch-h"><h2>My charts</h2><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
-        <div class="ch-home">
-          <div class="ch-sec">New chart${ref ? ` <span class="ch-on">on ${esc(ref)}</span>` : ""}</div>
-          <div class="ch-new">${Object.entries(CH_KINDS).map(([k, [t, d]]) => `<button data-new="${k}"><b>${t}</b><small>${d}</small></button>`).join("")}</div>
+      const when = (t) => { const d = Math.round((Date.now() - t) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : d < 30 ? d + " days ago" : new Date(t).toLocaleDateString(); };
+      const card = (x) => `<button class="ch-saved" data-open="${x.id}"><span class="ch-th sm">${CH_THUMB[x.kind] || ""}</span><span class="ch-st"><b>${esc(x.title || "Untitled")}</b><small>${esc(CH_KINDS[x.kind]?.[0] || "")}${x.ref ? " · " + esc(x.ref) : ""} · ${when(x.updated)}</small></span></button>`;
+      app.innerHTML = `<div class="ch-h"><div class="ch-hd"><h2>Charts</h2><small>Your own diagrams for any sugya${cloud.user ? ", saved to your account" : ""}.</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="ch-home"><div class="ch-in">
+          <div class="ch-sec">Start a new chart${ref ? ` <span class="ch-on">on ${esc(ref)}</span>` : ""}</div>
+          <div class="ch-new">${Object.entries(CH_KINDS).map(([k, [t, d]]) => `<button data-new="${k}" class="${k === "whiteboard" ? "wide" : ""}"><span class="ch-th">${CH_THUMB[k]}</span><span class="ch-nt"><b>${t}</b><small>${d}</small></span></button>`).join("")}</div>
           ${here.length ? `<div class="ch-sec">On this page</div><div class="ch-list">${here.map(card).join("")}</div>` : ""}
-          <div class="ch-sec">${here.length ? "All my charts" : "My charts"}</div>
-          ${rest.length ? `<div class="ch-list">${rest.map(card).join("")}</div>` : `<p class="ch-empty">${cloud.user ? "No charts yet." : "No charts yet. Sign in to keep them on all your devices."}</p>`}
-        </div>`;
+          ${rest.length ? `<div class="ch-sec">${here.length ? "All my charts" : "My charts"}</div><div class="ch-list">${rest.map(card).join("")}</div>` : here.length ? "" : `<p class="ch-empty">Charts you make show up here${cloud.user ? "." : ". Sign in to keep them on all your devices."}</p>`}
+        </div></div>`;
       app.onclick = (e) => {
         if (e.target.closest("[data-close]")) return close();
         const n = e.target.closest("[data-new]"); if (n) { const c = chBlank(n.dataset.new, ref); chSave(c); return edit(c); }
@@ -2722,7 +2732,7 @@
     }
 
     function edit(c) {
-      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>My charts</span></button>
+      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Charts</span></button>
           <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
           <span class="ch-ref">${esc(c.ref || "")}</span><span class="sp"></span>
           <button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
@@ -2734,12 +2744,101 @@
         if (e.target.closest("[data-del]")) { if (confirm("Delete this chart? This can't be undone.")) { chDelete(c.id); home(); } }
       };
       const body = $(".ch-body", app);
-      if (c.kind === "board") chBoard(body, c);
+      if (c.kind === "whiteboard") chWhiteboard(body, c);
+      else if (c.kind === "board") chBoard(body, c);
       else if (c.kind === "flow") chFlow(body, c);
       else chTable(body, c);
     }
     const first = open && store.get("chart:" + open, null);
     first ? edit(first) : home();
+  }
+
+
+  // ---------- blank whiteboard: draw and write freely (strokes and text are saved as shapes, so they stay sharp) ----------
+  function chWhiteboard(body, c) {
+    const W = c.wb || (c.wb = { strokes: [], texts: [] });
+    const COLS = [["#1d1913", "Black"], ["#7a1f2b", "Maroon"], ["#2456a6", "Blue"], ["#2f7d6d", "Green"]];
+    let col = COLS[0][0], wid = 4, tool = "pen";
+    const undo = [];
+    body.innerHTML = `<div class="chw">
+      <div class="chw-tools">
+        <div class="chw-cols" role="radiogroup" aria-label="Marker color">${COLS.map(([v, n], i) => `<button data-col="${v}" class="${i ? "" : "on"}" style="--c:${v}" aria-label="${n}"></button>`).join("")}</div>
+        <span class="dv"></span>
+        <button data-w="4" class="on">Thin</button><button data-w="9">Thick</button>
+        <span class="dv"></span>
+        <button data-tool="pen" class="on">Marker</button><button data-tool="text">Text</button><button data-tool="erase">Eraser</button>
+        <span class="sp"></span>
+        <button data-a="undo">Undo</button><button data-a="clear">Clear</button>
+      </div>
+      <div class="chw-stage"><div class="chw-board"><svg class="chw-svg" viewBox="0 0 1600 1000" preserveAspectRatio="none"></svg></div></div>
+    </div>`;
+    const board = $(".chw-board", body), svg = $(".chw-svg", body);
+    const save = () => chSave(c);
+    const dOf = (p) => {
+      if (!p.length) return "";
+      if (p.length < 3) return `M${p[0][0]} ${p[0][1]}` + p.slice(1).map((q) => ` L${q[0]} ${q[1]}`).join("") + (p.length === 1 ? ` l0.1 0` : "");
+      let d = `M${p[0][0]} ${p[0][1]}`;
+      for (let i = 1; i < p.length - 1; i++) d += ` Q${p[i][0]} ${p[i][1]} ${(p[i][0] + p[i + 1][0]) / 2} ${(p[i][1] + p[i + 1][1]) / 2}`;
+      return d + ` L${p[p.length - 1][0]} ${p[p.length - 1][1]}`;
+    };
+    function draw() {
+      svg.innerHTML = W.strokes.map((s) => `<path d="${dOf(s.p)}" stroke="${s.c}" stroke-width="${s.w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join("");
+      board.querySelectorAll(".chw-tx").forEach((n) => n.remove());
+      W.texts.forEach((t) => board.insertAdjacentHTML("beforeend", `<div class="chw-tx" data-id="${t.id}" contenteditable="true" spellcheck="false" dir="auto" style="left:${t.x / 16}%;top:${t.y / 10}%;color:${t.c};font-size:${t.s}cqw">${esc(t.t)}</div>`));
+    }
+    const pt = (e) => { const r = board.getBoundingClientRect(); return [Math.round((e.clientX - r.left) / r.width * 1600), Math.round((e.clientY - r.top) / r.height * 1000)]; };
+    body.querySelector(".chw-tools").onclick = (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      const grp = (sel) => body.querySelectorAll(sel).forEach((x) => x.classList.toggle("on", x === b));
+      if (b.dataset.col) { col = b.dataset.col; grp("[data-col]"); if (tool === "erase") { tool = "pen"; body.querySelectorAll("[data-tool]").forEach((x) => x.classList.toggle("on", x.dataset.tool === "pen")); } }
+      if (b.dataset.w) { wid = +b.dataset.w; grp("[data-w]"); }
+      if (b.dataset.tool) { tool = b.dataset.tool; grp("[data-tool]"); board.dataset.tool = tool; }
+      if (b.dataset.a === "undo") {
+        const u = undo.pop(); if (!u) return;
+        if (u.t === "s") W.strokes.pop();
+        if (u.t === "del") W.strokes.splice(u.i, 0, u.s);
+        if (u.t === "tx") W.texts = W.texts.filter((x) => x.id !== u.id);
+        if (u.t === "clear") { W.strokes = u.s; W.texts = u.x; }
+        draw(); save();
+      }
+      if (b.dataset.a === "clear" && (W.strokes.length || W.texts.length) && confirm("Clear the whole whiteboard?")) { undo.push({ t: "clear", s: W.strokes, x: W.texts }); W.strokes = []; W.texts = []; draw(); save(); }
+    };
+    board.addEventListener("pointerdown", (e) => {
+      if (e.target.closest(".chw-tx")) return;
+      if (e.button > 0) return;
+      e.preventDefault();
+      document.activeElement?.blur?.();
+      const p0 = pt(e);
+      if (tool === "text") {
+        const t = { id: chUid(), x: p0[0], y: p0[1] - 20, c: col, s: wid > 5 ? 3 : 2, t: "" };
+        W.texts.push(t); undo.push({ t: "tx", id: t.id }); draw();
+        board.querySelector(`.chw-tx[data-id="${t.id}"]`)?.focus();
+        return;
+      }
+      board.setPointerCapture(e.pointerId);
+      if (tool === "erase") {
+        const hit = (q) => { for (let i = W.strokes.length - 1; i >= 0; i--) if (W.strokes[i].p.some((a) => Math.hypot(a[0] - q[0], a[1] - q[1]) < 16 + W.strokes[i].w)) { undo.push({ t: "del", i, s: W.strokes[i] }); W.strokes.splice(i, 1); draw(); return true; } return false; };
+        hit(p0);
+        const mv = (ev) => hit(pt(ev));
+        const up = () => { board.removeEventListener("pointermove", mv); board.removeEventListener("pointerup", up); save(); };
+        board.addEventListener("pointermove", mv); board.addEventListener("pointerup", up);
+        return;
+      }
+      const s = { c: col, w: wid, p: [p0] };
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("stroke", col); path.setAttribute("stroke-width", wid); path.setAttribute("fill", "none"); path.setAttribute("stroke-linecap", "round"); path.setAttribute("stroke-linejoin", "round");
+      svg.appendChild(path); path.setAttribute("d", dOf(s.p));
+      const mv = (ev) => {
+        for (const ce of ev.getCoalescedEvents?.() || [ev]) { const q = pt(ce), l = s.p[s.p.length - 1]; if (Math.hypot(q[0] - l[0], q[1] - l[1]) >= 3) s.p.push(q); }
+        path.setAttribute("d", dOf(s.p));
+      };
+      const up = () => { board.removeEventListener("pointermove", mv); board.removeEventListener("pointerup", up); W.strokes.push(s); undo.push({ t: "s" }); save(); };
+      board.addEventListener("pointermove", mv); board.addEventListener("pointerup", up);
+    });
+    board.addEventListener("input", (e) => { const n = e.target.closest(".chw-tx"); if (!n) return; const t = W.texts.find((x) => x.id === n.dataset.id); if (t) { t.t = n.textContent; save(); } });
+    board.addEventListener("focusout", (e) => { const n = e.target.closest(".chw-tx"); if (n && !n.textContent.trim()) { W.texts = W.texts.filter((x) => x.id !== n.dataset.id); n.remove(); save(); } });
+    board.dataset.tool = tool;
+    draw();
   }
 
   // ---------- board: Canva-style pieces, groups, arrows ----------
