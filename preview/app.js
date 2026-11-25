@@ -1309,6 +1309,7 @@
     more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>',
     external: '<svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>',
     close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    chart: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9.5 4v16"/></svg>',
   };
 
   function render() {
@@ -1320,6 +1321,7 @@
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">${L("Library", "ספרייה")}</span></button>
       <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
       <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
+      <button class="icon-btn" data-act="charts" title="My charts">${ICON.chart}<span class="lbl">${L("Charts", "תרשימים")}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
@@ -1342,6 +1344,7 @@
       if (a === "library") { state.view = "library"; state.libPath = []; render(); }
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "zmanim") showZmanim();
+      if (a === "charts") showCharts();
       if (a === "account") accountMenu();
       if (a === "lang") { const order = ["both", "en", "he"]; store.set("ui", order[(order.indexOf(uiLang()) + 1) % 3]); applyUi(); render(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
@@ -1602,6 +1605,7 @@
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
         <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">${ICON.more}</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
+        <button class="mk-ic" data-act="charts" title="My charts">${ICON.chart}</button>
         <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
@@ -1693,6 +1697,7 @@
       if (a === "pen") { state.layout = "daf"; state.pen = !state.pen; rerender(); }
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
+      if (a === "charts") showCharts();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
       if (a === "undo") ink.undo();
       if (a === "ink") { state.showInk = !state.showInk; rerender(); }
@@ -2665,6 +2670,290 @@
       document.querySelectorAll('[data-unit]').forEach(b=>{b.setAttribute('role','radio');b.setAttribute('aria-checked',String(b.classList.contains('on')));});
     });
     observe.observe(document.getElementById('app'),{childList:true,subtree:true});
+  }
+
+  // chart pieces: stick figures drawn for the site; the other icons are Phosphor Icons (MIT License, (c) 2023 Phosphor Icons)
+  const CH_IC = {"beisdin": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M24,104H48v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16H208V104h24a8,8,0,0,0,4.19-14.81l-104-64a8,8,0,0,0-8.38,0l-104,64A8,8,0,0,0,24,104Zm40,0H96v64H64Zm80,0v64H112V104Zm48,64H160V104h32ZM128,41.39,203.74,88H52.26ZM248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208Z\"/></svg>", "house": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z\"/></svg>", "field": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M208,56a87.53,87.53,0,0,0-31.85,6c-14.32-29.7-43.25-44.46-44.57-45.12a8,8,0,0,0-7.16,0c-1.33.66-30.25,15.42-44.57,45.12A87.53,87.53,0,0,0,48,56a8,8,0,0,0-8,8v80a88,88,0,0,0,176,0V64A8,8,0,0,0,208,56ZM120,215.56A72.1,72.1,0,0,1,56,144V128.44A72.1,72.1,0,0,1,120,200Zm0-66.1a88,88,0,0,0-64-37.09V72.44A72.1,72.1,0,0,1,120,144ZM94.15,69.11c9.22-19.21,26.41-31.33,33.85-35.9,7.44,4.58,24.63,16.7,33.84,35.9A88.61,88.61,0,0,0,128,107.36,88.57,88.57,0,0,0,94.15,69.11ZM200,144a72.1,72.1,0,0,1-64,71.56V200a72.1,72.1,0,0,1,64-71.56Zm0-31.63a88,88,0,0,0-64,37.09V144a72.1,72.1,0,0,1,64-71.56Z\"/></svg>", "pit": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M128,16C87.63,16,56,35.33,56,60V196c0,24.67,31.63,44,72,44s72-19.33,72-44V60C200,35.33,168.37,16,128,16Zm0,16c26.49,0,56,11.5,56,28s-29.51,28-56,28S72,76.5,72,60,101.51,32,128,32Zm0,192c-29.83,0-56-13.08-56-28V88c13.1,9.85,33.14,16,56,16s42.9-6.2,56-16V196C184,210.92,157.83,224,128,224Z\"/></svg>", "road": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M235.92,199A8,8,0,0,1,225,195.92L155.32,72H136v8a8,8,0,0,1-16,0V72H100.68L31,195.92A8,8,0,0,1,17,188.08L82.32,72H24a8,8,0,0,1,0-16H232a8,8,0,0,1,0,16H173.68L239,188.08A8,8,0,0,1,235.92,199ZM128,112a8,8,0,0,0-8,8v16a8,8,0,0,0,16,0V120A8,8,0,0,0,128,112Zm0,56a8,8,0,0,0-8,8v16a8,8,0,0,0,16,0V176A8,8,0,0,0,128,168Z\"/></svg>", "mikdash": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M208,57.38V32a8,8,0,0,0-16,0V57.38A24,24,0,0,0,176,80v42.21L136,99.36V72a8,8,0,0,0-16,0V99.36L80,122.21V80A24,24,0,0,0,64,57.38V32a8,8,0,0,0-16,0V57.38A24,24,0,0,0,32,80V216a8,8,0,0,0,8,8h72a8,8,0,0,0,8-8V176a8,8,0,0,1,16,0v40a8,8,0,0,0,8,8h72a8,8,0,0,0,8-8V80A24,24,0,0,0,208,57.38ZM200,72a8,8,0,0,1,8,8v24H192V80A8,8,0,0,1,200,72ZM56,72a8,8,0,0,1,8,8v24H48V80A8,8,0,0,1,56,72Zm-8,48H64v88H48Zm80,32a24,24,0,0,0-24,24v32H80V140.64l48-27.43,48,27.43V208H152V176A24,24,0,0,0,128,152Zm64,56V120h16v88Z\"/></svg>", "ox": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M104,192a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16H96A8,8,0,0,1,104,192Zm72-8H160a8,8,0,0,0,0,16h16a8,8,0,0,0,0-16Zm-76-48a12,12,0,1,0-12-12A12,12,0,0,0,100,136Zm56,0a12,12,0,1,0-12-12A12,12,0,0,0,156,136Zm88.39-13.88A16,16,0,0,1,232,128H200v32a40,40,0,0,1-24,72H80a40,40,0,0,1-24-72V128H24A16,16,0,0,1,8.31,109,56.13,56.13,0,0,1,63.22,64h1.64A55.83,55.83,0,0,1,48,24a8,8,0,0,1,16,0,40,40,0,0,0,40,40h48a40,40,0,0,0,40-40,8,8,0,0,1,16,0,55.83,55.83,0,0,1-16.86,40h1.64a56.13,56.13,0,0,1,54.91,45A15.82,15.82,0,0,1,244.39,122.12ZM72,152.8a40.57,40.57,0,0,1,8-.8h96a40.57,40.57,0,0,1,8,.8V104a24,24,0,0,0-24-24H96a24,24,0,0,0-24,24ZM56,112v-8a39.81,39.81,0,0,1,8-24h-.8A40.09,40.09,0,0,0,24,112Zm144,80a24,24,0,0,0-24-24H80a24,24,0,0,0,0,48h96A24,24,0,0,0,200,192Zm32-80a40.08,40.08,0,0,0-39.2-32H192a39.81,39.81,0,0,1,8,24v8Z\"/></svg>", "donkey": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M136,100a12,12,0,1,1-12-12A12,12,0,0,1,136,100Zm96,29.48A104.29,104.29,0,0,1,130.1,232l-2.17,0a103.32,103.32,0,0,1-69.26-26A8,8,0,1,1,69.34,194a84.71,84.71,0,0,0,20.1,13.37L116,170.84c-22.78-9.83-47.47-5.65-61.4-3.29A31.84,31.84,0,0,1,23.3,154.72l-.3-.43-13.78-22a8,8,0,0,1,2.59-11.05L112,59.53V32a8,8,0,0,1,8-8h8A104,104,0,0,1,232,129.48Zm-16-.22A88,88,0,0,0,128,40V64a8,8,0,0,1-3.81,6.81L27.06,130.59l9.36,15A15.92,15.92,0,0,0,52,151.77c16-2.7,48.77-8.24,78.07,8.18A40.06,40.06,0,0,0,168,120a8,8,0,0,1,16,0,56.07,56.07,0,0,1-51.8,55.83l-27.11,37.28A90.89,90.89,0,0,0,129.78,216,88.29,88.29,0,0,0,216,129.26Z\"/></svg>", "ring": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>", "money": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z\"/></svg>", "shtar": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M96,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H104A8,8,0,0,1,96,104Zm8,40h64a8,8,0,0,0,0-16H104a8,8,0,0,0,0,16Zm128,48a32,32,0,0,1-32,32H88a32,32,0,0,1-32-32V64a16,16,0,0,0-32,0c0,5.74,4.83,9.62,4.88,9.66h0A8,8,0,0,1,24,88a7.89,7.89,0,0,1-4.79-1.61h0C18.05,85.54,8,77.61,8,64A32,32,0,0,1,40,32H176a32,32,0,0,1,32,32V168h8a8,8,0,0,1,4.8,1.6C222,170.46,232,178.39,232,192ZM96.26,173.48A8.07,8.07,0,0,1,104,168h88V64a16,16,0,0,0-16-16H67.69A31.71,31.71,0,0,1,72,64V192a16,16,0,0,0,32,0c0-5.74-4.83-9.62-4.88-9.66A7.82,7.82,0,0,1,96.26,173.48ZM216,192a12.58,12.58,0,0,0-3.23-8h-94a26.92,26.92,0,0,1,1.21,8,31.82,31.82,0,0,1-4.29,16H200A16,16,0,0,0,216,192Z\"/></svg>", "fire": "<svg class=\"chi ph\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path d=\"M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z\"/></svg>", "man": "<svg class=\"chi fig\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><circle cx=\"128\" cy=\"58\" r=\"26\"/><path d=\"M128 84v84M128 112 90 142M128 112l38 30M128 168 100 226M128 168l28 58\"/></svg>", "woman": "<svg class=\"chi fig\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><circle cx=\"128\" cy=\"58\" r=\"26\"/><path d=\"M128 84v28M128 106 90 136M128 106l38 30\"/><path d=\"M128 112 92 190h72z\"/><path d=\"M114 190v36M142 190v36\"/></svg>", "two": "<svg class=\"chi fig\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><g transform=\"translate(-30 26) scale(.8)\"><circle cx=\"128\" cy=\"58\" r=\"26\"/><path d=\"M128 84v84M128 112 90 142M128 112l38 30M128 168 100 226M128 168l28 58\"/></g><g transform=\"translate(80 26) scale(.8)\"><circle cx=\"128\" cy=\"58\" r=\"26\"/><path d=\"M128 84v84M128 112 90 142M128 112l38 30M128 168 100 226M128 168l28 58\"/></g></svg>"};
+
+  // =====================================================================
+  // Charts: each user's own diagrams (board, machlokes table, ✓/✗ matrix, sugya flow), saved to their account.
+  // Storage: "charts" = index [{id,title,ref,kind,updated}], "chart:<id>" = the chart. store.set syncs both to Firebase.
+  // =====================================================================
+  const CH_PAL = [
+    ["People", [["man", "Man"], ["woman", "Woman"], ["two", "Two people"], ["beisdin", "Beis din"]]],
+    ["Places", [["zone", "Area (yard, field)"], ["house", "House"], ["field", "Field"], ["pit", "Pit"], ["road", "Road"], ["mikdash", "Mikdash"]]],
+    ["Animals & things", [["ox", "Ox / cow"], ["donkey", "Donkey"], ["ring", "Ring"], ["money", "Money"], ["shtar", "Shtar"], ["fire", "Fire"]]],
+  ];
+  const CH_RULES = ["חייב", "פטור", "מותר", "אסור", "כשר", "פסול"];
+  const CH_KINDS = {
+    board: ["Board", "Place people, places and things; connect them with arrows"],
+    table: ["Machlokes table", "Shitos across, cases down, a ruling row"],
+    matrix: ["✓ / ✗ matrix", "Who holds what, at a glance"],
+    flow: ["Sugya flow", "Numbered steps: question, answer, proof"],
+  };
+  const chUid = () => Math.random().toString(36).slice(2, 9);
+  const chIndex = () => store.get("charts", []);
+  function chBlank(kind, ref) {
+    const c = { id: chUid(), title: "", ref, kind, updated: Date.now() };
+    if (kind === "board") c.board = { items: [], links: [] };
+    if (kind === "table") c.table = { cols: ["", ""], rows: [{ label: "", cells: ["", ""] }, { label: "", cells: ["", ""] }, { label: "", cells: ["", ""], v: true }] };
+    if (kind === "matrix") c.table = { matrix: true, cols: ["", "", ""], rows: [{ label: "", cells: ["", "", ""] }, { label: "", cells: ["", "", ""] }] };
+    if (kind === "flow") c.flow = { steps: [{ id: chUid(), type: "q", text: "", note: "" }, { id: chUid(), type: "a", text: "", note: "" }] };
+    return c;
+  }
+  let chSaveT = 0;
+  function chSave(c) {
+    c.updated = Date.now();
+    clearTimeout(chSaveT);
+    chSaveT = setTimeout(() => {
+      store.set("chart:" + c.id, c);
+      const idx = chIndex().filter((x) => x.id !== c.id);
+      store.set("charts", [{ id: c.id, title: c.title, ref: c.ref, kind: c.kind, updated: c.updated }, ...idx]);
+    }, 350);
+  }
+  function chDelete(id) {
+    store.set("charts", chIndex().filter((x) => x.id !== id));
+    try { localStorage.removeItem("shali-preview:chart:" + id); } catch { /* ignore */ }
+    store.set("chart:" + id, null);
+  }
+
+  function showCharts(open) {
+    document.querySelector(".ch-bg")?.remove();
+    const ref = state.view === "reader" ? curRef().ref : "";
+    const m = h(`<div class="modal-bg ch-bg"><div class="ch-app" role="dialog" aria-label="Charts"></div></div>`);
+    const app = $(".ch-app", m);
+    const close = () => m.remove();
+    m.addEventListener("click", (e) => { if (e.target === m) close(); });
+    document.addEventListener("keydown", function esc(e) { if (!m.isConnected) return document.removeEventListener("keydown", esc); if (e.key === "Escape" && !e.target.closest("[contenteditable],input")) close(); });
+    document.body.appendChild(m);
+
+    function home() {
+      const all = chIndex();
+      const here = all.filter((x) => ref && x.ref === ref), rest = all.filter((x) => !(ref && x.ref === ref));
+      const card = (x) => `<button class="ch-card" data-open="${x.id}"><b>${esc(x.title || "Untitled chart")}</b><small>${esc(CH_KINDS[x.kind]?.[0] || "")}${x.ref ? " · " + esc(x.ref) : ""}</small></button>`;
+      app.innerHTML = `<div class="ch-h"><h2>My charts</h2><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="ch-home">
+          <div class="ch-sec">New chart${ref ? ` <span class="ch-on">on ${esc(ref)}</span>` : ""}</div>
+          <div class="ch-new">${Object.entries(CH_KINDS).map(([k, [t, d]]) => `<button data-new="${k}"><b>${t}</b><small>${d}</small></button>`).join("")}</div>
+          ${here.length ? `<div class="ch-sec">On this page</div><div class="ch-list">${here.map(card).join("")}</div>` : ""}
+          <div class="ch-sec">${here.length ? "All my charts" : "My charts"}</div>
+          ${rest.length ? `<div class="ch-list">${rest.map(card).join("")}</div>` : `<p class="ch-empty">${cloud.user ? "No charts yet." : "No charts yet. Sign in to keep them on all your devices."}</p>`}
+        </div>`;
+      app.onclick = (e) => {
+        if (e.target.closest("[data-close]")) return close();
+        const n = e.target.closest("[data-new]"); if (n) { const c = chBlank(n.dataset.new, ref); chSave(c); return edit(c); }
+        const o = e.target.closest("[data-open]"); if (o) { const c = store.get("chart:" + o.dataset.open, null); if (c) edit(c); else toast("That chart isn't on this device yet."); }
+      };
+    }
+
+    function edit(c) {
+      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>My charts</span></button>
+          <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
+          <span class="ch-ref">${esc(c.ref || "")}</span><span class="sp"></span>
+          <button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="ch-body"></div>`;
+      $(".ch-title", app).oninput = (e) => { c.title = e.target.value; chSave(c); };
+      app.onclick = (e) => {
+        if (e.target.closest("[data-close]")) return close();
+        if (e.target.closest("[data-home]")) return home();
+        if (e.target.closest("[data-del]")) { if (confirm("Delete this chart? This can't be undone.")) { chDelete(c.id); home(); } }
+      };
+      const body = $(".ch-body", app);
+      if (c.kind === "board") chBoard(body, c);
+      else if (c.kind === "flow") chFlow(body, c);
+      else chTable(body, c);
+    }
+    const first = open && store.get("chart:" + open, null);
+    first ? edit(first) : home();
+  }
+
+  // ---------- board: Canva-style pieces, groups, arrows ----------
+  function chBoard(body, c) {
+    const B = c.board;
+    body.innerHTML = `<div class="chb">
+      <aside class="chb-pal">${CH_PAL.map(([t, l]) => `<div class="chb-sec">${t}</div><div class="chb-grid">${l.map(([k, n]) => `<button data-add="${k}">${k === "zone" ? '<span class="chb-zi"></span>' : CH_IC[k]}<span>${n}</span></button>`).join("")}</div>`).join("")}
+        <div class="chb-sec">Text</div><div class="chb-row"><button data-add="note">Note</button></div>
+        <div class="chb-sec">Rulings</div><div class="chb-row">${CH_RULES.map((r) => `<button class="he" data-rule="${r}">${r}</button>`).join("")}</div>
+        <p class="chb-hint">Tap a piece to add it, drag to move, tap its label to rename it. Select several and Group them to move together.</p></aside>
+      <div class="chb-main">
+        <div class="chb-tools"><span class="chb-cnt"></span><span class="sp"></span><button data-t="multi" aria-pressed="false">Select several</button>
+          <button data-t="link">Connect</button><button data-t="group">Group</button><button data-t="ungroup">Ungroup</button><button data-t="dup">Duplicate</button><button data-t="del">Delete</button></div>
+        <div class="chb-canvas"><svg class="chb-links"><defs><marker id="chah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs></svg></div>
+      </div></div>`;
+    const cv = $(".chb-canvas", body), svg = $(".chb-links", body), sel = new Set(); let multi = false;
+    const save = () => chSave(c);
+    const byId = (id) => B.items.find((x) => x.id === id);
+    const members = (it) => (it.g ? B.items.filter((x) => x.g === it.g) : [it]);
+    function itemHtml(it) {
+      const lab = `<div class="chb-lab" contenteditable="true" spellcheck="false" data-ph="${it.t === "note" ? "Write a note" : "Label"}">${esc(it.label || "")}</div>`;
+      if (it.t === "zone") return `<div class="chb-it chb-zone" data-id="${it.id}" style="left:${it.x}%;top:${it.y}%;width:${it.w}%;height:${it.h}%">${lab}<span class="chb-rs" data-rs></span></div>`;
+      if (it.t === "note") return `<div class="chb-it chb-note" data-id="${it.id}" style="left:${it.x}%;top:${it.y}%">${lab}</div>`;
+      if (it.t === "rule") return `<div class="chb-it chb-rule" data-id="${it.id}" style="left:${it.x}%;top:${it.y}%"><div class="chb-lab he" contenteditable="true" spellcheck="false">${esc(it.label)}</div></div>`;
+      return `<div class="chb-it chb-pc" data-id="${it.id}" style="left:${it.x}%;top:${it.y}%">${CH_IC[it.icon] || ""}${lab}</div>`;
+    }
+    function render() {
+      cv.querySelectorAll(".chb-it,.chb-ll").forEach((n) => n.remove());
+      B.items.slice().sort((a, b) => (a.t === "zone" ? -1 : 0) - (b.t === "zone" ? -1 : 0)).forEach((it) => cv.insertAdjacentHTML("beforeend", itemHtml(it)));
+      paint(); links();
+    }
+    function paint() {
+      cv.querySelectorAll(".chb-it").forEach((n) => n.classList.toggle("sel", sel.has(n.dataset.id)));
+      const n = sel.size, grp = [...sel].some((id) => byId(id)?.g);
+      $(".chb-cnt", body).textContent = n ? `${n} selected` : B.items.length ? "Shift-click (or “Select several”) to pick more than one" : "Tap a piece on the left to start";
+      body.querySelector('[data-t="link"]').disabled = n !== 2;
+      body.querySelector('[data-t="group"]').disabled = n < 2;
+      body.querySelector('[data-t="ungroup"]').disabled = !grp;
+      body.querySelector('[data-t="dup"]').disabled = body.querySelector('[data-t="del"]').disabled = !n;
+    }
+    function center(id) {
+      const n = cv.querySelector(`.chb-it[data-id="${id}"]`); if (!n) return null;
+      const r = n.getBoundingClientRect(), c0 = cv.getBoundingClientRect();
+      return { x: r.left - c0.left + r.width / 2, y: r.top - c0.top + r.height / 2, r: Math.min(r.width, r.height) / 2 + 6 };
+    }
+    function links() {
+      svg.querySelectorAll("path.l").forEach((p) => p.remove());
+      cv.querySelectorAll(".chb-ll").forEach((n) => n.remove());
+      B.links = B.links.filter((l) => byId(l.a) && byId(l.b));
+      for (const l of B.links) {
+        const a = center(l.a), b = center(l.b); if (!a || !b) continue;
+        const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+        const x1 = a.x + ux * a.r, y1 = a.y + uy * a.r, x2 = b.x - ux * b.r, y2 = b.y - uy * b.r;
+        svg.insertAdjacentHTML("beforeend", `<path class="l${l.dashed ? " d" : ""}" d="M${x1} ${y1} L${x2} ${y2}" marker-end="url(#chah)"/>`);
+        cv.insertAdjacentHTML("beforeend", `<div class="chb-ll" data-link="${l.id}" style="left:${(x1 + x2) / 2}px;top:${(y1 + y2) / 2}px"><span contenteditable="true" spellcheck="false" data-ph="label">${esc(l.label || "")}</span><button data-dash title="Solid / dashed">┄</button><button data-unlink title="Remove arrow">×</button></div>`);
+      }
+    }
+    function add(it) { const k = B.items.length; B.items.push({ id: chUid(), x: 14 + (k % 5) * 17, y: 16 + (Math.floor(k / 5) % 4) * 21, ...it }); sel.clear(); sel.add(B.items[B.items.length - 1].id); render(); save(); }
+    body.querySelector(".chb-pal").onclick = (e) => {
+      const a = e.target.closest("[data-add]"), r = e.target.closest("[data-rule]");
+      if (a) { const k = a.dataset.add; add(k === "zone" ? { t: "zone", label: "", w: 34, h: 40, x: 30, y: 20 } : k === "note" ? { t: "note", label: "" } : { t: "pc", icon: k, label: "" }); }
+      if (r) add({ t: "rule", label: r.dataset.rule });
+    };
+    body.querySelector(".chb-tools").onclick = (e) => {
+      const t = e.target.closest("[data-t]")?.dataset.t; if (!t) return;
+      if (t === "multi") { multi = !multi; e.target.closest("[data-t]").setAttribute("aria-pressed", String(multi)); e.target.closest("[data-t]").classList.toggle("on", multi); return; }
+      const ids = [...sel];
+      if (t === "link" && ids.length === 2) B.links.push({ id: chUid(), a: ids[0], b: ids[1], label: "" });
+      if (t === "group") { const g = chUid(); ids.forEach((id) => (byId(id).g = g)); }
+      if (t === "ungroup") ids.forEach((id) => delete byId(id).g);
+      if (t === "dup") { const map = {}; const copies = ids.map((id) => { const o = byId(id), n = { ...o, id: chUid(), x: o.x + 4, y: o.y + 4 }; map[id] = n.id; return n; }); const ng = {}; copies.forEach((n) => { if (n.g) n.g = ng[n.g] ||= chUid(); }); B.items.push(...copies); sel.clear(); copies.forEach((n) => sel.add(n.id)); }
+      if (t === "del") { B.items = B.items.filter((x) => !sel.has(x.id)); sel.clear(); }
+      render(); save();
+    };
+    // labels
+    cv.addEventListener("input", (e) => {
+      const ll = e.target.closest(".chb-ll"); if (ll) { const l = B.links.find((x) => x.id === ll.dataset.link); if (l) l.label = e.target.textContent; return save(); }
+      const n = e.target.closest(".chb-it"); if (n) { const it = byId(n.dataset.id); if (it) { it.label = e.target.textContent; save(); requestAnimationFrame(links); } }
+    });
+    cv.addEventListener("click", (e) => {
+      const ll = e.target.closest(".chb-ll"); if (!ll) return;
+      const l = B.links.find((x) => x.id === ll.dataset.link); if (!l) return;
+      if (e.target.closest("[data-dash]")) { l.dashed = !l.dashed; links(); save(); }
+      if (e.target.closest("[data-unlink]")) { B.links = B.links.filter((x) => x !== l); links(); save(); }
+    });
+    // select, drag (groups move together), resize areas
+    cv.addEventListener("pointerdown", (e) => {
+      if (e.target.closest(".chb-ll")) return;
+      const n = e.target.closest(".chb-it");
+      if (!n) { if (!e.shiftKey && !multi) { sel.clear(); paint(); } document.activeElement?.blur?.(); return; }
+      const it = byId(n.dataset.id);
+      if (e.shiftKey || (multi && !e.target.closest(".chb-lab"))) { const on = sel.has(it.id); members(it).forEach((m) => (on ? sel.delete(m.id) : sel.add(m.id))); paint(); e.preventDefault(); return; }
+      if (!sel.has(it.id)) { sel.clear(); members(it).forEach((m) => sel.add(m.id)); paint(); }
+      if (e.target.closest(".chb-lab") && document.activeElement === e.target.closest(".chb-lab")) return; // editing text
+      const rs = e.target.closest("[data-rs]"), r = cv.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
+      const start = [...sel].map((id) => { const o = byId(id); return { o, x: o.x, y: o.y, w: o.w, h: o.h }; });
+      let moved = false;
+      const mv = (ev) => {
+        const dx = (ev.clientX - sx) / r.width * 100, dy = (ev.clientY - sy) / r.height * 100;
+        if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 4) return;
+        if (!moved) { moved = true; document.activeElement?.blur?.(); }
+        if (rs) { it.w = Math.max(8, start.find((s) => s.o === it).w + dx); it.h = Math.max(8, start.find((s) => s.o === it).h + dy); const z = cv.querySelector(`[data-id="${it.id}"]`); z.style.width = it.w + "%"; z.style.height = it.h + "%"; }
+        else start.forEach((s) => { s.o.x = Math.min(98, Math.max(-2, s.x + dx)); s.o.y = Math.min(96, Math.max(-2, s.y + dy)); const z = cv.querySelector(`[data-id="${s.o.id}"]`); z.style.left = s.o.x + "%"; z.style.top = s.o.y + "%"; });
+        links();
+      };
+      const up = () => { cv.removeEventListener("pointermove", mv); cv.removeEventListener("pointerup", up); if (moved) save(); else if (e.target.closest(".chb-lab")) e.target.closest(".chb-lab").focus(); };
+      cv.setPointerCapture?.(e.pointerId);
+      cv.addEventListener("pointermove", mv); cv.addEventListener("pointerup", up);
+      if (!e.target.closest(".chb-lab")) e.preventDefault();
+    });
+    body.addEventListener("keydown", (e) => {
+      if (e.target.closest("[contenteditable],input")) return;
+      if ((e.key === "Delete" || e.key === "Backspace") && sel.size) { e.preventDefault(); body.querySelector('[data-t="del"]').click(); }
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "g") { e.preventDefault(); body.querySelector(`[data-t="${e.shiftKey ? "ungroup" : "group"}"]`).click(); }
+    });
+    body.tabIndex = -1;
+    new ResizeObserver(() => links()).observe(cv);
+    render();
+  }
+
+  // ---------- machlokes table / ✓ ✗ matrix ----------
+  function chTable(body, c) {
+    const T = c.table;
+    const draw = () => {
+      const nc = T.cols.length;
+      body.innerHTML = `<div class="cht-tools">
+          <button data-c="+col">+ ${T.matrix ? "Shita" : "Shita (column)"}</button><button data-c="+row">+ ${T.matrix ? "Question" : "Case (row)"}</button>
+          ${T.matrix ? "" : `<button data-c="+v">+ Ruling row</button>`}<span class="dv"></span>
+          <button data-c="-col" ${nc < 2 ? "disabled" : ""}>− Column</button><button data-c="-row" ${T.rows.length < 2 ? "disabled" : ""}>− Row</button>
+          ${T.matrix ? `<span class="cht-tip">Tap a cell to switch ✓ / ✗ / blank</span>` : `<span class="dv"></span><button data-mark="✓">✓</button><button data-mark="✗">✗</button><span class="cht-tip">Type in any cell</span>`}</div>
+        <div class="cht-wrap"><div class="cht" dir="rtl" style="grid-template-columns:minmax(90px,.8fr) repeat(${nc},minmax(0,1fr))">
+          <div class="h corner"></div>${T.cols.map((x, i) => `<div class="h" contenteditable="true" spellcheck="false" data-col="${i}" data-ph="${T.matrix ? "שיטה" : "שיטה"}">${esc(x)}</div>`).join("")}
+          ${T.rows.map((r, ri) => `<div class="rh${r.v ? " v" : ""}" contenteditable="true" spellcheck="false" data-rl="${ri}" data-ph="${r.v ? "פסק" : T.matrix ? "שאלה" : "מקרה"}">${esc(r.label)}</div>${r.cells.map((x, ci) => T.matrix
+            ? `<button class="c mk ${x === "✓" ? "yes" : x === "✗" ? "no" : ""}" data-r="${ri}" data-ci="${ci}">${esc(x)}</button>`
+            : `<div class="c${r.v ? " v" : ""}" contenteditable="true" spellcheck="false" data-r="${ri}" data-ci="${ci}">${esc(x)}</div>`).join("")}`).join("")}
+        </div></div>`;
+    };
+    let last = null;
+    body.oninput = (e) => {
+      const d = e.target.dataset;
+      if (d.col !== undefined) T.cols[+d.col] = e.target.textContent;
+      else if (d.rl !== undefined) T.rows[+d.rl].label = e.target.textContent;
+      else if (d.r !== undefined) T.rows[+d.r].cells[+d.ci] = e.target.textContent;
+      chSave(c);
+    };
+    body.addEventListener("focusin", (e) => { if (e.target.dataset.r !== undefined) last = e.target; });
+    body.onclick = (e) => {
+      const b = e.target.closest("[data-c]"), mk = e.target.closest("[data-mark]"), cell = e.target.closest("button.c.mk");
+      if (cell) { const r = T.rows[+cell.dataset.r], i = +cell.dataset.ci; r.cells[i] = r.cells[i] === "✓" ? "✗" : r.cells[i] === "✗" ? "" : "✓"; chSave(c); return draw(); }
+      if (mk && last) { last.textContent = mk.dataset.mark; T.rows[+last.dataset.r].cells[+last.dataset.ci] = mk.dataset.mark; chSave(c); return; }
+      if (!b) return;
+      const k = b.dataset.c;
+      if (k === "+col") { T.cols.push(""); T.rows.forEach((r) => r.cells.push("")); }
+      if (k === "-col" && T.cols.length > 1) { T.cols.pop(); T.rows.forEach((r) => r.cells.pop()); }
+      if (k === "+row") { const i = T.rows.findIndex((r) => r.v); const row = { label: "", cells: T.cols.map(() => "") }; i < 0 ? T.rows.push(row) : T.rows.splice(i, 0, row); }
+      if (k === "+v") T.rows.push({ label: "", cells: T.cols.map(() => ""), v: true });
+      if (k === "-row" && T.rows.length > 1) T.rows.pop();
+      chSave(c); draw();
+    };
+    draw();
+  }
+
+  // ---------- sugya flow ----------
+  function chFlow(body, c) {
+    const F = c.flow;
+    const TY = { q: "Question", a: "Answer", p: "Proof", c: "Challenge", n: "Note" };
+    const draw = () => {
+      body.innerHTML = `<div class="cht-tools"><button data-f="add">+ Step</button><span class="cht-tip">Steps read in order. “Refers to” draws a dashed link back to an earlier step.</span></div>
+        <ol class="chf">${F.steps.map((s, i) => `<li class="chf-s t-${s.type}" data-i="${i}">
+          <div class="chf-n">${i + 1}</div>
+          <div class="chf-b">
+            <div class="chf-ty">${Object.entries(TY).map(([k, t]) => `<button data-ty="${k}" class="${s.type === k ? "on" : ""}">${t}</button>`).join("")}</div>
+            <div class="chf-t he" contenteditable="true" spellcheck="false" data-k="text" data-ph="מה אומר הגמרא כאן">${esc(s.text)}</div>
+            <div class="chf-note" contenteditable="true" spellcheck="false" data-k="note" data-ph="Note (optional)">${esc(s.note)}</div>
+            <div class="chf-ft"><label>Refers to <select data-ref>${["", ...F.steps.slice(0, i).map((x, j) => j + 1)].map((v) => `<option value="${v}" ${String(s.refTo || "") === String(v) ? "selected" : ""}>${v ? "#" + v : "—"}</option>`).join("")}</select></label>
+              <span class="sp"></span><button data-mv="-1" ${i ? "" : "disabled"} aria-label="Move up">↑</button><button data-mv="1" ${i < F.steps.length - 1 ? "" : "disabled"} aria-label="Move down">↓</button><button data-rm aria-label="Remove step">×</button></div>
+            ${s.refTo ? `<div class="chf-back">↩ refers back to step ${s.refTo}</div>` : ""}
+          </div></li>`).join("")}</ol>`;
+    };
+    body.oninput = (e) => { const li = e.target.closest(".chf-s"); if (!li) return; const s = F.steps[+li.dataset.i]; if (e.target.dataset.k) s[e.target.dataset.k] = e.target.textContent; chSave(c); };
+    body.onchange = (e) => { const li = e.target.closest(".chf-s"); if (li && e.target.matches("[data-ref]")) { F.steps[+li.dataset.i].refTo = e.target.value ? +e.target.value : null; chSave(c); draw(); } };
+    body.onclick = (e) => {
+      if (e.target.closest('[data-f="add"]')) { F.steps.push({ id: chUid(), type: "a", text: "", note: "" }); chSave(c); draw(); return; }
+      const li = e.target.closest(".chf-s"); if (!li) return; const i = +li.dataset.i, s = F.steps[i];
+      const ty = e.target.closest("[data-ty]"); if (ty) { s.type = ty.dataset.ty; chSave(c); draw(); return; }
+      const mv = e.target.closest("[data-mv]"); if (mv) { const j = i + +mv.dataset.mv; [F.steps[i], F.steps[j]] = [F.steps[j], F.steps[i]]; F.steps.forEach((x, k) => { if (x.refTo && x.refTo > k) x.refTo = null; }); chSave(c); draw(); return; }
+      if (e.target.closest("[data-rm]")) { F.steps.splice(i, 1); F.steps.forEach((x) => { if (x.refTo && x.refTo > F.steps.length) x.refTo = null; }); chSave(c); draw(); }
+    };
+    draw();
   }
 
   // boot
