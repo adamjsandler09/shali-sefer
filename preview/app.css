@@ -1427,3 +1427,6 @@ button svg{display:block;width:1.2rem;height:1.2rem;flex:none;overflow:visible;}
 
 /* the site's own icons are line drawings: stroke, not fill */
 button svg, .icon-btn svg, .mk-ic svg { fill: none !important; stroke: currentColor !important; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* every home section spans the full width (Recently opened and Saved were stuck in the left column) */
+.home2 > section, .home2 > header { grid-column: 1 / -1; }
