@@ -956,7 +956,7 @@
     stream: "gemara", idx: 0, // current phrase stream + position
     translate: store.get("translate", true),
     pen: false, tool: "pen", color: "#1a1a1a", fingerDraw: store.get("fingerDraw", false), showInk: true,
-    explain: false, settings: false, zoom: 1, tagMode: "all", unit: store.get("unit", "line"), glFold: store.get("glFold", false), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
+    explain: false, settings: false, layout: store.get("layout", "readable"), zoom: 1, tagMode: "all", unit: store.get("unit", "line"), glFold: store.get("glFold", false), wi: 0, mode: store.get("mode", store.get("translate", true) === false ? "he" : "both"), pendingTag: null, connScope: null, level: store.get("level", 1), autoTags: store.get("autoTags2", false), tLang: "en", tSize: 1,
   };
 
   // =====================================================================
@@ -1255,6 +1255,7 @@
     const recent = store.get("recent", []).filter((x) => x.ref !== ref);
     store.set("recent", [{ ref, title: pg.title, sub: pg.sub }, ...recent].slice(0, 8));
     state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
+    document.querySelectorAll("[data-toast]").forEach(n=>n.remove());
     state.idx = 0; state.explain = false; state.view = "reader";
     render();
     prefetch(1);
@@ -1285,6 +1286,7 @@
   }
 
   // ---------- views ----------
+  // the site's own line icons (drawn for Otzar Shalhevet; free to use on the web)
   const ICON = {
     globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
     user: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>',
@@ -1304,6 +1306,9 @@
     right: '<svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>',
     up: '<svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg>',
     down: '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>',
+    more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>',
+    external: '<svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>',
+    close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   };
 
   function render() {
@@ -1350,14 +1355,14 @@
     const recent = store.get("recent", []);
     const shelves = (DATA.shelves || []).filter((s) => s.cat !== "Kabbalah"); // no Kabbalah on the site
     const el = h(`<div class="home"><div class="home-in home2">
-      <section class="find">
+      <header class="lib-head"><span class="lib-he" lang="he" dir="rtl">אוצר שלהבת</span><span class="lib-en">Otzar Shalhevet</span></header><section class="find">
         <form class="goto" id="goto">
           <input id="goto-in" aria-label="Go to a reference" placeholder="${Lp("Search or open a sefer", "חיפוש או פתיחת ספר")}" autocomplete="off">
           <button class="btn-red" type="submit">${L("Go", "חפש")}</button>
         </form>
       </section>
       <section>
-        <div class="section-title">${L("Today", "היום")}</div>
+        <div class="section-title">${L("Daily learning", "לימוד יומי")}</div>
         <div class="today" id="today">${todayTiles(DATA.calendar || [])}</div>
       </section>
       ${store.get("saved", []).length ? `<section><div class="section-title">${L("Saved", "שמורים")}</div><div class="recent">${store.get("saved", []).map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
@@ -1589,14 +1594,14 @@
   function readerView() {
     const b = state.book, page = b.pages[b.page];
     const comCount = page.kind === "daf" ? countConnections(page) : Object.values(page.streams).reduce((a, l, i) => a + (i ? new Set(l.map((x) => x.key)).size : 0), 0);
-    const el = h(`<div class="reader mk">
+    const el = h(`<div class="reader mk ${state.layout === "readable" ? "readable" : "full-daf"}">
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
-        <div class="pg-nav"><button data-act="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button></div>
-        <div class="mk-title"><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
+        <div class="pg-nav"><button data-act="prev" aria-label="Previous page">${ICON.left}<span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span>${ICON.right}</button></div>
+        <div class="mk-title"><span class="workspace-kicker">OTZAR · STUDY</span><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
-        <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
-        <button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
+        <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
+        <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">${ICON.more}</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
         <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
@@ -1608,6 +1613,7 @@
         <button data-act="undo">Undo</button>
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
+      <div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Full daf</button></div>
       <div class="mk-stage">
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
@@ -1616,7 +1622,7 @@
           <button data-act="next" aria-label="Next page">${ICON.down}</button>
         </div>
       </div>
-      <div class="mk-dock">
+      <div class="mk-dock"><div class="inspector-title"><span>Translation</span><small>Stay with the meaning.</small></div>
         <div class="gloss${state.glFold ? " folded" : ""}" ${state.translate ? "" : "hidden"}>
           <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
           <div class="gl-row">
@@ -1650,6 +1656,8 @@
       </div>
     </div>`);
     el.addEventListener("click", (e) => {
+      const lay = e.target.closest("[data-layout]"); if (lay) { state.layout = lay.dataset.layout; store.set("layout", state.layout); rerender(); return; }
+      if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
       const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; state.sel = null; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
       const rm = e.target.closest("[data-rmode]");
@@ -1682,7 +1690,7 @@
       if (a === "prev") turnPage(-1);
       if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
-      if (a === "pen") { state.pen = !state.pen; rerender(); }
+      if (a === "pen") { state.layout = "daf"; state.pen = !state.pen; rerender(); }
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
@@ -1715,16 +1723,18 @@
     // Merkava fits the page to the width; a tall daf scrolls a little inside its page
     const cs = getComputedStyle(area);
     const availW = area.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const s = (availW / PAGE_W) * state.zoom;
+    const reflow = state.layout === "readable" && matchMedia("(max-width: 700px)").matches;
+    const s = reflow ? 1 : (availW / PAGE_W) * state.zoom;
     fit.scale = s;
-    box.style.width = PAGE_W * s + "px"; box.style.height = PAGE_H * s + "px";
+    box.style.width = reflow ? "100%" : PAGE_W * s + "px"; box.style.height = reflow ? "auto" : PAGE_H * s + "px";
     const leaf = h(`<div class="leaf"><div class="leaf-inner"></div><canvas class="ink-layer ${state.showInk ? "" : "hidden-ink"}"></canvas></div>`);
     // a transform, not CSS zoom: the daf layout measures its own lines, and zoom skews those measurements (lines overlap)
     leaf.style.transform = `scale(${s})`;
     box.appendChild(leaf);
     const inner = $(".leaf-inner", leaf);
     const go = () => {
-      if (state.mode === "en") inner.innerHTML = englishHtml(page);
+      if (reflow && state.mode !== "en") inner.innerHTML = readableHtml(page);
+      else if (state.mode === "en") inner.innerHTML = englishHtml(page);
       else if (page.kind === "daf") renderDaf(inner, page);
       else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units));
       bindText(inner);
@@ -1776,6 +1786,10 @@
       wx += e.deltaX; clearTimeout(wt); wt = setTimeout(() => { wx = 0; }, 180);
       if (Math.abs(wx) > 90) { const d = wx < 0 ? 1 : -1; wx = 0; wlock = Date.now() + 700; turnPage(d); }
     }, { passive: false });
+  }
+
+  function readableHtml(page) {
+    return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header>${Object.entries(page.streams).filter(([,v])=>v.length).map(([key,list])=>`<section><h3>${esc(STREAM_NAME[key] || list[0].src || '')}</h3>${list.map((q,i)=>`<p class="read-phrase" data-s="${esc(key)}" data-i="${i}">${spanWords(heWords(q.he), q.key, q.from)}</p>`).join('')}</section>`).join('')}</div>`;
   }
 
   // Select mode: select any words with the cursor (or a long-press drag on iPad); each selected word gets its English
@@ -1996,7 +2010,7 @@
     document.querySelector(".sheet")?.remove();
     const cur = p.literal || stripTags(p.html || "");
     const sheet = h(`<aside class="sheet edit" aria-label="Suggest a translation">
-      <div class="sheet-h"><h3>Suggest a translation</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <div class="sheet-h"><h3>Suggest a translation</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close || "×"}</button></div>
       <form class="sheet-b ed-form">
         <div class="conn-line he">${esc(p.he)}</div>
         <label>Now<div class="ed-old">${esc(cur) || "<i>no translation yet</i>"}</div></label>
@@ -2223,7 +2237,7 @@
     const by = connectionsFor(page, whole ? null : p.seg);
     const total = Object.values(by).reduce((a, g) => a + Object.values(g).reduce((b, x) => b + x.refs.length, 0), 0);
     const sheet = h(`<aside class="sheet conn" aria-label="Connections">
-      <div class="sheet-h"><h3>Connections</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <div class="sheet-h"><h3>Connections</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close || "×"}</button></div>
       <div class="scope"><button class="${whole ? "" : "on"}" data-scope="line">This line</button><button class="${whole ? "on" : ""}" data-scope="amud">Whole amud</button></div>
       <div class="conn-search"><input type="search" class="conn-q" placeholder="Search commentators and sources" aria-label="Search commentators and sources" autocomplete="off"></div>
       <div class="sheet-b">
@@ -2277,7 +2291,7 @@
     document.querySelector(".src-pane")?.remove();
     const page = state.book.pages[state.book.page];
     const pane = h(`<section class="src-pane" aria-label="${esc(ref)}">
-      <div class="crumbs"><button data-back>‹ ${esc(page.sub)}</button><span>›</span><span>${esc(t?.t || ref)}</span><span class="sp"></span><button class="mk-ic" data-back aria-label="Close">✕</button></div>
+      <div class="crumbs"><button data-back>‹ ${esc(page.sub)}</button><span>›</span><span>${esc(t?.t || ref)}</span><span class="sp"></span><button class="mk-ic" data-back aria-label="Close">${ICON.close || "×"}</button></div>
       <div class="src-leaf">
         <div class="src-head he">${esc(t?.heRef || ref)}</div>
         <div class="src-en-title">${esc(ref)}</div>
@@ -2304,7 +2318,7 @@
     const groups = Object.entries(page.streams).filter(([k]) => k !== "pasuk" && k !== "main")
       .map(([k, l]) => [k, l.map((x, i) => [x, i]).filter(([x]) => whole || x.seg === v)]).filter(([, l]) => l.length);
     const sheet = h(`<aside class="sheet conn" aria-label="Commentaries">
-      <div class="sheet-h"><h3>Commentaries</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <div class="sheet-h"><h3>Commentaries</h3><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close || "×"}</button></div>
       <div class="scope"><button class="${whole ? "" : "on"}" data-scope="line">This pasuk</button><button class="${whole ? "on" : ""}" data-scope="amud">Whole page</button></div>
       <div class="conn-search"><input type="search" class="conn-q" placeholder="Search commentators and sources" aria-label="Search commentators and sources" autocomplete="off"></div>
       <div class="sheet-b">
@@ -2502,7 +2516,7 @@
     document.querySelector(".zm-bg")?.remove();
     let day = new Date();
     const m = h(`<div class="modal-bg zm-bg"><div class="modal zm" role="dialog" aria-label="Zemanim">
-      <div class="zm-h"><h2>Zemanim <span class="he">זמנים</span></h2><button class="mk-ic" data-close aria-label="Close">✕</button></div>
+      <div class="zm-h"><h2>Zemanim <span class="he">זמנים</span></h2><button class="mk-ic" data-close aria-label="Close">${ICON.close || "×"}</button></div>
       <div class="zm-body"></div></div></div>`);
     const body = $(".zm-body", m);
     const picker = (msg) => {
@@ -2600,12 +2614,66 @@
   // for checking line alignment from the console: __otzar.lines(hebrew, englishHtml)
   window.__otzar = { buildPhrases, heWords, kulpHtml, lines: (he, en, maxHe = 8, o = {}) => { const t = heWords(he); return buildPhrases(t, en, { maxHe, ...o }).map((p) => t.slice(p.from, p.to).join(" ").replace(NIKUD, "") + " = " + (p.literal || p.text)); } };
 
+  // Retargetable one-axis spring. Position and velocity survive interruption.
+  function fluidAxis(paint, start=0) {
+    let x=start, v=0, target=start, id=0, last=0, done=null;
+    const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function frame(t) {
+      const dt=Math.min((t-last)/1000 || .016,.032);last=t;
+      const k=440,c=42;
+      v+=(-k*(x-target)-c*v)*dt;x+=v*dt;paint(x);
+      if(Math.abs(v)<.2&&Math.abs(x-target)<.2){x=target;v=0;paint(x);id=0;const cb=done;done=null;cb?.();}
+      else id=requestAnimationFrame(frame);
+    }
+    return { get value(){return x;}, get velocity(){return v;},
+      hold(){cancelAnimationFrame(id);id=0;done=null;return x;},
+      set(n){x=n;paint(x);},
+      to(n,velocity=v,cb=null){target=n;v=velocity;done=cb;if(reduced()){cancelAnimationFrame(id);id=0;x=n;v=0;paint(x);done=null;cb?.();return;}if(!id){last=performance.now();id=requestAnimationFrame(frame);}}
+    };
+  }
+  function installFluidPanels(){
+    const observe=new MutationObserver(()=>{
+      document.querySelectorAll('.sheet:not([data-fluid])').forEach(panel=>{
+        panel.dataset.fluid='true';
+        const mobile=matchMedia('(max-width: 700px)').matches;
+        const trigger=document.activeElement;
+        let scrim=null,closing=false;
+        const head=panel.querySelector('.sheet-h');
+        const grip=document.createElement('button');grip.className='sheet-grip';grip.type='button';grip.setAttribute('aria-label','Drag panel or press Escape to close');grip.innerHTML='<span></span>';
+        if(mobile) panel.prepend(grip);
+        panel.tabIndex=-1;panel.setAttribute('role',mobile?'dialog':'complementary');
+        if(mobile){panel.setAttribute('aria-modal','true');scrim=document.createElement('div');scrim.className='panel-scrim';panel.before(scrim);}
+        const dimension=()=>mobile?panel.clientHeight:panel.clientWidth;
+        const axis=fluidAxis(n=>panel.style.transform=mobile?`translate3d(0,${n}px,0)`:`translate3d(${n}px,0,0)`,matchMedia('(prefers-reduced-motion: reduce)').matches?0:dimension());
+        axis.to(0);
+        function close(){if(closing)return;closing=true;axis.to(dimension(),axis.velocity,()=>{panel.remove();scrim?.remove();if(trigger?.isConnected)trigger.focus();});}
+        scrim?.addEventListener('click',close);
+        panel.addEventListener('click',e=>{if(e.target.closest('[data-close]')){e.preventDefault();e.stopImmediatePropagation();close();}},true);
+        function key(e){if(!panel.isConnected){document.removeEventListener('keydown',key,true);return;}if(e.key==='Escape'){e.stopImmediatePropagation();e.preventDefault();close();}if(mobile&&e.key==='Tab'){const a=[...panel.querySelectorAll('button,input,select,textarea,a[href]')].filter(x=>!x.disabled&&x.getClientRects().length);const f=a[0],l=a[a.length-1];if(e.shiftKey&&(document.activeElement===f||document.activeElement===panel)){e.preventDefault();l?.focus();}else if(!e.shiftKey&&document.activeElement===l){e.preventDefault();f?.focus();}}}
+        document.addEventListener('keydown',key,true);
+        if(mobile)panel.focus({preventScroll:true});
+        let drag=null;
+        const handle=mobile?grip:head;
+        handle.style.touchAction='none';
+        handle.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('[data-close]'))return;closing=false;const current=axis.hold();drag={start:mobile?e.clientY:e.clientX,origin:current,active:false,history:[[performance.now(),current]]};handle.setPointerCapture(e.pointerId);});
+        handle.addEventListener('pointermove',e=>{if(!drag)return;const delta=(mobile?e.clientY:e.clientX)-drag.start;if(!drag.active&&Math.abs(delta)<10)return;drag.active=true;let n=drag.origin+delta;const d=dimension();if(n<0)n=(n*d*.55)/(d+.55*Math.abs(n));if(n>d)n=d+((n-d)*d*.55)/(d+.55*Math.abs(n-d));axis.set(n);const t=performance.now();drag.history.push([t,n]);drag.history=drag.history.filter(([at])=>t-at<90);});
+        function release(e,cancel=false){if(!drag)return;const d=drag;drag=null;if(!d.active){axis.to(0);return;}const hist=d.history;const first=hist[0],end=hist[hist.length-1];const v=(end[1]-first[1])/Math.max(.001,(end[0]-first[0])/1000);const projected=axis.value+(v/1000)*.998/(1-.998);if(!cancel&&projected>dimension()/2){closing=false;axis.to(dimension(),v,()=>{panel.remove();scrim?.remove();if(trigger?.isConnected)trigger.focus();});}else axis.to(0,cancel?0:v);}
+        handle.addEventListener('pointerup',e=>release(e,false));handle.addEventListener('pointercancel',e=>release(e,true));
+        const cleanup=new MutationObserver(()=>{if(!panel.isConnected){axis.hold();scrim?.remove();document.removeEventListener('keydown',key,true);cleanup.disconnect();}});cleanup.observe(document.getElementById('app'),{childList:true,subtree:true});
+      });
+      document.querySelectorAll('button[title]:not([aria-label])').forEach(b=>b.setAttribute('aria-label',b.title));
+      document.querySelectorAll('[data-unit]').forEach(b=>{b.setAttribute('role','radio');b.setAttribute('aria-checked',String(b.classList.contains('on')));});
+    });
+    observe.observe(document.getElementById('app'),{childList:true,subtree:true});
+  }
+
   // boot
   try { const pp = store.get("paper", ""); if (pp) document.documentElement.dataset.paper = pp; } catch { /* ignore */ }
   dafRendererReady = (document.fonts ? document.fonts.ready : Promise.resolve()).then(() =>
     Promise.all(["Mekorot Vilna", "Mekorot Rashi", "Frank Ruhl Libre", "Noto Rashi Hebrew"].map((f) => document.fonts?.load(`16px "${f}"`, "אבג")).filter(Boolean)));
   // the edit queue lives on tools/serve.py; a plain static host (Vercel) has none, so editing hides there
   fetch("/api/admin/check").then((r) => r.ok && r.headers.get("content-type")?.includes("json") ? (document.documentElement.dataset.edits = "on") : (edits.on = false)).catch(() => { edits.on = false; });
+  installFluidPanels();
   applyUi();
   cloudInit();
   lexWait().then(applyHash);
