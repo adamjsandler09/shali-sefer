@@ -2522,8 +2522,7 @@ SOFTWARE.
       body.innerHTML = `${msg ? `<p class="sub">${esc(msg)}</p>` : ""}
         <form class="zm-zip"><input name="zip" inputmode="numeric" maxlength="5" placeholder="US ZIP code" aria-label="ZIP code"><button class="btn-red" type="submit">Set</button></form>
         <button class="zm-geo" data-geo>Use my location</button>
-        <p class="zm-lbl">Or pick a city</p>
-        <div class="s-chips zm-cities">${ZM_CITIES.map(([n], i) => `<button data-city="${i}">${esc(n)}</button>`).join("")}</div>`;
+`;
     };
     const setLoc = (l) => { store.set("zmanLoc", l); load(); };
     async function load() {
@@ -2558,7 +2557,7 @@ SOFTWARE.
         if (!navigator.geolocation) return picker("Location isn't available on this device.");
         body.insertAdjacentHTML("afterbegin", `<p class="sub">Finding you…</p>`);
         navigator.geolocation.getCurrentPosition((p) => setLoc({ lat: +p.coords.latitude.toFixed(4), lon: +p.coords.longitude.toFixed(4), tzid: Intl.DateTimeFormat().resolvedOptions().timeZone, name: "My location" }),
-          () => picker("Location was blocked. Pick a city or enter a ZIP code."), { timeout: 10000, maximumAge: 3600000 });
+          () => picker("Location was blocked. Enter a ZIP code instead."), { timeout: 10000, maximumAge: 3600000 });
       }
     });
     m.addEventListener("submit", (e) => { e.preventDefault(); const z = String(new FormData(e.target).get("zip") || "").trim(); if (/^\d{5}$/.test(z)) setLoc({ zip: z }); });
