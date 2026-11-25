@@ -1354,7 +1354,7 @@ SOFTWARE.
     const recent = store.get("recent", []);
     const shelves = DATA.shelves || [];
     const el = h(`<div class="home"><div class="home-in home2">
-      <section class="library-intro"><div class="hero-copy"><span class="eyebrow">YOUR BEIT MIDRASH, ANYWHERE</span><h1>Make room<br>for Torah.</h1><p>A world of learning.<br>One page at a time.</p><button class="hero-open" data-ref="Berakhot 2a">Open Berakhot 2a ${ICON.external}</button></div><div class="hero-he" lang="he" dir="rtl" aria-hidden="true">אוצר<br>שלהבת<span>ללמוד. להבין. להתחבר.</span></div></section><section class="find">
+      <header class="lib-head"><span class="lib-he" lang="he" dir="rtl">אוצר שלהבת</span><span class="lib-en">Otzar Shalhevet</span></header><section class="find">
         <form class="goto" id="goto">
           <input id="goto-in" aria-label="Go to a reference" placeholder="${Lp("Search or open a sefer", "חיפוש או פתיחת ספר")}" autocomplete="off">
           <button class="btn-red" type="submit">${L("Go", "חפש")}</button>

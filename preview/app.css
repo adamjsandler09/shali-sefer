@@ -1406,3 +1406,9 @@ button svg{display:block;width:1.2rem;height:1.2rem;flex:none;overflow:visible;}
 @media(max-width:350px){.library-intro{gap:.4rem;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);}.hero-he{font-size:2.6rem;padding:1rem .3rem;}.hero-he span{font-size:.4rem;}.hero-open{font-size:.52rem;gap:.25rem;padding-inline:.5rem;}.today .tile{padding:.75rem;}.today .tile .he{font-size:1.3rem;}.home-in{gap:1.4rem;}}
 @media(max-width:700px){.bar{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;padding:.4rem .2rem;overflow:visible;}.bar .brand,.bar>.sp{display:none;}.bar .icon-btn,.bar .acct-btn{width:100%;min-width:0!important;padding:.35rem .05rem!important;flex-direction:column;}.bar .icon-btn .lbl,.bar .icon-btn:not(.acct-btn) .lbl{font-size:.48rem!important;white-space:nowrap;}.today .tile .t{font-size:.68rem;}.hero-he{align-self:stretch;}.library-intro{align-items:stretch;}.hero-copy{align-self:center;}}
 @media(max-width:700px){.bar .icon-btn,.bar .icon-btn:not(.acct-btn),.bar .acct-btn{grid-column:auto;grid-row:1;}.hero-he{align-self:center;min-height:11rem;}.library-intro{align-items:center;}}
+
+/* library header: the name, plainly — no hero, no slogans */
+.home2>.lib-head{grid-column:1 / -1;}
+.lib-head{display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap;padding:.2rem 0 .1rem;margin:0;}
+.lib-he{font-family:"Otzar Taamey Frank",serif;font-size:clamp(1.9rem,3.2vw,2.5rem);line-height:1.1;color:var(--accent);font-weight:400;letter-spacing:0;}
+.lib-en{font:600 .78rem var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
