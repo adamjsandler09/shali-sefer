@@ -1494,9 +1494,9 @@
       let t;
       try { t = await sget(`/api/topics/${encodeURIComponent(slug)}?with_links=1&annotate_links=1&with_refs=1&group_related=1`); }
       catch { inner.innerHTML = `<p class="sub">Topics need an internet connection.</p>`; return; }
-      const L = t.links || {};
-      const kids = (L["displays-above"]?.links || []).filter((x) => x.isInverse !== false || true).sort((a, b) => (b.order?.numSources || 0) - (a.order?.numSources || 0));
-      const related = ["related-to", "is-a", "participates-in", "similar-to"].flatMap((k) => L[k]?.links || []).slice(0, 16);
+      const LK = t.links || {};
+      const kids = (LK["displays-above"]?.links || []).filter((x) => x.isInverse !== false || true).sort((a, b) => (b.order?.numSources || 0) - (a.order?.numSources || 0));
+      const related = ["related-to", "is-a", "participates-in", "similar-to"].flatMap((k) => LK[k]?.links || []).slice(0, 16);
       const refs = (t.refs?.about?.refs || (Array.isArray(t.refs) ? t.refs : [])).filter((r) => !r.is_sheet && r.ref)
         .sort((a, b) => (b.order?.curatedPrimacy?.en || 0) - (a.order?.curatedPrimacy?.en || 0) || (b.order?.pr || 0) - (a.order?.pr || 0));
       const desc = t.description?.en || t.categoryDescription?.en || "";
