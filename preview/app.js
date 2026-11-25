@@ -2601,6 +2601,7 @@
     if (parts[0] === "contents" && parts[1]) { state.view = "toc"; state.tocTitle = parts[1]; return render(); }
     if (parts[0] === "topics") { state.view = "topics"; state.topic = parts[1] || ""; return render(); }
     if (parts[0] === "search" && parts[1]) { state.view = "search"; state.q = parts[1]; state.qCat = qp.get("in") || ""; return render(); }
+    if (parts[0] === "chart" && parts[1]) { if (state.view !== "home") { state.view = "home"; render(); } openSharedChart(parts[1]); return; }
     if (parts[0] === "read" && parts[1]) {
       const cur = state.book?.pages[state.book.page]?.sub || "";
       if (state.view !== "reader" || !cur.startsWith(parts[1])) await openRef(parts[1]);
@@ -2686,7 +2687,7 @@
   ];
   const CH_RULES = ["חייב", "פטור", "מותר", "אסור", "כשר", "פסול", "יצא", "לא יצא"];
   const CH_KINDS = {
-    whiteboard: ["Blank whiteboard", "Draw and write freely, like the board in shiur"],
+    whiteboard: ["Blank whiteboard", "Draw and write freely"],
     board: ["Board", "Place people, places and things; connect them with arrows"],
     table: ["Machlokes table", "Shitos across, cases down, a ruling row"],
     matrix: ["✓ / ✗ matrix", "Who holds what, at a glance"],
@@ -2713,9 +2714,12 @@
   }
   let chSaveT = 0;
   function chSave(c) {
+    if (c._ro) return;
     c.updated = Date.now();
     clearTimeout(chSaveT);
+    const st = document.querySelector(".ch-saved-st"); if (st) st.textContent = "Saving…";
     chSaveT = setTimeout(() => {
+      const st2 = document.querySelector(".ch-saved-st"); if (st2) st2.textContent = cloud.user ? "Saved to your account" : "Saved on this device";
       store.set("chart:" + c.id, c);
       const idx = chIndex().filter((x) => x.id !== c.id);
       store.set("charts", [{ id: c.id, title: c.title, ref: c.ref, kind: c.kind, updated: c.updated }, ...idx]);
@@ -2760,13 +2764,18 @@
       app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Charts</span></button>
           <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
           <span class="ch-ref">${esc(c.ref || "")}</span><span class="sp"></span>
-          <button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+          ${c._ro ? `<span class="ch-ro">Shared with you${c._by ? " by " + esc(c._by) : ""}</span><button class="ch-act pri" data-copy>Save a copy</button>` : `<span class="ch-saved-st">${cloud.user ? "Saved to your account" : "Saved on this device"}</span>`}
+          <button class="ch-act" data-pdf>Export PDF</button>${c._ro ? "" : `<button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button>`}<button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-body"></div>`;
       $(".ch-title", app).oninput = (e) => { c.title = e.target.value; chSave(c); };
+      if (c._ro) $(".ch-title", app).readOnly = true;
       app.onclick = (e) => {
         if (e.target.closest("[data-close]")) return close();
         if (e.target.closest("[data-home]")) return home();
         if (e.target.closest("[data-del]")) { if (confirm("Delete this chart? This can't be undone.")) { chDelete(c.id); home(); } }
+        if (e.target.closest("[data-pdf]")) chExport(c, app);
+        if (e.target.closest("[data-share]")) chShare(c);
+        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); n.title = n.title || "Shared chart"; chSave(n); toast("Saved to your charts"); edit(n); }
       };
       const body = $(".ch-body", app);
       if (c.kind === "whiteboard") chWhiteboard(body, c);
@@ -2774,10 +2783,66 @@
       else if (c.kind === "flow") chFlow(body, c);
       else chTable(body, c);
     }
-    const first = open && store.get("chart:" + open, null);
+    const first = open && (typeof open === "object" ? open : store.get("chart:" + open, null));
     first ? edit(first) : home();
   }
 
+
+  // ---------- export a chart as a PDF (the browser's print dialog, "Save as PDF") ----------
+  function chExport(c, app) {
+    const src = app.querySelector(".chw-board, .chb-canvas, .cht-wrap, .chf"); if (!src) return;
+    document.querySelector(".ch-print")?.remove();
+    const w = src.getBoundingClientRect().width, clone = src.cloneNode(true);
+    clone.querySelectorAll("[contenteditable]").forEach((n) => n.removeAttribute("contenteditable"));
+    clone.querySelectorAll(".chb-ll button, .chb-rs, .chf-ft, .chf-ty").forEach((n) => n.remove());
+    clone.querySelectorAll(".sel").forEach((n) => n.classList.remove("sel"));
+    const out = h(`<div class="ch-print"><header><h1>${esc(c.title || "Chart")}</h1><span>${esc([CH_KINDS[c.kind]?.[0], c.ref].filter(Boolean).join(" · "))}</span><small>Otzar Shalhevet</small></header><div class="ch-pr-body"></div></div>`);
+    const holder = $(".ch-pr-body", out);
+    holder.style.width = w + "px"; holder.style.zoom = String(Math.min(1, 1000 / w));
+    holder.appendChild(clone);
+    document.body.appendChild(out);
+    document.documentElement.classList.add("printing-chart");
+    const done = () => { document.documentElement.classList.remove("printing-chart"); out.remove(); removeEventListener("afterprint", done); };
+    addEventListener("afterprint", done);
+    setTimeout(() => window.print(), 60);
+  }
+
+  // ---------- share a chart: a read-only copy anyone with the link can open (and save a copy of) ----------
+  async function chShare(c) {
+    await cloud.ready;
+    if (!cloud.user) { toast("Sign in to share charts."); return signIn(); }
+    const { doc, setDoc } = cloud.fs;
+    const id = c.shareId || (c.shareId = chUid() + chUid());
+    const snap = JSON.parse(JSON.stringify(c)); delete snap.shareId;
+    try { await setDoc(doc(cloud.db, "shares", id), { owner: cloud.user.uid, by: cloud.user.displayName || "", title: c.title || "", kind: c.kind, chart: JSON.stringify(snap), at: Date.now() }); }
+    catch (e) { console.warn("share failed", e); toast("Couldn't share yet: sharing needs to be switched on in the site's Firebase settings."); return; }
+    chSave(c);
+    const url = location.origin + location.pathname + "#/chart/" + id;
+    document.querySelector(".chs-bg")?.remove();
+    const m = h(`<div class="modal-bg chs-bg"><div class="modal chs" role="dialog" aria-label="Share chart">
+      <div class="zm-h"><h2>Share this chart</h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <p class="sub">Anyone with this link can view it and save a copy to their own charts. If you change the chart, press Share again to update the link.</p>
+      <div class="chs-row"><input readonly value="${esc(url)}" aria-label="Share link"><button class="btn-red" data-cp>Copy link</button></div>
+      ${navigator.share ? '<button class="chs-native" data-ns>Send with…</button>' : ""}</div></div>`);
+    m.onclick = async (e) => {
+      if (e.target === m || e.target.closest("[data-close]")) return m.remove();
+      if (e.target.closest("[data-cp]")) { try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch { $("input", m).select(); } }
+      if (e.target.closest("[data-ns]")) navigator.share({ title: c.title || "Chart", url }).catch(() => {});
+    };
+    document.body.appendChild(m);
+  }
+  async function openSharedChart(id) {
+    await cloud.ready;
+    if (!cloud.db) return toast("Opening a shared chart needs an internet connection.");
+    const { doc, getDoc } = cloud.fs;
+    try {
+      const d = await getDoc(doc(cloud.db, "shares", id));
+      if (!d.exists()) return toast("That shared chart isn't available anymore.");
+      const v = d.data(), c = JSON.parse(v.chart);
+      c._ro = true; c._by = v.by || "";
+      showCharts(c);
+    } catch (e) { console.warn(e); toast("Couldn't open that shared chart."); }
+  }
 
   // ---------- blank whiteboard: draw and write freely (strokes and text are saved as shapes, so they stay sharp) ----------
   function chWhiteboard(body, c) {

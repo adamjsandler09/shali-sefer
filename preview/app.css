@@ -1585,3 +1585,28 @@ svg.chi.fig { fill: none !important; stroke: currentColor !important; stroke-wid
 .chw-tx { position: absolute; min-width: 1ch; padding: 0 2px; font-family: "Otzar Taamey Frank", var(--font-ui); line-height: 1.25; white-space: pre-wrap; cursor: text; }
 .chw-tx:focus { outline: 1px dashed var(--line-2); }
 .chw-cols button { width: 26px !important; height: 26px !important; min-width: 0 !important; min-height: 0 !important; flex: none; aspect-ratio: 1; }
+
+/* charts: save status, share, export */
+.ch-saved-st { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.ch-ro { font-size: 12px; color: var(--accent); white-space: nowrap; }
+.ch-act { border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 12px var(--font-ui); padding: 6px 11px; border-radius: 9px; white-space: nowrap; }
+.ch-act.pri { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chs { width: min(520px, 100%); }
+.chs .sub { color: var(--muted); font-size: 14px; margin: 0 0 14px; line-height: 1.45; }
+.chs-row { display: flex; gap: 8px; }
+.chs-row input { flex: 1; min-width: 0; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); color: var(--text); font: 13px var(--font-ui); }
+.chs-row .btn-red { height: 40px; padding: 0 16px; border-radius: 10px; font-size: 14px; }
+.chs-native { margin-top: 10px; width: 100%; height: 40px; border: 1px solid var(--line-2); border-radius: 10px; background: transparent; color: var(--accent); font: 600 14px var(--font-ui); }
+@media (max-width: 760px) { .ch-saved-st, .ch-ro { display: none; } }
+.ch-print { display: none; }
+@media print {
+  @page { size: landscape; margin: 12mm; }
+  html.printing-chart body > *:not(.ch-print) { display: none !important; }
+  html.printing-chart, html.printing-chart body { background: #fff !important; height: auto !important; overflow: visible !important; }
+  html.printing-chart .ch-print { display: block; color: #1d1913; font-family: var(--font-ui); }
+  .ch-print header { display: flex; align-items: baseline; gap: 12px; border-bottom: 1px solid #d3c3a5; padding-bottom: 8px; margin-bottom: 12px; }
+  .ch-print h1 { margin: 0; font-size: 20px; } .ch-print header span { color: #7b6957; font-size: 12px; } .ch-print header small { margin-left: auto; color: #7a1f2b; font-size: 11px; }
+  .ch-print * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .ch-print [data-ph]:empty::before { content: none !important; }
+  .ch-print .chb-canvas { min-height: 0; height: 560px; }
+}
