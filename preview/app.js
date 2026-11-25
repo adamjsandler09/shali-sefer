@@ -1352,7 +1352,7 @@ SOFTWARE.
     let heDate = "";
     try { heDate = new Intl.DateTimeFormat("he-u-ca-hebrew", { day: "numeric", month: "long", year: "numeric" }).format(new Date()); } catch { /* old browser */ }
     const recent = store.get("recent", []);
-    const shelves = DATA.shelves || [];
+    const shelves = (DATA.shelves || []).filter((s) => s.cat !== "Kabbalah"); // no Kabbalah on the site
     const el = h(`<div class="home"><div class="home-in home2">
       <header class="lib-head"><span class="lib-he" lang="he" dir="rtl">אוצר שלהבת</span><span class="lib-en">Otzar Shalhevet</span></header><section class="find">
         <form class="goto" id="goto">
