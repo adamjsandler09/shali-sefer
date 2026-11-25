@@ -1424,3 +1424,6 @@ button svg{display:block;width:1.2rem;height:1.2rem;flex:none;overflow:visible;}
 .zm .zm-cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 6px; }
 .zm .zm-cities button { height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--text); font: 13.5px var(--font-ui); text-align: start; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .zm .zm-cities button:hover { border-color: var(--accent); color: var(--accent); }
+
+/* the site's own icons are line drawings: stroke, not fill */
+button svg, .icon-btn svg, .mk-ic svg { fill: none !important; stroke: currentColor !important; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
