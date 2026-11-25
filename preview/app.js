@@ -2659,7 +2659,7 @@
     ["Places", [["zone", "Area (yard, field)"], ["house", "House"], ["field", "Field"], ["pit", "Pit"], ["road", "Road"], ["mikdash", "Mikdash"]]],
     ["Animals & things", [["ox", "Ox / cow"], ["donkey", "Donkey"], ["ring", "Ring"], ["money", "Money"], ["shtar", "Shtar"], ["fire", "Fire"]]],
   ];
-  const CH_RULES = ["חייב", "פטור", "מותר", "אסור", "כשר", "פסול"];
+  const CH_RULES = ["חייב", "פטור", "מותר", "אסור", "כשר", "פסול", "יצא", "לא יצא"];
   const CH_KINDS = {
     board: ["Board", "Place people, places and things; connect them with arrows"],
     table: ["Machlokes table", "Shitos across, cases down, a ruling row"],
