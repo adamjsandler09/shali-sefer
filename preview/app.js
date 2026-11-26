@@ -1286,6 +1286,7 @@
     more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>',
     external: '<svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>',
     close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    kuntres: '<svg viewBox="0 0 24 24"><path d="M3 5.5c2.8-1.2 6-1.1 9 .8 3-1.9 6.2-2 9-.8v13c-2.8-1.2-6-1.1-9 .8-3-1.9-6.2-2-9-.8z"/><path d="M12 6.3v13"/></svg>',
     chart: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9.5 4v16"/></svg>',
   };
 
@@ -1299,7 +1300,7 @@
       <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
       <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
       <button class="icon-btn" data-act="charts" title="My charts">${ICON.chart}<span class="lbl">${L("Charts", "תרשימים")}</span></button>
-      <button class="icon-btn" data-act="kuntres" title="My kuntresim">${ICON.book}<span class="lbl">${L("Kuntres", "קונטרס")}</span></button>
+      <button class="icon-btn" data-act="kuntres" title="My kuntresim">${ICON.kuntres}<span class="lbl">${L("Kuntres", "קונטרס")}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
@@ -1351,7 +1352,7 @@
       ${recent.length ? `<section><div class="section-title">${L("Recently opened", "נפתחו לאחרונה")}</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
       <section>
         <div class="section-title">${L("Library", "ספרייה")}</div>
-        <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span></button>`).join("")}</div>
+        <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span><span class="d">${esc((s.desc || "").split(/(?<=\.)\s/)[0])}</span></button>`).join("")}</div>
       </section>
       <section>
         <div class="section-title">${L("Topics", "נושאים")}</div>
@@ -1416,7 +1417,7 @@
       inner.innerHTML = `
         <nav class="crumbs-l"><button data-lib="">${L("Library", "ספרייה")}</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
         <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : L("The library", "הספרייה")}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>${L("Every sefer, shelf by shelf.", "כל הספרים, מדף אחר מדף.")}</p>`}</div>
-        ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong></button>`).join("")}</div>` : ""}
+        ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong><span class="d">${esc(c.enShortDesc || "")}</span></button>`).join("")}</div>` : ""}
         ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span>${b.enShortDesc ? `<span class="d">${esc(b.enShortDesc)}</span>` : ""}</button>`).join("")}</div>` : ""}`;
     })();
     el.addEventListener("click", (e) => {
