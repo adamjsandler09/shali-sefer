@@ -1578,7 +1578,7 @@
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
         <div class="pg-nav"><button data-act="next" aria-label="Next page">${ICON.left}<span>Next</span></button><button class="pg-at" data-act="contents" title="Contents" dir="rtl">${esc(page.short || "")}</button><button data-act="prev" aria-label="Previous page"><span>Previous</span>${ICON.right}</button></div>
-        <div class="mk-title"><span class="workspace-kicker">OTZAR · STUDY</span><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
+        <div class="mk-title"><span class="workspace-kicker">OTZAR</span><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
         <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">${ICON.more}</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
@@ -1594,7 +1594,6 @@
         <button data-act="undo">Undo</button>
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
-      <div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Sefer view</button></div>
       <div class="mk-stage">
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
@@ -1628,7 +1627,7 @@
           <button class="chev" data-act="settings" aria-label="Reading settings">${state.settings ? ICON.down : ICON.up}</button>
         </div>
         <div class="mk-settings" ${state.settings ? "" : "hidden"}>
-          <div><div class="st">Page Display</div><div class="sb"><button data-act="zoom-out">−</button><button data-act="zoom-in">+</button></div></div>
+          <div><div class="st">Page Display</div><div class="sb"><button data-act="zoom-out">−</button><button data-act="zoom-in">+</button></div><div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Sefer view</button></div></div>
           <div><div class="st">Translation &amp; Explanation</div>
             <div class="levels" role="radiogroup" aria-label="How much explanation">${["Off", "Literal", "Short", "Full"].map((l, i) => `<button role="radio" aria-checked="${state.level === i}" data-level="${i}" class="${state.level === i ? "on" : ""} ${state.level >= i ? "fill" : ""}"><span></span>${l}</button>`).join("")}</div></div>
           <div><div class="st">Language</div><div class="sb"><button data-act="en" class="${state.tLang === "he" ? "" : "on"}">En</button><button data-act="he" class="${state.tLang === "he" ? "on" : ""}">He</button></div></div>
