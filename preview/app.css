@@ -1696,8 +1696,8 @@ html:root[data-paper="dark"] :is(.mk-settings .sb button, .mk-settings .levels b
 html:root[data-paper="dark"] .reader.mk :is(.w.hl, .gap.hl) { background: #7a3a48 !important; box-shadow: 0 0 0 .75px #7a3a48 !important; }
 
 /* the sefer's name is never cut off: it wraps (and a long one steps down a size) instead of ending in "…" */
-.mk-title { min-width: 0; }
-.mk-title .he, .mk-title small { white-space: normal !important; text-overflow: clip !important; overflow: visible !important; overflow-wrap: anywhere; line-height: 1.15; }
+.mk-title { min-width: 7rem; }
+.mk-title .he, .mk-title small { white-space: normal !important; text-overflow: clip !important; overflow: visible !important; overflow-wrap: normal; word-break: keep-all; line-height: 1.15; }
 .mk-title .he { font-size: clamp(1.05rem, 2.2vw, 1.35rem); }
 
 /* attach a chart to a text */
@@ -1770,3 +1770,11 @@ html:root[data-paper="dark"] .reader.mk :is(.w.hl, .gap.hl) { background: #7a3a4
 @media (max-width: 760px) { .kr-toc { max-width: 120px; } .kr-page { padding: 12px; } .kr-src, .kr-note { padding: 16px; } .kr-he { font-size: 20px; } .kb-it { grid-template-columns: 26px minmax(0, 1fr); } .kb-ctl { grid-column: 1 / -1; justify-content: flex-end; } }
 @media print { .kp-print .kp-pg { break-after: page; padding: 10px 0; } .kp-print .kp-pg h2 { font-size: 15px; color: #7b6957; border-bottom: 1px solid #d3c3a5; padding-bottom: 6px; } .kp-print .kp-div { display: grid; place-items: center; min-height: 60vh; } .kp-print .kp-div h1 { font-family: "Otzar Taamey Frank", serif; font-size: 42px; color: #7a1f2b; } }
 html:root[data-paper="dark"] :is(.kr-src, .kr-note, .kr-chart) { background: var(--surface) !important; }
+
+/* iPad widths: the name gets its own row on top, the controls a row below; the bar grows to fit (it was pinned to one row's height) */
+@media (min-width: 701px) and (max-width: 1099px) {
+  .reader.mk .mk-top { height: auto !important; min-height: 4.6rem; flex-wrap: wrap !important; row-gap: 6px !important; align-items: center; }
+  .reader.mk .mk-title { order: -1; flex: 1 0 100% !important; min-width: 0; text-align: center; padding: 0 3rem; }
+  .reader.mk .mk-top > .mk-ic[data-act="home"] { position: absolute; top: .55rem; left: .7rem; }
+  .reader.mk .mk-top { position: relative; }
+}
