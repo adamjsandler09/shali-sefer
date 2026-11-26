@@ -1795,3 +1795,7 @@ html:root[data-paper="dark"] :is(.kr-src, .kr-note, .kr-chart) { background: var
 .kp-range label { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
 .kp-range input { width: 64px; height: 34px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--text); font: 15px var(--font-ui); text-align: center; }
 .kp-range small { color: var(--faint); font-weight: 500; }
+/* add-to-kuntres: a small icon button in the strip's header */
+.gl-meta .gl-addk { width: 28px; height: 28px; min-height: 0; padding: 0 !important; display: inline-grid; place-items: center; border: 1px solid var(--line-2); border-radius: 8px; background: transparent; color: var(--accent); flex: none; }
+.gl-meta .gl-addk svg { width: 16px !important; height: 16px !important; fill: none !important; stroke: currentColor !important; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.gl-meta .gl-addk:hover { background: var(--accent-soft); }
