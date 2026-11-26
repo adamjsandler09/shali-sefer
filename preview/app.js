@@ -811,12 +811,14 @@
       const r = window.dafRenderer(mount, {
         contentWidth: "600px", mainWidth: "47%",
         // the gutters between the Gemara and Rashi/Tosafot never shrink with a crowded daf: the text shrinks instead
-        padding: { vertical: Math.max(11, Math.round(14 * scale)) + "px", horizontal: Math.max(20, Math.round(24 * scale)) + "px" },
+        // proportions measured on the Vilna scans (docs/daf-spec-arakhin-8a.md): Gemara 40% of the width, gutters ~3.5%,
+        // commentary line pitch 88% of the Gemara's and letters ~81% of its size
+        padding: { vertical: Math.max(10, Math.round(12 * scale)) + "px", horizontal: Math.max(17, Math.round(21 * scale)) + "px" },
         innerPadding: "4px", outerPadding: "4px",
         fontFamily: { main: "'Mekorot Vilna', 'Frank Ruhl Libre', serif", inner: "'Mekorot Rashi', 'Noto Rashi Hebrew', serif", outer: "'Mekorot Rashi', 'Noto Rashi Hebrew', serif" },
         direction: "rtl",
-        fontSize: { main: (15.5 * scale).toFixed(2) + "px", side: (10.2 * scale).toFixed(2) + "px" },
-        lineHeight: { main: (18.4 * scale).toFixed(2) + "px", side: (13.1 * scale).toFixed(2) + "px" },
+        fontSize: { main: (14 * scale).toFixed(2) + "px", side: (11.3 * scale).toFixed(2) + "px" },
+        lineHeight: { main: (16.6 * scale).toFixed(2) + "px", side: (14.6 * scale).toFixed(2) + "px" },
       });
       r.render(page.mainHtml, page.innerHtml, page.outerHtml, page.amud);
       return mount.offsetHeight;
