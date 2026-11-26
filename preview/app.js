@@ -1619,7 +1619,7 @@
         <button data-act="undo">Undo</button>
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
-      <div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Book view</button></div>
+      <div class="reading-layout" role="group" aria-label="Page layout"><button data-layout="readable" aria-pressed="${state.layout === 'readable'}">Readable</button><button data-layout="daf" aria-pressed="${state.layout === 'daf'}">Sefer view</button></div>
       <div class="mk-stage">
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
@@ -1730,7 +1730,7 @@
     // Merkava fits the page to the width; a tall daf scrolls a little inside its page
     const cs = getComputedStyle(area);
     const availW = area.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const reflow = state.layout === "readable"; // Readable on any device; Book view is the daf page
+    const reflow = state.layout === "readable"; // Readable on any device; Sefer view is the daf page
     const s = reflow ? 1 : (availW / PAGE_W) * state.zoom;
     fit.scale = s;
     box.style.width = reflow ? "100%" : PAGE_W * s + "px"; box.style.height = reflow ? "auto" : PAGE_H * s + "px";
