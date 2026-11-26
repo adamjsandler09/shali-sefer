@@ -19,3 +19,6 @@ site/
 
 # Sefaria response cache and results for tools/align-check
 .cache/
+
+# daf scans (HebrewBooks / Moznaim: no commercial use) stay local
+scans/
