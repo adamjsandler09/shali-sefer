@@ -2888,8 +2888,14 @@
     const he = same.map(([q]) => q.he).join(" ");
     const en = same.map(([q]) => stripTags(q.literal || q.html || "")).filter(Boolean).join(" ");
     const src = STREAM_NAME[state.stream] || p.src || "";
-    const where = page.sub || page.ref || "";
-    return { id: chUid(), t: "source", ref: (src && src !== "Gemara" && src !== "Pasuk" ? src + " · " : "") + where, he, en, at: { sub: page.sub, stream: state.stream, idx: same[0][1] } };
+    // the exact place: a pasuk ("Genesis 1:1"), a Gemara section ("Berakhot 2a:3"), or the page itself
+    let where = page.sub || page.ref || "";
+    const ch = /^(.*?\d+):\d+(?:[–-]\d+)?$/.exec(where);
+    let range = null;
+    if (page.kind === "chumash" && ch && p.seg != null) { where = `${ch[1]}:${p.seg + 1}`; if (state.stream === "pasuk") range = { base: ch[1], v: p.seg + 1 }; }
+    else if (page.kind === "daf" && state.stream === "gemara" && p.seg != null) where = `${page.ref}:${p.seg + 1}`;
+    else where = where.replace(/:(\d+)[–-]\1$/, ":$1");
+    return { id: chUid(), t: "source", ref: (src && src !== "Gemara" && src !== "Pasuk" ? src + " · " : "") + where, he, en, at: { sub: page.sub, stream: state.stream, idx: same[0][1] }, _range: range };
   }
 
   // "Add to kuntres" from the reader: pick which kuntres (or start one)
@@ -2900,10 +2906,27 @@
     const m = h(`<div class="modal-bg kp-bg"><div class="modal kp" role="dialog" aria-label="Add to a kuntres">
       <div class="zm-h"><h2>Add to a kuntres <span class="he">קונטרס</span></h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
       <div class="kp-src"><div class="he" dir="rtl">${esc(item.he.slice(0, 160))}${item.he.length > 160 ? "…" : ""}</div><small>${esc(item.ref)}</small></div>
+      ${item._range ? `<div class="kp-range"><span>Pesukim</span><label>from <input type="number" min="1" name="ra" value="${item._range.v}" inputmode="numeric"></label><label>to <input type="number" min="1" name="rb" value="${item._range.v}" inputmode="numeric"></label><small>${esc(item._range.base)}</small></div>` : ""}
       ${list.length ? `<div class="kp-list">${list.map((x) => `<button data-to="${x.id}"><b>${esc(x.title || "Untitled kuntres")}</b><small>${x.count || 0} pages</small></button>`).join("")}</div>` : ""}
       <form class="chs-row kp-new"><input name="t" placeholder="${list.length ? "Or start a new kuntres…" : "Name your first kuntres"}" aria-label="New kuntres name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
     </div></div>`);
-    const put = (k) => { k.items.push(item); kSave(k); m.remove(); toast(`Added to ${k.title || "your kuntres"}`); };
+    const put = async (k) => {
+      const r = item._range; delete item._range;
+      if (r) {
+        let a = +$('[name="ra"]', m).value || r.v, b = +$('[name="rb"]', m).value || a; if (b < a) [a, b] = [b, a];
+        if (a !== r.v || b !== r.v) {
+          try {
+            const g = await stext(`${r.base}:${a}-${b}`);
+            const fl = (x) => (Array.isArray(x) ? x.flatMap(fl) : x ? [x] : []);
+            const he = fl(g.he).map(stripTags), en = fl(g.en).map(stripTags);
+            item.he = he.map((t, i) => `(${hebNum(a + i)}) ${t}`).join(" "); item.en = en.join(" ");
+            item.ref = a === b ? `${r.base}:${a}` : `${r.base}:${a}–${b}`;
+            if (item.at) item.at.sub = `${r.base}:${a}`;
+          } catch { toast("Couldn't load those pesukim (offline?)."); return; }
+        }
+      }
+      k.items.push(item); kSave(k); m.remove(); toast(`Added to ${k.title || "your kuntres"}`);
+    };
     m.onclick = (e) => {
       if (e.target === m || e.target.closest("[data-close]")) return m.remove();
       const to = e.target.closest("[data-to]"); if (to) { const k = store.get("kuntres:" + to.dataset.to, null); if (k) put(k); else toast("That kuntres isn't on this device yet."); }

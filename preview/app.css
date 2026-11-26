@@ -1790,3 +1790,8 @@ html:root[data-paper="dark"] :is(.kr-src, .kr-note, .kr-chart) { background: var
 @media (min-width: 1100px) {
   .gl-meta .gl-addk { grid-column: 2; grid-row: 2; justify-self: end; align-self: center; width: auto; min-height: 0; padding: 4px 10px; }
 }
+
+.kp-range { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin: -2px 0 12px; font: 600 13px var(--font-ui); color: var(--muted); }
+.kp-range label { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.kp-range input { width: 64px; height: 34px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--text); font: 15px var(--font-ui); text-align: center; }
+.kp-range small { color: var(--faint); font-weight: 500; }
