@@ -1351,7 +1351,7 @@
       ${recent.length ? `<section><div class="section-title">${L("Recently opened", "נפתחו לאחרונה")}</div><div class="recent">${recent.map((r) => `<button class="rec" data-ref="${esc(r.ref)}"><span class="he">${esc(r.title)}</span><span class="t">${esc(r.sub)}</span></button>`).join("")}</div></section>` : ""}
       <section>
         <div class="section-title">${L("Library", "ספרייה")}</div>
-        <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span><span class="n">${s.count.toLocaleString()}</span></button>`).join("")}</div>
+        <div class="shelf-list">${shelves.map((s) => `<button class="shelf-row" data-shelf="${esc(s.cat)}"><span class="he">${SHELF_HE[s.cat] || ""}</span><span class="t">${esc(s.cat)}</span></button>`).join("")}</div>
       </section>
       <section>
         <div class="section-title">${L("Topics", "נושאים")}</div>
@@ -1416,7 +1416,7 @@
       inner.innerHTML = `
         <nav class="crumbs-l"><button data-lib="">${L("Library", "ספרייה")}</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
         <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : L("The library", "הספרייה")}</h1>${here?.enShortDesc ? `<p>${esc(here.enShortDesc)}</p>` : `<p>${L("Every sefer, shelf by shelf.", "כל הספרים, מדף אחר מדף.")}</p>`}</div>
-        ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong><span class="n">${countBooks(c).toLocaleString()} sefarim</span></button>`).join("")}</div>` : ""}
+        ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong></button>`).join("")}</div>` : ""}
         ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span>${b.enShortDesc ? `<span class="d">${esc(b.enShortDesc)}</span>` : ""}</button>`).join("")}</div>` : ""}`;
     })();
     el.addEventListener("click", (e) => {
