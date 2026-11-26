@@ -1856,3 +1856,8 @@ html:root[data-paper="dark"] .home :is(.shelf-row, .shelf) .he { color: #d98a97 
 /* shelves without descriptions: a compact volume, Hebrew name above the English, nothing empty underneath */
 .home :is(.shelf-row, .shelf) { min-height: 0 !important; grid-template-rows: auto auto !important; align-content: center; padding-block: 18px !important; }
 .home :is(.shelf-row, .shelf) .d { display: none !important; }
+/* Charts / Kuntresim start screens: the window is as tall as what is in it (up to the screen), never a tall empty box */
+@media (min-width: 701px) {
+  .ch-app:has(> .ch-home) { height: auto; max-height: min(860px, 100%); }
+  .ch-app:has(> .ch-home) > .ch-home { flex: 0 1 auto; min-height: 0; overflow-y: auto; }
+}

@@ -13,6 +13,12 @@ const DEVICES = [
   ["ipad-portrait", 820, 1180, true, IPAD_UA], ["ipad-landscape", 1180, 820, true, IPAD_UA],
   ["laptop", 1440, 900, false], ["monitor", 1920, 1080, false],
 ];
+// QA_DEVICES=ipads → every iPad size, upright and sideways, plus split-screen widths
+if (process.env.QA_DEVICES === "ipads") DEVICES.splice(0, DEVICES.length,
+  ["mini-portrait", 744, 1133, true, IPAD_UA], ["mini-landscape", 1133, 744, true, IPAD_UA],
+  ["pro11-portrait", 834, 1194, true, IPAD_UA], ["pro11-landscape", 1194, 834, true, IPAD_UA],
+  ["pro13-portrait", 1024, 1366, true, IPAD_UA], ["pro13-landscape", 1366, 1024, true, IPAD_UA],
+  ["split-half", 678, 1024, true, IPAD_UA], ["split-third", 375, 1024, true, IPAD_UA], ["split-twothirds", 981, 1024, true, IPAD_UA]);
 const SCREENS = [
   ["home", "#/", null],
   ["library", "#/library/Tanakh", null],
