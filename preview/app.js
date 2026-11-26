@@ -2766,7 +2766,7 @@
     function edit(c) {
       app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Charts</span></button>
           <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
-          <span class="ch-ref">${esc(c.ref || "")}</span><span class="sp"></span>
+          ${c._ro ? `<span class="ch-ref">${esc(c.ref || "")}</span>` : `<button class="ch-ref ch-attach" data-attach title="Which text this chart belongs to">${c.ref ? esc(c.ref) : "Attach to a text"}</button>`}<span class="sp"></span>
           ${c._ro ? `<span class="ch-ro">Shared with you${c._by ? " by " + esc(c._by) : ""}</span><button class="ch-act pri" data-copy>Save a copy</button>` : `<span class="ch-saved-st">${cloud.user ? "Saved to your account" : "Saved on this device"}</span>`}
           <button class="ch-act" data-pdf>Export PDF</button>${c._ro ? "" : `<button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button>`}<button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-body"></div>`;
@@ -2778,6 +2778,7 @@
         if (e.target.closest("[data-del]")) { if (confirm("Delete this chart? This can't be undone.")) { chDelete(c.id); home(); } }
         if (e.target.closest("[data-pdf]")) chExport(c, app);
         if (e.target.closest("[data-share]")) chShare(c);
+        if (e.target.closest("[data-attach]")) chAttach(c, () => edit(c));
         if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); n.title = n.title || "Shared chart"; chSave(n); toast("Saved to your charts"); edit(n); }
       };
       const body = $(".ch-body", app);
@@ -2790,6 +2791,37 @@
     first ? edit(first) : home();
   }
 
+
+  // ---------- attach a chart to a text (a chart made from the Charts screen starts unattached) ----------
+  function chAttach(c, done) {
+    document.querySelector(".cha-bg")?.remove();
+    const here = state.view === "reader" ? curRef().ref : "";
+    const m = h(`<div class="modal-bg cha-bg"><div class="modal cha" role="dialog" aria-label="Attach to a text">
+      <div class="zm-h"><h2>Attach to a text</h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <p class="sub">The chart shows up under "On this page" whenever you open that text.${c.ref ? ` Now attached to <b>${esc(c.ref)}</b>.` : ""}</p>
+      ${here && here !== c.ref ? `<button class="cha-here" data-here>Attach to ${esc(here)}</button>` : ""}
+      <form class="chs-row cha-form"><input name="ref" placeholder="Any text, e.g. Bava Kamma 24b or Rashi on Genesis 1:1" aria-label="Reference" autocomplete="off"><button class="btn-red" type="submit">Attach</button></form>
+      ${c.ref ? '<button class="cha-off" data-off>Detach from this text</button>' : ""}
+      <p class="cha-err" hidden></p></div></div>`);
+    const set = (ref) => { c.ref = ref; chSave(c); m.remove(); toast(ref ? "Attached to " + ref : "Detached"); done(); };
+    m.onclick = (e) => {
+      if (e.target === m || e.target.closest("[data-close]")) return m.remove();
+      if (e.target.closest("[data-here]")) return set(here);
+      if (e.target.closest("[data-off]")) return set("");
+    };
+    m.onsubmit = async (e) => {
+      e.preventDefault();
+      const q = String(new FormData(e.target).get("ref") || "").trim(); if (!q) return;
+      const err = $(".cha-err", m);
+      try {
+        const n = await sget(`/api/name/${encodeURIComponent(q)}`);
+        if (n && n.is_ref) return set(n.ref || q);
+        err.hidden = false; err.textContent = "That isn't a reference we can find. Try e.g. “Berakhot 2a” or “Genesis 1:1”.";
+      } catch { err.hidden = false; err.textContent = "Couldn't check that reference (offline?)."; }
+    };
+    document.body.appendChild(m);
+    setTimeout(() => $("input", m)?.focus(), 30);
+  }
 
   // ---------- export a chart as a PDF (the browser's print dialog, "Save as PDF") ----------
   function chExport(c, app) {

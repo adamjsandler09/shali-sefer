@@ -1699,3 +1699,15 @@ html:root[data-paper="dark"] .reader.mk :is(.w.hl, .gap.hl) { background: #7a3a4
 .mk-title { min-width: 0; }
 .mk-title .he, .mk-title small { white-space: normal !important; text-overflow: clip !important; overflow: visible !important; overflow-wrap: anywhere; line-height: 1.15; }
 .mk-title .he { font-size: clamp(1.05rem, 2.2vw, 1.35rem); }
+
+/* attach a chart to a text */
+.ch-attach { border: 1px dashed var(--line-2); background: transparent; color: var(--accent); font: 600 12px var(--font-ui); padding: 5px 10px; border-radius: 9px; white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.ch-attach:hover { border-style: solid; }
+.cha { width: min(520px, 100%); }
+.cha .sub { color: var(--muted); font-size: 14px; margin: 0 0 14px; line-height: 1.45; }
+.cha-here, .cha-off { width: 100%; height: 40px; margin: 0 0 10px; border-radius: 10px; font: 600 14px var(--font-ui); }
+.cha-here { border: 0; background: var(--accent); color: #fff; }
+.cha-off { margin: 10px 0 0; border: 1px solid var(--line-2); background: transparent; color: var(--muted); }
+.cha-err { color: var(--accent); font-size: 13px; margin: 8px 0 0; }
+@media (max-width: 760px) { .ch-attach { max-width: 130px; } }
+@media (max-width: 760px) { .ch-h .ch-attach { display: inline-block !important; } }
