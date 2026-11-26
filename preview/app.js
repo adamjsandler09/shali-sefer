@@ -1795,7 +1795,9 @@
   }
 
   function readableHtml(page) {
-    return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header>${Object.entries(page.streams).filter(([,v])=>v.length).map(([key,list])=>`<section><h3>${esc(STREAM_NAME[key] || list[0].src || '')}</h3>${list.map((q,i)=>`<p class="read-phrase" data-s="${esc(key)}" data-i="${i}">${spanWords(heWords(q.he), q.key, q.from)}</p>`).join('')}</section>`).join('')}</div>`;
+    // Readable shows only the text itself (the pesukim, the Gemara, the sefer); the meforshim stay in Commentaries / Connections
+    const mainKey = ["pasuk", "gemara", "main"].find((k) => page.streams[k]?.length);
+    return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header>${Object.entries(page.streams).filter(([k,v])=>v.length && (!mainKey || k === mainKey)).map(([key,list])=>`<section><h3>${esc(STREAM_NAME[key] || list[0].src || '')}</h3>${list.map((q,i)=>`<p class="read-phrase" data-s="${esc(key)}" data-i="${i}">${spanWords(heWords(q.he), q.key, q.from)}</p>`).join('')}</section>`).join('')}</div>`;
   }
 
   // Select mode: select any words with the cursor (or a long-press drag on iPad); each selected word gets its English
