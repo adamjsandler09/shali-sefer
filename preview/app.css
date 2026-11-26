@@ -1653,3 +1653,22 @@ html:root[data-paper="dark"] .gloss .ttext .g { color: var(--muted) !important; 
 .chw-tbl.sel .chw-tb, .chw-tbl:focus-within .chw-tb { display: flex; }
 .chw-tb button { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; font: 600 10.5px var(--font-ui); padding: 3px 6px; color: var(--text); }
 @media (max-width: 760px) { .chw-main { flex-direction: column; } .chw-main .chw-pal { width: auto; max-height: 30dvh; } }
+
+/* Readable / Book view switch on every device (it was phones only) */
+.reading-layout { display: flex; align-self: center; gap: .2rem; padding: .2rem; border-radius: .8rem; background: var(--surface-2); flex: none; }
+.reading-layout button { border: 0; background: transparent; border-radius: .6rem; font: 600 .8rem var(--font-ui); min-height: 2.1rem; padding: 0 1.1rem; color: var(--muted); }
+.reading-layout [aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(21, 21, 21, .08); }
+.readable .leaf { position: relative !important; width: 100% !important; height: auto !important; min-height: 100%; transform: none !important; }
+.readable .leaf-box { width: 100% !important; height: auto !important; }
+.readable .leaf-inner { padding: 1.25rem 1.2rem 3rem !important; width: 100% !important; height: auto !important; }
+.readable .ink-layer, .readable .amud-nav { display: none; }
+.readable .leaf-scroll { overflow-y: auto; }
+.readable-page { color: var(--ink); max-width: 46rem; margin: 0 auto; }
+.readable-page header { display: flex; align-items: center; justify-content: space-between; font-size: 1rem; margin-bottom: 1.4rem; border-bottom: 1px solid var(--paper-edge); padding-bottom: .7rem; }
+.readable-page header small { font: .7rem var(--font-ui); color: var(--ink-soft); direction: ltr; }
+.readable-page h3 { font: 600 .7rem var(--font-ui); color: var(--ink-soft); margin: 1.5rem 0 .9rem; text-align: start; }
+.readable-page p { font-size: 1.45rem; line-height: 1.8; margin: 0 0 1.15rem; text-align: right; }
+.readable-page .w { cursor: pointer; }
+.readable-page .hl { background: var(--hl); border-radius: .15rem; }
+.readable-page section + section { border-top: 1px solid var(--paper-edge); padding-top: .5rem; }
+@media (max-width: 700px) { .readable-page p { font-size: 1.5rem; line-height: 1.9; } .reading-layout { align-self: stretch; } .reading-layout button { flex: 1; } }
