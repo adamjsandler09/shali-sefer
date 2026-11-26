@@ -2745,6 +2745,7 @@
     }
 
     function edit(c) {
+      app.classList.remove("kt-fit");
       app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Charts</span></button>
           <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
           ${c._ro ? `<span class="ch-ref">${esc(c.ref || "")}</span>` : `<button class="ch-ref ch-attach" data-attach title="Which text this chart belongs to">${c.ref ? esc(c.ref) : "Attach to a text"}</button>`}<span class="sp"></span>
@@ -2947,6 +2948,7 @@
     function home() {
       clearRead();
       const all = kIndex();
+      app.classList.toggle("kt-fit", all.length < 5);   // a short list: the window is only as tall as what is in it
       const when = (t) => { const d = Math.round((Date.now() - t) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : d + " days ago"; };
       app.innerHTML = `<div class="ch-h"><div class="ch-hd"><h2>Kuntresim <span class="he kt-he">קונטרסים</span></h2><small>Your own booklets: sources, charts and notes for a sugya, in your order.</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-home"><div class="ch-in">
@@ -2970,6 +2972,7 @@
             : it.t === "div" ? `<input class="kb-div" value="${esc(it.title || "")}" placeholder="Section title, e.g. שיטת רש״י" aria-label="Section title">`
             : `<b>${esc((it.text || "").slice(0, 80) || "Notes page")}</b><small>Notes</small>`}</span>
           <span class="kb-ctl"><button data-up ${i ? "" : "disabled"} aria-label="Move up">↑</button><button data-down ${i < k.items.length - 1 ? "" : "disabled"} aria-label="Move down">↓</button><button data-rm aria-label="Remove">×</button></span></li>`;
+      app.classList.remove("kt-fit");
       app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
           <input class="ch-title" placeholder="Name this kuntres" value="${esc(k.title)}" aria-label="Kuntres name"><span class="sp"></span>
           <button class="ch-act pri" data-read ${k.items.length ? "" : "disabled"}>Read</button><button class="ch-act" data-pdf ${k.items.length ? "" : "disabled"}>Export PDF</button><button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
@@ -3029,6 +3032,7 @@
       let i = Math.max(0, Math.min(at, k.items.length - 1));
       const draw = () => {
         const it = k.items[i];
+        app.classList.remove("kt-fit");
         app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
             <div class="kr-t"><b>${esc(k.title || "Untitled kuntres")}</b><small>${k._ro ? `Shared with you${k._by ? " by " + esc(k._by) : ""}` : `${i + 1} of ${k.items.length}`}</small></div><span class="sp"></span>
             <select class="kr-toc" aria-label="Contents">${k.items.map((x, j) => `<option value="${j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(x.t === "div" ? x.title || "Section" : x.t === "source" ? x.ref : x.t === "chart" ? (store.get("chart:" + x.chartId, null) || x.chart || {}).title || "Chart" : (x.text || "Notes").slice(0, 40))}</option>`).join("")}</select>
