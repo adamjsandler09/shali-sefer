@@ -850,7 +850,8 @@ body, .app, .home, .reader.mk, .bar, .reader.mk .mk-top { background: var(--bg);
 .gl-fold { border: 0; background: none; width: 30px; height: 26px; display: inline-grid; place-items: center; color: var(--ink-soft, var(--muted)); margin-inline-start: 4px; flex: none; }
 .gl-fold svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; transition: transform .18s; transform: rotate(180deg); }
 .gloss.folded .gl-fold svg { transform: none; }
-.gloss.folded > :not(.gl-meta) { display: none; }
+@media (max-width: 1000px) { .gloss.folded > :not(.gl-meta) { display: none; } }
+@media (min-width: 1001px) { .gl-fold { display: none !important; } } /* the side panel has room: the translation never folds there */
 .gloss.folded .gl-meta { margin-bottom: 0; }
 
 /* collapsed options take the sugya tags with them: the dock is just the translation strip and the Connections row */
@@ -1674,3 +1675,27 @@ html:root[data-paper="dark"] .gloss .ttext .g { color: var(--muted) !important; 
 @media (max-width: 700px) { .readable-page p { font-size: 1.5rem; line-height: 1.9; } .reading-layout { align-self: stretch; } .reading-layout button { flex: 1; } }
 /* dark mode: the space between highlighted words matches the words (it kept the light-theme pink) */
 html:root[data-paper="dark"] .gap.hl, html:root[data-paper="dark"] .reader.mk .gap.hl { background: #7a3a48 !important; }
+
+/* Readable / Sefer view lives in the reading settings, under Page Display */
+.mk-settings .reading-layout { margin-top: 8px; display: inline-flex; flex-wrap: wrap; align-self: auto; }
+.mk-settings .reading-layout button { min-height: 1.9rem; padding: 0 .7rem; font-size: .72rem; flex: none; }
+
+/* reading settings in the narrow side panel (wide screens): restacked, no scrollbars */
+@media (min-width: 1001px) {
+  .mk-settings { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; overflow: visible !important; gap: 14px 10px !important; padding: 14px !important; }
+  .mk-settings > * { border: 0 !important; padding: 0 !important; min-width: 0; }
+  .mk-settings > :nth-child(2) { grid-column: 1 / -1; order: -1; padding-bottom: 12px !important; border-bottom: 1px solid var(--line) !important; }
+  .mk-settings .levels { width: 100%; }
+}
+/* setting labels follow the theme (a fixed dark wine was unreadable in dark mode) */
+.mk-settings .st { color: var(--muted) !important; }
+html:root[data-paper="dark"] :is(.mk-settings .sb button, .mk-settings .levels button) { color: var(--text); border-color: var(--line-2); }
+
+/* one continuous highlight band: solid color, square edges, and a hairline overlap so no seams show between words and spaces */
+.reader.mk :is(.w.hl, .gap.hl) { background: #ecd1ca !important; box-shadow: 0 0 0 .75px #ecd1ca !important; border-radius: 0 !important; }
+html:root[data-paper="dark"] .reader.mk :is(.w.hl, .gap.hl) { background: #7a3a48 !important; box-shadow: 0 0 0 .75px #7a3a48 !important; }
+
+/* the sefer's name is never cut off: it wraps (and a long one steps down a size) instead of ending in "…" */
+.mk-title { min-width: 0; }
+.mk-title .he, .mk-title small { white-space: normal !important; text-overflow: clip !important; overflow: visible !important; overflow-wrap: anywhere; line-height: 1.15; }
+.mk-title .he { font-size: clamp(1.05rem, 2.2vw, 1.35rem); }
