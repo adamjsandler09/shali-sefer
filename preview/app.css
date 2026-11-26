@@ -1819,3 +1819,40 @@ html:root[data-paper="dark"] .home :is(.shelf-row, .shelf) { background: linear-
 html:root[data-paper="dark"] .home :is(.shelf-row, .shelf) .he { color: #d98a97 !important; }
 @media (max-width: 700px) { .home :is(.shelf-row, .shelf) { min-height: 112px; padding: 14px 14px 14px 26px !important; } .home :is(.shelf-row, .shelf) .he { font-size: 26px !important; } }
 .home :is(.shelf-row, .shelf) .he { order: 0 !important; } .home :is(.shelf-row, .shelf) :is(.t, strong) { order: 1 !important; } .home :is(.shelf-row, .shelf) .d { order: 2 !important; }
+
+/* Translation card in a narrow column (phone landscape side panel, small windows): the count never breaks,
+   the Line / Word / Select tabs get their own row instead of being clipped, and a short screen scrolls the panel
+   rather than cutting the English off at the bottom. */
+.reader.mk .gloss { container: gloss / inline-size; }
+.gl-pos { white-space: nowrap; }
+@container gloss (max-width: 360px) {
+  .gl-meta { display: flex !important; flex-wrap: wrap; row-gap: .35rem; }
+  .gl-meta > .sp { display: none; }
+  .gl-src { flex: 1 1 auto; grid-column: auto; }
+  .gl-pos { margin-left: auto; margin-right: 0; grid-column: auto; }
+  .gl-fold { grid-column: auto; grid-row: auto; }
+  .gl-unit { order: 9; flex: 1 0 100%; display: flex; width: auto; grid-column: auto; grid-row: auto; }
+  .gl-unit button { flex: 1; }
+}
+@media (orientation: landscape) and (max-height: 560px) {
+  .reader.mk .mk-dock { overflow-y: auto; min-height: 0; overscroll-behavior: contain; }
+}
+/* Phone held sideways: the reader's top bar is one row (title between the page arrows and the reading modes), so the
+   page and the translation get the height. */
+@media (orientation: landscape) and (max-height: 560px) and (min-width: 600px) {
+  .reader.mk .mk-top { flex-wrap: nowrap !important; min-height: 0 !important; height: auto !important; padding-block: .3rem !important; }
+  .reader.mk .mk-title { order: 0 !important; flex: 1 1 0 !important; min-width: 0 !important; padding: 0 .5rem !important; overflow: hidden; }
+  .reader.mk .mk-top > :is(.modes, .pg-nav, .mk-ic) { flex-shrink: 0; }
+  .reader.mk .mk-top > .more-toggle { position: static !important; }
+  .reader.mk .mk-title .workspace-kicker { display: none; }
+  .reader.mk .mk-top > .mk-ic[data-act="home"] { position: static !important; }
+}
+/* Kuntresim window with little in it: as tall as its content, not a tall empty box; the new-kuntres row spans the width */
+@media (min-width: 701px) {
+  .ch-app.kt-app.kt-fit { height: auto; max-height: 100%; width: min(760px, 100%); }
+  .ch-app.kt-app.kt-fit .ch-home { flex: none; }
+  .kt-app .kt-start { max-width: none; }
+}
+/* shelves without descriptions: a compact volume, Hebrew name above the English, nothing empty underneath */
+.home :is(.shelf-row, .shelf) { min-height: 0 !important; grid-template-rows: auto auto !important; align-content: center; padding-block: 18px !important; }
+.home :is(.shelf-row, .shelf) .d { display: none !important; }
