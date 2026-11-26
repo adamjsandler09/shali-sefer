@@ -1711,3 +1711,62 @@ html:root[data-paper="dark"] .reader.mk :is(.w.hl, .gap.hl) { background: #7a3a4
 .cha-err { color: var(--accent); font-size: 13px; margin: 8px 0 0; }
 @media (max-width: 760px) { .ch-attach { max-width: 130px; } }
 @media (max-width: 760px) { .ch-h .ch-attach { display: inline-block !important; } }
+
+/* ===================== Kuntres (a user's own booklet of sources, charts and notes) ===================== */
+.kt-he { font-family: "Otzar Taamey Frank", serif; color: var(--muted); font-weight: 400; font-size: .85em; margin-inline-start: 6px; }
+.kt-start { max-width: 620px; }
+.kt-card { padding-inline-start: 0; overflow: hidden; }
+.kt-spine { width: 10px; align-self: stretch; background: #4a1f26; border-radius: 12px 0 0 12px; flex: none; }
+.gl-addk { border: 1px solid var(--line-2); background: transparent; color: var(--accent); font: 600 11px var(--font-ui); padding: 3px 9px; border-radius: 999px; margin-inline-start: 6px; white-space: nowrap; }
+.gl-addk:hover { background: var(--accent-soft); }
+.kp { width: min(540px, 100%); }
+.kp-src { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 12px; background: var(--surface-2); }
+.kp-src .he { font-family: "Otzar Taamey Frank", serif; font-size: 17px; line-height: 1.5; }
+.kp-src small { color: var(--muted); font-size: 12px; }
+.kp-list { display: grid; gap: 6px; margin-bottom: 12px; max-height: 46vh; overflow-y: auto; }
+.kp-list button { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; align-items: center; text-align: start; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px; font: 14px var(--font-ui); color: var(--text); }
+.kp-list button > b, .kp-list button > small { grid-column: 2; }
+.kp-list button > .ch-th { grid-row: 1 / span 2; width: 56px; }
+.kp-list button small { color: var(--muted); font-size: 12px; }
+.kp-list button:hover { border-color: var(--accent); }
+.kb { display: grid; gap: 14px; max-width: 860px; width: 100%; margin: 0 auto; }
+.kb-add { display: grid; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.kb-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.kb-btns button { border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 12px var(--font-ui); padding: 7px 12px; border-radius: 9px; }
+.kb-tip { margin: 0; font-size: 12px; color: var(--muted); }
+.kb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.kb-it { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; cursor: pointer; }
+.kb-it:hover { border-color: var(--line-2); }
+.kb-n { width: 26px; height: 26px; border-radius: 50%; background: #4a1f26; color: #fff; display: grid; place-items: center; font: 700 11px var(--font-ui); }
+.kb-b { display: grid; gap: 2px; min-width: 0; }
+.kb-b b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.kb-b b.he { font-family: "Otzar Taamey Frank", serif; font-size: 17px; font-weight: 400; text-align: right; }
+.kb-b small { color: var(--muted); font-size: 12px; }
+.kb-div { border: 0; border-bottom: 1px dashed var(--line-2); background: transparent; font: 600 15px var(--font-ui); color: var(--accent); padding: 4px 2px; width: 100%; }
+.kb-div:focus { outline: none; border-bottom-color: var(--accent); }
+.kb-it.kb-div { background: var(--surface-2); }
+.kb-ctl { display: flex; gap: 4px; }
+.kb-ctl button { width: 28px; height: 28px; border: 1px solid var(--line); background: transparent; border-radius: 8px; color: var(--muted); }
+.kb-ctl button:disabled { opacity: .35; }
+.kr-t { display: grid; line-height: 1.2; min-width: 0; } .kr-t b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .kr-t small { color: var(--muted); font-size: 12px; }
+.kr-toc { max-width: 220px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--surface); color: var(--text); font: 13px var(--font-ui); padding: 6px 8px; }
+.kr-page { flex: 1; min-height: 0; overflow-y: auto; padding: 22px; display: flex; justify-content: center; }
+.kr-src, .kr-note, .kr-chart { width: 100%; max-width: 820px; background: var(--paper, #fffdf8); border: 1px solid var(--line); border-radius: 16px; padding: 22px 26px; box-shadow: 0 10px 30px rgba(74, 31, 38, .07); align-self: flex-start; }
+.kr-src header { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 10px; margin-bottom: 14px; font: 600 13px var(--font-ui); color: var(--muted); }
+.kr-he { font-family: "Otzar Taamey Frank", serif; font-size: 23px; line-height: 1.75; color: var(--ink, var(--text)); text-align: justify; }
+.kr-en { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line-2); font-family: var(--font-en, Georgia, serif); font-size: 17px; line-height: 1.6; color: var(--text); }
+.kr-div { align-self: center; text-align: center; padding: 60px 20px; }
+.kr-div .he { font-family: "Otzar Taamey Frank", serif; font-size: 40px; color: var(--accent); border-bottom: 2px solid var(--accent); padding: 0 18px 10px; }
+.kr-note { min-height: 50vh; font-size: 17px; line-height: 1.65; white-space: pre-wrap; outline: none; font-family: var(--font-ui); }
+.kr-chart { max-width: 1100px; padding: 14px; }
+.kr-ch-h { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; } .kr-ch-h small { color: var(--muted); } .kr-ch-h .linkish { margin-inline-start: auto; }
+.kr-ch-b { min-height: 420px; padding: 0; }
+.kr-ch-b .chb { grid-template-columns: 1fr; } .kr-ch-b .chw-main { display: block; }
+.kr-nav { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 10px; border-top: 1px solid var(--line); background: var(--surface); flex: none; }
+.kr-nav button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); background: var(--surface); color: var(--accent); font: 600 14px var(--font-ui); padding: 8px 16px; border-radius: 999px; }
+.kr-nav button:disabled { opacity: .35; }
+.kr-nav button svg { width: 16px; height: 16px; }
+.kr-at { font: 600 13px var(--font-ui); color: var(--muted); min-width: 60px; text-align: center; }
+@media (max-width: 760px) { .kr-toc { max-width: 120px; } .kr-page { padding: 12px; } .kr-src, .kr-note { padding: 16px; } .kr-he { font-size: 20px; } .kb-it { grid-template-columns: 26px minmax(0, 1fr); } .kb-ctl { grid-column: 1 / -1; justify-content: flex-end; } }
+@media print { .kp-print .kp-pg { break-after: page; padding: 10px 0; } .kp-print .kp-pg h2 { font-size: 15px; color: #7b6957; border-bottom: 1px solid #d3c3a5; padding-bottom: 6px; } .kp-print .kp-div { display: grid; place-items: center; min-height: 60vh; } .kp-print .kp-div h1 { font-family: "Otzar Taamey Frank", serif; font-size: 42px; color: #7a1f2b; } }
+html:root[data-paper="dark"] :is(.kr-src, .kr-note, .kr-chart) { background: var(--surface) !important; }

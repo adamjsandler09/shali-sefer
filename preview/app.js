@@ -1299,6 +1299,7 @@
       <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
       <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
       <button class="icon-btn" data-act="charts" title="My charts">${ICON.chart}<span class="lbl">${L("Charts", "תרשימים")}</span></button>
+      <button class="icon-btn" data-act="kuntres" title="My kuntresim">${ICON.book}<span class="lbl">${L("Kuntres", "קונטרס")}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
@@ -1322,6 +1323,7 @@
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "zmanim") showZmanim();
       if (a === "charts") showCharts();
+      if (a === "kuntres") showKuntres();
       if (a === "account") accountMenu();
       if (a === "lang") { const order = ["both", "en", "he"]; store.set("ui", order[(order.indexOf(uiLang()) + 1) % 3]); applyUi(); render(); }
       if (a === "paper") { const d = document.documentElement; d.dataset.paper = d.dataset.paper === "dark" ? "" : "dark"; store.set("paper", d.dataset.paper); }
@@ -1604,7 +1606,7 @@
       </div>
       <div class="mk-dock"><div class="inspector-title"><span>Translation</span><small>Stay with the meaning.</small></div>
         <div class="gloss${state.glFold ? " folded" : ""}" ${state.translate ? "" : "hidden"}>
-          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
+          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-addk" data-addk title="Add this to a kuntres">+ Kuntres</button><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
           <div class="gl-row">
             <div class="gl-nav">
               <button class="gl-next" data-step="1" aria-label="Next phrase" title="Next phrase (←)">${ICON.left}</button>
@@ -1643,6 +1645,7 @@
       const rm = e.target.closest("[data-rmode]");
       if (rm) { state.mode = rm.dataset.rmode; state.translate = state.mode !== "he"; store.set("mode", state.mode); store.set("translate", state.translate); rerender(); return; }
       const ep = e.target.closest(".enp"); if (ep) { state.stream = ep.dataset.s; state.idx = +ep.dataset.i; showPhrase(); return; }
+      if (e.target.closest("[data-addk]")) { kAddCurrent(); return; }
       if (e.target.closest("[data-glfold]")) { state.glFold = !state.glFold; store.set("glFold", state.glFold); const g = e.target.closest(".gloss"); g.classList.toggle("folded", state.glFold); e.target.closest("[data-glfold]").setAttribute("aria-expanded", String(!state.glFold)); return; }
       if (e.target.closest("[data-edit]")) { suggestEdit(); return; }
       const md = e.target.closest("[data-mode]"); if (md) { state.tagMode = md.dataset.mode; state.pendingTag = null; store.set("tagMode", state.tagMode); rerender(); return; }
@@ -1674,6 +1677,7 @@
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
       if (a === "charts") showCharts();
+      if (a === "kuntres") showKuntres();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
       if (a === "undo") ink.undo();
       if (a === "ink") { state.showInk = !state.showInk; rerender(); }
@@ -2579,6 +2583,7 @@
     if (parts[0] === "contents" && parts[1]) { state.view = "toc"; state.tocTitle = parts[1]; return render(); }
     if (parts[0] === "topics") { state.view = "topics"; state.topic = parts[1] || ""; return render(); }
     if (parts[0] === "search" && parts[1]) { state.view = "search"; state.q = parts[1]; state.qCat = qp.get("in") || ""; return render(); }
+    if (parts[0] === "kuntres" && parts[1]) { if (state.view !== "home") { state.view = "home"; render(); } openSharedKuntres(parts[1]); return; }
     if (parts[0] === "chart" && parts[1]) { if (state.view !== "home") { state.view = "home"; render(); } openSharedChart(parts[1]); return; }
     if (parts[0] === "read" && parts[1]) {
       const cur = state.book?.pages[state.book.page]?.sub || "";
@@ -2852,6 +2857,252 @@
       c._ro = true; c._by = v.by || "";
       showCharts(c);
     } catch (e) { console.warn(e); toast("Couldn't open that shared chart."); }
+  }
+
+
+  // =====================================================================
+  // Kuntres (קונטרס): a bound booklet a user puts together for a sugya — sources, charts, notes and section
+  // dividers in their own order, read page by page like a sefer. Saved to the account like charts:
+  // "kuntresim" = index [{id,title,count,updated}], "kuntres:<id>" = {id,title,items:[…],updated,shareId?}
+  // items: {id,t:"source",ref,he,en,at?} | {id,t:"chart",chartId,chart?} | {id,t:"note",text} | {id,t:"div",title}
+  // =====================================================================
+  const kIndex = () => store.get("kuntresim", []);
+  let kSaveT = 0;
+  function kSave(k) {
+    if (k._ro) return;
+    k.updated = Date.now();
+    clearTimeout(kSaveT);
+    kSaveT = setTimeout(() => {
+      store.set("kuntres:" + k.id, k);
+      store.set("kuntresim", [{ id: k.id, title: k.title, count: k.items.length, updated: k.updated }, ...kIndex().filter((x) => x.id !== k.id)]);
+    }, 300);
+  }
+  const kNew = (title) => ({ id: chUid(), title: title || "", items: [], updated: Date.now() });
+  const kTypeName = { source: "Source", chart: "Chart", note: "Notes", div: "Section" };
+
+  // the reader's current line → a source item (the whole segment the line belongs to, Hebrew and English)
+  function kCurrentSource() {
+    const b = state.book; if (!b) return null;
+    const page = b.pages[b.page], list = page.streams[state.stream] || [], p = list[state.idx]; if (!p) return null;
+    const same = list.map((q, i) => [q, i]).filter(([q]) => q.key === p.key);
+    const he = same.map(([q]) => q.he).join(" ");
+    const en = same.map(([q]) => stripTags(q.literal || q.html || "")).filter(Boolean).join(" ");
+    const src = STREAM_NAME[state.stream] || p.src || "";
+    const where = page.sub || page.ref || "";
+    return { id: chUid(), t: "source", ref: (src && src !== "Gemara" && src !== "Pasuk" ? src + " · " : "") + where, he, en, at: { sub: page.sub, stream: state.stream, idx: same[0][1] } };
+  }
+
+  // "Add to kuntres" from the reader: pick which kuntres (or start one)
+  function kAddCurrent() {
+    const item = kCurrentSource(); if (!item) return toast("Pick a line first.");
+    document.querySelector(".kp-bg")?.remove();
+    const list = kIndex();
+    const m = h(`<div class="modal-bg kp-bg"><div class="modal kp" role="dialog" aria-label="Add to a kuntres">
+      <div class="zm-h"><h2>Add to a kuntres <span class="he">קונטרס</span></h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="kp-src"><div class="he" dir="rtl">${esc(item.he.slice(0, 160))}${item.he.length > 160 ? "…" : ""}</div><small>${esc(item.ref)}</small></div>
+      ${list.length ? `<div class="kp-list">${list.map((x) => `<button data-to="${x.id}"><b>${esc(x.title || "Untitled kuntres")}</b><small>${x.count || 0} pages</small></button>`).join("")}</div>` : ""}
+      <form class="chs-row kp-new"><input name="t" placeholder="${list.length ? "Or start a new kuntres…" : "Name your first kuntres"}" aria-label="New kuntres name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
+    </div></div>`);
+    const put = (k) => { k.items.push(item); kSave(k); m.remove(); toast(`Added to ${k.title || "your kuntres"}`); };
+    m.onclick = (e) => {
+      if (e.target === m || e.target.closest("[data-close]")) return m.remove();
+      const to = e.target.closest("[data-to]"); if (to) { const k = store.get("kuntres:" + to.dataset.to, null); if (k) put(k); else toast("That kuntres isn't on this device yet."); }
+    };
+    m.onsubmit = (e) => { e.preventDefault(); put(kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled kuntres")); };
+    document.body.appendChild(m);
+  }
+
+  function showKuntres(open) {
+    document.querySelector(".kt-bg")?.remove();
+    const m = h(`<div class="modal-bg ch-bg kt-bg"><div class="ch-app kt-app" role="dialog" aria-label="Kuntres"></div></div>`);
+    const app = $(".kt-app", m), close = () => m.remove();
+    m.addEventListener("click", (e) => { if (e.target === m) close(); });
+    document.body.appendChild(m);
+
+    const clearRead = () => { app.onchange = app.onkeydown = app.onpointerdown = app.onpointerup = null; };
+    function home() {
+      clearRead();
+      const all = kIndex();
+      const when = (t) => { const d = Math.round((Date.now() - t) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : d + " days ago"; };
+      app.innerHTML = `<div class="ch-h"><div class="ch-hd"><h2>Kuntresim <span class="he kt-he">קונטרסים</span></h2><small>Your own booklets: sources, charts and notes for a sugya, in your order.</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="ch-home"><div class="ch-in">
+          <form class="chs-row kt-start"><input name="t" placeholder="Name a new kuntres, e.g. בא במחתרת" aria-label="New kuntres name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
+          ${all.length ? `<div class="ch-sec">My kuntresim</div><div class="ch-list">${all.map((x) => `<button class="ch-saved kt-card" data-open="${x.id}"><span class="kt-spine"></span><span class="ch-st"><b>${esc(x.title || "Untitled kuntres")}</b><small>${x.count || 0} pages · ${when(x.updated)}</small></span></button>`).join("")}</div>`
+            : `<p class="ch-empty">Start a kuntres here, or press <b>+ Kuntres</b> under any line while you learn to collect it.</p>`}
+        </div></div>`;
+      app.onclick = (e) => {
+        if (e.target.closest("[data-close]")) return close();
+        const o = e.target.closest("[data-open]"); if (o) { const k = store.get("kuntres:" + o.dataset.open, null); if (k) read(k, 0); else toast("That kuntres isn't on this device yet."); }
+      };
+      app.onsubmit = (e) => { e.preventDefault(); const k = kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled kuntres"); kSave(k); build(k); };
+    }
+
+    // ----- build: the pages in order; add, reorder, remove -----
+    function build(k) {
+      clearRead();
+      const row = (it, i) => `<li class="kb-it kb-${it.t}" data-i="${i}"><span class="kb-n">${i + 1}</span>
+          <span class="kb-b">${it.t === "source" ? `<b class="he" dir="rtl">${esc((it.he || "").slice(0, 90))}${(it.he || "").length > 90 ? "…" : ""}</b><small>${esc(it.ref)}</small>`
+            : it.t === "chart" ? `<b>${esc((store.get("chart:" + it.chartId, null) || it.chart || {}).title || "Untitled chart")}</b><small>Chart</small>`
+            : it.t === "div" ? `<input class="kb-div" value="${esc(it.title || "")}" placeholder="Section title, e.g. שיטת רש״י" aria-label="Section title">`
+            : `<b>${esc((it.text || "").slice(0, 80) || "Notes page")}</b><small>Notes</small>`}</span>
+          <span class="kb-ctl"><button data-up ${i ? "" : "disabled"} aria-label="Move up">↑</button><button data-down ${i < k.items.length - 1 ? "" : "disabled"} aria-label="Move down">↓</button><button data-rm aria-label="Remove">×</button></span></li>`;
+      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
+          <input class="ch-title" placeholder="Name this kuntres" value="${esc(k.title)}" aria-label="Kuntres name"><span class="sp"></span>
+          <button class="ch-act pri" data-read ${k.items.length ? "" : "disabled"}>Read</button><button class="ch-act" data-pdf ${k.items.length ? "" : "disabled"}>Export PDF</button><button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="ch-body"><div class="kb">
+          <div class="kb-add"><span class="ch-sec">Add a page</span>
+            <form class="chs-row kb-ref"><input name="ref" placeholder="Any source by reference, e.g. Rashi on Bava Kamma 24b:1" aria-label="Source reference" autocomplete="off"><button class="btn-red" type="submit">Add source</button></form>
+            <div class="kb-btns"><button data-add-chart>+ Chart</button><button data-add-note>+ Notes page</button><button data-add-div>+ Section divider</button></div>
+            <p class="kb-tip">Lines from the Gemara, Rashi, Tosafot or any sefer: press <b>+ Kuntres</b> under the line while you learn.</p>
+          </div>
+          ${k.items.length ? `<ol class="kb-list">${k.items.map(row).join("")}</ol>` : `<p class="ch-empty">No pages yet.</p>`}
+        </div></div>`;
+      $(".ch-title", app).oninput = (e) => { k.title = e.target.value; kSave(k); };
+      app.oninput = (e) => { const d = e.target.closest(".kb-div"); if (d) { k.items[+d.closest(".kb-it").dataset.i].title = d.value; kSave(k); } };
+      app.onclick = (e) => {
+        if (e.target.closest("[data-close]")) return close();
+        if (e.target.closest("[data-home]")) return home();
+        if (e.target.closest("[data-read]")) return read(k, 0);
+        if (e.target.closest("[data-pdf]")) return kExport(k);
+        if (e.target.closest("[data-share]")) return kShare(k);
+        if (e.target.closest("[data-del]")) { if (confirm("Delete this kuntres? Its charts stay in your charts. This can't be undone.")) { store.set("kuntresim", kIndex().filter((x) => x.id !== k.id)); store.set("kuntres:" + k.id, null); home(); } return; }
+        if (e.target.closest("[data-add-note]")) { k.items.push({ id: chUid(), t: "note", text: "" }); kSave(k); return read(k, k.items.length - 1); }
+        if (e.target.closest("[data-add-div]")) { k.items.push({ id: chUid(), t: "div", title: "" }); kSave(k); build(k); app.querySelector(".kb-it:last-child .kb-div")?.focus(); return; }
+        if (e.target.closest("[data-add-chart]")) return pickChart(k);
+        const li = e.target.closest(".kb-it"); if (!li) return; const i = +li.dataset.i;
+        if (e.target.closest("[data-up]")) { [k.items[i - 1], k.items[i]] = [k.items[i], k.items[i - 1]]; kSave(k); return build(k); }
+        if (e.target.closest("[data-down]")) { [k.items[i + 1], k.items[i]] = [k.items[i], k.items[i + 1]]; kSave(k); return build(k); }
+        if (e.target.closest("[data-rm]")) { k.items.splice(i, 1); kSave(k); return build(k); }
+        if (!e.target.closest("input")) read(k, i);
+      };
+      app.onsubmit = async (e) => {
+        e.preventDefault();
+        const q = String(new FormData(e.target).get("ref") || "").trim(); if (!q) return;
+        try {
+          const n = await sget(`/api/name/${encodeURIComponent(q)}`);
+          if (!n?.is_ref) return toast("That isn't a reference we can find.");
+          const g = await stext(n.ref || q, null, "best");
+          const flat2 = (x) => (Array.isArray(x) ? x.flatMap(flat2) : x ? [x] : []);
+          k.items.push({ id: chUid(), t: "source", ref: g.ref || n.ref || q, he: flat2(g.he).map(stripTags).join(" "), en: flat2(g.en).map(stripTags).join(" ") });
+          kSave(k); build(k);
+        } catch { toast("Couldn't load that source (offline?)."); }
+      };
+    }
+    function pickChart(k) {
+      const charts = chIndex();
+      if (!charts.length) return toast("Make a chart first (Charts), then add it here.");
+      const box = h(`<div class="modal-bg kc-bg"><div class="modal kp" role="dialog" aria-label="Add a chart"><div class="zm-h"><h2>Add a chart</h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+        <div class="kp-list">${charts.map((c) => `<button data-c="${c.id}"><span class="ch-th sm">${CH_THUMB[c.kind] || ""}</span><b>${esc(c.title || "Untitled chart")}</b><small>${esc(CH_KINDS[c.kind]?.[0] || "")}${c.ref ? " · " + esc(c.ref) : ""}</small></button>`).join("")}</div></div></div>`);
+      box.onclick = (e) => {
+        if (e.target === box || e.target.closest("[data-close]")) return box.remove();
+        const c = e.target.closest("[data-c]"); if (c) { k.items.push({ id: chUid(), t: "chart", chartId: c.dataset.c }); kSave(k); box.remove(); build(k); }
+      };
+      document.body.appendChild(box);
+    }
+
+    // ----- read: one page at a time, like a sefer -----
+    function read(k, at) {
+      let i = Math.max(0, Math.min(at, k.items.length - 1));
+      const draw = () => {
+        const it = k.items[i];
+        app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
+            <div class="kr-t"><b>${esc(k.title || "Untitled kuntres")}</b><small>${k._ro ? `Shared with you${k._by ? " by " + esc(k._by) : ""}` : `${i + 1} of ${k.items.length}`}</small></div><span class="sp"></span>
+            <select class="kr-toc" aria-label="Contents">${k.items.map((x, j) => `<option value="${j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(x.t === "div" ? x.title || "Section" : x.t === "source" ? x.ref : x.t === "chart" ? (store.get("chart:" + x.chartId, null) || x.chart || {}).title || "Chart" : (x.text || "Notes").slice(0, 40))}</option>`).join("")}</select>
+            ${k._ro ? `<button class="ch-act pri" data-copy>Save a copy</button>` : `<button class="ch-act" data-build>Edit pages</button>`}<button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+          <div class="kr-page" dir="ltr"></div>
+          <div class="kr-nav"><button data-next ${i < k.items.length - 1 ? "" : "disabled"}>${ICON.left}<span>Next</span></button><span class="kr-at">${i + 1} / ${k.items.length}</span><button data-prev ${i ? "" : "disabled"}><span>Previous</span>${ICON.right}</button></div>`;
+        const pg = $(".kr-page", app);
+        if (!it) { pg.innerHTML = `<p class="ch-empty">This kuntres has no pages yet.</p>`; return; }
+        if (it.t === "source") {
+          pg.innerHTML = `<article class="kr-src"><header><span>${esc(it.ref)}</span>${it.at && !k._ro ? `<button class="linkish" data-go>Open in the reader</button>` : ""}</header>
+            <div class="kr-he he" dir="rtl">${esc(it.he)}</div>${it.en ? `<div class="kr-en">${esc(it.en)}</div>` : ""}</article>`;
+        } else if (it.t === "div") {
+          pg.innerHTML = `<div class="kr-div"><span class="he" dir="auto">${esc(it.title || "Section")}</span></div>`;
+        } else if (it.t === "note") {
+          pg.innerHTML = `<div class="kr-note" ${k._ro ? "" : 'contenteditable="true"'} dir="auto" data-ph="Write your notes for this page">${esc(it.text || "")}</div>`;
+          const n = $(".kr-note", pg); n.oninput = () => { it.text = n.innerText; kSave(k); };
+          if (!it.text && !k._ro) setTimeout(() => n.focus(), 30);
+        } else if (it.t === "chart") {
+          const c = it.chart || store.get("chart:" + it.chartId, null);
+          if (!c) { pg.innerHTML = `<p class="ch-empty">This chart isn't on this device yet (or was deleted).</p>`; return; }
+          const view = JSON.parse(JSON.stringify(c)); view._ro = true;
+          pg.innerHTML = `<div class="kr-chart"><div class="kr-ch-h"><b>${esc(c.title || "Untitled chart")}</b><small>${esc(CH_KINDS[c.kind]?.[0] || "")}</small>${k._ro ? "" : `<button class="linkish" data-editchart>Edit this chart</button>`}</div><div class="kr-ch-b ch-body"></div></div>`;
+          const b = $(".kr-ch-b", pg);
+          (c.kind === "whiteboard" ? chWhiteboard : c.kind === "board" ? chBoard : c.kind === "flow" ? chFlow : chTable)(b, view);
+          b.querySelectorAll(".chw-tools, .chb-pal, .chb-tools, .cht-tools, .chf-ft, .chf-ty, .chw-pal").forEach((x) => x.remove());
+          b.querySelectorAll("[contenteditable]").forEach((x) => x.removeAttribute("contenteditable"));
+        }
+      };
+      draw();
+      app.onclick = (e) => {
+        if (e.target.closest("[data-close]")) return close();
+        if (e.target.closest("[data-home]")) return home();
+        if (e.target.closest("[data-build]")) return build(k);
+        if (e.target.closest("[data-next]")) { i = Math.min(k.items.length - 1, i + 1); return draw(); }
+        if (e.target.closest("[data-prev]")) { i = Math.max(0, i - 1); return draw(); }
+        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(k)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); kSave(n); toast("Saved to your kuntresim"); return read(n, i); }
+        if (e.target.closest("[data-editchart]")) { const it = k.items[i]; close(); return showCharts(it.chartId); }
+        if (e.target.closest("[data-go]")) { const a = k.items[i].at; close(); location.hash = `#/read/${encodeURIComponent(a.sub)}?at=${a.stream}.${a.idx}`; }
+      };
+      app.onchange = (e) => { if (e.target.matches(".kr-toc")) { i = +e.target.value; draw(); } };
+      app.onkeydown = (e) => { if (e.target.closest("[contenteditable],input,select")) return; if (e.key === "ArrowLeft" && i < k.items.length - 1) { i++; draw(); } if (e.key === "ArrowRight" && i > 0) { i--; draw(); } };
+      app.tabIndex = -1; app.focus();
+      // swipe like a sefer: drag right for the next page
+      let sx = null;
+      app.onpointerdown = (e) => { if (e.pointerType !== "mouse" && !e.target.closest("[contenteditable],.kr-chart")) sx = e.clientX; };
+      app.onpointerup = (e) => { if (sx === null) return; const dx = e.clientX - sx; sx = null; if (dx > 60 && i < k.items.length - 1) { i++; draw(); } else if (dx < -60 && i > 0) { i--; draw(); } };
+    }
+
+    if (open && typeof open === "object") read(open, 0);
+    else { const k = open && store.get("kuntres:" + open, null); k ? read(k, 0) : home(); }
+  }
+
+  // ---------- kuntres → PDF: every page in order, one per printed page ----------
+  function kExport(k) {
+    document.querySelector(".ch-print")?.remove();
+    const pages = k.items.map((it) => {
+      if (it.t === "source") return `<section class="kp-pg"><h2>${esc(it.ref)}</h2><div class="kr-he he" dir="rtl">${esc(it.he)}</div>${it.en ? `<div class="kr-en">${esc(it.en)}</div>` : ""}</section>`;
+      if (it.t === "div") return `<section class="kp-pg kp-div"><h1 dir="auto">${esc(it.title || "Section")}</h1></section>`;
+      if (it.t === "note") return `<section class="kp-pg"><div class="kr-note" dir="auto">${esc(it.text || "")}</div></section>`;
+      const c = it.chart || store.get("chart:" + it.chartId, null); if (!c) return "";
+      const holder = document.createElement("div"); holder.className = "ch-body"; const view = JSON.parse(JSON.stringify(c)); view._ro = true;
+      document.body.appendChild(holder); holder.style.cssText = "position:absolute;left:-9999px;width:1000px";
+      (c.kind === "whiteboard" ? chWhiteboard : c.kind === "board" ? chBoard : c.kind === "flow" ? chFlow : chTable)(holder, view);
+      holder.querySelectorAll(".chw-tools, .chb-pal, .chb-tools, .cht-tools, .chf-ft, .chf-ty, .chw-pal").forEach((x) => x.remove());
+      const html = holder.innerHTML; holder.remove();
+      return `<section class="kp-pg"><h2>${esc(c.title || "Chart")}</h2><div class="kp-chart ch-body" style="width:1000px;zoom:.9">${html}</div></section>`;
+    }).join("");
+    const out = h(`<div class="ch-print kp-print"><header><h1>${esc(k.title || "Kuntres")}</h1><small>Otzar Shalhevet</small></header>${pages}</div>`);
+    document.body.appendChild(out);
+    document.documentElement.classList.add("printing-chart");
+    const done = () => { document.documentElement.classList.remove("printing-chart"); out.remove(); removeEventListener("afterprint", done); };
+    addEventListener("afterprint", done);
+    setTimeout(() => window.print(), 80);
+  }
+
+  // ---------- share a kuntres: a read-only copy (charts included) anyone with the link can open and save ----------
+  async function kShare(k) {
+    await cloud.ready;
+    if (!cloud.user) { toast("Sign in to share."); return signIn(); }
+    const { doc, setDoc } = cloud.fs;
+    const id = k.shareId || (k.shareId = chUid() + chUid());
+    const snap = JSON.parse(JSON.stringify(k)); delete snap.shareId;
+    snap.items.forEach((it) => { if (it.t === "chart" && !it.chart) { const c = store.get("chart:" + it.chartId, null); if (c) it.chart = c; } });
+    try { await setDoc(doc(cloud.db, "shares", id), { owner: cloud.user.uid, by: cloud.user.displayName || "", title: k.title || "", kind: "kuntres", chart: JSON.stringify(snap), at: Date.now() }); }
+    catch (e) { console.warn(e); toast("Couldn't share right now."); return; }
+    kSave(k);
+    const url = location.origin + location.pathname + "#/kuntres/" + id;
+    try { await navigator.clipboard.writeText(url); toast("Link copied — anyone with it can read this kuntres"); } catch { prompt("Copy this link:", url); }
+  }
+  async function openSharedKuntres(id) {
+    await cloud.ready;
+    if (!cloud.db) return toast("Opening a shared kuntres needs an internet connection.");
+    try {
+      const d = await cloud.fs.getDoc(cloud.fs.doc(cloud.db, "shares", id));
+      if (!d.exists()) return toast("That shared kuntres isn't available anymore.");
+      const v = d.data(), k = JSON.parse(v.chart); k._ro = true; k._by = v.by || "";
+      showKuntres(k);
+    } catch (e) { console.warn(e); toast("Couldn't open that shared kuntres."); }
   }
 
   // ---------- blank whiteboard: draw and write freely (strokes and text are saved as shapes, so they stay sharp) ----------
