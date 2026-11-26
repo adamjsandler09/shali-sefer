@@ -1636,3 +1636,20 @@ html:root[data-paper="dark"] .cht > * { color: var(--text); }
 html:root[data-paper="dark"] :is(.ttext, .gloss .ttext, .gl-he, .gloss .gl-he, .t-he, .tile .t-he, .pg-nav button, .pg-nav .pg-at) { color: var(--text) !important; }
 html:root[data-paper="dark"] :is(.gl-src, .pg-nav .pg-at) { color: var(--accent-hi) !important; }
 html:root[data-paper="dark"] .gloss .ttext .g { color: var(--muted) !important; }
+
+/* whiteboard: parts and table blocks on the board */
+.chw-main { flex: 1; min-height: 0; display: flex; gap: 12px; }
+.chw-main .chw-pal { width: 220px; flex: none; }
+.chw-main .chw-pal[hidden] { display: none; }
+.chw-main .chw-stage { flex: 1; min-width: 0; }
+.chw-board .chb-it { z-index: 2; }
+.chw-board .chb-pc .chi { width: 4.2cqw; height: 4.2cqw; min-width: 34px; min-height: 34px; }
+.chw-tbl { background: #fffdf8; border: 1px solid var(--line-2); border-radius: 10px; box-shadow: 0 6px 16px rgba(74, 31, 38, .08); padding: 4px; }
+.chw-grip { display: block; text-align: center; font-size: 12px; color: var(--muted); cursor: grab; line-height: 1; padding: 2px 0 4px; letter-spacing: 2px; }
+.chw-tg { display: grid; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.chw-tg > div { min-height: 30px; padding: 5px 8px; border-inline-start: 1px solid var(--line); border-top: 1px solid var(--line); font-family: "Otzar Taamey Frank", serif; font-size: 16px; text-align: center; color: #1d1913; cursor: text; }
+.chw-tg > div.h { background: #4a1f26; color: #f3e6dc; border-top: 0; }
+.chw-tb { display: none; gap: 4px; padding-top: 4px; }
+.chw-tbl.sel .chw-tb, .chw-tbl:focus-within .chw-tb { display: flex; }
+.chw-tb button { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; font: 600 10.5px var(--font-ui); padding: 3px 6px; color: var(--text); }
+@media (max-width: 760px) { .chw-main { flex-direction: column; } .chw-main .chw-pal { width: auto; max-height: 30dvh; } }

@@ -2822,6 +2822,7 @@
   // ---------- blank whiteboard: draw and write freely (strokes and text are saved as shapes, so they stay sharp) ----------
   function chWhiteboard(body, c) {
     const W = c.wb || (c.wb = { strokes: [], texts: [] });
+    W.items ||= [];
     const COLS = [["#1d1913", "Black"], ["#7a1f2b", "Maroon"], ["#2456a6", "Blue"], ["#2f7d6d", "Green"]];
     let col = COLS[0][0], wid = 4, tool = "pen";
     const undo = [];
@@ -2833,9 +2834,15 @@
         <span class="dv"></span>
         <button data-tool="pen" class="on">Marker</button><button data-tool="text">Text</button><button data-tool="erase">Eraser</button>
         <span class="sp"></span>
-        <button data-a="undo">Undo</button><button data-a="clear">Clear</button>
+        <button data-a="parts" class="chw-parts-btn">+ Parts</button><button data-a="undo">Undo</button><button data-a="clear">Clear</button>
       </div>
-      <div class="chw-stage"><div class="chw-board"><svg class="chw-svg" viewBox="0 0 1600 1000" preserveAspectRatio="none"></svg></div></div>
+      <div class="chw-main">
+        <aside class="chb-pal chw-pal" hidden>${CH_PAL.map(([t, l]) => `<div class="chb-sec">${t}</div><div class="chb-grid">${l.map(([k, n]) => `<button data-add="${k}">${k === "zone" ? '<span class="chb-zi"></span>' : CH_IC[k]}<span>${n}</span></button>`).join("")}</div>`).join("")}
+          <div class="chb-sec">Blocks</div><div class="chb-row"><button data-add="note">Note</button><button data-add="tbl">Table</button></div>
+          <div class="chb-sec">Rulings</div><div class="chb-row">${CH_RULES.map((r) => `<button class="he" data-rule="${r}">${r}</button>`).join("")}</div>
+          <p class="chb-hint">Tap a part to place it. Drag it anywhere; tap its label to rename it. The eraser removes a part.</p></aside>
+        <div class="chw-stage"><div class="chw-board"><svg class="chw-svg" viewBox="0 0 1600 1000" preserveAspectRatio="none"></svg></div></div>
+      </div>
     </div>`;
     const board = $(".chw-board", body), svg = $(".chw-svg", body);
     const save = () => chSave(c);
@@ -2848,9 +2855,37 @@
     };
     function draw() {
       svg.innerHTML = W.strokes.map((s) => `<path d="${dOf(s.p)}" stroke="${s.c}" stroke-width="${s.w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join("");
-      board.querySelectorAll(".chw-tx").forEach((n) => n.remove());
+      board.querySelectorAll(".chw-tx, .chb-it").forEach((n) => n.remove());
+      W.items.slice().sort((a, b) => (a.t === "zone" ? -1 : 0) - (b.t === "zone" ? -1 : 0)).forEach((it) => board.insertAdjacentHTML("beforeend", wbItem(it)));
       W.texts.forEach((t) => board.insertAdjacentHTML("beforeend", `<div class="chw-tx" data-id="${t.id}" contenteditable="true" spellcheck="false" dir="auto" style="left:${t.x / 16}%;top:${t.y / 10}%;color:${t.c};font-size:${t.s}cqw">${esc(t.t)}</div>`));
     }
+    function wbItem(it) {
+      const lab = (ph) => `<div class="chb-lab" contenteditable="true" spellcheck="false" data-ph="${ph}">${esc(it.label || "")}</div>`;
+      const pos = `left:${it.x}%;top:${it.y}%`;
+      if (it.t === "zone") return `<div class="chb-it chb-zone" data-id="${it.id}" style="${pos};width:${it.w}%;height:${it.h}%">${lab("Label")}<span class="chb-rs" data-rs></span></div>`;
+      if (it.t === "note") return `<div class="chb-it chb-note" data-id="${it.id}" style="${pos}">${lab("Write a note")}</div>`;
+      if (it.t === "rule") return `<div class="chb-it chb-rule" data-id="${it.id}" style="${pos}"><div class="chb-lab he" contenteditable="true" spellcheck="false">${esc(it.label)}</div></div>`;
+      if (it.t === "tbl") return `<div class="chb-it chw-tbl" data-id="${it.id}" style="${pos}"><span class="chw-grip" title="Drag">⠿</span><div class="chw-tg" dir="rtl" style="grid-template-columns:repeat(${it.cells[0].length},minmax(72px,auto))">${it.cells.map((r, ri) => r.map((x, ci) => `<div class="${ri ? "" : "h"}" contenteditable="true" spellcheck="false" data-r="${ri}" data-ci="${ci}">${esc(x)}</div>`).join("")).join("")}</div><div class="chw-tb"><button data-tb="row">+ Row</button><button data-tb="col">+ Column</button><button data-tb="-row">− Row</button><button data-tb="-col">− Column</button></div></div>`;
+      return `<div class="chb-it chb-pc" data-id="${it.id}" style="${pos}">${CH_IC[it.icon] || ""}${lab("Label")}</div>`;
+    }
+    const pal = $(".chw-pal", body);
+    pal.onclick = (e) => {
+      const a = e.target.closest("[data-add]"), r = e.target.closest("[data-rule]"); if (!a && !r) return;
+      const k = a?.dataset.add, n = W.items.length;
+      const base = { id: chUid(), x: 10 + (n % 5) * 16, y: 12 + (Math.floor(n / 5) % 4) * 20 };
+      const it = r ? { ...base, t: "rule", label: r.dataset.rule } : k === "zone" ? { ...base, t: "zone", label: "", w: 30, h: 36 } : k === "note" ? { ...base, t: "note", label: "" } : k === "tbl" ? { ...base, t: "tbl", cells: [["", ""], ["", ""], ["", ""]] } : { ...base, t: "pc", icon: k, label: "" };
+      W.items.push(it); undo.push({ t: "it", id: it.id }); draw(); save();
+    };
+    board.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-tb]"); if (!b) return;
+      const it = W.items.find((x) => x.id === b.closest(".chb-it").dataset.id); if (!it) return;
+      const k = b.dataset.tb, C = it.cells;
+      if (k === "row") C.push(C[0].map(() => ""));
+      if (k === "col") C.forEach((r) => r.push(""));
+      if (k === "-row" && C.length > 1) C.pop();
+      if (k === "-col" && C[0].length > 1) C.forEach((r) => r.pop());
+      draw(); save();
+    });
     const pt = (e) => { const r = board.getBoundingClientRect(); return [Math.round((e.clientX - r.left) / r.width * 1600), Math.round((e.clientY - r.top) / r.height * 1000)]; };
     body.querySelector(".chw-tools").onclick = (e) => {
       const b = e.target.closest("button"); if (!b) return;
@@ -2858,18 +2893,44 @@
       if (b.dataset.col) { col = b.dataset.col; grp("[data-col]"); if (tool === "erase") { tool = "pen"; body.querySelectorAll("[data-tool]").forEach((x) => x.classList.toggle("on", x.dataset.tool === "pen")); } }
       if (b.dataset.w) { wid = +b.dataset.w; grp("[data-w]"); }
       if (b.dataset.tool) { tool = b.dataset.tool; grp("[data-tool]"); board.dataset.tool = tool; }
+      if (b.dataset.a === "parts") { pal.hidden = !pal.hidden; b.classList.toggle("on", !pal.hidden); return; }
       if (b.dataset.a === "undo") {
         const u = undo.pop(); if (!u) return;
+        if (u.t === "it") W.items = W.items.filter((x) => x.id !== u.id);
+        if (u.t === "itdel") W.items.splice(u.i, 0, u.it);
         if (u.t === "s") W.strokes.pop();
         if (u.t === "del") W.strokes.splice(u.i, 0, u.s);
         if (u.t === "tx") W.texts = W.texts.filter((x) => x.id !== u.id);
-        if (u.t === "clear") { W.strokes = u.s; W.texts = u.x; }
+        if (u.t === "clear") { W.strokes = u.s; W.texts = u.x; W.items = u.i || []; }
         draw(); save();
       }
-      if (b.dataset.a === "clear" && (W.strokes.length || W.texts.length) && confirm("Clear the whole whiteboard?")) { undo.push({ t: "clear", s: W.strokes, x: W.texts }); W.strokes = []; W.texts = []; draw(); save(); }
+      if (b.dataset.a === "clear" && (W.strokes.length || W.texts.length || W.items.length) && confirm("Clear the whole whiteboard?")) { undo.push({ t: "clear", s: W.strokes, x: W.texts, i: W.items }); W.strokes = []; W.texts = []; W.items = []; draw(); save(); }
     };
     board.addEventListener("pointerdown", (e) => {
       if (e.target.closest(".chw-tx")) return;
+      const pn = e.target.closest(".chb-it");
+      if (pn) {
+        const it = W.items.find((x) => x.id === pn.dataset.id); if (!it) return;
+        if (tool === "erase") { const i = W.items.indexOf(it); W.items.splice(i, 1); undo.push({ t: "itdel", it, i }); draw(); save(); e.preventDefault(); return; }
+        if (e.target.closest("[data-tb]")) return;
+        const editing = e.target.closest("[contenteditable]");
+        if (editing && document.activeElement === editing) return;
+        const rs = e.target.closest("[data-rs]"), r = board.getBoundingClientRect(), sx = e.clientX, sy = e.clientY, ox = it.x, oy = it.y, ow = it.w, oh = it.h;
+        let moved = false;
+        board.querySelectorAll(".chb-it.sel").forEach((n) => n.classList.remove("sel")); pn.classList.add("sel");
+        const mv = (ev) => {
+          if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 4) return;
+          if (!moved) { moved = true; document.activeElement?.blur?.(); }
+          const dx = (ev.clientX - sx) / r.width * 100, dy = (ev.clientY - sy) / r.height * 100;
+          if (rs) { it.w = Math.max(6, ow + dx); it.h = Math.max(6, oh + dy); pn.style.width = it.w + "%"; pn.style.height = it.h + "%"; }
+          else { it.x = Math.min(97, Math.max(-3, ox + dx)); it.y = Math.min(95, Math.max(-3, oy + dy)); pn.style.left = it.x + "%"; pn.style.top = it.y + "%"; }
+        };
+        const up = () => { board.removeEventListener("pointermove", mv); board.removeEventListener("pointerup", up); if (moved) save(); else if (editing) editing.focus(); };
+        board.setPointerCapture(e.pointerId); board.addEventListener("pointermove", mv); board.addEventListener("pointerup", up);
+        if (!editing) e.preventDefault();
+        return;
+      }
+      board.querySelectorAll(".chb-it.sel").forEach((n) => n.classList.remove("sel"));
       if (e.button > 0) return;
       e.preventDefault();
       document.activeElement?.blur?.();
@@ -2899,6 +2960,12 @@
       };
       const up = () => { board.removeEventListener("pointermove", mv); board.removeEventListener("pointerup", up); W.strokes.push(s); undo.push({ t: "s" }); save(); };
       board.addEventListener("pointermove", mv); board.addEventListener("pointerup", up);
+    });
+    board.addEventListener("input", (e) => {
+      const pn = e.target.closest(".chb-it"); if (!pn) return;
+      const it = W.items.find((x) => x.id === pn.dataset.id); if (!it) return;
+      if (e.target.dataset.r !== undefined) it.cells[+e.target.dataset.r][+e.target.dataset.ci] = e.target.textContent; else it.label = e.target.textContent;
+      save();
     });
     board.addEventListener("input", (e) => { const n = e.target.closest(".chw-tx"); if (!n) return; const t = W.texts.find((x) => x.id === n.dataset.id); if (t) { t.t = n.textContent; save(); } });
     board.addEventListener("focusout", (e) => { const n = e.target.closest(".chw-tx"); if (n && !n.textContent.trim()) { W.texts = W.texts.filter((x) => x.id !== n.dataset.id); n.remove(); save(); } });
