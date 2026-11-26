@@ -1602,7 +1602,7 @@
     const el = h(`<div class="reader mk ${state.layout === "readable" ? "readable" : "full-daf"}">
       <div class="mk-top">
         <button class="mk-ic" data-act="home" title="Library">${ICON.book}</button>
-        <div class="pg-nav"><button data-act="prev" aria-label="Previous page">${ICON.left}<span>Previous</span></button><button class="pg-at" data-act="contents" title="Contents" dir="rtl">${esc(page.short || "")}</button><button data-act="next" aria-label="Next page"><span>Next</span>${ICON.right}</button></div>
+        <div class="pg-nav"><button data-act="next" aria-label="Next page">${ICON.left}<span>Next</span></button><button class="pg-at" data-act="contents" title="Contents" dir="rtl">${esc(page.short || "")}</button><button data-act="prev" aria-label="Previous page"><span>Previous</span>${ICON.right}</button></div>
         <div class="mk-title"><span class="workspace-kicker">OTZAR · STUDY</span><span class="he">${page.title}</span><small>${esc(page.sub)}</small></div>
         <span class="sp"></span>
         <div class="modes" role="radiogroup" aria-label="Reading mode">${[["he", "עברית", "Hebrew only"], ["both", "עב׳ · Eng", "Hebrew with the translation of the current line"], ["en", "English", "The translation only"]].map(([m, l, t]) => `<button data-rmode="${m}" role="radio" aria-checked="${state.mode === m}" title="${t}" class="${state.mode === m ? "on" : ""}">${l}</button>`).join("")}</div>
