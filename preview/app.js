@@ -1640,6 +1640,7 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const lay = e.target.closest("[data-layout]"); if (lay) { state.layout = lay.dataset.layout; store.set("layout", state.layout); rerender(); return; }
+      if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
       const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; state.sel = null; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
@@ -1852,12 +1853,25 @@
     }).join(" ");
     const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = words.map((w) => w.textContent.trim()).join(" ");
     const posEl = document.querySelector(".gl-pos"); if (posEl) posEl.textContent = `${words.length} word${words.length > 1 ? "s" : ""}`;
-    const row = (p, en) => `<span class="sw"><span class="he" dir="rtl">${esc(p.he)}</span><span class="sw-en">${en}</span></span>`;
-    t.classList.add("open");
-    t.innerHTML = `<div class="sel-flow">${flow.trim() ? esc(flow.trim().replace(/\s+([,.;:?!])/g, "$1")) : `<span class="g">…</span>`}</div><div class="sel-words">${picks.map((p, k) => row(p, p.en.length ? esc(p.en.map((x) => x.tk.w.replace(/[,.;:?!]+$/, "")).join(" ")) : `<span class="g" data-dict="${k}">…</span>`)).join("")}</div>`;
-    // words the passage's translation doesn't cover: the dictionary's first sense
-    const ref = page.sub || "";
-    picks.forEach((p, k) => { if (p.en.length) return; lookupWord(heForm(p.he), ref).then((ents) => { const el = t.querySelector(`[data-dict="${k}"]`); if (el) el.textContent = ents[0] ? ents[0].def.split(/[;,.]/)[0].slice(0, 40) : "—"; }); });
+    // shown like a line: the selected Hebrew above (gl-he), the English as one plain sentence below
+    t.classList.remove("open");
+    t.style.fontSize = 20 * state.tSize + "px";
+    // which lines the selection touches: across lines, or most of one line, it reads as those lines English;
+    // a short piece inside one line gets just its own words, when the word matches cover most of it
+    const idxs = [...new Set(words.map((w) => wordPos(w)).filter((q) => q && strm === page.streams[q.stream]).map((q) => q.idx))].sort((x, y) => x - y);
+    const lineEn = idxs.map((k) => strm[k]?.literal || stripTags(strm[k]?.html || "")).filter(Boolean).join(" ");
+    const one = idxs.length === 1 ? strm[idxs[0]] : null, part = one && words.length < (one.to - one.from) * 0.7;
+    const covered = picks.filter((p) => p.en.length).length;
+    if (part && flow.trim() && covered >= Math.ceil(picks.length * 0.6)) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
+    if (lineEn) { t.textContent = lineEn; return; }
+    if (flow.trim()) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
+    // nothing in the passage translation covers these words: the dictionary's first sense of each, in order
+    t.innerHTML = `<span class="g">…</span>`;
+    const ref = page.sub || "", heNow = words.map((w) => w.textContent.trim()).join(" ");
+    Promise.all(picks.map((p) => lookupWord(heForm(p.he), ref).then((ents) => (ents[0] ? ents[0].def.split(/[;,.]/)[0].trim().slice(0, 40) : "")).catch(() => ""))).then((gl) => {
+      if (document.querySelector(".gl-he")?.textContent !== heNow) return;   // the selection changed meanwhile
+      t.textContent = gl.filter(Boolean).join(" ") || "—";
+    });
   }
 
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
