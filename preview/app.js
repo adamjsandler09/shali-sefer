@@ -1171,7 +1171,7 @@
         else streams.other.push(...u.stream);
       });
       const vs = units.map((u) => u.v);
-      return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}–${Math.max(...vs) + 1}`, short: `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
+      return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}${Math.max(...vs) > Math.min(...vs) ? "–" + (Math.max(...vs) + 1) : ""}`, short: `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
     });
     applyOurs(pages, D.ours);
     return { pages, next: D.next, prev: D.prev };
@@ -1254,7 +1254,7 @@
     }
     linkCatchwords(state.book.pages);
     const pg = state.book.pages[state.book.page];
-    const recent = store.get("recent", []).filter((x) => x.ref !== ref);
+    const recent = store.get("recent", []).filter((x) => x.ref !== ref && x.sub !== pg.sub);
     store.set("recent", [{ ref, title: pg.title, sub: pg.sub }, ...recent].slice(0, 8));
     state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
     document.querySelectorAll("[data-toast]").forEach(n=>n.remove());
@@ -1312,13 +1312,14 @@
     external: '<svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>',
     close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
     kuntres: '<svg viewBox="0 0 24 24"><path d="M3 5.5c2.8-1.2 6-1.1 9 .8 3-1.9 6.2-2 9-.8v13c-2.8-1.2-6-1.1-9 .8-3-1.9-6.2-2-9-.8z"/><path d="M12 6.3v13"/></svg>',
+    dict: '<svg viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><circle cx="11.5" cy="9.5" r="2.6"/><path d="M13.4 11.4l2.3 2.3"/></svg>',
     chart: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9.5 4v16"/></svg>',
   };
 
   function render() {
     const root = $("#app");
     root.innerHTML = "";
-    const bar = h(`<header class="bar">
+    const bar = h(`<header class="bar"><div class="pane-grip bar-grip" data-grip="bar" title="Drag to resize · double-click to collapse" aria-hidden="true"></div>
       <button class="brand" data-act="home" title="Home"><span class="mark">א</span><span class="name">Otzar Shalhevet</span><span class="brand-he">אוצר שלהבת</span></button>
       <span class="sp"></span>
       <button class="icon-btn" data-act="library">${ICON.book}<span class="lbl">${L("Library", "ספרייה")}</span></button>
@@ -1326,6 +1327,7 @@
       <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
       <button class="icon-btn" data-act="charts" title="My charts">${ICON.chart}<span class="lbl">${L("Charts", "תרשימים")}</span></button>
       <button class="icon-btn" data-act="kuntres" title="My kuntresim">${ICON.kuntres}<span class="lbl">${L("Kuntres", "קונטרס")}</span></button>
+      <button class="icon-btn" data-act="dict" title="Jastrow dictionary">${ICON.dict}<span class="lbl">${L("Dictionary", "מילון")}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
       <button class="icon-btn" data-act="paper" title="Paper: light / dark">${ICON.moon}<span class="lbl">${L("Page", "דף")}</span></button>
@@ -1348,6 +1350,7 @@
       if (a === "library") { state.view = "library"; state.libPath = []; render(); }
       if (a === "topics") { state.view = "topics"; state.topic = ""; render(); }
       if (a === "zmanim") showZmanim();
+      if (a === "dict") showDictionary();
       if (a === "charts") showCharts();
       if (a === "kuntres") showKuntres();
       if (a === "account") accountMenu();
@@ -1360,7 +1363,7 @@
   function homeView() {
     let heDate = "";
     try { heDate = new Intl.DateTimeFormat("he-u-ca-hebrew", { day: "numeric", month: "long", year: "numeric" }).format(new Date()); } catch { /* old browser */ }
-    const recent = store.get("recent", []);
+    const recent = store.get("recent", []).map((x) => ({ ...x, sub: String(x.sub || "").replace(/(\d+):(\d+)–\2(?!\d)/, "$1:$2") })).filter((x, i, a) => a.findIndex((y) => y.sub === x.sub && y.title === x.title) === i);
     const shelves = (DATA.shelves || []).filter((s) => s.cat !== "Kabbalah"); // no Kabbalah on the site
     const el = h(`<div class="home"><div class="home-in home2">
       <header class="lib-head"><span class="lib-he" lang="he" dir="rtl">אוצר שלהבת</span><span class="lib-en">Otzar Shalhevet</span></header><section class="find">
@@ -1612,6 +1615,7 @@
         <button class="mk-ic more-toggle" data-act="more" aria-label="More reading tools" aria-expanded="false">${ICON.more}</button><button class="mk-ic ${isSaved() ? "on" : ""}" data-act="save" title="${isSaved() ? "Saved" : "Save this text"}">${ICON.bookmark}</button>
         <button class="mk-ic" data-act="charts" title="My charts">${ICON.chart}</button>
         <button class="mk-ic" data-act="zmanim" title="Zemanim">${ICON.clock}</button>
+        <button class="mk-ic" data-act="dict" title="Jastrow dictionary">${ICON.dict}</button>
         <button class="mk-ic ${state.pen ? "on" : ""}" data-act="pen" title="Write with Apple Pencil">${ICON.pen}</button>
         <button class="mk-ic ${state.showInk ? "" : "on"}" data-act="ink" title="Show or hide my writing">${ICON.eye}</button>
         <button class="mk-ic" data-act="paper" title="Light or dark page">${ICON.moon}</button>
@@ -1630,6 +1634,7 @@
           <button data-act="next" aria-label="Next page">${ICON.down}</button>
         </div>
       </div>
+      <div class="pane-grip dock-grip" data-grip="dock" title="Drag to resize · double-click to hide" aria-hidden="true"><button class="dock-tab" data-dockopen>Translation</button></div>
       <div class="mk-dock"><div class="inspector-title"><span>Translation</span><small>Stay with the meaning.</small></div>
         <div class="gloss${state.glFold ? " folded" : ""}" ${state.translate ? "" : "hidden"}>
           <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-addk" data-addk title="Add this line to a kuntres" aria-label="Add this line to a kuntres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H18v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H18v-3"/><path d="M11.5 7.5v6M8.5 10.5h6"/></svg></button><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
@@ -1665,6 +1670,7 @@
     </div>`);
     el.addEventListener("click", (e) => {
       const lay = e.target.closest("[data-layout]"); if (lay) { state.layout = lay.dataset.layout; store.set("layout", state.layout); rerender(); return; }
+      if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
       const un = e.target.closest("[data-unit]"); if (un) { state.unit = un.dataset.unit; state.wi = 0; state.sel = null; store.set("unit", state.unit); document.querySelectorAll("[data-unit]").forEach((b) => b.classList.toggle("on", b.dataset.unit === state.unit)); showPhrase(); return; }
@@ -1702,6 +1708,7 @@
       if (a === "pen") { state.layout = "daf"; state.pen = !state.pen; rerender(); }
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
+      if (a === "dict") showDictionary();
       if (a === "charts") showCharts();
       if (a === "kuntres") showKuntres();
       if (a === "finger") { state.fingerDraw = !state.fingerDraw; store.set("fingerDraw", state.fingerDraw); refreshTools(el); }
@@ -1877,12 +1884,25 @@
     }).join(" ");
     const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = words.map((w) => w.textContent.trim()).join(" ");
     const posEl = document.querySelector(".gl-pos"); if (posEl) posEl.textContent = `${words.length} word${words.length > 1 ? "s" : ""}`;
-    const row = (p, en) => `<span class="sw"><span class="he" dir="rtl">${esc(p.he)}</span><span class="sw-en">${en}</span></span>`;
-    t.classList.add("open");
-    t.innerHTML = `<div class="sel-flow">${flow.trim() ? esc(flow.trim().replace(/\s+([,.;:?!])/g, "$1")) : `<span class="g">…</span>`}</div><div class="sel-words">${picks.map((p, k) => row(p, p.en.length ? esc(p.en.map((x) => x.tk.w.replace(/[,.;:?!]+$/, "")).join(" ")) : `<span class="g" data-dict="${k}">…</span>`)).join("")}</div>`;
-    // words the passage's translation doesn't cover: the dictionary's first sense
-    const ref = page.sub || "";
-    picks.forEach((p, k) => { if (p.en.length) return; lookupWord(heForm(p.he), ref).then((ents) => { const el = t.querySelector(`[data-dict="${k}"]`); if (el) el.textContent = ents[0] ? ents[0].def.split(/[;,.]/)[0].slice(0, 40) : "—"; }); });
+    // shown like a line: the selected Hebrew above (gl-he), the English as one plain sentence below
+    t.classList.remove("open");
+    t.style.fontSize = 20 * state.tSize + "px";
+    // which lines the selection touches: across lines, or most of one line, it reads as those lines English;
+    // a short piece inside one line gets just its own words, when the word matches cover most of it
+    const idxs = [...new Set(words.map((w) => wordPos(w)).filter((q) => q && strm === page.streams[q.stream]).map((q) => q.idx))].sort((x, y) => x - y);
+    const lineEn = idxs.map((k) => strm[k]?.literal || stripTags(strm[k]?.html || "")).filter(Boolean).join(" ");
+    const one = idxs.length === 1 ? strm[idxs[0]] : null, part = one && words.length < (one.to - one.from) * 0.7;
+    const covered = picks.filter((p) => p.en.length).length;
+    if (part && flow.trim() && covered >= Math.ceil(picks.length * 0.6)) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
+    if (lineEn) { t.textContent = lineEn; return; }
+    if (flow.trim()) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
+    // nothing in the passage translation covers these words: the dictionary's first sense of each, in order
+    t.innerHTML = `<span class="g">…</span>`;
+    const ref = page.sub || "", heNow = words.map((w) => w.textContent.trim()).join(" ");
+    Promise.all(picks.map((p) => lookupWord(heForm(p.he), ref).then((ents) => (ents[0] ? ents[0].def.split(/[;,.]/)[0].trim().slice(0, 40) : "")).catch(() => ""))).then((gl) => {
+      if (document.querySelector(".gl-he")?.textContent !== heNow) return;   // the selection changed meanwhile
+      t.textContent = gl.filter(Boolean).join(" ") || "—";
+    });
   }
 
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
@@ -2525,6 +2545,119 @@
   const zmQuery = (l) => (l.zip ? `zip=${enc(l.zip)}` : `latitude=${l.lat}&longitude=${l.lon}&tzid=${enc(l.tzid)}`);
   const hhmm = (iso) => { const m = /T(\d\d):(\d\d)/.exec(iso || ""); if (!m) return "–"; const h = +m[1]; return `${h % 12 || 12}:${m[2]} ${h < 12 ? "AM" : "PM"}`; };
   const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  // ---------- resizable panes (wide screens): drag the sidebar's or the translation panel's edge; drag it small to collapse ----------
+  const PANES_KEY = "otzar:panes";
+  const panes = (() => { try { return JSON.parse(localStorage.getItem(PANES_KEY)) || {}; } catch { return {}; } })();
+  function applyPanes() {
+    const r = document.documentElement, rem = parseFloat(getComputedStyle(r).fontSize) || 16;
+    r.classList.toggle("bar-mini", !!panes.barMini);
+    r.classList.toggle("dock-off", !!panes.dockOff);
+    if (panes.barW) r.style.setProperty("--bar-w", panes.barW / rem + "rem"); else r.style.removeProperty("--bar-w");
+    if (panes.dockW) r.style.setProperty("--dock-w", panes.dockW / rem + "rem"); else r.style.removeProperty("--dock-w");
+  }
+  const savePanes = () => { try { localStorage.setItem(PANES_KEY, JSON.stringify(panes)); } catch { /* private mode: this session only */ } };
+  applyPanes();
+  document.addEventListener("pointerdown", (e) => {
+    const g = e.target.closest("[data-grip]"); if (!g || e.target.closest("[data-dockopen]") || innerWidth < 1100) return;
+    e.preventDefault();
+    const which = g.dataset.grip, x0 = e.clientX;
+    const el = which === "bar" ? document.querySelector(".app > .bar") : document.querySelector(".reader.mk > .mk-dock");
+    const w0 = which === "dock" && panes.dockOff ? 0 : el ? el.getBoundingClientRect().width : 0;
+    document.documentElement.classList.add("pane-dragging");
+    try { g.setPointerCapture(e.pointerId); } catch { /* no capture: moves still reach the grip while over it */ }
+    const move = (ev) => {
+      const w = w0 + (which === "bar" ? 1 : -1) * (ev.clientX - x0);
+      if (which === "bar") {
+        panes.barMini = w < 150; panes.barW = panes.barMini ? 0 : Math.max(190, Math.min(340, w));
+      } else {
+        panes.dockOff = w < 190; panes.dockW = panes.dockOff ? panes.dockW : Math.max(260, Math.min(innerWidth * 0.55, w));
+      }
+      applyPanes();
+    };
+    const up = () => { g.removeEventListener("pointermove", move); document.documentElement.classList.remove("pane-dragging"); savePanes(); };
+    g.addEventListener("pointermove", move);
+    g.addEventListener("pointerup", up, { once: true });
+    g.addEventListener("pointercancel", up, { once: true });
+  });
+  document.addEventListener("dblclick", (e) => {
+    const g = e.target.closest("[data-grip]"); if (!g) return;
+    if (g.dataset.grip === "bar") panes.barMini = !panes.barMini; else panes.dockOff = !panes.dockOff;
+    applyPanes(); savePanes();
+  });
+  document.addEventListener("click", (e) => { if (e.target.closest("[data-dockopen]")) { panes.dockOff = false; applyPanes(); savePanes(); } });
+
+  // ---------- Jastrow dictionary: type a word, pick from the headwords, read the whole entry ----------
+  const NIK = /[\u0591-\u05C7]/g;
+  function jasHtml(html) {
+    // Sefaria's entry html → safe html: links to texts open them here, links to other Jastrow entries open those entries
+    const doc = new DOMParser().parseFromString(`<div>${html || ""}</div>`, "text/html");
+    const walk = (node) => [...node.childNodes].map((c) => {
+      if (c.nodeType === 3) return esc(c.textContent);
+      if (c.nodeType !== 1) return "";
+      const inner = walk(c), tag = c.tagName.toLowerCase(), ref = c.getAttribute("data-ref");
+      if (tag === "a" && ref) {
+        const jm = /^Jastrow, (.+?)(?: [IVX]+)?(?: \d+)?$/.exec(ref);
+        return jm ? `<button class="dj-x he" data-dgo="${esc(jm[1].replace(NIK, ""))}">${inner}</button>` : `<button class="dj-ref" data-ref="${esc(ref)}">${inner}</button>`;
+      }
+      if (["b", "strong", "i", "em", "sup", "sub"].includes(tag)) return `<${tag}>${inner}</${tag}>`;
+      return inner;
+    }).join("");
+    return walk(doc.body.firstChild);
+  }
+  function jasSenses(list, depth = 0) {
+    const items = (list || []).map((x) => {
+      const head = [x.number ? `<b class="dj-n">${esc(x.number)}</b>` : "", x.form ? `<i>${esc(x.form)}</i>` : "", x.grammar?.binyan_form ? `<i>${esc([].concat(x.grammar.binyan_form).join(", "))}</i>` : "", x.definition ? jasHtml(x.definition) : ""].filter(Boolean).join(" ");
+      const sub = x.senses?.length ? jasSenses(x.senses, depth + 1) : "";
+      return head || sub ? `<li>${head}${sub}</li>` : "";
+    }).join("");
+    return items ? `<ol class="dj-senses d${depth}">${items}</ol>` : "";
+  }
+  function showDictionary(word) {
+    document.querySelector(".dj-bg")?.remove();
+    const m = h(`<div class="modal-bg ch-bg dj-bg"><div class="ch-app dj-app" role="dialog" aria-label="Jastrow dictionary">
+      <div class="ch-h"><div class="ch-hd"><h2>Dictionary <span class="he">מילון</span></h2><small>Jastrow</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="dj-body"><form class="chs-row dj-search"><input name="q" dir="rtl" placeholder="חפש מילה" aria-label="Word" autocomplete="off" spellcheck="false"><button class="btn-red" type="submit" aria-label="Look up">Look up</button></form>
+      <div class="dj-sugg" role="listbox"></div><div class="dj-out"></div></div></div></div>`);
+    const app = $(".dj-app", m), input = $("input", m), sugg = $(".dj-sugg", m), out = $(".dj-out", m);
+    const close = () => m.remove();
+    m.addEventListener("click", (e) => { if (e.target === m) close(); });
+    document.addEventListener("keydown", function k(e) { if (!m.isConnected) return document.removeEventListener("keydown", k); if (e.key === "Escape") close(); });
+    document.body.appendChild(m);
+    let seq = 0, tmr = 0;
+    const clean = (q) => q.replace(NIK, "").replace(/[^\u05D0-\u05EA'"׳״ ]/g, "").replace(/[״"]/g, "").trim();
+    async function suggest(q) {
+      const my = ++seq, w = clean(q);
+      if (!w) { sugg.innerHTML = ""; return; }
+      const list = await sget(`/api/words/completion/${encodeURIComponent(w)}/Jastrow Dictionary`).catch(() => []);
+      if (my !== seq) return;
+      sugg.innerHTML = (Array.isArray(list) ? list : []).slice(0, 12).map(([key, voc]) => `<button class="dj-s he" data-dgo="${esc(key.replace(/ [IVX]+$/, ""))}">${esc(voc || key)}</button>`).join("");
+    }
+    async function lookup(q) {
+      const w = clean(q); if (!w) return;
+      const my = ++seq; sugg.innerHTML = "";
+      out.innerHTML = `<p class="dj-hint">Looking up ${esc(w)}…</p>`;
+      const forms = [w]; let x = w; while (/^[ובהלמכשד]/.test(x) && x.length > 2) { x = x.slice(1); forms.push(x); }
+      let ents = [];
+      for (const f of forms) {
+        const list = await sget(`/api/words/${encodeURIComponent(f)}?never_split=1`).catch(() => []);
+        ents = (Array.isArray(list) ? list : []).filter((e) => /Jastrow/i.test(e.parent_lexicon || ""));
+        if (ents.length) break;
+      }
+      if (my !== seq) return;
+      if (!ents.length) { out.innerHTML = `<p class="dj-hint">Jastrow has no entry for <span class="he">${esc(w)}</span>. Try the word without its prefix or suffix, or pick from the list as you type.</p>`; return; }
+      out.innerHTML = ents.map((e) => `<article class="dj-entry"><h3><span class="he">${esc(e.headword || "")}</span>${e.content?.morphology ? `<small>${esc(e.content.morphology)}</small>` : ""}</h3>${e.alt_headwords?.length ? `<div class="dj-alt he">${esc(e.alt_headwords.join(", "))}</div>` : ""}${jasSenses(e.content?.senses)}</article>`).join("");
+      out.scrollTop = 0;
+    }
+    input.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(() => suggest(input.value), 180); });
+    $(".dj-search", m).addEventListener("submit", (e) => { e.preventDefault(); lookup(input.value); });
+    app.addEventListener("click", (e) => {
+      if (e.target.closest("[data-close]")) return close();
+      const go = e.target.closest("[data-dgo]"); if (go) { input.value = go.dataset.dgo; lookup(go.dataset.dgo); return; }
+      const r = e.target.closest("[data-ref]"); if (r) { close(); openRef(r.dataset.ref); }
+    });
+    if (word) { input.value = word; lookup(word); } else setTimeout(() => input.focus(), 50);
+  }
+
   function showZmanim() {
     document.querySelector(".zm-bg")?.remove();
     let day = new Date();
