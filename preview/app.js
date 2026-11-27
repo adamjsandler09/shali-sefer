@@ -1301,7 +1301,7 @@
       <button class="icon-btn acct-btn" data-act="account" title="${cloud.user ? "Account" : "Sign in with Google"}">${cloud.user?.photoURL ? `<img src="${esc(cloud.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : ICON.user}<span class="lbl">${cloud.user ? esc((cloud.user.displayName || "Account").split(" ")[0]) : L("Sign in", "התחברות")}</span></button>
       <button class="icon-btn lang-btn" data-act="lang" title="Site language">${ICON.globe}<span class="lbl">${{ en: "English", he: "עברית", both: "Language" }[uiLang()]}</span></button>
       <button class="icon-btn" data-act="charts" title="My charts">${ICON.chart}<span class="lbl">${L("Charts", "תרשימים")}</span></button>
-      <button class="icon-btn" data-act="kuntres" title="My kuntresim">${ICON.kuntres}<span class="lbl">${L("Kuntres", "קונטרס")}</span></button>
+      <button class="icon-btn" data-act="kuntres" title="My sugyot">${ICON.kuntres}<span class="lbl">${L("Sugyot", "סוגיות")}</span></button>
       <button class="icon-btn" data-act="dict" title="Jastrow dictionary">${ICON.dict}<span class="lbl">${L("Dictionary", "מילון")}</span></button>
       <button class="icon-btn" data-act="zmanim" title="Zemanim">${ICON.clock}<span class="lbl">${L("Zemanim", "זמנים")}</span></button>
       <button class="icon-btn" data-act="topics" title="Topics">${ICON.tag || ICON.book}<span class="lbl">${L("Topics", "נושאים")}</span></button>
@@ -1612,7 +1612,7 @@
       <div class="pane-grip dock-grip" data-grip="dock" title="Drag to resize · double-click to hide" aria-hidden="true"><button class="dock-tab" data-dockopen>Translation</button></div>
       <div class="mk-dock"><div class="inspector-title"><span>Translation</span><small>Stay with the meaning.</small></div>
         <div class="gloss${state.glFold ? " folded" : ""}" ${state.translate ? "" : "hidden"}>
-          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-addk" data-addk title="Add this line to a kuntres" aria-label="Add this line to a kuntres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H18v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H18v-3"/><path d="M11.5 7.5v6M8.5 10.5h6"/></svg></button><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
+          <div class="gl-meta"><span class="gl-src"></span><span class="gl-ed" hidden>edited</span><span class="sp"></span><span class="gl-unit" role="radiogroup" aria-label="Translate by"><button data-unit="line" class="${state.unit === "line" ? "on" : ""}">Line</button><button data-unit="word" class="${state.unit === "word" ? "on" : ""}">Word</button><button data-unit="select" class="${state.unit === "select" ? "on" : ""}">Select</button></span><span class="gl-pos"></span><button class="gl-addk" data-addk title="Add this line to a sugya" aria-label="Add this line to a sugya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H18v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H18v-3"/><path d="M11.5 7.5v6M8.5 10.5h6"/></svg></button><button class="gl-edit" data-edit title="Suggest a better translation for this line">${ICON.pen}<span>Edit</span></button><button class="gl-fold" data-glfold aria-expanded="${!state.glFold}" aria-label="Show or hide the translation" title="Show or hide the translation">${ICON.down}</button></div>
           <div class="gl-row">
             <div class="gl-nav">
               <button class="gl-next" data-step="1" aria-label="Next phrase" title="Next phrase (←)">${ICON.left}</button>
@@ -2996,7 +2996,7 @@
 
 
   // =====================================================================
-  // Kuntres (קונטרס): a bound booklet a user puts together for a sugya — sources, charts, notes and section
+  // Sugya: a bound booklet a user puts together for a sugya — sources, charts, notes and section
   // dividers in their own order, read page by page like a sefer. Saved to the account like charts:
   // "kuntresim" = index [{id,title,count,updated}], "kuntres:<id>" = {id,title,items:[…],updated,shareId?}
   // items: {id,t:"source",ref,he,en,at?} | {id,t:"chart",chartId,chart?} | {id,t:"note",text} | {id,t:"div",title}
@@ -3033,17 +3033,17 @@
     return { id: chUid(), t: "source", ref: (src && src !== "Gemara" && src !== "Pasuk" ? src + " · " : "") + where, he, en, at: { sub: page.sub, stream: state.stream, idx: same[0][1] }, _range: range };
   }
 
-  // "Add to kuntres" from the reader: pick which kuntres (or start one)
+  // "Add to kuntres" from the reader: pick which sugya (or start one)
   function kAddCurrent() {
     const item = kCurrentSource(); if (!item) return toast("Pick a line first.");
     document.querySelector(".kp-bg")?.remove();
     const list = kIndex();
-    const m = h(`<div class="modal-bg kp-bg"><div class="modal kp" role="dialog" aria-label="Add to a kuntres">
-      <div class="zm-h"><h2>Add to a kuntres <span class="he">קונטרס</span></h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+    const m = h(`<div class="modal-bg kp-bg"><div class="modal kp" role="dialog" aria-label="Add to a sugya">
+      <div class="zm-h"><h2>Add to a sugya <span class="he">סוגיא</span></h2><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
       <div class="kp-src"><div class="he" dir="rtl">${esc(item.he.slice(0, 160))}${item.he.length > 160 ? "…" : ""}</div><small>${esc(item.ref)}</small></div>
       ${item._range ? `<div class="kp-range"><span>Pesukim</span><label>from <input type="number" min="1" name="ra" value="${item._range.v}" inputmode="numeric"></label><label>to <input type="number" min="1" name="rb" value="${item._range.v}" inputmode="numeric"></label><small>${esc(item._range.base)}</small></div>` : ""}
-      ${list.length ? `<div class="kp-list">${list.map((x) => `<button data-to="${x.id}"><b>${esc(x.title || "Untitled kuntres")}</b><small>${x.count || 0} pages</small></button>`).join("")}</div>` : ""}
-      <form class="chs-row kp-new"><input name="t" placeholder="${list.length ? "Or start a new kuntres…" : "Name your first kuntres"}" aria-label="New kuntres name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
+      ${list.length ? `<div class="kp-list">${list.map((x) => `<button data-to="${x.id}"><b>${esc(x.title || "Untitled sugya")}</b><small>${x.count || 0} pages</small></button>`).join("")}</div>` : ""}
+      <form class="chs-row kp-new"><input name="t" placeholder="${list.length ? "Or start a new sugya…" : "Name your first sugya"}" aria-label="New sugya name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
     </div></div>`);
     const put = async (k) => {
       const r = item._range; delete item._range;
@@ -3060,19 +3060,19 @@
           } catch { toast("Couldn't load those pesukim (offline?)."); return; }
         }
       }
-      k.items.push(item); kSave(k); m.remove(); toast(`Added to ${k.title || "your kuntres"}`);
+      k.items.push(item); kSave(k); m.remove(); toast(`Added to ${k.title || "your sugya"}`);
     };
     m.onclick = (e) => {
       if (e.target === m || e.target.closest("[data-close]")) return m.remove();
-      const to = e.target.closest("[data-to]"); if (to) { const k = store.get("kuntres:" + to.dataset.to, null); if (k) put(k); else toast("That kuntres isn't on this device yet."); }
+      const to = e.target.closest("[data-to]"); if (to) { const k = store.get("kuntres:" + to.dataset.to, null); if (k) put(k); else toast("That sugya isn't on this device yet."); }
     };
-    m.onsubmit = (e) => { e.preventDefault(); put(kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled kuntres")); };
+    m.onsubmit = (e) => { e.preventDefault(); put(kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled sugya")); };
     document.body.appendChild(m);
   }
 
   function showKuntres(open) {
     document.querySelector(".kt-bg")?.remove();
-    const m = h(`<div class="modal-bg ch-bg kt-bg"><div class="ch-app kt-app" role="dialog" aria-label="Kuntres"></div></div>`);
+    const m = h(`<div class="modal-bg ch-bg kt-bg"><div class="ch-app kt-app" role="dialog" aria-label="Sugyot"></div></div>`);
     const app = $(".kt-app", m), close = () => m.remove();
     m.addEventListener("click", (e) => { if (e.target === m) close(); });
     document.body.appendChild(m);
@@ -3083,17 +3083,17 @@
       const all = kIndex();
       app.classList.toggle("kt-fit", all.length < 5);   // a short list: the window is only as tall as what is in it
       const when = (t) => { const d = Math.round((Date.now() - t) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : d + " days ago"; };
-      app.innerHTML = `<div class="ch-h"><div class="ch-hd"><h2>Kuntresim <span class="he kt-he">קונטרסים</span></h2><small>Your own booklets: sources, charts and notes for a sugya, in your order.</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      app.innerHTML = `<div class="ch-h"><div class="ch-hd"><h2>Sugyot <span class="he kt-he">סוגיות</span></h2><small>Your own booklets: sources, charts and notes for a sugya, in your order.</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-home"><div class="ch-in">
-          <form class="chs-row kt-start"><input name="t" placeholder="Name a new kuntres, e.g. בא במחתרת" aria-label="New kuntres name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
-          ${all.length ? `<div class="ch-sec">My kuntresim</div><div class="ch-list">${all.map((x) => `<button class="ch-saved kt-card" data-open="${x.id}"><span class="kt-spine"></span><span class="ch-st"><b>${esc(x.title || "Untitled kuntres")}</b><small>${x.count || 0} pages · ${when(x.updated)}</small></span></button>`).join("")}</div>`
-            : `<p class="ch-empty">Start a kuntres here, or press <b>+ Kuntres</b> under any line while you learn to collect it.</p>`}
+          <form class="chs-row kt-start"><input name="t" placeholder="Name a new sugya, e.g. בא במחתרת" aria-label="New sugya name" autocomplete="off"><button class="btn-red" type="submit">Start</button></form>
+          ${all.length ? `<div class="ch-sec">My sugyot</div><div class="ch-list">${all.map((x) => `<button class="ch-saved kt-card" data-open="${x.id}"><span class="kt-spine"></span><span class="ch-st"><b>${esc(x.title || "Untitled sugya")}</b><small>${x.count || 0} pages · ${when(x.updated)}</small></span></button>`).join("")}</div>`
+            : `<p class="ch-empty">Start a sugya here, or press <b>+ Sugya</b> under any line while you learn to collect it.</p>`}
         </div></div>`;
       app.onclick = (e) => {
         if (e.target.closest("[data-close]")) return close();
-        const o = e.target.closest("[data-open]"); if (o) { const k = store.get("kuntres:" + o.dataset.open, null); if (k) read(k, 0); else toast("That kuntres isn't on this device yet."); }
+        const o = e.target.closest("[data-open]"); if (o) { const k = store.get("kuntres:" + o.dataset.open, null); if (k) read(k, 0); else toast("That sugya isn't on this device yet."); }
       };
-      app.onsubmit = (e) => { e.preventDefault(); const k = kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled kuntres"); kSave(k); build(k); };
+      app.onsubmit = (e) => { e.preventDefault(); const k = kNew(String(new FormData(e.target).get("t") || "").trim() || "Untitled sugya"); kSave(k); build(k); };
     }
 
     // ----- build: the pages in order; add, reorder, remove -----
@@ -3106,14 +3106,14 @@
             : `<b>${esc((it.text || "").slice(0, 80) || "Notes page")}</b><small>Notes</small>`}</span>
           <span class="kb-ctl"><button data-up ${i ? "" : "disabled"} aria-label="Move up">↑</button><button data-down ${i < k.items.length - 1 ? "" : "disabled"} aria-label="Move down">↓</button><button data-rm aria-label="Remove">×</button></span></li>`;
       app.classList.remove("kt-fit");
-      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
-          <input class="ch-title" placeholder="Name this kuntres" value="${esc(k.title)}" aria-label="Kuntres name"><span class="sp"></span>
+      app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Sugyot</span></button>
+          <input class="ch-title" placeholder="Name this sugya" value="${esc(k.title)}" aria-label="Sugya name"><span class="sp"></span>
           <button class="ch-act pri" data-read ${k.items.length ? "" : "disabled"}>Read</button><button class="ch-act" data-pdf ${k.items.length ? "" : "disabled"}>Export PDF</button><button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-body"><div class="kb">
           <div class="kb-add"><span class="ch-sec">Add a page</span>
             <form class="chs-row kb-ref"><input name="ref" placeholder="Any source by reference, e.g. Rashi on Bava Kamma 24b:1" aria-label="Source reference" autocomplete="off"><button class="btn-red" type="submit">Add source</button></form>
             <div class="kb-btns"><button data-add-chart>+ Chart</button><button data-add-note>+ Notes page</button><button data-add-div>+ Section divider</button></div>
-            <p class="kb-tip">Lines from the Gemara, Rashi, Tosafot or any sefer: press <b>+ Kuntres</b> under the line while you learn.</p>
+            <p class="kb-tip">Lines from the Gemara, Rashi, Tosafot or any sefer: press <b>+ Sugya</b> under the line while you learn.</p>
           </div>
           ${k.items.length ? `<ol class="kb-list">${k.items.map(row).join("")}</ol>` : `<p class="ch-empty">No pages yet.</p>`}
         </div></div>`;
@@ -3125,7 +3125,7 @@
         if (e.target.closest("[data-read]")) return read(k, 0);
         if (e.target.closest("[data-pdf]")) return kExport(k);
         if (e.target.closest("[data-share]")) return kShare(k);
-        if (e.target.closest("[data-del]")) { if (confirm("Delete this kuntres? Its charts stay in your charts. This can't be undone.")) { store.set("kuntresim", kIndex().filter((x) => x.id !== k.id)); store.set("kuntres:" + k.id, null); home(); } return; }
+        if (e.target.closest("[data-del]")) { if (confirm("Delete this sugya? Its charts stay in your charts. This can't be undone.")) { store.set("kuntresim", kIndex().filter((x) => x.id !== k.id)); store.set("kuntres:" + k.id, null); home(); } return; }
         if (e.target.closest("[data-add-note]")) { k.items.push({ id: chUid(), t: "note", text: "" }); kSave(k); return read(k, k.items.length - 1); }
         if (e.target.closest("[data-add-div]")) { k.items.push({ id: chUid(), t: "div", title: "" }); kSave(k); build(k); app.querySelector(".kb-it:last-child .kb-div")?.focus(); return; }
         if (e.target.closest("[data-add-chart]")) return pickChart(k);
@@ -3166,14 +3166,14 @@
       const draw = () => {
         const it = k.items[i];
         app.classList.remove("kt-fit");
-        app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Kuntresim</span></button>
-            <div class="kr-t"><b>${esc(k.title || "Untitled kuntres")}</b><small>${k._ro ? `Shared with you${k._by ? " by " + esc(k._by) : ""}` : `${i + 1} of ${k.items.length}`}</small></div><span class="sp"></span>
+        app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Sugyot</span></button>
+            <div class="kr-t"><b>${esc(k.title || "Untitled sugya")}</b><small>${k._ro ? `Shared with you${k._by ? " by " + esc(k._by) : ""}` : `${i + 1} of ${k.items.length}`}</small></div><span class="sp"></span>
             <select class="kr-toc" aria-label="Contents">${k.items.map((x, j) => `<option value="${j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(x.t === "div" ? x.title || "Section" : x.t === "source" ? x.ref : x.t === "chart" ? (store.get("chart:" + x.chartId, null) || x.chart || {}).title || "Chart" : (x.text || "Notes").slice(0, 40))}</option>`).join("")}</select>
             ${k._ro ? `<button class="ch-act pri" data-copy>Save a copy</button>` : `<button class="ch-act" data-build>Edit pages</button>`}<button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
           <div class="kr-page" dir="ltr"></div>
           <div class="kr-nav"><button data-next ${i < k.items.length - 1 ? "" : "disabled"}>${ICON.left}<span>Next</span></button><span class="kr-at">${i + 1} / ${k.items.length}</span><button data-prev ${i ? "" : "disabled"}><span>Previous</span>${ICON.right}</button></div>`;
         const pg = $(".kr-page", app);
-        if (!it) { pg.innerHTML = `<p class="ch-empty">This kuntres has no pages yet.</p>`; return; }
+        if (!it) { pg.innerHTML = `<p class="ch-empty">This sugya has no pages yet.</p>`; return; }
         if (it.t === "source") {
           pg.innerHTML = `<article class="kr-src"><header><span>${esc(it.ref)}</span>${it.at && !k._ro ? `<button class="linkish" data-go>Open in the reader</button>` : ""}</header>
             <div class="kr-he he" dir="rtl">${esc(it.he)}</div>${it.en ? `<div class="kr-en">${esc(it.en)}</div>` : ""}</article>`;
@@ -3201,7 +3201,7 @@
         if (e.target.closest("[data-build]")) return build(k);
         if (e.target.closest("[data-next]")) { i = Math.min(k.items.length - 1, i + 1); return draw(); }
         if (e.target.closest("[data-prev]")) { i = Math.max(0, i - 1); return draw(); }
-        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(k)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); kSave(n); toast("Saved to your kuntresim"); return read(n, i); }
+        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(k)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); kSave(n); toast("Saved to your sugyot"); return read(n, i); }
         if (e.target.closest("[data-editchart]")) { const it = k.items[i]; close(); return showCharts(it.chartId); }
         if (e.target.closest("[data-go]")) { const a = k.items[i].at; close(); location.hash = `#/read/${encodeURIComponent(a.sub)}?at=${a.stream}.${a.idx}`; }
       };
@@ -3218,7 +3218,7 @@
     else { const k = open && store.get("kuntres:" + open, null); k ? read(k, 0) : home(); }
   }
 
-  // ---------- kuntres → PDF: every page in order, one per printed page ----------
+  // ---------- sugya → PDF: every page in order, one per printed page ----------
   function kExport(k) {
     document.querySelector(".ch-print")?.remove();
     const pages = k.items.map((it) => {
@@ -3233,7 +3233,7 @@
       const html = holder.innerHTML; holder.remove();
       return `<section class="kp-pg"><h2>${esc(c.title || "Chart")}</h2><div class="kp-chart ch-body" style="width:1000px;zoom:.9">${html}</div></section>`;
     }).join("");
-    const out = h(`<div class="ch-print kp-print"><header><h1>${esc(k.title || "Kuntres")}</h1><small>Otzar Shalhevet</small></header>${pages}</div>`);
+    const out = h(`<div class="ch-print kp-print"><header><h1>${esc(k.title || "Sugya")}</h1><small>Otzar Shalhevet</small></header>${pages}</div>`);
     document.body.appendChild(out);
     document.documentElement.classList.add("printing-chart");
     const done = () => { document.documentElement.classList.remove("printing-chart"); out.remove(); removeEventListener("afterprint", done); };
@@ -3253,17 +3253,17 @@
     catch (e) { console.warn(e); toast("Couldn't share right now."); return; }
     kSave(k);
     const url = location.origin + location.pathname + "#/kuntres/" + id;
-    try { await navigator.clipboard.writeText(url); toast("Link copied — anyone with it can read this kuntres"); } catch { prompt("Copy this link:", url); }
+    try { await navigator.clipboard.writeText(url); toast("Link copied — anyone with it can read this sugya"); } catch { prompt("Copy this link:", url); }
   }
   async function openSharedKuntres(id) {
     await cloud.ready;
-    if (!cloud.db) return toast("Opening a shared kuntres needs an internet connection.");
+    if (!cloud.db) return toast("Opening a shared sugya needs an internet connection.");
     try {
       const d = await cloud.fs.getDoc(cloud.fs.doc(cloud.db, "shares", id));
-      if (!d.exists()) return toast("That shared kuntres isn't available anymore.");
+      if (!d.exists()) return toast("That shared sugya isn't available anymore.");
       const v = d.data(), k = JSON.parse(v.chart); k._ro = true; k._by = v.by || "";
       showKuntres(k);
-    } catch (e) { console.warn(e); toast("Couldn't open that shared kuntres."); }
+    } catch (e) { console.warn(e); toast("Couldn't open that shared sugya."); }
   }
 
   // ---------- blank whiteboard: draw and write freely (strokes and text are saved as shapes, so they stay sharp) ----------
