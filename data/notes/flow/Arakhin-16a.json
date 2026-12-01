@@ -1,0 +1,19 @@
+{
+  "ref": "Arakhin 16a",
+  "summary": "The amud continues the 15b discussion of speech: something said before three people is no longer lashon hara, and even praising someone can harm him. It lists seven sins that bring tzara'as, then sets this against Rabbi Anani bar Sason's teaching that the priestly garments atone (the robe for lashon hara) and against a teaching that incense atones for lashon hara and the egla arufa for bloodshed. The Gemara reconciles each pair, and its final distinction, private versus public lashon hara, ends at the top of 16b.",
+  "steps": [
+    { "type": "n", "he": "כל מילתא דמיתאמרא באפי תלתא, לית בה משום לישנא בישא", "en": "Rabba bar Rav Huna: something said before three people is not lashon hara when repeated, since each has a friend and it will spread anyway.", "refTo": null },
+    { "type": "n", "he": "מברך רעהו בקול גדול", "en": "Rav Dimi: a guest who loudly praises his generous host in the market brings him harm, as people flock to the host to be fed.", "refTo": null },
+    { "type": "n", "he": "לעולם אל יספר אדם בטובתו של חבירו", "en": "Rav Dimi, brother of Rav Safra, teaches not to praise someone at length, since praise leads to his faults being mentioned; another version tells of Rav Dimi saying on his sickbed that he had never heard this rule.", "refTo": null },
+    { "type": "n", "he": "על שבעה דברים נגעים באין", "en": "Rabbi Yochanan: tzara'as comes for seven sins: lashon hara, bloodshed, a false oath, forbidden relations, arrogance, theft and stinginess.", "refTo": null },
+    { "type": "p", "he": "הוא כונס ממון שאינו שלו", "en": "Each is shown from a verse, for example Yoav for bloodshed, Gechazi for a false oath, Pharaoh for forbidden relations, Uzziyahu for arrogance, and emptying the stricken house for theft.", "refTo": 4 },
+    { "type": "c", "he": "מה קרבנות מכפרין — אף בגדי כהונה מכפרין", "en": "But Rabbi Anani bar Sason says each priestly garment atones for a sin, among them the robe for lashon hara, so why would tzara'as come?", "refTo": 4 },
+    { "type": "a", "he": "הא דאהנו מעשיו, הא דלא אהנו מעשיו", "en": "If his words caused harm, tzara'as comes; if they did not, the robe atones.", "refTo": 6 },
+    { "type": "c", "he": "קשיא שפיכות דמים אשפיכות דמים", "en": "Rabbi Yehoshua ben Levi says bloodshed is atoned by the egla arufa and lashon hara by incense, contradicting the tunic and the robe.", "refTo": 6 },
+    { "type": "a", "he": "הא דידיע מאן קטליה, הא דלא ידיע מאן קטליה", "en": "The tunic atones when the killer is known; the egla arufa when he is unknown.", "refTo": 8 },
+    { "type": "q", "he": "דידיע מאן קטליה בר קטלא הוא", "en": "If the killer is known, he should be executed, so why would he need atonement?", "refTo": 9 },
+    { "type": "a", "he": "במזיד ולא אתרו ביה", "en": "He killed deliberately but was not warned, so the court cannot execute him.", "refTo": 10 },
+    { "type": "a", "he": "לשון הרע אלשון הרע לא קשיא: הא בצינעא", "en": "Incense, offered in private, atones for lashon hara spoken in private; the robe for lashon hara spoken in public (16b).", "refTo": 8 }
+  ],
+  "machlokes": null
+}

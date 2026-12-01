@@ -1,0 +1,112 @@
+{
+  "ref": "Arakhin 14b",
+  "summary": "Continuing from 14a, the Gemara shows that Rabbi Yehuda and Rabbi Shimon base their view on a verse rather than on the time of redemption, then records Rav Pappa's rules for rocky land and for trees, and discusses whether the Rabbis require an added fifth when redeeming a purchased field (Rava says no). Two new Mishnayot follow: an ox that kills a slave (a fixed thirty sela) and the rapist or seducer (a fixed fifty sela plus payments for shame and blemish); the Gemara's search for the source of those extra payments continues onto 15a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אלא לאו משום דאזיל בתר פדיון",
+      "en": "Rabbi Meir reads the verse as making the field ancestral only if the father died before it was consecrated; Rabbi Yehuda and Rabbi Shimon say it is ancestral even if he died afterward, which seems to show they judge by the time of redemption.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי יהודה ורבי שמעון קרא אשכחו ודרוש",
+      "en": "Rav Nachman bar Yitzchak: they learn it from the extra word 'mi-sedeh' in the verse: only a field that could never become ancestral is treated as purchased, so they do not rely on the time of redemption.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר רב פפא: הקדיש טרשין",
+      "en": "Rav Pappa: rocky land is redeemed at its value since it cannot be sown, yet it still goes to the Kohanim at Yovel; if sold it may be bought back even within two years and returns to its owner at Yovel. Trees are the reverse: redeemed at their value but never going to the Kohanim, and if sold they cannot be bought back within two years and do not return at Yovel.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליקדשו אגב ארעייהו, וליפרקוה אגב ארעייהו",
+      "en": "Why are consecrated trees not consecrated and redeemed together with their land, given the Nehardea ruling that one who buys a palm tree acquires the ground beneath it?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "בבא מחמת טענה",
+      "en": "The Nehardea ruling applies only when the buyer claims he specifically bought the land too; without that, selling or consecrating trees does not include the land.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מה להלן דבר קצוב, אף כאן דבר קצוב",
+      "en": "A baraita learns from the word 'mikhsat' that a purchased field is redeemed at its value, while Rabbi Eliezer links 've-chishav' in both passages to say it too has a fixed rate.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבנן אית להו גזירה שוה, ומפקין ליה לחומש",
+      "en": "Do the Rabbis accept this verbal link and use it to require an added fifth for a purchased field, or do they reject it and require no fifth?",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "מסתברא לית להו גזירה שוה",
+      "en": "Rava: they reject it, since the fifth is stated for both an ancestral field and a consecrated house, and two verses teaching the same thing do not extend to other cases; a baraita reaches the same result by comparing a purchased field to arakhin, which have no fifth.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "בשור המועד שהמית את העבד",
+      "en": "Mishnah: a forewarned ox that kills any slave costs a fixed thirty sela, one that kills a free man costs his value, and for injury to either the full damage is paid; the Gemara notes this fits even Rabbi Akiva, because killing cases apply only to a forewarned ox.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "באונס ובמפתה להקל ולהחמיר",
+      "en": "Mishnah: a rapist or seducer pays a fixed fifty sela whether the girl is from a Kohen's family or the lowliest Israelite, while shame and blemish are assessed by who caused them and who suffered them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רחמנא מכל מילי",
+      "en": "Why pay for shame and blemish at all? Perhaps the Torah's fifty covers everything.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "בעל בת מלכים חמשים, בעל בת הדיוטות חמשים",
+      "en": "Rav Zeira: otherwise people would say a king's daughter and a commoner's daughter receive the same; Abaye rejects this because a skilled and an unskilled slave also receive the same thirty, so Rav Zeira offers another argument on 15a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "A field bought from one's father",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Yehuda and Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Consecrated, then father died",
+        "cells": [
+          "Purchased field",
+          "Ancestral field"
+        ]
+      },
+      {
+        "label": "Father died, then consecrated",
+        "cells": [
+          "Ancestral field",
+          "Ancestral field"
+        ]
+      },
+      {
+        "label": "Source",
+        "cells": [
+          "Not ancestral when consecrated",
+          "Extra word 'mi-sedeh'"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ref": "Arakhin 14a",
+  "summary": "The amud first finishes the previous Mishnah's discussion (why its examples use only Jews and not gentiles), then opens a new Mishnah: a consecrated ancestral field is redeemed at a fixed Torah rate of fifty shekels per kor-area no matter its quality, while a purchased field is redeemed at its market value, with Rabbi Eliezer disagreeing. The Gemara then tests Rav Huna's rule that trees in a consecrated field are redeemed separately from the land, and its attempt to assign a baraita to Rabbi Shimon is still under challenge as the discussion runs into 14b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אסור לאדם שיאמר",
+      "en": "By leaving gentiles out of its examples, the Mishnah hints at Rav's rule that one may not say admiringly how beautiful a gentile is.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "את הנאה שבישראל ואת הכעור שבגוים",
+      "en": "If that were the only reason, the Mishnah could have contrasted the most beautiful Jew with the ugliest gentile; why didn't it?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "בחד אומה קמיירי, בתרי אומי לא מיירי",
+      "en": "The Mishnah prefers to stay within one nation rather than compare two.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הגדולה שבכהונה ואת הקטנה שבישראל",
+      "en": "But a later Mishnah contrasts the daughter of a Kohen with an ordinary Israelite; the Gemara replies that these are one nation, Kohanim simply having extra sanctity.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "איידי דקא בעי למתני סיפא",
+      "en": "Alternatively, the Mishnah keeps to Jews because its next case, an ancestral field, exists only for Jews, who alone hold ancestral land in Eretz Yisrael.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בשדה אחוזה להקל ולהחמיר, כיצד",
+      "en": "Mishnah: whether an ancestral field is poor sandy land or a fine orchard of Sebastia, it is redeemed at fifty shekels per area that sows a kor of barley, while a purchased field is redeemed at its value; Rabbi Eliezer says both use the fixed rate and differ only in that the ancestral field requires an added fifth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הקדיש שדה מליאה אילנות",
+      "en": "Rav Huna: one who consecrates a field full of trees redeems the trees at their value and then the land at the fixed rate, showing that he holds a person consecrates generously.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רב נחמן לרב הונא",
+      "en": "Rav Nachman objects from the Mishnah, which puts orchards at the plain fixed rate; Rav Huna answers that the Mishnah means land fit for orchards, not land with trees on it.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "שדה גפנים ושדה קנים ושדה אילנות מנין",
+      "en": "Rav Nachman objects from a baraita that applies the fixed rate to fields of vines, reeds and trees; Rav Huna answers that there too the trees are redeemed first and then the land.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הקדיש שלשה אילנות ממטע עשרה לבית סאה",
+      "en": "A further baraita says that consecrating three trees planted ten to a beit se'a includes the land, all redeemed at the fixed rate; since its last clause explicitly says 'redeems and redeems again', the first clause must mean a single redemption, against Rav Huna.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רבי שמעון היא, דאמר: מקדיש בעין רעה מקדיש",
+      "en": "That baraita follows Rabbi Shimon, who holds that a person consecrates sparingly (one who consecrates a field includes, of its trees, only a grafted carob and a sycamore stump), so it does not refute Rav Huna, who follows the view that one consecrates generously.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "ליזיל בתר פדיון, וליפרקו אגב ארעייהו",
+      "en": "But Rabbi Shimon judges by the time of redemption, as shown by a baraita on a field bought from one's father; so if the land was later consecrated too, he should let the trees be redeemed together with it.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Redeeming a purchased field",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Ancestral field",
+        "cells": [
+          "50 shekels per kor-area",
+          "50 shekels per kor-area"
+        ]
+      },
+      {
+        "label": "Purchased field",
+        "cells": [
+          "Its market value",
+          "50 shekels per kor-area"
+        ]
+      },
+      {
+        "label": "Added fifth",
+        "cells": [
+          "Not stated in the Mishnah",
+          "Ancestral: yes; purchased: no"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ref": "Arakhin 16b",
+  "summary": "Closing the 16a answer (the robe atones for lashon hara spoken in public), the amud explains why a metzora sits alone and brings birds, then turns to the mitzva of rebuke: who can give and receive it, and how far one must go. It ends with rules for not changing one's lodging or family craft and with what counts as the smallest suffering, a thought that continues onto 17a.",
+  "steps": [
+    { "type": "a", "he": "הא בפרהסיא", "en": "The robe atones for lashon hara spoken in public.", "refTo": null },
+    { "type": "n", "he": "הוא הבדיל בין איש לאשתו, בין איש לרעהו", "en": "A metzora must sit alone because his lashon hara separated husband from wife and friend from friend.", "refTo": null },
+    { "type": "n", "he": "הוא עושה מעשה פטיט, לפיכך אמרה תורה יביא קרבן פטיט", "en": "He brings two birds for his purification because he chattered, and birds chatter.", "refTo": null },
+    { "type": "n", "he": "מנין לרואה בחבירו דבר מגונה שחייב להוכיחו", "en": "A baraita: 'do not hate in your heart' forbids hidden hatred; one who sees another acting wrongly must rebuke him, even repeatedly, but not to the point of shaming him.", "refTo": null },
+    { "type": "n", "he": "תמיהני אני אם יש בדור הזה שמקבל תוכחה", "en": "Rabbi Tarfon doubts anyone in his generation accepts rebuke, Rabbi Elazar ben Azarya doubts anyone knows how to give it, and Rabbi Yochanan ben Nuri recalls that his complaints about Rabbi Akiva only made Akiva love him more.", "refTo": null },
+    { "type": "q", "he": "תוכחה לשמה וענוה שלא לשמה, הי מינייהו עדיפא", "en": "Rabbi Yehuda son of Rabbi Shimon asks: which is better, sincere rebuke or humility that is not sincere?", "refTo": null },
+    { "type": "a", "he": "שלא לשמה נמי עדיפא", "en": "Humility is the greatest trait, and even insincere humility leads to sincere; the example is Rav Huna, who stayed silent rather than embarrass Rav's son in front of Shmuel.", "refTo": 6 },
+    { "type": "n", "he": "עד היכן תוכחה", "en": "How far must one keep rebuking? Rav (like Rabbi Eliezer): until hit; Shmuel (like Rabbi Yehoshua): until cursed; Rabbi Yochanan (like Ben Azzai): until scolded; all learn it from Saul's reaction to Yonatan.", "refTo": null },
+    { "type": "c", "he": "ולמאן דאמר נזיפה, הכתיב הכאה וקללה", "en": "For the view that one stops at a scolding: but Yonatan went on until he was cursed and nearly struck.", "refTo": 8 },
+    { "type": "a", "he": "דאגב חביבותא יתירא דהוה ביה ליהונתן בדוד", "en": "Yonatan went beyond the requirement out of his great love for David.", "refTo": 9 },
+    { "type": "n", "he": "עד היכן לא ישנה אדם באכסניא שלו", "en": "A guest should not switch lodgings unless his host hits him (Rav) or throws out his things (Shmuel), since moving shames both; they differ when the host hits his wife. The source is Avraham returning to his earlier lodgings, and Rabbi Yochanan adds from Chiram that one should not leave one's family craft.", "refTo": null },
+    { "type": "n", "he": "עד היכן תכלית יסורין", "en": "What is the least that counts as suffering? Answers range from an ill-fitting garment down to pulling two coins from one's pocket instead of three, because forty days without suffering means one has received his reward in this world.", "refTo": null }
+  ],
+  "machlokes": {
+    "title": "How far to keep rebuking",
+    "cols": ["Rav / Rabbi Eliezer", "Shmuel / Rabbi Yehoshua", "Rabbi Yochanan / Ben Azzai"],
+    "rows": [
+      { "label": "Keep rebuking until", "cells": ["He hits you", "He curses you", "He scolds you"] },
+      { "label": "Proof from Saul", "cells": ["'to strike him'", "'to your shame'", "'Saul's anger flared'"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided"]
+  }
+}

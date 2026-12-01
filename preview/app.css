@@ -2022,3 +2022,5 @@ html:root[data-paper="dark"] .reader .leaf-inner ::selection { background: #7a3a
 .sheet.found .fd-h { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; }
 .sheet.found .fd-h .he { font-size: 1.15rem; }
 .sheet.found .fd-t p { margin: .25rem 0 0; font-size: .9rem; line-height: 1.5; color: var(--muted, #5b3f3a); }
+/* chart tables: each cell reads in its own text's direction (English left to right inside a Hebrew table) */
+.ch-body td, .ch-body th, .ch-body [contenteditable] { unicode-bidi: plaintext; }

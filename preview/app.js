@@ -1782,6 +1782,12 @@
       else if (state.mode === "en") inner.innerHTML = englishHtml(page);
       else if (page.kind === "daf") renderDaf(inner, page);
       else inner.innerHTML = (page.kind === "sefer" ? seferHtml(page.units) : chumashHtml(page.units));
+      // Sefer view: a passage longer than one page (common in the Rif and the Rishonim) can't be split; the page grows to hold
+      // it instead of cutting the text off, and the page area scrolls
+      if (!reflow && page.kind !== "daf") {
+        const mg = $(".mg", inner), extra = mg ? mg.scrollHeight - mg.clientHeight : 0;
+        if (extra > 1) { const hgt = PAGE_H + extra + 24; leaf.style.height = hgt + "px"; box.style.height = hgt * s + "px"; }
+      }
       bindText(inner);
       paintTags(inner, page);
       paintUserTags(inner);

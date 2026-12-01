@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 15b",
+  "summary": "The amud finishes Rabbi Yehuda's list of the ten tests begun on 15a and then gathers many teachings on the gravity of lashon hara: it is like denying God, brings tzara'as, equals the three cardinal sins and harms three people. Two Amoraim disagree whether one who has already spoken it has a remedy, and the amud ends defining lashon hara and asking whether speech in the subject's presence counts, a thread that continues onto 16a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ראשון ובשליו שני",
+      "en": "The list ends: with the manna they went out on Shabbos and left some overnight, there were two complaints for quail, and the calf and Paran are as the Torah tells.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המספר לשון הרע כאילו כפר בעיקר",
+      "en": "Rabbi Yosei ben Zimra: God walled the tongue in with teeth and lips, yet it still sins; one who speaks lashon hara is as if he denied God.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כל המספר לשון הרע, נגעים באים עליו",
+      "en": "He also teaches that lashon hara brings tzara'as, linking 'atzmit' in Psalms to 'litzmitut', which the Targum renders as 'confirmed', the term used for a confirmed metzora.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זאת תהיה תורתו של מוציא שם רע",
+      "en": "Reish Lakish reads 'metzora' as 'motzi shem ra' and adds that a slanderer gains nothing, like a snake, and his sin reaches heaven; Mar Ukva adds that he deserves stoning, that God cannot share the world with him, and that God and Gehinnom judge him together.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מה תקנתו של מספרי לשון הרע",
+      "en": "Rabbi Chama son of Rabbi Chanina: the remedy for one who spoke lashon hara is Torah study for a scholar and humility for an unlearned person.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סיפר אין לו תקנה",
+      "en": "Rabbi Acha son of Rabbi Chanina: once he has spoken there is no remedy, since David already declared him cut off; Torah and humility only help to keep him from speaking it.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מגדיל עונות כנגד שלש עבירות",
+      "en": "The school of Rabbi Yishmael: the 'great things' of the tongue equal idolatry, forbidden relations and bloodshed, each of which the Torah calls 'great'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אימא תרתי! הי מינייהו מפקא",
+      "en": "The plural 'great things' might mean only two of the three; which one would be left out? None, so it equals all three.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "לשון תליתאי קטיל תליתאי",
+      "en": "In Eretz Yisrael they said lashon hara kills three: the speaker, the listener and the subject; Rabbi Chama son of Rabbi Chanina adds that the tongue kills like a hand, from afar like an arrow, and even across heaven and earth, and the Gemara explains why each verse is needed.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היכי דמי לישנא בישא",
+      "en": "What counts as lashon hara?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "היכא משתכח נורא אלא בי פלניא",
+      "en": "Rava's example, saying there is always a fire at so-and-so's, is rejected by Abaye as plain fact; it becomes lashon hara when said with a sneer, such as 'where else is there a fire but at so-and-so's?'",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "כל מילתא דמיתאמרא באפי מרה, לית בה משום לישנא בישא",
+      "en": "Rabba: what is said in the subject's presence is not lashon hara; Abaye objects that it is then both brazen and slander, and Rabba answers that he follows Rabbi Yosei, who never spoke about someone and then looked behind him to check who heard. The next statement, about speech before three people, opens 16a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A remedy for lashon hara",
+    "cols": [
+      "Rabbi Chama son of Rabbi Chanina",
+      "Rabbi Acha son of Rabbi Chanina"
+    ],
+    "rows": [
+      {
+        "label": "After he has spoken it",
+        "cells": [
+          "Has a remedy",
+          "No remedy"
+        ]
+      },
+      {
+        "label": "What helps",
+        "cells": [
+          "Scholar: Torah; unlearned: humility",
+          "Same, but only to prevent it"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}
