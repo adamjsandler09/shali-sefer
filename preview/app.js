@@ -1022,6 +1022,30 @@
     } catch { return null; }
   }
 
+  // The Baal HaMaor comments on the Rif, so Sefaria links most of it to the Rif and only a little to the Gemara.
+  // Follow the daf's own links to the Rif: each Rif passage's HaMaor comments go on the Gemara line that passage is linked to.
+  // A comment whose Rif passage has no Gemara line on this daf is left out rather than guessed.
+  const ON_RIF = /^HaMaor (HaGadol|HaKatan) on /;
+  async function viaRif(links) {
+    const segs = (r) => { const m = /:(\d+)(?:-(\d+))?$/.exec(r || ""); if (!m) return []; const a = +m[1], b = +(m[2] || a); return Array.from({ length: Math.max(0, b - a) + 1 }, (_, k) => a + k); };
+    const rifToGem = new Map(), pages = new Set();
+    (links || []).forEach((l) => {
+      const m = /^(Rif .+? \d+[ab]):[\d-]+$/.exec(l.sourceRef || ""), g = /:(\d+)/.exec(l.anchorRef || "");
+      if (!m || !g) return;
+      pages.add(m[1]);
+      segs(l.sourceRef).forEach((n) => { if (!rifToGem.has(m[1] + ":" + n)) rifToGem.set(m[1] + ":" + n, l.anchorRef.replace(/:(\d+).*$/, ":$1")); });
+    });
+    const lists = await Promise.all([...pages].slice(0, 4).map((pg) => opt(sget(`/api/links/${encodeURIComponent(pg)}?with_text=0`))));
+    const out = [];
+    lists.flat().forEach((l) => {
+      if (!l || !ON_RIF.test(l.sourceRef || "")) return;
+      const base = /^(Rif .+? \d+[ab])/.exec(l.anchorRef || "")?.[1]; if (!base) return;
+      const at = segs(l.anchorRef).map((n) => rifToGem.get(base + ":" + n)).find(Boolean);
+      if (at) out.push({ ...l, anchorRef: at });
+    });
+    return out;
+  }
+
   async function loadDaf(book, daf) {
     const ref = `${book} ${daf}`;
     try {
@@ -1030,11 +1054,11 @@
         opt(stext("Rashi on " + ref, null, "best")), opt(stext("Tosafot on " + ref, null, "best")), opt(sget(`/api/links/${encodeURIComponent(ref)}?with_text=0`)),
         ourTranslation(ref), ourTranslation("Rashi on " + ref), ourTranslation("Tosafot on " + ref),
       ]);
-      const pk = await perekOf(g.book || book, daf);
+      const [pk, rifLinked] = await Promise.all([perekOf(g.book || book, daf), opt(viaRif(links))]);
       return {
         book: g.book || book, daf, heBook: g.heBook, perek: pk, perekHe: pk ? `${pk.name} ${pk.ord}` : "",
         gem: { he: g.he, en: g.en, heLic: g.heLic, enLic: g.enLic }, voc: v?.he?.length ? v.he : g.he,
-        rashi: r && { he: r.he, en: r.en }, tosafot: t && { he: t.he, en: t.en }, links2: linksBySeg(links),
+        rashi: r && { he: r.he, en: r.en }, tosafot: t && { he: t.he, en: t.en }, links2: linksBySeg((links || []).concat(rifLinked || [])),
         pipeline: { gemara: pg, rashi: pr, tosafot: pt }, next: g.next, prev: g.prev,
       };
     } catch (e) {
