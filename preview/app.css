@@ -2008,3 +2008,7 @@ html:root[data-paper="dark"] .reader .leaf-inner ::selection { background: #7a3a
 /* daf notes sit with Connections in the bar under the translation */
 .mk-foot .daf-note { margin-inline-end: .9rem; }
 .mk-foot .daf-note ~ .link-s { margin-inline-end: auto; }
+/* Flow and Connections as soft shaded pills */
+.reader.mk .mk-foot .link-s { background: #ffffff1a; border-radius: 999px; padding: .3rem .85rem; min-height: 0; line-height: 1.2; }
+.reader.mk .mk-foot .link-s:hover { background: #ffffff2b; }
+.reader.mk .mk-foot .daf-note { margin-inline-end: .45rem; }
