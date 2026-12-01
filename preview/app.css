@@ -1975,3 +1975,6 @@ html:root[data-paper="dark"] .dj-search { background: #241c17; border-color: #3a
 .mk-title .he, .mk-title small { text-wrap: balance; }
 /* the pen tools start just under the bar (set from the bar's real height), above it in the stack so nothing hides under it */
 .reader.mk .pen-tools { top: var(--pen-top, 60px); z-index: 31; max-height: calc(100% - var(--pen-top, 60px) - 12px); overflow-y: auto; }
+/* selecting words on the page looks like the app's own highlight, not the browser's blue */
+.reader .leaf-inner ::selection { background: #ecd1ca; color: inherit; }
+html:root[data-paper="dark"] .reader .leaf-inner ::selection { background: #7a3a48; color: #fff; }

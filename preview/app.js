@@ -1663,7 +1663,8 @@
       if (tg) {
         // a tag marks whatever is highlighted: the line (Line), the word (Word), or the selected words (Select)
         const leafT = document.querySelector(".leaf:not(.turning)");
-        if (state.unit === "select") {
+        const sl0 = window.getSelection(), hasSel = sl0 && !sl0.isCollapsed && sl0.rangeCount && leafT?.contains(sl0.getRangeAt(0).commonAncestorContainer);
+        if (state.unit === "select" || hasSel) {
           const sl = window.getSelection(), rg = sl && !sl.isCollapsed && sl.rangeCount ? sl.getRangeAt(0) : null;
           const ws = rg ? [...leafT.querySelectorAll(".w[data-w]")].filter((x) => rg.intersectsNode(x)) : [];
           if (ws.length) setTag(ws, tg.dataset.tag); else toast("Select some words first.", 1500);
@@ -1817,17 +1818,59 @@
     }
     return null;
   }
-  let selTimer = 0;
+  let selTimer = 0, selDown = false;
+  // while the finger or mouse is still down the selection is still being made: translate it once it's let go
+  document.addEventListener("pointerdown", (e) => { if (e.target.closest?.(".leaf")) selDown = true; }, true);
+  // (an iPad long-press ends in pointercancel, not pointerup, when the system takes over the selection)
+  ["pointerup", "pointercancel"].forEach((t) => document.addEventListener(t, () => { if (!selDown) return; selDown = false; clearTimeout(selTimer); selTimer = setTimeout(glossSelection, 60); }, true));
+  // On the daf the columns sit in the page out of their reading order, so a drag inside Rashi also takes in Tosafos and
+  // the Gemara around it. Keep the selection to the text it started in: from the first word to the word of that same
+  // text nearest where the drag ended.
+  const keyText = new Map();
+  function textOf(w) {
+    const key = w.dataset.w.split(":")[0];
+    if (!keyText.has(key)) keyText.set(key, wordPos(w)?.stream || key.replace(/\d.*$/, ""));
+    return keyText.get(key);
+  }
+  function oneText(sel, leaf) {
+    const elOf = (n) => (n?.nodeType === 1 ? n : n?.parentElement);
+    const range = sel.getRangeAt(0);
+    const words = [...leaf.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
+    if (words.length < 2) return words;
+    const a = elOf(sel.anchorNode)?.closest(".w[data-w]") || (sel.anchorNode === range.startContainer ? words[0] : words[words.length - 1]);
+    const txt = textOf(a);
+    if (words.every((w) => textOf(w) === txt)) return words;
+    const f = elOf(sel.focusNode), fr = (f?.closest(".w[data-w]") || f)?.getBoundingClientRect();
+    const mine = [...leaf.querySelectorAll(".w[data-w]")].filter((w) => textOf(w) === txt);
+    let end = a;
+    if (fr) {
+      let best = Infinity;
+      mine.forEach((w) => { const r = w.getBoundingClientRect(); if (!r.width) return; const d = Math.abs(r.top + r.height / 2 - (fr.top + fr.height / 2)) * 3 + Math.abs(r.left + r.width / 2 - (fr.left + fr.width / 2)); if (d < best) { best = d; end = w; } });
+    }
+    const i = mine.indexOf(a), j = mine.indexOf(end), lo = Math.min(i, j), hi = Math.max(i, j);
+    const first = mine[lo], last = mine[hi];
+    keepSel = true;
+    sel.setBaseAndExtent(first.firstChild || first, 0, last.firstChild || last, (last.firstChild || last).textContent.length);
+    return mine.slice(lo, hi + 1);
+  }
+  let keepSel = false;
   document.addEventListener("selectionchange", () => {
-    if (state.view !== "reader" || state.unit !== "select") return;
+    if (keepSel) { keepSel = false; return; }   // the selection we just trimmed to one text
+    if (state.view !== "reader") return;
+    // selecting words on the page translates them in any mode (Line, Word or Select); only a selection inside the page counts
+    const sel = window.getSelection(), leaf = document.querySelector(".leaf:not(.turning)");
+    if (!sel || sel.isCollapsed || !sel.rangeCount || !leaf || !leaf.contains(sel.getRangeAt(0).commonAncestorContainer)) return;
+    if (selDown) return;   // still dragging: pointerup translates it
     clearTimeout(selTimer); selTimer = setTimeout(glossSelection, 250);
   });
   async function glossSelection() {
     const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext"); if (!leaf || !t) return;
     const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
-    const range = sel.getRangeAt(0), words = [...leaf.querySelectorAll(".w[data-w]")].filter((x) => range.intersectsNode(x));
+    if (!leaf.contains(sel.getRangeAt(0).commonAncestorContainer)) return;
+    const words = oneText(sel, leaf);
     if (!words.length) return;
     if (words.length === 1) return showWord(words[0]);   // one word: its dictionary entry
+    leaf.querySelectorAll(".hl").forEach((x) => x.classList.remove("hl"));   // the selection is what's highlighted now, not the line
     await loadSelLex();
     const page = state.book.pages[state.book.page];
     const used = new Set(), picks = [];   // picks: {he, en:[{seg,j,w}]}
@@ -1872,7 +1915,8 @@
       return ws.slice(a, r.b + 1).map((tk) => tk.w).join(" ");
     }).join(" ");
     const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = words.map((w) => w.textContent.trim()).join(" ");
-    const posEl = document.querySelector(".gl-pos"); if (posEl) posEl.textContent = `${words.length} word${words.length > 1 ? "s" : ""}`;
+    { const sp = wordPos(words[0]), q = sp && page.streams[sp.stream]?.[sp.idx], src = document.querySelector(".gl-src"); if (src && q) src.textContent = ({ Gemara: "Gemara", Pasuk: "Pasuk", Text: "" }[q.src] ?? q.src); }   // label: the text the selection is in (Rashi, Tosafos…)
+    const posEl = document.querySelector(".gl-pos"); if (posEl) posEl.textContent = "";
     // shown like a line: the selected Hebrew above (gl-he), the English as one plain sentence below
     t.classList.remove("open");
     t.style.fontSize = 20 * state.tSize + "px";
@@ -1885,13 +1929,8 @@
     if (part && flow.trim() && covered >= Math.ceil(picks.length * 0.6)) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
     if (lineEn) { t.textContent = lineEn; return; }
     if (flow.trim()) { t.textContent = flow.trim().replace(/\s+([,.;:?!])/g, "$1"); return; }
-    // nothing in the passage translation covers these words: the dictionary's first sense of each, in order
-    t.innerHTML = `<span class="g">…</span>`;
-    const ref = page.sub || "", heNow = words.map((w) => w.textContent.trim()).join(" ");
-    Promise.all(picks.map((p) => lookupWord(heForm(p.he), ref).then((ents) => (ents[0] ? ents[0].def.split(/[;,.]/)[0].trim().slice(0, 40) : "")).catch(() => ""))).then((gl) => {
-      if (document.querySelector(".gl-he")?.textContent !== heNow) return;   // the selection changed meanwhile
-      t.textContent = gl.filter(Boolean).join(" ") || "—";
-    });
+    // nothing in the passage's translation covers these words: say so, never string dictionary senses together into a fake sentence
+    t.innerHTML = `<span class="g">There's no English translation of this text yet. Double-click any word for its dictionary meaning.</span>`;
   }
 
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
@@ -1961,6 +2000,7 @@
       if (!w) return;
       if (state.tagMode === "single" && state.pendingTag != null) { setTag([w], state.pendingTag); return; }
       if (state.unit === "select") return;   // selecting with the cursor; the selectionchange handler translates it
+      { const sl = window.getSelection(); if (sl && !sl.isCollapsed && sl.toString().trim().includes(" ")) return; }   // words were just selected: they stay translated
       const [key, i] = w.dataset.w.split(":");
       const page = state.book.pages[state.book.page];
       for (const [name, list] of Object.entries(page.streams)) {
