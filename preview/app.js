@@ -1219,7 +1219,9 @@
     try {
       const g = await stext(ref);
       const [top, sub] = g.categories;
-      if (top === "Talmud" && sub === "Bavli" && g.sections[0]) return { kind: "daf", book: g.book, sec: String(g.sections[0]) };
+      // a Gemara daf only for the masechta itself (Talmud › Bavli › Seder …); the Rif, the Baal HaMaor, the Rashba, Ritva,
+      // Meiri… open as a plain sefer page of their own text, not dressed up as a Gemara daf
+      if (top === "Talmud" && sub === "Bavli" && /^Seder /.test(g.categories[2] || "") && g.sections[0]) return { kind: "daf", book: g.book, sec: String(g.sections[0]) };
       if (top === "Tanakh" && g.sections[0]) return { kind: "chumash", book: g.book, sec: +g.sections[0], verse: +(g.sections[1] || 1), torah: g.categories.includes("Torah") };
       return { kind: "sefer", ref: g.sectionRef || g.ref };
     } catch (e) {
@@ -1900,7 +1902,7 @@
   // (github.com/Shaun-Regenbaum/talmud, MIT License, © Shaun Regenbaum).
   const TALMUD_GLOSS = new Map(Object.entries({"אמר": "said", "אמרי": "they say", "תניא": "it was taught (baraita)", "תנו רבנן": "our Rabbis taught", "ת\"ר": "our Rabbis taught", "מתניתין": "our Mishnah", "מתני'": "our Mishnah", "גמרא": "Gemara", "מאי": "what", "מאי טעמא": "what is the reason", "מנא": "from where", "מנלן": "from where do we know", "אלא": "rather", "אבל": "but", "אטו": "is it the case that?", "אדרבה": "on the contrary", "איתמר": "it was stated", "איבעיא להו": "they raised a dilemma", "אי": "if", "אנא": "I", "אנן": "we", "הני": "these", "הא": "this", "ההוא": "that one", "בעי": "asked", "קמ\"ל": "it teaches us", "וכו'": "etc.", "ליה": "to him", "לה": "to her", "דאמר": "who said", "דתנן": "as we learned (in the Mishnah)", "דתניא": "as it was taught (in a baraita)", "דתני": "as he taught", "בשלמא": "granted", "מיגו": "since-they-could-have (legal principle)", "תיובתא": "refutation", "קל וחומר": "a fortiori", "ק\"ו": "a fortiori", "גזירה שווה": "analogical derivation", "גברא": "person (legal)", "חפצא": "object (legal)", "כי": "when / because", "היכי": "how", "היכא": "where", "היכי דמי": "what are the circumstances", "שמע מינה": "learn from this", "ש\"מ": "learn from this", "ת\"ש": "come and hear", "תא שמע": "come and hear", "רישא": "first clause", "סיפא": "last clause", "קמא": "the first [view]", "בתרא": "the later [view]", "הלכה": "halakha", "מצוה": "mitzvah", "איסור": "prohibition", "מותר": "permitted", "אסור": "forbidden", "חייב": "liable", "פטור": "exempt", "כשר": "valid", "פסול": "invalid", "טהור": "ritually pure", "טמא": "ritually impure", "שעה": "hour", "שעות": "hours", "יום": "day", "ימים": "days", "לילה": "night", "לילות": "nights", "שנה": "year", "שנים": "years", "אדם": "person", "בני אדם": "people", "בית": "house", "בתים": "houses", "איש": "man", "אנשים": "men", "אשה": "woman", "נשים": "women"}).map(([k, v]) => [k.replace(NIKUD, "").replace(/[״“”]/g, '"').replace(/׳/g, "'"), v]));
   // a few of our own: words with no English of their own, or so common the dictionary entry is noise
-  [["את", "(marks the object; no English word)"], ["של", "of"], ["לא", "not"], ["אין", "there is not / no"], ["כל", "all, every"]].forEach(([k, v]) => TALMUD_GLOSS.set(k, v));
+  [["דף", "page (daf)"], ["את", "(marks the object; no English word)"], ["של", "of"], ["לא", "not"], ["אין", "there is not / no"], ["כל", "all, every"]].forEach(([k, v]) => TALMUD_GLOSS.set(k, v));
   function talmudGloss(word) {
     const k = String(word).replace(NIKUD, "").replace(/[״“”]/g, '"').replace(/׳/g, "'").replace(/[.,:;?!]+$/, "").trim();
     if (TALMUD_GLOSS.has(k)) return TALMUD_GLOSS.get(k);
