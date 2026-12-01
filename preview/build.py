@@ -62,6 +62,10 @@ open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
 for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
     if os.path.basename(f) != "edits.json":
         shutil.copy(f, os.path.join(site, "translations"))
+# our own written daf notes (Flow per daf, Foundations per perek), fetched by the page when that daf opens
+notes_src = os.path.join(os.path.dirname(site), "data", "notes")
+if os.path.isdir(notes_src):
+    shutil.copytree(notes_src, os.path.join(site, "notes"), dirs_exist_ok=True)
 os.makedirs(os.path.join(site, "data"), exist_ok=True)  # learned word-association table, fetched lazily by the page
 shutil.copy(p("data", "lexalign.json"), os.path.join(site, "data", "lexalign.json"))
 print(f"built site/ ({len(os.listdir(os.path.join(site, 'translations')))} translation files)")

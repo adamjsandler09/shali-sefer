@@ -724,6 +724,7 @@
       id: `${D.book}-${daf}`.toLowerCase().replace(/\s+/g, "-"), kind: "daf", amud: daf.endsWith("b") ? "b" : "a",
       ref: `${D.book} ${daf}`,
       title: `${D.heBook} ${hebNum(n)}${daf.endsWith("a") ? "." : ":"}`, sub: `${D.book} ${daf}`, short: hebNum(n).replace(/["״׳']/g, "") + (daf.endsWith("a") ? "." : ":"),
+      book: D.book, daf, perekNum: D.perek?.num || 0,
       head: { mas: D.heBook, ord: D.perek?.ord || "", name: D.perek?.name || "", daf: hebNum(n) + (daf.endsWith("a") ? "." : ":"), heDaf: hebNum(n).replace(/["״׳']/g, "") + (daf.endsWith("a") ? "." : ":"), latin: n + (daf.endsWith("a") ? "A" : "B") },
       mainHtml, innerHtml, outerHtml, streams, links2: D.links2 || {}, conntext: D.conntext || {}, pesukim: D.pesukim || {},
       license: [D.gem.heLic, D.gem.enLic].filter(Boolean).join(" · "),
@@ -1018,7 +1019,7 @@
       // perakim that end on this daf: "הדרן עלך" goes after their last line (0-based segment)
       const ends = nodes.map((n, k) => { const m = /-(\d+[ab]):(\d+)\s*$/.exec(n.wholeRef || "") || /^[^\d]*(\d+[ab]):\d+-(\d+)$/.exec(n.wholeRef || "");
         return m && m[1] === daf ? { seg: +m[2] - 1, name: (n.heTitle || "").replace(/^פרק\s+/, ""), last: k === nodes.length - 1 } : null; }).filter(Boolean);
-      return { name: (nodes[i].heTitle || "").replace(/^פרק\s+/, ""), ord: `פרק ${ORD[i + 1] || hebNum(i + 1)}`, ends };
+      return { name: (nodes[i].heTitle || "").replace(/^פרק\s+/, ""), ord: `פרק ${ORD[i + 1] || hebNum(i + 1)}`, num: i + 1, ends };
     } catch { return null; }
   }
 
@@ -1668,7 +1669,7 @@
           <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Sugya colors ${state.autoTags ? "on" : "off"}</button>
         </div>
         <div class="mk-foot">
-          ${page.kind === "daf" && page.streams.gemara?.length ? `<button class="link-s daf-note" data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button>` : ""}
+          ${page.kind === "daf" && page.streams.gemara?.length ? `<button class="link-s daf-note" data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button><button class="link-s daf-note" data-ribbon="found" title="The key concepts of this perek" hidden>Foundations</button>` : ""}
           <button class="link-s" data-act="coms">${comCount} ${page.kind === "daf" ? "Connections" : "Commentaries"}</button>
           <button class="chev" data-act="settings" aria-label="Reading settings">${state.settings ? ICON.down : ICON.up}</button>
         </div>
@@ -1683,6 +1684,7 @@
     </div>`);
     el.addEventListener("click", (e) => {
       if (e.target.closest('[data-ribbon="flow"]')) { showFlowPanel(page); return; }
+      if (e.target.closest('[data-ribbon="found"]')) { showFoundations(page); return; }
       const lay = e.target.closest("[data-layout]"); if (lay) { const was = state.layout; state.layout = lay.dataset.layout; store.set("layout", state.layout); if (was !== state.layout && state.book?.kind === "chumash") reopenChumash(); else rerender(); return; }
       if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
@@ -1742,6 +1744,7 @@
     // the pen tools open just under the top bar, however tall the bar is on this screen
     const placePen = () => { const top = el.querySelector(".mk-top"), pen = el.querySelector(".pen-tools"), box = pen?.offsetParent || el; if (top) el.style.setProperty("--pen-top", Math.round(top.getBoundingClientRect().bottom - box.getBoundingClientRect().top + 8) + "px"); };
     requestAnimationFrame(() => { mountLeaf(el); placePen(); });
+    if (page.kind === "daf" && page.perekNum) notesGet(`foundations/${noteSlug(page.book)}-perek-${page.perekNum}.json`).then((f) => { const b = el.querySelector('[data-ribbon="found"]'); if (b && f?.terms?.length) b.hidden = false; });
     if (window.ResizeObserver) new ResizeObserver(placePen).observe(el.querySelector(".mk-top"));
     return el;
   }
@@ -3080,21 +3083,50 @@
     });
     return { id: "base-" + page.id, kind: "flow", title: `Flow · ${page.sub}`, ref: page.sub, flow: { steps: out }, updated: Date.now(), _ro: true, _base: true };
   }
+  // ---------- written daf notes (data/notes, shipped as site/notes): our own Flows per daf, Foundations per perek ----------
+  const noteSlug = (book) => String(book || "").replace(/\s+/g, "_");
+  const notesCache = new Map();
+  const notesGet = (path) => (notesCache.has(path) ? notesCache.get(path) : notesCache.set(path, fetch("notes/" + path).then((r) => (r.ok ? r.json() : null)).catch(() => null)).get(path));
+  // a read-only chart on screen: nothing can be changed until you make a copy
+  function chReadOnly(body) { body.classList.add("ro"); body.querySelectorAll("[contenteditable]").forEach((x) => x.setAttribute("contenteditable", "false")); body.onclick = body.oninput = body.onchange = null; body.querySelectorAll("select, input").forEach((x) => (x.disabled = true)); }
+  function chCopy(c) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._base; n.id = chUid(); n.title = `${c.title} (my copy)`; chSave(n); toast("Saved to your charts"); showCharts(n); }
+  // the written Flow for a daf as charts: the sugya flow, and a machlokes table when the daf has one
+  function writtenFlow(page, w) {
+    const flow = { id: "base-" + page.id, kind: "flow", title: `Flow · ${page.sub}`, ref: page.sub, updated: Date.now(), _ro: true, _base: true,
+      flow: { steps: (w.steps || []).map((x) => ({ id: chUid(), type: x.type || "n", text: x.he || "", note: x.en || "", refTo: x.refTo || null })) } };
+    const m = w.machlokes;
+    const table = m?.cols?.length ? { id: "base-t-" + page.id, kind: "table", title: `${m.title || "Machlokes"} · ${page.sub}`, ref: page.sub, updated: Date.now(), _ro: true, _base: true,
+      table: { cols: m.cols, rows: (m.rows || []).map((r) => ({ label: r.label || "", cells: r.cells || [] })).concat(m.ruling ? [{ label: "Ruling", cells: [].concat(m.ruling), v: true }] : []) } } : null;
+    return { flow, table, summary: w.summary || "" };
+  }
   // Flow opens beside the daf (like Connections), not over the whole screen; your copy opens in Charts to edit
-  function showFlowPanel(page) {
+  async function showFlowPanel(page) {
     const open = document.querySelector(".sheet.flow"); document.querySelector(".sheet")?.remove();
-    if (open) return;   // the ribbon toggles the panel
-    const c = baseFlow(page);
+    if (open) return;   // the button toggles the panel
+    const w = await notesGet(`flow/${noteSlug(page.book)}-${page.daf}.json`);
+    const { flow, table, summary } = w ? writtenFlow(page, w) : { flow: baseFlow(page), table: null, summary: "" };
     const sheet = h(`<aside class="sheet flow" aria-label="Flow">
-      <div class="sheet-h"><h3>Flow</h3><small class="fl-ro">Otzar's chart · read only</small><span class="sp"></span><button class="ch-act pri" data-copy>Make a copy</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
-      <div class="sheet-b"><div class="ch-body"></div></div></aside>`);
-    const body = $(".ch-body", sheet);
-    chFlow(body, c);
-    body.classList.add("ro"); body.querySelectorAll("[contenteditable]").forEach((x) => x.setAttribute("contenteditable", "false")); body.onclick = body.oninput = body.onchange = null; body.querySelectorAll("select, input").forEach((x) => (x.disabled = true));
+      <div class="sheet-h"><h3>Flow</h3><small class="fl-ro">Otzar's chart · ${w ? "written" : "automatic"} · read only</small><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="sheet-b">${summary ? `<p class="fl-sum">${esc(summary)}</p>` : ""}
+        <div class="fl-h"><b>Sugya flow</b><button class="ch-act pri" data-copy="flow">Make a copy</button></div><div class="ch-body" data-c="flow"></div>
+        ${table ? `<div class="fl-h"><b>${esc(table.title.replace(/ · .*$/, ""))}</b><button class="ch-act" data-copy="table">Make a copy</button></div><div class="ch-body" data-c="table"></div>` : ""}</div></aside>`);
+    const fb = $('[data-c="flow"]', sheet); chFlow(fb, flow); chReadOnly(fb);
+    if (table) { const tb = $('[data-c="table"]', sheet); chTable(tb, table); chReadOnly(tb); }
     sheet.addEventListener("click", (e) => {
       if (e.target.closest("[data-close]")) return sheet.remove();
-      if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._base; n.id = chUid(); n.title = `${c.title} (my copy)`; chSave(n); sheet.remove(); toast("Saved to your charts"); showCharts(n); }
+      const cp = e.target.closest("[data-copy]"); if (cp) { sheet.remove(); chCopy(cp.dataset.copy === "table" ? table : flow); }
     });
+    document.querySelector(".mk-stage").appendChild(sheet);
+  }
+  // Foundations: the perek's key concepts, Hebrew term first, each in two or three plain sentences
+  async function showFoundations(page) {
+    const open = document.querySelector(".sheet.found"); document.querySelector(".sheet")?.remove();
+    if (open) return;
+    const f = await notesGet(`foundations/${noteSlug(page.book)}-perek-${page.perekNum}.json`);
+    const sheet = h(`<aside class="sheet flow found" aria-label="Foundations">
+      <div class="sheet-h"><h3>Foundations</h3><small class="fl-ro">${esc(page.head?.name ? `${page.head.ord} · ${page.head.name}` : "This perek")}</small><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="sheet-b">${f?.terms?.length ? f.terms.map((t) => `<div class="fd-t"><div class="fd-h"><b>${esc(t.en || "")}</b><span class="he">${esc(t.he || "")}</span></div><p>${esc(t.explain || "")}</p></div>`).join("") : `<p class="sub">Foundations for this perek aren't written yet.</p>`}</div></aside>`);
+    sheet.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) sheet.remove(); });
     document.querySelector(".mk-stage").appendChild(sheet);
   }
   function showCharts(open) {
