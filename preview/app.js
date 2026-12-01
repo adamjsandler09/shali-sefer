@@ -1639,7 +1639,6 @@
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
       <div class="mk-stage">
-        ${page.kind === "daf" && page.streams.gemara?.length ? `<div class="ribbons" role="group" aria-label="Daf notes"><button data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button></div>` : ""}
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
           <button data-act="prev" aria-label="Previous page">${ICON.up}</button>
@@ -1669,6 +1668,7 @@
           <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Sugya colors ${state.autoTags ? "on" : "off"}</button>
         </div>
         <div class="mk-foot">
+          ${page.kind === "daf" && page.streams.gemara?.length ? `<button class="link-s daf-note" data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button>` : ""}
           <button class="link-s" data-act="coms">${comCount} ${page.kind === "daf" ? "Connections" : "Commentaries"}</button>
           <button class="chev" data-act="settings" aria-label="Reading settings">${state.settings ? ICON.down : ICON.up}</button>
         </div>
@@ -1682,7 +1682,7 @@
       </div>
     </div>`);
     el.addEventListener("click", (e) => {
-      if (e.target.closest('[data-ribbon="flow"]')) { showCharts(baseFlow(page)); return; }
+      if (e.target.closest('[data-ribbon="flow"]')) { showFlowPanel(page); return; }
       const lay = e.target.closest("[data-layout]"); if (lay) { const was = state.layout; state.layout = lay.dataset.layout; store.set("layout", state.layout); if (was !== state.layout && state.book?.kind === "chumash") reopenChumash(); else rerender(); return; }
       if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
@@ -3079,6 +3079,23 @@
       else if (x.type === "a") x.refTo = back(["q", "c"]);
     });
     return { id: "base-" + page.id, kind: "flow", title: `Flow · ${page.sub}`, ref: page.sub, flow: { steps: out }, updated: Date.now(), _ro: true, _base: true };
+  }
+  // Flow opens beside the daf (like Connections), not over the whole screen; your copy opens in Charts to edit
+  function showFlowPanel(page) {
+    const open = document.querySelector(".sheet.flow"); document.querySelector(".sheet")?.remove();
+    if (open) return;   // the ribbon toggles the panel
+    const c = baseFlow(page);
+    const sheet = h(`<aside class="sheet flow" aria-label="Flow">
+      <div class="sheet-h"><h3>Flow</h3><small class="fl-ro">Otzar's chart · read only</small><span class="sp"></span><button class="ch-act pri" data-copy>Make a copy</button><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="sheet-b"><div class="ch-body"></div></div></aside>`);
+    const body = $(".ch-body", sheet);
+    chFlow(body, c);
+    body.classList.add("ro"); body.querySelectorAll("[contenteditable]").forEach((x) => x.setAttribute("contenteditable", "false")); body.onclick = body.oninput = body.onchange = null; body.querySelectorAll("select, input").forEach((x) => (x.disabled = true));
+    sheet.addEventListener("click", (e) => {
+      if (e.target.closest("[data-close]")) return sheet.remove();
+      if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._base; n.id = chUid(); n.title = `${c.title} (my copy)`; chSave(n); sheet.remove(); toast("Saved to your charts"); showCharts(n); }
+    });
+    document.querySelector(".mk-stage").appendChild(sheet);
   }
   function showCharts(open) {
     document.querySelector(".ch-bg")?.remove();

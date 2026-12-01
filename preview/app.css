@@ -1992,9 +1992,19 @@ html:root[data-paper="dark"] .reader .leaf-inner ::selection { background: #7a3a
 .lib-sub { font: 600 .8rem var(--font-ui); letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #7a6a60); margin: 1.6rem 0 .7rem; }
 .shelf .shelf-on { display: block; font: 500 .72rem var(--font-ui); color: var(--muted, #7a6a60); margin-top: .15rem; }
 /* Daf notes: ribbons hanging from the top edge of the page, like the ribbon markers in a sefer */
-.ribbons { position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; gap: 6px; }
+.ribbons { position: absolute; top: 0; right: 1.4rem; z-index: 5; display: flex; gap: 6px; }
 .ribbons button { background: #7a1f2b; color: #fbf0e1; font: 600 .8rem var(--font-ui); padding: .55rem .95rem .45rem; border-radius: 0 0 .55rem .55rem; border: 0; box-shadow: 0 .15rem .5rem #2a0d1330; cursor: pointer; }
 .ribbons button:hover { padding-top: .75rem; }
 /* a read-only chart shows its content only: no type buttons, step tools or add buttons */
 .ch-body.ro .chf-ty button:not(.on), .ch-body.ro .chf-ft, .ch-body.ro .cht-tools, .ch-body.ro .chb-tools, .ch-body.ro .chb-pal { display: none !important; }
 .ch-body.ro .chf-ty button.on { pointer-events: none; }
+
+/* Flow panel beside the daf: the read-only chart fits the panel's width */
+.sheet.flow { width: min(460px, 100%); }
+.sheet.flow .sheet-h { gap: 8px; }
+.sheet.flow .fl-ro { font: .72rem var(--font-ui); color: var(--muted, #7a6a60); }
+.sheet.flow .ch-act { font-size: .75rem; }
+.sheet.flow .chf { padding: 0; margin: 0; }
+/* daf notes sit with Connections in the bar under the translation */
+.mk-foot .daf-note { margin-inline-end: .9rem; }
+.mk-foot .daf-note ~ .link-s { margin-inline-end: auto; }
