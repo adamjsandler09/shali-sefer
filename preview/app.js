@@ -1444,11 +1444,19 @@
       let nodes = toc, here = null; const path = state.libPath || [];
       for (const c of path) { here = nodes.find((x) => x.category === c); if (!here) break; nodes = here.contents || []; }
       const cats = nodes.filter((x) => x.category), books = nodes.filter((x) => x.title);
+      // works printed around another work (the Baal HaMaor, Milchemet Hashem, Nimukei Yosef on the Rif; those on the Rosh)
+      // sit in Sefaria under "<work> › Commentary": show them on this shelf too, next to the work they comment on
+      const lifted = [], liftedBooks = [];
+      cats.forEach((c) => (c.contents || []).filter((x) => x.category === "Commentary").forEach((cm) => (cm.contents || []).forEach((x) => {
+        if (x.category && (x.contents || []).length) lifted.push({ ...x, on: c.category, heOn: c.heCategory || "", path: [...path, c.category, "Commentary", x.category] });
+        else if (x.title) liftedBooks.push({ ...x, on: c.category });
+      })));
       inner.innerHTML = `
         <nav class="crumbs-l"><button data-lib="">${L("Library", "ספרייה")}</button>${path.map((c, i) => `<span>›</span><button data-lib="${esc(path.slice(0, i + 1).join("/"))}">${esc(c)}</button>`).join("")}</nav>
         <div class="greet"><h1>${here ? `${esc(here.category)} <span class="he">${esc(here.heCategory || "")}</span>` : L("The library", "הספרייה")}</h1></div>
         ${cats.length ? `<div class="shelves">${cats.map((c) => `<button class="shelf" data-lib="${esc([...path, c.category].join("/"))}"><span class="he">${esc(c.heCategory || SHELF_HE[c.category] || "")}</span><strong>${esc(c.category)}</strong></button>`).join("")}</div>` : ""}
-        ${books.length ? `<div class="booklist">${books.map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span></button>`).join("")}</div>` : ""}`;
+        ${lifted.length ? `<h2 class="lib-sub">Printed with the ${[...new Set(lifted.map((x) => x.on))].map(esc).join(" and the ")}</h2><div class="shelves">${lifted.map((c) => `<button class="shelf" data-lib="${esc(c.path.join("/"))}"><span class="he">${esc(c.heCategory || "")}</span><strong>${esc(c.category)}</strong><small class="shelf-on">on the ${esc(c.on)}</small></button>`).join("")}</div>` : ""}
+        ${books.length || liftedBooks.length ? `<div class="booklist">${books.concat(liftedBooks).map((b) => `<button class="bookrow" data-toc="${esc(b.title)}"><span class="he">${esc(b.heTitle || "")}</span><span class="t">${esc(b.title)}</span></button>`).join("")}</div>` : ""}`;
     })();
     el.addEventListener("click", (e) => {
       const l = e.target.closest("[data-lib]"); if (l) { state.libPath = l.dataset.lib ? l.dataset.lib.split("/") : []; render(); return; }
