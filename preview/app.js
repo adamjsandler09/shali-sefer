@@ -1639,6 +1639,7 @@
         <button data-act="finger" class="${state.fingerDraw ? "on" : ""}">Finger</button>
       </div>
       <div class="mk-stage">
+        ${page.kind === "daf" && page.streams.gemara?.length ? `<div class="ribbons" role="group" aria-label="Daf notes"><button data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button></div>` : ""}
         <div class="leaf-scroll"><div class="leaf-box"></div></div>
         <div class="amud-nav">
           <button data-act="prev" aria-label="Previous page">${ICON.up}</button>
@@ -1681,6 +1682,7 @@
       </div>
     </div>`);
     el.addEventListener("click", (e) => {
+      if (e.target.closest('[data-ribbon="flow"]')) { showCharts(baseFlow(page)); return; }
       const lay = e.target.closest("[data-layout]"); if (lay) { const was = state.layout; state.layout = lay.dataset.layout; store.set("layout", state.layout); if (was !== state.layout && state.book?.kind === "chumash") reopenChumash(); else rerender(); return; }
       if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
@@ -3053,6 +3055,31 @@
     store.set("chart:" + id, null);
   }
 
+  // ---------- Flow: the Otzar's own chart of the daf's sugya, built from each line's role (question, answer, challenge, proof).
+  // It opens read-only; "Make a copy" saves the reader's own copy to their charts. The base is never changed or saved.
+  const FLOW_TYPE = { question: "q", answer: "a", attack: "c", defense: "a", proof: "p", statement: "n" };
+  function baseFlow(page) {
+    const steps = [];
+    let last = null;
+    (page.streams.gemara || []).forEach((p) => {
+      const type = FLOW_TYPE[p.tag] || "n";
+      const en = stripTags(p.literal || p.html || "").trim();
+      // consecutive lines with the same role in the same passage are one step
+      if (last && last.type === type && last.seg === p.seg) { last.he.push(p.he); if (en) last.en.push(en); return; }
+      last = { id: chUid(), type, seg: p.seg, he: [p.he], en: en ? [en] : [] };
+      steps.push(last);
+    });
+    const short = (t, n) => (t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t);
+    const out = steps.map((x) => ({ id: x.id, type: x.type, text: short(x.he.join(" ").replace(NIKUD, ""), 90), note: short(x.en.join(" "), 160) }));
+    // a challenge refers back to what it challenges; an answer to the question or challenge it answers
+    out.forEach((x, i) => {
+      const back = (types) => { for (let j = i - 1; j >= 0; j--) if (types.includes(out[j].type)) return j + 1; return null; };
+      if (x.type === "c") x.refTo = back(["a", "n", "p"]);
+      else if (x.type === "a" && i && ["q", "c"].includes(out[i - 1].type)) x.refTo = null;   // right after it: the order says it
+      else if (x.type === "a") x.refTo = back(["q", "c"]);
+    });
+    return { id: "base-" + page.id, kind: "flow", title: `Flow · ${page.sub}`, ref: page.sub, flow: { steps: out }, updated: Date.now(), _ro: true, _base: true };
+  }
   function showCharts(open) {
     document.querySelector(".ch-bg")?.remove();
     const ref = state.view === "reader" ? curRef().ref : "";
@@ -3087,7 +3114,7 @@
       app.innerHTML = `<div class="ch-h"><button class="ch-back" data-home>${ICON.left}<span>Charts</span></button>
           <input class="ch-title" placeholder="Name this chart" value="${esc(c.title)}" aria-label="Chart name">
           ${c._ro ? `<span class="ch-ref">${esc(c.ref || "")}</span>` : `<button class="ch-ref ch-attach" data-attach title="Which text this chart belongs to">${c.ref ? esc(c.ref) : "Attach to a text"}</button>`}<span class="sp"></span>
-          ${c._ro ? `<span class="ch-ro">Shared with you${c._by ? " by " + esc(c._by) : ""}</span><button class="ch-act pri" data-copy>Save a copy</button>` : `<span class="ch-saved-st">${cloud.user ? "Saved to your account" : "Saved on this device"}</span>`}
+          ${c._ro ? `<span class="ch-ro">${c._base ? "Otzar's chart · read only" : `Shared with you${c._by ? " by " + esc(c._by) : ""}`}</span><button class="ch-act pri" data-copy>${c._base ? "Make a copy" : "Save a copy"}</button>` : `<span class="ch-saved-st">${cloud.user ? "Saved to your account" : "Saved on this device"}</span>`}
           <button class="ch-act" data-pdf>Export PDF</button>${c._ro ? "" : `<button class="ch-act" data-share>Share</button><button class="ch-del" data-del>Delete</button>`}<button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
         <div class="ch-body"></div>`;
       $(".ch-title", app).oninput = (e) => { c.title = e.target.value; chSave(c); };
@@ -3099,13 +3126,15 @@
         if (e.target.closest("[data-pdf]")) chExport(c, app);
         if (e.target.closest("[data-share]")) chShare(c);
         if (e.target.closest("[data-attach]")) chAttach(c, () => edit(c));
-        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); n.title = n.title || "Shared chart"; chSave(n); toast("Saved to your charts"); edit(n); }
+        if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(c)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); n.title = c._base ? `${c.title} (my copy)` : n.title || "Shared chart"; delete n._base; chSave(n); toast("Saved to your charts"); edit(n); }
       };
       const body = $(".ch-body", app);
       if (c.kind === "whiteboard") chWhiteboard(body, c);
       else if (c.kind === "board") chBoard(body, c);
       else if (c.kind === "flow") chFlow(body, c);
       else chTable(body, c);
+      // a read-only chart (shared with you, or the Otzar's own): nothing on it can be changed until you make a copy
+      if (c._ro) { body.classList.add("ro"); body.querySelectorAll("[contenteditable]").forEach((x) => x.setAttribute("contenteditable", "false")); body.onclick = body.oninput = body.onchange = null; body.querySelectorAll("select, input").forEach((x) => (x.disabled = true)); }
     }
     const first = open && (typeof open === "object" ? open : store.get("chart:" + open, null));
     first ? edit(first) : home();
