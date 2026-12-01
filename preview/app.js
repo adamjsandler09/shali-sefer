@@ -1977,28 +1977,100 @@
   }
 
   // Word mode: the highlighted word, its dictionary meaning (Jastrow first, from Sefaria's lexicons), and the line's English for context
+  // ---------- Jastrow, picked right and read cleanly ----------
+  // Sefaria's word lookup guesses the entry from the spelling alone (שיעלה → "mountain goat", השחר → "to dig").
+  // Instead: try the forms the word can come from (prefix letters off, a future-tense letter off, common endings off),
+  // fetch every Jastrow entry for them, and rank the entries by whether their meanings appear in this line's English.
+  const toFinal = (w) => w.replace(/[כמנפצ]$/, (c) => ({ כ: "ך", מ: "ם", נ: "ן", פ: "ף", צ: "ץ" }[c]));
+  function jasForms(word) {
+    const w0 = String(word).replace(NIKUD, "").replace(/[^א-ת]/g, "");
+    const out = [], add = (f, cost) => { f = toFinal(f); if (f.length >= 2 && !out.some((o) => o.f === f)) out.push({ f, cost }); };
+    if (!w0) return out;
+    const bases = [[w0, 0]];
+    for (let i = 1; i <= 3 && w0.length - i >= 2; i++) { if (!"ובהלמכשד".includes(w0[i - 1])) break; bases.push([w0.slice(i), i]); }
+    bases.forEach(([b, c]) => add(b, c));
+    // weak roots lose a letter: a two-letter stem may be a hollow root (בא → בוא, קם → קום) or end in א / ה (קר → קרא, הו → הוה)
+    const weak = (st, c) => { if (st.length === 2) [st[0] + "ו" + st[1], st[0] + "י" + st[1], st + "א", st + "ה"].forEach((x) => add(x, c + 0.5)); };
+    const stems = [];
+    bases.forEach(([b, c]) => {
+      stems.push([b, c]);
+      if (/^[יתנא]/.test(b) && b.length >= 4) stems.push([b.slice(1), c + 1.5]);   // future / first person: יעלה → עלה
+      if (b.length >= 4) for (let k = 1; k < b.length - 1; k++) if (b[k] === "ו" || (b[k] === "י" && k === b.length - 2)) stems.push([b.slice(0, k) + b.slice(k + 1), c + 0.5]);   // a vowel letter inside: קורין → קרין, לאכול → אכל
+    });
+    stems.forEach(([b, c]) => {
+      add(b, c); weak(b, c);
+      const suf = /(יהו|ינן|יה|ין|ים|ות|תא|נא|הו|ן|י|ה|א|ו|ת)$/.exec(b);
+      if (suf && b.length - suf[1].length >= 2) { const st = b.slice(0, -suf[1].length); add(st, c + 1.5); weak(st, c + 1.5); }
+    });
+    return out.sort((a, b) => a.cost - b.cost).slice(0, 14);
+  }
+  // the meanings in a Jastrow entry are the italic text in its definitions; everything else is citations and notes
+  const JAS_ABBR = [[/\bb\.\s?h\./g, "Biblical Hebrew"], [/\bch\./g, "Aramaic"], [/\bpr\.\s?n\./g, "proper name"], [/\bdenom\./g, "from the noun"], [/\ba\.\s?fr\./g, "and often"], [/\bcmp\./g, "compare"], [/\bsq\./g, "and following"], [/\bib\./g, "same place"], [/\bl\.\s?c\./g, "same passage"], [/\bvar\./g, "variant"], [/\bed\./g, "edition"], [/\bMs\./g, "manuscript"], [/\bv\./g, "see"]];
+  const jasAbbr = (t) => JAS_ABBR.reduce((x, [re, v]) => x.replace(re, v), t);
+  const MORPH = { "m.": "noun, masculine", "f.": "noun, feminine", "c.": "noun", "adj.": "adjective", "adv.": "adverb", "pl.": "plural", "ch.": "Aramaic", "prep.": "preposition", "conj.": "conjunction", "pron.": "pronoun", "interj.": "exclamation", "pr. n.": "proper name", "b. h.": "Biblical Hebrew", "denom.": "from a noun" };
+  const morphText = (m) => (m || "").split(/\s*,\s*|\s+(?=[a-z]+\.)/).map((x) => MORPH[x.trim()] || x.trim()).filter(Boolean).join(", ");
+  function jasMeanings(e) {
+    const out = [];
+    const walk = (list, label) => (list || []).forEach((x) => {
+      const bin = x.grammar?.binyan_form ? [].concat(x.grammar.binyan_form).join(", ") : x.form || "";
+      const its = [];
+      if (x.definition) { const d = new DOMParser().parseFromString(`<div>${x.definition}</div>`, "text/html"); const full = d.body.textContent; let at = 0;
+        // Jastrow puts a root's origin in brackets first ("[to rub, grind,] to eat"): a meaning inside [ ] is not the meaning
+        d.querySelectorAll("i, em").forEach((n) => { const pos = full.indexOf(n.textContent, at); if (pos >= 0) at = pos + n.textContent.length;
+          const before = pos >= 0 ? full.slice(0, pos) : ""; if ((before.match(/\[/g) || []).length > (before.match(/\]/g) || []).length) return;
+          const t = n.textContent.replace(/\s+/g, " ").trim().replace(/^[,;:.\s]+|[,;:\s]+$/g, ""); if (t && /[a-z]/i.test(t) && !/^(ib|a\. fr|v|s|l\. c)\.?$/i.test(t)) its.push(t); }); }
+      if (its.length) out.push({ bin: bin || label || "", text: [...new Set(its)].join("; ") });
+      walk(x.senses, bin || label);
+    });
+    walk(e.content?.senses);
+    return out;
+  }
+  const jasCache = new Map();
+  // a failed lookup is not remembered (it is tried again next time), and one retry covers a dropped request
+  const jasGet = (f) => sget(`/api/words/${encodeURIComponent(f)}?never_split=1`).catch(() => new Promise((ok) => setTimeout(ok, 400)).then(() => sget(`/api/words/${encodeURIComponent(f)}?never_split=1`)));
+  const jasFetch = (f) => {
+    if (jasCache.has(f)) return jasCache.get(f);
+    const pr = jasGet(f).then((l) => (Array.isArray(l) ? l : [])).catch(() => { jasCache.delete(f); return []; });
+    jasCache.set(f, pr); return pr;
+  };
+  // ranked entries for a word: [{ e, hw, meanings, score, lex, jas }]; ctxEn = this line's English (may be "")
+  async function jastrowFind(word, ctxEn = "") {
+    // the likely forms first (the word, prefixes off); the rest only when those give nothing good
+    const all = jasForms(word);
+    let forms = all.filter((x) => x.cost <= 1.5);
+    let lists = await Promise.all(forms.map((x) => jasFetch(x.f)));
+    const good = lists.some((l) => l.some((e) => /Jastrow/i.test(e.parent_lexicon || "") && JSON.stringify(e.content?.senses || []).length > 1500));
+    if (!good) { const more = all.filter((x) => x.cost > 1.5); forms = forms.concat(more); lists = lists.concat(await Promise.all(more.map((x) => jasFetch(x.f)))); }
+    const ctx = new Set(String(ctxEn).toLowerCase().split(/[^a-z]+/).filter((x) => x.length > 2 && !EN_STOP.has(x)).map(enStem));
+    const seen = new Set(), ranked = [], other = [];
+    lists.forEach((list, i) => list.forEach((e) => {
+      const key = (e.parent_lexicon || "") + "|" + e.headword; if (seen.has(key)) return; seen.add(key);
+      const jas = /Jastrow/i.test(e.parent_lexicon || "");
+      const meanings = jasMeanings(e);
+      const hwPlain = String(e.headword || "").replace(NIKUD, "").replace(/[^א-ת]/g, "");
+      // a long entry is a common word (עלה "go up"), a few lines a rare one ("gazelle"): size is the frequency guess
+      const size = JSON.stringify(e.content?.senses || []).length;
+      let score = -forms[i].cost + Math.log2(Math.max(1, size / 120));
+      if (toFinal(hwPlain) === forms[i].f) score += 1.5;
+      if (/[־-]\s*$/.test(e.headword || "")) score -= 6;               // a prefix or suffix entry (אִתְ־)
+      if (!meanings.length) score -= 6;                                  // only "see X": a pointer, no meaning
+      const words = meanings.slice(0, 4).map((m) => m.text).join(" ").toLowerCase().split(/[^a-z]+/).filter((x) => x.length > 2 && !EN_STOP.has(x)).map(enStem);
+      const hits = new Set(words.filter((x) => ctx.has(x))).size;
+      score += Math.min(hits, 2) * 2.5;   // its main meanings are in this line's English
+      const item = { e, hw: e.headword, meanings, score, lex: (e.parent_lexicon || "").replace(/ Dictionary| Lexicon/g, ""), jas, hits };
+      (jas ? ranked : other).push(item);
+    }));
+    ranked.sort((a, b) => b.score - a.score);
+    return ranked.length ? ranked : other.sort((a, b) => b.score - a.score).slice(0, 1);
+  }
+  // Word mode wants a short form: the best entries with their first meanings
   const lexCache = new Map();
-  async function lookupWord(word, ref) {
-    const k = word + "|" + ref; if (lexCache.has(k)) return lexCache.get(k);
-    const fetchOne = (w) => sget(`/api/words/${encodeURIComponent(w)}?lookup_ref=${encodeURIComponent(ref)}&never_split=1`).then((list) => (Array.isArray(list) ? list : [])).catch(() => []);
-    const toEntry = (e) => {
-      const senses = []; const walk = (c) => (c || []).forEach((x) => { if (x.definition) senses.push(stripTags(x.definition)); walk(x.senses); });
-      walk(e.content?.senses);
-      return { hw: e.headword, lex: (e.parent_lexicon || "").replace(/ Dictionary| Lexicon/g, ""), def: senses.slice(0, 3).join("; ").slice(0, 360), jas: /Jastrow/i.test(e.parent_lexicon || "") };
-    };
-    const pr = (async () => {
-      // Jastrow always: the word as printed, then without its prefix letters (ו ה ב ל מ כ ש ד), until Jastrow has it
-      const forms = [word]; let w = word;
-      while (/^[ובהלמכשד]/.test(w) && w.length > 3) { w = w.slice(1); forms.push(w); }
-      let other = [];
-      for (const f of forms) {
-        const ents = (await fetchOne(f)).map(toEntry).filter((e) => e.def);
-        const jas = ents.filter((e) => e.jas);
-        if (jas.length) return jas.slice(0, 2);
-        if (!other.length) other = ents;
-      }
-      return other.slice(0, 1);   // only when Jastrow has nothing at all
-    })();
+  async function lookupWord(word, ref, ctxEn = "") {
+    const k = word + "|" + ctxEn; if (lexCache.has(k)) return lexCache.get(k);
+    const pr = jastrowFind(word, ctxEn).then((list) => list.filter((x) => x.meanings.length || !x.jas).slice(0, 2).map((x) => ({
+      hw: x.hw, lex: x.lex, jas: x.jas, hits: x.hits,
+      def: x.meanings.length ? x.meanings.slice(0, 3).map((m) => (m.bin ? m.bin + " " : "") + m.text).join("; ") : jasAbbr(stripTags((x.e.content?.senses || []).map((y) => y.definition || "").join(" "))).slice(0, 200),
+    })).filter((x) => x.def));
     lexCache.set(k, pr); return pr;
   }
   const EN_STOP = new Set("the a an of to and or in on at by for from with as is are was were be been it its he she they his her their this that these those who whom which what when one not no so but if than then there here i you we us our your him them also etc".split(" "));
@@ -2025,16 +2097,20 @@
     const nextW = key ? w.closest(".leaf-inner")?.querySelector(`.w[data-w="${key}:${+i + 1}"]`) : null;
     const fixed = talmudGloss(shown);
     let inLine = "";
-    if (!fixed) { await loadSelLex(); inLine = englishFor(w, nextW).map((x) => x.tk.w).join(" ").replace(/^[("“'[]+|[.,;:?!)"”'\]]+$/g, ""); }
-    const ents = await lookupWord(word, ref);
-    // no learned match: the dictionary's own meanings, looked for among this line's English words (בערבין → "evening")
-    if (!fixed && !inLine && ents.length) inLine = dictInLine(ents, p);
-    const main = fixed || inLine;
+    const ents = await lookupWord(word, ref, ctx);
+    // the dictionary's meanings found among this line's English words (both agree: בערבין → "evening");
+    // otherwise the learned word association; the dictionary's own meaning last
+    if (!fixed && ents.length) inLine = dictInLine(ents.slice(0, 1), p);
+    // dictionary and line don't agree: Jastrow's own first meaning; the learned word association only when Jastrow has nothing
+    let fromDict = "";
+    if (!fixed && !inLine && ents[0]?.jas) fromDict = ents[0].def.split(/;\s*/)[0].replace(/^(Pi|Pa|Af|Hif|Nif|Ithpa|Ithpe|Hithp|Pe|Kal|Pol|Ithpol)\.?\s+/, "");
+    if (!fixed && !inLine && !fromDict) { await loadSelLex(); inLine = englishFor(w, nextW).map((x) => x.tk.w).join(" ").replace(/^[("“'[]+|[.,;:?!)"”'\]]+$/g, ""); }
+    const main = fixed || inLine || fromDict;
     if (document.querySelector(".gl-he")?.textContent !== shown) return;   // moved on already
     const first = (e) => e.def.split(/;\s*/)[0].replace(/\s*\b(Gen|Ex|Lev|Num|Deut|Ber|Shabb|Yoma|Sabb|Y\.|Tosef|Sifra|Sifre|Pes|Keth|Snh|Kidd|Git|B\. Kam|B\. Mets|B\. Bath|Ib)\b.*$/, "").trim().slice(0, 110);
     const dict = ents.length ? `<span class="tsrc">${esc(ents[0].lex)}:</span> <b>${esc(ents[0].hw)}</b> ${esc(main ? first(ents[0]) : ents.map(first).filter(Boolean).join("; "))}` : "";
     t.innerHTML = (main
-        ? `<div class="wm-main">${esc(main)}</div><div class="wm-how g">${fixed ? "Talmudic term" : "as this line's translation renders it"}</div>${dict ? `<div class="wm-dict">${dict}</div>` : ""}`
+        ? `<div class="wm-main">${esc(main)}</div><div class="wm-how g">${fixed ? "Talmudic term" : fromDict ? `Jastrow · ${esc(ents[0].hw || "")}` : "as this line's translation renders it"}</div>${dict ? `<div class="wm-dict">${dict}</div>` : ""}`
         : dict || `<span class="g">No meaning found for this word.</span>`)
       + (ctx ? `<div class="wm-ctx"><span class="g">In this line:</span> ${esc(ctx)}</div>` : "");
   }
@@ -2689,7 +2765,7 @@
     // Sefaria's entry html → safe html: links to texts open them here, links to other Jastrow entries open those entries
     const doc = new DOMParser().parseFromString(`<div>${html || ""}</div>`, "text/html");
     const walk = (node) => [...node.childNodes].map((c) => {
-      if (c.nodeType === 3) return esc(c.textContent);
+      if (c.nodeType === 3) return esc(jasAbbr(c.textContent));
       if (c.nodeType !== 1) return "";
       const inner = walk(c), tag = c.tagName.toLowerCase(), ref = c.getAttribute("data-ref");
       if (tag === "a" && ref) {
@@ -2709,7 +2785,7 @@
     }).join("");
     return items ? `<ol class="dj-senses d${depth}">${items}</ol>` : "";
   }
-  function showDictionary(word) {
+  function showDictionary(word, ctxEn = "") {
     document.querySelector(".dj-bg")?.remove();
     const m = h(`<div class="modal-bg ch-bg dj-bg"><div class="ch-app dj-app" role="dialog" aria-label="Jastrow dictionary">
       <div class="ch-h"><div class="ch-hd"><h2>Dictionary <span class="he">מילון</span></h2><small>Jastrow</small></div><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
@@ -2733,16 +2809,13 @@
       const w = clean(q); if (!w) return;
       const my = ++seq; sugg.innerHTML = "";
       out.innerHTML = `<p class="dj-hint">Looking up ${esc(w)}…</p>`;
-      const forms = [w]; let x = w; while (/^[ובהלמכשד]/.test(x) && x.length > 2) { x = x.slice(1); forms.push(x); }
-      let ents = [];
-      for (const f of forms) {
-        const list = await sget(`/api/words/${encodeURIComponent(f)}?never_split=1`).catch(() => []);
-        ents = (Array.isArray(list) ? list : []).filter((e) => /Jastrow/i.test(e.parent_lexicon || ""));
-        if (ents.length) break;
-      }
+      // the forms the word can come from, every Jastrow entry for them, best first (pointer-only entries last)
+      const found = (await jastrowFind(w, ctxEn)).filter((x) => x.jas);
+      const ents = found.filter((x) => x.score > -5).slice(0, 4).map((x) => x.e);
       if (my !== seq) return;
       if (!ents.length) { out.innerHTML = `<p class="dj-hint">Jastrow has no entry for <span class="he">${esc(w)}</span>. Try the word without its prefix or suffix, or pick from the list as you type.</p>`; return; }
-      out.innerHTML = ents.map((e) => `<article class="dj-entry"><h3><span class="he">${esc(e.headword || "")}</span>${e.content?.morphology ? `<small>${esc(e.content.morphology)}</small>` : ""}</h3>${e.alt_headwords?.length ? `<div class="dj-alt he">${esc(e.alt_headwords.join(", "))}</div>` : ""}${jasSenses(e.content?.senses)}</article>`).join("");
+      // each entry: its meanings as a clean numbered list (the italic glosses, with the verb pattern), the whole entry one tap away
+      out.innerHTML = ents.map((e) => { const ms = jasMeanings(e); return `<article class="dj-entry"><h3><span class="he">${esc(e.headword || "")}</span>${e.content?.morphology ? `<small>${esc(morphText(e.content.morphology))}</small>` : ""}</h3>${e.alt_headwords?.length ? `<div class="dj-alt he">${esc(e.alt_headwords.join(", "))}</div>` : ""}${ms.length ? `<ol class="dj-mean">${ms.map((m) => `<li>${m.bin ? `<span class="dj-bin">${esc(m.bin)}</span> ` : ""}${esc(m.text)}</li>`).join("")}</ol><details class="dj-full"><summary>Full entry with sources</summary>${jasSenses(e.content?.senses)}</details>` : jasSenses(e.content?.senses)}</article>`; }).join("");
       out.scrollTop = 0;
     }
     input.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(() => suggest(input.value), 180); });
