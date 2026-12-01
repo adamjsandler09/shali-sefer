@@ -1978,3 +1978,7 @@ html:root[data-paper="dark"] .dj-search { background: #241c17; border-color: #3a
 /* selecting words on the page looks like the app's own highlight, not the browser's blue */
 .reader .leaf-inner ::selection { background: #ecd1ca; color: inherit; }
 html:root[data-paper="dark"] .reader .leaf-inner ::selection { background: #7a3a48; color: #fff; }
+/* Word mode: the meaning first and large; where it came from small; the dictionary a quiet line under it */
+.ttext .wm-main { font-size: 1.25em; font-weight: 600; line-height: 1.25; }
+.ttext .wm-how { font-size: .62em; letter-spacing: .02em; margin-top: 2px; }
+.ttext .wm-dict { font-size: .72em; opacity: .8; margin-top: 8px; line-height: 1.4; }

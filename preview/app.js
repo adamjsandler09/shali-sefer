@@ -1887,6 +1887,50 @@
     if (selDown) return;   // still dragging: pointerup translates it
     clearTimeout(selTimer); selTimer = setTimeout(glossSelection, 250);
   });
+  // Common Talmudic words whose meaning doesn't depend on the line (discourse markers, legal terms, plurals a
+  // dictionary gets wrong): a fixed meaning, ahead of anything else. The list is from talmud.dev's word-glosses
+  // (github.com/Shaun-Regenbaum/talmud, MIT License, © Shaun Regenbaum).
+  const TALMUD_GLOSS = new Map(Object.entries({"אמר": "said", "אמרי": "they say", "תניא": "it was taught (baraita)", "תנו רבנן": "our Rabbis taught", "ת\"ר": "our Rabbis taught", "מתניתין": "our Mishnah", "מתני'": "our Mishnah", "גמרא": "Gemara", "מאי": "what", "מאי טעמא": "what is the reason", "מנא": "from where", "מנלן": "from where do we know", "אלא": "rather", "אבל": "but", "אטו": "is it the case that?", "אדרבה": "on the contrary", "איתמר": "it was stated", "איבעיא להו": "they raised a dilemma", "אי": "if", "אנא": "I", "אנן": "we", "הני": "these", "הא": "this", "ההוא": "that one", "בעי": "asked", "קמ\"ל": "it teaches us", "וכו'": "etc.", "ליה": "to him", "לה": "to her", "דאמר": "who said", "דתנן": "as we learned (in the Mishnah)", "דתניא": "as it was taught (in a baraita)", "דתני": "as he taught", "בשלמא": "granted", "מיגו": "since-they-could-have (legal principle)", "תיובתא": "refutation", "קל וחומר": "a fortiori", "ק\"ו": "a fortiori", "גזירה שווה": "analogical derivation", "גברא": "person (legal)", "חפצא": "object (legal)", "כי": "when / because", "היכי": "how", "היכא": "where", "היכי דמי": "what are the circumstances", "שמע מינה": "learn from this", "ש\"מ": "learn from this", "ת\"ש": "come and hear", "תא שמע": "come and hear", "רישא": "first clause", "סיפא": "last clause", "קמא": "the first [view]", "בתרא": "the later [view]", "הלכה": "halakha", "מצוה": "mitzvah", "איסור": "prohibition", "מותר": "permitted", "אסור": "forbidden", "חייב": "liable", "פטור": "exempt", "כשר": "valid", "פסול": "invalid", "טהור": "ritually pure", "טמא": "ritually impure", "שעה": "hour", "שעות": "hours", "יום": "day", "ימים": "days", "לילה": "night", "לילות": "nights", "שנה": "year", "שנים": "years", "אדם": "person", "בני אדם": "people", "בית": "house", "בתים": "houses", "איש": "man", "אנשים": "men", "אשה": "woman", "נשים": "women"}).map(([k, v]) => [k.replace(NIKUD, "").replace(/[״“”]/g, '"').replace(/׳/g, "'"), v]));
+  // a few of our own: words with no English of their own, or so common the dictionary entry is noise
+  [["את", "(marks the object; no English word)"], ["של", "of"], ["לא", "not"], ["אין", "there is not / no"], ["כל", "all, every"]].forEach(([k, v]) => TALMUD_GLOSS.set(k, v));
+  function talmudGloss(word) {
+    const k = String(word).replace(NIKUD, "").replace(/[״“”]/g, '"').replace(/׳/g, "'").replace(/[.,:;?!]+$/, "").trim();
+    if (TALMUD_GLOSS.has(k)) return TALMUD_GLOSS.get(k);
+    if (/^ו./.test(k) && TALMUD_GLOSS.has(k.slice(1))) return "and " + TALMUD_GLOSS.get(k.slice(1));   // ואמר → "and said"
+    return "";
+  }
+  // A word's English as this line's own translation renders it: the learned word associations (data/lexalign.json)
+  // pick the English word(s) in the line (or the lines next to it) that this Hebrew word stands for.
+  function englishFor(w, nextW, used = new Set()) {
+  const pos = wordPos(w), he = w.textContent.trim(), en = [], page = state.book.pages[state.book.page];
+  if (pos && SEL_LEX) {
+      const list = page.streams[pos.stream] || [];
+      // the translation around this word: its own line and the lines next to it (the preset blocks are not trusted)
+      const pool = [];
+      for (let k = Math.max(0, pos.idx - 1); k <= Math.min(list.length - 1, pos.idx + 1); k++) (list[k].ws || []).forEach((tk, j) => pool.push({ seg: k, j, tk, near: k === pos.idx ? 0 : 1 }));
+      const anyBold = pool.some((x) => x.tk.b);
+      const f = heForm(he), next = nextW ? heForm(nextW.textContent) : "";
+      const cands = [...(next ? [f + " " + next] : []), ...heVariants(f)];
+      let best = null;
+      for (const c of cands) {
+        const arr = SEL_LEX[c]; if (!arr) continue;
+        for (let q = 0; q < arr.length; q += 2) {
+          const stem = arr[q], score = arr[q + 1] / 100 - (c.includes(" ") ? 0 : 0.02);
+          for (const x of pool) {
+            if ((anyBold && !x.tk.b) || used.has(x.seg + ":" + x.j) || enStem(x.tk.w) !== stem) continue;
+            const sc = score - x.near * 0.08;
+            if (!best || sc > best.sc) best = { sc, x, c };
+          }
+        }
+      }
+      if (best && best.sc > 0.08) {
+        en.push(best.x); used.add(best.x.seg + ":" + best.x.j);
+        // a two-word expression may own a second English word right next to the first ("the verse states")
+        if (best.c.includes(" ")) { const arr = SEL_LEX[best.c]; for (const y of pool) if (y.seg === best.x.seg && Math.abs(y.j - best.x.j) === 1 && !used.has(y.seg + ":" + y.j) && arr.some((v, q) => q % 2 === 0 && v === enStem(y.tk.w))) { en.push(y); used.add(y.seg + ":" + y.j); } }
+      }
+    }
+    return en;
+  }
   async function glossSelection() {
     const leaf = document.querySelector(".leaf:not(.turning)"), t = document.querySelector(".ttext"); if (!leaf || !t) return;
     const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return;
@@ -1900,32 +1944,7 @@
     const used = new Set(), picks = [];   // picks: {he, en:[{seg,j,w}]}
     words.forEach((w, n) => {
       const pos = wordPos(w); const he = w.textContent.trim(); const out = { he, en: [] };
-      if (pos && SEL_LEX) {
-        const list = page.streams[pos.stream] || [];
-        // the translation around this word: its own line and the lines next to it (the preset blocks are not trusted)
-        const pool = [];
-        for (let k = Math.max(0, pos.idx - 1); k <= Math.min(list.length - 1, pos.idx + 1); k++) (list[k].ws || []).forEach((tk, j) => pool.push({ seg: k, j, tk, near: k === pos.idx ? 0 : 1 }));
-        const anyBold = pool.some((x) => x.tk.b);
-        const f = heForm(he), next = words[n + 1] ? heForm(words[n + 1].textContent) : "";
-        const cands = [...(next ? [f + " " + next] : []), ...heVariants(f)];
-        let best = null;
-        for (const c of cands) {
-          const arr = SEL_LEX[c]; if (!arr) continue;
-          for (let q = 0; q < arr.length; q += 2) {
-            const stem = arr[q], score = arr[q + 1] / 100 - (c.includes(" ") ? 0 : 0.02);
-            for (const x of pool) {
-              if ((anyBold && !x.tk.b) || used.has(x.seg + ":" + x.j) || enStem(x.tk.w) !== stem) continue;
-              const sc = score - x.near * 0.08;
-              if (!best || sc > best.sc) best = { sc, x, c };
-            }
-          }
-        }
-        if (best && best.sc > 0.08) {
-          out.en.push(best.x); used.add(best.x.seg + ":" + best.x.j);
-          // a two-word expression may own a second English word right next to the first ("the verse states")
-          if (best.c.includes(" ")) { const arr = SEL_LEX[best.c]; for (const y of pool) if (y.seg === best.x.seg && Math.abs(y.j - best.x.j) === 1 && !used.has(y.seg + ":" + y.j) && arr.some((v, q) => q % 2 === 0 && v === enStem(y.tk.w))) { out.en.push(y); used.add(y.seg + ":" + y.j); } }
-        }
-      }
+      out.en = englishFor(w, words[n + 1], used);
       picks.push(out);
     });
     // the selection in English: the chosen words in the translator's own order, with the short connecting words between them
@@ -1982,18 +2001,42 @@
     })();
     lexCache.set(k, pr); return pr;
   }
-  function showWordMeaning(w, p, t) {
+  const EN_STOP = new Set("the a an of to and or in on at by for from with as is are was were be been it its he she they his her their this that these those who whom which what when one not no so but if than then there here i you we us our your him them also etc".split(" "));
+  function dictInLine(ents, p) {
+    const want = new Set();
+    ents.forEach((e) => (e.def || "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").toLowerCase().split(/[^a-z]+/).forEach((x) => { if (x.length > 2 && !EN_STOP.has(x)) want.add(enStem(x)); }));
+    const toks = p?.ws || enWords(p?.html || "").map((x) => ({ w: x.w ?? x, b: x.b }));
+    const anyBold = toks.some((x) => x.b);
+    const hit = toks.find((x) => (!anyBold || x.b) && want.has(enStem(x.w)) && !EN_STOP.has(String(x.w).toLowerCase()))
+      || toks.find((x) => want.has(enStem(x.w)) && !EN_STOP.has(String(x.w).toLowerCase()));
+    return hit ? String(hit.w).replace(/^[("“'[]+|[.,;:?!)"”'\]]+$/g, "") : "";
+  }
+  // Word mode / one word: like talmud.dev — a fixed Talmudic meaning for common words, otherwise the word's English
+  // in this line's own translation; the dictionary (Jastrow) only underneath, short, or when nothing else has it.
+  async function showWordMeaning(w, p, t) {
     const word = w.textContent.trim().replace(/[״"׳']/g, (c) => (c === "׳" || c === "'" ? c : ""));
-    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = w.textContent.trim();
+    const shown = w.textContent.trim();
+    const heBox = document.querySelector(".gl-he"); if (heBox) heBox.textContent = shown;
     const pos = document.querySelector(".gl-pos"); if (pos) pos.textContent = state.unit === "word" ? `${state.wi + 1} / ${p.to - p.from}` : "";
-    const ctx = p.literal || p.text || "";
+    const ctx = p.literal || p.text || stripTags(p.html || "");
     t.innerHTML = `<span class="g">Looking up…</span>`;
     const ref = state.book.pages[state.book.page].sub || "";
-    lookupWord(word, ref).then((ents) => {
-      if (document.querySelector(".gl-he")?.textContent !== w.textContent.trim()) return;   // moved on already
-      t.innerHTML = (ents.length ? ents.map((e) => `<span class="tsrc">${esc(e.lex)}:</span> <b>${esc(e.hw)}</b> ${esc(e.def)}`).join("<br>") : `<span class="g">No dictionary entry for this word.</span>`)
-        + (ctx ? `<div class="wm-ctx"><span class="g">In this line:</span> ${esc(ctx)}</div>` : "");
-    });
+    const [key, i] = (w.dataset.w || "").split(":");
+    const nextW = key ? w.closest(".leaf-inner")?.querySelector(`.w[data-w="${key}:${+i + 1}"]`) : null;
+    const fixed = talmudGloss(shown);
+    let inLine = "";
+    if (!fixed) { await loadSelLex(); inLine = englishFor(w, nextW).map((x) => x.tk.w).join(" ").replace(/^[("“'[]+|[.,;:?!)"”'\]]+$/g, ""); }
+    const ents = await lookupWord(word, ref);
+    // no learned match: the dictionary's own meanings, looked for among this line's English words (בערבין → "evening")
+    if (!fixed && !inLine && ents.length) inLine = dictInLine(ents, p);
+    const main = fixed || inLine;
+    if (document.querySelector(".gl-he")?.textContent !== shown) return;   // moved on already
+    const first = (e) => e.def.split(/;\s*/)[0].replace(/\s*\b(Gen|Ex|Lev|Num|Deut|Ber|Shabb|Yoma|Sabb|Y\.|Tosef|Sifra|Sifre|Pes|Keth|Snh|Kidd|Git|B\. Kam|B\. Mets|B\. Bath|Ib)\b.*$/, "").trim().slice(0, 110);
+    const dict = ents.length ? `<span class="tsrc">${esc(ents[0].lex)}:</span> <b>${esc(ents[0].hw)}</b> ${esc(main ? first(ents[0]) : ents.map(first).filter(Boolean).join("; "))}` : "";
+    t.innerHTML = (main
+        ? `<div class="wm-main">${esc(main)}</div><div class="wm-how g">${fixed ? "Talmudic term" : "as this line's translation renders it"}</div>${dict ? `<div class="wm-dict">${dict}</div>` : ""}`
+        : dict || `<span class="g">No meaning found for this word.</span>`)
+      + (ctx ? `<div class="wm-ctx"><span class="g">In this line:</span> ${esc(ctx)}</div>` : "");
   }
   // double-click (or select) one word: its dictionary entry, Jastrow first, in any mode
   function showWord(w) {
