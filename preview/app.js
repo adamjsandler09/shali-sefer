@@ -1136,7 +1136,9 @@
     return { pages: [pg], next: D.next, prev: D.prev };
   }
   function chapterPages(D) {
-    const unitsPages = paginateChumash(buildChumashPages(D));
+    // Readable: the whole perek on one page (only its pesukim are shown); Sefer view: Mikraos Gedolos pages filled with meforshim
+    const verses = buildChumashPages(D);
+    const unitsPages = state.layout === "readable" ? [verses.flatMap((x) => x.units)] : paginateChumash(verses);
     const pages = unitsPages.map((units, i) => {
       const streams = { pasuk: [], onkelos: [], rashi: [], other: [] };
       units.forEach((u) => {
@@ -1146,7 +1148,7 @@
         else streams.other.push(...u.stream);
       });
       const vs = units.map((u) => u.v);
-      return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}${Math.max(...vs) > Math.min(...vs) ? "–" + (Math.max(...vs) + 1) : ""}`, short: `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
+      return { id: `${D.book}-${D.chapter}-p${i}`.toLowerCase(), kind: "chumash", units, streams, title: `${D.heBook} ${hebNum(D.chapter)}`, sub: `${D.book} ${D.chapter}:${Math.min(...vs) + 1}${Math.max(...vs) > Math.min(...vs) ? "–" + (Math.max(...vs) + 1) : ""}`, short: state.layout === "readable" ? `${D.chapter}` : `${D.chapter}:${Math.min(...vs) + 1}`, license: D.lic };
     });
     applyOurs(pages, D.ours);
     return { pages, next: D.next, prev: D.prev };
@@ -1234,6 +1236,7 @@
     state.stream = Object.keys(pg.streams).find((k) => pg.streams[k].length) || "main";
     document.querySelectorAll("[data-toast]").forEach(n=>n.remove());
     state.idx = 0; state.explain = false; state.view = "reader";
+    if (r.kind === "chumash" && state.stream === "pasuk") state.idx = Math.max(0, pg.streams.pasuk.findIndex((q) => q.seg === r.verse - 1));
     render();
     prefetch(1);
   }
@@ -1644,7 +1647,7 @@
       </div>
     </div>`);
     el.addEventListener("click", (e) => {
-      const lay = e.target.closest("[data-layout]"); if (lay) { state.layout = lay.dataset.layout; store.set("layout", state.layout); rerender(); return; }
+      const lay = e.target.closest("[data-layout]"); if (lay) { const was = state.layout; state.layout = lay.dataset.layout; store.set("layout", state.layout); if (was !== state.layout && state.book?.kind === "chumash") reopenChumash(); else rerender(); return; }
       if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
       const st = e.target.closest("[data-step]"); if (st) { step(+st.dataset.step); return; }
@@ -1680,7 +1683,7 @@
       if (a === "prev") turnPage(-1);
       if (a === "contents") { const ref = page.sub || ""; sget(`/api/name/${encodeURIComponent(ref)}`).then((n) => { state.view = "toc"; state.tocTitle = n.index || ref.replace(/\s+[\d:.ab–-]+$/i, ""); render(); }).catch(() => {}); }
       if (a === "translate") { state.translate = !state.translate; store.set("translate", state.translate); rerender(); }
-      if (a === "pen") { state.layout = "daf"; state.pen = !state.pen; rerender(); }
+      if (a === "pen") { const was = state.layout; state.layout = "daf"; state.pen = !state.pen; if (was !== "daf" && state.book?.kind === "chumash") reopenChumash(); else rerender(); }
       if (a === "save") { toggleSaved(); rerender(); }
       if (a === "zmanim") showZmanim();
       if (a === "dict") showDictionary();
@@ -1699,8 +1702,17 @@
       if (a === "en" || a === "he") { state.tLang = a; rerender(); }
       if (a === "tsize-" || a === "tsize+") { state.tSize = Math.max(0.8, Math.min(1.4, state.tSize + (a === "tsize+" ? 0.1 : -0.1))); rerender(); }
     });
-    requestAnimationFrame(() => mountLeaf(el));
+    // the pen tools open just under the top bar, however tall the bar is on this screen
+    const placePen = () => { const top = el.querySelector(".mk-top"), pen = el.querySelector(".pen-tools"), box = pen?.offsetParent || el; if (top) el.style.setProperty("--pen-top", Math.round(top.getBoundingClientRect().bottom - box.getBoundingClientRect().top + 8) + "px"); };
+    requestAnimationFrame(() => { mountLeaf(el); placePen(); });
+    if (window.ResizeObserver) new ResizeObserver(placePen).observe(el.querySelector(".mk-top"));
     return el;
+  }
+  // Tanach pages are cut differently in Readable (a whole perek) and Sefer view (Mikraos Gedolos pages): rebuild at the same pasuk
+  function reopenChumash() {
+    const b = state.book, p = currentStream()[state.idx];
+    const ch = /(\d+):(\d+)/.exec(b.pages[b.page].sub || "");
+    if (ch) openRef(`${b.route.book} ${ch[1]}:${p?.key?.[0] === "p" ? p.seg + 1 : ch[2]}`); else rerender();
   }
   function rerender() { const r = document.querySelector(".reader"); if (r) r.replaceWith(readerView()); }
   function refreshTools(el) {
@@ -1784,6 +1796,8 @@
   function readableHtml(page) {
     // Readable shows only the text itself (the pesukim, the Gemara, the sefer); the meforshim stay in Commentaries / Connections
     const mainKey = ["pasuk", "gemara", "main"].find((k) => page.streams[k]?.length);
+    // Tanach: just the pesukim of the perek, running on as one text with their numbers
+    if (page.kind === "chumash") return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header><p class="read-perek">${page.units.filter((u) => u.type === "pasuk").map((u) => u.html).join("")}</p></div>`;
     return `<div class="readable-page" lang="he" dir="rtl"><header><span>${esc(page.title)}</span><small>${esc(page.sub || '')}</small></header>${Object.entries(page.streams).filter(([k,v])=>v.length && (!mainKey || k === mainKey)).map(([key,list])=>`<section><h3>${esc(STREAM_NAME[key] || list[0].src || '')}</h3>${list.map((q,i)=>`<p class="read-phrase" data-s="${esc(key)}" data-i="${i}">${spanWords(heWords(q.he), q.key, q.from)}</p>`).join('')}</section>`).join('')}</div>`;
   }
 
@@ -2306,11 +2320,12 @@
         ${t?.he ? `<div class="src-he">${esc(t.he)}${t.he.length >= 2400 ? " …" : ""}</div>` : `<p class="sub">This source opens from the full library in the app.</p>`}
         ${t?.en ? `<div class="src-en">${esc(t.en)}${t.en.length >= 2400 ? " …" : ""}</div>` : ""}
       </div>
-      <div class="src-acts"><button class="btn-red" data-save>Save to source sheet</button></div>
+      <div class="src-acts"><button class="btn-red" data-save ${t?.he || t?.en ? "" : "disabled"}>Add to a sugya</button></div>
     </section>`);
     pane.addEventListener("click", (e) => {
       if (e.target.closest("[data-back]")) pane.remove();
-      if (e.target.closest("[data-save]")) { const list = store.get("sheet", []); if (!list.includes(ref)) list.push(ref); store.set("sheet", list); toast(`Saved to your source sheet (${list.length} sources).`); }
+      // the source goes into a sugya (Sugyot is where saved sources live), with its Hebrew and English, and opens from there
+      if (e.target.closest("[data-save]") && t) kAddCurrent({ id: chUid(), t: "source", ref, he: t.he || "", en: t.en || "", at: { sub: ref } });
     });
     document.querySelector(".mk-stage").appendChild(pane);
   }
@@ -3034,8 +3049,8 @@
   }
 
   // "Add to kuntres" from the reader: pick which sugya (or start one)
-  function kAddCurrent() {
-    const item = kCurrentSource(); if (!item) return toast("Pick a line first.");
+  function kAddCurrent(given) {
+    const item = given || kCurrentSource(); if (!item) return toast("Pick a line first.");
     document.querySelector(".kp-bg")?.remove();
     const list = kIndex();
     const m = h(`<div class="modal-bg kp-bg"><div class="modal kp" role="dialog" aria-label="Add to a sugya">
@@ -3203,7 +3218,7 @@
         if (e.target.closest("[data-prev]")) { i = Math.max(0, i - 1); return draw(); }
         if (e.target.closest("[data-copy]")) { const n = JSON.parse(JSON.stringify(k)); delete n._ro; delete n._by; delete n.shareId; n.id = chUid(); kSave(n); toast("Saved to your sugyot"); return read(n, i); }
         if (e.target.closest("[data-editchart]")) { const it = k.items[i]; close(); return showCharts(it.chartId); }
-        if (e.target.closest("[data-go]")) { const a = k.items[i].at; close(); location.hash = `#/read/${encodeURIComponent(a.sub)}?at=${a.stream}.${a.idx}`; }
+        if (e.target.closest("[data-go]")) { const a = k.items[i].at; close(); location.hash = `#/read/${encodeURIComponent(a.sub)}` + (a.stream ? `?at=${a.stream}.${a.idx}` : ""); }
       };
       app.onchange = (e) => { if (e.target.matches(".kr-toc")) { i = +e.target.value; draw(); } };
       app.onkeydown = (e) => { if (e.target.closest("[contenteditable],input,select")) return; if (e.key === "ArrowLeft" && i < k.items.length - 1) { i++; draw(); } if (e.key === "ArrowRight" && i > 0) { i--; draw(); } };

@@ -1966,3 +1966,12 @@ html:root[data-paper="dark"] .dj-search { background: #241c17; border-color: #3a
 @media (max-width: 700px) { .ch-app.dj-app { height: 100% !important; max-height: none; } .dj-out { flex: 1 1 auto; } }
 .dj-sugg { direction: rtl; }
 @media (min-width: 701px) { .modal-bg.dj-bg { align-items: flex-start !important; padding-top: 9vh !important; } }
+/* Readable Tanach: the perek as one running text, pasuk numbers small and raised */
+.readable-page .read-perek { text-align: justify; }
+.readable-page .read-perek .pasuk-num { font-size: .55em; vertical-align: .45em; margin-inline: .35em .15em; }
+/* wide iPad: when the sefer's name wraps to two lines the bar grows to hold it (it had a fixed height, so the name and the
+   English under it spilled out of the bar); balanced wrapping keeps a lone word (ד׳) from hanging on its own line */
+@media (min-width: 1100px) { .reader.mk .mk-top { height: auto !important; min-height: 4.6rem; } }
+.mk-title .he, .mk-title small { text-wrap: balance; }
+/* the pen tools start just under the bar (set from the bar's real height), above it in the stack so nothing hides under it */
+.reader.mk .pen-tools { top: var(--pen-top, 60px); z-index: 31; max-height: calc(100% - var(--pen-top, 60px) - 12px); overflow-y: auto; }
