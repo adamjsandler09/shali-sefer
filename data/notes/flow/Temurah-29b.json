@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 29b",
+  "summary": "The amud continues the cases of payment to a prostitute: when she sacrifices the animal before intercourse, and whether giving the payment after the act matters. It then sets out a dispute between Rav and Levi on whether payment to a husband's wife in niddah counts, and between Abaye and Rava on whether payment to a gentile or unmarried Jewish prostitute is forbidden, which continues on 30a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא ניקני ליך עד שעת ביאה",
+      "en": "Rabbi Elazar's case is where he told her the lamb becomes hers only at intercourse, but that if she needs it earlier she may acquire it from now; so she may sacrifice it first.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קדמה והקדישתו, מאי",
+      "en": "Rav Oshaya asks what happens if she consecrated it before intercourse but did not offer it; the Gemara leaves this unresolved.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "בא עליה ונתן לה, ואפילו עד שנים עשר חדש",
+      "en": "One baraita says payment after intercourse is permitted but another forbids it even after twelve months; Rav Chanan bar Rav Chisda says the second is where he said 'live with me for this lamb' and the first where he said it generally.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחד אתנן זכר, ואחד אתנן כל עריות אסור",
+      "en": "Rav: payment for a male or for any forbidden relationship is barred, except payment to a wife in niddah, since the verse says 'prostitute' and she is not one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אפילו אשתו נדה",
+      "en": "Levi: even payment to a wife in niddah is barred, since the verse says 'abomination', which he reads as covering it.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין אתנן אסור אלא",
+      "en": "Rabbi derives for Rav that only payments for forbidden relationships are barred, excluding the niddah wife, payment to release her and an animal she gave to him.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "זונה גויה — אתננה אסור",
+      "en": "Abaye: a gentile prostitute's payment is barred, by comparison of the word 'abomination' to forbidden relationships; an unmarried Jewish prostitute's payment is permitted since betrothal takes effect with her.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחד זה ואחד זה, אתננה אסור",
+      "en": "Rava: both are barred, and a priest who has relations with either is flogged, since each case learns from the other.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אחד זונה גויה ואחד זונה ישראלית — אתננה אסור",
+      "en": "A baraita barring payment to both refutes Abaye, who answers that it follows Rabbi Akiva, who holds betrothal does not take effect where a prohibition exists.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אלמנה לכהן גדול, גרושה וחלוצה",
+      "en": "Rava is asked why the baraita lists a widow with a High Priest; the Gemara answers that it excludes Rabbi Elazar's rule that an unmarried man who has relations not for marriage makes her a prostitute.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

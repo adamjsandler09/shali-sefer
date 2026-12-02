@@ -1,0 +1,105 @@
+{
+  "ref": "Temurah 20a",
+  "summary": "A baraita says a female designated for a burnt, Paschal or guilt offering makes a substitute, while Rabbi Shimon limits this to the burnt offering, and Rebbi disagrees with him. The Gemara tests the reasons (bird burnt offerings, a High Priest's cow, a king's goat, a voluntary burnt offering) and then brings the Shekalim Mishnah on consecrating all of one's possessions, where Rabbi Yehoshua is explained as following Rabbi Shimon; the objection to this continues on 20b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ולפסחו ולאשמו עושה תמורה",
+      "en": "The baraita: one who consecrates a female for his burnt, Paschal or guilt offering makes a substitute, since it has inherent sanctity.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי שמעון אומר לעולתו עושה תמורה לפסחו ולאשמו",
+      "en": "Rabbi Shimon: only a female for a burnt offering makes a substitute, since female birds are brought as burnt offerings, and only an animal that grazes to a blemish makes one.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר רבי אין אני רואה דבריו של רבי שמעון",
+      "en": "Rebbi disagrees with Rabbi Shimon about the Paschal offering, since a leftover Paschal offering is offered as a peace offering.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ולימא אין אני רואה דבריו של רבי שמעון באשם",
+      "en": "Why doesn't Rebbi say the same of the guilt offering, whose leftover is a burnt offering, which can be a bird?",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "קא סלקא דעתך היינו טעמא דרבי שמעון גבי מפריש",
+      "en": "Is Rabbi Shimon's reason that a bird gives burnt offerings female status? Then a High Priest's cow for his bull, or a man's male goat for his female goat, would also be consecrated; the Gemara answers that these are different bodies.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "רבי שמעון סבר לה כרבי אלעזר בן עזריה",
+      "en": "Rabbi Shimon's burnt offering is a voluntary one, and he follows Rabbi Elazar ben Azarya that anyone, even a rich man, may vow a bird burnt offering.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תנן התם המקדיש נכסיו והיה בהן בהמה ראויה",
+      "en": "Mishnah in Shekalim: for one who consecrates all his property, Rabbi Eliezer has males sold for burnt offerings and females for peace offerings, while Rabbi Yehoshua has the males offered themselves.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה רבי חייא בר אבא לרבי יוחנן לרבי",
+      "en": "Rabbi Chiyya bar Abba asks how, on Rabbi Yehoshua's view, the females can be sold for peace offerings if the males had inherent sanctity.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה רבי יהושע סבר לה כרבי שמעון",
+      "en": "Rabbi Yochanan: Rabbi Yehoshua follows Rabbi Shimon that what is not fit to be offered gets no inherent sanctity.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "אימור דאמר רבי שמעון גבי נקבה לאשם",
+      "en": "Rabbi Chiyya objects that Rabbi Shimon said this only of a female designated for a guilt offering, and the objection continues on 20b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Female designated for another offering",
+    "cols": [
+      "The Sages",
+      "Rabbi Shimon",
+      "Rebbi"
+    ],
+    "rows": [
+      {
+        "label": "Burnt offering",
+        "cells": [
+          "Makes a substitute",
+          "Makes a substitute",
+          "Not stated"
+        ]
+      },
+      {
+        "label": "Paschal offering",
+        "cells": [
+          "Makes a substitute",
+          "Does not",
+          "Disagrees with Rabbi Shimon"
+        ]
+      },
+      {
+        "label": "Guilt offering",
+        "cells": [
+          "Makes a substitute",
+          "Does not",
+          "Gemara asks why Rebbi did not disagree here too"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

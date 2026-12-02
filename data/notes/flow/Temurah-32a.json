@@ -1,0 +1,43 @@
+{
+  "ref": "Temurah 32a",
+  "summary": "The amud opens with a Mishnah on what applies equally to altar offerings and to property consecrated for Temple upkeep: neither can be moved from one sanctity to another, both may be raised to a higher dedication or put under a ban, and both are buried if they die, though Rabbi Shimon would redeem the upkeep ones. The Gemara tests Rav Huna's ruling that an altar animal cannot be turned into a priests' dedication, which continues on 32b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אין משנין אותן מקדושה לקדושה",
+      "en": "Mishnah: neither altar offerings nor upkeep property can be switched from one sanctity to another, but both can be raised to a higher dedication or banned, and if they die they are buried, with Rabbi Shimon redeeming upkeep animals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קדשי מזבח שהתפיסן לחרמי כהנים — לא עשה כלום",
+      "en": "Rav Huna: if one associates an altar offering with a priests' ban, it does nothing, since a verse calls every ban most holy to the Lord.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קדשי בדק הבית שהתפיסן",
+      "en": "A baraita says associating upkeep property or priests' items with another sanctity does nothing, implying that an altar animal associated with a priests' ban is valid once done, which refutes Rav Huna.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "קדשי מזבח שהתפיסן לבדק הבית — מה שעשה עשוי",
+      "en": "Rav Huna answers that the baraita is partial: associating an altar animal with upkeep is valid once done, but associating it with a priests' ban does nothing.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מקדיש אותן הקדש עילוי",
+      "en": "The Mishnah's phrases might mean raising to upkeep and banning for priests, which would contradict Rav Huna; the Gemara says both are upkeep, but a baraita reads them as upkeep and priests, so Rav Huna is refuted.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר עולא: אמר קרא חרם כל חרם",
+      "en": "Ulla says Rav Huna's verse is not about this, and the Gemara asks how Ulla then explains it, given his own ruling on one who associates a burnt offering with upkeep, which continues on 32b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

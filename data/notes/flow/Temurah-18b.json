@@ -1,0 +1,92 @@
+{
+  "ref": "Temurah 18b",
+  "summary": "Rabbi Chiyya's baraita supports the view that the offspring of the offspring of a peace offering is not offered, which opens the question of whose offspring the verse excludes (Ravina: the animal tithe). The Gemara then deals with Rabbi Pappeyas's 'Festival' testimony and the Mishnayot on a thanks offering's offspring (no loaves) and a burnt offering's substitute, with a dispute of the Rabbis and Rabbi Elazar that is resolved by Rav Chisda and Rava and continues on 19a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "תני רבי חייא לסיועי לרבי יהושע בן לוי",
+      "en": "Rabbi Chiyya teaches a baraita from 'a lamb' and 'he' that the offspring of a peace offering is offered while the offspring of other sacrificial animals, and the offspring of the offspring, are not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולד דמאי אי דעולה ואשם",
+      "en": "Offspring of which offering does the verse exclude? Burnt and guilt offerings are male, and sin offerings are known by tradition; Ravina says it is the animal tithe.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ולרבא דאמר קדשים כיון שעבר עליהם רגל אחד",
+      "en": "The Mishnah's testimony that the offspring was eaten at another 'Festival' (Sukkot) seems to break the rule that a vowed offering must be brought by the first Festival.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב אשי אמר מאי חג נמי דקתני",
+      "en": "Rav Ashi: 'festival' means Shavuot, and the Tanna used it because he mentioned Pesach.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אי הכי מאי אסהדותיה לאפוקי מדרבי אליעזר",
+      "en": "If so, what is Rabbi Pappeyas's testimony adding? It is to exclude Rabbi Eliezer's view.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ולד תודה ותמורתה ולדן ולד ולדן עד סוף",
+      "en": "Mishnah: the offspring and substitutes of a thanks offering are like it, except that they do not require the accompanying loaves.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מנא הני מילי דתנו רבנן מהו אומר יקריבנו",
+      "en": "A baraita on a lost thanks offering found after another was separated learns from 'offer it' that only one is brought with loaves, and the same covers offspring and substitutes.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תמורת עולה ולד תמורה ולד ולד ולדה עד",
+      "en": "Mishnah: the substitute of a burnt offering and its offspring are like burnt offerings, and in the second clause the Rabbis and Rabbi Elazar disagree about the offspring of a female designated for a burnt offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא רישא דלא פליגי ומאי שנא סיפא",
+      "en": "Why do they not disagree in the first clause but disagree in the second?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אמר רבה בר בר חנה במחלוקת שנויה",
+      "en": "Rabba bar bar Chana: the first clause is also a dispute and follows Rabbi Elazar; Rava: it follows the Rabbis, and they disagree with Rabbi Elazar only about a female burnt offering.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבי אלעזר יקרב עולה הוא עצמו",
+      "en": "Did Rabbi Elazar say the offspring itself is offered? On 20b he says the proceeds buy a burnt offering; Rav Chisda says he was arguing from the Rabbis' view, and Rava says he means only a designated female.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Offspring of a female burnt offering",
+    "cols": [
+      "The Rabbis",
+      "Rabbi Elazar"
+    ],
+    "rows": [
+      {
+        "label": "Offspring of a female designated as a burnt offering",
+        "cells": [
+          "Grazes until blemished, then sold for burnt offerings",
+          "Offered itself as a burnt offering"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

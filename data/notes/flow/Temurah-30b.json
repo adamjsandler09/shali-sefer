@@ -1,0 +1,100 @@
+{
+  "ref": "Temurah 30b",
+  "summary": "The amud completes the prostitute's-payment and dog's-price laws (offspring are not forbidden, and nothing is forbidden for animals), then moves to a Mishnah on what kinds of payment are forbidden, such as money, flour, oil, wine and birds. It closes with the Mishnah's rule that offspring of forbidden animals are permitted, against Rabbi Eliezer, and the Amoraim's explanations of that dispute, which continues on 31a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אין זנות לבהמות",
+      "en": "Rava of Parzika asks Rav Ashi how we know an animal's intercourse is not prostitution, and the answer is that the verse would otherwise have written 'payment of a prostitute and a dog' together.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שנים ולא ארבעה",
+      "en": "A baraita permits the payment for a dog and the price of a prostitute because the verse says 'two' not four, and the offspring of forbidden items are permitted because the verse says 'both of them' and not their offspring.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולד הנרבעת אסורה, היא וולדה נרבעו",
+      "en": "Rava: the offspring of an animal used in bestiality is forbidden only when both mother and young were involved, and likewise for a goring animal, while the offspring of a set-aside or worshipped animal is permitted since only the mother was set aside.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המקדש בפרש שור הנסקל, מקודשת",
+      "en": "Rav: betrothal with the dung of a stoned ox works, but betrothal with the dung of idol calves does not, as shown by logic (idol dung adds value to the animal) or by the verse about idols.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נתן לה מעות — הרי אלו מותרין",
+      "en": "Mishnah: money paid to a prostitute is permitted, while wine, oil, flour and anything of the kind offered on the altar is forbidden; consecrated animals are permitted, but non-sacred birds are forbidden by the verse 'for any vow'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל האסורין לגבי מזבח — ולדותיהן מותרין",
+      "en": "Mishnah: the offspring of all animals forbidden for the altar are permitted, but Rabbi Eliezer bars the offspring of a tereifa, Rabbi Chanina ben Antigonus bars a kosher animal that nursed from one, and consecrated animals that became tereifa cannot be redeemed to feed dogs.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "נתן לה חיטין ועשאתן סולת",
+      "en": "The Gemara notes baraitot disagree on grain turned to flour, olives to oil, or grapes to wine; Rav Yosef says Beit Shammai forbid and Beit Hillel permit, since 'even' in the verse includes changed forms for Beit Shammai alone.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "בית ה׳ אלהיך — פרט לפרה",
+      "en": "A baraita excludes a cow from the verse 'house of the Lord', which Rabbi Elazar says is because it cannot come to the Temple, while the Sages say it includes hammered gold plating, and Rav Chisda says they follow Rabbi Yosei son of Rabbi Yehuda.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ויהיו מוקדשין אתנן ומחיר חל עליהן",
+      "en": "Why are consecrated animals permitted as payment if birds are forbidden? They are excluded by the verse 'for any vow', and Rav Hoshaya adds that the case is a man who registers a prostitute on his Pesach offering.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל האסורים לגבי מזבח ולדותיהן מותרים",
+      "en": "Rav: the offspring of all animals forbidden for the altar are permitted, though Rabbi Eliezer forbids; Rav Nachman limits it to pregnancy followed by bestiality, and Rava to bestiality followed by pregnancy.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Offspring of animals forbidden for the altar",
+    "cols": [
+      "Rabbi Eliezer",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Offspring of an animal forbidden for the altar (Rav)",
+        "cells": [
+          "Forbidden",
+          "Permitted"
+        ]
+      },
+      {
+        "label": "Pregnant first, then bestiality (Rav Nachman)",
+        "cells": [
+          "Forbidden: the fetus is part of its mother",
+          "Permitted: the fetus is not part of its mother"
+        ]
+      },
+      {
+        "label": "Bestiality first, then pregnant (Rava)",
+        "cells": [
+          "Forbidden: both factors cause it",
+          "Permitted: both factors cause it"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

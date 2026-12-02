@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 17a",
+  "summary": "The Mishnah finishes the extra stringencies of substitution (shearing and labor, and Rabbi Yosei ben Rabbi Yehuda's rule that an unwitting substitution counts like a deliberate one) and then gives Rabbi Elazar's list of animals that cannot consecrate or substitute. The Gemara explains the unwitting cases and Rabbi Elazar's reasons, then turns to Shmuel's ruling on a consecrated tereifa and challenges it, with the answer on 17b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי יוסי ברבי יהודה אומר עשה שוגג",
+      "en": "Rabbi Yosei son of Rabbi Yehuda: the Torah treats unwitting substitution like intentional, so the substitute is consecrated either way.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אלעזר אומר הכלאים והטרפה והיוצא דופן וטומטום ואנדרוגינוס",
+      "en": "Rabbi Elazar: a crossbreed, tereifa, animal born by caesarean section, tumtum and androgynos are not consecrated, and if they were sacred before they do not make a substitute.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי יוסי ברבי יהודה",
+      "en": "What is Rabbi Yosei ben Rabbi Yehuda's source, and what is an unwitting act that counts as intentional?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "היכי דמי שוגג כמזיד אמר חזקיה",
+      "en": "Chizkiya: one who thought substitution was permitted, so the animal is consecrated and he is lashed; the other versions cover someone who said peace offering instead of burnt offering, black instead of white, or said 'let this leave and that enter'.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "רב ששת אמר באומר אכנס לבית זה ואקדיש",
+      "en": "Rav Sheshet: one who said he would enter a house to consecrate an animal and then did so absentmindedly.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "תניא אמר רבי מאיר ומאחר שאין קדושין מהיכן מקדישין",
+      "en": "Rabbi Meir says Rabbi Elazar's animals are sacred only if they became a tereifa or fetus-born-by-caesarean after consecration, never from the start.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אמר רב פפא מאי טעמא דרבי אלעזר כבהמה טמאה",
+      "en": "Rav Pappa: Rabbi Elazar treats these animals like a non-kosher animal, which is not offered and gets no inherent sanctity; the Gemara tests this against a blemished animal, and Rava keeps adjusting his explanation.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אמר שמואל המקדיש את הטריפה צריכה מום קבוע לפדות",
+      "en": "Shmuel says a consecrated tereifa must develop a permanent blemish before it can be redeemed; the Gemara asks why it needs redeeming at all if it is forbidden, and rephrases it as sanctity until the animal dies and is buried.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תנן כל הקדשים שנעשו טרפה אין פודין אותן",
+      "en": "Against Shmuel is the Mishnah on 31a that sacrificial animals that became tereifa may not be redeemed, since redeeming them for the dogs is not allowed.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "תא שמע רבי אלעזר אומר הכלאים ויוצא דופן וטריפה",
+      "en": "Rabbi Elazar and Rabbi Meir's baraita seem to imply that an animal that was a tereifa from the start can be sanctified, against Shmuel; the answer follows on 17b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

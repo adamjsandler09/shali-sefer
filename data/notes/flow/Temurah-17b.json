@@ -1,0 +1,80 @@
+{
+  "ref": "Temurah 17b",
+  "summary": "The Gemara answers the last challenge to Shmuel and closes the second perek, then opens the third with the Mishnah on sacrificial animals whose offspring and substitutes are like themselves. It asks why the Mishnah says 'until the end of time' and finds the sources in a baraita that reads 'if male, if female' and in the verse 'Only your holy things', with debate on what the baraita adds for a blemished mother.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר לך שמואל דלמא הך תנא נמי סבר",
+      "en": "Shmuel answers that the Tanna may hold that an animal not itself fit to be offered gets no inherent sanctity, while Shmuel disagrees with that view.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו קדשים שוולדותיהן ותמורותיהן כיוצא בהן",
+      "en": "New perek, Mishnah: the offspring and substitutes of peace offerings, and their offspring forever, are peace offerings and need hands, libations and waving.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כיון דתנא ולדן וולד ולדן",
+      "en": "Why does the Mishnah add 'until the end of all time'? Because the Tanna knew Rabbi Elazar's dispute in the next Mishnah.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי דתנו רבנן זכר לרבות את",
+      "en": "A baraita reads 'if male, if female' to include the substitute and offspring of a peace offering.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והלא דין הוא ומה תמורה שאין גידולי הקדש",
+      "en": "The baraita says this could be learned a fortiori, but it is refuted because substitution applies to all animals owned by an individual.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין לי אלא תמורת תמימין וולד תמימין",
+      "en": "The verse extends the law to the offspring and substitute of blemished animals as well, and Abaye answers Rav Safra's proposal to reverse the two readings.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "למאי הלכתא אמר שמואל ליקרב ואליבא דרבי אלעזר",
+      "en": "Shmuel says the offspring of a blemished peace offering is offered on the altar, following Rabbi Elazar, while bar Padda says only that it grazes until blemished and then is redeemed for a burnt offering.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "והאי תנא מייתי לה מהכא",
+      "en": "Another Tanna learns it from 'Only your holy things', where the substitutes and offspring are brought to the Temple and offered, and the word 'only' limits this.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר מר תשא ובאת יכול יכניסנו לבית הבחירה",
+      "en": "Why must a verse exclude leaving them in the Temple to die? Because five sin offerings left to die are a tradition from Sinai, and the verse teaches the peace offerings are offered.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Offspring of a blemished peace offering",
+    "cols": [
+      "Shmuel",
+      "Bar Padda"
+    ],
+    "rows": [
+      {
+        "label": "What the baraita teaches",
+        "cells": [
+          "It may be offered on the altar (like Rabbi Elazar)",
+          "It must graze until blemished, be redeemed, and fund a burnt offering"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

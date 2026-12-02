@@ -1,0 +1,81 @@
+{
+  "ref": "Temurah 19b",
+  "summary": "The Gemara limits Rabbi Elazar's ruling (not for a female designated as a guilt offering) and moves to the Mishnah on a female designated for a guilt offering, which grazes until blemished and is then sold, with Rabbi Shimon allowing sale without a blemish. The amud tests the reasons: inherent sanctity from value, and Rabbi Shimon's rule that what is not fit itself gets no inherent sanctity, with a baraita starting that continues on 20a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר רבי יוסי ברבי חנינא ומודה רבי אלעזר במפריש",
+      "en": "Rabbi Yosei bar Rabbi Chanina: Rabbi Elazar agrees that the offspring of a female designated as a guilt offering is not offered as a guilt offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אי לאו דאשמעינן הוה אמינא טעמא דרבי אלעזר",
+      "en": "The Gemara asks why this is needed; it excludes the idea that Rabbi Elazar's reason is merely that the offspring is a fit offering.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "המפריש נקבה לאשם תרעה עד שתסתאב ותימכר ויביא",
+      "en": "Mishnah: a female designated for a guilt offering grazes until blemished and is sold for a guilt offering, or for communal gift offerings if a guilt offering was brought; Rabbi Shimon says it is sold without a blemish.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולמה לי תסתאב תימכר",
+      "en": "Why must it wait for a blemish? Rav says it has inherent sanctity because value-sanctity descends on it, and Rav Kahana and Rava debate a male consecrated for value, with Rava retracting.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "רבי שמעון אומר תימכר שלא במום אמר ליה רב",
+      "en": "Rav Chiyya bar Avin asks why Rabbi Shimon does not accept that reasoning; Rabbi Yochanan answers that Rabbi Shimon holds what is not itself fit to be offered gets no inherent sanctity.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "רבי שמעון אומר כל עצמן אינן קדושין",
+      "en": "A baraita on a guilt offering offered at the wrong age shows Rabbi Shimon holding such an offering is not consecrated.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והרי מחוסר זמן דלא חזי ואמר רבי שמעון דקדוש",
+      "en": "But Rabbi Shimon holds an underage animal is consecrated; the Gemara answers that it will be fit later, as in a baraita comparing it to a firstborn.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן המקדיש נקבה לעולתו",
+      "en": "A baraita on consecrating a female for a burnt offering begins, which continues on 20a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Female designated for a guilt offering",
+    "cols": [
+      "The Rabbis",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "When it may be sold",
+        "cells": [
+          "After it grazes and gets a blemish",
+          "Immediately, without a blemish"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Inherent sanctity from its value (Rav)",
+          "Not fit itself, so no inherent sanctity"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

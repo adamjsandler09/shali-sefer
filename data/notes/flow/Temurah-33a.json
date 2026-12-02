@@ -1,0 +1,49 @@
+{
+  "ref": "Temurah 33a",
+  "summary": "The amud completes the baraita on blemished animals, then gives the verses behind Reish Lakish's, Rabbi Yochanan's and Rabbi Shimon's views on standing and valuation. It tests Rabbi Yochanan and Reish Lakish against two baraitot on animals that die, each side reading them differently, and ends on a question from Rabbi Yirmeya that continues on 33b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "אשר לא יקריבו ממנה",
+      "en": "The baraita continues: 'which they do not bring' excludes animals with only a temporary blemish, so the Torah requires standing and valuation for an animal permanently unfit.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דריש לקיש",
+      "en": "Rav Giddel citing Rav: Reish Lakish learns from 'between good and bad' that upkeep property, which does not vary between good and bad, is included and 'it' excludes altar animals; Rabbi Yochanan says 'it' excludes an animal blemished from the outset, which is difficult for the school of Levi.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי שמעון",
+      "en": "Rav Yehuda citing Rav: Rabbi Shimon reads 'between good and bad' as describing altar animals, whose status differs by blemish, and 'it' excludes upkeep, though the wording is hard to explain.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מתו תמימין — יקברו, ובעלי מומין — יפדו",
+      "en": "A baraita says unblemished dead animals are buried and blemished ones redeemed, but only for altar animals; Rabbi Yochanan answers that it speaks of an animal blemished from the outset.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שקדם הקדישן את מומן",
+      "en": "Reish Lakish reads the baraita as animals consecrated before they were blemished, and the Gemara asks why Rabbi Shimon is then said to disagree, since Reish Lakish accepts that he does.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מתו, בין תמימין בין בעלי מומין — יקברו",
+      "en": "A second baraita, as Reish Lakish reads it, says altar animals are buried whether sound or blemished, while upkeep ones are redeemed, and Rabbi Shimon says blemished ones are redeemed, which Rabbi Yochanan again says speaks of an animal blemished from the start.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה רבי ירמיה לרבי זירא",
+      "en": "Rabbi Yirmeya asks Rabbi Zeira about Reish Lakish's view that for the Rabbis altar animals were not part of standing and valuation, a question that continues on 33b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

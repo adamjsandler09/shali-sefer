@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 34a",
+  "summary": "The amud completes the Mishnah's lists, with the principle that things to be buried are not burned and vice versa, and then resolves a contradiction about how a nazirite's hair and a firstborn donkey's wool are treated. It asks why burying and burning are kept separate, challenges the statement that ashes of buried items are forbidden and ashes of burned ones permitted, and ends the tractate with the answer.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אשם תלוי — ישרף, רבי יהודה אומר: יקבר",
+      "en": "Mishnah: a doubtful guilt offering is burned, though Rabbi Yehuda says it is buried; a doubtful bird sin offering is burned, and Rabbi Yehuda says it is thrown into the courtyard channel.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הנקברין — לא ישרפו",
+      "en": "The Mishnah rules that buried items are not burned and burned items are not buried, though Rabbi Yehuda lets one burn buried items out of stringency, and the Sages say one may not change the rule.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שער הנזיר יקבר",
+      "en": "Tavi contrasts the nazirite's hair that is buried with a baraita that burns a garment woven with a nazirite's hair or a firstborn donkey's hair; Rav Nachman answers that the baraita concerns an impure nazirite.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כאן בשק, כאן בשער",
+      "en": "Since that fails for the firstborn donkey, Rav Sheshet says the cases differ between hair alone and hair woven into a sack, and the Gemara asks why the sack is not nullified by its majority.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אם אפשר לשלופינהו — מוטב",
+      "en": "Rabbi Yirmeya explains that the baraita follows Rabbi Yehuda's stringency, and when asked why one cannot pull out the hair, he says it is better to remove it, and otherwise one burns.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "סתם לן תנא כרבי יהודה",
+      "en": "The Mishnah's rule that leavened bread is burned follows Rabbi Yehuda, who holds that chametz is removed only by burning.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אוכלין בשרפה, משקין בקבורה",
+      "en": "Impure terumah and orlah follow their natural mode of destruction: foods are burned and liquids buried, and a baraita adds Rabbi Yehuda's throwing of the bird sin offering into the channel limb by limb.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "משום דנקברין אפרן אסור",
+      "en": "Why are buried items not burned and burned items not buried? Because the ashes of buried items are forbidden, while ashes of burned items are permitted.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ונקברין אפרן אסור",
+      "en": "Is the ashes of buried items really forbidden? Baraitot about the blood of a niddah and the crop of a bird burnt offering say they are pure or free of misuse, and the Gemara reads this as pure but still forbidden.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ונשרפין דהקדש אפרן מותר",
+      "en": "A baraita says the ashes of consecrated items are always forbidden; Rami bar Chama says that refers to a fire that consumed sacred wood on its own, and Rav Shemaya says it refers to the ash removed from the altar daily, which the verse requires be placed gently.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

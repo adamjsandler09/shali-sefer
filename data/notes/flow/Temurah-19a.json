@@ -1,0 +1,43 @@
+{
+  "ref": "Temurah 19a",
+  "summary": "The Gemara continues explaining why Rabbi Elazar lets the offspring of a female burnt offering be offered, with Abaye challenging Rava from a baraita about a female designated as a Paschal offering. Abaye gives his own explanation (the offspring goes where the leftover goes), Rav Ukva bar Chama objects, and Ravina answers that the case is a pregnant animal.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אבל גבי תמורת ולד אשם דליכא שם עולה על",
+      "en": "Rava continues: for the offspring of a guilt offering's substitute, whose mother has no burnt-offering status, Rabbi Elazar agrees the offspring is not offered, though the animal bought with its sale money is a burnt offering.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איתיביה אביי וכי בעי רבי אלעזר שם עולה על",
+      "en": "Abaye objects from a baraita: a female designated as a Paschal offering and left over until after Pesach gave birth, and Rabbi Elazar says the offspring is offered as a peace offering, though its mother had no peace-offering status.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אי הכי ניפלוג נמי ברישא",
+      "en": "Rava says the mother, as a leftover Paschal offering, does have peace-offering status; Abaye asks why Rabbi Elazar does not then also disagree in the first clause, before Pesach.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אביי אמר לא פליג מידי דגמירי למקום שהמותר הולך",
+      "en": "Abaye's own answer: before Pesach no one disagrees, since it is a tradition that the offspring follows the leftover, and after Pesach the leftover is a peace offering.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב עוקבא בר חמא",
+      "en": "Rav Ukva bar Chama objects that a baraita has the mother consecrated only for value, yet Rabbi Elazar says the offspring itself is offered.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמר רבינא במפריש בהמה מעוברת עסקינן",
+      "en": "Ravina: the case is a pregnant animal, and Rabbi Elazar follows Rabbi Yochanan that a fetus designated separately takes its own sanctity; Mar Zutra supports this from the baraita's words 'it and its offspring'.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

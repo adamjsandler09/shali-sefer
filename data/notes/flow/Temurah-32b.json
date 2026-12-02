@@ -1,0 +1,87 @@
+{
+  "ref": "Temurah 32b",
+  "summary": "The amud finishes Ulla's view that a verse on priests' dedications teaches liability for misuse, then explains a baraita on consecrating a burnt offering for upkeep. It then reaches the Mishnah's dispute over animals that die, where Rabbi Yochanan and Reish Lakish disagree on whether altar and upkeep animals were part of the Torah's rule of standing and valuation, and a baraita supports Rabbi Yochanan.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "קרא למעילה הוא דאתא",
+      "en": "The Gemara explains the verse as teaching misuse liability for priests' dedications, and asks why it is needed since they are called most holy.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין מעילה מפורשת מן התורה אלא בעולה בלבד",
+      "en": "Rabbi Yannai says misuse is explicit in the Torah only for a burnt offering, and a baraita of Rabbi uses 'all the fat' to include lesser offerings, so a verse is still needed despite their being most holy.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "המקדיש עולה לבדק הבית — אסור לשוחטה עד שתפדה",
+      "en": "A baraita says one who consecrates a burnt offering for upkeep may not slaughter it until redeemed, against Ulla; the Gemara explains that this is rabbinic, as shown by the last clause saying that if he did slaughter it, what he did is valid.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אם מתו יקברו",
+      "en": "Mishnah: if sacred animals die they are buried, and Rabbi Shimon says upkeep ones that die are redeemed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היו בכלל העמדה והערכה",
+      "en": "Rabbi Yochanan: for the Rabbis, both altar and upkeep animals were included in standing and valuation; Reish Lakish says only upkeep animals, and both agree that for Rabbi Shimon the opposite holds, and that one blemished from the start was never included.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אלא לריש לקיש, למה ליה לפרושי",
+      "en": "On Reish Lakish's view why does Rabbi Shimon specify upkeep animals? Reish Lakish answers that Rabbi Shimon did not know what the first Tanna said, and means that altar animals are agreed but upkeep ones are redeemed.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "בבעלי מומין שיפדו הכתוב מדבר",
+      "en": "A baraita supports Rabbi Yochanan, deriving from the verse 'and if it be a non-kosher animal' that blemished animals are redeemed, and that it speaks of animals that were redeemed by standing and valuation.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Standing and valuation (העמדה והערכה)",
+    "cols": [
+      "Rabbis per Rabbi Yochanan",
+      "Rabbis per Reish Lakish",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Altar animal",
+        "cells": [
+          "Included",
+          "Not included",
+          "Included"
+        ]
+      },
+      {
+        "label": "Upkeep animal",
+        "cells": [
+          "Included",
+          "Included",
+          "Not included"
+        ]
+      },
+      {
+        "label": "Blemished from the outset",
+        "cells": [
+          "Not included",
+          "Not included",
+          "Not included"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

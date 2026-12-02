@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 29a",
+  "summary": "The amud sources the prohibition of a set-aside animal and asks when an animal counts as set aside, then derives the ban on a worshipped animal and explains why a fatally defective animal needs separate verses. It then turns to a Mishnah on the payment to a prostitute, covering one hundred lambs and the case of a maidservant lodging with a slave, and begins a baraita on timing of payment that runs into 29b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מנין למוקצה מן התורה",
+      "en": "How is a set-aside animal forbidden by the Torah? Rabbi Yoshiya reads 'guard it to bring to Me in its time' as 'to Me and not another master'; Abaye objects that an unguarded weak lamb would then also be forbidden, and the answer is that the verse says 'to Me'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מוקצה אסור אלא עד שיעבדו",
+      "en": "Rav Yitzchak: a set-aside animal is forbidden only after it is worshipped, while Ulla citing Rabbi Yochanan says after it is delivered to idol priests, and Baha says after it is fed idolatrous vetches.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מוקצה אסור אלא עד שיעשו בו מעשה",
+      "en": "Rabbi Chanania Terita taught before Rabbi Yochanan that it is forbidden only once something is done to it, and Rabbi Yochanan explains that means it is shorn and worked.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איזהו נעבד כו׳. מנא הני מילי",
+      "en": "How do we know the worshipped animal is barred? Rav Pappa derives it from 'from the well-watered pastures of Israel', meaning from what is permitted to an Israelite.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא טרפה, דאסירא להדיוט, ומעטיה קרא מגבוה",
+      "en": "But a fatally defective animal is forbidden even to an ordinary person and still has its own verse; the Gemara says that verse teaches that an animal made fatally defective after being consecrated is also barred.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "כל אשר יעבור תחת השבט",
+      "en": "Another verse about the animal tithe already excludes such an animal, but that too is needed, since without it one might permit an animal that was fit at birth and became defective later.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ואיזהו אתנן",
+      "en": "Mishnah: one who tells a prostitute to take this lamb as payment makes it forbidden even if there are a hundred lambs, and Rabbi Meir says the maidservant lodging case is not forbidden payment, but the Sages say it is.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואפילו הן מאה, כולן אסורין",
+      "en": "The Gemara asks what the case of one hundred lambs is, and answers that she was to receive one lamb and he gave a hundred, all deriving from the payment.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "נתן לה ולא בא עליה, בא עליה ולא נתן לה",
+      "en": "A baraita: if he gave it but did not live with her, or lived with her but gave nothing, the payment is permitted; it means he gave first and had relations later, or the reverse.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 30a",
+  "summary": "The amud finishes the baraita on payment to a prostitute, explaining it as Rabbi Elazar's view and why a widow was chosen as the example, and then explains the Mishnah's maidservant-and-slave case. It then turns to the price of a dog, where the Mishnah applies the ban to an exchange of lambs for a dog and to a partnership division, and the amud ends in the middle of a discussion with Rava of Parzika that continues on 30b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "פנוי הבא על הפנויה שלא לשום אישות עשאה זונה",
+      "en": "The baraita fits Rabbi Elazar, who holds that an unmarried man who has relations not for marriage makes her a prostitute, so the baraita's list follows him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אי רבי אלעזר, מאי איריא אלמנה",
+      "en": "If it follows Rabbi Elazar, why mention a widow rather than any unmarried woman? The answer is that one might have thought a widow, being derived by analogy, was not covered.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והא שפחה לעבד מישרא שריא",
+      "en": "On the Mishnah's maidservant lodging with the slave, the Gemara notes she is permitted to a slave, and Rav Huna says the Mishnah means the person himself, calling himself 'my slave' politely.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי",
+      "en": "Then why does Rabbi hold it is not forbidden? Shmuel bar Rav Yitzchak says it speaks of a Hebrew slave, but the Sages answer that the case is a slave without wife and children, to whom a Canaanite maidservant is not given.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ואיזהו מחיר כלב",
+      "en": "Mishnah: the price of a dog is a lamb given in exchange for a dog, and when partners divide nine lambs and a dog against ten lambs, the lambs matching the dog are forbidden and those with the dog permitted.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אתנן הכלב ומחיר זונה",
+      "en": "Mishnah: payment to a dog and the price of a prostitute are permitted, since the verse names two and not four, and the offspring of forbidden items are also permitted.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "מחיר כלב — זהו חליפי כלב",
+      "en": "A baraita reads 'price of a dog' as an exchange for a dog, learning from the verse on a sale without money 'at their prices'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אימא אתנן",
+      "en": "Could the verse mean payment to a dog rather than an exchange? The Gemara says that would make three items while the verse says 'both of them', and the Gemara answers that the verse names payment and price, not payment of a dog.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "השותפין שחלקו, אחד נטל כו׳",
+      "en": "In the partnership case, why not pair one lamb with the dog and permit the rest? The Gemara answers that the dog was worth more than any one lamb, so the excess value spreads over all of them.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

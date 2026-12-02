@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 31b",
+  "summary": "The amud finishes the Mishnah's list of differences between altar offerings and Temple-upkeep property, then defends the claim that all altar offerings make substitutes against birds, offspring and substitutes. It then explains the dispute between Rabbi Eliezer and Rabbi Yehoshua over one who consecrates all his property, and ends on what the Mishnah's phrases about general consecration and misuse of by-products add.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "קדשי בדק הבית, שסתם הקדשות לבדק הבית",
+      "en": "Mishnah: for Temple upkeep, an unspecified consecration goes to upkeep, it applies to everything, one is liable for misuse of its by-products, and the owner may not benefit; offspring and milk of altar animals redeemed after pregnancy are forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וכללא הוא דכל קדשי מזבח עושין תמורה",
+      "en": "Is it true that all altar offerings make a substitute? Birds and meal offerings do not, the offspring does not, and a substitute does not make a substitute, which the Gemara answers by limiting the rule to animals and to the original sacrifice.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "הא קדשי בדק הבית נותנין",
+      "en": "The Mishnah says the treasurer gives nothing to craftsmen from altar funds, implying he does from upkeep funds; Rabbi Abahu says this follows from 'make for Me', meaning from My own.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "סתם הקדשות לבדק הבית וחל על הכל",
+      "en": "Who is the Tanna of 'unspecified consecrations go to upkeep'? Rabbi Yochanan says not Rabbi Yehoshua, who has males offered as burnt offerings and females sold for peace offerings.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "המקדיש נכסיו, והיה בהן בהמה",
+      "en": "A baraita in Shekalim: Rabbi Eliezer has males sold for burnt offerings, females for peace offerings, and all proceeds go to upkeep, while Rabbi Yehoshua has the males offered themselves.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בעדר שכולו זכרים",
+      "en": "Rav Adda bar Ahava: for a herd of all males Rabbi Eliezer agrees they are altar offerings, and the dispute is over a mixed herd, where Rabbi Eliezer says a person does not divide his vow and Rabbi Yehoshua says he does.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "בשלא הקדיש אלא בהמה",
+      "en": "A second version says the dispute is only where other property was consecrated with the animals, with Rabbi Eliezer saying a person does not divide his vow.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "הקדש בדק הבית חל על הכל. לאיתויי מאי",
+      "en": "What does consecration for upkeep taking effect on everything add? Ravina says it includes plaster and sprouts.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ומועלין בגידוליהן. לאתויי מאי",
+      "en": "Rav Pappa says it includes altar-sanctity by-products such as milk and pigeon eggs, and a baraita says nothing is misused with altar by-products but a consecrated hen's egg is misused for upkeep.",
+      "refTo": 1
+    }
+  ],
+  "machlokes": null
+}

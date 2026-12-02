@@ -43,6 +43,7 @@ These are Otzar Shalhevet's own study notes. They are written fresh from the Gem
 - When a table cell is inferred rather than stated, keep it cautious and mention it in your report.
 
 ## Working
+- Writers share one scratch folder: name any helper script or temp file after your range (e.g. `keritot-14a-28b-helper.py`), and never write into `data/notes` outside your range.
 - Skip any amud whose file already exists. Write each file as soon as it's done (so work is never lost).
 - After writing, run `python3 tools/notes-check.py <files…>` and fix anything it reports.
 - Don't change code. Don't commit or push.

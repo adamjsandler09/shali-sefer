@@ -1,0 +1,49 @@
+{
+  "ref": "Temurah 16b",
+  "summary": "The Gemara asks how Rabbi Shimon can learn possible cases from impossible ones, and gives the explanations of Reish Lakish and Rabbi Natan for why the Jewish people ruled that all five sin offerings die when they only remembered one or four of them. The amud then opens a new Mishnah comparing the stringencies of sacrificial animals with those of a substitute, which continues on 17a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "וכי דנין אפשר משאי אפשר",
+      "en": "Can one learn what is possible from what is impossible, since a community cannot have an offspring or substitute of a sin offering? The Gemara answers that Rabbi Shimon treats the tradition as one unit.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר ריש לקיש ארבעה נתנו להן והעמידום על חמש",
+      "en": "Reish Lakish: four sin offerings left to die were given at Sinai and a fifth was left to graze, but the people did not know which, so they established all five as dying.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "רבי נתן אומר אחת נתנה להן והעמידוה על חמש",
+      "en": "Rabbi Natan: only one was given to die, and the other four graze, but they established all five.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "וליחזי בהי סידרא גמירי להו",
+      "en": "Why didn't the people check whether the tradition was about the individual or the communal group? Because they forgot two things, which one and which group.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ואי סלקא דעתך בצבור הנך מי איתנהו בצבור",
+      "en": "If it were about communal sin offerings, the five could not all apply there, which Rabbi Natan uses to explain Rabbi Shimon's view like Reish Lakish.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "חומר בקדשים מבתמורה וחומר בתמורה מבקדשים",
+      "en": "Mishnah: sacrificial animals are more stringent because they make a substitute, a community and partners may consecrate but not substitute, and fetuses and limbs may be consecrated but not substituted.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חומר בתמורה מבקדשים שהקדושה חלה על בעלת מום קבוע",
+      "en": "Substitution is more stringent in that sanctity falls on a permanently blemished animal and the substituted animals cannot be redeemed to become non-sacred.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,49 @@
+{
+  "ref": "Temurah 33b",
+  "summary": "The amud finishes the dispute between Rabbi Yochanan and Reish Lakish by answering objections from baraitot and Mishnayos, where each side places the animal's blemish before or after its consecration. It then opens the last chapter's second Mishnah listing items that must be buried and items that must be burned.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "פודין את הקדשים להאכילן לכלבים",
+      "en": "Reish Lakish reads the baraita as animals consecrated before being blemished, which would imply one may redeem sacred animals to feed dogs; the answer is that the baraita speaks of animals that were slaughtered.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כל הקדשים שנפל בהן מום, ושחטן",
+      "en": "A baraita says that if sacrificial animals were blemished and then slaughtered, Rabbi Meir says they are buried while the Sages say they are redeemed, which fits the answer.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "קדשי בדק הבית לא היו בכלל העמדה והערכה, אמאי תמימים יקברו",
+      "en": "Rabbi Yirmeya asks why Rabbi Shimon buries unblemished upkeep animals if they were not included in standing and valuation, and the answer is that they are fit for the altar, as the baraita says they can be redeemed only for the altar.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בעל מום מעיקרו דלא הוי בכלל העמדה והערכה",
+      "en": "Rav Pappa objects to Rabbi Yochanan that a Mishnah says animals blemished before consecration are redeemed if they die, and Rav says that is Rabbi Shimon, who concedes the blemished-from-the-start animal is redeemed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב סבר לה כריש לקיש",
+      "en": "Abaye answers that Rav did not say this against the Rabbis of the Mishnah, since Rav follows Reish Lakish, or else Rav follows Rabbi Yochanan and the clause can be read his way.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ואלו הן הנקברין",
+      "en": "Mishnah: items to be buried include a sacred animal that miscarried, the placenta, a stoned ox, the calf of the broken neck, a leper's birds, a nazirite's hair, a firstborn donkey, meat in milk, and non-sacred animals slaughtered in the Temple court, which Rabbi Shimon says are burned.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואלו הן הנשרפין",
+      "en": "Mishnah: items to be burned include leavened bread on Passover, impure terumah, orlah and mixed seeds in a vineyard (by their usual manner), and any sacrifice slaughtered outside its time or place.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

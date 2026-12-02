@@ -1,0 +1,99 @@
+{
+  "ref": "Temurah 18a",
+  "summary": "The Gemara finishes the exposition of 'Only your holy things' (Rabbi Yishmael versus Rabbi Akiva) and reconciles the two baraitot on the source for offspring and substitutes. A new Mishnah then records the dispute of Rabbi Eliezer and the Rabbis on whether the offspring of a peace offering is offered, with Rabbi Yochanan's reasons and two readings of Rabbi Shimon's remark about the offspring of the offspring, which continue on 18b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אי דאשם גמירי לה דלרעייה אזלא",
+      "en": "The Gemara finishes the verse: a guilt offering's substitute is known by tradition to graze, so the verse is needed for another point, namely offspring offered by mistake.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי עקיבא אומר אינו צריך",
+      "en": "Rabbi Akiva says the word 'only' is not needed, since 'it is a guilt offering' teaches the offering but not its substitute is offered; the verse then teaches Rav Huna's rule about a guilt offering sent to graze.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ותיפוק לי כולהו מהאי קרא אם לא משמע ליה",
+      "en": "The Gemara asks why one Tanna doesn't learn everything from 'if male, if female', and answers that the word 'if' teaches nothing, and the other verse is needed to bring offerings to the Temple.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר ולד שלמים לא יקרב שלמים",
+      "en": "Mishnah: Rabbi Eliezer says the offspring of a peace offering is not offered but left to die, while the Rabbis say it is offered; Rabbi Shimon says they do not disagree about the offspring of the offspring.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "העיד רבי יהושע ורבי פפייס על ולד שלמים שיקרב",
+      "en": "Rabbi Yehoshua and Rabbi Pappeyas testified that the offspring is offered, and Pappeyas says his family ate a peace offering cow at Passover and its offspring at another Festival.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר רבי אמי אמר רבי יוחנן מאי טעמא",
+      "en": "Rabbi Yochanan: Rabbi Eliezer reads 've'im' as 've'em', meaning the mother may be offered but not the offspring.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבי חייא בר אבא לרבי אמי אלא",
+      "en": "Rabbi Chiyya bar Abba objects that the same reading would exclude the offspring of a thanks offering, which a baraita says is offered.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רבי חייא בר אבא אמר רבי יוחנן",
+      "en": "Instead Rabbi Eliezer's reason is a Rabbinic decree, lest an owner delay his obligation to raise herds of peace offerings to sell.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו היכי תני לא נחלקו שלא יקרבו אלא",
+      "en": "How is Rabbi Shimon's statement worded: they do not disagree that the offspring of the offspring is not offered, or that it is offered?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמר רבה מסתברא לא נחלקו שלא יקרבו אלא יקרבו",
+      "en": "Rabba: all agree that the offspring of the offspring is offered, since Rabbi Eliezer's decree reaches only the offspring.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "ורבי יהושע בן לוי אמר לא נחלקו שיקרבו אלא",
+      "en": "Rabbi Yehoshua ben Levi: all agree it is not offered, since even the Rabbis disagree only about the offspring itself.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Offspring of a peace offering",
+    "cols": [
+      "Rabbi Eliezer",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Offspring of a peace offering",
+        "cells": [
+          "Not offered; left to die",
+          "Offered as a peace offering"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Decree against raising herds (per Rabbi Yochanan)",
+          "Testimony of Rabbi Yehoshua and Rabbi Pappeyas"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

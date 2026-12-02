@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 16a",
+  "summary": "The Gemara finishes the pious man's story by explaining that the clusters' flaw was the dispute over placing hands on a festival offering, then digresses on the three thousand halakhot forgotten when Moses died and the figures who restored or could not restore them, including Othniel ben Kenaz. It then returns to Rabbi Shimon's reasoning about the five sin offerings left to die, which carries into 16b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר רב יוסף דופי של סמיכה קתני",
+      "en": "Rav Yosef: the 'flaw' in the baraita is the dispute over placing hands on a festival offering, not any sin.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא יוסף בן יועזר גופיה מיפליג פליג בסמיכה",
+      "en": "But Yosef ben Yoezer himself disputed it; the answer is that this was at the end of his life, when his understanding had declined.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "גופא אמר רב יהודה אמר שמואל שלשת אלפים הלכות",
+      "en": "Three thousand halakhot were forgotten in the mourning for Moses; Joshua, Samuel, Pinchas and Elazar each answered that the Torah is not in heaven, so no prophet may add to it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר רב בשעה שנפטר משה רבינו",
+      "en": "Before dying, Moses told Joshua to ask his doubts, but Joshua said he had never left him; God told Joshua to go to war and tire the people out.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "במתניתין תנא אלף ושבע מאות קלין וחמורין",
+      "en": "A baraita says seventeen hundred inferences, verbal analogies and scribal details were forgotten, and Rabbi Abbahu says Othniel ben Kenaz restored them by his sharp reasoning.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "וכלב בן קנז הוא והלא כלב בן יפונה הוא",
+      "en": "Was Caleb the son of Kenaz when he is called the son of Jephunneh and of Hezron? The Gemara explains Jephunneh as a description, and Rava says Kenaz married his mother.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תנא הוא עתניאל הוא יעבץ ומה שמו",
+      "en": "A baraita says Othniel is also Jabez and his real name is Judah, and the Gemara reads Jabez's prayer as asking for Torah and students, while Rebbi reads it as a prayer for family, livelihood and health.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן רבי שמעון אומר חמש חטאות מתות",
+      "en": "Back to the Mishnah: a baraita has Rabbi Shimon list the five, noting that offspring and substitute cannot occur in a community, and that for the other two there is no clear source.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמרת ילמד אדם סתום ממפורש",
+      "en": "Rabbi Shimon concludes that the unspecified cases are learned from the specified ones, so they are left to die only in the case of an individual.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}
