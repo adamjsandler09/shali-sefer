@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 28b",
+  "summary": "The amud explains why the a fortiori argument for the rove'a and nirva can be refuted, so a verse is needed, and then reads the other words of the verse to exclude the worshipped, set-aside and goring animals. A second baraita derives the prohibition from the word for corruption, and the amud ends with Reish Lakish's rule that a set-aside animal must be set aside for seven years, which continues on 29a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מה לבעל מום שכן מומו ניכר",
+      "en": "Rav Ashi: the argument from a blemished animal can be refuted because that blemish is visible, whereas the rove'a's is not, so a verse is needed.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מן הבקר — להוציא את הנעבד",
+      "en": "The baraita says 'from the herd' excludes the worshipped animal, which could also come from a fortiori reasoning; the reverse argument is dismissed since otherwise the command not to covet the idol's gold would be unnecessary.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "טעמא דמעטיה קרא",
+      "en": "Rav Chananya objects that this makes its coating forbidden only by the verse, but the verse 'destroy their name' already forbids it; the Gemara answers that verse teaches giving idols derogatory names.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואיפוך אנא",
+      "en": "One could reverse the verses, applying 'from the cattle' to the rove'a and 'from the animal' to the worshipped animal, but the context shows that the first fits the rove'a.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מן הצאן — להוציא את המוקצה",
+      "en": "'From the flock' excludes the set-aside animal and 'and from the flock' excludes the goring one; Rabbi Shimon says both are needed because each has a stringency the other lacks.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הם כקדשים שקדם מום עובר להקדשן",
+      "en": "Another baraita says they are like sacrifices whose blemish came first and need a permanent blemish for redemption, based on 'corruption is in them', which the school of Rabbi Yishmael ties to sexual sin and idolatry.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חולה, זקן, ומזוהם מנא ליה",
+      "en": "The Gemara asks how the first Tanna derives the exclusion of the sick, old and filthy, and answers from 'from the sheep and from the goats', while the school of Rabbi Yishmael says that is just the verse's style.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אין אסור אלא מוקצה לשבע שנים",
+      "en": "Mishnah: on the set-aside animal, Reish Lakish says it is forbidden only if set aside for seven years, from the verse about Gideon's second bull of seven years.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והתם מוקצה בלחוד הוה",
+      "en": "But that bull was also worshipped; Rav Acha bar Yaakov says it was set aside to be worshipped but not yet worshipped, and Rava says it was worshipped, which was a novelty that night.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

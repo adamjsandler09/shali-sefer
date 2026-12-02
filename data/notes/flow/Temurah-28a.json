@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 28a",
+  "summary": "A new chapter opens with a Mishnah listing animals forbidden for the altar, which render a mixture forbidden in any quantity, and the Gemara asks why this needs teaching beside similar rulings elsewhere. It then asks how we know an animal that copulated with a person is barred from the altar and discusses an a fortiori argument that is refuted, which continues on 28b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כל האסורין לגבי מזבח אוסרין בכל שהן",
+      "en": "Mishnah: all animals forbidden for the altar, including the rove'a and nirva, the set-aside and the worshipped, the payment to a prostitute and price of a dog, mixed breeds, the treifah and the one born by Caesarean, forbid any mixture they are in, in any amount.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איזהו מוקצה",
+      "en": "The set-aside animal is itself forbidden but what is on it is permitted, while the worshipped animal and what is on it are both forbidden, though both may be eaten.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אפילו אחד ברבוא ימותו",
+      "en": "A baraita that animals mixed with sin offerings that must die or a stoned ox die even at one in ten thousand is questioned, and the answer is that the Mishnah must teach this for forbidden items whose benefit is not forbidden.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ורובע ונרבע נמי תנינא",
+      "en": "A Mishnah in Zevachim already teaches the rove'a and nirva mixture, and the answer is that one concerns ordinary animals and the other sacrifices, and both are needed.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ובחולין נמי תנינא",
+      "en": "Another Mishnah lists similar items for non-sacred mixtures, such as libation wine and an idol, and the answer is again that both lists are needed, each covering a case the other would leave open.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "רובע ונרבע, מנלן דאסירי לגבוה",
+      "en": "How do we know the rove'a and nirva are forbidden for the altar? A baraita derives it from 'from the cattle'.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והלא דין הוא",
+      "en": "A fortiori reasoning could give the same result from a blemished animal; the Gemara first refutes it with an animal used to plow with an ox and a donkey, then answers that this animal does not carry the death penalty.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "נעבדה בהן עבירה על פי עד אחד",
+      "en": "From where do we know they are forbidden on one witness or the owner's admission? Rabbi Shimon argues a fortiori from a blemished animal, whose single witness is enough to bar it.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "והא אתיא מדינא",
+      "en": "If it follows from reasoning alone, why is the verse needed? The Gemara answers on 28b that the reasoning can be refuted.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

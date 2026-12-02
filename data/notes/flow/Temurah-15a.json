@@ -1,0 +1,85 @@
+{
+  "ref": "Temurah 15a",
+  "summary": "The Gemara completes Rabbi Nehorai's count of the forty years in the Absalom account, then opens the Mishnah on sin offerings that are left to die: the offspring, substitute, an owner who died, one whose owner atoned through another animal, and the dispute of Rabbi Yehuda and Rabbi Shimon over a communal sin offering. A baraita on a lost sin offering that is found alive creates an apparent contradiction with Rabbi Yehuda, which the Gemara resolves in two ways, and the amud ends with a challenge that continues on 15b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עשר שנים מלך שמואל בעצמו",
+      "en": "The Gemara completes the count from the people's request for a king to the forty years in the verse: Samuel alone for ten years, then Saul, then David.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חטאת היחיד שכפרו בעליה מתה ושל צבור",
+      "en": "Mishnah: an individual sin offering whose owner already atoned through another animal is left to die, while a communal one is left to graze.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר תמות רבי שמעון אומר",
+      "en": "Rabbi Yehuda says a communal one also dies, while Rabbi Shimon reasons that, like the offspring, substitute and owner who died, this law covers only individual sin offerings.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מהו אומר חטאת יביא",
+      "en": "A baraita on a lost sin offering that is found after a replacement was separated, when both are fit, learns from 'he shall bring it' that he brings one of them and not both.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואותה שניה מה תהא עליה",
+      "en": "What happens to the second animal? In the baraita, Rabbi Yehuda says it grazes until it is blemished and is then redeemed for a gift offering, and Rabbi Shimon says it dies.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבי יהודה תרעה",
+      "en": "But Rabbi Yehuda says in the Mishnah that it dies; reversing the names would have Rabbi Shimon say it grazes, which is also difficult.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "לעולם לא תיפוך ולא קשיא כאן",
+      "en": "No reversal is needed: either the baraita is about an animal found before the substitute was offered while the Mishnah is about one still lost, or both follow the dispute between Rebbi and the Rabbis on 22b.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ומי איכא למאן דאמר חטאת ציבור שכפרו בעלים מתה",
+      "en": "The Gemara asks whether anyone really holds that a communal sin offering whose owners atoned is left to die, leading to a baraita continued on 15b.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": {
+    "title": "Sin offering whose owner atoned through another",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Yehuda",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Individual sin offering",
+        "cells": [
+          "Left to die",
+          "Left to die",
+          "Left to die"
+        ]
+      },
+      {
+        "label": "Communal sin offering",
+        "cells": [
+          "Left to graze",
+          "Left to die",
+          "Left to graze (inferred from his comparison)"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

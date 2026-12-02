@@ -1,0 +1,105 @@
+{
+  "ref": "Temurah 14a",
+  "summary": "A new perek opens with a Mishnah listing what applies to individual offerings but not communal ones, and the reverse. The Gemara tests each statement as a rule, then derives from verses that missed individual offerings must be made up, and moves to whether libations and their meal offerings may be offered at night, a discussion that continues on 14b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יש בקרבנות יחיד שאין בקרבנות הציבור",
+      "en": "Mishnah: individual offerings make substitutes, can be male or female, and must be made up if missed; communal offerings override Shabbat and impurity, and Rabbi Meir says any offering with a fixed time does.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכללא הוא והרי",
+      "en": "Is it a rule that an individual offering makes a substitute? Birds, offspring and a substitute itself are individual offerings that do not.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "בעיקר זיבחא קתני",
+      "en": "The Mishnah speaks only of the primary offering, not a bird, offspring (even on the Rabbis' view) or a substitute.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "קרבנות היחיד נוהגות בין בזכרים בין בנקבות",
+      "en": "Is it a rule that individual offerings may be male or female? A burnt offering must be male and a sin offering female, with answers from the bird offering and the king's male goat.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והאיכא אשם יחיד דזכר אתי נקבה לא אתי",
+      "en": "The individual guilt offering is male only; the answer is that the Mishnah speaks of offerings that come both as individual and communal, which the guilt offering does not.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "קרבנות יחיד חייבין באחריותן",
+      "en": "From where is it learned that individual offerings must be made up while communal ones are not?",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "דבר יום מלמד שכל היום כשר",
+      "en": "A baraita reads 'each day on its own day' to teach the whole day is fit for the additional offerings, while 'their meal offerings and libations' makes the libations owed later even after the animal was offered.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "ריש לקיש אמר מהכא מלבד שבתות ה",
+      "en": "Reish Lakish learns it from 'beside the Shabbatot', read as a Festival on Sunday that brings the previous Shabbat's meal offerings and libations; both verses are needed.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ונסכים מי קרבי בלילה",
+      "en": "Can libations be brought at night? A baraita says items normally offered by day, such as the meal offering with libations, cannot be burned after sunset.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אמר רמי בר חמא לא קשיא",
+      "en": "Rami bar Chama: the verse means these may be consecrated in a service vessel at night, whereas the baraita speaks of bringing them up on the altar.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבא אי מיקדש קדשי קרובי מיקרבי",
+      "en": "Rava: if it can be consecrated at night it should be offered at night, since an offering offered by day is consecrated only by day.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "כי סליק רב דימי אשכחיה לרב ירמיה",
+      "en": "Rav Dimi reports in Eretz Yisrael that Rabbi Yehoshua ben Levi derives from a verse that libations coming with an animal offering are offered only by day, which resolves the problem on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "What overrides Shabbat and impurity",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Meir"
+    ],
+    "rows": [
+      {
+        "label": "Which offerings override Shabbat and impurity",
+        "cells": [
+          "Communal offerings",
+          "Any offering with a fixed time"
+        ]
+      },
+      {
+        "label": "High Priest's griddle-cakes and Yom Kippur bull",
+        "cells": [
+          "Not addressed",
+          "Individual's, yet they override"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

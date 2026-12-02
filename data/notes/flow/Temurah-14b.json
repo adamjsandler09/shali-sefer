@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 14b",
+  "summary": "The Gemara resolves the baraitot on libations by distinguishing those that come with an animal offering (by day only) from those brought alone (at night), which raises whether such a ruling could be written down at all, since writing the Oral Law is forbidden. It then returns to Rav Dimi's exposition of the verse listing the extra offerings of the Festivals, and an objection from Abaye about a nazirite's peace offering that leads into the story of Absalom, continuing on 15a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ולא תיסמי מנחת נסכים ממתניתא",
+      "en": "Rav Dimi says the phrase need not be deleted from the baraita: libations accompanying an animal are offered only by day, while libations brought alone may be offered at night.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואי הוה ליה איגרתא מי אפשר למישלחה",
+      "en": "The Gemara objects that sending his ruling in a letter would be writing down halakhot, which Rabbi Yochanan says is like burning the Torah.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "דרש רבי יהודה בר נחמני מתורגמניה דריש לקיש",
+      "en": "Drawing on the verse 'write these words', it is taught that the Written Law may be written but oral teachings may not, and the school of Rabbi Yishmael also limits it to the written words.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמרי דלמא מילתא חדתא שאני",
+      "en": "Perhaps a new matter is different, since Rabbi Yochanan and Reish Lakish read from a scroll of aggada on Shabbat because the Oral Law was in danger of being forgotten.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב פפא השתא דאמרת נסכים הבאין בפני עצמן",
+      "en": "Rav Pappa: libations that come alone may be consecrated at night; Rav Yosef bar Rav Shemaya brings a baraita as support, and Rav Adda adds that dawn disqualifies them.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כי אתא רב דימי אמר רבי יוחנן משום רבי",
+      "en": "Rav Dimi, for Rabbi Yochanan, expounds the verse about Festival offerings: vows and free-will offerings are offered on the intermediate days, 'burnt offerings' covers a woman after birth, 'meal offerings' the sota, libations are likened to peace offerings and so are by day, and the last 'peace offerings' includes the nazirite's.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי ולימא מר שלמי פסח",
+      "en": "Abaye asks why not say it includes the peace offering with the Paschal offering, since a nazirite's offering is already a vow or free-will offering by baraitot about private altars.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "מי איכא למאן דאמר דנזיר לאו נידר ונידב הוא",
+      "en": "Rav Dimi answers that the nazirite should be deleted from the baraita; the Gemara asks whether anyone says a nazirite's offering is not a vow and brings the verse about Absalom.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "לא אעיקר נדרו אמרי",
+      "en": "The Gemara debates whether Absalom went to Hebron for his vow or only to fetch sheep, and concludes he went to offer there, with the question being why not Gibeon, where the altar was.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "ארבעים שנה למאן תניא רבי נהוראי אומר",
+      "en": "The Gemara asks forty years counted from when, and Rabbi Nehorai's answer begins and continues on 15a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

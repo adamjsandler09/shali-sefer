@@ -1,0 +1,73 @@
+{
+  "ref": "Temurah 15b",
+  "summary": "The Gemara tests whether a communal sin offering whose owners atoned or died is left to die, using the sin offerings of the returning exiles in Ezra's time, and Rav Pappa's principle that a community does not die. It then moves to the Mishnah in Sota on the death of the clusters and whether later generations learned as Moses did, closing with a story of a pious man that is continued on the next amud.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "כיוצא בו אמר רבי יוסי והבאים מהשבי בני",
+      "en": "A baraita brings Rabbi Yosei's reading of Ezra: the returning exiles brought twelve goats as sin offerings, offered like burnt offerings and not eaten, for the idol worship of an earlier generation.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קא סלקא דעתין למאן דאית ליה חטאת צבור שנתכפרו",
+      "en": "This seems difficult for one who holds a communal sin offering is left to die when owners atoned, since here the owners had already died.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אמר רב פפא אפילו למאן דאמר חטאת צבור שכפרו",
+      "en": "Rav Pappa: even that Tanna agrees a communal sin offering is not left to die when its owners died, because a community does not die.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מנא ליה לרב פפא הא",
+      "en": "Rav Pappa's source is not 'your sons instead of your fathers', which would apply to an individual too, but the Festival and New Moon goats paid from the Temple chamber.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ואיבעית אימא כי אקרובינהו להני חטאות",
+      "en": "Alternatively, the exiles offered for living survivors who had worshipped idols in Zedekiah's time, not for the dead, and they were not a small minority.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והיכי מקרבי להו והרי מזידין הוו",
+      "en": "But these were intentional sinners; Rabbi Yochanan: it was a provisional edict, which fits the odd number of ninety-six rams.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תנן התם משמת יוסף בן יועזר איש צרידה",
+      "en": "The Mishnah in Sota says that when Yosef ben Yoezer died, the clusters of scholars ceased, and Shmuel says earlier clusters studied as Moses did.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והאמר רב יהודה אמר שמואל שלשת אלפים הלכות נשתכחו",
+      "en": "But three thousand halakhot were forgotten after Moses died; the answer is that what was learned was still learned as Moses did.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "והתניא משמת משה אם רבו מטמאין טמאו",
+      "en": "And a baraita says that after Moses died they followed the majority; this applies only to the forgotten halakhot, where understanding was limited.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל אשכולות שעמדו לישראל מימות משה עד",
+      "en": "A baraita says the clusters until Yosef ben Yoezer had no flaw, and later leaders did.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "והתניא מעשה בחסיד אחד שהיה גונח מלבו",
+      "en": "But a pious man who kept a goat for milk, against the Sages' decree, said at his death that this was his only sin, and he lived long after, showing flawless sages later too; continues on 16a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

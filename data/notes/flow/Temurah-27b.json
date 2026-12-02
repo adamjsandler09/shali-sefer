@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 27b",
+  "summary": "The amud finishes the dispute between Rabbi Yochanan and Reish Lakish on redeeming a blemished animal at a lower value, tying it to the rule that sacred property has no ordinary overcharging claim. It then examines Ulla's ruling on appraisals by multiple valuers, and closes the chapter with a Mishnah on vague wording such as 'in place of a burnt offering', and on declaring non-kosher or blemished animals a burnt offering.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והאמר רבי ירמיה אקרקעות דחולין",
+      "en": "Rabbi Yirmeya and Rabbi Yona, each citing Rabbi Yochanan, say these items have no overcharging claim but do have nullification of a sale, which seems to complicate the explanation of the dispute.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לעולם אביטול מקח, ואיפוך",
+      "en": "The Gemara answers that the dispute is about nullification of a sale and that the names should be reversed.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ומי מצית אמרת איפוך",
+      "en": "But reversing the names fails for the Sage who says Rabbi Yochanan applies nullification only to land; Rabbi Yirmeya therefore says not to reverse them.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "לימא בדשמואל קא מיפלגי",
+      "en": "Could the dispute turn on Shmuel's rule that sacred property worth a maneh redeemed for a perutah is redeemed?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "כי אמר שמואל — דיעבד",
+      "en": "Both Sages accept Shmuel, but Rabbi Yona holds he spoke of what is done after the fact, while Rabbi Yirmeya holds it applies even at the outset.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אין להן אונאה — אינן בתורת אונאה",
+      "en": "Alternatively, Rav Chisda reads the Mishnah's 'no overcharging' to mean they are not under the overcharging rules at all, so even a smaller difference is returned.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר עולא: לא אמרו אלא בשמוי בתרי",
+      "en": "Ulla: an appraisal by two valuers can be reversed, but one made by three stands even if a different appraisal later differs greatly, because the make-up of value is only rabbinic.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "היכא אמרינן מאה כתרי ותרי כמאה",
+      "en": "Against Ulla, Rav Safra says numbers count only for testimony, not for estimates, and a later group of three should override, since the Temple treasury takes the higher value.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הרי זו תחת עולה",
+      "en": "Mishnah: saying an animal is 'in place of a burnt offering' without pointing to one means nothing, but pointing to a particular offering or one at home takes effect.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרי אלו עולה",
+      "en": "Declaring non-kosher or blemished animals a burnt offering means nothing, but declaring them 'for a burnt offering' means they are sold and a burnt offering is brought with the money; Rav says the Mishnah follows neither Rabbi Meir nor Rabbi Shimon.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

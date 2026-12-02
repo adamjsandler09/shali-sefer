@@ -1,0 +1,47 @@
+{
+  "tractate": "Arakhin",
+  "perek": 4,
+  "name": "השג יד",
+  "terms": [
+    {
+      "he": "השג יד",
+      "en": "Affordability",
+      "explain": "A poor person who vows a valuation pays a smaller sum set by the priest according to his means, not the full fixed sum. The Mishnah says this follows the one who vows, not the person whose valuation he vowed."
+    },
+    {
+      "he": "נודר / נידר",
+      "en": "The vower and the subject of the vow",
+      "explain": "The nodar is the one who makes the vow, and the nidar or ne'erakh is the person whose valuation he vows. The perek separates which rule follows whom: means follow the vower, while age and sex follow the one valued."
+    },
+    {
+      "he": "קרבן מצורע",
+      "en": "A leper's offerings",
+      "explain": "A leper brings a smaller offering if poor and a larger one if rich. The Mishnah contrasts this with valuations: one who vows to bring a leper's offerings follows the leper's own means, not his own."
+    },
+    {
+      "he": "דמים",
+      "en": "Assessment",
+      "explain": "A vow of 'my assessment' means paying a person's market worth, as if he were sold as a slave, unlike a valuation, which is a fixed sum. The perek asks how an assessment is fixed and who must do it."
+    },
+    {
+      "he": "בזמן הערך",
+      "en": "Age at the time of the vow",
+      "explain": "The valuation is fixed by the age of the person at the moment of the vow. If he later passes age five or twenty before payment, the vower still pays the earlier rate."
+    },
+    {
+      "he": "גזירה שוה",
+      "en": "Verbal analogy",
+      "explain": "A way of learning a law by linking two verses that share a word. The Gemara uses the word 'year' to treat the fifth and twentieth years as part of the age group before them, and asks whether the analogy is 'free' (the word is extra, so it cannot be refuted by logic)."
+    },
+    {
+      "he": "עד ועד בכלל",
+      "en": "'Until' includes the end",
+      "explain": "Rabbi Yehuda HaNasi holds that when a verse says 'from X until Y', both X and Y are included. The Gemara tests this against the valuation age borders and the days of Pesach."
+    },
+    {
+      "he": "מעת לעת",
+      "en": "Counted from time to time",
+      "explain": "A year counted as twelve full months from a starting moment, rather than a calendar year. A baraita lists the cases where this applies, including a son's and daughter's years."
+    }
+  ]
+}
