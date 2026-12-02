@@ -1,0 +1,17 @@
+{
+  "ref": "Tamid 29b",
+  "summary": "The amud completes Shmuel's three exaggerations, the golden vine and the massive Curtain, then asks why vine and olive wood may not be used on the altar. Rav Pappa says the wood is knotted and burns poorly, Rav Acha bar Yaakov says it would harm the settlement of Eretz Yisrael, and a baraita is tested against both reasons, ending with an explanation of fruitless fig and palm trees (continuing on 30a).",
+  "steps": [
+    { "type": "n", "he": "אמר רבי אלעזר ברבי צדוק מעשה היה", "en": "The golden vine at the Sanctuary door was so heavy that three hundred priests were enlisted to move it, which is the Sages' exaggeration, as it did not truly need that many.", "refTo": null },
+    { "type": "n", "he": "פרוכת עביה טפח", "en": "The Curtain is a handbreadth thick, woven of seventy-two strands of twenty-four threads each, and measures forty by twenty cubits.", "refTo": 1 },
+    { "type": "n", "he": "ושלש מאות כהנים מטבילין אותה", "en": "It costs eighty-two myriads, two are made each year, and three hundred priests immerse it; this too is Shmuel's third exaggeration.", "refTo": 2 },
+    { "type": "q", "he": "הני מאי טעמא", "en": "Why are vine and olive wood excluded from the arrangement? Rav Pappa says they are knotted and burn poorly, while Rav Acha bar Yaakov says cutting them would harm the settlement of Eretz Yisrael.", "refTo": null },
+    { "type": "c", "he": "עצים הנתוכים להיות אש", "en": "A baraita derives from the verse 'wood on the fire' that the wood must burn fully, as smooth as a skewer, which suggests knots are the problem.", "refTo": 4 },
+    { "type": "n", "he": "רבי אליעזר מוסיף אף של מייש", "en": "The baraita adds that Rabbi Eliezer also excludes hackberry, oak, palm, carob and sycamore.", "refTo": 5 },
+    { "type": "a", "he": "אף על גב דלא קטרי מגואי", "en": "On the knots reason, Rabbi Eliezer bars trees knotted even only outside, while the first Tanna uses trees not knotted inside.", "refTo": 6 },
+    { "type": "c", "he": "דקל מי לית ביה משום ישוב דארץ ישראל", "en": "On Rav Acha's reason, the first Tanna should also bar the palm, since cutting it harms the land's settlement.", "refTo": 4 },
+    { "type": "a", "he": "בתאנה דלא עבדא פירא", "en": "Rav Acha answers that, as with the fig that the Mishnah allows, only a fruitless tree is used, which also applies to the palm.", "refTo": 8 },
+    { "type": "q", "he": "ומי איכא תאנה דלא עבדא פירא", "en": "Is there a fruitless fig? Yes, per Rachava, growers plant white figs rubbed with a palm-frond rope (the explanation finishes on 30a).", "refTo": 9 }
+  ],
+  "machlokes": null
+}

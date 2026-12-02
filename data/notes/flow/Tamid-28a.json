@@ -1,0 +1,17 @@
+{
+  "ref": "Tamid 28a",
+  "summary": "The amud finishes the Mishnah of the officer who checks the guards, with praise of rebuke and a note on how strict the early generations were. The Gemara then reconciles the Mishnah's two descriptions of choosing who removes the altar's ashes, by early practice versus the lottery enacted after an injury. Tamid's second Mishnah begins: the officer opens the wicket, the priests inspect the courtyard, and the winner approaches the altar to remove the ashes.",
+  "steps": [
+    { "type": "n", "he": "ניכר שהוא ישן חובטו במקלו", "en": "A guard who did not answer the officer's greeting was struck with his staff, and his garment could be burned; Rabbi Eliezer ben Yaakov says his own uncle was found asleep and had his garment burned.", "refTo": null },
+    { "type": "n", "he": "אשריהם לראשונים שאפילו על אונס שינה עושין דין", "en": "Rabbi Yochanan on this Mishnah: the early generations were fortunate to judge even a lapse caused by unavoidable sleep, and all the more one that was not.", "refTo": 1 },
+    { "type": "n", "he": "איזו היא דרך ישרה שיבור לו האדם", "en": "Rebbi: the upright path is to love rebuke, since where rebuke exists, blessing comes and evil leaves; Rabbi Yonatan adds that one who rebukes for Heaven's sake is rewarded with a share near God.", "refTo": null },
+    { "type": "c", "he": "הא גופא קשיא אמרת מי שהוא רוצה לתרום את המזבח", "en": "The Mishnah contradicts itself: whoever wants to clear the ashes immerses early, which implies no lottery, yet then the officer holds a lottery among those who immersed.", "refTo": null },
+    { "type": "a", "he": "כאן קודם תקנה כאן לאחר תקנה", "en": "Abaye: the first clause is the practice before the lottery was enacted, the second after. A Mishnah in Yoma tells of a race up the ramp, fingers held out for a tie, and a broken leg that led the court to require a lottery.", "refTo": 4 },
+    { "type": "a", "he": "אידי ואידי לאחר תקנה", "en": "Rava: both clauses describe the time after the enactment, and 'whoever wants to take part in the lottery' immerses early.", "refTo": 4 },
+    { "type": "n", "he": "נטל את המפתח ופתח את הפשפש", "en": "Mishnah: the officer took the key, opened the wicket of the Chamber of the Hearth and entered the courtyard, the priests following with two torches.", "refTo": null },
+    { "type": "n", "he": "נחלקו לשתי כיתות אלו מהלכין באכסדרה דרך מזרח", "en": "The priests split into two groups, walking the porticoes east and west to inspect the vessels, meeting at the griddle-cake maker's place and saying 'all is well' before he is set to work.", "refTo": 7 },
+    { "type": "n", "he": "הוי זהיר שלא תגע בכלי עד שתקדש ידיך ורגליך", "en": "The winner removes the ashes after being warned not to touch the vessel until he sanctifies his hands and feet at the basin; the coal pan lies between the ramp and the altar.", "refTo": 7 },
+    { "type": "n", "he": "אין אדם נכנס עמו ולא נר בידו", "en": "No one went in with him and he carried no lamp, walking by the light of the altar's fire so that the others did not see him.", "refTo": 9 }
+  ],
+  "machlokes": null
+}

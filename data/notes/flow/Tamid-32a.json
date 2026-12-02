@@ -1,0 +1,18 @@
+{
+  "ref": "Tamid 32a",
+  "summary": "The whole amud continues the account of Alexander of Macedon's ten questions to the elders of the Negev, covering the sky, creation, and ethical definitions, and then his journey to Africa and a town of women. It is a tale with a lesson at each point, and the account runs on to 32b.",
+  "steps": [
+    { "type": "q", "he": "מן השמים לארץ רחוק או ממזרח למערב", "en": "Alexander asked whether heaven-to-earth or east-to-west is further; the elders said east-to-west, since people can look at the sun when it is east or west but not when it is overhead, while the Sages say the two distances are equal, as Psalm 103 compares them.", "refTo": null },
+    { "type": "q", "he": "שמים נבראו תחלה או הארץ", "en": "Which was created first, heaven or earth? They said heaven, from the verse 'In the beginning God created the heaven and the earth'.", "refTo": null },
+    { "type": "q", "he": "אור נברא תחלה או חשך", "en": "Was light or darkness created first? They answered that the matter has no solution; the Gemara asks why they did not say darkness, from the verse, and answers that they feared he would ask forbidden questions about what is above, below, before and after Creation.", "refTo": 2 },
+    { "type": "a", "he": "מעיקרא סבור אקראי בעלמא הוא דקא שייל", "en": "They answered the heaven question because they first thought he was asking in passing, but not the next when they saw he kept asking about creation.", "refTo": 3 },
+    { "type": "q", "he": "אידין מתקרי חכים", "en": "Who is wise, mighty, and rich? The wise one sees the consequences, the mighty one conquers his inclination, and the rich one is happy with his portion.", "refTo": null },
+    { "type": "q", "he": "מה יעביד איניש ויחיה", "en": "What should a man do to live, to die, and to be accepted? To live, he should deaden himself; to die, he should indulge himself; to be accepted, they said hate the rulers, but Alexander said love them and do people good.", "refTo": 5 },
+    { "type": "q", "he": "בימא יאי למידר או ביבשתא יאי למידר", "en": "Is it better to live at sea or on land? On land, since seafarers' minds are not settled until they reach land.", "refTo": null },
+    { "type": "q", "he": "אידין מנכון חכים יתיר", "en": "Which of them was wiser? All equal, as they answered each question the same; asked why they opposed him, they said that sometimes even Satan wins.", "refTo": null },
+    { "type": "c", "he": "הא אנא מקטילנא יתכון בגזירת מלכין", "en": "Alexander threatened to execute them, they said a king should not lie, and he instead dressed them in purple and put gold chains on them.", "refTo": 8 },
+    { "type": "q", "he": "בעינא דאיזיל למדינת אפריקי", "en": "He wanted to go to Africa; the elders said the Mountains of Darkness block it, so they advised Libyan donkeys that walk in darkness and ropes tied behind him to find his way back.", "refTo": null },
+    { "type": "n", "he": "אי קטלת לן יאמרו נשי קטל", "en": "In a town of only women, they told him fighting was no win for him either way; he asked for bread and was served golden bread on a golden table (continuing on 32b).", "refTo": 10 }
+  ],
+  "machlokes": null
+}

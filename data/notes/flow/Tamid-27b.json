@@ -1,0 +1,18 @@
+{
+  "ref": "Tamid 27b",
+  "summary": "The Gemara keeps testing whether the priests could sleep on their vestments, since the high priest's belt mixes wool and linen, and settles on several answers. It brings a baraita permitting use of the vestments inside the Temple, then asks about Shimon HaTzaddik wearing them outside. It then turns to the passage under the Temple for an impure priest and the bathroom of honor, which leads to a run of sages' advice on modesty and health, and begins a Mishnah on the night rounds of the officer of the Temple Mount.",
+  "steps": [
+    { "type": "c", "he": "אלא למאן דאמר אבנטו של כהן הדיוט זהו אבנטו של כהן גדול", "en": "If the vestments went under the head, it only works if an ordinary priest's belt differs from the high priest's; if it is the same belt, a mixture of wool and linen, how may they sleep on it?", "refTo": null },
+    { "type": "c", "he": "אבל אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו", "en": "Even if lying on it is allowed by Torah law, the Sages forbade it lest a thread wrap around the body, and even ten mattresses over it would not help, so the vestments must have been placed beside their heads.", "refTo": 1 },
+    { "type": "a", "he": "ואי בעית אימא באותן שאין בהן כלאים", "en": "Alternatively, the Mishnah means vestments with no mixed fabric; Rav Ashi adds that the stiff vestments are not covered by the ban, like the stiff felt of Neresh.", "refTo": 1 },
+    { "type": "p", "he": "בגדי כהונה היוצא בהן למדינה אסור", "en": "A baraita: leaving for the country in the priestly vestments is forbidden, but inside the Temple they may be worn even outside the service, since benefit from them is permitted.", "refTo": null },
+    { "type": "c", "he": "ובמדינה לא והתניא בעשרים ואחד בו יום הר גריזים", "en": "Is it really forbidden outside? A baraita on the day of Mount Gerizim says Shimon HaTzaddik went out to meet Alexander wearing the vestments.", "refTo": 4 },
+    { "type": "a", "he": "ראויין הן לבגדי כהונה", "en": "The Gemara answers, as in Yoma, that either they were garments merely fit to be priestly vestments, or the need to save the Temple justified it as a time 'to act for the Lord'.", "refTo": 5 },
+    { "type": "n", "he": "מסייע ליה לרבי יוחנן דאמר מחילות לא נתקדשו", "en": "The Mishnah's passage beneath the Temple supports Rabbi Yochanan that the tunnels were not sanctified, so the impure priest may walk there.", "refTo": null },
+    { "type": "q", "he": "רב ספרא הוה יתיב בבית הכסא", "en": "Rav Safra sat in the bathroom when Rabbi Abba coughed outside, and Rav Safra invited him in; Rabbi Abba criticized this, since the Mishnah teaches a closed door means someone is inside.", "refTo": null },
+    { "type": "a", "he": "דלמא מסוכן הוא", "en": "Rav Safra thought Rabbi Abba might be in danger if made to wait, since holding back stool or urine causes disease.", "refTo": 8 },
+    { "type": "n", "he": "חשיך תקין נפשך וקדים תקין נפשך", "en": "Rav and Rav Huna taught their sons to relieve themselves at dusk and before dawn, to rinse cups, to pour out water before giving a student the cup, and not to spit in front of one's teacher except for gourd or porridge.", "refTo": 8 },
+    { "type": "n", "he": "איש הר הבית היה מחזר על כל משמר ומשמר", "en": "A Mishnah in Middot: the officer of the Temple Mount made nightly rounds with torches, calling to each guard to check he was awake.", "refTo": null }
+  ],
+  "machlokes": null
+}

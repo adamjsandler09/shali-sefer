@@ -1,0 +1,16 @@
+{
+  "ref": "Tamid 29a",
+  "summary": "The Mishnah finishes the priests' preparation of the altar: they raise wood and build the large arrangement and a second smaller one for incense coals, then relight and return to the Chamber of Hewn Stone for the next lottery. In the Gemara, Rava calls the three hundred kor of ashes and the golden cup for the Tamid exaggerations, which leads Rabbi Ami and Shmuel to a list of places where the Torah and Sages speak in exaggerated terms (continuing on 29b).",
+  "steps": [
+    { "type": "n", "he": "החלו מעלין בגזירין לסדר את המערכה", "en": "Mishnah: the priests raised logs to build the wood arrangement; any wood is valid except vine and olive, though the custom was young branches of fig, nut and oil-pine.", "refTo": null },
+    { "type": "n", "he": "סידר את המערכה גדולה מזרחה", "en": "The large arrangement was built on the altar's east, its inner ends touching the ash heap, with gaps between the logs for the kindling.", "refTo": 1 },
+    { "type": "n", "he": "סידר את המערכה שניה לקטורת", "en": "Fine fig logs were chosen for a second arrangement near the southwest corner, to give coals for the incense, holding five se'a of coals, or eight on Shabbat for the two bowls of frankincense.", "refTo": 2 },
+    { "type": "n", "he": "והציתו שתי מערכות באש", "en": "Unconsumed limbs were returned to the large arrangement, both were lit, and the priests went down to the Chamber of Hewn Stone for the next lottery.", "refTo": 3 },
+    { "type": "n", "he": "אמר רבא גוזמא", "en": "Gemara: Rava says the Mishnah's three hundred kor of ashes is an exaggeration, and so is giving the Tamid lamb water in a golden cup.", "refTo": 1 },
+    { "type": "p", "he": "דברה תורה לשון הבאי", "en": "Rabbi Ami: the Torah, the prophets and the Sages all use exaggeration, as in 'cities fortified up to heaven' and the earth splitting at Solomon's coronation.", "refTo": 5 },
+    { "type": "n", "he": "בשלשה מקומות דברו חכמים בלשון הבאי", "en": "Shmuel: the Sages exaggerate in three places only, the ash heap, the vine and the curtain.", "refTo": 6 },
+    { "type": "a", "he": "אין עניות במקום עשירות", "en": "So the golden cup is not an exaggeration; it was truly gold, as there is no poverty in a place of wealth.", "refTo": 5 },
+    { "type": "n", "he": "גפן זהב היתה עומדת על פתח ההיכל", "en": "The golden vine at the Sanctuary's entrance grew heavier as people donated gold leaves and grapes (details on 29b).", "refTo": 7 }
+  ],
+  "machlokes": null
+}

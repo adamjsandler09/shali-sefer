@@ -1,0 +1,19 @@
+{
+  "ref": "Tamid 27a",
+  "summary": "The Gemara finishes the point about the young priests' two names, then turns to the Mishnah in Middot listing the Levites' twenty-one guard posts and tries to find them in a verse in Chronicles, resolving the count of twenty-four in two ways. It asks why Temple Mount posts were inside the wall but courtyard posts outside, how many courtyard gates there were, and whether a priest may use the sacred vestments as a cushion when sleeping (continuing on 27b).",
+  "steps": [
+    { "type": "a", "he": "התם דלא מטו למעבד עבודה קרי להו רובים", "en": "The two names reflect two ages: those too young to serve are 'rovim' on the upper-story watch, while those old enough to serve and sleeping in the Chamber of the Hearth are 'pirchei kehunah'.", "refTo": null },
+    { "type": "n", "he": "והלוים בעשרים ואחד מקומות", "en": "A Mishnah in Middot: the priests guard three places and the Levites twenty-one, five at the Temple Mount gates, four at its corners, five at the courtyard gates, four at the courtyard corners, plus three chambers.", "refTo": null },
+    { "type": "q", "he": "מנהני מילי", "en": "Where is this number learned? Rav Yehuda of Sura (or a baraita) cites the Chronicles verse placing six Levites east, four north, four south, two and two at the Asuppim, and the Parbar posts.", "refTo": 2 },
+    { "type": "c", "he": "הני עשרים וארבעה הוו", "en": "But the verse's posts total twenty-four; Abaye answers that the Asuppim's 'two two' is a repeated word, meaning two only, still leaving twenty-two.", "refTo": 3 },
+    { "type": "a", "he": "היאך דפרבר חד הוה", "en": "The Parbar post was only one guard; the second Levite merely sat with him as company because the Parbar was isolated outside.", "refTo": 4 },
+    { "type": "a", "he": "תלתא מינייהו דכהנים ועשרין וחד דלוים", "en": "Alternatively, all twenty-four stand, three of them the priests' and twenty-one the Levites'; the verse says 'Levites' because, per Rabbi Yehoshua ben Levi, priests are called Levites in twenty-four verses, as in Ezekiel's 'the priests the Levites'.", "refTo": 3 },
+    { "type": "q", "he": "מאי שנא הר הבית דעבדינן מתוכו", "en": "Why were the Temple Mount posts guarded from inside the wall but the courtyard posts from outside?", "refTo": 2 },
+    { "type": "a", "he": "אין ישיבה בעזרה אלא למלכי בית דוד בלבד", "en": "On the Mount a tired guard may sit, so he stands inside; in the courtyard only Davidic kings may sit, so the guards stand outside where they can.", "refTo": 7 },
+    { "type": "c", "he": "ורמינהי שבעה שערים היו בעזרה", "en": "The Mishnah's five courtyard gates contradict a Mishnah of seven gates; Abaye says two (the priests' chambers) needed no Levite guard, and Rava says tannaim differ, with a baraita on treasurers implying eight.", "refTo": 8 },
+    { "type": "q", "he": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן", "en": "From the Mishnah's ban on sleeping in the vestments, one might infer that walking in them is allowed, so that deriving benefit from them is permitted.", "refTo": null },
+    { "type": "a", "he": "הוא הדין דאפילו הילוך נמי לא", "en": "No; even walking is forbidden, and the Mishnah only says 'sleeping' to match the later clause about sleeping.", "refTo": 10 },
+    { "type": "c", "he": "ומניחין אותן תחת ראשיהן", "en": "But the clause about placing them under their heads shows benefit is allowed; the answer is that they put them beside their heads (Rav Pappa: this shows tefillin may be placed beside the head), as lying on them would also raise the problem of wool and linen mixed.", "refTo": 11 }
+  ],
+  "machlokes": null
+}

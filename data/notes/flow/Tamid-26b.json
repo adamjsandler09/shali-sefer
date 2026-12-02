@@ -1,0 +1,17 @@
+{
+  "ref": "Tamid 26b",
+  "summary": "The Gemara checks details of the first Mishnah's chambers: whether the upper stories were real, why the Chamber of the Hearth needed only one guard, how it could have chiseled stone benches inside a Temple built without iron, and why the priests slept on stone. It ends by asking why the Mishnah calls the young priests two different names.",
+  "steps": [
+    { "type": "q", "he": "עליות ממש הוו או דלמא", "en": "Were the Chambers of Avtinas and of the Spark true upper stories, or merely very tall like upper stories?", "refTo": null },
+    { "type": "p", "he": "שבצפון שער הניצוץ כמין אכסדרא היה", "en": "A Mishnah in Middot says the Gate of the Spark had an upper story built over it, where the priests guarded above and the Levites below, so these were real upper stories.", "refTo": 1 },
+    { "type": "p", "he": "וילוו עליך וישרתוך", "en": "A baraita on the verse about the Levites joining Aaron says it speaks of the guard service, so the Levites accompany the priests from below.", "refTo": 2 },
+    { "type": "c", "he": "וחד שומר הוא דהוה בבית המוקד", "en": "Was there only one guard in the Chamber of the Hearth? A Mishnah says it had two gates, one to the rampart and one to the courtyard.", "refTo": null },
+    { "type": "a", "he": "כיון דגבי הדדי הוו קיימי סגי להו בחד שומר", "en": "Abaye: the two gates stood opposite each other, so one guard could watch both.", "refTo": 4 },
+    { "type": "q", "he": "ומי הוו מיפלגי אבנים", "en": "The Mishnah says the hearth chamber had stone ledges, but would stones be split in building the Temple, where the verse says no iron tool was heard?", "refTo": null },
+    { "type": "a", "he": "דמתקני ומייתי מעיקרא אבני זוטרתא ואבני רברבתא", "en": "Abaye: the ban applied only inside the Temple; the builders prepared large and small stones elsewhere, the large for the lower tier and the small for the higher ledge.", "refTo": 6 },
+    { "type": "q", "he": "ואמאי לעיילי מטות", "en": "Why did the elders sleep on stone and not bring beds?", "refTo": null },
+    { "type": "a", "he": "לאו אורח ארעא לעיולי מטות לבית המקדש", "en": "Abaye: it is not proper conduct to bring beds into the Temple.", "refTo": 8 },
+    { "type": "q", "he": "אמאי התם קרי להו רובים", "en": "Why does the Mishnah call them 'young priests' (rovim) there and 'pirchei kehunah' here? (the answer begins on 27a)", "refTo": null }
+  ],
+  "machlokes": null
+}

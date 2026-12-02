@@ -1,0 +1,13 @@
+{
+  "ref": "Tamid 25b",
+  "summary": "Tamid opens with its first Mishnah, describing the night guard the priests kept inside the Temple courtyard: three watch-chambers, who sleeps where, and what a priest does if he becomes impure at night. The amud runs from the Mishnah's start into the immersion chamber on 26a.",
+  "steps": [
+    { "type": "n", "he": "בשלשה מקומות הכהנים שומרים בבית המקדש", "en": "Mishnah: the priests keep watch in three places in the Temple, the Chamber of Avtinas (where the incense was prepared), the Chamber of the Spark and the Chamber of the Hearth.", "refTo": null },
+    { "type": "n", "he": "בבית אבטינס ובבית הניצוץ היו עליות", "en": "The Chambers of Avtinas and of the Spark had upper stories, where the young priests, not yet old enough to serve, kept watch.", "refTo": 1 },
+    { "type": "n", "he": "בית המוקד כיפה", "en": "The Chamber of the Hearth had a domed roof and was a large hall ringed with stone ledges; it held a fire where the priests could warm themselves.", "refTo": 1 },
+    { "type": "n", "he": "זקני בית אב ישנים שם ומפתחות העזרה בידם", "en": "The elders of the family unit serving the next day slept there with the keys of the courtyard in their hands.", "refTo": 3 },
+    { "type": "n", "he": "לא היו ישנים בבגדי קדש", "en": "The young serving priests slept on the floor, not in the sacred vestments but with them folded under their heads and their own clothes as a blanket.", "refTo": 3 },
+    { "type": "n", "he": "אירע קרי לאחד מהן", "en": "A priest who had a seminal emission became impure and had to leave through a passage under the Temple, lit by lamps on both sides, toward the immersion chamber (continued on 26a).", "refTo": 5 }
+  ],
+  "machlokes": null
+}

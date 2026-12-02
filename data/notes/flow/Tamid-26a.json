@@ -1,0 +1,17 @@
+{
+  "ref": "Tamid 26a",
+  "summary": "The Mishnah finishes the impure priest's route: the immersion chamber with its fire and its dignified toilet, then how he waits out the night. It then begins the morning service, where a priest who wants to clear the altar's ashes must immerse before the appointed officer arrives to run the lottery. The Gemara begins by asking where the three watches come from and gives Abaye's and Rav Ashi's derivations from a verse in Numbers.",
+  "steps": [
+    { "type": "n", "he": "ובית הכסא של כבוד", "en": "Mishnah: the immersion chamber had a fire and a toilet of honor, whose closed door showed it was occupied and open door showed it was free, so no one was embarrassed.", "refTo": null },
+    { "type": "n", "he": "יוצא והולך לו", "en": "The impure priest immersed, dried off and warmed himself, then sat with his fellow priests until the gates opened at dawn and went on his way.", "refTo": 1 },
+    { "type": "n", "he": "מי שהוא רוצה לתרום את המזבח משכים וטובל", "en": "Whoever wants to clear the altar's ashes rises early and immerses before the appointed officer comes, who arrives around the rooster's call, a little before or after.", "refTo": null },
+    { "type": "n", "he": "מי שטבל יבא ויפיס", "en": "The officer knocked, they opened, and he told those who had immersed to come and cast lots; the winner won the ash-removal.", "refTo": 3 },
+    { "type": "q", "he": "מנא הני מילי", "en": "Gemara: where does the practice of the priests keeping watch in three places come from?", "refTo": 1 },
+    { "type": "a", "he": "והחנים לפני המשכן קדמה", "en": "Abaye: the verse about those camped east of the Tabernacle, Moses, Aaron and his sons, who guard the Sanctuary.", "refTo": 5 },
+    { "type": "c", "he": "כהנים ולוים בהדי הדדי כתיב", "en": "But the Mishnah says the priests and the Levites guard in different places, while the verse seems to join them.", "refTo": 6 },
+    { "type": "a", "he": "משה והדר אהרן ובניו שמרי משמרת המקדש", "en": "The verse means: Moses (the Levites) camp and guard, and then Aaron's sons guard separately; Aaron is one place and his sons two, giving three.", "refTo": 7 },
+    { "type": "c", "he": "אימא כולהו בחד מקום לחודיה", "en": "Perhaps all the priests guard in one place apart from the Levites; the Gemara answers that, as Moses has one place alone, Aaron and his sons likewise each have their own.", "refTo": 8 },
+    { "type": "a", "he": "רב אשי אמר מסיפיה דקרא", "en": "Rav Ashi: the three words from the root of guarding at the verse's end (shomerim, mishmeret, lemishmeret) point to three watches.", "refTo": 5 }
+  ],
+  "machlokes": null
+}

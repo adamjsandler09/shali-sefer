@@ -1,0 +1,17 @@
+{
+  "ref": "Tamid 31b",
+  "summary": "The Mishnah ends the chapter's description of the nine priests each holding their piece, then salting the limbs and going to recite the Shema. The Gemara explains the binding of the lamb and why the Mishnah forbids tying all four legs, cites a Mishnah on the Temple's tables, and derives the corners where the morning and afternoon Tamid were slaughtered from the verse 'two by day'. It ends by introducing Alexander of Macedon's ten questions to the elders of the Negev, which continue on 32a.",
+  "steps": [
+    { "type": "n", "he": "הראשון בראש וברגל", "en": "Mishnah: the nine priests each held a defined set of limbs, such as the head and right hind leg, the forelegs, haunch and left leg, the breast and cud, the flanks, innards, flour, griddle cakes and wine.", "refTo": null },
+    { "type": "n", "he": "ומלחום וירדו ובאו להן ללשכת הגזית לקרות את שמע", "en": "They left the pieces on the lower west ramp, salted them, and went to the Chamber of Hewn Stone to recite the Shema.", "refTo": 1 },
+    { "type": "p", "he": "יד ורגל כעקידת יצחק בן אברהם", "en": "A baraita: the lamb's foreleg and hind leg were bound together, as in the binding of Isaac.", "refTo": null },
+    { "type": "q", "he": "לא היו כופתין את הטלה מאי טעמא", "en": "Why may the lamb not be tied by all four legs? Rav Huna and Rav Chisda say either it degrades sacred offerings or it is the practice of the pagan nations.", "refTo": null },
+    { "type": "a", "he": "איכא בינייהו דכפתיה בשיראי", "en": "They differ if the lamb is tied with silk or gold thread, which resembles pagan ways but is not degrading.", "refTo": 4 },
+    { "type": "n", "he": "שלש עשרה שולחנות היו במקדש", "en": "Mishnah in Shekalim: the Temple had thirteen tables, eight marble in the slaughterhouse, two on the ramp's west, two in the Entrance Hall and the gold shewbread table inside.", "refTo": null },
+    { "type": "q", "he": "מכדי אין עניות במקום עשירות אמאי עבדי דשיש", "en": "If the Temple is a place of wealth, why make marble tables? Because metal gets hot and would spoil the limbs.", "refTo": 6 },
+    { "type": "q", "he": "של שחר היה נשחט על קרן צפונית מערבית מנא הני מילי", "en": "Where is the Mishnah's place of slaughter for the morning and afternoon Tamid derived? Rav Chisda: from 'two by day', meaning opposite the light of day.", "refTo": null },
+    { "type": "p", "he": "שנים ליום כנגד היום", "en": "A baraita says the verse for 'two by day' means that the lamb is slaughtered opposite the sun: the morning's at the northwest, the afternoon's at the northeast.", "refTo": 8 },
+    { "type": "n", "he": "עשרה דברים שאל אלכסנדרוס מוקדון את זקני הנגב", "en": "The Gemara then relates that Alexander of Macedon put ten questions to the elders of the Negev (continuing on 32a).", "refTo": null }
+  ],
+  "machlokes": null
+}

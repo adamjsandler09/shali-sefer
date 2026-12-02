@@ -1,0 +1,22 @@
+{
+  "ref": "Tamid 30a",
+  "summary": "The Gemara ends the fruitless fig and palm discussion, then asks why the large wood arrangement had an opening, where Rav Huna and Rav Chisda give two reasons. Perek 2 closes and perek 3 begins: the officer holds the second lottery for who slaughters the Tamid and who carries each part, the time of slaughter is checked by the dawn, the lamb is brought from the Chamber of the Lambs, and the vessels are brought out (continuing on 30b).",
+  "steps": [
+    { "type": "n", "he": "ושייפי להו בחבלא דצבתא", "en": "The fruitless fig and palm are made by rubbing saplings with a rope, planting them where the sea leaves silt; they make beams but no fruit, and are so heavy that a bridge cannot hold three branches.", "refTo": null },
+    { "type": "q", "he": "מאי טעמא רב הונא ורב חסדא", "en": "Why did the large arrangement have an opening? One of Rav Huna and Rav Chisda says for the wind to fan it, the other to light the kindling from there.", "refTo": null },
+    { "type": "c", "he": "ריוח היה בהן בין הגזירין", "en": "The Mishnah says the kindling was lit from the spaces between the logs; the answer is that lighting happened at many places, both through the opening and the gaps.", "refTo": 2 },
+    { "type": "n", "he": "אמר להן הממונה בואו והפיסו", "en": "Chapter 3 Mishnah: the officer called a second lottery for who slaughters, who sprinkles the blood, who cleans the inner altar and the Menorah, and who carries the limbs.", "refTo": null },
+    { "type": "n", "he": "הראש והרגל של ימין ושתי הידים", "en": "The carrying portions are the head and right hind leg, the forelegs, the haunch and left hind leg, breast and neck, flanks, innards, flour, griddle cake and wine, thirteen tasks in all given to those standing to the winner's right.", "refTo": 4 },
+    { "type": "n", "he": "האיר פני כל המזרח עד שהוא בחברון", "en": "Mishnah: the priests were sent to see whether it was time to slaughter, the watcher says 'there is light', while Matya ben Shmuel has the question be whether the east is lit as far as Hebron.", "refTo": 4 },
+    { "type": "n", "he": "והרי לשכת הטלאים נתונה במקצוע צפונית מערבית", "en": "The officer sent for a lamb from the Chamber of the Lambs, in the northwest corner of the hearth building, which also held the chambers of the seals, the hearth and the shewbread.", "refTo": 6 },
+    { "type": "n", "he": "נכנסו ללשכת הכלים", "en": "They entered the Chamber of the Vessels, took out ninety-three silver and gold vessels, and began to give the lamb water in a golden cup (continuing on 30b).", "refTo": 7 }
+  ],
+  "machlokes": {
+    "title": "Why the wood arrangement had an opening",
+    "cols": ["Rav Huna or Rav Chisda", "The other"],
+    "rows": [
+      { "label": "Purpose of the opening", "cells": ["For the wind to fan the fire", "To light the kindling from it"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

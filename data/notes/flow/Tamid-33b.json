@@ -1,0 +1,25 @@
+{
+  "ref": "Tamid 33b",
+  "summary": "Mishnah only, ending the tractate: the high priest's entry into the Sanctuary with support, the priests lined up on the steps to bless the people, and the differences between the Priestly Blessing in the Temple and elsewhere. It then describes how the high priest offers the Tamid with his deputy's help, the wine libation, the trumpets, cymbals and Levite psalm, and lists the psalm for each day of the week.",
+  "steps": [
+    { "type": "n", "he": "בזמן שכהן גדול נכנס להשתחות שלשה אוחזין בו", "en": "When the high priest entered to prostrate, three priests held him, one at each hand and one at his onyx shoulder stones, and the officer lifted the curtain on his exit; then the others entered.", "refTo": null },
+    { "type": "n", "he": "עמדו הראשונים לדרום אחיהם הכהנים", "en": "The priests stood on the Entrance Hall steps, five of them holding the basket, jug, coal pan, incense bowl, and spoon with its cover, and blessed the people.", "refTo": 1 },
+    { "type": "n", "he": "במקדש היו אומרים את השם ככתבו", "en": "In the Temple the blessing was said as one blessing with the Name pronounced as written, while elsewhere it was three blessings with a substitute name.", "refTo": 2 },
+    { "type": "n", "he": "במדינה הכהנים נושאים את ידיהם כנגד כתפיהם", "en": "Elsewhere priests raise their hands to shoulder height, in the Temple above their heads, except that the high priest does not raise them above the tzitz; Rabbi Yehuda says even he does.", "refTo": 3 },
+    { "type": "n", "he": "בזמן שכהן גדול רוצה להקטיר היה עולה בכבש", "en": "Mishnah 7:3: if the high priest wished to offer the Tamid, he ascended the ramp with his deputy at his right, who took his hand from the ramp's midpoint.", "refTo": null },
+    { "type": "n", "he": "והושיט לו הראשון הראש והרגל וסמך עליהן", "en": "Priests handed him each limb in turn; he rested his hands on it and threw it on the fire, or leaned and others threw.", "refTo": 5 },
+    { "type": "n", "he": "בא לו להקיף את המזבח מהיכן הוא מתחיל", "en": "He circled the altar from the southeast corner to the northeast, northwest and southwest, and received wine to pour.", "refTo": 6 },
+    { "type": "n", "he": "שני כהנים עומדין על שלחן החלבים ושתי חצוצרות בידם", "en": "Two priests with trumpets sounded a tekia, terua and tekia; the deputy waved cloths, ben Arza clashed the cymbals, and the Levites sang the psalm.", "refTo": 7 },
+    { "type": "n", "he": "על כל פרק תקיעה ועל כל תקיעה השתחויה", "en": "At each section of the psalm the trumpets sounded and the people prostrated, which concludes the order of the daily offering.", "refTo": 8 },
+    { "type": "n", "he": "השיר שהיו הלוים אומרים במקדש ביום הראשון", "en": "Mishnah 7:4: the daily psalms: Sunday Ps. 24, Monday 48, Tuesday 82, Wednesday 94, Thursday 81, Friday 93 and Shabbat Ps. 92, which points to a future day of complete rest.", "refTo": null }
+  ],
+  "machlokes": {
+    "title": "High priest's hands in the Priestly Blessing",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Priest in the Temple", "cells": ["Hands above the head", "Hands above the head"] },
+      { "label": "High priest", "cells": ["Not above the tzitz", "Above the tzitz, like Aaron"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
