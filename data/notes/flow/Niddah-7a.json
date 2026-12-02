@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 7a",
+  "summary": "The Gemara resolves the question of dough of doubtful purity (hallah) by showing that the Sages decreed impurity on doubt only where a definite case would defile non-sacred food, and it separates this from the retroactive impurity of a niddah. A new Mishnah then begins with Rabbi Eliezer's four women whose time is sufficient (virgin, pregnant, nursing, elderly) and Rabbi Yehoshua's objection.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וחלתה תלויה, לא אוכלין ולא שורפין. באיזה ספק אמרו?",
+      "en": "A kneaded dough with doubtful purity has its challah suspended: not eaten, not burned.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא בנשען, דתנן: זב וטהור",
+      "en": "The doubt here is of the 'leaning' type (a zav may have leaned on someone carrying a heavy load), not an equal-proof case like two paths.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "וחולין הטבולין לחלה כחלה דמו? והתניא:",
+      "en": "Is untithed non-sacred dough really like challah? A woman who immersed that day may separate challah, since a third-degree impurity is pure for non-sacred food.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר אביי: כל שודאי מטמא חולין — גזרו על ספקו",
+      "en": "Abaye: the Sages decreed doubtful impurity only where a definite impurity defiles non-sacred food; a woman who immersed that day does not defile non-sacred food at all.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והא מעת לעת שבנדה, דודאי מטמא חולין —",
+      "en": "But a niddah's retroactive 24 hours defiles non-sacred food definitely, yet does not defile untithed dough as if challah.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "התם לא פתיכא בהו תרומה, הכא פתיכא בהו תרומה.",
+      "en": "There the dough is mixed with teruma (challah), so it is more strictly treated; or the retroactive 24 hours is only rabbinic and therefore lighter.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מתני' רבי אליעזר אומר: ארבע נשים דיין שעתן —",
+      "en": "Mishnah: Rabbi Eliezer says there are four women who see blood and their time is sufficient: a virgin, a pregnant woman, a nursing woman and an elderly woman.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "יהושע: אני לא שמעתי אלא בתולה.",
+      "en": "Rabbi Yehoshua: I heard it only about a virgin (continues on 7b with 'the halakha follows Rabbi Eliezer').",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Four women whose time is sufficient",
+    "cols": [
+      "Rabbi Eliezer",
+      "Rabbi Yehoshua"
+    ],
+    "rows": [
+      {
+        "label": "Virgin",
+        "cells": [
+          "Time sufficient",
+          "Time sufficient (received tradition)"
+        ]
+      },
+      {
+        "label": "Pregnant, nursing, elderly",
+        "cells": [
+          "Time sufficient",
+          "No tradition from his teachers"
+        ]
+      }
+    ],
+    "ruling": [
+      "Halakha follows him (Mishna 7b)",
+      "Not accepted for the other three"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 9b",
+  "summary": "The Gemara defines an old woman by how others address her, sets the average cycle at 30 days (or 20 without impure days), and explains the baraita about an old woman bleeding at 90-day intervals. Rabbi Eliezer's proof from a girl in Chitlo is dismissed as an emergency case, Rabbi Yehuda HaNasi's reliance is explained, and the baraita about the young girl and three skipped cycles begins.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כל שקורין לה ״אמא אמא״ ואינה בושה. רבי",
+      "en": "Rabbi Shimon: an old woman is one people can call 'Mother, Mother' without her being embarrassed.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכמה עונה? אמר",
+      "en": "How long is a typical cycle? Reish Lakish says thirty days; Rav Chisda says twenty, since he excludes the days of impurity.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: זקנה שעברו עליה שלש עונות, וראתה",
+      "en": "Baraita: an old woman whose three 30-day cycles pass without blood has her time sufficient for her first sighting, again for the next three, and after a third time is like other women.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "״אפילו פיחתה״, ולא מבעיא כוונה? אדרבה, כי כוונה",
+      "en": "The baraita says 'even if she decreased', implying even intervals are not an issue, yet even intervals fix a veset and her time would be sufficient per Rabbi Dosa.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "תני: לא שפיחתה והותירה, אלא אפילו כוונה. ואיבעית",
+      "en": "Either amend the baraita to say 'even with even intervals' per the Rabbis, or explain it follows Rabbi Dosa, with even intervals making a fixed veset.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר: כל אשה שעברו עליה וכו׳.",
+      "en": "Mishna recap: Rabbi Eliezer proves from a girl of Chitlo who skipped three cycles and then saw blood, whose time was ruled sufficient.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמרו לו: אין שעת הדחק ראיה. מאי שעת",
+      "en": "The Sages: an emergency ruling is no proof; either a famine year or she had many pure items to save.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: מעשה, ועשה רבי כרבי אליעזר. לאחר",
+      "en": "Baraita: Rabbi Yehuda HaNasi acted like Rabbi Eliezer, relying on him in emergencies.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא, דלא איתמר הילכתא לא כמר ולא כמר,",
+      "en": "The halakha had not been decided, and he remembered that many disagreed; so Rabbi Eliezer is relied on only in an emergency.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: תינוקת שלא הגיע זמנה לראות וראתה,",
+      "en": "A girl too young to menstruate: her time is sufficient for her first and second sightings, and after the third she is like other women.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עברו עליה שלש עונות וראתה — דיה שעתה,",
+      "en": "If three cycles pass without bleeding she returns to girl status, and three times in a row makes her a woman with long intervals.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "וכשהגיע זמנה לראות, פעם ראשונה — דיה שעתה,",
+      "en": "A girl who has reached her time: sufficient the first time, then retroactive; if three cycles pass without blood, her time is sufficient again, per Rabbi Eliezer.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

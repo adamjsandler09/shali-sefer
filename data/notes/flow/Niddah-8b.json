@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 8b",
+  "summary": "The Gemara finishes the havdala exception and the balsam question, then returns to the Mishnah: a virgin means one who has never seen niddah blood, and the Gemara asks why the list of kinds of virgin omits her. It explains when a pregnancy is known (three months, per Rabbi Meir), and that a woman presumed pregnant who miscarries air is still treated as pregnant.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והא קשיש מיניה טובא! אלא משום דקאי רבי",
+      "en": "Rabbi Eliezer was far older than Rabbi Chanina ben Gamliel, so the ruling follows Rabbi Eliezer because Rabbi Chanina agrees.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומי קאי? והתניא: אור יום הכפורים — מתפלל",
+      "en": "A baraita has Rabbi Chanina ben Gamliel say, in his forefathers' name, that the full eighteen blessings are said at Yom Kippur's close; Rav Nachman bar Yitzchak: that was his forefathers' view, not his own.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבי ירמיה לרבי זירא: ואת לא",
+      "en": "Rabbi Yirmeya to Rabbi Zeira: you too hold balsam sap is fruit, per Rabbi Eliezer on orla cheese.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבנן, עד כאן לא פליגי רבנן",
+      "en": "The Rabbis disagree with Rabbi Eliezer only on sap of the tree, not sap of the fruit, so the balsam mishna may follow the Rabbis.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "איזו היא בתולה? כל שלא ראתה כו׳. תנו",
+      "en": "Mishna: a virgin is anyone who never saw blood, even if she bled at marriage or childbirth, since 'virgin' here means a blood virgin.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איני? והאמר רב כהנא: תנא, שלש בתולות הן",
+      "en": "A baraita lists three virgins: a virgin woman, virgin ground, and a virgin sycamore. Why is the blood-virgin missing?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "אמר רב נחמן בר יצחק: כי קתני מידי",
+      "en": "Answers: the list includes only items needing no modifier (Rav Nachman bar Yitzchak), dependent on outside action (Rav Sheshet), or never reverting (Rabbi Chanina); Ravina adds buyers are particular.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ולא קפדי? והתניא: רבי חייא אומר:",
+      "en": "But buyers are particular about blood (leaven is good for dough, and Rabbi Meir says plentiful blood means plentiful children); rather, only things buyers are eager for are listed.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מעוברת — משיודע עוברה. וכמה הכרת העובר? סומכוס",
+      "en": "A pregnancy is known after three months, according to Rabbi Meir, with an allusion to Tamar in Genesis.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "זכר לדבר? קרא כתיב, וראיה גדולה היא! משום",
+      "en": "Why only an allusion? Because pregnancies vary; the verse fits a nine-month pregnancy while a seven-month one shows sooner, so Rabbi Meir says three months for all.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: הרי שהיתה בחזקת מעוברת, וראתה דם,",
+      "en": "A baraita: a woman presumed pregnant who sees blood and then miscarries air keeps her pregnant status, so her time is sufficient.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורמינהי: קשתה שנים, ולשלישי הפילה רוח או כל",
+      "en": "But a baraita says a woman in labor two days who then miscarries air is a zava, contradicting this (continues on 9a).",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

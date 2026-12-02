@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 11a",
+  "summary": "The Gemara finishes the dispute over pregnant and nursing women, then explains the Mishnah's 'unnatural circumstances' with Rav Huna's case of a woman who bleeds after jumping. A new Mishnah begins on the duty to examine daily and before intercourse, and the Gemara asks why a niddah and a woman in the blood-of-purity period are excepted.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שופעות דם ובאות — דיין כל ימי עיבורן",
+      "en": "Rabbi Meir: for pregnant and nursing women her time is sufficient the whole time; Rabbi Yosei, Rabbi Yehuda and Rabbi Shimon: only for the first sighting.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואם ראתה ראשונה וכו׳. אמר רב הונא: קפצה",
+      "en": "Mishnah: a first sighting caused by an accident keeps her time sufficient even for the second. Rav Huna: three sightings after jumping fix a cycle, but of what, since days alone cannot be it?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא לקפיצות, והתניא: כל שתקבענה",
+      "en": "Of jumps, but a baraita says an accident never establishes a cycle.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא, לא קבעה וסת לימים לחודייהו ולקפיצות לחודייהו, אבל קבעה",
+      "en": "No: she does not establish a cycle of days alone or jumps alone, only of jumping on those days; Rav Ashi: needed for a case where she bled on Sunday without jumping.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "לישנא אחרינא, אמר רב הונא: קפצה וראתה, קפצה",
+      "en": "Another version of Rav Huna: she establishes a cycle of days, not jumps, and Rav Ashi explains the same case.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מתני' אף על פי שאמרו דיה שעתה, צריכה להיות בודקת,",
+      "en": "Mishnah: even a woman with a veset must examine herself daily, except a menstruating woman and a woman in the blood-of-purity period after birth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ופעמים צריכה להיות בודקת: שחרית, ובין השמשות, ובשעה שהיא עוברת",
+      "en": "She examines twice daily, morning and twilight, and when she is about to have relations; women of priestly families also before teruma, and Rabbi Yehuda says even after.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "הניחא לרבי שמעון בן לקיש, דאמר: אשה קובעת",
+      "en": "Why is a menstruating woman excepted? Fine for Reish Lakish, who says no cycle is set in menstrual days; Rabbi Yochanan allows one.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר לך רבי יוחנן: כי אמינא אנא — היכא דחזיתיה",
+      "en": "Rabbi Yochanan: only if the first two times came from a closed source, not mid-period bleeding.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "והיושבת על דם טוהר, קא סלקא דעתך —",
+      "en": "The woman in the blood of purity: is she finishing her impure days? Fine for Rav (one source) but not Levi (two sources).",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אלא ללוי דאמר: שני מעינות הם,",
+      "en": "Levi: the mishna is Beit Shammai, who say one source (continues on 11b).",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

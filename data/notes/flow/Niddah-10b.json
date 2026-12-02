@@ -1,0 +1,105 @@
+{
+  "ref": "Niddah 10b",
+  "summary": "The Gemara continues with a girl's stain (Rabbi Ilai's challenge, Ulla's report from Rabbi Yochanan and Rabbi Shimon ben Yehotzadak), what counts as one sighting, and how girls are examined. It then returns to Rabbi Yosei's pregnant and nursing women and to a dispute over whether 'time is sufficient' applies only to the first sighting for those two as well.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מתקיף לה רבי אלעאי: וכי מה בין זו",
+      "en": "Rabbi Ilai: a married virgin's stain is treated as hymen blood, so why is a girl's stain impure? Rabbi Zeira: a virgin's bleeding is common; the girl's is not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר עולא, אמר רבי יוחנן משום רבי שמעון בן יהוצדק:",
+      "en": "Ulla says Rabbi Yochanan, quoting Rabbi Shimon ben Yehotzadak: a girl who saw blood twice has pure saliva, garments and stain.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למאי נפקא מינה? למיהוי דבריו של",
+      "en": "Why do we care whether the stain is his own view or his teacher's? Because it decides whether Chizkiyya is a minority of one against two Sages.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "כי אתא רבין וכל נחותי ימא, אמרוה כרבי",
+      "en": "Ravin and the seafarers report it as Rabbi Shimon ben Yehotzadak's own statement, so the halakha follows it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חלקיה בר טובי: תינוקת שלא הגיע",
+      "en": "Rav Chilkiya: a girl bleeding for all seven days counts as one sighting.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רב שימי בר חייא: מדלפת אינה כרואה,",
+      "en": "Rav Shimi bar Chiya: a girl who drips constantly is also one sighting, not two.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: חזקה בנות ישראל עד שלא הגיעו",
+      "en": "A baraita: Israelite girls are presumed pure until they mature, and after maturity are presumed impure so adults must examine them before they handle consecrated items.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר: אין בודקין אותן ביד, מפני",
+      "en": "Rabbi Yehuda: do not examine them by hand but with oil, which causes blood to flow if they are ready.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "רבי יוסי אומר: מעוברת וכו׳. תני תנא קמיה",
+      "en": "A baraita quoted before Rabbi Elazar: Rabbi Yosei on pregnant and nursing; Rabbi Elazar asks why it ends in the singular.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דלמא מעוברת והיא מניקה קאמרת, ומילתא אגב אורחיה קא משמע",
+      "en": "Perhaps one woman both pregnant and nursing, teaching that days of pregnancy and nursing combine to make three cycles.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "בשלמא ימי עיבורה עולין לה לימי מניקותה, משכחת",
+      "en": "How could nursing days count toward pregnancy days when birth bleeds? Answers: a dry birth, or birth blood does not disrupt the count.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "במה אמרו דיה שעתה וכו׳. אמר רב: אכולהו.",
+      "en": "'First sighting' limit: Rav applies it to all four women; Shmuel only to a virgin and an old woman, with Reish Lakish and Rabbi Yochanan likewise.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Is 'time sufficient' only for the first sighting?",
+    "cols": [
+      "Rav and Reish Lakish",
+      "Shmuel and Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Virgin and old woman",
+        "cells": [
+          "First sighting only",
+          "First sighting only"
+        ]
+      },
+      {
+        "label": "Pregnant and nursing",
+        "cells": [
+          "First sighting only",
+          "Time sufficient throughout"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

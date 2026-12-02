@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 7b",
+  "summary": "The Mishnah ends with who counts as a virgin, pregnant, nursing and elderly woman, and the Gemara explains how Rabbi Eliezer persuaded Rabbi Yehoshua and why the practice only followed Rabbi Eliezer after his death. Shmuel's list of four rulings where the halakha follows Rabbi Eliezer follows, and the discussion of a fifth case begins.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "איזו היא בתולה — כל שלא ראתה דם מימיה, אף",
+      "en": "A virgin is any woman who never saw blood; a pregnant woman's time begins when her pregnancy is visible; a nursing woman's time lasts until she weans, and Rabbi Meir and the Rabbis differ afterwards.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איזוהי זקנה — כל שעברו עליה שלש עונות סמוך לזקנתה.",
+      "en": "An elderly woman is one with three 30-day cycles without blood; Rabbi Eliezer allows this for any woman, Rabbi Yosei for pregnant and nursing women.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ובמה אמר ״דיה שעתה״ — בראייה ראשונה, אבל בשניה מטמאה",
+      "en": "'Her time is sufficient' applies to the first sighting only; later sightings are like any other woman, unless the first came from unusual circumstances.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "גמ' תניא: אמר לו רבי אליעזר לרבי יהושע: אתה לא",
+      "en": "A baraita: Rabbi Eliezer told Rabbi Yehoshua that he heard many rulings from his teachers while Yehoshua heard only one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין אומרים למי שלא ראה את החדש ״יבא ויעיד״, אלא",
+      "en": "As the new-moon witnesses analogy shows, only one who saw may testify; during Rabbi Eliezer's life practice followed Rabbi Yehoshua, and after his death it returned to Rabbi Eliezer.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "כרבי אליעזר, בחייו מאי טעמא לא?",
+      "en": "Why not act like Rabbi Eliezer in his lifetime? Because he was a Shammuti and people might follow him in other matters.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה, אמר שמואל: הלכה כרבי אליעזר",
+      "en": "Shmuel: the halakha follows Rabbi Eliezer in four cases, starting with these four women.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואידך: המקשה כמה תשפה ותהא זבה? מעת לעת,",
+      "en": "Second: a woman in difficult labor who sees blood counts as a zava only after 24 hours of relief.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ואידך: הזב והזבה שבדקו עצמן יום ראשון ומצאו",
+      "en": "Third: a zav or zava who examined only on the first and seventh day is presumed pure for all seven clean days.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ואידך, דתנן: אחורי כלים שנטמאו במשקין, רבי אליעזר",
+      "en": "Fourth: Rabbi Eliezer holds that the outsides of vessels defiled by liquids defile other liquids but not foods; Rabbi Yehoshua says they disqualify teruma.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מאי קא משמע לן שמואל? בכולהו",
+      "en": "Since each of these is already stated in a mishna, what does Shmuel add? That a ruling in a mishna 'follows X' is not final unless the amoraim confirm it.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ותו ליכא? והאיכא דתנן: רבי אליעזר אומר:",
+      "en": "Isn't there another case, the mishna on two brothers who married sisters, one an adult and one a minor?",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

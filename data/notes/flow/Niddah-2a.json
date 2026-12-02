@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 2a",
+  "summary": "The opening Mishnah of Niddah records a three-way dispute over how far back a woman who sees menstrual blood must count herself impure for the teruma and pure items she touched, and sets out the cases where 'her time is sufficient'. The Gemara begins by asking for Shammai's and Hillel's reasons, building on the presumption that a woman is pure; the discussion continues on 2b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מתני' שמאי אומר: כל הנשים דיין שעתן. הלל אומר:",
+      "en": "Shammai: a woman is impure only from the moment she notices blood. Hillel: she is impure back to her last examination, even days earlier.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחכמים אומרים: לא כדברי זה, ולא כדברי זה, אלא מעת",
+      "en": "The Rabbis take a middle path: 24 hours reduces the period back to the last examination, and an examination reduces the 24 hours.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל אשה שיש לה וסת — דיה שעתה, והמשמשת בעדים",
+      "en": "A woman with a fixed cycle (veset), or one who uses examination cloths during intercourse, is treated accordingly: with a veset her time is sufficient; the cloths count as an examination.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כיצד דיה שעתה? היתה יושבת במטה ועסוקה בטהרות,",
+      "en": "Example: a woman sitting in bed handling pure items who gets up and sees blood is impure, but the items she handled earlier stay pure.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "גמ' מאי טעמיה דשמאי? קסבר: העמד",
+      "en": "What is Shammai's reason?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אשה על חזקתה, ואשה בחזקת טהורה עומדת. והלל? כי אמר:",
+      "en": "Shammai holds to the rule 'leave a thing in its presumptive status', and a woman is presumed pure.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "דבר על חזקתו — היכא דלית ליה ריעותא",
+      "en": "Hillel answers that this rule applies only when the thing is not weakened by its own nature; a woman's body constantly changes, so she has no stable presumption of purity (continues on 2b).",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "How far back does a newly seen period make her impure?",
+    "cols": [
+      "Shammai",
+      "Hillel",
+      "Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Woman without a fixed cycle",
+        "cells": [
+          "Impure only from the moment she sees",
+          "Back to her last self-examination",
+          "Back 24 hours, but not before her last examination"
+        ]
+      },
+      {
+        "label": "Woman with a fixed cycle (veset)",
+        "cells": [
+          "Her time is sufficient",
+          "Her time is sufficient",
+          "Her time is sufficient"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Their view is the mishna's general rule"
+    ]
+  }
+}

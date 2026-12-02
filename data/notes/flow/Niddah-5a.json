@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 5a",
+  "summary": "The Gemara settles that the mishna's veset rule is agreed by all and the baraita agrees on blood seen at a non-veset time, then examines blood stains for women whose 'time is sufficient' (Rabbi Meir versus Rabbi Chanina ben Antigonus). It then discusses the examination cloths used during intercourse: Shmuel doubts a pre-intercourse cloth, and the Gemara asks why the mishna names two cloths. The discussion continues into 5b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "וברייתא דברי הכל.",
+      "en": "The baraita (non-veset blood is retroactive) is agreed by everyone, so the mishna's veset rule can also be agreed by everyone.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולוקמא איפכא!",
+      "en": "Why not read it the other way, with the baraita limited to the Rabbis? The Gemara answers that we prefer the reading that gives a stringency in both.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "קתני: שאם תראה שלא בשעת וסתה מטמאה מעת לעת.",
+      "en": "The baraita says a veset woman's stain is retroactive, since blood at a non-veset time is; so other women, whose time is sufficient, have no retroactive stain.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מני? רבי חנינא בן אנטיגנוס היא, דאמר רב",
+      "en": "This is Rabbi Chanina ben Antigonus: all women's stains are retroactive, but those whose time is sufficient are treated as their sightings, apart from a young girl who is not yet due.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ומי אית ליה לרבי חנינא כתם כלל? והתניא:",
+      "en": "Does he hold stains are impure at all? Yes, from now on, but not retroactively.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מכלל דתנא קמא סבר אפילו למפרע? אין, רבי מאיר",
+      "en": "The first tanna is then Rabbi Meir, who makes even those women's stains retroactive; Rabbi Chanina differs.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "והמשמשת בעדים כו׳. אמר רב יהודה אמר שמואל: עד",
+      "en": "Shmuel: the cloth used before intercourse does not shorten the 24 hours as an examination.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מאי טעמא? אמר רב קטינא: מתוך",
+      "en": "Rav Ketina: she is excited and hurried and does not insert the cloth into her folds.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "תנן: המשמשת בעדים, הרי זו כפקידה. מאי",
+      "en": "But the mishna speaks of 'cloths' in the plural, which sounds like one before and one after. No: both are after, one for him and one for her.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "האי מאי? אי אמרת בשלמא חד לפני תשמיש",
+      "en": "Then why teach it? So we do not worry that a mustard-seed drop of blood was covered by a drop of semen.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "ואיבעית אימא: שתי בדיקות אצרכוה רבנן, חד לפני",
+      "en": "Or the two cloths are both required, and the mishna should read that she must use them.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ממעטת על יד מעת לעת, השתא",
+      "en": "Since the cloth shortens 24 hours, must the mishna also say it shortens examination to examination? (continues on 5b)",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

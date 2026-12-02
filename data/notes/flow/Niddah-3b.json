@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 3b",
+  "summary": "The Gemara compares the reasons suggested for Shammai (presumption, feeling the flow, blood coming out, the mitzva to be fruitful and multiply) and reconciles them with the Teharot dialogue between Hillel and Shammai. It then moves to Chizkiyya and Rabbi Yochanan on a basket in which a creeping animal is found, and how the basket's base, rim and examination affect retroactive impurity.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "איכא בינייהו למרמי חבית ומקוה ומבוי — להאיך",
+      "en": "The versions differ on whether to raise the barrel, mikveh and alleyway contradictions; only the presumption reason invites them.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תניא כי האי לישנא, דאם איתא דהוה דם מעיקרא הוה אתי. אמר",
+      "en": "In Teharot, Hillel gets Shammai to agree that a pure basket with a creeping animal found is retroactively impure; Shammai says the basket has a base, but the woman does not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבא אמר: טעמא דשמאי משום בטול פריה ורביה.",
+      "en": "Rava: Shammai's real reason is to avoid ending the mitzva of being fruitful and multiplying, as a baraita has Shammai tell Hillel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומאן דתני האי לישנא, הא תניא כי האיך לישנא,",
+      "en": "But the Teharot passage gives the other reason. Answer: Hillel there erred about Shammai's reason, and Shammai corrects him.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הכי קאמר ליה הלל לשמאי: אין, טעמא קאמרת, דאם איתא",
+      "en": "The other side: the baraita comes later in the debate, with Hillel conceding Shammai's reason but asking for a safeguard for the pure items.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ושמאי — לטהרות נמי לא, דאם כן לבו",
+      "en": "Shammai refuses even a safeguard for purity, lest a scrupulous husband separate from his wife.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "איתמר: קופה שנשתמשו בה טהרות בזוית זו, ונמצא שרץ בזוית",
+      "en": "Chizkiyya: pure produce in one corner of a basket is still pure when a creeping animal is found in another corner. Rabbi Yochanan: it is impure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא (בית) שמאי והלל מודו בקופה דטהרות הראשונות טמאות!",
+      "en": "But Shammai and Hillel agree the produce is retroactively impure in such a case.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "כי מודו שמאי והלל בקופה שיש לה שולים, כי פליגי חזקיה ורבי",
+      "en": "That is a basket with a base. Chizkiyya and Rabbi Yochanan dispute one without a base.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אין לה שולים, מאי טעמא דרבי יוחנן? אין לה שולים,",
+      "en": "Rabbi Yochanan is concerned for an inward-curved rim holding back a small creeping animal.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "והתניא: המדלה עשרה דליים מים בזה אחר זה, ונמצא שרץ",
+      "en": "A baraita on drawing ten pails of water, with Rabbi Yannai's rim condition, seems to contradict Chizkiyya.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "לימא חזקיה לית ליה דרבי ינאי? מיא שרקי, פירי לא",
+      "en": "Water is slippery and one need not fully overturn the pail, but produce needs the basket fully raised, so Chizkiyya and Rabbi Yannai are consistent.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

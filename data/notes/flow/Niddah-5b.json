@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 5b",
+  "summary": "The Gemara answers the question about the examination cloth and then asks why the mishna says she sat 'in a bed'. This brings in Ze'eiri's view that the retroactive 24 hours makes a bed impure enough to defile people, and Rabbi Yochanan's rule that a doubt created by human hands is judged like something that can be asked. The Gemara tests Ze'eiri against a baraita from Avimi.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מפקידה לפקידה מיבעיא?!",
+      "en": "The mishna teaches the shorter period too, lest we think the Sages worry about lost pure items for 24 hours but not for the shorter span.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כיצד דיה שעתה וכו׳. למה לי למיתני: ״היתה יושבת במטה",
+      "en": "Why does the mishna say she sat 'in a bed'?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא קא משמע לן: טעמא דדיה שעתה, הא מעת לעת",
+      "en": "To teach that the bed is not made impure because her time is sufficient, supporting Ze'eiri that in a retroactive 24 hours the bed and chair become impure enough to defile people.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מכדי האי מטה דבר שאין בו דעת לישאל הוא, וכל",
+      "en": "A bed cannot be asked, so a doubt about it should be pure. Ze'eiri's case is a bed carried by friends; or, per Rabbi Yochanan, a doubt created by a person's hands is treated as able to be asked.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "גופא, אמר רבי יוחנן: ספק טומאה הבאה בידי אדם",
+      "en": "Rabbi Yochanan: a doubtful impurity caused by human hands must be asked of a Sage, i.e., it is impure even for a vessel on the ground.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: היה מתעטף בטליתו, וטהרות וטומאות בצדו, וטהרות וטומאות למעלה",
+      "en": "A baraita on a man wrapping himself in his cloak beside pure and impure items leaves the items pure, which seems to contradict Rabbi Yochanan.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "בר מיניה דההיא, דתני רב הושעיא: ברשות היחיד —",
+      "en": "That baraita is about the public domain, where a doubt is pure even for things that can be asked.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "איני? והא כי אתא אבימי מבי חוזאי, אתא ואייתי מתניתא",
+      "en": "Avimi brought a baraita that a retroactive-24-hours woman's bed is impure only like impurity from her touch, which seems against Ze'eiri.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבא: ותסברא? קל וחומר הוא: ומה כלי חרס",
+      "en": "Rava: an a fortiori reasoning shows her bed and chair are impure as if she had used them after seeing blood.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

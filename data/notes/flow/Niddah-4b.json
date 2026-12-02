@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 4b",
+  "summary": "The Gemara finishes the loaf-on-a-shelf discussion, then turns to the Rabbis' middle view: twenty-four hours shortens the period back to the last examination, and an examination shortens the twenty-four hours. Rabba and Shmuel explain it through the rabbinic enactment to examine twice daily, and the amud ends with the veset and Rabbi Dosa.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שאני אומר: אדם טהור נכנס לשם ונטלה.",
+      "en": "The loaf is pure because a pure person may have lifted it down; with no such explanation, as with the basket, impurity is presumed to move.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הכא נמי נימא: עורב אתא ושדא!",
+      "en": "Then say a raven dropped the creeping animal into the basket. No: a person acts with intent, a raven does not.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מכדי האי ככר ספק טומאה ברשות היחיד הוא, וכל",
+      "en": "The loaf is a doubt in a private domain, which should be impure. Reply: an object cannot be asked, so a doubt is pure in any domain; or the impurity is only rabbinic.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "וחכמים אומרים: לא כדברי זה כו׳. תנו רבנן: וחכמים אומרים:",
+      "en": "The Rabbis' baraita: Shammai made no safeguard; Hillel went beyond his bounds with his safeguard.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעת לעת ממעטת על יד מפקידה לפקידה, כיצד? בדקה עצמה",
+      "en": "Example of 24 hours reducing: a woman examines Sunday, does not examine Monday and Tuesday, and finds blood Wednesday; she is impure only for 24 hours back.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ומפקידה לפקידה ממעטת על יד מעת לעת, כיצד? בדקה עצמה",
+      "en": "Example of examination reducing: examined at hour one, found blood at hour four, so impure only back to hour one. The Gemara says this is obvious but is taught as a parallel.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר רבה: מאי טעמייהו דרבנן? אשה מרגשת",
+      "en": "Rabba's reason for the Rabbis, that a woman senses her flow, is rejected by Abaye since then her time would be sufficient; Rabba was sharpening him.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי הא דאמר רב יהודה, אמר שמואל: חכמים תקנו",
+      "en": "Shmuel: the Sages enacted examining twice a day; a woman who skips it loses the purity of items she handled for the preceding day or night.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רב פפא לרבא: והא זימנין משכחת לה שלש",
+      "en": "Rav Pappa: sometimes the 24 hours cover three day-or-night periods. Answer: the Sages set a fixed measure, or so a sinner does not profit.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "כל אשה שיש לה וסת [וכו׳]. לימא מתניתין רבי דוסא",
+      "en": "The mishna's veset rule: is it Rabbi Dosa's view against the Rabbis (baraita: Rabbi Eliezer's four women)?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבנן, עד כאן לא פליגי רבנן עליה דרבי",
+      "en": "The Rabbis agree with Rabbi Dosa when blood is seen at the veset time; they differ only when it is not.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "מכלל דרבי דוסא אפילו שלא בשעת וסתה אמר? מאן תנא",
+      "en": "But a baraita says a veset woman's stain is retroactive for a laundering period, which suggests Rabbi Dosa differs even beyond veset; resolved by saying Rabbi Dosa differs only about blood seen at its veset time.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

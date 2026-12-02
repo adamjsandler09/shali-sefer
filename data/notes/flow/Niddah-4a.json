@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 4a",
+  "summary": "Continuing the basket dispute of Chizkiyya and Rabbi Yochanan, the Gemara offers more ways to place it apart from Shammai and Hillel (an examined basket, a covered basket, a basket moved between corners). The moved-basket reading leads to whether we assume impurity travelled from place to place, tested against mishnayos and a baraita about a loaf on a shelf.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כי פליגי חזקיה ורבי יוחנן בקופה בדוקה, מר סבר: הא",
+      "en": "Another reading: they differ about a basket that was examined; Chizkiyya says the creeping animal entered later, Rabbi Yochanan says it may have fallen in as the examiner pulled his hand out.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא דומיא דאשה קתני, ואשה בדוקה היא! כיון",
+      "en": "But the basket is compared to a woman, who is regularly examined. Reply: blood is so common that she is treated as unexamined.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ואיבעית אימא: כי מודו שמאי והלל בקופה שאינה מכוסה, כי",
+      "en": "Or they differ about a covered basket, whose lid is removed to use it, while Shammai and Hillel's case is an uncovered one.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואיבעית אימא: כי מודו שמאי והלל בזוית קופה, כי",
+      "en": "Or they differ about a basket moved to another corner of the house.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכי קאמר: קופה שנשתמשו בה טהרות בזוית בית זו, וטלטלוה",
+      "en": "Chizkiyya: we do not assume impurity moved from place to place, so the produce stays pure. Rabbi Yochanan: we do, so it is impure.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ומי מחזקינן? והתנן: נגע באחד בלילה, ואינו יודע",
+      "en": "But a mishna says we do not assume impurity moved: a man who touched someone at night and found him dead in the morning is pure per Rabbi Meir, impure per the Rabbis, who assume things were as found, but only in the place found.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והתנן: מחט שנמצאת מלאה חלודה או שבורה —",
+      "en": "Even for a doubt that only suspends teruma, a mishna about a rusty needle gives definite purity, as does a burned creeping animal found on olives.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "והתנן: ככר על גבי הדף, ומדף טמא מונח תחתיו,",
+      "en": "A baraita on a loaf that fell from a shelf above a light impurity says the loaf is pure, apparently showing impurity is not presumed to move.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "התם כדקתני טעמא,",
+      "en": "That baraita gives its own reason (continued on 4b).",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

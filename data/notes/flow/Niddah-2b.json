@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 2b",
+  "summary": "The Gemara tests the presumption-of-purity reasoning of Shammai and Hillel against the mikveh found lacking and the barrel of wine found vinegar, where impurity or tithing status is assumed retroactively. It resolves them by showing those cases have two factors weakening the presumption, and uses Rabbi Chanina of Sura to place the barrel baraita with Rabbi Shimon.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כיון דמגופה קחזיא — לא אמרינן אוקמה",
+      "en": "Since a woman's blood comes from her own body, we do not say 'leave her in her presumption of purity'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומאי שנא ממקוה? דתנן: מקוה שנמדד ונמצא חסר — כל טהרות שנעשו",
+      "en": "How is this different from a mikveh found lacking, where everything immersed in it is retroactively impure?",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "להלל קשיא ודאי, דאילו מעת לעת שבנדה תולין — לא אוכלין ולא",
+      "en": "For Hillel the mishna is also a problem: the mikveh's items are definitely impure, while the woman's retroactive impurity is only a doubt.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "התם, משום דאיכא למימר: העמד טמא על חזקתו, ואימא לא טבל. אדרבה,",
+      "en": "There the impure item also had a presumption of impurity, and the mikveh's present lack of water offsets its presumption of fullness.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הכא נמי, הרי דם לפניך! השתא הוא דחזאי. הכא",
+      "en": "The woman also has blood before us now, so why is her presumption not offset likewise? The Gemara notes she may only just have begun to bleed, but then the mikveh may only now have become lacking.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "הכי השתא? התם איכא למימר: חסר ואתא, חסר ואתא. הכא מי איכא",
+      "en": "A mikveh drains slowly, so it may have been lacking long ago; but a woman does not bleed continuously. The Gemara replies that she might have bled drop by drop.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "התם איכא תרתי לריעותא, הכא איכא חדא לריעותא.",
+      "en": "Better answer: the mikveh has two weakening factors (it is lacking now, and the item was presumed impure), the woman has only one.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ומאי שנא מחבית? דתנן: היה בודק את החבית להיות מפריש עליה תרומה",
+      "en": "Shammai is also challenged by a baraita about a barrel of wine found vinegar, where teruma separated on it is doubtful after three days.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "התם, משום דאיכא למימר: העמד טבל על חזקתו, ואימר לא נתקן. אדרבה,",
+      "en": "The barrel is explained like the mikveh: untithed produce had a presumption of being untithed, giving two weakening factors against the single factor for the woman.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ורמי חבית אמקוה: מאי שנא הכא ודאי, ומאי",
+      "en": "Why is the mikveh definite but the barrel only doubtful?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי חנינא מסורא: מאן תנא חבית? רבי שמעון היא, דלגבי מקוה",
+      "en": "Rabbi Chanina of Sura: the barrel baraita is Rabbi Shimon, who treats the mikveh too as a doubt.",
+      "refTo": 10
+    },
+    {
+      "type": "p",
+      "he": "רבי שמעון אומר: ברשות הרבים טהורות, ברשות היחיד",
+      "en": "Rabbi Shimon in Mikvaot: a lacking mikveh in the public domain leaves items pure; in a private domain their status is suspended.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

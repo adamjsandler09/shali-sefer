@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 6b",
+  "summary": "The Gemara finishes the proof from Rabbi Yehuda HaNasi that teruma is affected by retroactive impurity, and tests Rav Huna with two stories of Rabban Gamliel's maidservant. A second version of Rav Huna's view (that teruma is included) is explained through food prepared in purity, and the discussion moves to dough of uncertain impurity.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בשעת הדחק. והוינן בה: מאי ״לאחר שנזכר״? אילימא",
+      "en": "If he remembered the halakha was against Rabbi Eliezer he could not rely on him; so the halakha had simply not been decided.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אי אמרת בשלמא לתרומה, היינו דהואי תרומה בימי רבי, אלא",
+      "en": "The case was teruma, since sacrificial food did not exist then, which contradicts Rav Huna.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כדעולא, דאמר עולא: חבריא מדכן בגלילא. הכא",
+      "en": "Ulla: some Chaverim in the Galilee kept wine and oil in sacrificial-level purity, hoping for the Temple.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תא שמע: מעשה בשפחתו של רבן גמליאל שהיתה",
+      "en": "A baraita: the maidservant of Rabban Gamliel baking teruma loaves who examines herself between loaves finds blood; only the last loaf is impure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "קתני מיהת: ככרות של תרומה. מאי תרומה? תרומת",
+      "en": "'Teruma' means the four loaves of the thanks offering, which are sacrificial, formed as separate dough.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "תא שמע: שוב מעשה בשפחה של רבן גמליאל,",
+      "en": "A second incident with wine barrels gives the same ruling.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אי אמרת בשלמא חדא דקדש, וחדא דתרומה היא, היינו דהדרה",
+      "en": "If both were sacrificial, why ask again? Because they were two different maidservants.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "לישנא אחרינא אמרי לה, אמר רב הונא: מעת",
+      "en": "A second version: Rav Huna says the 24 hours applies to both sacrificial food and teruma, inferred from the mishna in Chagiga.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ליה רב נחמן: והא תני",
+      "en": "Rav Nachman objects that a baraita says it applies only to sacrificial food, not teruma.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "קבלה מיניה רב שמואל בר רב יצחק: בחולין שנעשו על",
+      "en": "Rav Nachman, via Rav Shmuel bar Rav Yitzchak: it applies to non-sacred food made in sacrificial-level purity, not to non-sacred food made in teruma-level purity.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "תנן התם: נולד לה ספק טומאה, עד שלא",
+      "en": "A mishna in Chalah: dough where doubt of impurity arose before kneading may be prepared even in impurity; after kneading it must be made in purity.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

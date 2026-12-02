@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 6a",
+  "summary": "Rava's a fortiori about the bed and chair is supported by a baraita listing what a woman who sees blood renders impure during the retroactive 24 hours (and how a blood stain differs). Rav Huna's claim that the 24 hours applies only to sacrificial food and not teruma is then challenged from a mishna, Rav Chisda, and the story of Rabbi Yehuda HaNasi; the challenge continues on 6b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כמגע עצמה, מה מגע",
+      "en": "Her bed and chair are like her touch: they defile a person so that he defiles his garments.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תניא כוותיה דרבא: הרואה דם — מטמאה מעת לעת, ומה",
+      "en": "A baraita backs Rava: blood renders beds, chairs, food, drink and a sealed earthenware vessel impure for 24 hours, but does not break her cycle counts, and Rabbi Akiva adds that she defiles a husband.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "הרואה כתם, מטמאה למפרע, ומה היא",
+      "en": "A blood stain, by contrast, also breaks her counts and defiles a husband, though she counts her seven days only from the sighting.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "וזה וזה תולין, לא אוכלין ולא",
+      "en": "In both cases teruma she touched is suspended: neither eaten nor burned.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורבא, אי שמיע ליה מתניתא — לימא מתניתא, ואי לא",
+      "en": "If Rava had heard this baraita, why use an a fortiori? Because the baraita might mean only a lighter defilement of a person.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר רב הונא: מעת לעת שבנדה לקדש, אבל לא",
+      "en": "Rav Huna: the retroactive 24 hours applies only to sacrificial food, not teruma, being rabbinic.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: מה היא מטמאה? אוכלין ומשקין.",
+      "en": "The baraita says she defiles 'food and drink'; answer: sacrificial food only.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "תא שמע: רבי יהודה אומר, אף בשעת עברתן מלאכול בתרומה.",
+      "en": "Rabbi Yehuda's mishna says women must examine themselves after finishing teruma; Rav Chisda: to fix the teruma still left.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "רב הונא מתני לישרוף שירים שבידיה, שבדקה עצמה",
+      "en": "Rav Huna: the examination is to decide whether to burn the leftover teruma if she finds blood immediately, not retroactive impurity.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "תא שמע: מעשה, ועשה רבי כרבי אליעזר.",
+      "en": "A baraita: Rabbi Yehuda HaNasi acted like Rabbi Eliezer, who said a woman who skipped three cycles defiles only from now, and relied on him in a pressing case.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "לאחר שנזכר, אמר: כדי הוא רבי אליעזר לסמוך עליו",
+      "en": "After he remembered his colleagues disagree, Rabbi Yehuda HaNasi still said Rabbi Eliezer may be relied on in emergencies (continues on 6b).",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

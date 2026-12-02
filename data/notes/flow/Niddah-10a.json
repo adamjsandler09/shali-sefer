@@ -1,0 +1,69 @@
+{
+  "ref": "Niddah 10a",
+  "summary": "A short amud on the girl who sees blood at regular intervals: Rav Giddel and Rav Kahana give how many sightings make her an adult woman, and the Gemara sorts out whether the baraita follows Rabbi Yehuda HaNasi or Rabbi Eliezer. It ends with a dispute between Chizkiyya and Rabbi Yochanan over a blood stain found on a young girl.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "הדר קחזיא בעונות, מאי? אמר רב",
+      "en": "If a girl then sees blood at regular intervals, is her time still sufficient? Rav: sufficient the first and second time, retroactive after the third.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ועוד עברו עליה שלש עונות, וראתה",
+      "en": "And after three more skipped cycles and a sighting? Rav Kahana, quoting Rav: sufficient the first time, retroactive after the second.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מני? רבי היא, דאמר: בתרי זימני",
+      "en": "Whose view is the baraita? Rabbi Yehuda HaNasi, who says a presumption is made after two times, since it counts a third time as full status.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אימא סיפא: עברו עליה שלש עונות",
+      "en": "But the end of the baraita (three skipped cycles) follows Rabbi Eliezer, not Rabbi Yehuda HaNasi.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "וכי תימא רבי היא, ובעונות סבר לה כרבי אליעזר, ומי",
+      "en": "Rabbi Yehuda HaNasi relied on Rabbi Eliezer only in emergencies, so the baraita is Rabbi Eliezer's, who agrees that two sightings set a presumption.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כתם שבין ראשונה ושניה — טהור, שבין שניה",
+      "en": "A stain on a girl between her first and second sighting is pure; between the second and third, Chizkiyya says impure, Rabbi Yochanan pure.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blood stain on a girl between her second and third sighting",
+    "cols": [
+      "Chizkiyya",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Status of the stain",
+        "cells": [
+          "Impure",
+          "Pure"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "A sighting would already make her impure",
+          "She has not yet established a presumption"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

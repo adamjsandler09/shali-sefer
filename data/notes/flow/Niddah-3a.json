@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 3a",
+  "summary": "The Gemara explains where the Rabbis and Rabbi Shimon each learn the mikveh law (from a sota, or from the start of impurity) and why a public domain differs. It then asks why Shammai does not treat the alleyway as retroactive, offers new reasons for Shammai (she would feel the flow; blood would have come out earlier), and tests these against sleepers, the mentally incompetent, stains and contraceptive cloths.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ושניהם לא למדוה אלא מסוטה.",
+      "en": "Both views about the mikveh are derived from the case of a sota, who is treated as definitely impure although it is only a doubt.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבנן סברי: כי סוטה, מה",
+      "en": "The Rabbis: like a sota, a doubtful mikveh is treated as definitely lacking, so teruma that touched its immersed items is burned.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי מסוטה, אימא כי סוטה: מה סוטה ברשות",
+      "en": "Then it should be pure in the public domain, like a sota there? No: the sota law rests on seclusion, which cannot occur in public, while a mikveh is lacking either way.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ורבי שמעון סבר: כי סוטה, מה סוטה ברשות",
+      "en": "Rabbi Shimon also learns from a sota: public domain is pure, private domain a doubt, since the sota has a 'basis' (a warning) that the mikveh lacks.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ואי בעית אימא, היינו טעמא דרבי שמעון: גמר סוף",
+      "en": "Alternatively Rabbi Shimon learns the end of impurity from its beginning, where a doubt in the public domain is pure; the Rabbis reply the person has a presumption of impurity.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ומאי שנא ממבוי? דתנן: השרץ שנמצא במבוי —",
+      "en": "Why is a woman unlike an alleyway, where a creeping animal found renders items impure back to the last sweeping?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "התם נמי, כיון דאיכא שרצים דגופיה, ושרצים דאתו",
+      "en": "There are two sources of creeping animals, a doubled weakening factor, so even Shammai agrees.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ואי בעית אימא, היינו טעמא דשמאי: הואיל ואשה",
+      "en": "Or Shammai's reason is that a woman feels any flow, and Hillel says she may have taken it for urination.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולשמאי, האיכא ישנה? ישנה נמי, אגב",
+      "en": "What about a sleeping woman or an incompetent one? A sleeper also feels and wakes; for the incompetent Shammai agrees she is retroactively impure.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והאיכא כתמים! לימא תנן כתמים דלא",
+      "en": "And stains? Abaye: Shammai agrees there, since the blood cannot have come from anywhere else.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אי בעית אימא, היינו טעמיה דשמאי: דאם איתא",
+      "en": "Or Shammai's reason: earlier blood would have come out immediately, while Hillel says the walls of the womb held it back, which Shammai denies.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "משמשת במוך, מאי איכא למימר? אמר אביי: מודה",
+      "en": "What about a contraceptive cloth? Abaye: Shammai agrees she is retroactively impure; Rava: the cloth wrinkles with sweat so blood passes, except a tightly packed cloth.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

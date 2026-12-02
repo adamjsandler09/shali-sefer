@@ -1,0 +1,94 @@
+{
+  "ref": "Niddah 12b",
+  "summary": "The Gemara finishes the baraita on husbands returning home, the practice of the Sages' wives, and the baraita in which Rabbi Meir forbids relations with a woman who has no veset, and Rabbi Chanina ben Antigonus permits them with two examination cloths. Shmuel rules like Rabbi Chanina and the Gemara works out in which case his statements fit.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר ליה: סודני, לא, דמגניא באפיה. אמר רב כהנא: שאלתינהו",
+      "en": "Rava: no, waking her would embarrass her; the wives of Rav Pappa and Rav Huna say the Sages did not require examination.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן: אשה שאין לה וסת — אסורה לשמש, ואין",
+      "en": "Rabbi Meir's baraita: a woman with no veset may not have relations, loses her ketubah, produce, support and clothes, and must be divorced and never remarried.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי חנינא בן אנטיגנוס אומר: משמשת בשני עדים, הן עותוה,",
+      "en": "Rabbi Chanina ben Antigonus: she may have relations if she checks with two cloths before and after; Abba Chanan says woe to her husband.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אסורה לשמש — דילמא מקלקלה ליה. ואין לה",
+      "en": "Rabbi Meir's reason: she may ruin her husband by bleeding during relations, and so she gets no ketubah.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ולא פירות, ולא מזונות, ולא בלאות — תנאי",
+      "en": "Loss of the other payments follows from the ketubah.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ויוציא, ולא יחזיר עולמית. פשיטא! לא צריכא —",
+      "en": "He may never remarry her, even if she later fixes a veset, since she might marry another and he might then say he would not have divorced her, making the divorce void.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "משום אבא חנן אמרו: ״אוי לו לבעלה״. איכא",
+      "en": "Abba Chanan's 'woe' was said either to Rabbi Meir (about the payment) or to Rabbi Chanina (about forbidden relations).",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר שמואל: הלכה כרבי חנינא",
+      "en": "Shmuel: the halakha is like Rabbi Chanina ben Antigonus.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואי בשאינה עסוקה בטהרות, הא אמר כל לבעלה",
+      "en": "But Shmuel's other statements conflict; answer: the Sages quoted him differently, and this ruling concerns a woman handling pure items.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Woman with no fixed cycle",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Chanina ben Antigonus"
+    ],
+    "rows": [
+      {
+        "label": "Relations",
+        "cells": [
+          "Forbidden",
+          "Permitted with two cloths before and after"
+        ]
+      },
+      {
+        "label": "Ketubah and support",
+        "cells": [
+          "Lost",
+          "Not stated"
+        ]
+      },
+      {
+        "label": "Divorce",
+        "cells": [
+          "Must divorce, never remarry",
+          "Not stated"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not the halakha, per Shmuel",
+      "Halakha per Shmuel"
+    ]
+  }
+}

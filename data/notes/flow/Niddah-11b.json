@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 11b",
+  "summary": "The Gemara answers who holds the blood-of-purity mishna and what a virgin's examination means, using the Beit Hillel rule about a girl's torn-hymen blood. It then asks about the twice-daily examination and examination before intercourse, which Shmuel limits to a woman handling pure items.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בית שמאי היא, דאמרי: מעין אחד הוא. וסתם",
+      "en": "The mishna follows Beit Shammai (one source), though an unattributed mishna followed by a dispute need not be halakha; or the woman is already in her purity days and cannot set a cycle.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הניחא ללוי, דאמר: שני מעינות הם, אלא לרב",
+      "en": "Rav, who holds one source, would then require her to examine; the Gemara replies no cycle set in pure days carries over into impure days.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ומשמשת בעדים וכו׳. תנן התם: תינוקת שלא הגיע זמנה לראות",
+      "en": "A girl who just married: Beit Shammai give four nights of hymen blood; Beit Hillel until the wound heals.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רב גידל, אמר שמואל: לא שנו אלא",
+      "en": "Shmuel: Beit Hillel apply only if she keeps bleeding at each intercourse; if she stops and sees blood again, a skipped night, or a changed appearance, she is impure.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "עבר לילה אחת בלא תשמיש וראתה — טמאה.",
+      "en": "Rabbi Yona: then why is a virgin excused from examination?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כאן — ששמשה, דאימא שמש עכרן; כאן —",
+      "en": "Rava: that clause is for a woman who has had relations, where intercourse could have changed the look; without relations she must examine.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "תניא נמי הכי: במה דברים אמורים? שלא פסקה",
+      "en": "A baraita teaches the same on Beit Hillel and when blood is impure.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "פעמים היא צריכה וכו׳. אמר רב יהודה אמר",
+      "en": "Mishnah: twice daily. Rav Yehuda quoting Shmuel: only for pure items, not for her husband.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא אי אתמר אסיפא אתמר: ובשעה שהיא עוברת",
+      "en": "Isn't that obvious? So it refers to the examination before intercourse, required only if she is handling pure items.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "מאי קא משמע לן? תנינא: כל הנשים בחזקת",
+      "en": "But Mishnah 15a says women are presumed pure to their husbands. Answer: that is for a woman with a veset, while this includes one without.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "והא אמרה שמואל חדא זימנא! דאמר רבי זירא,",
+      "en": "Didn't Shmuel say this already? One statement was an inference from the other.",
+      "refTo": 10
+    },
+    {
+      "type": "p",
+      "he": "תניא נמי הכי: במה דברים אמורים — לטהרות,",
+      "en": "A baraita: relations require no examination unless she handles pure items, and then only if her husband left her presumed pure.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

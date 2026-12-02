@@ -1,0 +1,106 @@
+{
+  "ref": "Niddah 9a",
+  "summary": "The Gemara resolves the miscarriage contradiction and asks about a woman who sees blood just before her pregnancy shows and about a pregnant woman at her veset time. It then turns to the nursing woman: Rabbi Meir says her time is sufficient as long as she nurses (blood turns to milk), while Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon say only for 24 months. The amud ends with a sidebar on the verse in Iyov and starts defining an old woman.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "קושי סמוך ללידה רחמנא טהריה! אמר רב פפי:",
+      "en": "Rav Pappi: a miscarriage is not a proper birth, so labor blood is zava blood; the first baraita is no contradiction since retroactive impurity is only rabbinic and was not imposed on a pregnant woman.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב פפא אמר: מידי הוא טעמא אלא משום",
+      "en": "Rav Pappa: a pregnant woman's time is sufficient because her head and limbs feel heavy, which also holds for a miscarriage.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי ירמיה מרבי זירא: ראתה, ואחר",
+      "en": "Rabbi Yirmeya: if she sees blood and only later her pregnancy shows, is she impure? Rabbi Zeira: yes, her limbs were not yet heavy, so she is retroactively impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה ההוא סבא מרבי יוחנן: הגיע עת",
+      "en": "An elder to Rabbi Yochanan: if her veset arrives during pregnancy and she did not examine, is she impure? He proves from Rabbi Meir's hidden woman that fear stops her blood, so she is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מניקה עד שתגמול וכו׳. תנו רבנן: מניקה שמת",
+      "en": "Baraita: a nursing woman whose child died within 24 months is like other women; Rabbi Meir says her time is sufficient as long as she nurses, even for four or five years.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי יהודה ורבי יוסי ורבי שמעון אומרים: דיין",
+      "en": "Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon: sufficient for 24 months only; after that she is retroactive.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כשתמצא לומר, לדברי רבי מאיר — דם נעכר",
+      "en": "Reasons: for Rabbi Meir blood spoils into milk; for the others her limbs are dislocated until 24 months have passed.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "״לפיכך״ דרבי מאיר למה לי? משום ״לפיכך״",
+      "en": "Why does Rabbi Meir say 'therefore if four or five years'? It adds nothing, and is matched to the others. And Rabbi Yosei's own 'therefore' shows he holds only the dislocation reason.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "תניא נמי הכי: דם נעכר ונעשה חלב, דברי רבי מאיר.",
+      "en": "Rabbi Ilai finds Rabbi Meir's source in 'Who can bring a pure thing out of an impure' (Iyov 14:4), i.e., milk from blood.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "ורבנן? אמר רבי יוחנן: זו שכבת",
+      "en": "Rabbi Yochanan: the other Sages read that verse about semen; Rabbi Elazar reads it about the water of the red heifer.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "איזו היא זקנה? כל שעברו עליה שלש",
+      "en": "Mishna on the old woman: what is 'near old age'? Rav Yehuda says one her friends call old (continues on 9b).",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How long a nursing woman's time is sufficient",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Yehuda, Rabbi Yosei, Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Duration",
+        "cells": [
+          "As long as she nurses",
+          "24 months only"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Blood spoils into milk",
+          "Limbs dislocated for 24 months"
+        ]
+      },
+      {
+        "label": "After that",
+        "cells": [
+          "Not applicable",
+          "Retroactive again"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

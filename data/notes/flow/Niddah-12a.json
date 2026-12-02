@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 12a",
+  "summary": "The Gemara asks whether a woman should examine before or immediately after intercourse (Rav Yehuda and Rav Huna say no, lest a scrupulous husband separate from her), and calls the pre-intercourse examination the cloth of virtuous women. It then deals with Shmuel's rule for a woman without a veset and a baraita on husbands returning home, continuing to 12b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי זירא מרב יהודה: אשה מהו",
+      "en": "Rabbi Zeira asks Rav Yehuda: should a woman examine before relations? Not required, lest a scrupulous husband avoid her.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי אבא מרב הונא: אשה מהו",
+      "en": "Rabbi Abba asks Rav Huna whether she should examine right after relations to make the husband liable for a sin offering.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה: מי משכחת לה לבדיקה כשיעור וסת? והתניא: איזהו שיעור וסת?",
+      "en": "Rav Huna: a full examination within the onset time is impossible; so the question is about a quick external wipe.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ובשעה שהיא עוברת וכו׳. אמר רבי אמי אמר",
+      "en": "Rabbi Ami: the examination before intercourse is the 'cloth of virtuous women', anyone who fulfills the Sages' words is virtuous.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר רבא: ושאינו מקיים דברי חכמים — ״צנוע״",
+      "en": "Rava: then one who skips it would not be wicked. Rather, the virtuous do not reuse a cloth used before.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "גופא, אמר רבי זירא, אמר רבי אבא בר",
+      "en": "Shmuel: a woman without a veset may not have relations until she examines.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ליה רבי זירא לרבי אבא בר ירמיה: אין",
+      "en": "Rabbi Zeira: does that mean a veset woman need not? Rabbi Abba bar Yirmeya: she must when awake, not when sleeping.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר רבא: ולימא ליה — יש לה וסת,",
+      "en": "Rava: Shmuel could have meant that a veset woman examines only when handling pure items, and without a veset must examine regardless.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "תנו רבנן: חמרין ופועלין, והבאין מבית האבל ומבית",
+      "en": "A baraita: wives of returning donkey-drivers, laborers and mourners are presumed pure, if their husbands left them pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא שמואל במאי מוקי לה? אי בשיש לה",
+      "en": "How does Shmuel explain this baraita? He holds it is a veset woman whose husband's request is itself a check; Rav Pappa asks whether to wake her.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

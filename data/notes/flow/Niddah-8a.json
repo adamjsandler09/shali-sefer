@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 8a",
+  "summary": "The Gemara finishes the challenge to Shmuel's 'four cases' where the halakha follows Rabbi Eliezer, restricting them to Seder Teharot, and tests whether levirate refusal (miun) and a challah ruling are exceptions. It then asks the same of Rabbi Elazar's similar statement, with the cases of balsam and havdala.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מלמדין את הקטנה שתמאן בו, ואמר רב יהודה אמר שמואל:",
+      "en": "Levirate case: the minor wife is told to refuse so the yavam may marry the adult sister; Shmuel says the halakha follows Rabbi Eliezer, so the 'four' cases must mean four in Seder Teharot.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "והכי נמי מסתברא, דתנן: רבי אליעזר אומר: אף",
+      "en": "Proof from challah: Rabbi Eliezer's ruling that a basket combines loaves for challah, which Shmuel also endorses, so Shmuel's limit is only for Seder Teharot.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ומאי אולמיה דהאי מהאי? משום דקאי רבי אלעזר",
+      "en": "But why is challah stronger evidence than the levirate case, which is also outside Seder Teharot? Because in the levirate case Rabbi Elazar agrees with Rabbi Eliezer.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ומי קאי? והא אצרוכי מצרכינן להו, ולא דמיין",
+      "en": "The levirate case is weaker proof because Rabbi Yehuda ben Bava testified in line with Rabbi Eliezer, by saying courts persuade 'minor girls' (plural) to refuse.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מאי קטנות? לאו חדא דרבי אלעזר, וחד דרבי",
+      "en": "Does 'minor girls' just mean minors in general? No, since 'a woman' is singular in the next testimony, so the plural names the two minors of Rabbi Eliezer and Rabbi Elazar.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "וכן אמר רבי אלעזר: הלכה כרבי אליעזר בארבעה.",
+      "en": "Rabbi Elazar, too, says the halakha follows Rabbi Eliezer in four cases.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והתנן: הורד, והכופר, והלטום, והקטף — יש להן",
+      "en": "A mishna in Shevi'is, where balsam sap counts as fruit, is Rabbi Eliezer's view according to Rabbi Pedat.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ואמר רבי זירא: חזי דמינך ומאבוך קשריתו קטפא",
+      "en": "Rabbi Zeira: you and your father have permitted balsam to the world, since Rabbi Pedat's father said only four cases follow Eliezer.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "ואם איתא, לימא ליה: כי אמר אבא הלכה כרבי אליעזר",
+      "en": "If Rabbi Elazar meant only Seder Teharot, Rabbi Pedat would have said so; he did not.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "אלא קשיא ההיא! משום דקאי רבי אלעזר כותיה,",
+      "en": "Then the levirate case and the havdala mishna (Rabbi Elazar follows Rabbi Eliezer) would be exceptions to the four.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי אבא: ההוא דאמר משום רבי חנינא",
+      "en": "Rabbi Abba: the havdala ruling is Rabbi Eliezer quoting Rabbi Chanina ben Gamliel (continues on 8b).",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

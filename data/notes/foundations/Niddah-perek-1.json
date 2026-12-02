@@ -1,0 +1,17 @@
+{
+  "tractate": "Niddah",
+  "perek": 1,
+  "name": "שמאי אומר",
+  "terms": [
+    { "he": "נדה", "en": "Menstruating woman (niddah)", "explain": "A woman who has seen menstrual blood is impure and makes people and things she touches impure. This tractate studies when a woman becomes niddah, what blood counts, and how long she remains impure." },
+    { "he": "דיה שעתה", "en": "Her time is sufficient", "explain": "A woman is impure only from the moment she sees blood, with no retroactive impurity. Shammai applies this to every woman, while the Rabbis apply it to a woman with a veset and to a few special categories." },
+    { "he": "מעת לעת", "en": "Twenty-four-hour retroactivity", "explain": "The Rabbis' rule: a woman who finds blood is treated as impure for the previous 24 hours, or back to her last examination if that was more recent. Any pure food or items she touched in that time become impure or doubtful." },
+    { "he": "מפקידה לפקידה", "en": "From examination to examination", "explain": "Hillel's view: impurity goes back to her last examination in which she found herself pure, however long ago. For the Rabbis, a recent examination shortens the 24 hours to that point." },
+    { "he": "וסת", "en": "Fixed cycle (veset)", "explain": "A woman whose bleeding comes at regular, established intervals. If she sees blood at her expected time, her time is sufficient, but she is still required to examine herself so she does not handle pure items while impure." },
+    { "he": "בדיקה / עדים", "en": "Examination and cloths", "explain": "A woman checks herself with a soft cloth in the morning, at twilight, and before and after relations. A valid examination ends doubt about earlier impurity, which is why an examination can limit the retroactive period." },
+    { "he": "העמד על חזקתו", "en": "Presumptive status (chazaka)", "explain": "A thing is assumed to remain in its last known state until proven otherwise. Shammai and Hillel argue about whether a woman's body, which changes by itself, keeps such a presumption of purity." },
+    { "he": "טהרות, תרומה", "en": "Pure items, teruma", "explain": "Terumah is food set aside for Kohanim and must stay pure. The concern in the perek is that a woman's blood might make the teruma or other pure items she handled impure, so the Gemara asks whether those items are burned, eaten or left suspended." },
+    { "he": "תולין", "en": "Suspended (doubtful) status", "explain": "Teruma of doubtful purity is neither eaten, since it may be impure, nor burned, since it may be pure. It is kept until it can be resolved, a status frequently applied to items touched in the possible retroactive period." },
+    { "he": "ארבע נשים דיין שעתן", "en": "Four women whose time is sufficient", "explain": "Rabbi Eliezer lists a virgin, a pregnant woman, a nursing mother and an elderly woman as those who are impure only from the moment of their sighting. Rabbi Yehoshua accepted only the virgin, and the halakha follows Rabbi Eliezer." }
+  ]
+}
