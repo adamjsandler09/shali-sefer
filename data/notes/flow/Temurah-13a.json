@@ -1,0 +1,99 @@
+{
+  "ref": "Temurah 13a",
+  "summary": "The Gemara finishes the Mishnah's list (how far a beit haperas spreads, and the source for teruma after teruma, a substitute of a substitute, and offspring) and then opens the next Mishnah on what cannot make a substitute: birds, meal offerings, communal or partners' offerings, and Temple-maintenance items. It discusses Rabbi Shimon's derivation from the animal tithe and a contradiction about whether Temple-maintenance items are called an offering, which runs on into 13b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלש שדות ושתי מענות",
+      "en": "A beit haperas spreads over the plowed field and the two fields next to it, but the neighbouring fields are impure only for two furrows of a hundred cubits each.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מתניתין מני רבי עקיבא",
+      "en": "The Mishnah's rule that there is no teruma after teruma follows Rabbi Akiva, who says that when joint owners separate teruma one after the other, neither is teruma, unlike Rabbi Eliezer and the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מאי טעמא אמר קרא",
+      "en": "A substitute does not make a substitute because the verse says 'it and its substitute', limiting the law to the consecrated animal itself, and offspring are excluded by the word 'it'.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רבי יהודה אומר הולד עושה תמורה דאמר קרא יהיה",
+      "en": "Rabbi Yehuda reads 'shall be sacred' as including offspring, while the Rabbis read the same phrase as including one who substitutes by mistake.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "העופות והמנחות אין עושין תמורה שלא נאמר אלא",
+      "en": "Next Mishnah: birds and meal offerings, communal and partners' offerings, and Temple-maintenance items do not make a substitute, as the verse speaks of an animal and the singular.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי שמעון והרי מעשר בכלל היה ולמה יצא",
+      "en": "Rabbi Shimon: the animal tithe is singled out so that substitution is likened to it; like the tithe, only individual offerings and altar offerings make a substitute.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "תנו רבנן יכול יהו קדשי בדק הבית עושין תמורה",
+      "en": "A baraita excludes Temple-maintenance items because the verse speaks of what is called an offering to the Lord, which they are not.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ולא והתניא אי קרבן שומע אני אפילו קדשי בדק הבית",
+      "en": "But another baraita on slaughter outside the Temple says that the word 'offering' alone would have covered Temple-maintenance items, so they seem to be called an offering.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי חנינא לא קשיא הא רבי שמעון הא",
+      "en": "Rabbi Chanina: the baraitot follow different views; according to Rabbi Shimon these items are called an offering, and his exclusion comes from the tithe, while the Rabbis hold they are not.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ולא והכתיב ונקרב את קרבן ה",
+      "en": "The Gemara asks that Temple-maintenance items are called the Lord's offering in the verse about the spoils of Midian, and answers that this phrase differs from 'an offering to the Lord', which means an altar offering.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "לא יבקר בין טוב לרע ולא ימירנו",
+      "en": "A baraita asks why the tithe repeats the law of substitution, and Rabbi Shimon's answer about the tithe's features continues on 13b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Do offspring make a substitute?",
+    "cols": [
+      "Rabbi Yehuda",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Offspring of a consecrated animal makes a substitute",
+        "cells": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "label": "Meaning of 'shall be sacred'",
+        "cells": [
+          "Includes offspring",
+          "Includes an unwitting substitution"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

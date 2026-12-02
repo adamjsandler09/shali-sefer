@@ -1,0 +1,99 @@
+{
+  "ref": "Arakhin 21b",
+  "summary": "The amud settles the baraitot on whether the person for whom another brings an offering must consent, with Shmuel and Ulla placing the consent at different stages (separating the animal or atonement), and ends the fifth perek with Rav Sheshet's ruling on a preemptive protest against a coerced divorce document. The sixth perek then begins with the Mishnah on the proclamation of an appraisal for orphans' property (thirty days) and consecrated property (sixty days), morning and evening.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "בין לדעת בין שלא לדעת — יצא",
+      "en": "A baraita says that for another's burnt or peace offering he fulfills his duty whether or not the owner consents, which seems to contradict Shmuel's need for consent.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי תניא ההיא בשעת כפרה",
+      "en": "Shmuel: that baraita speaks of the moment of atonement, when consent was already given at the time of setting the animal aside, which is the stage he meant.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אלא שחטאת צריכה דעת בשעת הפרשה",
+      "en": "Ulla disagrees: a sin or guilt offering needs consent at separation and a burnt or peace offering does not, but at atonement all need consent.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "לדעת — יצא, שלא לדעת — לא יצא",
+      "en": "Another baraita covers all four offerings and says that without the owner's consent he has not fulfilled his duty, which challenges both Shmuel and Ulla.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מתנייתא אהדדי לא קשיין",
+      "en": "Rav Pappa: the baraitot do not conflict, one speaks of atonement and the other of separation; Shmuel and Ulla simply assign them in opposite ways and do disagree.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מאן דמסר מודעא אגיטא — מודעיה מודעא",
+      "en": "Rav Sheshet, on the Mishnah's coerced divorce: one who protested beforehand that he is giving a divorce document unwillingly has made a valid protest.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עד דמבטל ליה למודעיה",
+      "en": "Why is this not obvious? It teaches that even if he later agreed willingly, the protest stands unless he explicitly cancels it, as the Mishnah's wording 'until he says' shows.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שום היתומים — שלשים יום, ושום ההקדש — ששים יום",
+      "en": "Mishnah (perek 6): the appraisal of orphans' property is announced for thirty days and of consecrated property for sixty, in the morning and in the evening.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בשעת הוצאת פועלים ובשעת הכנסת פועלים",
+      "en": "Why morning and evening? Rav Yehuda in Rav's name: when workers leave and return, a would-be buyer can send them to inspect the property and ask them about it.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "שדה פלוני בסימניה ובמצריה, כך היא יפה",
+      "en": "A baraita gives the announcement: the field's markers and borders, its quality and its appraisal, and that it is sold to pay a wife's ketubah or a creditor.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "דאיכא דניחא ליה בבעל חוב",
+      "en": "Why mention the wife or creditor? Some prefer dealing with a creditor who accepts damaged coins, others with a wife who takes payment in small installments.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Consent for another's offering",
+    "cols": [
+      "Shmuel",
+      "Ulla"
+    ],
+    "rows": [
+      {
+        "label": "Sin and guilt offering",
+        "cells": [
+          "Consent needed at atonement; not stated for separation",
+          "Needed at separation and at atonement"
+        ]
+      },
+      {
+        "label": "Burnt and peace offering",
+        "cells": [
+          "Consent needed at separation",
+          "Not at separation; needed at atonement"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

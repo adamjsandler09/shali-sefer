@@ -1,0 +1,55 @@
+{
+  "ref": "Temurah 25b",
+  "summary": "The amud finishes the challenge to Rabbi Yochanan from the maidservant baraita, looks for Tannaitic disputes that could explain his rule, and records Rava's different account of his reason. It then explains a Mishnah ruling that a changed mind about a mother and her offspring has no effect, and starts a Mishnah on a substitute declared for two sacrifices, which continues on 26a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ואי אמרת: שיירו משוייר, עובר לאו ירך אמו הוא",
+      "en": "If a reserved fetus is separate from its mother, why would she acquire it, and the Gemara concludes this seems to refute Rabbi Yochanan, though the matter is not left there.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לימא אם שיירו משוייר תנאי היא",
+      "en": "The Gemara asks if this is a dispute among Tannaim, citing a baraita where Rabbi Yosei HaGelili says a child follows its mother, and the Sages say the master's words stand.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דכולי עלמא שיירו — משוייר",
+      "en": "Rabbi Yochanan: everyone agrees reserved means reserved, and the Sages rely on the verse that the woman and her children belong to her master.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "השוחט את החטאת ומצא בה בן ארבעה חי",
+      "en": "Two baraitot disagree on a live four-month fetus found in a slaughtered sin offering, one limiting its eating to male priests, one day and the inner court, the other permitting anyone, anywhere, at any time.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ולדי קדשים בהוייתן הן קדושים",
+      "en": "Rabbi Yochanan answers that this dispute is whether offspring are sanctified at birth or in the womb, or alternatively that the cases differ by whether consecration came before or after pregnancy.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אדם מתכפר בשבח הקדש",
+      "en": "Rava suggests Rabbi Yochanan's reason may instead be that one atones with the increase of a consecrated animal, but Rav Hamnuna rejects this, since his student Rabbi Elazar did not answer him with it.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "תוך כדי דיבור",
+      "en": "Rav Pappa: the Mishnah's ruling on the offspring being a peace offering is needed only where he changed his mind within the time of a short phrase.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרי זו תמורת עולה תמורת שלמים",
+      "en": "Mishnah: one who declares an animal the substitute of both a burnt offering and a peace offering makes it the substitute of the burnt offering (Rabbi Meir), and Rabbi Yosei says that if he meant both from the start his words stand, but if he changed his mind after saying burnt offering it is the substitute of the burnt offering.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

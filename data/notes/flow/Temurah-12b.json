@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 12b",
+  "summary": "The Gemara completes the list of rules in the Mishnah by naming its authorities: drawn water in a ritual bath (Rabbi Eliezer ben Yaakov, or by Rabba's reading Yosef ben Choni), the water of the red heifer (not Rabbi Shimon, with a long discussion of the order of dust and water), and a beit haperas (not Rabbi Eliezer). The amud ends as the Gemara asks how far a beit haperas extends according to the Rabbis, which continues on 13a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שהשאיבה מטהרת ברבייה ובהמשכה",
+      "en": "Rabbi Eliezer ben Yaakov holds that drawn water in a ritual bath is purified by a majority of fit water and by flowing in, so drawn water invalidates only by calculation.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מכלל דרבנן סברי דברבייה ובהמשכה לא",
+      "en": "This implies the Rabbis hold neither method purifies, which contradicts Rabbi Yochanan's ruling in the name of Ravin about a bath made of drawn water.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רבה לפי חשבון כלים",
+      "en": "Rabba instead reads 'by calculation' as the number of vessels poured in, following Yosef ben Choni, as a baraita on three log from two, three, four or five vessels shows.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "הקדים עפר למים פסול ורבי שמעון מכשיר",
+      "en": "Red heifer water: our Mishnah is not Rabbi Shimon, who validates it even if the ashes were put in before the water, as shown by a baraita about the sota's water.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי שמעון",
+      "en": "Rabbi Shimon's reason: the verse calls the red heifer's ashes 'dust', a verbal analogy to the sota, where the dust goes on top of the water, so the ideal order is water first.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "והכא מנלן תרי קראי כתיבי",
+      "en": "The Gemara asks how it follows that ashes first still works; two phrases are written, one suggesting ashes first and one suggesting water first, so the ideal order is not required.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מאי חזית דאמרת סיפיה דקרא דוקא",
+      "en": "The Mishnah's Tanna says the final phrase, water in a vessel, is the precise one; the Gemara objects the first phrase could be precise, and answers that the item that enables always goes on top, so water goes first.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ואין בית הפרס עושה בית הפרס",
+      "en": "Mishnah: one beit haperas does not create another; the Gemara notes this is not Rabbi Eliezer, who says that plowing from one into another field makes it a beit haperas.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבנן עד כמה כי אתא רב דימי",
+      "en": "The Gemara asks how far a beit haperas extends according to the Rabbis; the answer starts at the end of the amud and continues on 13a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

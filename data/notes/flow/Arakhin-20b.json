@@ -1,0 +1,67 @@
+{
+  "ref": "Arakhin 20b",
+  "summary": "The amud finishes the case of heirs paying a vower's assessment, explaining that once he stood in court his property was already pledged and the later assessment only reveals the amount. A new Mishnah distinguishes 'this bull is a burnt offering' from 'I must give this bull as a burnt offering' when the animal dies, and the Gemara limits it to a vow of the animal's value, defends that against a baraita, and relies on Rabbi Meir; the last discussion continues on 21a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אומדנא גלויי מילתא בעלמא הוא",
+      "en": "The Mishnah's repeated case teaches that if he stood in court, his property is already pledged, and the assessment, even after his death, only discloses the amount.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומת השור ונפל הבית — פטור מלשלם",
+      "en": "Mishnah: one who says 'this bull is a burnt offering' owes nothing if it dies, but one who says 'I must give this bull' must pay for it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כיון דאמר זה ומת — אינו חייב באחריותו",
+      "en": "Rabbi Chiyya bar Rav: the Mishnah's liability applies only if he vowed the bull's value; if he said 'this bull is upon me' he only meant to bring it and is not responsible if it dies.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מת או נגנב — חייב באחריותו",
+      "en": "But a baraita says that for 'this bull is upon me as a burnt offering' he is liable if it dies or is stolen, though the bull is consecrated.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מי אלימא ממתניתין, דאוקימנא דקאמר דמי",
+      "en": "The baraita is no stronger than the Mishnah, so it also means a vow of the bull's value.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "דמי שור עולה — השור חולין ואין מועלין בו",
+      "en": "But the baraita's last clause names 'value' and says the bull is then ordinary, which suggests the first clause did not say 'value'.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "יקדיש השור לדמיו",
+      "en": "Both speak of 'value': the first says 'let the bull be consecrated for its value', so he is liable; the second, 'when its value comes it will be consecrated'.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אדם מקדיש דבר שלא בא לעולם",
+      "en": "But a person cannot consecrate something not yet in the world; Rav replies this baraita follows Rabbi Meir, who says he can.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ואלא כמאן",
+      "en": "Another version has Rav Pappa ask Abaye whom the baraita follows and Abaye answers certainly Rabbi Meir; some say Rami bar Chama asked Rav Chisda.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "המשכיר בית לחברו ונתנגע",
+      "en": "Some teach this exchange on a different baraita, about a rented house afflicted with tzara'as, where the landlord must give a new house only after the priest has torn it down; this continues on 21a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

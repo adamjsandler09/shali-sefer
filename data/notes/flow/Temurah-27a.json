@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 27a",
+  "summary": "The amud completes Abaye's answer on the word 'in place of', adds refinements by Rava and Rabbi Ashi, and then raises a series of Abaye and Rav Ashi dilemmas about lashes when a person says it over mixed groups of blemished and unblemished animals, all left undecided. It ends by starting the dispute between Rabbi Yochanan and Reish Lakish over redeeming a blemished animal at a lower value, which continues into 27b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "גבי קדשי מזבח דעבדין תמורה — לישנא דאתפוסי הוא",
+      "en": "Abaye concludes that for altar animals, which make substitutes, 'in place of' means attachment, while for Temple-treasury property, which does not, it means redemption.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אפילו בקדשי מזבח משכחת לה לישנא דאחולי",
+      "en": "Rava: even with altar animals it can mean redemption, as when the sacred animal is blemished.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ידו אקודש — חול הוי",
+      "en": "Rabbi Ashi: even with a blemished animal it can mean either, according to where the speaker lays his hand: on the sacred animal it redeems, on the ordinary one it consecrates.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "שתי בהמות של קדש בעלות מום",
+      "en": "Abaye asks about two blemished sacred and two sound ordinary animals declared 'in place of' one another: is he flogged for attempting a substitute, or does a person not abandon what is permitted? Undecided.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שתי בהמות של קודש, ואחת מהן בעלת מום",
+      "en": "With mixed groups, is each pairing read as attachment or redemption, so that he is flogged for both? Undecided.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "שלש בהמות של קדש, ואחת מהן בעלת מום",
+      "en": "With three sound and one blemished against three sound ordinary animals, does the same reasoning hold? Undecided.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ארבע בהמות של קדש ואחת מהן בעלת מום",
+      "en": "Rav Ashi asks whether four animals mean he has become a proven transgressor and receives four sets of lashes; this is left undecided.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "יצא לחולין דבר תורה, וצריך לעשות דמים מדבריהם",
+      "en": "Rabbi Yochanan: a blemished consecrated animal is redeemed by Torah law even at lower value but one must add the difference rabbinically, while Reish Lakish says the difference is a Torah requirement.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי עסקינן? אי נימא אאונאה",
+      "en": "The Gemara asks what the dispute is about: it cannot be overcharging, since a Mishnah says consecrated items have none, so it examines a nullified sale.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

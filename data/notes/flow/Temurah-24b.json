@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 24b",
+  "summary": "A new chapter opens with a Mishnah on how a person may sidestep the firstborn's automatic gift to the priest by consecrating the unborn fetus as a burnt or peace offering, with the cases of twins and of an animal of unclear sex. The Gemara then examines Rav Yehuda's ruling on blemishing a firstborn in the womb and asks which clauses of the Mishnah speak of a sacred mother and which of an ordinary one. The amud ends on the case of the tumtum and androgynos, which continues on 25a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כיצד מערימין על הבכור",
+      "en": "Mishnah: a person may say of a pregnant animal's fetus, 'if male, a burnt offering; if female, a peace offering', and it takes effect according to what is born, so the firstborn is not given to the priest.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ילדה שני זכרים — אחד מהם יקרב עולה",
+      "en": "If it bears two males, one is offered and the other sold to someone obligated in a burnt offering, with its price ordinary; two females work the same way, and Rabban Shimon ben Gamliel says no sanctity applies to a tumtum or androgynos.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מותר להטיל מום בבכור קודם שיצא לאויר העולם",
+      "en": "Rav Yehuda: one may blemish a firstborn before it leaves the womb.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואת אמרת דמצית מפקעת ליה מקדושתה",
+      "en": "The Mishnah accepts a burnt offering but not a peace offering for a fetus, implying the fetus already carries firstborn sanctity, so how can blemishing remove it?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "בזמן הזה, דלא חזי להקרבה",
+      "en": "Rav Yehuda speaks of the present day when no offerings are brought, so there is no sanctity strong enough to bar it.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אי בזמן הזה, מאי למימרא",
+      "en": "If he means only today, what is the point? One might have decreed against it lest most of the head emerges and the blemish is then made.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מדאתי ביה לידי גיזה ועבודה",
+      "en": "The Gemara answers that even so it is better to permit it, since leaving it unblemished leads to shearing and working a sanctified animal.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "נקבה מי קא קדשה בבכורה",
+      "en": "A female is not sanctified as a firstborn, so the clause about a female peace offering must speak of an animal that is already consecrated.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי בהמה דהקדש, היאך דאקדיש עולה",
+      "en": "The two-males clause cannot be about a consecrated mother, since the second would then keep its mother's sanctity; so it speaks of an ordinary animal.",
+      "refTo": 2
+    }
+  ],
+  "machlokes": null
+}

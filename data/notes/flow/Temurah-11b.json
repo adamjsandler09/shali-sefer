@@ -1,0 +1,105 @@
+{
+  "ref": "Temurah 11b",
+  "summary": "A baraita derives from a verse the dispute over what happens when one consecrates a single limb (the sanctity stays in the limb according to Rabbi Meir and Rabbi Yehuda, and spreads to the whole animal according to Rabbi Yosei and Rabbi Shimon), and the Amoraim fix when even Rabbi Yehuda agrees it spreads, namely for a vital limb. Rava's open questions about birds, limbs consecrated for value, shearing and labor follow, and the amud closes with Abaye's question about slaughtering an animal whose fetus is non-sacred, which continues on the next amud.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "תנו רבנן יכול האומר רגלה של זו עולה תהא כולה עולה",
+      "en": "A baraita reads the verse to mean the limb is sacred but not the whole animal, and the limb cannot be redeemed; so the animal is sold for burnt offerings and its price is non-sacred except the price of the limb (Rabbi Meir and Rabbi Yehuda).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ורבי יוסי ורבי שמעון אומר מנין לאומר רגלה של זו עולה",
+      "en": "Rabbi Yosei and Rabbi Shimon read the words 'shall be sacred' as including the whole animal, so all of it becomes a burnt offering.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תמכר לצרכי עולות והא קמייתי בהמה מחוסרת אבר",
+      "en": "If it is sold for burnt offerings, the buyer brings an animal lacking a sanctified limb.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "באומר הרי עלי עולה בחייה",
+      "en": "Rava: the buyer is one who vowed a burnt offering of an animal with all the limbs its life depends on, and the consecrated limb is not one of those.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חסדא מודה רבי יהודה בדבר שעושה אותה טרפה",
+      "en": "Three Amoraim say when Rabbi Yehuda concedes that sanctity spreads: Rav Chisda, for a limb whose loss makes a tereifa; Rava, for one whose loss makes a neveila; Rav Sheshet, for one that kills it at once.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "איכא בינייהו טרפה חיה",
+      "en": "The Gemara explains the differences: Rav Chisda and Rava differ over whether a tereifa can live, and Rava and Rav Sheshet differ over Rabbi Elazar's ruling that an animal missing its thigh and socket is a neveila.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי אמר רבי נראין דברי רבי יהודה בדבר שאין הנשמה תלויה בו",
+      "en": "Rebbi says Rabbi Yehuda is right about a limb the life does not depend on and Rabbi Yosei about one it does, which implies Yosei disagrees even over vital limbs, against the Amoraim.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "לא חסורי מיחסרא והכי קתני",
+      "en": "The baraita is incomplete: Rabbi Yosei is right even in Rabbi Yehuda's eyes for a vital limb, since Rabbi Yehuda disagreed only about a limb the life does not depend on.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "בעי רבא בעוף מהו",
+      "en": "Rava asks whether a bird follows the same rule, since the verse says 'animal' but also 'offering'; unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הקדיש אבר לדמיו מהו דתיחות ליה קדושת הגוף",
+      "en": "Rava asks about a limb consecrated for its value: does the whole animal gain inherent sanctity? The proof from his own ruling about a male consecrated for value is rejected, since there the whole animal was consecrated; unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי מיניה אביי מרבא הקדיש חד אבר מהו בגיזה",
+      "en": "A Sage asks Rava whether a limb makes the animal forbidden to shear, and Rava's proof from a firstborn partly owned by a gentile is rejected; Abaye also asks about labor when only the skin is consecrated, and the Rabbinic ban on working an animal whose fetus is consecrated is brought, with the Gemara distinguishing labor from shearing.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה אביי מרב יוסף היא שלמים וולדה חולין ושחטה בפנים מהו",
+      "en": "Abaye asks Rav Yosef about an animal consecrated as a peace offering whose fetus is non-sacred and which is slaughtered inside the Temple courtyard; the discussion continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Consecrating one limb",
+    "cols": [
+      "Rabbi Meir and Rabbi Yehuda",
+      "Rabbi Yosei and Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Ordinary limb",
+        "cells": [
+          "Only the limb is sacred; animal sold, price of limb stays sacred",
+          "Whole animal becomes sacred"
+        ]
+      },
+      {
+        "label": "Vital limb",
+        "cells": [
+          "Sanctity spreads (as understood by the Amoraim)",
+          "Whole animal becomes sacred"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

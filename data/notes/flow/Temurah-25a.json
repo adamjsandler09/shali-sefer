@@ -1,0 +1,55 @@
+{
+  "ref": "Temurah 25a",
+  "summary": "The amud explains Rabban Shimon ben Gamliel's reasoning that the offspring of consecrated animals become sacred only at birth, and treats two doubts about the moment a firstborn emerges. A new Mishnah on designating a mother and her offspring as different offerings follows, and the Gemara begins testing Rabbi Yochanan's rule on a pregnant sin offering, which continues on 25b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ולדות קדשים בהוייתן הן קדושין",
+      "en": "Rabban Shimon ben Gamliel holds that offspring of consecrated animals become sacred only at birth, since otherwise the mother's sanctity would already have taken them.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אשר יבכר לה׳",
+      "en": "A baraita shows the Mishnah's Tanna holds that such offspring are sanctified in the womb: the verse allows consecrating a firstborn in the womb, and the word 'but' excludes the offspring of other sacrifices.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אמר על הבכור עם יציאת רובו עולה",
+      "en": "Rav Amram asks Rav Sheshet: if one says a firstborn will be a burnt offering when most of it emerges, is it a burnt offering or a firstborn?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אילפא: אמר על הלקט",
+      "en": "Rav Sheshet compares it to Ilfa's doubt about gleanings declared ownerless when most fall, and Abaye asks whose words are heard, the Master's or the student's.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "האומר ולדה של זו עולה, והיא שלמים",
+      "en": "Mishnah: saying the offspring is a burnt offering and the mother a peace offering stands; the reverse order makes the offspring a peace offering (Rabbi Meir), while Rabbi Yosei validates it if that was his intent from the start.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הפריש חטאת מעוברת וילדה",
+      "en": "Rabbi Yochanan: one who set aside a pregnant sin offering that then gave birth may atone with either, since a reserved fetus is reserved and not part of its mother.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מותיב רבי אלעזר",
+      "en": "Rabbi Elazar objects from the Mishnah's wording that the offspring is a peace offering; Rav Tavla answers that the text should read that the mother is a peace offering.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "האומר לשפחתו הרי את שפחה",
+      "en": "A baraita on a maidservant told she remains a slave while her unborn child is free is brought against him, and the Gemara starts explaining it as the view of Rabbi Meir.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

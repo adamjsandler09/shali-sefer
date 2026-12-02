@@ -1,0 +1,73 @@
+{
+  "ref": "Arakhin 21a",
+  "summary": "The amud finishes the discussion of the rented house baraita, explained by Rabbi Meir's view that one may consecrate what has not yet come into the world. A new Mishnah teaches that the court seizes property for valuations and for burnt and peace offerings, but not for sin or guilt offerings, and Rav Pappa gives exceptions each way. The amud then shows that an offering still needs the owner's consent, and starts an objection about vowing another person's sin offering that continues on 21b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הקדישו משכיר — הדר בו מעלה שכר להקדש",
+      "en": "The baraita on the rented house is corrected: if the landlord consecrated it, the tenant pays his rent to the Temple, since a renter cannot consecrate a house that is not his.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הקדישו משכיר, היכי דייר ביה? במעילה קאי",
+      "en": "If the house is consecrated, the tenant misuses it by living there, and the rent should leave consecration; how then is the rent consecrated?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לכשיבא שכרו יקדש",
+      "en": "The landlord said 'when the rent comes, let it be consecrated', but a person cannot consecrate what has not yet come into the world.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הא מני? רבי מאיר היא",
+      "en": "Rav Yehuda in Rav's name: the baraita follows Rabbi Meir, who says a person can consecrate what is not yet in the world; another version has Rav Pappa and Abaye say the same.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "חייבי ערכין — ממשכנין אותן",
+      "en": "Mishnah: the court seizes property for valuations and for burnt and peace offerings but not for sin and guilt offerings, and coerces the owner until he says 'I want to', as with a husband's divorce document.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פעמים שחייבי חטאות ממשכנין אותן",
+      "en": "Rav Pappa: sometimes the court seizes for a sin offering, namely a nazirite's, who may neglect it once his other offerings are brought, and does not seize for the burnt offering of a woman after childbirth.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מאי ניהו דאקדמיה קרא",
+      "en": "Is that because her burnt offering comes first in the verse? Rava says the verse order is only for reading, so the Gemara instead names the leper's burnt offering, which Rabbi Yishmael says holds up his purification like his sin and guilt offerings.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "מלמד שכופין אותו, יכול בעל כרחו",
+      "en": "A baraita reconciles coercion with the verse 'of his volition': the court coerces him until he says 'I want to'.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "עולה צריכה דעת",
+      "en": "Shmuel: a burnt offering needs the owner's consent, as the verse says 'of his volition'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דפריש ליה חבריה",
+      "en": "What does Shmuel add beyond the Mishnah? That even when another person set aside the animal for him, he must still consent.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "חטאתו ואשמו של פלוני עלי",
+      "en": "An objection from a baraita on one who vows to bring another person's sin or guilt offering is raised here and answered on 21b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

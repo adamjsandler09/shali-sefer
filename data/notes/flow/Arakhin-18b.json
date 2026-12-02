@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 18b",
+  "summary": "The amud finishes testing whether the Mishnah's age borders fit Rabbi Yehuda HaNasi, answering that the verses offset each other so the analogy is still needed, and explains Rabbi Eliezer's 'month and a day'. A baraita then lists years counted as full twelve-month periods, and Rav and Rav Yosef apply its words 'son and daughter' to different cases; the argument is resolved on 19a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "רבי אומר: אינו צריך",
+      "en": "Rabbi's rule that 'until' includes the end comes from a baraita on leaven at Passover, where he says 'first' and 'seventh' are included without a further verse.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבי, שקולי משקלי קראי",
+      "en": "Even Rabbi can hold the Mishnah: the verses for ages one month to five and five to twenty both mention the fifth year, so they offset each other and the verbal analogy is needed.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מנלן? איבעית אימא: שאני סימנים דגופו",
+      "en": "Side question: where do we learn that for a leper 'from his head to his feet' excludes the head and feet? Answer: by logic (the signs on the body differ from those on the head) or from 'as far as the priest can see'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עד שיהו יתירות על השנים חודש ויום אחד",
+      "en": "Rabbi Eliezer learns from 'and upward' in the census of the Levites, 'a month old and upward', that each age bracket begins only a month and a day after the stated age.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואימא כי התם, מה התם חד יומא",
+      "en": "Why not add only one day, like the census? Because then the verbal analogy would teach nothing, as the next bracket starts the day after the year is complete anyway.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "שנה האמורה בקדשים, שנה האמורה בבתי ערי חומה",
+      "en": "A baraita: the year of sacrificial animals, of houses in walled cities, the two years of an ancestral field, the six years of a Hebrew slave, and the years of a son and daughter are all counted from time to the same time, not by the calendar.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כבש בן שנתו, שנתו שלו, ולא של מנין עולם",
+      "en": "Each is derived from its verse: 'a sheep in its year' (its own year), 'its sale' for the walled house, 'the number of crops' for the field, and the word 'and' in 'and in the seventh' for the slave.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ושבבן ושבבת כולן מעת לעת. למאי הילכתא",
+      "en": "For which law does the baraita's 'son and daughter' count years in full?",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רב גידל אמר רב: לערכין",
+      "en": "Rav says it is for valuations, while Rav Yosef says it is for the chapter of Yotze Dofen in Niddah.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה אביי לרב יוסף: מי פליגיתו",
+      "en": "Abaye asks if they disagree; Rav Yosef says no, each said one thing, since Rav also rules that the whole chapter uses full years.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "מה הנך דכתיבא, אף הנך דכתיבא",
+      "en": "Why does Rav not say Yotze Dofen? Because the other years in the baraita are written in the Torah, so these should be too, which means valuations.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ואידך, אי סלקא דעתך דכתיבא",
+      "en": "Rav Yosef replies that if valuations were meant, the baraita would have said 'male and female', the Torah's words; this is on 19a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "What 'son and daughter' (full years) refers to",
+    "cols": [
+      "Rav",
+      "Rav Yosef"
+    ],
+    "rows": [
+      {
+        "label": "The baraita's 'son and daughter'",
+        "cells": [
+          "Valuations",
+          "Yotze Dofen chapter of Niddah"
+        ]
+      },
+      {
+        "label": "Is it a real dispute?",
+        "cells": [
+          "No, per Abaye's challenge",
+          "No, he says each spoke of one matter"
+        ]
+      }
+    ],
+    "ruling": [
+      "Both accept full years for the whole chapter",
+      "Both accept full years for the whole chapter"
+    ]
+  }
+}

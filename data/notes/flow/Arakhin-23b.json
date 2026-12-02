@@ -1,0 +1,112 @@
+{
+  "ref": "Arakhin 23b",
+  "summary": "The amud answers why Abaye's advice to Rav Huna worked despite the rule that a guarantor of a ketubah is not liable, and records the dispute on when a guarantor or kablan is bound. It then adds the case of buyers, a Mishnah on consecrated property carrying a ketubah and a debt, and begins the Mishnah on what the treasurer must leave a debtor (food, clothes, bed, tools), whose source verse continues on 24a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "קבלן הוה",
+      "en": "Moshe bar Atzri was a kablan, one who takes full responsibility, but this works only if a kablan is bound even when the debtor has no property.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אבא לגביה בריה שעבודי משעבד נפשיה",
+      "en": "Alternatively Rav Huna once owned property that was ruined, or a father binds himself for his son even if the son has nothing.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ערב דכתובה — דברי הכל לא משתעבד, קבלן דבעל חוב — דברי הכל משתעבד",
+      "en": "The rule: all agree a plain guarantor of a ketubah is not bound and a kablan for a creditor is; they disagree on a plain guarantor for a debt and a kablan for a ketubah, whether he is bound only if the debtor has property.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מצוה קעביד, ולא מידי חסריה",
+      "en": "The halakha: a guarantor is bound even when the debtor has no property, except a plain guarantor for a ketubah, who only did a mitzvah and lost nothing.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "דתנן תנן, דלא תנן לא תנן",
+      "en": "For a man who sold his property then divorced, must he vow before remarrying? The Sages of Neharde'a say that what the Mishnah says it says, so buyers are not covered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איהו הוא דאפסיד אנפשיה",
+      "en": "Rav Mesharshiyya explains the Neharde'a view: a buyer knows every husband may owe a ketubah, so he caused his own loss, and the guarantor also only did a mitzvah.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אלא הפודה פודה על מנת ליתן לאשה בכתובתה",
+      "en": "Mishnah: if one consecrated property owing a ketubah and a debt, neither collects from the Temple; someone redeems the property in order to pay the wife and creditor, adding a dinar if the debt exceeds its value.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שלא יאמרו הקדש יוצא בלא פדיון",
+      "en": "Why does the Mishnah say the property is redeemed? Rabbi Abbahu: so that people will not say consecrated property leaves holiness without redemption.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "עד פלגא",
+      "en": "The Mishnah disagrees with Rabban Shimon ben Gamliel, who allows this redemption only if the debt matches the property; the Rabbis allow it down to a property worth half the debt, per Rav Sheshet.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "נותנין לו מזון שלשים יום, וכסות שנים עשר חדש",
+      "en": "Mishnah: even when the court seizes property for valuations, the treasurer leaves the debtor thirty days of food, twelve months of clothes, a made bed, sandals and tefillin, but nothing for his wife and children.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נותן לו שני כלי אומנות מכל מין ומין",
+      "en": "A craftsman keeps two tools of each kind, a carpenter two adzes and two saws, and Rabbi Eliezer lets a farmer keep his oxen and a donkey driver his donkey; if he has many of one tool, he keeps two of it and all of the scarce one.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא? דאמר קרא",
+      "en": "The Gemara asks for the source of leaving him these items, and begins the verse on 24a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "When a guarantor or kablan is bound",
+    "cols": [
+      "One Sage",
+      "Another Sage"
+    ],
+    "rows": [
+      {
+        "label": "Plain guarantor of a debt",
+        "cells": [
+          "Bound only if the debtor has property",
+          "Bound even if he has none"
+        ]
+      },
+      {
+        "label": "Kablan of a ketubah",
+        "cells": [
+          "Bound only if the husband has property",
+          "Bound even if he has none"
+        ]
+      },
+      {
+        "label": "Plain guarantor of a ketubah",
+        "cells": [
+          "Not bound (all agree)",
+          "Not bound (all agree)"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not the halakha",
+      "Halakha: bound even without property, except a plain ketubah guarantor"
+    ]
+  }
+}

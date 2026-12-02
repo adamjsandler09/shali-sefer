@@ -1,0 +1,93 @@
+{
+  "ref": "Temurah 11a",
+  "summary": "Continuing the question of whether a fetus can be consecrated in its mother's womb, Rabbi Zeira reads the Mishnah so that it avoids the problem, and the Gemara defends bar Padda's view that a fetus cannot, using baraitot on a living fetus found in a slaughtered sin offering and on Rabbi Eliezer's list of unfit animals. It then turns to the Mishnah's Rabbi Yosei, whose claim that consecrating one limb consecrates the whole animal carries over to the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הכי קאמר מקדישין איברין וממירין בהן",
+      "en": "Rabbi Zeira reads the Mishnah this way: consecrating a limb sanctifies the whole animal, so substitution works; non-sacred limbs cannot be substituted; and fetuses consecrated in the womb cannot be substituted while still inside.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בולדי קדשים במעי אמן הוא דלא עבדין תמורה",
+      "en": "Rabbi Yirmeya objects that this implies offspring outside the womb do make a substitute, yet the next Mishnah says offspring do not; Rabbi Zeira answers that the Mishnah follows Rabbi Yehuda, who says they do.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי רבי יהודה אברין מי קדשי",
+      "en": "But Rabbi Yehuda does not hold that consecrating one limb sanctifies the whole animal, so how can the Mishnah follow him?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הכא במאי עסקינן בדבר העושה אותה טרפה",
+      "en": "The case is a limb whose removal would make the animal a tereifa; even Rabbi Yehuda agrees that sanctity spreads from such a limb, so bar Padda is not refuted.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "לימא כתנאי השוחט את החטאת ומצא בה בן ארבע חי",
+      "en": "Is the dispute between bar Padda and Rabbi Yochanan a dispute of tannaim? One baraita treats a living fetus found in a slaughtered sin offering as a sin offering, another treats it as non-sacred and edible anywhere.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא הני תנאי בהא קא מיפלגי",
+      "en": "No: they argue about an animal consecrated first and pregnant later, namely whether offspring are sacred only once born; or it is one tanna, and the two cases are consecration before versus after pregnancy.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תניא רבי אליעזר אומר כלאים וטרפה ויוצא דופן",
+      "en": "Rabbi Eliezer: a crossbreed, tereifa, animal born by caesarean section, tumtum and androgynos are neither sacred as substitutes nor able to make a substitute, as Shmuel explains.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאחר שאינן קדושין היאך מקדישין",
+      "en": "Rabbi Meir asks how they could ever make a substitute if they are not sacred, and answers that they can be sacred in limited cases, such as an animal consecrated before it became a tereifa; this seems to show a fetus can be consecrated, against bar Padda.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמרי בתם במעי תמימה אפילו בר פדא נמי מודי",
+      "en": "Answer: for an unblemished fetus in an unblemished mother even bar Padda agrees it is sacred; they differ only when the mother is blemished, bar Padda saying the fetus follows its mother and Rabbi Yochanan saying it is a separate animal, and Abaye agrees.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי יוסי והלא במוקדשין האומר רגלה של זו",
+      "en": "Back to the Mishnah: Rabbi Yosei says that, as with consecration, where naming a leg makes the whole animal a burnt offering, one should be able to substitute a limb.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Fetus in a blemished mother",
+    "cols": [
+      "Bar Padda",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Unblemished fetus, unblemished mother",
+        "cells": [
+          "Sacred (conceded)",
+          "Sacred"
+        ]
+      },
+      {
+        "label": "Unblemished fetus, blemished mother",
+        "cells": [
+          "Not sacred: follows its mother",
+          "Sacred: a separate animal"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

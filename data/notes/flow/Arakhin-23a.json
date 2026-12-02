@@ -1,0 +1,112 @@
+{
+  "ref": "Arakhin 23a",
+  "summary": "The amud opens with a Mishnah: one who consecrated all his property while owing his wife a ketubah, and then divorces her, may be required to vow off benefit from her, to stop him taking her back after she collects from the Temple. The Gemara asks what Rabbi Eliezer and Rabbi Yehoshua dispute, and ties it to Beit Shammai and Beit Hillel; it then tells of Rav Huna son of Moshe bar Atzri, a guarantor's son, and the discussion of Abaye's advice continues on 23b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כשיגרשנה ידור הנאה, רבי יהושע אומר: אינו צריך",
+      "en": "Mishnah: one who consecrated his property while owing his wife a ketubah must, says Rabbi Eliezer, vow off benefit from her when he divorces her; Rabbi Yehoshua says he need not; Rabban Shimon ben Gamliel says the same for the guarantor of the ketubah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אין אדם עושה קינוניא על ההקדש",
+      "en": "What do they dispute? Rabbi Eliezer fears collusion against the Temple (divorcing, collecting, and remarrying), and Rabbi Yehoshua says no one does that.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אין אדם חוטא ולא לו",
+      "en": "Rav Huna says a deathbed statement of a debt against consecrated property is believed; the Gemara says the dispute is only about a healthy man, since a dying man gains nothing from sinning.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "והכא בנדר שהודר ברבים קמיפלגי",
+      "en": "Another explanation: all agree that collusion is possible, but they dispute whether a public vow can be annulled; or, in a third version, a vow taken 'with the consent of the public'.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ותו, רבי יהושע אומר",
+      "en": "But Ameimar's rule on public vows could then be a dispute of Tannaim, and Rabbi Yehoshua should have said the vow is 'ineffective' rather than 'unnecessary'.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אלא הכא בשאלה דהקדש קמיפלגי",
+      "en": "Rather, they dispute whether a vow of consecration can be annulled: Rabbi Eliezer says it cannot, so collusion is a risk, while Rabbi Yehoshua says it can.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הקדש טעות הקדש, ובית הלל אומרים: הקדש טעות אינו הקדש",
+      "en": "A baraita has Rabbi Elazar son of Rabbi Shimon say the two views follow Beit Shammai, for whom a mistaken consecration stands, and Beit Hillel, for whom it does not.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "דליגרש לדביתהו ותיתבע כתובתה מאבוה",
+      "en": "Moshe bar Atzri guaranteed his daughter-in-law's ketubah and his scholar son Rav Huna was poor; Abaye suggests he divorce his wife so she collects from the father.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והאנן ידור הנאה תנן",
+      "en": "Rava objects that the Mishnah makes him vow off benefit and so he could not remarry her; Abaye says he can divorce outside court, and it turned out Rav Huna was a priest.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "איזהו רשע ערום",
+      "en": "Did Abaye say this? He calls a wicked schemer one who advises selling property as Rabban Shimon ben Gamliel allows.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "בריה שאני, וצורבא מרבנן שאני",
+      "en": "A son is different since a father forgives, and a Torah scholar is different since helping him keep learning is proper.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "דערב דכתובה לא משתעבד",
+      "en": "The Gemara asks why Abaye's advice works at all if a guarantor for a ketubah is not liable to pay.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Consecrating property while owing a ketubah",
+    "cols": [
+      "Rabbi Eliezer",
+      "Rabbi Yehoshua"
+    ],
+    "rows": [
+      {
+        "label": "Divorce after consecrating",
+        "cells": [
+          "He must vow off benefit from her",
+          "He need not"
+        ]
+      },
+      {
+        "label": "Reason (one view)",
+        "cells": [
+          "People collude against the Temple; no annulment of consecration",
+          "Collusion not feared; a vow of consecration can be annulled"
+        ]
+      },
+      {
+        "label": "Beit Shammai / Hillel parallel",
+        "cells": [
+          "Beit Shammai",
+          "Beit Hillel"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

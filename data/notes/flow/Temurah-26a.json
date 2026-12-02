@@ -1,0 +1,55 @@
+{
+  "ref": "Temurah 26a",
+  "summary": "The amud explains the dispute of Rabbi Meir and Rabbi Yosei over declaring an animal the substitute of both a burnt and a peace offering, limiting it to wording like the Mishnah's. A run of baraitot on an animal half consecrated for one offering and half for another then clarifies how each Tanna treats them, and the amud ends with Rabbi Yochanan's rule on a half-owned animal, which continues on 26b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "תפוס לשון ראשון",
+      "en": "Rabbi Yochanan: if one says 'let this take effect' and then 'let that take effect', all agree the first wording governs, and if he says one takes effect only if the other did, both are holy.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תמורת עולה תמורת שלמים",
+      "en": "The dispute applies only to the Mishnah's wording: Rabbi Meir treats it as two successive declarations, so the first holds, while Rabbi Yosei says that had he said 'and' it would be holy but not offered, so he teaches otherwise.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "חציה תמורת עולה וחציה תמורת שלמים",
+      "en": "A baraita on an animal declared half a burnt-offering substitute and half a peace-offering substitute: Rabbi Meir offers all of it as a burnt offering; the Sages let it graze until blemished, then sell it and bring each offering from half the price.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבי יוסי היינו רבנן",
+      "en": "Rabbi Yosei's view matches the Sages', so why is it listed separately? The Gemara says the entire baraita is Rabbi Yosei's.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "בהמה, חציה עולה וחציה חטאת",
+      "en": "A second baraita on half burnt offering and half sin offering: Rabbi Meir says it is all offered as a burnt offering, Rabbi Yosei says it must die, and both agree it dies when he said half sin offering first.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שוין — מני? רבי מאיר",
+      "en": "Since Rabbi Meir plainly concedes this, the Gemara asks why it is stated, and answers that otherwise one might think Rabbi Meir's reason is that a mixed sin offering is offered, not that the first wording governs.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "קדושה, ואינה קריבה, עושה תמורה",
+      "en": "A third baraita says an animal that is half burnt and half peace offering is consecrated but not offered, and its substitute is the same; this is Rabbi Yosei, and the substitute is mentioned so we do not think the substitute is offered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בהמה של שני שותפים, הקדיש חציה",
+      "en": "Rabbi Yochanan: if a partner consecrated his half and then bought and consecrated the other half, the animal is holy but not offered and its substitute follows suit.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

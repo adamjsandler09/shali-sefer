@@ -1,0 +1,109 @@
+{
+  "ref": "Arakhin 22a",
+  "summary": "The amud begins with a baraita disputing how many days the appraisal of orphans' and consecrated property is proclaimed, and with Avimi's reconciliation of thirty days of consecutive proclamation with sixty days of twice-weekly proclamation. It then asks when the court may sell orphans' property to pay debts, in a dispute between Rav Asi and Rabbi Yochanan, tested against the Mishnah and several baraitot, and ends with Rav Nachman's practice and the Land of Israel's ruling that the court collects when the father died excommunicated.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שום היתומים שלשים יום, ושום ההקדש ששים יום, דברי רבי מאיר",
+      "en": "A baraita: Rabbi Meir says thirty days for orphans and sixty for consecrated property; Rabbi Yehuda says sixty and ninety; the Rabbis say sixty for both; Rav Chisda quotes Avimi that for orphans the halakha is sixty.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בא להכריז רצופים — שלשים",
+      "en": "If Avimi follows Rabbi Meir, who says thirty, how can he say sixty? Avimi explains that thirty is for consecutive days, and sixty when announced only on Mondays and Thursdays, when people hear about it.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אין נזקקין לנכסי יתומים, אלא אם כן היתה רבית אוכלת בהן",
+      "en": "Rav Asi: the court does not sell orphans' property unless interest is eating it up; Rabbi Yochanan adds a debt with interest or a wife's ketubah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דהא תקינו ליה רבנן מעשה ידיה",
+      "en": "Why does Rav Asi leave out the ketubah? Because the orphans have the widow's earnings in return for her sustenance, so there is no loss; Rabbi Yochanan answers that sometimes her earnings do not suffice.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אילימא בבעל חוב גוי, מי ציית",
+      "en": "What case does the Mishnah's thirty days of proclamation describe? A gentile creditor will not wait, a Jewish creditor may not take interest, and without interest Rav Asi would not sell.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "התובעת כתובתה בבית דין אין לה מזונות",
+      "en": "Rabbi Yochanan puts the Mishnah on a ketubah claimed in court, after which she loses her sustenance, so there is no urgency but the court continues once started.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "שקיבל עליו לדון בדיני ישראל",
+      "en": "For Rav Asi the creditor is a gentile who accepted Jewish law on waiting and payment, but not on interest.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אין נפרעין מנכסי יתומים אלא מן הזיבורית",
+      "en": "The same objection arises from the Mishnah in Gittin that debts collect from orphans only from the poorest land; Rabbi Yochanan answers that this is Rabbi Meir, who says a ketubah is paid from middling land.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "על מנת ליתן לאשה כתובתה ולבעל חוב חובו",
+      "en": "The baraita announces a sale to pay a wife's ketubah too, which Rav Asi cannot explain; the answer is that the debtor admitted he had not paid, which also resolves the earlier cases without a gentile.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "משום חינא מתנינן לה",
+      "en": "Mareimar collected a divorcee's ketubah from orphans and Ravina objected from Rabbi Yochanan's reason; Ameimar says Rabbi Yochanan's rule is for favor, to help women marry, so it covers divorcees too.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "פריעת בעל חוב מצוה, ויתמי לא בני מיעבד מצוה נינהו",
+      "en": "Rav Nachman first would not seize orphans' property, until Rav's saying that orphans who consume what is not theirs should follow their parent; Rav Pappa says paying a creditor is a mitzvah that orphans are not bound by, while Rav Huna son of Rav Yehoshua says the father may have given the creditor collateral.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "והלכתא כרב הונא בריה דרב יהושע",
+      "en": "The difference between them is when the debtor admits or died excommunicated; they sent from Eretz Yisrael that the court collects for one excommunicated, and the halakha follows Rav Huna son of Rav Yehoshua.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Days of proclamation before a sale",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Yehuda",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Orphans' property",
+        "cells": [
+          "30 days",
+          "60 days",
+          "60 days"
+        ]
+      },
+      {
+        "label": "Consecrated property",
+        "cells": [
+          "60 days",
+          "90 days",
+          "60 days"
+        ]
+      }
+    ],
+    "ruling": [
+      "Avimi: orphans' sale is 60 days if announced twice a week, 30 if consecutive",
+      "Not stated on this amud",
+      "Avimi's ruling for orphans matches 60 days"
+    ]
+  }
+}

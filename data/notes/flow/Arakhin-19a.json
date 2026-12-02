@@ -1,0 +1,99 @@
+{
+  "ref": "Arakhin 19a",
+  "summary": "The amud finishes Rav Yosef's answer about the baraita's 'son and daughter', asks why an old woman's valuation drops more than an old man's, and closes the fourth perek. The fifth perek opens with a Mishnah on one who vows his own weight (the case of the mother of Yirmatya, and a vow of a forearm), and the Gemara explains in what material the weight is paid and then debates how one who vows his height pays; the question of 'my stature' runs into 19b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "שבזכר ושבנקבה מיבעי ליה",
+      "en": "Rav Yosef: if the baraita spoke of valuations it should have said 'male and female', the Torah's words, not 'son and daughter'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומאי שנא נקבה, דכי מיזקנא קיימא אתילתא",
+      "en": "Why does an old woman's valuation fall to a third of her earlier one while an old man's does not? Chizkiyah cites a saying: an old man at home is a burden, an old woman at home is a treasure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האומר משקלי עלי נותן משקלו",
+      "en": "Mishnah (perek 5): one who vows his weight pays it in the metal he named, silver or gold; the mother of Yirmatya vowed her daughter's weight and paid it in gold; for 'my forearm', Rabbi Yehuda has the arm's displacement in a water barrel filled with weighed meat, while Rabbi Yosei says the arm is just estimated.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי אם כסף כסף אם זהב זהב",
+      "en": "What does 'silver if silver' teach? Rav Yehuda: it applies when he named the metal, so if he did not, he may pay in any material.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "באתרא דתקלי כופרא — פטר נפשיה",
+      "en": "Rachava and Rav Pappa add that where pitch or onions are sold by weight, one may fulfill the vow with them, even if a few extra are thrown in.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מעשה באמה של ירמטיא וכו׳. מעשה לסתור",
+      "en": "But Yirmatya's mother did not specify yet paid in gold, which seems to contradict the Mishnah's ruling.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "חסורי מחסרא והכי קתני",
+      "en": "The Mishnah is incomplete: a distinguished person pays according to his honor even without naming a metal, and Yirmatya's mother was such a person.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "האומר קומתי עלי נותן שרביט שאינו נכפף",
+      "en": "Rav Yehuda: one who vows 'my height' gives a rod that does not bend, while 'my full height' allows a bendable one.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: קומתי עלי, מלא קומתי עלי",
+      "en": "A baraita says both phrases require an unbending rod.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "הוא דאמר כרבי עקיבא, דדייק לישנא יתירא",
+      "en": "Rav Yehuda follows Rabbi Akiva, who infers meaning from extra words, as in the sale of a house with its pit, where 'depth and height' adds the right of access; so 'full' adds a meaning here too.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: עומדי מהו",
+      "en": "If one says 'my stature', what is the rule? This is left open and continues on 19b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Vowing the weight of a forearm",
+    "cols": [
+      "Rabbi Yehuda",
+      "Rabbi Yosei"
+    ],
+    "rows": [
+      {
+        "label": "How to fix the weight",
+        "cells": [
+          "Measure by water displaced",
+          "Estimate what the arm would weigh"
+        ]
+      },
+      {
+        "label": "Objection raised",
+        "cells": [
+          "None stated in the Mishnah",
+          "Meat and bone cannot be matched exactly"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

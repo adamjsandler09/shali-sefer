@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 18a",
+  "summary": "The amud finishes the baraita on a witness who is fit at the beginning and end, then explains the Mishnah's cases of a poor leper whose father is dying or whose ship is at sea. It then learns the Mishnah on how a person's age and sex fix his valuation, with the age counted at the time of the vow, and the next Mishnah on the age borders (the thirtieth day, fifth and twentieth years), asking whether it fits Rabbi Yehuda HaNasi; this continues on 18b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "זה הכלל: כל שתחילתו וסופו בכשרות — כשר",
+      "en": "The baraita concludes that a witness fit at the start and at the end is fit, even if disqualified in between, so a witness need not be fit throughout.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בראייה והגדה תלא רחמנא מילתא",
+      "en": "Testimony is different: the verse ties it to seeing and then telling, and both were valid here; 'and he is a witness' is still needed for another teaching.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ראה סיאה של בני אדם עומדין, ועידיו ביניהן",
+      "en": "A baraita: one who adjures a whole crowd, his witnesses among it, does not single them out so they bring no offering for a false oath, while one who adjures 'whoever knows testimony for me' has singled them out and they do.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אביו מת והניח לו ריבוא — עשיר הוא",
+      "en": "If the leper's father already died and left him ten thousand, he is rich, so why does the Mishnah call him poor for his offerings?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כשהיה אביו גוסס",
+      "en": "Rabbi Abbahu: the father is dying but not yet dead; one might have thought most dying people die, so the son is already rich, but he stays poor until his father actually dies.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ספינתו בים ובאה לו בריבואות, עשיר הוא",
+      "en": "If his ship at sea is bringing him ten thousand, he is rich.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שכירות אינה משתלמת אלא לבסוף",
+      "en": "Rav Chisda: the ship is rented to others, and the rent is paid only at the end of the term.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "רבי אליעזר היא, דתנן",
+      "en": "And the ship itself is not counted because the Mishnah follows Rabbi Eliezer, who lets a person keep the tools of his trade, such as a farmer's oxen or a driver's donkey.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ילד שהעריך זקן — נותן ערך זקן",
+      "en": "Mishnah: the age sum follows the one valued, so a youth valuing an elder pays the elder's rate, a woman valuing a man pays a man's rate, and the age counts at the time of the vow even if the person later passes age five or twenty.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אינו נותן אלא בזמן הערך",
+      "en": "A baraita compares vows of valuation and of assessment, but the verse 'according to your valuation it shall stand' shows a valuation is paid by the age at the time of the vow, not at the time of payment.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "שנת חמש ושנת עשרים כלמטה מהם",
+      "en": "Mishnah: day thirty, the fifth year and the twentieth year count with the period before them, learned from 'sixty years and upward' by a verbal analogy on 'year'; Rabbi Eliezer says only after a month and a day beyond the age.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לימא מתניתין דלא כרבי, דאי רבי — האמר",
+      "en": "The Gemara first notes the analogy is free (the word 'year' is extra), then asks whether the Mishnah contradicts Rabbi Yehuda HaNasi, who says 'until' includes the end; this is answered on 18b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "When a child moves up an age bracket",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Day 30, year 5, year 20 themselves",
+        "cells": [
+          "Count with the lower bracket",
+          "Count with the lower bracket"
+        ]
+      },
+      {
+        "label": "When the higher rate begins",
+        "cells": [
+          "Once past that day or year (inferred)",
+          "After a month and a day beyond"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

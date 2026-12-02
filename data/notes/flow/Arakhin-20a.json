@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 20a",
+  "summary": "The amud completes Rava's questions about repeated assessments and then learns the Mishnah on where valuations are stricter than vows of assessment, mainly whether the heirs pay if the vower dies. It then covers a vow on a limb or a half (a limb on which life depends counts as the whole person) and a valuation of a vessel, where Rabbi Meir holds that a person does not speak in vain.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בחד זימנא אמדינן ליה",
+      "en": "Rava's further questions: if one vows his assessment twice in a row, or 'twice' at once, or was assessed by a court of ten without a vow, do we assess him once or twice, and is an assessment made with no intent enough?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמדוהו מאליו — נחית לאומדנא",
+      "en": "One may resolve the last question from the Mishnah that heirs do not pay a vowed assessment of a dead man, but this is rejected, since there is a difference between a man who was already assessed and one who vowed and died unassessed.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חומר בערכין מבנדרים, כיצד",
+      "en": "Mishnah: valuations are stricter than assessments in that if one vows his valuation and dies his heirs pay, but not for his assessment, since there is no value for the dead.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זה הכלל: דבר שהנשמה תלויה בו — נותן ערך כולו",
+      "en": "Mishnah: one who vows the valuation of a hand or leg has said nothing, but of a head or liver pays his whole valuation, as with a half-valuation versus the valuation of half of him.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שהנדרים חלין על בהמה חיה ועוף",
+      "en": "A baraita names where vows of assessment are stricter: they take effect on animals and birds, and a poor vower is not reduced by affordability, whereas valuations do neither.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מלוה על פה גובה מן היורשין",
+      "en": "Does the heirs' payment show that an oral loan is collected from heirs? No, since a valuation is a loan written in the Torah, or the vower already stood in court, while an assessment still lacks its court appraisal.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "לא אמר כלום לרבנן, ונותן דמיה לרבי מאיר",
+      "en": "Rav Giddel in Rav's name: one who vows a limb's valuation owes nothing according to the Rabbis, but pays its assessment according to Rabbi Meir, as with a vessel.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "זה הכלל: דבר שהנשמה תלויה בו, לאתויי מן הארכובה ולמעלה",
+      "en": "The valuation of a head or liver gives the whole person's value because the verse says 'living people', and 'this is the rule' also adds a leg from the knee up, which life depends on.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לוקה ונותן ערך שלם",
+      "en": "A baraita: 'half my valuation' pays half, but Rabbi Yosei son of Rabbi Yehuda says he is flogged and pays the full amount; Rav Pappa says this is a decree lest it be confused with the valuation of half of him.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "נותן דמי כולו, מאי טעמא",
+      "en": "For an assessment of half of him, why pay in full when the 'living people' rule is written about valuations? The verse pairs the vow of assessment with valuation, so they follow the same rule.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אין אדם מוציא דבריו לבטלה",
+      "en": "About a vessel, Rabbi Meir says half its valuation means half its assessment, and the Rabbis say nothing; Rava and Abaye explain the Rabbis agree with Rabbi Meir that people do not speak in vain, but also with Rabbi Shimon that donating half a vessel is not the usual way.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מאי ניהו? שעמד בדין",
+      "en": "The Mishnah's ruling that heirs pay for 'the valuation of so-and-so' is explained as the case where he already stood in court, repeated to teach that heirs pay for an assessment of so-and-so if the vower dies.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": {
+    "title": "Valuation of a vessel or limb",
+    "cols": [
+      "Rabbi Meir",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Valuation of a limb or a whole vessel",
+        "cells": [
+          "Pays its assessment (no one speaks in vain)",
+          "Limb: said nothing; vessel: pays its assessment"
+        ]
+      },
+      {
+        "label": "Half the valuation of a vessel",
+        "cells": [
+          "Pays half its assessment",
+          "Said nothing (not a usual way to donate)"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

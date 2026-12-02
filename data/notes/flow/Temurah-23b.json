@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 23b",
+  "summary": "The amud finishes answering the Yom Kippur goats challenge, then meets two Mishnayos on lost sin offerings and lost sin-offering money that seem to refute both Rav Huna and Rabbi Abba, and answers that they state only the clear-cut case. Rabbi Ami's rule on two sums of guarantee money is then examined, and the Gemara concludes it is needed only for Rabbi Shimon, a point that continues into 24a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא, רבי היא",
+      "en": "The Yom Kippur Mishnah is not stated according to the Rabbis; it follows Rabbi, so the earlier objection falls away.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תנן: המפריש חטאת ואבדה, והקריב אחרת תחתיה",
+      "en": "A Mishnah says that if the replacement was offered the original dies, implying that if it was not offered the original grazes whichever animal was used for atonement, which would refute both Rav Huna and Rabbi Abba.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מילתא דפסיקא ליה קתני",
+      "en": "The Mishnah teaches only the clear-cut case, where the replacement was already offered, and does not address the unsettled cases.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "המפריש מעות לחטאת, ואבדו",
+      "en": "A Mishnah on lost sin-offering money says that if atonement came from both sums together the rest goes to freewill offerings, implying that from one sum alone the other goes to the Dead Sea regardless of the circumstances, which again seems to refute both.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הכא נמי: מילתא דפסיקא ליה קתני",
+      "en": "The same answer applies: the Mishnah states only the clear-cut case.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי אמי: המפריש שני ציבורי מעות לאחריות",
+      "en": "Rabbi Ami: if a person sets aside two piles of money as a guarantee against loss, he atones with one and the other falls to freewill offerings.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אליבא דמאן",
+      "en": "Whose view is this? Rabbi would say it is obvious, since he requires the lost case, and the Rabbis would say so a fortiori, since they free even money replacing a lost sum.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אליבא דרבי שמעון איצטריכא ליה",
+      "en": "It is needed for Rabbi Shimon, to show that he too sends such surplus money to freewill offerings.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ומי מצית אמרת דלית ליה נדבה לרבי שמעון",
+      "en": "But how could one think Rabbi Shimon rejects freewill offerings? A baraita on the thirteen Temple collection horns, with Rabbi Nechemya or Rabbi Shimon citing Yehoyada's teaching, shows he accepts surplus sin-offering money for burnt offerings.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אית ליה נדבה לרבי שמעון בחד סידרא",
+      "en": "The Gemara answers that one might still have thought Rabbi Shimon accepts this only within a single row of money, and Rabbi Ami teaches that the rule goes further.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 19b",
+  "summary": "The amud leaves the questions on 'my width, thickness or girth' unresolved, then details Rabbi Yehuda and Rabbi Yosei's argument on measuring a vowed forearm or leg, and shows that 'hand' and 'leg' in vows follow ordinary speech even where the Torah uses them differently. A new Mishnah says one who vows the assessment of his forearm pays the difference in his worth with and without it, and the Gemara asks how that is assessed and raises Rava's questions on repeated assessments; the amud ends mid-question.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מהו? תיקו",
+      "en": "If one vows his width, sitting, thickness or girth, what is the rule? These questions are left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומכניס ביד עד האציל, וברגל עד הארכובה",
+      "en": "A baraita: Rabbi Yehuda has one measure an arm to the elbow or a leg to the knee in a water barrel and fill it with weighed donkey flesh, bone and sinew, the donkey being only a hint from 'whose flesh is as the flesh of donkeys'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עד שאומדין, ימודו את היד",
+      "en": "Rabbi Yosei objects that flesh cannot be matched exactly; Rabbi Yehuda says we estimate, to which Rabbi Yosei says to estimate the arm directly, and Rabbi Yehuda holds that we do the most precise thing possible.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "קידוש ידים ורגלים במקדש עד הפרק",
+      "en": "Rabbi Yehuda calls the hand up to the elbow, but a baraita says the priests wash their hands up to the wrist.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "בנדרים הלך אחר לשון בני אדם",
+      "en": "In vows we follow ordinary speech, in which 'hand' reaches the elbow; the wrist rule for the Temple washing is a received tradition, and elsewhere the Torah's 'hand' includes the upper arm, as in tefillin.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "פרט לבעלי קבין",
+      "en": "Likewise 'regel' in vows means up to the knee, but for pilgrimage the verse 'regalim' excludes those with artificial legs, so it means the foot.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "חלצה מן הארכובה ולמטה — חליצתה כשרה",
+      "en": "And in chalitza a loosening anywhere below the knee is valid, which also suggests regel includes the leg.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "מעל, ולא מעל דמעל",
+      "en": "There the verse says 'from upon his foot', which includes the area just above the foot to the knee; Rav Pappa and Rav Ashi then discuss whether the ankle bone is part of the foot.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "שמין אותו כמה הוא שוה ביד ובלא יד",
+      "en": "Mishnah: one who vows the assessment of his forearm pays the difference in his worth with and without it, a stringency of vows of assessment over valuations, where the vow is void.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היכי שיימינן ליה? אמר רבא",
+      "en": "How is he assessed? Rava: as in damages; Abaye objects that a whole man is worth more than a maimed one, and says instead assess a slave with both hands against one whose one hand is reserved to a first owner.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "בעי רבא: אמדוהו אומד של נזקין",
+      "en": "Rava asks: if the court already assessed him for damages and he then vows his assessment, is that assessment enough, or does a vow need a court of ten?",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "אמר: דמי עלי, ולא אמדוהו",
+      "en": "Rava adds further cases of vowing twice, once assessed and once not assessed yet; the answers are not completed on this amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Measuring the weight of a vowed forearm",
+    "cols": [
+      "Rabbi Yehuda",
+      "Rabbi Yosei"
+    ],
+    "rows": [
+      {
+        "label": "Method",
+        "cells": [
+          "Water barrel and donkey flesh",
+          "Estimate the arm's own weight"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Do all that is possible to be exact",
+          "Flesh cannot be matched with flesh"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

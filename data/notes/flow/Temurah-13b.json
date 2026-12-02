@@ -1,0 +1,67 @@
+{
+  "ref": "Temurah 13b",
+  "summary": "Rabbi Shimon's derivation from the animal tithe is completed, and Rebbi gives a different reason for the tithe's separate verse (substitution of its name), which leads to a debate about whether such a unique law limits regular substitution. The Gemara then examines Rabbi Shimon's exclusion of non-obligatory offerings, the burnt offering from surplus funds, and Rabbi Avin's dilemma about substituting twice for one animal, which ends the first perek and runs into 14a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ודבר שאינו בא בשותפות",
+      "en": "Rabbi Shimon completes his four conditions from the tithe: only an individual altar offering that is an obligation and not brought in partnership makes a substitute.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אומר למה יצא מעשר מעתה",
+      "en": "Rebbi: the tithe was singled out to teach substitution of its name, where a miscounted ninth or eleventh animal is also sacred, with special rules for that substitute.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמרי משום דרבי רחמנא דאית ביה תמורת שמו איגרועי",
+      "en": "The Sages ask whether having a special law of name-substitution should reduce the tithe so that ordinary substitution does not apply to it.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר רב הונא בריה דרב יהושע",
+      "en": "Rav Huna son of Rav Yehoshua explains that where the Torah introduces a novelty, it is limited to the novelty, so a verse was needed to include substitution of the body.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה רב נחמן בר יצחק לרבא לרבי שמעון",
+      "en": "Rav Nachman asks Rava whether Rabbi Shimon excludes a voluntary burnt offering; Rava says a voluntary offering counts as an obligation once vowed, and the exclusion is only for a burnt offering from surplus funds.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מאי קסבר אי קסבר לה כמאן דאמר מותרות לנדבת",
+      "en": "What does Rabbi Shimon hold about surplus funds? If they go to communal gift offerings, the exclusion is obvious; if they go to an individual's burnt offering, that is Rabbi Eliezer's view, and he says it makes a substitute.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "רבי שמעון סבר לה כותיה בחדא ופליג עליה בחדא",
+      "en": "Rabbi Shimon agrees with Rabbi Eliezer that surplus funds go to an individual's burnt offering but disagrees that it makes a substitute.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אי הכי דבעי רבי אבין הפריש אשם",
+      "en": "If so, Rabbi Avin's dilemma about substituting again for an animal that already had a substitute made would not follow Rabbi Shimon, who holds there is none.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רבי אבין הכי קמיבעיא ליה אי משכחת תנא",
+      "en": "The dilemma was asked about a Tanna who holds both Rabbi Shimon's rule against a second substitution and Rabbi Eliezer's rule about surplus burnt offerings.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "בשני גופין וקדושה אחת מאי",
+      "en": "Rabbi Avin first asks about two bodies with one sanctity, then about one body with two sanctities; the Gemara goes on into 14a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

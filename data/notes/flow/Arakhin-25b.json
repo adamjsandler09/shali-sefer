@@ -1,0 +1,117 @@
+{
+  "ref": "Arakhin 25b",
+  "summary": "The amud finishes the Mishnah on who gets a consecrated ancestral field at the Jubilee: a baraita shows the field returns to the owner if his son redeems it but not if another does, with questions about a daughter and a woman's own field. It also teaches that a Kohen who redeemed it must share it, then opens the Mishnah on a field unredeemed at the Jubilee, where Rabbi Yehuda, Rabbi Shimon and Rabbi Eliezer dispute whether the priests enter and pay; the Gemara starts on their verbal analogies, and the discussion continues on 26a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "לאחר, ולא לבן",
+      "en": "A baraita on the verse 'if he did not redeem the field, or sold it to another man': 'did not redeem' means the owner, 'sold' means the treasurer, and 'another' excludes the son, so a field the son redeems returns to the father.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שכן קם תחת אביו ליעידה ולעבד עברי",
+      "en": "Why include the son and exclude the brother? Because a son stands in the father's place for designating a Hebrew maidservant and for inheriting a Hebrew slave.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "כלום יש יבום אלא במקום שאין בן",
+      "en": "The brother might be included because he stands in for levirate marriage, but levirate marriage occurs only when there is no son, so the son is stronger there too.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ותיפוק ליה, דהכא תרתי, והכא חדא",
+      "en": "Why not simply say the son has two reasons and the brother one? Because the Hebrew slave point is itself derived from the levirate refutation, so there are not two independent reasons.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "בת מהו שתעמיד שדה לאביה",
+      "en": "Rabba bar Avuh asks whether a daughter who redeems keeps the field for her father like a son; the baraita of Rabbi Yishmael's school says that anyone who counts as 'another' when there is a son does not.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אשה מי מעמיד לה שדה",
+      "en": "Rabbi Zeira asks whether, for a woman's field, her husband (who inherits her) or her son (who inherits her future inheritance) keeps it for her; this is left unresolved.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "הקדישה פחות משתי שנים לפני היובל, מהו שתצא לכהנים",
+      "en": "Rami bar Chama asks Rav Chisda if a field consecrated less than two years before the Jubilee goes to the priests, and Rav Chisda says yes, since it could still be redeemed.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "יוצא מתחת ידו ומתחלקת לאחיו הכהנים",
+      "en": "A baraita derives from 'his ancestral possession' that a Kohen who redeemed a consecrated field has no right to keep it at the Jubilee, since it is not his; it is shared with the other Kohanim.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר: לא נכנסין ולא נותנין",
+      "en": "Mishnah: if the field is not redeemed by the Jubilee, Rabbi Yehuda says the priests enter and pay its value, Rabbi Shimon says they enter without paying, and Rabbi Eliezer says neither, calling it an abandoned field until a later Jubilee.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ממקדיש בית",
+      "en": "Rabbi Yehuda's reason: the word 'holy' links an ancestral field to a house a person consecrates, which is redeemed only for money, so the priests pay.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "מכבשי עצרת, מה להלן בחנם, אף כאן בחנם",
+      "en": "Rabbi Shimon links 'holy' to the two lambs of Shavuot, which go to the priests for free, so the priests pay nothing.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "דנין קדשי בדק הבית",
+      "en": "Why does Rabbi Yehuda not also link to the lambs? He compares Temple-maintenance property to Temple-maintenance property; this answer continues on 26a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "An ancestral field not redeemed by the Jubilee",
+    "cols": [
+      "Rabbi Yehuda",
+      "Rabbi Shimon",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Do the priests enter the field?",
+        "cells": [
+          "Yes",
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "label": "Do the priests pay the Temple?",
+        "cells": [
+          "Yes, its value",
+          "No",
+          "No"
+        ]
+      },
+      {
+        "label": "Source (Gemara)",
+        "cells": [
+          "'Holy' like a consecrated house",
+          "'Holy' like the Shavuot lambs",
+          "Not stated on this amud"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

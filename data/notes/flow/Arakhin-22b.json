@@ -1,0 +1,100 @@
+{
+  "ref": "Arakhin 22b",
+  "summary": "The amud continues testing Rav Pappa and Rav Huna son of Rav Yehoshua on why the court delays selling orphans' property, with the Mishnah and a baraita as proofs, then gives Rava's own reason, a possible receipt, and defends it against a Mishnah in Ketubot. It ends with Rava's ruling that the court does not generally sell orphans' property for their father's debt, with exceptions when the father said to give, and the Neharde'a Sages' view on appointing a steward.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "בשלמא לרב הונא בריה דרב יהושע, מוקי לה בשחייב מודה",
+      "en": "Rav Huna son of Rav Yehoshua can place the Mishnah's sale where the father admitted the debt, but this is hard for Rav Pappa.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כתובה משום חינא",
+      "en": "Rav Pappa: either it is a ketubah, paid for favor, or a gentile creditor who accepted Jewish law on waiting thirty days but not until the orphans grow up.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "על מנת ליתן לאשה כתובתה, ולבעל חוב חובו",
+      "en": "The baraita also announces a sale for a creditor, which is harder for Rav Pappa; he answers again that the creditor is a gentile who accepted Jewish law only for waiting thirty days.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "רבא אמר: משום שובר",
+      "en": "Rava's own reason for delaying: the father may have paid and holds a receipt that the orphans do not know of.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הנפרעת שלא בפניו — לא תפרע אלא בשבועה",
+      "en": "Rav Huna asks: is a receipt a concern? A wife collecting her ketubah in her husband's absence swears and collects, with no worry about a receipt.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אבל בעל חוב — לא",
+      "en": "Rabbi Acha relates that Rabbi Yitzchak Nappacha limited that rule to a ketubah, paid for favor, and not to a creditor, while Rava in Rav Nachman's name says a creditor too collects on oath.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "שלא יהא כל אחד נוטל מעותיו של חבירו",
+      "en": "Rava answers that there one does not worry about a receipt, so that people will not take another's money and flee overseas.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אין נזקקין לנכסי יתומין, ואם אמר: תנו — נזקקין",
+      "en": "Rava's ruling: the court does not sell orphans' property for their father's debt, but if the father said to give, it does; for 'this field' or 'this hundred' no steward is appointed, for an unspecified field or sum one is appointed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בכולהו נזקקין ומעמידין אפוטרופוס",
+      "en": "The Sages of Neharde'a: in all of them the court attends and appoints a steward, except for a field found to belong to someone else, as we do not make witnesses liars.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אזדקוקי לא מזדקקינן",
+      "en": "Rav Ashi: so we do not attend to orphans' property for ordinary loans, but if we do, we appoint a steward as Neharde'a says.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Selling orphans' property when the father said 'give'",
+    "cols": [
+      "Rava",
+      "Sages of Neharde'a"
+    ],
+    "rows": [
+      {
+        "label": "'This field' or 'this hundred'",
+        "cells": [
+          "Attends, no steward",
+          "Attends, with a steward"
+        ]
+      },
+      {
+        "label": "Unspecified field or sum",
+        "cells": [
+          "Attends, with a steward",
+          "Attends, with a steward"
+        ]
+      },
+      {
+        "label": "A field found not to be the father's",
+        "cells": [
+          "Not stated",
+          "Seized without a steward"
+        ]
+      }
+    ],
+    "ruling": [
+      "Rav Ashi: ordinary debt not attended, and if attended appoint a steward",
+      "Rav Ashi follows Neharde'a on the steward"
+    ]
+  }
+}

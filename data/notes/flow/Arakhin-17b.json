@@ -1,0 +1,103 @@
+{
+  "ref": "Arakhin 17b",
+  "summary": "The amud settles why the Mishnah says a leper's offerings are 'not so': a poor man who vows to bring a rich leper's offerings must still bring the rich offering. A new Mishnah then rules that a vower who became rich (or poor) pays by his status when he vowed, with Rabbi Yehuda disagreeing, and the Gemara tests his reasoning against the leper's offerings and against the laws of witnesses, a discussion that runs into 18a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "חדא אמצורע עני ומדירו עני, וחדא למעוטי מצורע עשיר ומדירו עני",
+      "en": "The Mishnah gives two rulings: a poor vower for a poor leper brings the poor offering, and a poor vower for a rich leper must bring the rich offering.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לפי שמצינו בערכין, עני שהעריך את העשיר נותן ערך עני",
+      "en": "A baraita agrees: since a poor man valuing a rich man pays the poor rate, one might think the same applies to a rich leper's offering, so the verse says 'if he is poor'.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ולרבי, דאמר: אומר אני אף בערכין כן",
+      "en": "But Rabbi holds that valuations too follow the one whose obligation it is, so he has no need of the verse to teach this; what then does 'if he is poor' exclude?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "למעוטי מצורע עני ומדירו עשיר",
+      "en": "For Rabbi it excludes a rich vower for a poor leper, who must bring the rich offering, even though 'we follow the obligation of the man' might have suggested the poor one.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "היה עני והעשיר, עשיר והעני — נותן ערך עשיר",
+      "en": "Mishnah: one who vowed while poor and became rich, or the reverse, pays the rich valuation; Rabbi Yehuda adds that even poor, then rich, then poor again pays the rich rate; a leper's offerings, however, follow his status when he brings them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עני והעשיר — אשר תשיג יד הנדר. עשיר והעני — על פי אשר תשיג",
+      "en": "The Gemara derives the first case from 'according to the means of him who vowed' and the second from 'al pi', the moment the vow left his mouth.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי יהודה? אמר קרא: ואם מך הוא מערכך",
+      "en": "Rabbi Yehuda's reason: the verse says 'if he is too poor', meaning poor from beginning to end.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הכי נמי עד שיהא בדלותו מתחלתו ועד סופו",
+      "en": "Then 'if he is poor' for a leper should also require poverty throughout; yet Rabbi Shimon, Rabbi Yehuda and Rabbi Eliezer ben Yaakov in the Mishnah (Negaim) each let a single offering decide his status.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "ושלשתן מקרא אחד דרשו, אשר לא תשיג ידו בטהרתו",
+      "en": "Rav: all three derive their rule from one verse, 'his means do not suffice for his purification'; so for a leper it is a Torah rule that poverty throughout is not needed.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "לרבי — כדאית ליה, ולרבנן — כדאית להו",
+      "en": "The phrase 'if he is poor' is still needed: Rabbi uses it to exclude a rich vower for a poor leper, and the Rabbis to exclude a poor vower for a rich leper.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה, והוא עד, עד שיהא כשר מתחלתו ועד סופו",
+      "en": "Then 'and he is a witness' should also require fitness from start to finish; the Gemara opens a baraita on a witness who becomes the other's son-in-law, goes deaf, blind or insane, and its continuation is on 18a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "What fixes a leper's status as poor or rich",
+    "cols": [
+      "Rabbi Shimon",
+      "Rabbi Yehuda",
+      "Rabbi Eliezer ben Yaakov"
+    ],
+    "rows": [
+      {
+        "label": "Status follows",
+        "cells": [
+          "The sin offering",
+          "The guilt offering",
+          "The birds"
+        ]
+      },
+      {
+        "label": "Reason (Rav)",
+        "cells": [
+          "The item that atones",
+          "The item that makes him fit",
+          "The item that causes purity"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ref": "Temurah 23a",
+  "summary": "Continuing the discussion of a sin offering that was lost and replaced, the amud tests two readings of the Mishnah's two clauses: one where the Rabbis alone explain both, and one (Rabbi Abba citing Rav) where the clauses follow different Tannaim. It then defends Rav Huna's version of the dispute against a baraita, and begins a challenge from the Yom Kippur goats that runs into 23b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הכל מודים שאם משך אחת והקריבה שהשניה מתה",
+      "en": "All agree that if the owner simply took one animal and offered it, without asking the court, the other animal dies; so both clauses of the Mishnah can fit the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא לרבי אבא אמר רב",
+      "en": "But Rabbi Abba citing Rav holds that all agree the lost animal dies when atonement is made with the unlost one, and that the dispute is only about atoning with the lost one, so the Mishnah's clauses cannot both be the Rabbis'.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ומאי קמשמע לן, דפליגי רבי ורבנן",
+      "en": "If the first clause follows the Rabbis and the last follows Rabbi, what does this teach, since the last clause states the dispute openly anyway?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הא קמשמע לן, דבר זה מחלוקת רבי ורבנן",
+      "en": "It teaches that the apparent contradiction between the clauses is exactly the dispute between Rabbi and the Rabbis.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "גופא, אמר רב הונא, אמר רב",
+      "en": "Rav Huna in Rav's name: if the owner offered one animal without consulting the court, all agree the other dies; they differ only when he comes to ask, Rabbi saying atone with the unlost one and the Rabbis saying atone with the lost one.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא עשו תקנה בקדשים? והתניא",
+      "en": "Rav Mesharshiya objects that the Sages did make protective enactments for consecrated things, as a baraita on the meal-offering remainder allows adding ordinary food or terumah to a small portion and forbids it for a large one.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "לא, רבנן",
+      "en": "The baraita is taught only according to the Rabbis, so it does not refute Rabbi.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ורבי אבא אמר רב",
+      "en": "Rabbi Abba citing Rav repeats his view: all agree when atonement is with the unlost animal, and they differ only when atonement is with the lost one, where Rabbi treats the replacement as lost and the Rabbis do not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תנן: השני ירעה עד שיסתאב",
+      "en": "The Yom Kippur goats Mishnah says the second goat grazes because a communal sin offering does not die, implying that an individual's would die.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "בעלי חיים אינן נידחין",
+      "en": "Rav explains that the animal is not rejected, so atonement may be made with the second goat of the first pair, and the later goat is like a replacement for a lost one, which fits the Mishnah's wording about an individual's offering.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "A lost sin offering that is replaced",
+    "cols": [
+      "Rabbi (Yehuda HaNasi)",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Owner offers one animal without asking the court",
+        "cells": [
+          "The other animal dies",
+          "The other animal dies"
+        ]
+      },
+      {
+        "label": "Owner asks the court (Rav Huna)",
+        "cells": [
+          "Atone with the unlost one; the lost one dies",
+          "Atone with the lost one; the unlost one grazes"
+        ]
+      },
+      {
+        "label": "Replacement for a lost animal (Rabbi Abba)",
+        "cells": [
+          "Treated like the lost animal",
+          "Not treated like the lost animal"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

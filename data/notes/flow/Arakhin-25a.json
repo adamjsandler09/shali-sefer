@@ -1,0 +1,79 @@
+{
+  "ref": "Arakhin 25a",
+  "summary": "The amud finishes explaining the Mishnah's 'not less than a year after the Jubilee' (an unfinished year is not deducted), and shows the verse that months are not counted for the owner, though the priest may count them. It then teaches the Mishnah on redeeming an ancestral field: the fifty-sela rate per area, deductions for uneven ground, a sela and a pundeyon for each remaining year, paying at once, and who gets the field at the Jubilee, which continues on 25b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "באמצע יובל, דכל כמה דלא מליא ליה שנה לא מגרע ליה",
+      "en": "The Mishnah's 'after the Jubilee' means in the middle of the cycle: a part-year left is not deducted, so with five and a half years left he pays for six.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שנים אתה מחשב, ואי אתה מחשב חדשים",
+      "en": "A baraita learns from 'the years that remain' that years are counted but not months in reducing the price.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "שאם אתה רוצה לעשות חדשים לשנה עושה",
+      "en": "The priest may count months as a full year, for instance when the field was consecrated in the middle of the forty-eighth year, from the words 'the priest shall reckon for him'.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "נותן סלע ופונדיון לשנה",
+      "en": "Mishnah: one who consecrated in a Jubilee period pays fifty shekels per area sowing a kor of barley, with deep crevices and high boulders left out, and if consecrated two or three years before the Jubilee, a sela and a pundeyon per year, paid at once; the owner adds a fifth.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כור זרע, ולא כור תבואה",
+      "en": "A baraita: the area is by sowing a kor, not harvesting one, by hand rather than with oxen, and Levi adds an average sowing.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "וליקדשו באנפי נפשייהו",
+      "en": "Why are the crevices ten handbreadths deep not measured? Let them be consecrated separately, since they are fit for sowing.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אין לי אלא שהקדיש כענין הזה",
+      "en": "One cannot say they are too small to be consecrated, since a baraita says the word 'field' includes even tiny areas.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "הכא בנקעים מלאים מים, דלאו בני זריעה נינהו",
+      "en": "Mar Ukva bar Chama: the crevices are full of water and cannot be sown; and those under ten handbreadths are merely cracks in the ground, measured with the field.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "אף מן ההקדש, שאם אכלה הקדש שנה או שתים",
+      "en": "A baraita reads 'and a deduction shall be made' to include years the Temple already held the field, so a sela and a pundeyon per remaining year is paid.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "עד שיהא כסף כולו כאחד",
+      "en": "A baraita learns from 'the money' that payment is not accepted yearly, whether the owner or another redeems; the owner pays an added fifth and another person does not.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "גאלה בנו — יוצאה לאביו ביובל",
+      "en": "Mishnah: if the owner himself redeems, the field stays his at the Jubilee; if his son redeems it, it returns to the father; if another or a relative redeems it and then the owner redeems it from him, it goes to the priests.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הואיל והיא יוצאה לכהנים ביובל והרי היא תחת ידי",
+      "en": "If a Kohen redeemed it he may not keep it as his own, but must share it with all the Kohanim.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,49 @@
+{
+  "ref": "Temurah 26b",
+  "summary": "The amud draws three conclusions from Rabbi Yochanan's half-owned animal, then adds Abaye's cases of an animal half-consecrated for two different holy statuses. It opens a Mishnah on the wording that makes a substitute and asks why 'in place of' works for an altar animal but not for property of the Temple treasury, which continues on 27a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שמע מינה תלת",
+      "en": "Three lessons follow: a sanctity of value alone can push an animal off the altar, living animals can be deferred permanently, and being unfit from the start counts as deferral.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכל מודים היכא דאמר חציה עולה וחציה מעשר",
+      "en": "Abaye: if one said half burnt offering and half animal tithe, all agree it is offered as a burnt offering, since tithe sanctity arises only by counting under the rod.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חציה תמורה וחציה מעשר",
+      "en": "If an ordinary animal is declared half substitute and half tithe, does the substitute status apply, since it applies to all offerings, or the tithe status, which can be consecrated before and after? This is left undecided.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "תחת זו, תמורת זו, חליפת זו",
+      "en": "Mishnah: saying 'in place of', 'the substitute of' or 'the exchange of' this animal creates a substitute, while 'this is redeemed on that' does not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואם היה הקדש בעל מום",
+      "en": "If the original sacred animal is blemished, it goes out to ordinary status and one must make up its value.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "קדשי בדק הבית, אמר חליפת זו",
+      "en": "A baraita on Temple-treasury property says 'exchange' and 'substitute' do nothing while 'in place of' and 'redeemed on' work, so why does 'in place of' make a substitute in the Mishnah?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "משכחת לה לישנא דאיתפוסי ולישנא דאחולי",
+      "en": "Abaye: 'in place of' can mean attachment, as in a verse about a blemish remaining in place, or redemption, as in a verse about gold in place of brass.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

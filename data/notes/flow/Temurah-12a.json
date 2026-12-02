@@ -1,0 +1,80 @@
+{
+  "ref": "Temurah 12a",
+  "summary": "The amud finishes Abaye's pair of questions about slaughtering a peace offering and its fetus when only one of them is sacred, then begins a Mishnah that lists seven rules that work 'only by calculation' or do not spread (a teruma mixture, leaven, drawn water, red heifer water, a beit haperas, a substitute and offspring). The Gemara identifies whose opinion the first rules follow, and the list continues onto 12b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר ליה מי קרינא ביה כי ירחק ממך המקום",
+      "en": "Rav Yosef answers Abaye's first case: slaughtering a pregnant peace offering whose fetus is non-sacred is not the forbidden slaughter of non-sacred animals in the courtyard, since the verse is not read as covering it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי מיניה אביי מרב יוסף היא חולין וולדה שלמים",
+      "en": "Abaye asks the reverse case: the mother is non-sacred and only the fetus is a peace offering, and she is slaughtered outside the Temple; is one liable for slaughtering an offering outside?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה מי קרינא ביה והביאם לה",
+      "en": "Rav Yosef says the verse about bringing offerings to the Tent of Meeting does not apply; in a second version, one is liable only for an animal fit to come to the entrance, which this fetus is not.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אין המדומע מדמע אלא לפי חשבון",
+      "en": "Mishnah: a teruma mixture, leavened dough, drawn water and a beit haperas pass on their status only by calculation or not at all, and the water of the red heifer is made only by putting the ashes in the water.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואין תמורה עושה תמורה ולא הולד עושה תמורה",
+      "en": "Mishnah: a substitute does not make another substitute, and offspring of a consecrated animal do not make a substitute, but Rabbi Yehuda says offspring do.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא אמר רבי חייא בר אבא אמר רבי יוחנן",
+      "en": "Who is the Tanna of the rule that a teruma mixture spreads only by calculation? Rabbi Yochanan says it is not Rabbi Eliezer.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "סאה של תרומה שנפלה לפחות ממאה חולין",
+      "en": "In the Mishnah in Terumot, Rabbi Eliezer says a se'a taken from such a mixture forbids the produce it falls into, while the Rabbis say only by the calculation of its actual teruma; our Mishnah follows the Rabbis.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "שאור של חולין ושל תרומה שנפלו לתוך העיסה",
+      "en": "For leaven, Rabbi Yochanan again excludes Rabbi Eliezer, whose Mishnah in Orla says he follows the last item to fall in.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ואין המים שאובין פוסלין את המקוה מאן תנא",
+      "en": "Who is the Tanna of the rule that drawn water invalidates a ritual bath only by calculation? Rabbi Yochanan says Rabbi Eliezer ben Yaakov, whose explanation continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A se'a from a teruma mixture",
+    "cols": [
+      "Rabbi Eliezer",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Se'a taken from a teruma mixture falls into other produce",
+        "cells": [
+          "Forbids the other produce",
+          "Forbids only by its actual teruma content"
+        ]
+      }
+    ],
+    "ruling": [
+      "Our Mishnah does not follow him",
+      "Our Mishnah follows them"
+    ]
+  }
+}

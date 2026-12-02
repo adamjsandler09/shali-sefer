@@ -1,0 +1,79 @@
+{
+  "ref": "Temurah 24a",
+  "summary": "The amud completes Rabbi Ami's point, then tests Rabbi Hoshaya's ruling on two sin offerings set aside as a guarantee, concluding that it fits Rabbi alone and answering two objections. It closes the chapter with a baraita barring flaying a firstborn or a blemished consecrated animal from the feet, and debates which Tanna holds this and why.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אבל בתרי סדרי לא, קא משמע לן",
+      "en": "Rabbi Ami teaches that even for two separate sets of money Rabbi Shimon sends the surplus to freewill offerings.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי הושעיא: המפריש שתי חטאות לאחריות",
+      "en": "Rabbi Hoshaya: if someone sets aside two sin offerings as a guarantee, he atones with one and the other grazes until it is blemished.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אליבא דמאן",
+      "en": "Whose view is this? Not the Rabbis, for whom it is obvious, and not Rabbi Shimon, who says five sin offerings die, so it must be Rabbi, who spoke only of lost animals and not of a guarantee.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תנן: המפריש חטאת, והרי היא בעלת מום",
+      "en": "Rabbi Elazar son of Rabbi Shimon says the first animal dies if the second was offered before it was slaughtered, which seems to follow Rabbi even for a guarantee; the Gemara replies that he follows his father, who says five sin offerings die.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "תנן: לפי שאין חטאת צבור מתה",
+      "en": "The Yom Kippur Mishnah implies an individual's offering dies even in the guarantee case; the answer is that Rav holds one should offer the first goat, so the second was never really a guarantee.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אבדה בשעת הפרשה — לרבי מתה",
+      "en": "Rav Shimi taught before Rav Pappa that when the animal was lost at setting aside it dies for Rabbi and grazes for the Rabbis, but when lost at atonement it dies for the Rabbis and grazes for Rabbi.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קל וחומר: ומה אבודה בשעת הפרשה",
+      "en": "Rav Pappa rejects this by a fortiori reasoning, and the baraita is corrected: lost at setting aside is the dispute, but lost at atonement all agree that it dies.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אין מרגילין ביום טוב",
+      "en": "A baraita says one may not flay from the feet on a Festival, and the same holds for a firstborn and for blemished consecrated animals.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בכור — מאן תנא",
+      "en": "The Gemara asks which Tanna bars this for a firstborn, and Rav Chisda answers Beit Shammai, who hold that a blemished firstborn keeps its sanctity.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "פסולי המוקדשין, מאן תנא",
+      "en": "For blemished consecrated animals, Rav Chisda says Rabbi Elazar son of Rabbi Shimon, who holds the meat stays forbidden even in the pot if the unblemished animal's blood was already thrown.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ורב חסדא, לוקמה אידי ואידי כבית שמאי",
+      "en": "The Gemara asks why Rav Chisda uses two Tannaim, and answers that each might limit his view to his own case: Beit Shammai to a firstborn, sanctified from the womb, and Rabbi Elazar to blemished consecrated animals.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "מה שמשביח בעור — פוגם בבשר",
+      "en": "Against a Mishnah allowing redeemed blemished animals to be sold in the butcher's market, Rav Mari says what improves the hide harms the meat; others say it looks like working with sacrifices, or is a decree lest people raise flocks of them.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

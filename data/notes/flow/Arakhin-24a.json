@@ -1,0 +1,105 @@
+{
+  "ref": "Arakhin 24a",
+  "summary": "The amud finishes the Mishnah on what a debtor keeps (the source verse for food and clothes, the tools, tefillin) and a Mishnah that the treasurer may not take his family's clothes or wait for a better market, then closes the sixth perek. The seventh perek opens with the Mishnah that one may not consecrate an ancestral field less than two years before the Jubilee, and the Gemara reconciles a baraita and records the dispute of Rav and Shmuel over consecrating a field in the Jubilee year itself.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ולא אשתו ובניו מערכך",
+      "en": "The verse 'if he is too poor for your valuation' means sustain him from the valuation, so the debtor keeps food and clothes but not for his wife and children.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הנהו לאו כלי אומנות נינהו, אלא נכסים נינהו",
+      "en": "Why do the Rabbis not let a farmer keep oxen, as Rabbi Eliezer does? To them the animals are property, not tools of a craft.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "השתא דליכא דמשיל ליה — לא",
+      "en": "The Mishnah's rule that he keeps two of the many tools and the few he has is not obvious, since once his property is gone no one will lend him a missing saw, yet he is still not made to sell adzes to buy one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סליקו ליה תפילין",
+      "en": "Rav Yeimar ordered a man's tefillin taken for a buyer of his property, teaching that tefillin are part of a sale as well as a consecration.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין לו בכסות אשתו, ולא בכסות בניו",
+      "en": "Mishnah: whether he consecrated his property or valued himself, the treasurer takes neither his wife's and children's clothing nor garments he dyed or sandals he bought for them, and counts only value at that place and time.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שלא ישהה מרגלית לקלים",
+      "en": "A baraita derives from 'as of that day' that a pearl is not held back for a better market, and from 'holy' that unspecified consecrations go to Temple maintenance.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אין מקדישין לפני היובל פחות משתי שנים",
+      "en": "Mishnah (perek 7): one may not consecrate an ancestral field less than two years before the Jubilee or redeem it less than a year after it, and months are not counted to lower the price for the Temple, but the Temple counts them.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ובשנת היובל עצמה לא יקדיש, ואם הקדיש אינה קדושה",
+      "en": "A baraita says one can consecrate before or after the Jubilee but not in the Jubilee year itself, which seems to conflict with the Mishnah's two years.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אין מקדישין ליגאל בגירוע פחות משתי שנים",
+      "en": "Rav and Shmuel: the Mishnah means one may not consecrate in order to redeem at a reduced price within two years; it is redeemed as if after the Jubilee, so a person should spare his property.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "ושמואל אמר: אינה קדושה כל עיקר",
+      "en": "Rav says a field consecrated in the Jubilee year is consecrated and redeemed at fifty shekels per area, while Shmuel says it is not consecrated at all.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא תנן: הגיע יובל ולא נגאלה — כהנים נכנסין לתוכה",
+      "en": "Rav Yosef objects to Shmuel's a fortiori reasoning (a field already sold goes out in the Jubilee, so a consecration should not take effect) from a Mishnah saying the priests enter a consecrated field and pay its redemption.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "שמואל כרבי שמעון סבירא ליה",
+      "en": "Shmuel follows Rabbi Shimon, who says the priests enter the field but pay nothing, so the consecrated field leaves without redemption.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Consecrating a field in the Jubilee year itself",
+    "cols": [
+      "Rav",
+      "Shmuel"
+    ],
+    "rows": [
+      {
+        "label": "Is it consecrated?",
+        "cells": [
+          "Yes",
+          "No, not at all"
+        ]
+      },
+      {
+        "label": "Redemption",
+        "cells": [
+          "Fifty shekels per area",
+          "None"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

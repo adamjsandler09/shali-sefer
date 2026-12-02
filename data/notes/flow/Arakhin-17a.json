@@ -1,0 +1,79 @@
+{
+  "ref": "Arakhin 17a",
+  "summary": "The amud first closes the previous perek with a teaching on rebuke and a dispute whether a generation follows its leader or the leader follows his generation. It then opens the fourth perek with a Mishnah on how the Torah's fixed valuations depend on the vower's means, the subject's age and sex, and the time of the vow, and begins asking why the Mishnah contrasts valuations with the offerings of a leper. The discussion of the leper's offerings continues on 17b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אלמלא בא הקדוש ברוך הוא עם אברהם יצחק ויעקב בדין",
+      "en": "Rabbi Eliezer the Great: had God judged Abraham, Isaac and Jacob strictly, they could not have stood up to the rebuke, as Samuel's words 'I will plead with you about all the righteous acts of God' imply.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דור לפי פרנס, וחד אמר: פרנס לפי דורו",
+      "en": "Rabbi Yehuda Nesia and the Rabbis dispute the verse 'this is the generation that seeks Him': one says the generation follows its leader, the other that the leader follows his generation.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למאי הלכתא? אילימא למעליותא",
+      "en": "Does the dispute concern who is good, so that a good leader means a good generation, or the reverse?",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הא איכא צדקיה, דהוה מעלי ודריה לא הוה מעלי",
+      "en": "Neither fits: Zedekiah was good while his generation was not, and Jehoiakim was bad while his generation was good.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ביקש הקדוש ברוך הוא להחזיר את העולם לתוהו ובהו בשביל יהויקים",
+      "en": "Rabbi Yochanan in Rabbi Shimon bar Yochai's name explains the words 'in the beginning of the reign': God wished to return the world to chaos because of Jehoiakim until He saw his generation, and likewise for Zedekiah's generation until He saw Zedekiah.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אלא לענין תוקפא וניחותא קאמרינן",
+      "en": "The dispute is rather about harshness and gentleness: whether a harsh or gentle leader makes a harsh or gentle generation, or the other way round.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "השג יד בנודר, והשנים בנידר",
+      "en": "Mishnah (perek 4): affordability follows the one who vows, the age sum follows the subject of the vow, sex follows the one valued, and the age counts at the time of the vow; so a poor man who values a rich man pays the poor rate, and a rich man who values a poor man pays the rich rate.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבל בקרבנות אינו כן, הרי שאמר",
+      "en": "The Mishnah adds that a leper's offerings are not so: if someone vows to bring a leper's offering, it follows the leper's own means; Rabbi says valuations can work this way too when a poor man takes on a rich man's own valuation vow.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "השג יד במעריך הוא! כדכתיב",
+      "en": "Affordability is really about the one who values, so why does the Mishnah say 'the vower' (and 'the subject of the vow' for years)? The answer: it copies the verse's word, and the second clause copies the first.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ואם דל הוא אמר רחמנא, ולא דל הוא",
+      "en": "If a rich man vows to bring the offerings of a poor leper, why does the poor leper's offering suffice, when the verse says 'if he is poor'?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "ואין ידו משגת לרבות את הנודר",
+      "en": "Rabbi Yitzchak: the case is a poor vower; and when asked whether the verse favors only the leper, Rav Adda bar Ahava says 'and his means do not suffice' includes the vower.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "אם כן, מאי אבל בקרבנות אינו כן",
+      "en": "But then a rich vower for a poor leper would bring the rich offering, so what does 'but with offerings it is not so' add?",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

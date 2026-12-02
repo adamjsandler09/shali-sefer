@@ -1,0 +1,112 @@
+{
+  "ref": "Arakhin 24b",
+  "summary": "The amud continues the dispute of Rav and Shmuel about consecrating an ancestral field in the Jubilee year itself: Rav answers the a fortiori argument, and each reads the verse 'from the Jubilee year' differently. The Gemara then tests Rav against the baraita, the Mishnah's one pundeyon per remaining year and Rabbi Yehuda HaNasi's view, and starts a proof for Shmuel from the Mishnah's 'not less than a year after the Jubilee', which is answered on 25a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לכהנים הוא דנפקא, וכהנים משולחן גבוה קא זכו",
+      "en": "Rav answers that even by Rabbi Shimon no a fortiori argument works: the consecrated field does not return to its owner but goes to the priests, who receive from God's table.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ושנת היובל בכלל",
+      "en": "Rav's source is 'if he sanctifies his field from the Jubilee year, according to your valuation it shall stand', which includes the Jubilee year and so fixes the price at fifty sela.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "משנה שאחר היובל",
+      "en": "Shmuel replies that the verse says 'from', not 'during', so it means from the year after the Jubilee.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אחר אחר",
+      "en": "Then what does the next verse's 'after the Jubilee' add, according to Shmuel? It must mean a later 'after'.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אינה קדושה בגירוע, אבל קדושה ונותנין חמשים",
+      "en": "The baraita says a field consecrated in the Jubilee year is not consecrated; Rav explains it means not consecrated with a deduction, but consecrated at fifty sela.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מכלל דלפני היובל קדושה ליגאל בגירוע",
+      "en": "That implies that before the Jubilee it is consecrated with a deduction, yet Rav and Shmuel said not within two years of the Jubilee.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הא מני? רבנן היא, ואנא דאמרי כרבי",
+      "en": "Rav: the baraita follows the Rabbis, whereas he follows Rabbi, who holds that 'from' includes the starting day, as he does for the first and seventh days of Pesach.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אי כרבי, פונדיון מאי עבידתיה",
+      "en": "If Rav follows Rabbi, why does the Mishnah (25a) add a pundeyon to the sela for each year remaining?",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "שנת חמשים עולה לכאן ולכאן",
+      "en": "Rabbi follows Rabbi Yehuda, for whom the fiftieth year counts both for this cycle and the next, which accounts for the pundeyon.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "סלע ושתי פונדיונות מיבעי ליה",
+      "en": "For Shmuel, Rabbi must then follow the Rabbis; otherwise, following Rabbi Yehuda, Rabbi would have required a sela and two pundeyons.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "בשלמא לשמואל",
+      "en": "A proof for Shmuel from the Mishnah's 'one may not redeem less than a year after the Jubilee': it fits Shmuel, but what does 'after the Jubilee' mean for Rav?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מי סברת אחר יובל ממש",
+      "en": "The Gemara answers that 'after the Jubilee' does not mean literally the year after, and it explains what it does mean on 25a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Consecrating an ancestral field in the Jubilee year",
+    "cols": [
+      "Rav",
+      "Shmuel"
+    ],
+    "rows": [
+      {
+        "label": "Verse 'from the Jubilee year' (Lev. 27:17)",
+        "cells": [
+          "Includes the Jubilee year",
+          "Means starting the year after"
+        ]
+      },
+      {
+        "label": "Baraita 'it is not consecrated'",
+        "cells": [
+          "Not consecrated with a deduction, but at fifty sela",
+          "Not consecrated at all"
+        ]
+      },
+      {
+        "label": "Redemption",
+        "cells": [
+          "Fifty sela per beit kor",
+          "None"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}
