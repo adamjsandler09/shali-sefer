@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 20a",
+  "summary": "The Gemara tests Shmuel's rule that acting unawares on Shabbat is exempt against Rabbi Yehuda's dispute with Rabbi Shimon and Rabbi Shimon Shezuri in the Mishnah, and finds the dispute lies elsewhere: a man who lost his train of thought, or Rava's case of doing two intended acts in the wrong order. A baraita on candles supports Rava. The amud then turns to a baraita about stoking coals on Shabbat, where Rabbi Eliezer son of Rabbi Tzadok obligates two sin offerings, and the Amoraim explain the case as a blacksmith who wants to put out the top coals, before Ami bar Avin and Rav Chananya bar Avin begin another explanation that continues on 20b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מתיב רב אושעיא",
+      "en": "Rav Oshaya objects to Shmuel from the Mishnah: the two Shimons limit the dispute to two categories of fruit, while Rabbi Yehuda says it applies even to figs and grapes.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבי יהודה מאי קאמר דפליגי",
+      "en": "If figs and grapes are two categories, Rabbi Yehuda would say what the two Shimons say, so what does he teach?",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא לאו מתעסק איכא בינייהו",
+      "en": "Rav Oshaya concludes the difference must be one who acts unawares, which Rabbi Yehuda holds liable and the two Shimons exempt, refuting Shmuel.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא, מתעסק – דברי הכל פטור",
+      "en": "No, all agree that one who acts unawares is exempt; the dispute is where he forgot his first intent and picked what he first meant, where Shezuri says same category is liable and different category disputed, while Rabbi Yehuda says both are disputed.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: ליקדם איכא בינייהו",
+      "en": "Rava: the difference is where he meant two acts in one order and did them in reverse; the two Shimons exempt this for two categories, and Rabbi Yehuda for both.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "היו לפניו שתי נרות דולקות ארוכות",
+      "en": "A baraita supports this: meaning to put out or light one candle and doing it to the other is exempt, but meaning to light one and put out the other and doing both with one breath is liable.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "קא משמע לן: נהי דאקדומי נמי לא מקדים",
+      "en": "Isn't the breath case obvious? It teaches that since he neither reversed the order nor did them after each other, he is liable.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "החותה גחלים בשבת – חייב חטאת",
+      "en": "Baraita: one who stokes coals on Shabbat brings a sin offering; Rabbi Eliezer son of Rabbi Tzadok says two, for putting out the top coals and lighting the bottom, and the Gemara asks what the case is, since if he meant both the first Tanna's exemption is unclear and if he meant only one the second's liability is unclear.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כגון שנתכוין לכבות העליונות כדי להבעיר את התחתונות",
+      "en": "Rabbi Elazar and Rabbi Chanina: a blacksmith who wants the top coals put out knowing the bottom will light; they dispute whether unwanted kindling is exempt as destructive work, and Rabbi Yochanan says the reason of the baraita was not clear until the blacksmith was named.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמי בר אבין ורב חנניא בר אבין דאמרי תרווייהו",
+      "en": "Ami bar Avin and Rav Chananya bar Avin give another explanation, which continues on 20b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Stoking coals on Shabbat",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Eliezer son of Rabbi Tzadok"
+    ],
+    "rows": [
+      {
+        "label": "Number of sin offerings",
+        "cells": [
+          "One",
+          "Two (putting out and lighting)"
+        ]
+      },
+      {
+        "label": "Unwanted kindling (blacksmith)",
+        "cells": [
+          "Exempt as destructive",
+          "Liable"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

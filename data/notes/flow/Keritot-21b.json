@@ -1,0 +1,61 @@
+{
+  "ref": "Keritot 21b",
+  "summary": "The Gemara finishes the baraita's lessons on which species' blood is forbidden: a human corpse never takes the light impurity of food, creeping animals do not carry impurity, and fish and grasshoppers are entirely permitted because they need no slaughter. It then asks what diverse kinds means for birds, and moves to Rav's rulings: lashes for the blood of creeping animals, a ban on collected fish blood, and Rav Sheshet's view on human blood, which the Gemara challenges from a baraita.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דבטלה דעתו אצל כל אדם",
+      "en": "A human corpse does not take food impurity even if completed to an egg-bulk, since no one intends it as food, and Rav Chananya adds that it carries severe impurity even when covered in dough.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "יצאו שרצים שאין בהן טומאה",
+      "en": "Don't creeping animals have impurity? They do by touch, but they do not impart it by carrying, as an animal carcass does.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא מאי כולו היתר – דלא בעי שחיטה",
+      "en": "'Entirely permitted' for fish and grasshoppers cannot refer to fat or the sciatic nerve; it means they need no slaughter.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "כלאים דמאי",
+      "en": "Which diverse kinds does the baraita mean, since mating and plowing apply also to wild animals and birds?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "שצימרו אין חייבין עליו משום כלאים",
+      "en": "Abaye: it means the fleece or feathers, which are not forbidden mixed with linen.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "דם שרצים לוקין עליו בכזית",
+      "en": "Rav: one is flogged for an olive-bulk of the blood of creeping animals.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "התרו בו משום שרץ – לוקה",
+      "en": "A baraita calls the blood of creeping animals and humans 'forbidden but not liable'; the Gemara says that cannot mean only no karet, since the other clause already says that and one Tanna excludes the blood from the prohibition altogether, so Rabbi Zeira says Rav means flogging only if he was warned about eating a creeping animal, not about blood.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "דם דגים שכינסו – אסור",
+      "en": "Rav: collected fish blood is forbidden, though a baraita permits it; the Gemara explains the baraita is about blood with scales in it, which is clearly fish blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם מהלכי שתים – אפילו מצות פרוש אין בו",
+      "en": "Rav Sheshet: there is not even a command to avoid human blood; the baraita calling it forbidden is raised against him, and the answer, on 22a, is that the baraita means blood separated from a person while Rav Sheshet means blood still in the body.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

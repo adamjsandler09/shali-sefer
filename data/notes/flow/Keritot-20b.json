@@ -1,0 +1,74 @@
+{
+  "ref": "Keritot 20b",
+  "summary": "The Gemara finishes explaining the baraita on stoking coals, reading the dispute through Rabbi Yosei and Rabbi Natan on kindling, Rava's reversed order, and Rav Ashi's unintended result, and notes two baraitot on warming oneself. The perek ends, and a new perek opens with the Mishnah on which blood one is liable for: blood of slaughter, stabbing, uprooting and bloodletting at death, but not blood of the spleen, heart, eggs, grasshoppers or exudate. The Gemara starts with the verse that limits the blood prohibition to birds and animals, continuing on 21a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הבערה ללאו יצאת",
+      "en": "Ami bar Avin and Rav Chananya bar Avin: he meant both acts, and the Tanna Kamma follows Rabbi Yosei that kindling was singled out as a plain prohibition (lashes, no sin offering), while Rabbi Eliezer son of Rabbi Tzadok follows Rabbi Natan, who says it was singled out to divide liability.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: להקדים איכא בינייהו",
+      "en": "Rava: he meant to light the bottom coals first and put out the top ones after, but did the putting out first; the Tanna Kamma obligates one sin offering, while Rabbi Eliezer son of Rabbi Tzadok holds that doing the labors in a different order does not exempt.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דבר שאין מתכוין – פטור",
+      "en": "Rav Ashi: he meant only to put out the top coals and the bottom ones lit by themselves; the Tanna Kamma follows Rabbi Shimon (an unintended result is exempt) and Rabbi Eliezer son of Rabbi Tzadok follows Rabbi Yehuda (liable).",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "החותה גחלים בשבת להתחמם בהם",
+      "en": "Two baraitot on stoking coals to warm oneself, where they ignite by themselves, differ: one obligates and one exempts, according to whether work not needed for its own sake is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל דם שחיטה, בבהמה בחיה ובעוף",
+      "en": "New perek, Mishnah: one who eats an olive-bulk of blood of slaughter, stabbing or bloodletting at death, from animal, beast or bird, kosher or not, is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם הטחול, דם הלב, דם ביצים",
+      "en": "Not liable: blood of the spleen, heart, eggs, grasshoppers or exudate; Rabbi Yehuda obligates for exudate.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "כל דם לא תאכלו",
+      "en": "Baraita: from 'no manner of blood' I might include blood of fish and people; the verse 'of bird or animal' limits it to species with both light and severe impurity and a permitted-forbidden status.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אוציא דם מהלכי שתים",
+      "en": "This excludes humans, who have the severe impurity of a corpse but not the light impurity of food.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Exudate blood (tamtzit)",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Yehuda"
+    ],
+    "rows": [
+      {
+        "label": "Blood that oozes after the spurt",
+        "cells": [
+          "Not liable",
+          "Liable"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

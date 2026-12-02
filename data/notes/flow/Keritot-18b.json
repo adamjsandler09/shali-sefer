@@ -1,0 +1,98 @@
+{
+  "ref": "Keritot 18b",
+  "summary": "The Gemara finishes the baraita about two Jews who each ate one of two pieces by having the second bring a stipulated offering, then studies a baraita on repeated doubtful acts, where Rabbi Yehuda HaNasi requires an asham taluy for each act and others only one. The rest of the amud debates whether knowledge of a doubt divides acts into separate sin offerings, with Rabbi Zeira and Reish Lakish saying yes and Rava and Rabbi Yochanan saying no, tested through Yom Kippur and a baraita on misuse of consecrated property. It ends by raising a contradiction from the baraita on two paths, one impure, which continues on 19a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רבי אליעזר היא, דאמר: מתנדב אדם אשם תלוי בכל יום",
+      "en": "The baraita on two Jews follows Rabbi Eliezer: the second Jew brings an asham taluy with a stipulation that it atones if the first ate the permitted piece, and is a gift offering if the first ate the forbidden one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל ספק חלב ונודע לו, ספק חלב ונודע לו",
+      "en": "Baraita: a man ate a doubtful piece, was told of the doubt, then did so again; Rabbi (Yehuda HaNasi) says he brings an asham taluy for each, as he would a sin offering for each.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין מביא אלא אשם תלוי אחד",
+      "en": "Rabbi Yosei son of Rabbi Yehuda, Rabbi Elazar and Rabbi Shimon say he brings only one asham taluy, learning from 'for his unwitting error' that many errors count as one.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ידיעות ספק מחלקות לחטאות",
+      "en": "Rabbi Zeira: Rabbi means that awareness of a doubt divides the acts into separate sin offerings if they later prove to be sins.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: אין ידיעות ספק מחלקות לחטאות",
+      "en": "Rava: doubtful awareness does not divide sin offerings; Rabbi means that just as definite knowledge between acts means a sin offering for each, so doubtful knowledge means an asham taluy for each.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואת לא תסברא דידיעות ספק מחלקות לחטאות",
+      "en": "Abaye asks Rava why he then requires an asham taluy for each act, since a baraita says that whatever divides sin offerings divides guilt offerings.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אכל כזית חלב לפני יום הכיפורים וכזית חלב אחר יום הכיפורים",
+      "en": "Rava bar Chanan asks Abaye if Yom Kippur, which stands in place of an asham taluy, would divide two olive-bulks into two sin offerings; Abaye says it might atone only for known sins, and Rava answers from the Mishnah that it atones whether or not he knew.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ומאן לימא לן דיום הכפורים כל שעתא מכפר",
+      "en": "In another version, the two olive-bulks are eaten in the morning and afternoon of Yom Kippur itself; Abaye asks who says it atones at every hour, and Rabba bar bar Chana answers 'fool' from the Mishnah that a doubt at nightfall is covered too.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב אידי בר אבין: אכל ושתה",
+      "en": "Rav Idi bar Avin objects from the Mishnah that one who ate and drank in one lapse on Yom Kippur brings one sin offering; the answer is that Rabbi Zeira speaks for Rabbi and that Mishnah follows the Sages.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "תמעול מעל – ריבה",
+      "en": "Rava objects from a baraita that benefit from consecrated property on different days is combined for a guilt offering, though Yom Kippur passed between; the answer is that Yom Kippur atones for ritual prohibitions, not money, or not for half a measure.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "וכן אמר ריש לקיש: כאן שנה רבי",
+      "en": "Reish Lakish agrees with Rabbi Zeira and Rabbi Yochanan with Rava; the Gemara asks why on Reish Lakish's view the baraita ties the guilt offering to the sin offering, and leaves it difficult.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "שני שבילין, אחד טמא ואחד טהור",
+      "en": "The Gemara raises a contradiction from a baraita on two paths, one impure, where a person who walked both and entered the Temple is liable, which continues on 19a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Repeated doubtful acts, each after learning of the doubt",
+    "cols": [
+      "Rabbi Yehuda HaNasi",
+      "Rabbi Yosei son of Rabbi Yehuda, Rabbi Elazar, Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Number of asham taluy",
+        "cells": [
+          "One for each act",
+          "One only"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ref": "Keritot 21a",
+  "summary": "The baraita on which blood is forbidden is finished: blood of creeping animals, eggs, fish and grasshoppers is excluded, and the verse names both bird and animal for the sake of diverse kinds and the mother bird. The Gemara answers a challenge from the rule of generalization-detail-generalization, and learns that the phrase 'so too everything' includes the koy, a creature with a doubtful status. It then asks how this fits with the impurity of human flesh, settling it with several mishnayot on intent, readiness to become impure and the carcass of a dead animal.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אוציא דם שרצים – שאין בהם טומאה חמורה",
+      "en": "The baraita excludes the blood of creeping animals, eggs, fish and grasshoppers, because they lack one of the required features.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אי מה עוף שאין בה כלאים, אף בהמה – שאין בה כלאים",
+      "en": "The verse names both bird and animal: bird alone might have meant only animals, like birds, free of the diverse-kinds prohibition, and animal alone might have meant only birds, like animals, outside the mother-bird law, so both are written to include all.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "״כל דם״ – כלל, ״עוף ובהמה״ – פרט",
+      "en": "Why not read 'no manner of blood' as a general rule followed by a detail, so only bird and animal are included?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "״נפש אשר תאכל כל דם״ – חזר וכלל",
+      "en": "The next verse generalizes again ('whoever eats any blood'), so it is general-detail-general and includes only what resembles the detail; the Gemara objects that the last statement is karet, but this Tanna is from the school of Rabbi Yishmael, who expounds even so.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "״אף כל״ דקתני לאיתויי מאי",
+      "en": "What does 'so too everything' add beyond bird and animal?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לאתויי דמו של כוי",
+      "en": "Rav Adda bar Avin: the blood of a koy, which the Torah treats as a creature of its own; its fat, carcass and nerve are included by other verses, and its slaughter and impurity by reasoning.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ורמינהי: החותך מן האדם – צריך מחשבה והכשר",
+      "en": "The baraita says human flesh lacks light impurity, but the Mishnah says flesh cut from a person needs intent and moisture to become impure as food.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "הני מילי מחיים, אבל לאחר מיתה",
+      "en": "The Mishnah's rule is about living flesh, while after death it carries severe impurity only; for animals the Gemara lists Mishnah cases (a carcass of a non-kosher animal or bird in villages) where intent is needed.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מחשבה, למה לי לטומאה קלה",
+      "en": "Rav asks Rabbi Chiyya why a carcass needs intent when it is already severely impure; he answers a piece under an olive-bulk joined to food under an egg-bulk, and Rav's challenge that it then needs moisture is met by saying that where a full olive-bulk would be severely impure, no moisture is needed.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

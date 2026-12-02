@@ -1,0 +1,105 @@
+{
+  "ref": "Keritot 19a",
+  "summary": "The two paths baraita is finished, including Rabbi Shimon's exemption, and the Gemara uses it to resolve the apparent contradictions between Rabbi Yochanan's and Reish Lakish's statements, finding that for impurity doubtful knowledge counts as knowledge. The amud then opens the next Mishnah: Rabbi Eliezer obligates a sin offering and Rabbi Yehoshua exempts where one is unsure which of two forbidden items or days was involved, with Rabbi Yosei, Rabbi Shimon, Rabbi Shimon Shezuri and Rabbi Yehuda adding their versions. The Gemara begins with Rabbi Eliezer's argument and Rabbi Yehoshua's reply from the word 'in it', continuing on 19b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי שמעון פוטר בזו",
+      "en": "The baraita on the two paths ends: Rabbi Shimon exempts in this case and Rabbi Shimon ben Yehuda, in his name, exempts in all the cases, since in between he lost knowledge of the impurity.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואפילו בקמייתא",
+      "en": "Does Rabbi Shimon exempt even where he walked both paths? Rava says the case is where he forgot the first path while walking the second, and they dispute whether partial knowledge counts as knowledge.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר מר: הלך בראשון ונכנס",
+      "en": "If he entered after the first path, was purified, then walked the second and entered, why is he liable, since at no entry did he have definite knowledge of impurity?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אמר ריש לקיש: הא מני – רבי ישמעאל היא",
+      "en": "Reish Lakish: this is Rabbi Yishmael, who needs no knowledge at the start; Rabbi Yochanan: even the Sages count doubtful knowledge as knowledge here.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "סלקא דעתך: כאן עשו",
+      "en": "If doubtful knowledge counts as knowledge everywhere, Rabbi Yochanan contradicts his earlier statement that it does not divide sin offerings, and Reish Lakish seems to contradict himself too.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ונעלם ממנו והוא טמא",
+      "en": "Rabbi Yochanan: impurity is an exception, since 'it was hidden from him and he is impure' includes knowledge with some doubt, while elsewhere the verse says 'his sin is made known to him'.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "איצטריך, סלקא דעתך אמינא",
+      "en": "Reish Lakish: by establishing it as Rabbi Yishmael he teaches that Rabbi Yishmael too needs no knowledge at the start; this is already in a Mishnah, but he teaches it so that we do not think Rabbi Yishmael has a tradition though no verse.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "חלב ונותר לפניו, ואכל אחד מהן",
+      "en": "Mishnah: unsure whether he ate forbidden fat or notar, had relations with his niddah wife or his sister, or worked at twilight between Shabbat and Yom Kippur, Rabbi Eliezer obligates a sin offering and Rabbi Yehoshua exempts.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא נחלקו על העושה מלאכה בין השמשות",
+      "en": "Rabbi Yosei: they agree twilight work is exempt, since part was done each day; they dispute work in the middle of the day, unsure whether on Shabbat or Yom Kippur, or which labor; Rabbi Yehuda says Rabbi Yehoshua exempts even from an asham taluy.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "רבי שמעון ורבי שמעון שזורי אומרים",
+      "en": "Rabbi Shimon and Rabbi Shimon Shezuri: they agree where the doubt is within one category, and dispute only where it is between two categories.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "ללקוט תאנים וליקט ענבים",
+      "en": "Rabbi Yehuda: even one who meant figs and picked grapes is in this dispute, yet he wonders whether Rabbi Yehoshua exempts him; the Mishnah says 'in it he sinned' only excludes one who acts unawares.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "אי חלב אכל – חייב, אי נותר אכל – חייב",
+      "en": "Gemara: Rabbi Eliezer says whichever it was, he is liable; Rabbi Yehoshua answers from 'in it he sinned' that he is not liable until he knows which sin he did.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Unsure which of two sins was done",
+    "cols": [
+      "Rabbi Eliezer",
+      "Rabbi Yehoshua"
+    ],
+    "rows": [
+      {
+        "label": "Unsure which of two prohibited acts (fat or notar, wife or sister)",
+        "cells": [
+          "Obligated in a sin offering",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Work at twilight between Shabbat and Yom Kippur",
+        "cells": [
+          "Exempt (Rabbi Yosei: part each day)",
+          "Exempt (Rabbi Yosei: part each day)"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

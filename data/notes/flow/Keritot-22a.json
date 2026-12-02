@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 22a",
+  "summary": "The Gemara completes the question of human blood (forbidden but not a commanded avoidance, with a baraita on human milk), then asks whether the blood of a heart is punished by karet and where it comes from. It defines blood of bloodletting 'with which the soul departs' (Rabbi Yochanan: while it spurts; Reish Lakish: from the black drop on) and the dispute over blood of exudate, tied to atonement. The amud then opens the next Mishnah, in which Rabbi Akiva requires an asham taluy for doubtful misuse of consecrated property, with Rabbi Tarfon's and Rabbi Akiva's exchange.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דפירש. כי קאמר רב – בדלא פירש",
+      "en": "The baraita calling human blood forbidden is about blood separated from a person; Rav Sheshet is about blood still in the body, like blood on bread or between the teeth.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "וזה לכם הטמא",
+      "en": "Another version is the baraita that human milk is permitted, and the same verse excludes human blood, since only the animals named are forbidden.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הלב, קורעו ומוציא את דמו",
+      "en": "Mishnah in Chullin: tear a heart before cooking; Rav says this is said only of a bird's heart, since a mammal's heart holds an olive-bulk of blood and eating it brings karet.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "דם הטחול, דם הלב, דם הכליות, דם אברים",
+      "en": "A baraita calls blood of the heart a mere prohibition without karet; the answer is that this means blood absorbed in the walls, while Rav means blood drawn in from elsewhere when the soul leaves.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "איזהו דם הקזה שהנשמה תלויה בו",
+      "en": "What is blood of bloodletting upon which the soul depends?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כל זמן שמקלח",
+      "en": "Rabbi Yochanan: as long as it spurts; Reish Lakish: from the first blackening drop on, so even slow flow counts; baraitot are brought against Reish Lakish, which are explained as a dispute of Tannaim.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "הקיז דם לבהמה וקיבל דמה בשני כוסות",
+      "en": "If an animal's blood is caught in two cups, is the second cup also forbidden? Rabbi Zeira says it follows the dispute: Reish Lakish two sin offerings, Rabbi Yochanan one.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה מחייב בדם התמצית",
+      "en": "Rabbi Yehuda obligates for blood of exudate; Rabbi Elazar says he concedes it does not atone on the altar, and a baraita on 'any blood' supports this as Rabbi Yehuda's.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי עקיבא מחייב על ספק מעילה אשם תלוי",
+      "en": "Mishnah: Rabbi Akiva obligates an asham taluy for doubtful misuse of consecrated property and the Sages exempt, since it comes only for doubt about a sin offering; Rabbi Akiva concedes that he does not bring payment for the misuse until it becomes definitely known to him that he misused.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מה לזה מביא שתי אשמות",
+      "en": "Rabbi Tarfon: bring the payment with its fifth at once and a two-sela guilt offering, stipulating it is definite if there was misuse and provisional if not; Rabbi Akiva says this is right for minor misuse, but with a doubtful ten thousand dinars it is better to bring only the provisional offering, so he concedes only for minor misuse.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Blood with which the soul departs",
+    "cols": [
+      "Rabbi Yochanan",
+      "Reish Lakish"
+    ],
+    "rows": [
+      {
+        "label": "Where does it begin and end",
+        "cells": [
+          "Only while it spurts",
+          "From the black drop on, including slow flow"
+        ]
+      },
+      {
+        "label": "Blood in two cups",
+        "cells": [
+          "One sin offering",
+          "Two sin offerings"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

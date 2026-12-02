@@ -1,0 +1,87 @@
+{
+  "ref": "Keritot 19b",
+  "summary": "The Gemara asks what 'one who acts unawares' means in the verse 'in it he sinned', finding it is not liable for forbidden fats and relations (where he enjoys the act) nor for Shabbat (where only intended labor counts), and defines the leftover cases with Rava and Abaye. It then explains Rabbi Yosei's reply about twilight, Rabbi Yehuda's claim that Rabbi Yehoshua exempts even from an asham taluy, and whether Rabbi Shimon obligates one who is unsure he sinned at all. It ends with Rav Nachman citing Shmuel on the acting-unawares rule, tested by Rava (the two babies) and Rav Yehuda (picking figs for grapes).",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מתעסק דמאי",
+      "en": "In which case does 'excludes one who acts unawares' apply? Not forbidden fat and relations, where he is liable because he enjoys it, and not Shabbat, where only planned labor is forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "נתכוון לחתוך את התלוש וחתך את המחובר",
+      "en": "It applies where he meant to cut a detached plant and cut an attached one: Rava exempts, Abaye obligates; where he meant to lift it, all agree he is exempt.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "דקדקתם אחרי",
+      "en": "Baraita: when asked about lifting at twilight, Rabbi Yosei answers 'you were precise with me', and the Gemara says he still holds his own ruling that part is today and part tomorrow.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולרבי יוסי גמר מלאכה, לרבי אליעזר פטור",
+      "en": "Rabbi Eliezer obligates for the final thread in weaving, but Rav Yosef reads his Mishnah as 'two threads on the cloth', so a completed part counts.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "פרט לזה שידע שחטא",
+      "en": "Baraita: Rabbi Yehuda says Rabbi Yehoshua exempts even from an asham taluy, since the verse excludes one who knows he sinned; Rabbi Shimon answers that he does bring one, because 'he did not know' what he did.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ספק אכל חלב ספק לא אכל",
+      "en": "For one unsure whether he sinned at all, the baraita says to go and ask; the Gemara proves from another baraita that Rabbi Shimon obligates an asham taluy.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר רב נחמן אמר שמואל: מתעסק בחלבים ועריות – חייב",
+      "en": "Shmuel (via Rav Nachman): one who acts unawares is liable for forbidden fat and relations because he enjoys it, and exempt on Shabbat since only planned labor is forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שכח ומל את של אחר השבת בשבת",
+      "en": "Rava objects from the two babies, where Rabbi Eliezer obligates and Rabbi Yehoshua exempts; Rav Nachman says that case is making a wound, where even destructive work is liable.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתכוין ללקט תאנים וליקט ענבים",
+      "en": "Rav Yehuda objects from picking figs for grapes, but Shmuel answers it is where he forgot his intent and his hand picked what he first meant.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "One who acts unawares on Shabbat",
+    "cols": [
+      "Abaye",
+      "Rava"
+    ],
+    "rows": [
+      {
+        "label": "Meant to cut a detached plant, cut an attached one",
+        "cells": [
+          "Liable (intended some cutting)",
+          "Exempt (no forbidden cutting)"
+        ]
+      },
+      {
+        "label": "Meant to lift a detached plant, cut an attached one",
+        "cells": [
+          "Exempt",
+          "Exempt"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

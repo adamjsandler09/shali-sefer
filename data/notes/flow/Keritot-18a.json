@@ -1,0 +1,99 @@
+{
+  "ref": "Keritot 18a",
+  "summary": "The Gemara finishes its objections to the ruling that a single doubtful piece of fat is exempt, answering each as Rabbi Eliezer's or Rabbi Meir's view, and then gives Rav Nachman's reason that the prohibition must be established. It asks the difference between the reasons offered, then sets Rav's single piece case in the dispute between Rabbi Eliezer and the Sages about a volunteered asham taluy. A baraita lists cases of two pieces eaten by a Jew, a gentile or an animal, and the amud ends asking whose view it follows, which continues on 18b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ספק בן תשעה לראשון או בן שבעה לאחרון",
+      "en": "Objections to Rabbi Zeira from the levirate-birth doubt and the blood-found-on-her-cloth Mishnah, each answered as the view of Rabbi Eliezer.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שתי חתיכות – איקבע איסורא",
+      "en": "Rav Nachman: Rav's reason is that with two pieces a forbidden piece was definitely present, so the prohibition is established; with one piece it is not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי איכא בין איקבע איסורא",
+      "en": "The difference between the reasons is a case where a gentile ate the first piece before a Jew ate the second; Rava and Rabbi Zeira exempt, Rav Nachman obligates.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רבא לרב נחמן",
+      "en": "Rava objects to Rav Nachman from the koy, the levirate-birth doubt and the cloth Mishnah; Rav Nachman answers Rabbi Eliezer does not require an established prohibition, and is silent at the last.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "דהא מני רבי מאיר היא",
+      "en": "Afterwards Rav Nachman realized the cloth Mishnah is Rabbi Meir's, who also needs no established prohibition, shown by his obligating one who slaughters an asham taluy outside.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "באנו למחלוקת רבי אליעזר וחכמים",
+      "en": "Rabba bar Avuh quoting Rav: a single doubtful piece falls under the dispute between Rabbi Eliezer, who lets one bring an asham taluy at will, and the Sages, who need a true doubt.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי איריא כי אכלה",
+      "en": "Why does Rav specify that he ate it, when Rabbi Eliezer allows it even without eating?",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "רבי אליעזר אליבא דבבא בן בוטא",
+      "en": "Rav Ashi: Rav follows Rabbi Eliezer's view in line with Bava ben Buta, who was told to wait until a real doubt arose.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "היו לפניו שתי חתיכות, אחת של שומן ואחת של חלב",
+      "en": "Baraita: with two pieces, a Jew who eats first and then a gentile, dog or raven eats the second is liable; if a gentile ate first, the Jew is exempt, but Rabbi (Yehuda HaNasi) obligates him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל את הראשונה בשוגג, והשניה במזיד",
+      "en": "Intentional and unwitting cases are listed too, and if two Jews each ate one unwittingly, both are obligated, the second so as not to leave the first's sin offering established.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ומנו? אי רבי – מן הדין ומן הדין הוא",
+      "en": "Whose view? If Rabbi's, the second is obligated by law, and if the Sages', why bring a non-sacred animal into the courtyard?",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "A doubtful piece when only one remains",
+    "cols": [
+      "Rabbi (Yehuda HaNasi)",
+      "Tanna Kamma of the baraita"
+    ],
+    "rows": [
+      {
+        "label": "Gentile ate the first piece, a Jew ate the second",
+        "cells": [
+          "Obligated",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Jew ate the first piece, gentile the second",
+        "cells": [
+          "Obligated",
+          "Obligated"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}
