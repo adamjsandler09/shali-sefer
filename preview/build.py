@@ -62,6 +62,10 @@ open(os.path.join(site, "manifest.webmanifest"), "w").write(json.dumps({
 for f in glob.glob(os.path.join(os.path.dirname(site), "translations", "*.json")):
     if os.path.basename(f) != "edits.json":
         shutil.copy(f, os.path.join(site, "translations"))
+# the Tannaim and Amoraim (names and generations, from Sefaria's topics) for the sage cards
+if os.path.exists(os.path.join(os.path.dirname(site), "data", "sages.json")):
+    os.makedirs(os.path.join(site, "data"), exist_ok=True)
+    shutil.copy(os.path.join(os.path.dirname(site), "data", "sages.json"), os.path.join(site, "data", "sages.json"))
 # our own written daf notes (Flow per daf, Foundations per perek), fetched by the page when that daf opens
 notes_src = os.path.join(os.path.dirname(site), "data", "notes")
 if os.path.isdir(notes_src):

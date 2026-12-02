@@ -1669,7 +1669,7 @@
           <button class="auto ${state.autoTags ? "on" : ""}" data-act="autotags" title="Color each line by its role in the sugya">Sugya colors ${state.autoTags ? "on" : "off"}</button>
         </div>
         <div class="mk-foot">
-          ${page.kind === "daf" && page.streams.gemara?.length ? `<button class="link-s daf-note" data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button><button class="link-s daf-note" data-ribbon="found" title="The key concepts of this perek" hidden>Foundations</button>` : ""}
+          ${page.kind === "daf" && page.streams.gemara?.length ? `<button class="link-s daf-note" data-ribbon="flow" title="The flow of the sugya, as a chart">Flow</button><button class="link-s daf-note" data-ribbon="found" title="The key concepts of this perek" hidden>Foundations</button><button class="link-s daf-note" data-ribbon="sages" title="The Tannaim and Amoraim on this daf">Tannaim &amp; Amoraim</button>` : ""}
           <button class="link-s" data-act="coms">${comCount} ${page.kind === "daf" ? "Connections" : "Commentaries"}</button>
           <button class="chev" data-act="settings" aria-label="Reading settings">${state.settings ? ICON.down : ICON.up}</button>
         </div>
@@ -1685,6 +1685,7 @@
     el.addEventListener("click", (e) => {
       if (e.target.closest('[data-ribbon="flow"]')) { showFlowPanel(page); return; }
       if (e.target.closest('[data-ribbon="found"]')) { showFoundations(page); return; }
+      if (e.target.closest('[data-ribbon="sages"]')) { showSages(page); return; }
       const lay = e.target.closest("[data-layout]"); if (lay) { const was = state.layout; state.layout = lay.dataset.layout; store.set("layout", state.layout); if (was !== state.layout && state.book?.kind === "chumash") reopenChumash(); else rerender(); return; }
       if(e.target.closest('[data-act="more"]') && getComputedStyle(el.querySelector('.mk-top [data-act="save"]')).display !== "none") { state.settings = !state.settings; rerender(); return; }   // every tool already shows: ••• opens the reading settings
       if(e.target.closest('[data-act="more"]')) { const open=el.classList.toggle('tools-open'); e.target.closest('button').setAttribute('aria-expanded',String(open)); return; }
@@ -1790,6 +1791,7 @@
       }
       bindText(inner);
       paintTags(inner, page);
+      if (page.kind === "daf") markSages(inner, page);
       paintUserTags(inner);
       translator.request();
       edits.apply();
@@ -2162,6 +2164,8 @@
     inner.addEventListener("click", (e) => {
       const w = e.target.closest(".w[data-w]");
       if (!w) return;
+      // a sage's name, while the Tannaim & Amoraim panel is open: show that sage's card
+      if (w.dataset.sage && document.querySelector(".sheet.sages")) { sageCard(w.dataset.sage); return; }
       if (state.tagMode === "single" && state.pendingTag != null) { setTag([w], state.pendingTag); return; }
       if (state.unit === "select") return;   // selecting with the cursor; the selectionchange handler translates it
       { const sl = window.getSelection(); if (sl && !sl.isCollapsed && sl.toString().trim().includes(" ")) return; }   // words were just selected: they stay translated
@@ -3134,6 +3138,88 @@
       <div class="sheet-b">${f?.terms?.length ? f.terms.map((t) => `<div class="fd-t"><div class="fd-h"><b>${esc(t.en || "")}</b><span class="he">${esc(t.he || "")}</span></div><p>${esc(t.explain || "")}</p></div>`).join("") : `<p class="sub">Foundations for this perek aren't written yet.</p>`}</div></aside>`);
     sheet.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) sheet.remove(); });
     document.querySelector(".mk-stage").appendChild(sheet);
+  }
+  // ---------- Tannaim & Amoraim: the sages on the daf (names from data/sages.json, built from Sefaria's topics) ----------
+  // Each name's Hebrew forms are matched on the Gemara, longest first, with a prefix letter allowed (דרב הונא, ורבי יוחנן).
+  // The card (bio, generation, teachers and students) is read from Sefaria when it opens.
+  let SAGES = null, sagesLoad = null, SAGE_BY = null, SAGE_FORMS = null;
+  const loadSages = () => (sagesLoad ||= fetch("data/sages.json").then((r) => (r.ok ? r.json() : null)).then((d) => {
+    if (!d) return;
+    SAGES = d.people; SAGE_BY = new Map(SAGES.map((p) => [p.slug, p])); SAGE_FORMS = new Map();
+    const COMMON = new Set(["אבא", "בר", "בן", "רבינו", "מר", "אחר", "אחרים", "חכמים", "רבנן", "תנא", "זקן", "הזקן", "נשיא"]);   // ordinary words (or a nickname like אחר, "another") when they stand alone
+    // a form shared by several people goes to the one Sefaria gives a generation to (the Talmud's usual sage of that name)
+    SAGES.slice().sort((a, b) => (b.gen ? 1 : 0) - (a.gen ? 1 : 0)).forEach((p) => p.he.forEach((f) => {
+      const k = f.replace(/['"]/g, ""); if (k.length < 2 || COMMON.has(k)) return;
+      if (!SAGE_FORMS.has(k)) SAGE_FORMS.set(k, p.slug);
+    }));
+  }).catch(() => {}));
+  const plainW = (t) => String(t).replace(NIKUD, "").replace(/[^א-ת]/g, "");
+  function findSages(words) {
+    // words: plain Hebrew tokens of one passage → [{from, to, slug}]
+    const out = [];
+    for (let i = 0; i < words.length; ) {
+      let hit = null;
+      for (let n = Math.min(6, words.length - i); n >= 1 && !hit; n--) {
+        const seq = words.slice(i, i + n);
+        const tries = [seq.join(" ")];
+        if (/^[ודלכמשב]/.test(seq[0]) && seq[0].length > 2) tries.push([seq[0].slice(1), ...seq.slice(1)].join(" "));
+        for (const t of tries) { const slug = SAGE_FORMS.get(t); if (slug) { hit = { from: i, to: i + n, slug }; break; } }
+      }
+      if (hit) { out.push(hit); i = hit.to; } else i++;
+    }
+    return out;
+  }
+  async function markSages(inner, page) {
+    await loadSages(); if (!SAGE_FORMS) return;
+    const found = [];
+    (page.streams.gemara || []).forEach((p) => {
+      const els = []; for (let i = p.from; i < p.to; i++) { const w = inner.querySelector(`.w[data-w="${p.key}:${i}"]`); if (w) els.push(w); }
+      findSages(els.map((w) => plainW(w.textContent))).forEach((m) => {
+        els.slice(m.from, m.to).forEach((w) => { w.dataset.sage = m.slug; w.classList.add("sage"); });
+        if (!found.includes(m.slug)) found.push(m.slug);
+      });
+    });
+    page.sages = found;
+  }
+  const GEN_YEARS = { Z: [-200, 10], T1: [10, 80], T2: [80, 110], T3: [110, 135], T4: [135, 170], T5: [170, 200], T6: [200, 220], A1: [220, 250], A2: [250, 290], A3: [290, 320], A4: [320, 350], A5: [350, 375], A6: [375, 425], A7: [425, 460], A8: [460, 500] };
+  const genText = (g) => (!g ? "" : g[0] === "T" ? `Tanna · ${g.slice(1) ? ORDN(+g.slice(1)) + " generation" : ""}` : g[0] === "A" ? `Amora · ${ORDN(+g.slice(1))} generation` : g[0] === "Z" ? "Zugot (pairs)" : g);
+  const ORDN = (n) => (n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : n + "th");
+  async function showSages(page) {
+    const open = document.querySelector(".sheet.sages"); document.querySelector(".sheet")?.remove();
+    if (open) return;
+    await loadSages();
+    if (!page.sages) { const inner = document.querySelector(".leaf:not(.turning) .leaf-inner"); if (inner) await markSages(inner, page); }
+    const list = (page.sages || []).map((s) => SAGE_BY.get(s)).filter(Boolean);
+    const sheet = h(`<aside class="sheet flow sages" aria-label="Tannaim and Amoraim">
+      <div class="sheet-h"><h3>Tannaim &amp; Amoraim</h3><small class="fl-ro">${list.length} on this daf · tap a name</small><span class="sp"></span><button class="mk-ic" data-close aria-label="Close">${ICON.close}</button></div>
+      <div class="sheet-b"><div class="sg-list">${list.map((p) => `<button class="sg-row" data-sg="${esc(p.slug)}"><b>${esc(p.en)}</b><span class="he">${esc(p.heName)}</span><small>${esc(genText(p.gen))}</small></button>`).join("") || `<p class="sub">No Tannaim or Amoraim found on this daf.</p>`}</div><div class="sg-card"></div></div></aside>`);
+    sheet.addEventListener("click", (e) => {
+      if (e.target.closest("[data-close]")) return sheet.remove();
+      if (e.target.closest("[data-back]")) { $(".sg-card", sheet).innerHTML = ""; $(".sg-list", sheet).hidden = false; return; }
+      const r = e.target.closest("[data-sg]"); if (r) sageCard(r.dataset.sg);
+    });
+    document.querySelector(".mk-stage").appendChild(sheet);
+  }
+  const sageCache = new Map();
+  async function sageCard(slug) {
+    const sheet = document.querySelector(".sheet.sages"); if (!sheet) return;
+    const card = $(".sg-card", sheet), list = $(".sg-list", sheet), p = SAGE_BY?.get(slug) || { slug, en: slug, heName: "", gen: "" };
+    list.hidden = true;
+    card.innerHTML = `<button class="linkish" data-back>‹ All on this daf</button><p class="sub">Loading…</p>`;
+    let d = sageCache.get(slug); if (!d) { d = await sget(`/api/topics/${encodeURIComponent(slug)}?with_links=1`).catch(() => null); sageCache.set(slug, d); }
+    if (!document.contains(card)) return;
+    const links = (k) => (d?.links?.[k]?.links || []).map((x) => x.topic).filter((x) => SAGE_BY?.has(x));
+    const chips = (arr) => arr.map((x) => `<button class="chip" data-sg="${esc(x)}">${esc(SAGE_BY.get(x).en)}</button>`).join("");
+    const yr = GEN_YEARS[p.gen];
+    const pos = (y) => Math.max(0, Math.min(100, ((y + 200) / 700) * 100));   // the bar spans 200 BCE to 500 CE
+    const bio = d?.description?.en || "";
+    card.innerHTML = `<button class="linkish" data-back>‹ All on this daf</button>
+      <div class="sg-hd"><b>${esc(p.en)}</b><span class="he">${esc(p.heName)}</span></div>
+      <div class="sg-gen">${esc(genText(p.gen)) || "Generation not listed"}</div>
+      ${yr ? `<div class="sg-era"><span style="left:${pos(yr[0])}%;width:${Math.max(2, pos(yr[1]) - pos(yr[0]))}%"></span></div><div class="sg-era-k"><span>Zugot</span><span>Tannaim</span><span>Amoraim</span></div>` : ""}
+      ${bio ? `<p class="sg-bio">${esc(bio)}</p>` : `<p class="sub">Sefaria has no biography for this sage yet.</p>`}
+      ${links("learned-from").length ? `<div class="sg-k">Teachers</div>${chips(links("learned-from"))}` : ""}
+      ${links("taught").length ? `<div class="sg-k">Students</div>${chips(links("taught"))}` : ""}`;
   }
   function showCharts(open) {
     document.querySelector(".ch-bg")?.remove();
