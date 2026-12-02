@@ -38,6 +38,7 @@ These are Otzar Shalhevet's own study notes. They are written fresh from the Gem
 
 ## Accuracy
 - Every step must match what the Gemara says. Check the Hebrew and the English.
+- Read every segment's English in full, never cut off. If a passage is long, read it in pieces; a step written from a cut-off passage isn't acceptable.
 - `he` quotes are copied exactly from Sefaria's Hebrew (strip nikud and HTML).
 - Don't invent rulings. If the Gemara doesn't decide, say "Not decided".
 - When a table cell is inferred rather than stated, keep it cautious and mention it in your report.

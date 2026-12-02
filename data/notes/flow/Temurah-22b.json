@@ -1,0 +1,80 @@
+{
+  "ref": "Temurah 22b",
+  "summary": "The Gemara defines what counts as a lost sin offering (a loss at night, a theft, an animal that is intermingled, or one lost from the owner but known to the shepherd) and takes up Rav Pappa's question about an animal found after the blood is already collected. The next Mishnah gives a series of cases of lost sin offerings and lost money, with Rebbi's rule that if both animals are fit one is offered and the other dies, and the Gemara starts to compare its clauses, which continues on 23a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "גופא אמר רבא אבודה דלילה לא שמה אבודה",
+      "en": "Rava: a sin offering lost at night is not called lost; this fits either Rebbi, who treats only a loss by day as lost, or the Rabbis in a case where the animal was still lost at atonement.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר אביי נקטינן אבידה ולא גנובה אבידה ולא גזולה",
+      "en": "Abaye: only a lost sin offering is left to die, not one that was stolen or robbed, which grazes and is sold.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "היכי דמי אבידה אמר רבי אושעיא אפילו אחת בעדרו",
+      "en": "What counts as lost? Rabbi Oshaya: even one animal intermingled with others, or with one non-sacred animal, so the owner cannot tell it apart; Rabbi Yochanan's wording is debated.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אמר רב פפא גמרינן אבודה ממנו ולא מרועה",
+      "en": "Rav Pappa: an animal lost from the owner but not from the shepherd, who knows which it is, is not considered lost.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בעי רב פפא אבודה בכוס מהו",
+      "en": "Rav Pappa asks about an original animal found after the second offering's blood was collected in a cup; the Gemara gives two readings of whose view and which case he means.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המפריש חטאת ואבדה והפריש אחרת תחתיה ואחר כך",
+      "en": "Mishnah: one who designated another sin offering in place of a lost one and offered it, and then the first is found, leaves the first to die; and money lost and found is forbidden if an animal was already offered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפריש חטאת ואבדה והפריש אחרת תחתיה לא הספיק להקריבה",
+      "en": "If neither was offered and both animals are fit, Rebbi says one is offered and the other dies, and the Rabbis disagree, with their view continuing on 23a.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "המפריש חטאת והרי היא בעלת מום מוכרה",
+      "en": "A blemished sin offering is sold and another is brought; Rabbi Elazar son of Rabbi Shimon says that if the second is offered before the first is slaughtered, the first dies.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "טעמא דהקריב אחרת תחתיה הא לא הקריב אחרת",
+      "en": "The Gemara infers that the first clause dies only because another was offered, and asks whether it follows the Rabbis while the last clause follows Rebbi, a question that continues on 23a.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Both sin offerings found, both fit",
+    "cols": [
+      "Rebbi",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Lost animal found after a replacement was designated, neither offered",
+        "cells": [
+          "One is offered, the other dies",
+          "Disagree; their view is stated on the next amud"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

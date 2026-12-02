@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 21a",
+  "summary": "The Gemara answers Rabbi Avin bar Chiyya's challenge (the offspring in the Mishnah was a female) and then opens a Mishnah on the substitutes of a firstborn and an animal tithe, which graze until blemished and are eaten. It asks about blemishing such a substitute, compares it to the mistaken ninth animal, and raises a contradiction about firstborn animals brought from outside Eretz Yisrael, which leads to Rabbi Yishmael's teaching on second tithe and continues on 21b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הכא במאי עסקינן כגון שילדה נקבה",
+      "en": "Rabbi Avin bar Kahana answers that the Mishnah speaks of a female who gave birth to a female, which cannot itself be a guilt offering.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תמורת הבכור והמעשר ולדן ולד ולדן עד סוף",
+      "en": "Mishnah: substitutes of the firstborn and animal tithe, and their offspring, graze until blemished and are eaten; unlike other offerings, they are not redeemed, and Rabbi Shimon says this is because they can be eaten outside Eretz Yisrael.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רבא בר רב עזא בען במערבא",
+      "en": "Rava bar Rav Azza: in the West they asked whether one who blemishes the substitute of a firstborn or tithe is liable.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי ותיבעי לך המטיל מום בתשיעי",
+      "en": "Abaye asks why not ask about the ninth animal mistakenly called the tenth, and answers that the verses 'the tenth shall be holy' and 'they are holy' exclude these from the altar, so there is no liability.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רב נחמן בר יצחק מתני לה הכי",
+      "en": "Rav Nachman bar Yitzchak teaches the exchange in reverse: the question was about the ninth animal and Abaye asked about the substitutes.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ורמינהו בן אנטיגנוס העלה בכורות",
+      "en": "A contradiction with the Mishnah's permission to offer unblemished firstborn from outside Eretz Yisrael: ben Antigonus brought up firstborn from Babylonia and they were not accepted.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "דתניא רבי יוסי אומר שלשה דברים משום שלשה זקנים",
+      "en": "A baraita of Rabbi Yosei in the name of three elders: Rabbi Yishmael says second tithe may not be eaten in Jerusalem today, learned from the firstborn and first fruits.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "וליהדר דינא וליתי",
+      "en": "Why not learn second tithe from what firstborn and first fruits share? Rav Ashi: because both involve the altar.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "ומאי קסבר אי קסבר קדושה ראשונה קידשה לשעתה",
+      "en": "What does Rabbi Yishmael hold about the sanctity of Jerusalem after the Temple's destruction? The answer is that the first consecration was for its time only, in a case where the blood was sprinkled before the destruction; this continues on 21b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

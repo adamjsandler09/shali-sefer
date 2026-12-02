@@ -1,0 +1,61 @@
+{
+  "ref": "Temurah 22a",
+  "summary": "The fourth perek's Mishnah continues with no benefit and no misuse from the sin offerings left to die and with cases before atonement. The Gemara asks why the list is split, then examines Reish Lakish on a sin offering past its first year and how the Mishnah can fit his view, with Rabba's and Rava's readings, and challenges from Rava's own rule on night losses and from the goats of Yom Kippur.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא נהנין ולא מועלין ואם עד שלא כיפרו",
+      "en": "Mishnah: one may not benefit from these animals, but after the fact there is no misuse; if the lost animal was found before atonement, it grazes until blemished and is sold for a sin offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא לא תני להו גבי הדדי",
+      "en": "Why does the Mishnah not list all five together? The Gemara also asks why the Mishnah appears in both Me'ila and Temura.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר ריש לקיש חטאת שעיברה שנתה רואין אותה כאילו",
+      "en": "Reish Lakish: a sin offering past its first year is treated as if it stood in a cemetery, so it grazes until blemished, is sold, and buys another sin offering.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תנן שעיברה שנתה ואבדה ונמצאת בעלת מום",
+      "en": "The Mishnah says such an animal dies if atonement was already made, which seems to refute Reish Lakish.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אמר לך ריש לקיש כי קתני רישא מתה",
+      "en": "Reish Lakish: the first clause speaks only of one lost and found blemished.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אי הכי אימא סיפא אם עד שלא כיפרו הבעלים",
+      "en": "But then why does the last clause teach the animal grazes until blemished? Rabba reads a temporary blemish, Rava refutes this twice and says the Mishnah has two disqualifying factors, so both clauses are needed.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבא הכי והאמר רבא אבידה דלילה לא",
+      "en": "Did Rava say that? He says a loss at night is not called lost; the Gemara distinguishes a night loss, where the animal is fit for nothing, from this case.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "תנן השני ירעה עד שיסתאב וימכר ויפלו דמיו לנדבה",
+      "en": "Another challenge to Rava from the Yom Kippur goats in Yoma, where a first goat that is rejected does not die even though it resembles an animal past its year.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר לך דחויין לחוד ואבודין לחוד",
+      "en": "Rava answers that rejected animals and lost animals are different, since an owner of a lost animal still hopes to find it.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

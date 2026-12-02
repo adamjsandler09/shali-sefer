@@ -1,0 +1,49 @@
+{
+  "ref": "Temurah 21b",
+  "summary": "The Gemara completes Rabbi Yishmael's teaching on second tithe and the baraita's other two elders (Rabbi Akiva on bringing up a firstborn, Ben Azzai on eating second tithe), then 'others' on a firstborn past its year, and closes the third perek. The fourth perek opens with the Mishnah on a sin offering's offspring, substitute and owner's death, which continues on 22a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ואתי מעשר ויליף מבכור",
+      "en": "Rabbi Yishmael learns second tithe from the firstborn by juxtaposition; the Gemara asks whether sacred things may be learned from each other, and answers that second tithe is non-sacred.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רבי עקיבא אומר יכול יעלה אדם בכור מחוצה לארץ",
+      "en": "Rabbi Akiva: a firstborn may not be brought up from outside Eretz Yisrael, since the verse links it to tithe of grain; so the Mishnah follows Rabbi Yishmael and ben Antigonus follows Rabbi Akiva.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "בן עזאי אומר יכול",
+      "en": "Ben Azzai: one might have thought second tithe could be eaten anywhere overlooking Jerusalem, but the verse requires eating 'before the Lord', and the Gemara explains his difficulty from the difference between Shiloh and Jerusalem.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אחרים אומרים יכול יהא בכור שעברה שנתו כפסולי המוקדשין",
+      "en": "Others: a firstborn past its first year is not disqualified like other offerings, since the verse links it to second tithe.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולרבנן דמפקי להו לטעמא אחרינא משנה לחבירתה מנא להו",
+      "en": "The Gemara asks where the Rabbis learn this, and answers from 'year by year', while the others use that phrase for the time of eating a firstborn.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הדרן עלך אלו קדשים",
+      "en": "The third perek ends here.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולד חטאת ותמורת חטאת וחטאת שמתו בעליה",
+      "en": "New perek, Mishnah: the offspring and substitute of a sin offering and one whose owner died are left to die; also one past its year or lost then found blemished after atonement.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

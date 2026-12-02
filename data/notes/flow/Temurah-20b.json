@@ -1,0 +1,55 @@
+{
+  "ref": "Temurah 20b",
+  "summary": "Rabbi Chiyya bar Abba's objection to Rabbi Yochanan is answered with a second reading of Rabbi Shimon. A new Mishnah covers the substitute of a guilt offering and its offspring, which graze and are sold for communal gift offerings, with Rabbi Eliezer saying they die and Rabbi Elazar saying the owner brings a burnt offering, and the Gemara explains why both disputes are needed. The amud ends with Rabbi Avin's question about the offspring of a female designated for a guilt offering, continuing on 21a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דליכא שם אשם על אמו אבל גבי נקבה לעולה",
+      "en": "The objection finishes: a female for a burnt offering has inherent sanctity even for Rabbi Shimon, and Rabbi Shimon also says it makes a substitute, so the question remains.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה רבי יהושע סבר ליה כאידך תנא אליבא",
+      "en": "Rabbi Yochanan: Rabbi Yehoshua follows another Tanna's report of Rabbi Shimon, in a baraita from Rabbi Shimon ben Yehuda, that even a female burnt offering makes no substitute.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תמורת אשם ולד תמורה ולדן ולד ולדן עד",
+      "en": "Mishnah: the substitute of a guilt offering and its offspring graze, are sold, and the money goes to communal gift offerings; Rabbi Eliezer says they die, and Rabbi Elazar says the owner brings a burnt offering with the money.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אשם שמתו בעליו ושכיפרו בעליו ירעו עד שיסתאבו",
+      "en": "The same dispute applies to a guilt offering whose owner died or whose owner already atoned through another animal.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "והלא אף נדבה עולה היא ומה בין דברי רבי",
+      "en": "What differs between Rabbi Elazar and the Rabbis, since a gift offering is also a burnt offering? A communal gift offering takes no hands, its libations are paid by the community, and the priest-owner gets no right to its service.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "וצריכא",
+      "en": "Both disputes are needed: if only the atoned guilt offering were taught, Rabbi Eliezer might hold a special decree there, and if only the substitute were taught, the Rabbis might concede in the atoned case.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב נחמן אמר רבה בר אבוה מחלוקת לאחר",
+      "en": "Rav Nachman for Rabba bar Avuh: the dispute is only after atonement, and Rava refutes this twice and restates it as before atonement; the Gemara concedes a difficulty from Rav Chananya's baraita.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי אבין בר חייא מרבי אבין בר",
+      "en": "Rabbi Avin bar Chiyya asks whether the offspring of a female designated as a guilt offering, born a male, is offered as a burnt offering; Rabbi Avin bar Kahana says yes, because it is fit for the altar, and is challenged from the Mishnah.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}
