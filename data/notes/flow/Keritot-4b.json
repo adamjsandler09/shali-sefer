@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 4b",
+  "summary": "The Gemara finishes placing the baraita on forbidden fat (two dishes), then counts how many prohibitions apply to the fat of sacrificial animals, where Rabbi Yehuda finds three and the Rabbis two, and how they differ on learning one prohibition from another. A juxtaposition of fat and blood, the three karet verses and five prohibitions of blood, and Rabbi Illa's three lashes for the second tithe fill the rest of the amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "תמחויין מחלקים",
+      "en": "Reish Lakish in the name of bar Ta'utni: the baraita (two offerings for two kinds of fat in one lapse) is about fat eaten from two separate dishes, which Rabbi Yehoshua says divides the liability, since Rabbi Yishmael and Rabbi Yehuda both give only one offering for one lapse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר חלב מוקדשין לוקה שלש",
+      "en": "Back to the baraita: fat of a carcass or of a sacrificial animal brings two sets of lashes, but Rabbi Yehuda says sacrificial fat brings three.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לאו ד״חקת עולם״ בקדשים ולאו ד״חלב שור״ בחולין",
+      "en": "Rav Sheizevi: Rabbi Yehuda's three come from three verses, but what do the Rabbis do with them? They hold one prohibition was said about sacrifices and the other about ordinary animals, both being needed.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הוה אמינא קדשים הוא דחמירי",
+      "en": "Each is needed: if only sacrifices were written, ordinary fat might be allowed; if only ordinary fat were written, sacrificial fat might be allowed since their meat was permitted. Rabbi Yehuda holds the fat verse is itself about sacrifices.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "לא ילפינן דבר הלמד מעניינו",
+      "en": "Does this mean the Rabbis reject learning from context? No: everyone accepts it, and the dispute is whether to learn one prohibition from one that carries karet, as Rabbi Yehuda does and the Rabbis do not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מה חלב לוקה שלש אף דם לוקה שלש",
+      "en": "Since Rabbi Yehuda has two prohibitions of fat already, the verse comparing fat and blood teaches that blood too brings three sets of lashes (not two, as the baraita first said), needed because blood is excluded from impurity.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מה חלב מיוחד שחלבו חלוק מבשרו",
+      "en": "The Rabbis use the same comparison to teach that, like fat, blood is separate from the flesh and does not combine with it for the minimum amount, which leaves out the blood of crawling animals; Ravina adds that a snake's blood does combine with its flesh.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שלש כריתות האמורות בדם",
+      "en": "Rava: the three karet verses on blood refer to ordinary blood, sacrificial blood, and blood that needs covering (after the Gemara corrects exudate, which has no karet according to the Rabbis).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חמשה לאוין האמורין בדם למה",
+      "en": "Rava: the five prohibitions on blood are ordinary blood, sacrificial blood, blood of covering, blood of limbs, and blood of exudate.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אכל מעשר דגן ותירוש ויצהר לוקה שלש",
+      "en": "Rabbi Illa: one who eats the second tithe of grain, wine and oil outside Jerusalem is flogged three times; the Gemara asks about general prohibitions, answering that the verses are superfluous, and the proof is then challenged as the amud ends.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Lashes for sacrificial fat",
+    "cols": [
+      "Rabbi Yehuda",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Lashes for eating fat of a sacrifice",
+        "cells": [
+          "Three",
+          "Two"
+        ]
+      },
+      {
+        "label": "Learning one prohibition from one with karet",
+        "cells": [
+          "Yes",
+          "No, only from another prohibition"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

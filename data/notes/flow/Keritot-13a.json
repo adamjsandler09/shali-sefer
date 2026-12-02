@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 13a",
+  "summary": "The Gemara decides that Rabbi Meir's 'toasted grain' is a stringency (a long drawn-out meal still counts), then tests Ravnai's report of Shmuel on how long impure food may take to make a person unfit for teruma, and refutes it from a baraita. The baraita's side rulings (no immersing in the middle, a pregnant woman, a woman nursing her child) lead to a long discussion of why a child nursing from an impure mother stays pure, with Rava and Rabbi Yochanan on whether milk needs a liquid to become susceptible; it continues on 13b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא לאו שמע מינה רבי מאיר לחומרא",
+      "en": "The Rabbis say 'unless he takes' the time of a half-loaf, which fits only if Rabbi Meir was stringent, so the Gemara concludes Rabbi Meir's 'toasted grain' means even a long meal is one act of eating.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בחלבים ובנבילה עד שישהא מתחלה ועד סוף בכדי אכילת פרס",
+      "en": "Ravnai in Shmuel's name: for forbidden fats and a carcass the whole eating must fit in the time of a half-loaf, but for impure foods, creeping things and liquids he is affected even if it lasts all day, as long as each olive-bulk is eaten within that time.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תיובתא דרבנאי תיובתא",
+      "en": "A baraita says impure foods combine to make him unfit only if from the start of the first eating to the end of the last it is no more than the time of a half-loaf, and this conclusively refutes Ravnai.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "לא התירו לאכול פחות מכשיעור לירד ולטבול",
+      "en": "The same baraita says the Sages did not allow someone who ate less than the amount to immerse in between, since he might think the first immersion is enough, and he would be wrong, as only the last one counts.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "התירו לה לעוברה לאכול פחות מכשיעור מפני הסכנה",
+      "en": "The baraita permits a pregnant woman to eat less than the amount for fear of miscarriage; Rav Pappa says this means she may even eat much in small amounts within the time limit.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "התירו לה למגע טמא מת להניק בנה ובנה טהור",
+      "en": "The Sages permit a woman impure from the dead to nurse, and her child stays pure; the Gemara asks why he is not made impure by the milk, rejecting 'the milk was not made susceptible' by the drop of milk left on the nipple.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "בטיפה מלוכלכת על פי הדד",
+      "en": "Rav Nachman in Rabba bar Avuh's name: the child nursed with one strong suck, leaving no drop on the nipple; Rava rejects it, since the baby's mouth is full of milk, and the place of milk is like a spring and needs no liquid to become susceptible.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "בנה טהור דספק ינק כשיעור וספק לא ינק",
+      "en": "Rava gives his reason: it is doubtful whether the child nursed the required amount, and doubtful whether within the time of a half-loaf, so the child stays pure.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "האשה שנטף חלב מדדיה ונפל לאויר תנור תנור טמא",
+      "en": "The Gemara asks whether Rava's 'spring' claim fits the Mishnah in Kelim: an oven becomes impure from a woman's dripping milk, which Rabbi Yochanan explains by the drop on the nipple, apparently requiring the milk to be made susceptible.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "תשעה משקין בזוב",
+      "en": "The Gemara considers that Rava may disagree with Rabbi Yochanan, citing the baraita of the nine liquids of a zav, some of which are pure and some impure; the discussion continues on 13b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

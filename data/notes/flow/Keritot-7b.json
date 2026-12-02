@@ -1,0 +1,99 @@
+{
+  "ref": "Keritot 7b",
+  "summary": "The Gemara finishes the blasphemer: Rabbi Akiva says he brings an offering because karet is written in an offering passage, and the Rabbis say the phrase 'bears his sin' only gives him karet; Tannaim also dispute what blasphemy is. A new Mishnah then sorts the women who miscarry into those whose offering is eaten, those whose offering is not eaten, and those who bring none, followed by Beit Shammai and Beit Hillel on a miscarriage on the night after day eighty.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מגדף מביא קרבן הואיל ובא בו כרת במקום קרבן",
+      "en": "Rabbi Akiva: the blasphemer brings an offering for an unwitting sin, since karet is written about him in a passage that deals with offerings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ליתן כרת למקלל",
+      "en": "The Rabbis answer that the phrase 'he shall bear his sin' is there only to give karet to one who curses God (by comparison with the second Pesach), not to add an offering.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "גירפתה הקערה וחיסרתה",
+      "en": "What is blasphemy? Isi ben Yehuda: like saying 'you cleaned the bowl and damaged it', i.e., cursing the Name; Rabbi Elazar ben Azarya: he cleaned it but did not damage it, since the verse speaks of idol worship; the Sages: only to give karet to one who curses.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יש מביאות קרבן ונאכל ויש מביאות קרבן ואינו נאכל",
+      "en": "New Mishnah: some women who miscarry bring a sin offering that is eaten, some bring one that is not eaten, and some bring none.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת כמין בהמה חיה ועוף",
+      "en": "Those whose offering is eaten: a woman who miscarries a fetus shaped like an animal, wild animal or bird (Rabbi Meir; the Sages require a human form), or a sandal, placenta, formed sac, or a fetus that emerges in pieces, and a maidservant too.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת ואין יודע מה הפילה",
+      "en": "Those whose offering is not eaten: a woman who does not know what she miscarried, and two women who miscarried, one of an exempt kind and one of an obliged kind; Rabbi Yosei says the offerings are not eaten when they go separate ways, but both are eaten if standing together.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת שפיר מלא מים",
+      "en": "Those who bring nothing: a woman who miscarries a sac full of water, blood or colors, a fetus shaped like fish, locusts or crawling things, a woman who miscarries on the fortieth day, and a woman delivering by caesarean section, for whom Rabbi Shimon obligates an offering.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "גיורת ושפחה מנין תלמוד לומר אשה",
+      "en": "Maidservant in the Mishnah: the Torah says 'the children of Israel', but 'a woman' includes a convert and a maidservant, and the Mishnah must teach this since a woman's mitzva might not be assumed to extend to a servant.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מודה רבי יוסי במחוסר כפרה",
+      "en": "Rabbi Yosei lets two women bring one offering on a condition, yet elsewhere rejects it; Rava and Rabbi Yochanan say he concedes for one who lacks atonement, since a woman's offering is only to permit eating sacrifices, while a sin offering needs definite knowledge.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ואם נקבה תלד לרבות לידה אחרת",
+      "en": "Rabbi Shimon obligates a caesarean birth from the verse 'and if she bears a female', adding another birth; the Rabbis learn from 'conceives and bears' that the birth must be from the same place as conception.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "המפלת לאור שמונים ואחד בית שמאי פוטרין מן הקרבן ובית הלל מחייבין",
+      "en": "Next Mishnah: a woman who gives birth to a girl, then miscarries another fetus on the night before her eighty-first day, is exempt from a second offering according to Beit Shammai and obliged according to Beit Hillel; Beit Hillel compare the night to the day and to a Shabbat day, and Beit Shammai answer that Shabbat day is fit for community offerings but night is fit for none.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Miscarriage on the night of day 81",
+    "cols": [
+      "Beit Shammai",
+      "Beit Hillel"
+    ],
+    "rows": [
+      {
+        "label": "Additional offering for a miscarriage that night",
+        "cells": [
+          "Exempt",
+          "Obligated"
+        ]
+      },
+      {
+        "label": "Main argument",
+        "cells": [
+          "Night is unfit for any offering",
+          "Same as the day for impurity, and Shabbat day is also unfit for her offering"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

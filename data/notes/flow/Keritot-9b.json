@@ -1,0 +1,103 @@
+{
+  "ref": "Keritot 9b",
+  "summary": "The amud finishes the five-maidservants case and the nazirite who becomes impure many times, which only works like Rabbi Yosei son of Rabbi Yehuda. Mishnah goes through the remaining cases of one offering for many sins: a husband's warning to his wife about many men, a leper with repeated leprosy (with a dispute about what sets his offering), and a woman who bears many children, where Rabbi Yehuda and the Sages differ on which birth counts. The amud ends with a new dilemma.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לחלק על כל שפחה ושפחה",
+      "en": "Rabbi Yochanan's proof is completed: the verse 'a woman who is a maidservant' means each maidservant is a separate liability, so five maidservants mean five offerings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "נזירות דטהרה משביעי הוא דחיילא עליה",
+      "en": "Rav Chisda: the Mishnah's nazirite with many impurities is according to Rabbi Yosei son of Rabbi Yehuda, since for Rabbi Yehuda HaNasi a repeated impurity on the seventh day is one long impurity and on the eighth day a new liability.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ביום הבאת קרבנותיו דברי רבי",
+      "en": "The two views come from 'and he shall sanctify his head that day': Rabbi says the day of bringing his offerings, while Rabbi Yosei son of Rabbi Yehuda says the day of his shaving (the seventh).",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "המקנא לאשתו על ידי אנשים הרבה ומצורע שנתנגע נגעים הרבה",
+      "en": "Mishnah: the third and fourth cases of one offering for many sins are a husband who warned his wife about many men and a leper with repeated leprosy; a leper who brought his two birds and then had a relapse does not count them until he brings his sin offering (or guilt offering, per Rabbi Yehuda).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "זאת תורת הקנאות תורה אחת לקנויין הרבה",
+      "en": "Source for the jealousy case: 'this is the law of jealousies' means one law for many warnings.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "זאת תורת המצורע תורה אחת למצורעים הרבה",
+      "en": "Source for the leper: 'this is the law of the leper' means one law for many lepers.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "הביא ציפרין ונתנגע לא עלו לו עד שיביא חטאתו",
+      "en": "The Gemara asks how this squares with the Mishnah saying he brings only one offering; it answers that the Mishnah is incomplete, saying he brings one offering but the poor or rich measure is not fixed until a sin offering (or guilt offering) is brought.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הכל הולך אחר חטאת דברי רבי שמעון",
+      "en": "A parallel Mishnah in Negaim: a leper who brought his guilt offering poor and became rich follows the sin offering for Rabbi Shimon, the guilt offering for Rabbi Yehuda, and the birds for Rabbi Eliezer ben Yaakov, all learned from the same verse 'whose means do not suffice for his purification'.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "האשה שילדה ולדות הרבה",
+      "en": "Last case, a woman who bears several children, or miscarries within her counting period: the first Tanna says one offering, but Rabbi Yehuda says she brings for the first and not the second, and for the third and not the fourth.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "זאת תורת היולדת לזכר ולנקבה מלמד שמביאה קרבן אחד על ולדות הרבה",
+      "en": "A baraita from 'this is the law of the woman who bears' teaches one offering for several births; the word 'this' excludes one offering for a birth and an irregular discharge that end together, and (as the Gemara corrects it) one offering for a birth before and a birth after the end of the purification period.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ולד ראשון גורם ומולד ראשון מונה",
+      "en": "Rabbi Yehuda and the Sages differ on which birth causes the obligation and sets the count, the first for Rabbi Yehuda and the second for the Sages; the Gemara says this is needed for twins, and a dilemma follows.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Which offering sets a leper's poor or rich measure",
+    "cols": [
+      "Rabbi Shimon",
+      "Rabbi Yehuda",
+      "Rabbi Eliezer ben Yaakov"
+    ],
+    "rows": [
+      {
+        "label": "The offering that decides",
+        "cells": [
+          "The sin offering",
+          "The guilt offering",
+          "The birds"
+        ]
+      },
+      {
+        "label": "Reason (same verse)",
+        "cells": [
+          "What atones for him",
+          "What makes him fit",
+          "What brings him purity"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

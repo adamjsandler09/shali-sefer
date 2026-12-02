@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 12b",
+  "summary": "The amud ends the question of the Rabbis' concession to Rabbi Yehuda (denying impurity is not believed, since he cannot explain it away) and lists cases where even Rabbi Meir believes a denial. It then goes through the Mishnah's one lapse of awareness (one offering for the same fat, an offering for each kind), the case of two halves of an olive-bulk and Rabbi Yehoshua's separate dishes, and Rabban Gamliel's rule that there is no awareness for half a measure. A new Mishnah sets the time limit for eating the olive-bulk, and the Gemara asks whether Rabbi Meir's 'toasted grain' is a stringency or a leniency.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אכלת קדשים בטומאת הגוף",
+      "en": "Ravina answers why old impurity differs from fat or entering: when the witnesses say he ate sacred food while impure and he says 'I was not impure', he cannot explain the statement, since if he says 'I immersed and then ate' he still contradicts what he first said.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב נחמן הלכה כרבי יהודה",
+      "en": "Rav Nachman: the halacha follows Rabbi Yehuda, who says a person is believed about himself more than a hundred; Rav Yosef limits it to when he is alone and for himself.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא גמרתי ביאתי",
+      "en": "Rabbi Meir concedes to the Rabbis in cases where the person could have given another exempting reason: Reish Lakish, with a maidservant (he could say he did not complete the act); Rav Sheshet, an impure nazirite (he could say a sage released his vow); Abaye, an oath of testimony (he could say he did not intend to testify).",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אכל חלב וחלב בהעלם",
+      "en": "Rabbi Zeira asks why two olive-bulks of fat in one lapse bring one offering; Abaye answers that separate lapses of awareness bring multiple offerings, and another version has Rabbi Zeira ask why two lapses of the same fat would bring two.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ממין אחד חייב פשיטא",
+      "en": "The Mishnah's half-olive-bulks of one kind liable seems obvious; Reish Lakish (bar Tutini) says it is about two dishes, following Rabbi Yehoshua, who says dishes divide, and it teaches that he applies this for a stringency too, not only for leniency.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מדסיפא מין אחד ושני תמחויין",
+      "en": "From the second version, 'two kinds' means one kind in two dishes and he is exempt, so Rabbi Yehoshua's dishes divide for leniency as well; but then the first clause is plain one kind in one dish, and the Gemara asks why it must be taught.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "אין ידיעה לחצי שיעור",
+      "en": "Ravina: the first clause is where he had awareness between the halves, following Rabban Gamliel, who says awareness does not divide a half measure (as with writing two letters on Shabbat in two lapses), while the Rabbis say it does.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כמה ישהא באוכלין כאילו אוכל קליות דברי רבי מאיר",
+      "en": "New Mishnah: how long may he take to eat the olive-bulk and still be liable? Rabbi Meir says as though eating toasted grain; the Rabbis say if from beginning to end it takes less than the time to eat a half-loaf (peras), he is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שתה רביעית יין ונכנס למקדש ושהה כדי אכילת פרס חייב",
+      "en": "The same time limit applies to impure food and drink making one unfit for teruma and to one who drinks a quarter-log of wine and stays in the Temple; Rabbi Elazar exempts one who interrupted his drinking or added any water.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "לחומרא קאמר או לקולא קאמר",
+      "en": "Is Rabbi Meir's 'toasted grain' a stringency (even a day-long meal counts if it was a single act of eating) or a leniency (an interruption exempts, even within the time of a half-loaf)? The Gemara brings the Rabbis' wording as a first proof, and it goes on to 13a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

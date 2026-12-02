@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 11b",
+  "summary": "The amud finishes the maidservant's baraita (Rav Sheshet reads each 'like' as a case where both are exempt) and ends the second perek. The third perek opens with a Mishnah on how knowledge of a sin comes: witnesses who say you ate forbidden fat, conflicting witnesses, and the person's own denial, where Rabbi Meir and the Rabbis dispute two witnesses against his denial; it also compares eating several kinds of forbidden food in one lapse. The Gemara asks how many witnesses the first clause means and what the person says, continuing onto 12a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "איפכא איבעי ליה למיתני",
+      "en": "Rav Sheshet's baraita could seem backwards, but he explains it case by case: an atypical complete act with a maidservant, for which there is no liability, is like the beginning of a typical act, for which there is also none, since 'lies carnally' is written; the same holds for intention and for wakefulness.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמרו לו אכלת חלב מביא חטאת",
+      "en": "New perek, Mishnah: if witnesses tell a person he ate forbidden fat, he brings a sin offering; if witnesses conflict (a witness and a witness, or a woman and a woman) he brings a provisional guilt offering; if one witness says he ate and he says he did not, he is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שנים אומרים אכל והוא אומר לא אכלתי רבי מאיר מחייב",
+      "en": "Two witnesses against his denial: Rabbi Meir obligates him, arguing that two can bring him to death, so certainly to an offering; the Rabbis answer that he may say he did it deliberately, in which case he is exempt.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "זה חומר במינין הרבה ממין אחד",
+      "en": "Last clause: two olive-bulks of one kind of fat in one lapse bring one offering, but fat, blood, piggul and notar bring an offering for each (a stringency of many kinds); half an olive-bulk of one kind and half of the same kind is liable, but half of two kinds is exempt.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אמרו כמה הויין תרין",
+      "en": "The Gemara asks: the first clause says 'they said', so at least two witnesses; what does he answer them? If he is silent, he would bring a sin offering for silence before two but not before one.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אכל והוא אומר לא אכלתי",
+      "en": "But the middle clause exempts him only because he contradicts the single witness, so silence before one witness makes him liable and all the more before two, a contradiction with the first inference.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הכחשה דבי תרי לאו הכחשה היא",
+      "en": "Answer: the first clause is about his denying two witnesses, and it is Rabbi Meir's view, for whom a denial of two is not a denial; the Rabbis would exempt him, so the first clause already announces their dispute.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמרו לו נמי חד קרי ליה",
+      "en": "Others: 'they said' can mean one witness, as in the Mishnah in Yevamot about a woman told her husband died, which refers to a single witness; the Gemara concludes the first clause is about silence, and the middle clause says that if he denies it he is exempt.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "או הודע אליו חטאתו ולא שיודיעוהו אחרים",
+      "en": "Source: 'or if his sin is known to him' means he learned of it himself, not that others told him; but 'or known to him' teaches that anyone's information is enough if he does not deny it.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "במאי עסקינן אלימא בתרין",
+      "en": "The Gemara asks whom the verse is about: if it is two witnesses and he does not deny them, no verse should be needed, so it must be about one witness; the discussion continues on 12a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Two witnesses against his denial",
+    "cols": [
+      "Rabbi Meir",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Two witnesses say he ate, he says he did not",
+        "cells": [
+          "Liable to a sin offering",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Two can bring him to death, so also to an offering",
+          "He might say he did it deliberately"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

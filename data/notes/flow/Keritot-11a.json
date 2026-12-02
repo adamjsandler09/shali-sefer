@@ -1,0 +1,101 @@
+{
+  "ref": "Keritot 11a",
+  "summary": "The amud finishes the Mishnah's differences between the maidservant and other forbidden relations, then asks who the espoused maidservant is (a half-free woman or a full maidservant), a dispute among Rabbi Yehuda, Rabbi Yishmael, Rabbi Akiva and others, and the sources that the woman is flogged and the man brings a guilt offering. A further Mishnah says a minor or sleeping partner is exempt for other relations, and the Gemara asks how that fits the maidservant.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שעשה בה את המזיד כשוגג",
+      "en": "Last difference: for the maidservant the deliberate sinner brings a guilt offering just as the unwitting one does, while for other relations the deliberate sinner is punished by karet and not an offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איזו שפחה כל שחציה שפחה וחציה בת חורין",
+      "en": "Who is the espoused maidservant? Rabbi Yehuda: half free, learned from 'redeemed and not redeemed'; Rabbi Yishmael: a full Canaanite maidservant; Rabbi Eliezer ben Yaakov: all others are listed, and she alone is left, the half-free.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בקורת תהיה מלמד שהיא לוקה",
+      "en": "The woman is flogged and the man is not, learned from 'there shall be an inspection', read as a term for flogging, as at the court's scourging with recited verses.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בזמן שהאשה לוקה האיש מביא קרבן",
+      "en": "If she is flogged, he brings a guilt offering, and if not, he does not, because 'there shall be an inspection' is written first and then 'he shall bring his guilt offering'; the Gemara checks why she is not both flogged and bringing.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "לעולם אינו חייב אלא על שפחה בעולה בלבד",
+      "en": "Rabbi Yitzchak: he is liable only for a maidservant who is not a virgin, from the word 'neherefet', a term of change.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "פדויה ואינה פדויה חציה שפחה וחצייה בת חורין ומאורסת לעבד עברי",
+      "en": "Baraita on 'redeemed and not redeemed': Rabbi Akiva says a half-free woman betrothed to a Hebrew slave; Rabbi Yishmael says a Canaanite maidservant betrothed to a Hebrew slave, as 'the Torah spoke in the language of men'; Rabbi Elazar ben Azarya the half-free; Acherim say a Canaanite maidservant betrothed to a Canaanite slave.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "דברה תורה כלשון בני אדם",
+      "en": "The Gemara asks where Rabbi Yishmael learns the Hebrew slave, from the 'not freed', so the man must be a free one, and why Rabbi Elazar ben Azarya's view is separate from Rabbi Akiva's; it is a reply to Rabbi Yishmael saying that here the extra phrase teaches half-free.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל עריות אחד גדול ואחד קטן קטן פטור",
+      "en": "Next Mishnah: with other relations a minor is exempt, one who is asleep is exempt, and the unwitting brings a sin offering and the deliberate gets karet.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קטן פטור וגדול חייב והכא גדול נמי פטור",
+      "en": "Does this mean a minor is liable with the maidservant? Rav Yehuda: no; the Mishnah means that for other relations the adult is liable and the minor exempt, while here the adult too is exempt, since a woman who is not liable has no offering for him; the same for an awake partner and one asleep.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "עשו גומר כמערה מתכוין כשאין מתכוין כדרכה כשלא כדרכה ניעור כישן",
+      "en": "A baraita before Rav Sheshet says the Sages made the complete act like the beginning, the intended like the unintended, the usual like the unusual, and the awake like the sleeping; Rav Sheshet objects that this cannot refer either to the maidservant or to the other relations.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Who is the espoused maidservant",
+    "cols": [
+      "Rabbi Yehuda",
+      "Rabbi Yishmael",
+      "Rabbi Akiva",
+      "Acherim"
+    ],
+    "rows": [
+      {
+        "label": "The woman",
+        "cells": [
+          "Half maidservant, half free",
+          "A Canaanite maidservant",
+          "Half maidservant, half free",
+          "A Canaanite maidservant"
+        ]
+      },
+      {
+        "label": "Betrothed to",
+        "cells": [
+          "Not stated here",
+          "A Hebrew slave",
+          "A Hebrew slave",
+          "A Canaanite slave"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

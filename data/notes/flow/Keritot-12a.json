@@ -1,0 +1,87 @@
+{
+  "ref": "Keritot 12a",
+  "summary": "The amud settles that the Mishnah's first clause means one witness who is not contradicted, then studies the Rabbis' reason for exempting someone who denies two witnesses: is a person more believable about himself than a hundred people, or do we say miggo (he could have claimed he did it deliberately)? The test case is ritual impurity (old impurity versus new), with baraitot and Rabbi Ami's attempt to resolve it, and the amud ends midway through a question about which impurity a baraita means.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כי אין מכחישן מהימן",
+      "en": "The Gemara concludes the baraita must be about a single witness whom the person does not contradict, so one witness makes him liable if he stays silent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי מאיר קל וחומר",
+      "en": "On the Mishnah's two witnesses against his denial, Rabbi Meir argues that two can bring him to death, so also to an offering; the Rabbis answer that he might say he sinned deliberately and be exempt.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אדם נאמן על עצמו יותר ממאה איש",
+      "en": "What is the Rabbis' reason: that a person is believed about himself more than a hundred witnesses, or the miggo that he could have said 'I did it deliberately'?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא שנא טומאה חדשה ולא שנא טומאה ישנה",
+      "en": "The practical difference is impurity before entering the Temple: if the reason is 'more than a hundred', both new and old impurity are exempt; if it is miggo, old impurity is exempt (he could have said he immersed) but new impurity is liable, since witnesses say he became impure just now.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אמר לו עד אחד נטמאת והוא אומר לא נטמאתי פטור",
+      "en": "Proof from a baraita: against Rabbi Meir's a fortiori the Rabbis say a person is believed about himself more than a hundred people, which seems to settle the reason as 'more than a hundred'.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לא עמדתי בטומאתי",
+      "en": "Rabbi Ami: the Rabbis' reason is still miggo, and 'more than a hundred' only means that since he could say 'I did not remain impure but immersed', he is believed; the baraita mentions impurity lest one think he cannot explain it away as he can with deliberate eating.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "והתודה מודה בדברים חייב",
+      "en": "Another baraita on defiling the Temple: only one who confesses is liable; one witness saying he became impure and his denial exempts him, and Rabbi Meir would obligate him on two witnesses while Rabbi Yehuda says a person is believed about himself more than a hundred people.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ומודים חכמים לרבי יהודה בחלבין ובביאת מקדש",
+      "en": "The Rabbis agree with Rabbi Yehuda that a denial of eating forbidden fat or of entering the Temple is believed, but not for impurity, where they agree with Rabbi Meir that two witnesses make him liable.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "במאי עסקינן אילימא",
+      "en": "The Gemara asks which impurity the baraita means (new or old), and the question carries into 12b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Denying two witnesses",
+    "cols": [
+      "Rabbi Meir",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Denies eating forbidden fat",
+        "cells": [
+          "Liable",
+          "Exempt (believed)"
+        ]
+      },
+      {
+        "label": "Denies impurity on entering the Temple",
+        "cells": [
+          "Liable",
+          "Exempt in the first baraita; for new impurity the Rabbis concede liability in the second"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

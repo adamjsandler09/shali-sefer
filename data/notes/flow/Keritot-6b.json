@@ -1,0 +1,87 @@
+{
+  "ref": "Keritot 6b",
+  "summary": "The amud completes the incense: blending it by halves, how it was reground, the eleven spices learned from the verse by the rule of a generalization, a detail and a generalization, and the lesson of galbanum. It then takes the Mishnah's one who applies the anointing oil to his skin: who is exempt (animals, vessels, gentiles, the dead) and the dispute of Rabbi Meir and Rabbi Yehuda about anointing a king or priest and the minimum amount, continuing on 7a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מותר הקטרת אחת לששים או לשבעים שנה היו מפטמין אותה לחצאין",
+      "en": "Baraita: once every sixty or seventy years the temple blended the incense by halves from the accumulated leftover, so an individual who does so is liable (Rabban Shimon ben Gamliel, in the name of the Segan); he did not hear the same for a third or quarter, and the Sages say each day one prepares it in its proper composition.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שתעשה והא אפשר דעבדה פרס בשחרית",
+      "en": "This supports Rava: the incense verse says 'which you shall make', which covers any making, since it could be made half in the morning and half in the afternoon.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הדק היטב היטב הדק",
+      "en": "Baraita: the incense was reground twice a year, scattered in summer so it would not mold and piled in the rainy season so its smell would not fade; the extra three maneh for Yom Kippur were ground fine on its eve, and the grinder says 'crush well', supporting Rabbi Yochanan that speech is good for spices.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחד עשר סממנין נאמרו לו למשה בסיני",
+      "en": "Rabbi Yochanan: eleven spices were told to Moses at Sinai; Rav Huna counts them from the verse (spices, stacte, onycha, galbanum, spices, pure frankincense), and asks why the rule of a generalization, a detail and a generalization does not allow other spices of similar kind.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כלל ופרט וכלל אי אתה דן אלא כעין הפרט",
+      "en": "The school of Rabbi Yishmael: a generalization, detail and generalization includes only things like the detail, spices that rise in smoke with a scent; each detail is needed (tree product, ground product), and galbanum is mentioned though its smell is bad.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כל תענית שאין בה מפושעי ישראל אינה תענית",
+      "en": "From the foul-smelling galbanum listed with the incense, Rav Chana bar Bizna in the name of Rabbi Shimon Chasida teaches that a fast without some sinners of Israel is not a fast.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הסך בשמן המשחה לבהמה וכלים פטור",
+      "en": "On the Mishnah's one who anoints with the oil: a baraita says one who anoints animals, vessels, gentiles or the dead is exempt; for gentiles the Gemara finds that only Jews are called 'adam' in the verse, and also that whoever may be anointed is covered by the prohibition.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "למלכים ולכהנים רבי מאיר מחייב ורבי יהודה פוטר",
+      "en": "Another baraita: one who anoints a king or priest already anointed is liable according to Rabbi Meir and exempt according to Rabbi Yehuda; the Gemara adds that the amount for liability is any amount for Rabbi Meir and an olive-bulk for Rabbi Yehuda.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "בעינן עד דאיכא זר מתחלתו ועד סופו",
+      "en": "Rav Yosef: Rabbi Meir holds a king or priest is a 'stranger' now, since the verse says 'upon a stranger'; Rabbi Yehuda requires one who is a stranger from beginning to end, which a king or priest never was; the dispute on the amount is about learning from other cases of 'giving'.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Anointing oil on a king or priest",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Yehuda"
+    ],
+    "rows": [
+      {
+        "label": "Applying the oil to a king or priest already anointed",
+        "cells": [
+          "Liable",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Minimum amount for an ordinary person",
+        "cells": [
+          "Any amount",
+          "An olive-bulk"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

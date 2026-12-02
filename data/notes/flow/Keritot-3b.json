@@ -1,0 +1,79 @@
+{
+  "ref": "Keritot 3b",
+  "summary": "The Gemara finishes explaining how idol worship can be unwitting, then asks whether the Mishnah counts only the general categories of Shabbat and idolatry. Rabbi Yirmeya's question about two karet penalties with one prohibition leads to the dispute between Rabbi Yochanan and Reish Lakish over why the sorcerer is not listed, and so to whether a minor act is required for a sin offering, a discussion that runs into 4a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא באומר מותר",
+      "en": "Rava and Rav Nachman's question about Shabbat settles that unwitting idolatry means someone who thought idol worship is permitted, an error of ignorance, not forgetfulness.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בתינוק שנשבה לבין הגוים",
+      "en": "Rav Pappa gives another case: a child taken captive among gentiles, who knows idolatry is forbidden in general but not that these objects are idols; or an adult who misreads the verse about gods of silver and gold as forbidding only those.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תנא שם שבת ושם עבודה זרה קתני",
+      "en": "Rav Acha in the name of Rav Beivai: the Mishnah just names the general categories of Shabbat and idolatry, which is proved by its leaving out cases like a man's daughter born from a woman he violated.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "דכתיבן קתני דלא כתיבן לא קתני",
+      "en": "The Sages answer that the Mishnah lists only what is written explicitly, but the Gemara objects that a wife's daughter and her descendants are written explicitly and are also left out, so the Mishnah is naming general categories.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שתי כריתות ולאו אחד מהו",
+      "en": "Rabbi Yirmeya asks Rabbi Zeira: if there are two karet penalties but only one prohibition, are there two sin offerings?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שתי מיתות ולאו אחד קאמרת",
+      "en": "Rabbi Zeira says slaughtering and offering outside the Temple are really two prohibitions, by a verbal analogy or a juxtaposition; perhaps the question is about two death penalties on one prohibition, the necromancer and the sorcerer.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הואיל ושניהם בלאו אחד נאמרו",
+      "en": "Rabbi Zeira says this is a dispute between Rabbi Yochanan and Reish Lakish over why karet does not list the sorcerer separately. Rabbi Yochanan: both are in one prohibition.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "וריש לקיש אמר הואיל ואין בו מעשה",
+      "en": "Reish Lakish: the sorcerer is not counted because he does no act, and a sin offering is brought only where there is an act.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מאן תנא כריתות רבי עקיבא היא דאמר לא בעינן מעשה",
+      "en": "Why does Rabbi Yochanan not give Reish Lakish's reason? Because the karet Mishnah follows Rabbi Akiva, who does not require an act.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "הקשת זרועותיו הוי מעשה",
+      "en": "Reish Lakish answers that even Rabbi Akiva needs a minor act: the necromancer strikes his arms together, and the blasphemer twists his lips.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "כפיפת קומתו הוי מעשה",
+      "en": "A baraita requires an act for idolatry, including bowing; Reish Lakish says that is Rabbi Akiva's view, while Rabbi Yochanan says even the Rabbis count bending the body as an act, so Reish Lakish's minor act holds only according to Rabbi Akiva.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "בעל אוב דקתני במקטר לשד",
+      "en": "Ulla says the Rabbis' necromancer is one who burns incense to a demon, a full act, which Rava objects to as plain idolatry; Rava says it is incense to a demon in order to join him, and Abaye and Rava continue to test this.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

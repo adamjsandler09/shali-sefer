@@ -1,0 +1,117 @@
+{
+  "ref": "Keritot 13b",
+  "summary": "The Gemara finishes the milk question (a Baraita shows that the place of a woman's milk is not a spring, so milk must be made susceptible; 'not to his satisfaction' means the child did not object). It then explains the Mishnah's drinking wine and entering the Temple: the verse 'wine and intoxicating drink' read by the first Tanna, Rabbi Yehuda and Rabbi Elazar, and the ruling that a priest who drank may not give rulings, with Rav and Rav Ashi's practice. The next Mishnah describes one act of eating that carries four sin offerings and a guilt offering, and Rabbi Meir adds Shabbat.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מקום חלב אשה לאו מעיין הוא",
+      "en": "A baraita says a woman's milk transmits only the lighter 'liquid' impurity at a quarter-log, while her saliva and the discharge of a zav transmit severe impurity in any amount, so her milk place is not a spring and the milk must be made susceptible; 'not to his satisfaction' in the Mishnah means only that the child did not say he dislikes it.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ושהה באכילתן ובשתייתן כדי אכילת פרס ונכנס למקדש חייב",
+      "en": "Why does the Mishnah say he 'stayed'? Rav Yehuda: it means he ate or drank in a time no longer than a half-loaf, and then entered the Temple, and he is liable.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כדי לשכר רביעית יין בן ארבעים יום",
+      "en": "Baraita on Rabbi Elazar's clause: 'wine and intoxicating drink' teaches that only enough to intoxicate (a quarter-log of aged wine) brings death, but 'wine' also forbids any amount, and wine from the press, with lashes.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "על היין במיתה ועל שאר משקין באזהרה",
+      "en": "Rabbi Yehuda: 'wine' is the one with death; other intoxicating drinks are forbidden with a plain prohibition only. Rabbi Elazar: it means do not drink in the manner of intoxication, so interrupting the drinking or adding any water exempts him.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "גמרינן שכר שכר מנזיר",
+      "en": "What do they dispute? The first Tanna learns 'intoxicating drink' means wine from the nazirite by a verbal analogy; Rabbi Yehuda does not, so he holds it means other drinks; Rabbi Elazar takes 'wine and intoxicating drink' as wine in its intoxicating manner.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אכל דבילה קעילית ושתה דבש או חלב ונכנס למקדש ושימש לוקה",
+      "en": "A baraita (following Rabbi Yehuda) gives lashes for one who ate Ke'ila figs or drank honey or milk and served in the Temple; but Rav Yehuda bar Achotai says the halacha follows Rabbi Elazar, whom Rav called the 'most gratified of the Sages'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הא ברביעית הא ביותר מכדי רביעית",
+      "en": "Rav Ashi tells Rav Acha of Huzal to come back tomorrow, since he drank wine and may not rule; Rav Acha says Rav Ashi dilutes his wine, and Rav Ashi answers that Rabbi Elazar's rule is for exactly a quarter-log, while he drank more.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ולהבדיל בין הקדש ובין החול אלו דמין וערכין",
+      "en": "A baraita on the verse after the wine prohibition: it is forbidden to give rulings about values and valuations, dedications, impure and pure, and permitted and forbidden after drinking wine, and 'and to instruct' limits this to rulings.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "יכול אף המשנה תלמוד לומר ולהורות",
+      "en": "The verse does not forbid teaching Mishnah, and Rabbi Yosei son of Rabbi Yehuda adds it does not forbid teaching Talmud, only issuing rulings.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "יצא שרץ טמא וצפרדע טהור ששתויי יין מורין בהן הוראה",
+      "en": "A baraita says a drunk may rule that a creeping animal's carcass is impure and a frog's is pure; this is explained as a children's-school matter. Rav says the halacha is like Rabbi Yosei, but he himself would not lecture after a festival meal, since his lectures always involved rulings.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "יש אוכל אכילה אחת וחייבין עליה ארבעה חטאות ואשם אחד",
+      "en": "New Mishnah: one act of eating can bring four sin offerings and a guilt offering: an impure person eating forbidden fat that is notar from a sacrifice on Yom Kippur.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אם היה שבת והוציאו חייב אמרו לו אינו מן השם",
+      "en": "Rabbi Meir adds that if it was Shabbat and he carried it out he would be liable for another offering; the Rabbis answer that this is not of the same kind, being about carrying and not eating.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Wine and entering the Temple",
+    "cols": [
+      "First Tanna",
+      "Rabbi Yehuda",
+      "Rabbi Elazar"
+    ],
+    "rows": [
+      {
+        "label": "What 'intoxicating drink' adds",
+        "cells": [
+          "Learned from the nazirite: it means wine",
+          "Other intoxicating drinks",
+          "Wine in the way it intoxicates"
+        ]
+      },
+      {
+        "label": "Other intoxicating drinks",
+        "cells": [
+          "Not stated here",
+          "Forbidden with a plain prohibition",
+          "Not stated here"
+        ]
+      },
+      {
+        "label": "If he interrupted or added water",
+        "cells": [
+          "Not stated here",
+          "Not stated here",
+          "Exempt"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Halacha follows Rabbi Elazar (Rav Yehuda bar Achotai)"
+    ]
+  }
+}

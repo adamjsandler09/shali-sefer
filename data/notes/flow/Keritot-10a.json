@@ -1,0 +1,61 @@
+{
+  "ref": "Keritot 10a",
+  "summary": "The amud works through the dilemma raised at the end of 9b: when Rabbi Yehuda treats a second child as though it does not exist for the offering, does he also treat it so for impurity and purity? The Gemara tries proofs from a baraita on a woman after childbirth and the Pesach, from the sixty-six and thirty-three days of purity, and from a series of Rav Chisda, Rav Ashi and Rava answers; the discussion of Abaye's proof continues on 10b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בטומאה מה לי אמר רבי יהודה",
+      "en": "Does Rabbi Yehuda, who treats the second child as nonexistent for the offering, also treat it as nonexistent for impurity and purity, so that its days do not delay the first child's purification?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לרבי יהודה חומרא הוא דאית ליה אבל הכא קולא הוא",
+      "en": "The other side: Rabbi Yehuda treats the second child as nonexistent only where it leads to a stringency; delaying purity is a leniency that he would not apply.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "יולדת שוחטין וזורקין עליה ביום ארבעים לזכר וביום שמונים לנקבה",
+      "en": "Rav Huna of Sura brings a baraita: the Pesach is slaughtered and its blood sprinkled for a woman after childbirth on the fortieth day for a boy or the eightieth for a girl; this is Rabbi Yehuda, who counts the second child as nonexistent for purity too.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "פסח הבא בטומאה",
+      "en": "Rejection: the baraita could speak of a Pesach offered in impurity; but a Mishnah says zavim, niddot and women after childbirth may not eat it, and the Gemara answers that they do not eat if they have not immersed, while this woman has.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "טבול יום דזב כזב דמי",
+      "en": "The Gemara asks why she is fit on the fortieth day rather than the eighth, and answers that the Tanna holds one who immersed that day but is waiting for night is like a zav, but one lacking atonement is not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ביום ארבעים ליצירת זכר וביום שמונים ליצירת נקבה",
+      "en": "For Rava, who says one lacking atonement is like a zav, Rav Ashi says the baraita counts from the formation of the fetus, like Rabbi Yishmael, and the Gemara adds that it speaks of a dry birth.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "יכול בין רצופין בין מפוזרין תלמוד לומר יום",
+      "en": "Rabbi Shemaya brings a baraita: the sixty-six days must be continuous, learned from 'day'; this seems to be Rabbi Yehuda, who counts them straight through, which would mean he only applies stringencies.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ביולדת תאומים נקבה קדמייתא וזכר בתראה",
+      "en": "The Gemara answers that the baraita is according to the Rabbis, in the case of twins, a girl and then a boy, where the impurity of the second birth does not break the first term into scattered days.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "שלשים יכול בין רצופין בין מפוזרין",
+      "en": "Abaye brings a similar baraita on the thirty-three days for a male, and the Gemara asks whose opinion it is, the discussion continuing on 10b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

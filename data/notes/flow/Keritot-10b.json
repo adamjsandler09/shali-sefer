@@ -1,0 +1,61 @@
+{
+  "ref": "Keritot 10b",
+  "summary": "The Gemara finishes the proofs about Rabbi Yehuda's second child (it is nonexistent only where that leads to a stringency). A new Mishnah lists the five who bring a sliding-scale offering, and a baraita sorts who brings in poverty, wealth or deep poverty, including why a tenth of an ephah of flour can be worth as little as a peruta. The next Mishnah lists how an espoused maidservant differs from all other forbidden relations.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ושמע מינה חומרא אית ליה קולא לית ליה",
+      "en": "Abaye's and Rav Ashi's baraitot (the thirty-three and the six days must be continuous) are not the Rabbis', who count from the second birth, so they are Rabbi Yehuda's, showing he applies the second child as existing only for stringency.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו מביאין קרבן עולה ויורד על שמיעת קול ועל בטוי שפתים",
+      "en": "New Mishnah: five bring a sliding-scale offering: hearing a call to testify, a false oath of the lips, defiling the Temple or its sacred food, a woman after childbirth and a leper.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יש מביא בדלות ועשירות ויש מביא בדלות ויש מביא בדלי דלות",
+      "en": "Baraita: a woman after childbirth brings in poverty or wealth; a leper brings in poverty or wealth (a lamb offering if wealthy, birds if poor); and the others (hearing the voice, false oath of the lips, Temple defilement) bring in wealth, poverty or deep poverty (a tenth of an ephah of flour).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מכאן אתה למד לעשירית האיפה בפרוטה",
+      "en": "Another baraita compares the substitutions (a bird for a lamb, two birds for two lambs, a tenth of an ephah for two birds) and teaches that the tenth of an ephah can be worth as little as a peruta.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "האומר הרי עלי בסלע למזבח מביא כבש",
+      "en": "How do we know? A lamb is the only thing offered for a sela, and a ram guilt offering is two sela; the Torah has mercy on the poor by allowing a one-sixteenth of the wealthy offering, so also the very poor.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "חד משית עשר כמה הוי דדלות תלתא פריטי",
+      "en": "The Gemara figures that a sixteenth of a quarter dinar (48 perutot) is three perutot, so why does the baraita say one peruta?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כולה מילתא מיולדת יליף",
+      "en": "Rava: it is all learned from a woman after childbirth, who brings one bird in place of a lamb, a thirty-second; the same for deep poverty gives a little less than a peruta, but it is not proper to bring less than a peruta to God.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מה בין שפחה לבין כל העריות",
+      "en": "New Mishnah: a maidservant differs from the other forbidden relations in punishment and offering: the relations bring a sin offering, she a guilt offering; the relations apply to a female, she to a male.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עשה בהן את המערה כגומר",
+      "en": "Further differences: for other relations man and woman are equal in lashes and offerings, but not for the maidservant; and for other relations a partial act counts like a complete one, with liability for each act, which the Torah is stricter about with the maidservant.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

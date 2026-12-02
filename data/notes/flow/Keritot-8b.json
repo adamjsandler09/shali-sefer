@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 8b",
+  "summary": "The Gemara ends the first perek: the dispute between Rabbi Yochanan ben Nuri and Rabbi Akiva is ultimately whether we worry about a woman's negligence. The second perek then opens with the four people who lack atonement (zav, zava, woman after childbirth, leper), with Rabbi Eliezer ben Yaakov adding the convert and nazirite, and the Gemara asks why a zav and zava count as two but a male and female leper as one. It then discusses the convert's bird offering and what he may bring instead.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "כל שחלוקין בחטאות חלוקין באשמות",
+      "en": "Rav Pappa's challenge to Rabbi Yochanan ben Nuri's comparison to sin offerings: for five provisional guilt offerings one offering would not exempt him, since the rule is that where sin offerings divide, so do guilt offerings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בחוששין לפשיעה קמיפלגי",
+      "en": "Rather, both compare the offerings to immersions, and they differ only whether we worry about negligence: Rabbi Yochanan ben Nuri does worry, Rabbi Akiva does not.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ארבעה מחוסרי כפרה וארבעה מביאין על הזדון כשוגג",
+      "en": "New perek, Mishnah: four who lack atonement and four who bring an offering for deliberate sin as for unwitting.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזב והזבה והיולדת והמצורע",
+      "en": "The four who lack atonement are the zav, the zava, the woman after childbirth and the leper; Rabbi Eliezer ben Yaakov adds the convert, until the blood of his offering is sprinkled, and the nazirite, as to his wine, shaving and impurity.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא זב וזבה דמני להון בתרין",
+      "en": "Why does the Mishnah count a zav and a zava as two but a woman after childbirth and a leper as one each? Because their impurities differ: a zav is not made impure by an accidental discharge but a zava is, and a zav becomes impure from three sightings in one day while a zava only from sightings on three consecutive days.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מצורע טעון פריעה ופרימה",
+      "en": "But a male leper and female leper also differ, as he must let his hair grow wild and tear his garments and be forbidden marital relations, and she need not.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מצורע ומצורעת אין עיקר טומאתן חלוקה",
+      "en": "Answer: the zav and zava differ in the main law of their impurity, but a leper and a leprous woman differ only in minor matters, each of them being like a grain of barley.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "גר כי קא מייתי קרבן לאכשורי נפשיה למיעל בקהל",
+      "en": "Why does the first Tanna not teach the convert or nazirite? A convert's offering is to make himself fit to enter the community, not to permit eating sacrifices; a nazirite's is to permit ordinary wine.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כל הקינין שבתורה אחד חטאת ואחד עולה כאן שתיהן עולות",
+      "en": "Baraita: a convert may not eat sacrifices until he brings his bird pair, and if he brought one in the morning he may eat in the evening; unlike all other bird pairs, both are burnt offerings.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כאשר תעשו כן יעשה",
+      "en": "A convert may also bring a burnt offering from an animal, or a burnt and a peace offering, but not a meal offering with a peace offering; this is learned from 'as you do, so shall he do', and a bird is included from 'a fire offering of pleasing aroma'.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 7a",
+  "summary": "The amud finishes the anointing oil: Rav Yosef limits the dispute to the oil, and a priest's anointing oil moved on his body is still liable. It then turns to the Mishnah's exception for the Temple defiler and the question of why a person who let Yom Kippur pass brings no provisional guilt offering, which becomes a long dispute over whether Yom Kippur atones without repentance. It ends with the Sages' exclusion of the blasphemer from the sin offering, where Rabbi Akiva disagrees.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "משלמת את הקרן ואינה משלמת את החומש ומיתתה בשריפה",
+      "en": "A Mishnah in Terumot is cited: a priest's daughter married to an Israelite who unwittingly eats teruma pays the principal only and is burned if she sinned; Rabbi Meir says if she married one unfit for her, she pays the fifth too and is strangled, while the Sages say the same rule for both.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שישנו בסך ישנו בבל ייסך",
+      "en": "Rav Yosef: the dispute of Rabbi Meir and Rabbi Yehuda is only about placing anointing oil, and in ordinary giving all agree an olive-bulk; Rabbi Elazar approves the baraita that whoever may be anointed is covered by the prohibition 'it shall not be applied'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לכהן גדול שנטל משמן המשחה שעל ראשו",
+      "en": "Rav Chananya: a High Priest who took oil from his head and put it on his stomach is liable, from 'upon a person's flesh it shall not be applied'; unlike teruma oil, the anointing oil is not made ordinary even once on his body.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חוץ ממטמא מקדש וקדשיו שאין מביא אשם תלוי",
+      "en": "Why does the Mishnah exclude the defiler of the Temple from the provisional guilt offering but not the one who let Yom Kippur pass?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "עבר עליו יום הכיפורים ליתיה לחטאה דקא כפר ליה",
+      "en": "Reish Lakish: the Mishnah lists cases where the sin exists and the Torah exempts; after Yom Kippur the sin no longer exists, since it was atoned for.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "במבעט דקאמר אין יום הכפורים מכפר",
+      "en": "Rabbi Yochanan: the case is of one who rejects the atonement of Yom Kippur, who would need a provisional guilt offering if he later regrets; Reish Lakish says even he is atoned for.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "יכול יהא יום הכיפורים מכפר על שבין ועל שאין שבין",
+      "en": "Baraita: does Yom Kippur atone for those who repent and those who do not? Yes, learned from 'only', a limitation; the Gemara asks who is meant, and tests unwitting versus deliberate sinners and one whose offering was rejected before settling on the wording of one who says the offering should or should not atone.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "חוץ מפורק עול ומגלה פנים בתורה ומפר ברית בשר",
+      "en": "Rabbi Yehuda HaNasi: Yom Kippur atones for all sins, repentance or not, except one who throws off the yoke, who brazenly distorts the Torah, and who removes the covenant of circumcision; Abaye and Rava reconcile his baraitot, Rava saying he concedes it does not atone for sins of Yom Kippur itself.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "כרת דיום הכפורים לרבי כיון דבכל שעתא ושעתא מכפר",
+      "en": "Rava's proof: if Yom Kippur always atones, karet for violating it would never apply; the Gemara replies that there are cases, like one who dies the night of the sin or before the day gives him time.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מאי אף המגדף שאין בו מעשה",
+      "en": "On the Mishnah's Sages excluding the blasphemer, the Gemara says the Rabbis argued with Rabbi Akiva, who brings an offering for the necromancer but not the sorcerer; a baraita gives Rabbi Akiva that a blasphemer brings an offering since karet is said of him, and the Gemara notes Pesach and circumcision have karet but no offering.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Priest's daughter who eats teruma",
+    "cols": [
+      "Rabbi Meir",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Married to an Israelite",
+        "cells": [
+          "Principal only; burning",
+          "Principal only; burning"
+        ]
+      },
+      {
+        "label": "Married to one unfit for her",
+        "cells": [
+          "Principal plus a fifth; strangulation",
+          "Principal only; burning"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

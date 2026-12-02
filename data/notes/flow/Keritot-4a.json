@@ -1,0 +1,105 @@
+{
+  "ref": "Keritot 4a",
+  "summary": "The amud finishes the question of the minor act (blasphemy is different because it is mainly in the heart) and moves to the Mishnah's forbidden fat. Rabbi Yishmael and the Sages dispute whether eating the fat of an ox, a sheep and a goat in one lapse is one liability or three, and the Gemara tries several explanations of the dispute; it ends with a baraita on separate offerings for fat that the Gemara tries to place in a concrete case, continuing on 4b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שאני מגדף הואיל וישנו בלב",
+      "en": "Rava answers the objection from Rabbi Yochanan: a blasphemer is different since the sin is mainly in the heart, while ordinary twisting of the lips would count as an act.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "יצאו עדים זוממין שאין בו מעשה",
+      "en": "Rabbi Zeira objects that conspiring witnesses are also excluded from a sin offering for lack of an act; Rava says they are different, since their act is in seeing.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לחייב על כל אחת ואחת דברי רבי ישמעאל",
+      "en": "On the forbidden fat of the Mishnah, a baraita on the verse 'fat of ox, or sheep, or goat' says Rabbi Yishmael makes one liable for each kind, while the Sages say one liability only.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לוקין על לאו שבכללות",
+      "en": "Do they dispute whether one is flogged for a general prohibition? The Gemara says no: Rabbi Yishmael agrees one is not, but here the verse's extra words are best explained as dividing.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "נכתוב קרא כל חלב לא תאכלו",
+      "en": "Rabbi Yishmael: the verse could have said only 'all fat', so naming ox, sheep and goat teaches that each is separate; the Rabbis reply that the names are needed to exclude the fat of wild animals.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "שפיר קאמרי ליה",
+      "en": "The Gemara concedes the Rabbis answered well, and tries again: Rabbi Yishmael says three names are too many, and the Rabbis say each is needed, as with the firstborn sacrificial portions, where each of ox, sheep and goat must be named since none can be learned from the others.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "דבר למד מעניינו",
+      "en": "Finally Rabbi Yishmael's reason: the fat verse is written in the context of offerings, which have no wild animals, so the names cannot be there to exclude them and instead divide the liability.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "למידין לאו מלאו בין מלאו ובין מלאו דכרת",
+      "en": "The Gemara explains the real dispute: Rabbi Yishmael learns the lashes for one prohibition from another, and from one that carries karet, while the Rabbis learn from another prohibition only.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "דבר השוה בשלשתן בעינן",
+      "en": "Or the Rabbis' reason, as Rav Mari told Rav Zevid: we need something shared by all three, so the verse permits the tail of an unconsecrated animal; Rabbi Yishmael replies that then goat would be unnecessary.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מודה רבי ישמעאל לענין קרבן שאין מביא אלא חטאת אחת",
+      "en": "Rabbi Chanina: Rabbi Yishmael agrees that for a sin offering one brings only one for these three kinds, since this prohibition is unlike forbidden relations.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "שתי שמות בהעלם אחת חייב שתים",
+      "en": "A baraita: fat eaten twice in two lapses of awareness, or two kinds in one lapse, makes one liable twice; Rami bar Chama asks how two kinds in one lapse can be two offerings.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "אכל חלב דהקדש",
+      "en": "Rav Chisda tries leftover fat, which Rami rejects; Rav Sheshet says sacrificial fat, like Rabbi Yehuda; in the West they laughed, saying the baraita could simply be Rabbi Yishmael's ox, sheep and goat.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Fat of ox, sheep and goat",
+    "cols": [
+      "Rabbi Yishmael",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Lashes for each kind",
+        "cells": [
+          "Separate for each (three)",
+          "One only"
+        ]
+      },
+      {
+        "label": "Sin offering for all three in one lapse",
+        "cells": [
+          "One only (per Rabbi Chanina)",
+          "One only"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

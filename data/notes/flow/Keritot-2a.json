@@ -1,0 +1,63 @@
+{
+  "ref": "Keritot 2a",
+  "summary": "The opening Mishnah of Keritot lists the thirty-six transgressions in the Torah that carry karet (excision from the Jewish people), from forbidden relations through idolatry, Shabbat, Yom Kippur and the Temple prohibitions, plus the two positive commands (Pesach and circumcision) whose neglect carries karet. It then says that each is punished by karet if done deliberately, a sin offering if unwitting, and a provisional guilt offering if in doubt, and records the Sages' addition that the blasphemer is also excluded from the sin offering. The Gemara begins on 2b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלשים ושש כריתות בתורה",
+      "en": "Mishnah: there are thirty-six transgressions in the Torah that carry karet, beginning with the forbidden relations: a man's mother, his father's wife, his daughter-in-law, a male, an animal, a woman and her daughter, a married woman, and the various forbidden sisters and aunts, and a menstruating woman.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והמגדף ועובד עבודה זרה",
+      "en": "The list continues with the blasphemer, the idolater, one who gives his child to Molekh, a necromancer, a Shabbat desecrator, and then Temple offenses: an impure person who eats sacred food or enters the Temple, and eating forbidden fat, blood, leftover offering meat (notar), or piggul, slaughtering or offering outside the Temple.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והאוכל חמץ בפסח",
+      "en": "It ends with eating chametz on Pesach, eating or working on Yom Kippur, and making the anointing oil or the incense or anointing oneself with the oil; the Pesach offering and circumcision are positive commands whose neglect also carries karet.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "על אלו חייבין על זדונו כרת",
+      "en": "For all of these, deliberate violation brings karet, unwitting violation brings a sin offering, and doubt brings a provisional guilt offering; Rabbi Meir excludes the one who defiles the Temple or its sacred food, since he brings the sliding-scale offering for a definite sin.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחכמים אומרים אף המגדף",
+      "en": "The Sages add that the blasphemer is excluded too from the sin offering, learning from 'one law for him who does it unwittingly', which leaves out the blasphemer because he sins by speech and not by an act.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "Who is excluded from the offerings",
+    "cols": [
+      "Rabbi Meir",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Provisional guilt offering for the one who defiles the Temple or its sacred food",
+        "cells": [
+          "Does not bring one (he brings a sliding-scale offering)",
+          "Not stated here"
+        ]
+      },
+      {
+        "label": "Blasphemer",
+        "cells": [
+          "Included in the general rule (inferred)",
+          "Excluded: no sin offering, since he does no act"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

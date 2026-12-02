@@ -1,0 +1,100 @@
+{
+  "ref": "Keritot 8a",
+  "summary": "The amud gives Beit Hillel's proof for the night after day eighty-one ('for a daughter' adds it) and uses it to ask about a zav who sees discharges on the eighth night, leading to the question whether night counts as a time not yet arrived. A new Mishnah then rules that a woman with doubt about five births or five discharges brings one offering, with a story of Rabban Shimon ben Gamliel ending a bird price spike, and a baraita and dispute on how she states which doubt the offering covers.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "לבת לרבות אור שמונים ואחד",
+      "en": "Beit Hillel to Beit Shammai: the verse 'for a son or for a daughter' includes the night after day eighty-one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "זב שראה שלש ראיות בליל שמיני",
+      "en": "Rabbi Hoshaya asks bar Kappara: Beit Hillel include the night because of the extra word; does the same apply to a zav who has three sightings on the eighth night? Bar Kappara dismisses him, saying we should just repeat the first ruling.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "קסבר לילה אין מחוסר זמן",
+      "en": "The Gemara tries to make this a dispute of Tannaim, since one baraita says such a zav brings an offering and another says he does not, depending on whether night is a time not yet arrived.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שתים בלילה ואחת ביום אין מביא",
+      "en": "Rav Huna bar Acha: both Tannaim hold night is not yet the time, and the baraita that says he brings refers to two sightings, the other to three; Rabbi Yochanan: one sighting at night and two by day brings an offering, but two at night and one by day does not.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ראייה ראשונה שכבת זרע בעלמא",
+      "en": "Rav Yosef: the first sighting of a zav counts as mere semen, so it combines with two later ones even at night; Rav Sheshet answers that the first sighting is seen at a time of liability, and Rabbi Yochanan comes to teach that it combines anyway.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "נטמא ביום מביא בלילה אין מביא",
+      "en": "Does Rabbi Yochanan hold that night is not yet the time? Chizkiyah says a nazirite impure on the eighth day brings, at night does not, while Rabbi Yochanan says even at night; the Gemara answers that Rabbi Yochanan spoke according to the view that night is not yet the time.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "האשה שיש עליה ספק חמש לידות וספק חמש זיבות",
+      "en": "New Mishnah: a woman with doubt about five births or five discharges brings one offering, then may eat sacrifices and owes no more; with five definite births or discharges she also brings one and eats but owes the rest.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עמדו קינין בירושלים בדינר זהב",
+      "en": "Story: bird pairs rose to a gold dinar in Jerusalem, and Rabban Shimon ben Gamliel swore he would not sleep until they cost silver; he taught the court that a woman with five definite births brings one offering and eats, and the price dropped.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "תאמר על האחרונה ותפטר",
+      "en": "Baraita: a woman with five definite births and five uncertain obligations brings two nests, one for each; Rabbi Yochanan ben Nuri says she names the last definite one, and Rabbi Akiva says she says 'for one of them'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מדמי להון לטבילות",
+      "en": "Rava: Rabbi Yochanan ben Nuri compares these to sin offerings, each one needing its time, and Rabbi Akiva compares them to immersions, where one purifies; Rav Pappa then asks a question on the comparison for the uncertain case.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Naming the offering for many obligations",
+    "cols": [
+      "Rabbi Yochanan ben Nuri",
+      "Rabbi Akiva"
+    ],
+    "rows": [
+      {
+        "label": "Definite obligations",
+        "cells": [
+          "She says 'for the last one'",
+          "She says 'for one of them'"
+        ]
+      },
+      {
+        "label": "Uncertain obligations",
+        "cells": [
+          "'For the definite one' if there is one, else 'for one of them'",
+          "She says 'for one of them'"
+        ]
+      },
+      {
+        "label": "Comparison given by Rava",
+        "cells": [
+          "To sin offerings",
+          "To immersions"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

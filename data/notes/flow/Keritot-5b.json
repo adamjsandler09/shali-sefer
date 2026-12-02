@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 5b",
+  "summary": "Rabbi Yehuda's answer on 5a becomes a list of the many miracles of the anointing oil, and the Gemara turns to who is anointed with it: High Priests even when son of a High Priest, and kings only of the house of David and only when the throne is disputed. It explains the anointing of Solomon, Yehu and Yehoahaz, how the oil outlasted the Temple, the shape of the anointing, Moses and Aaron's worry about misusing it, and the sign of anointing at a spring.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הרבה נסים נעשו בו מתחלתו ועד סופו",
+      "en": "Rabbi Yehuda: many miracles were done with the oil Moses made. Its first twelve log anointed the Tabernacle, its vessels, Aaron and his sons for seven days, and later High Priests and kings, and all of it survives for the future (hinted by the word 'zeh', numerically twelve).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואפילו כהן גדול בן כהן גדול טעון משיחה",
+      "en": "The baraita adds that even a High Priest born to a High Priest must be anointed, learned from the extra word 'the anointed priest' in the verse; a king's son does not need it, since kingship is an inheritance, as the verse says 'he and his sons'.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מפני מחלוקת אדוניה",
+      "en": "Why then was Solomon anointed? Because of Adoniyah's dispute; Rav Pappa learns from 'in the midst of Israel' that a king is anointed only when there is a dispute, not when there is peace.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מלכי בית דוד מושחין מלכי ישראל אין מושחין",
+      "en": "Yehu, a first king, was anointed because of Yoram's dispute, so the baraita must mean kings of David's line are anointed and kings of the northern kingdom are not unless there is a dispute; learned from 'anoint him, this is he'.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ומי קשיש",
+      "en": "Yehoahaz was anointed because of Yehoyakim, two years older; but is Yehoyakim the elder? The Gemara answers he was older, and Yehoahaz was called firstborn for becoming king first.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ומי הוה שמן המשחה",
+      "en": "Was there anointing oil in the time of Yehoahaz? A baraita says that when Yoshiyahu hid the Ark, the manna jar, the oil, and Aaron's staff were hidden with it; the Gemara answers that it was a different oil, balsam.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "אתיא דורות דורות",
+      "en": "Rabbi Elazar derives from verbal analogies that these items were hidden together: 'there' (Ark and manna), 'generations' (manna and oil) and 'to be kept' (manna and staff).",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מושחין את המלכים כמין נזר ואת הכהנים כמין כי",
+      "en": "A baraita: kings are anointed in a crown shape, priests in the shape of a Greek chi; Tannaim dispute whether pouring on the head or anointing between the eyelashes comes first.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ועל דבר זה היה משה רבינו דואג",
+      "en": "Moses worried he had misused the oil that dripped on Aaron's beard; a heavenly voice quoted the verse comparing it to dew, which cannot be misused, and told Aaron the same.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אין מושחין את המלכים אלא על המעיין",
+      "en": "Kings are anointed only at a spring, as a sign that their reign will flow on without break; the Gemara adds Rav Ami's signs, such as a candle burning between Rosh Hashanah and Yom Kippur.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

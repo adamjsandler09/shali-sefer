@@ -1,0 +1,79 @@
+{
+  "ref": "Keritot 3a",
+  "summary": "Continuing from 2b, the Rabbis use the sister's separate karet to teach that punishment is not derived by logic, and Rabbi Elazar adds that two prohibitions with one karet (like the anointing oil) carry separate sin offerings. The Gemara then asks by what scheme the Mishnah reaches thirty-six, the answer depending on Rabbi Yishmael and Rabbi Akiva, and on Rav's view that thirty-three are sin offerings and three are karet only; it then explains the Mishnah's Shabbat and idol-worship cases, which continue on 3b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לומר שאין עונשין מן הדין",
+      "en": "The Rabbis use the second 'his sister' to teach that for a sister who is both his father's and his mother's daughter, no punishment is derived by logical inference; Rabbi Yitzchak does not need this, since he does punish by inference or learns the punishment from the warning.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מקום שאתה מוצא שני לאוין וכרת אחד",
+      "en": "Rabbi Elazar in the name of Rabbi Hoshaya: wherever there are two prohibitions with only one karet, the sin offering divides between them, as with blending the anointing oil and anointing oneself with it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כרת דאחותו דכתב רחמנא למה לי",
+      "en": "If separate prohibitions already divide the offerings, why was the sister's karet written separately? The Gemara answers that the Rabbis and Rabbi Yitzchak each use the verses for their own lessons.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "המפטם את הקטרת במיצעא",
+      "en": "Rav Nachman bar Yitzchak finds a proof in the Mishnah itself: the incense, which has its own karet, is placed between the two oil cases, teaching that the oil cases likewise carry separate offerings.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "תנא במאי קא חשיב",
+      "en": "By what scheme does the Mishnah reach thirty-six: men, women, or both? Counting only men loses the woman who brings an animal, and counting only women loses two cases.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הבא על הזכור והביא זכור עליו",
+      "en": "Rabbi Yochanan: it counts men, and the woman's case is replaced by a man who brings a male on himself, which is Rabbi Yishmael's view of two liabilities.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מדקתני מגדף בסיפיה ומוקמינן לה כרבי עקיבא",
+      "en": "Since the Mishnah's blasphemer clause follows Rabbi Akiva, the first clause should too, but Rabbi Akiva gives one liability, not two, for the male case; so the Gemara says the first clause is Rabbi Yishmael's and the blasphemer is Rabbi Akiva's. It then asks why the animal case is not taught twice as well, and Abaye answers that even Rabbi Yishmael gives only one liability for an animal.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "תנא תני שלשים ושלש חטאות ותני שלש כריתות",
+      "en": "Rabbi Elazar in the name of Rav: the Mishnah counts thirty-three transgressions that carry sin offerings for men, then three further karet cases (including the woman with an animal) to complete the karet list.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "פסח ומילה אמאי קתני להו",
+      "en": "Support for Rav: the Mishnah adds Pesach and circumcision, which carry karet but, being positive commands, bring no sin offering (a sin offering is for transgressions of 'sit and do nothing', as with idolatry); so they must be among the three karet-only cases.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "שבת ארבעים חסר אחת הוויין",
+      "en": "If the Mishnah's Shabbat case counted every labor, the thirty-nine labors would already exceed thirty-six, so why does it count only one?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תנא שגגת שבת וזדון מלאכות",
+      "en": "Rabbi Yochanan: the Mishnah means one who forgot it was Shabbat but knew the labors were forbidden, so he owes one sin offering for all; the Gemara adds that this case is preferred since it shows he is not exempt from a sin offering even though he did the labors deliberately.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "שגגת עבודה זרה היכי דמי",
+      "en": "How is idol worship unwitting? Not bowing in a mistaken synagogue (his heart is toward Heaven), nor bowing to a statue accepted as a god (deliberate); only bowing out of love or fear works, which suits Abaye, who obligates him, but Rava, who exempts him, is left with a question.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

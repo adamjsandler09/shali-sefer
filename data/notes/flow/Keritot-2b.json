@@ -1,0 +1,112 @@
+{
+  "ref": "Keritot 2b",
+  "summary": "The Gemara asks why the Mishnah bothers to state the number thirty-six, and Rabbi Yochanan answers that someone who unwittingly did all of them in one lapse of awareness owes a sin offering for each; the same question is asked of other numbered Mishnayot. It then asks how we know the offerings are counted separately for the forbidden relations, and the discussion of why the karet for one's sister is written separately, and how Rabbi Yitzchak and the Rabbis explain it, runs on into 3a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מניינא למה לי",
+      "en": "Why does the Mishnah state the number thirty-six when anyone can count the list?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שאם עשאן כולן בהעלם אחת חייב על כל אחת ואחת",
+      "en": "Rabbi Yochanan: the number teaches that if someone did all thirty-six in one lapse of awareness, he is liable for each one separately.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "לאפוקי מדרבי אליעזר בן יעקב",
+      "en": "The Gemara then runs the same question on other numbered Mishnayot (thirty-nine labors of Shabbat, four who lack atonement, four who bring for deliberate sins, five who bring one offering, five sliding-scale offerings, four categories of damage), and each number is explained as excluding some other Tanna's count, as with Rabbi Eliezer ben Yaakov, who would add the convert.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אימא עבר חדא נתחייב חדא",
+      "en": "But for the forbidden relations, why not say that one who does many in one lapse owes only a single sin offering, since all are covered by the one verse 'whoever does any of these abominations'?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לכך יצאה כרת באחותו לחלק",
+      "en": "Rabbi Yochanan: the karet for one's sister is written separately in order to divide, teaching that each forbidden relative carries its own liability.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אחותו דפרט קרא ניחייב חדא עלה",
+      "en": "Rav Beivai bar Abaye: why not say that the sister, which the verse specified, carries a separate offering, while all the others together carry only one?",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "כל דבר שהיה בכלל ויצא מן הכלל ללמד",
+      "en": "The Gemara objects from a baraita: whatever is singled out from a general category teaches about the whole category, not just about itself (as peace offerings are singled out to teach about all altar offerings).",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "יצאה אשת איש שיש לה היתר בחיי בעלה",
+      "en": "Rav Beivai: the lesson only reaches cases like the singled-out one, relatives who can never become permitted; a married woman, who can be permitted by her husband, is therefore left out.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "הוקשו כל העריות כולן לאחותו",
+      "en": "Rabbi Yona (or Rav Huna son of Rav Yehoshua): the verse 'whoever does any of these abominations' joins all forbidden relatives to the sister, so each is counted by itself, married woman included.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "חייבי כריתות בכלל היו",
+      "en": "But Rabbi Yitzchak holds all karet cases were already included in the general verse, and the sister's karet was singled out to give karet rather than lashes; so where does he learn the separate liability?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ואל אשה בנדת טומאתה לא תקרב",
+      "en": "He learns it from the verse about a menstruating woman, 'and to a woman', read as dividing the liability for each woman.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "ערות אחתו גלה",
+      "en": "The Rabbis would learn the same, so the sister's karet must teach the case of a sister who is also his father's or mother's sister; Rabbi Yitzchak derives that from the end of the verse, 'he has uncovered his sister's nakedness', and the Rabbis use the other 'his sister' for a further point on 3a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Why the sister's karet is written separately",
+    "cols": [
+      "Rabbis",
+      "Rabbi Yitzchak"
+    ],
+    "rows": [
+      {
+        "label": "Source that each forbidden relative is counted separately",
+        "cells": [
+          "Verse about a menstruating woman",
+          "Verse about a menstruating woman"
+        ]
+      },
+      {
+        "label": "Purpose of the sister's separate karet",
+        "cells": [
+          "To divide a sister who is also father's or mother's sister",
+          "To judge her by karet, not lashes"
+        ]
+      },
+      {
+        "label": "Source for that sister who is also father's/mother's sister",
+        "cells": [
+          "The sister's karet verse",
+          "'He has uncovered his sister's nakedness'"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}
