@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 28a",
+  "summary": "Rabbi Elazar's ruling about a wealthy person who set aside birds yields three rules about disqualified living animals, which Rav Ukva bar Chama and Rabbi Shimon challenge. The Gemara then asks how birds are designated, with Rav Chisda saying by the owner at purchase or the priest at the offering, and tests him against the lots on Yom Kippur and a poor person who became wealthy, ending with whether a rich person who brings a poor person's offering is atoned. The last Mishnah of the tractate follows, giving Rabbi Shimon's rule that lambs and goats, doves and pigeons, father and mother are equal in the verses, and the amud begins the story of the four cries of the Temple courtyard.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הואיל ונדחה – ידחה",
+      "en": "Rabbi Elazar in the name of Rabbi Oshaya: a wealthy person who designated birds instead of a lamb and then became poor may not use them, since they were rejected at first.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמע מינה תלת: שמע מינה בעלי חיים נדחים",
+      "en": "Rav Huna son of Rav Yehoshua: this teaches that living animals can be disqualified, that value-sanctity can be disqualified, and that a disqualification at the outset is permanent.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "המפריש נקבה לפסחו קודם הפסח",
+      "en": "Rav Ukva bar Chama objects from a baraita in which Rabbi Shimon says the offspring of a female set aside for a Paschal offering is itself offered, so living animals are not permanently rejected.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "והגרלה אינה מעכבת",
+      "en": "The school of Rabbi Oshaya: this follows the Sages; Rabbi Shimon holds living animals are not rejected, and also that the lots are not essential, as he allows replacing a dead goat on Yom Kippur.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אין הקינין מתפרשות, אלא אי בלקיחת בעלים",
+      "en": "Rav Chisda: pairs of birds are designated as sin and burnt offering only by the owner at purchase or by the priest at the offering, from the verses on a woman after childbirth and a leper.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הגורל עושהו חטאת, ואין השם עושהו חטאת",
+      "en": "A baraita says that on Yom Kippur only the lot makes a goat a sin offering, not a spoken name; Rav explains it as an a fortiori that rejects spoken designation only where the lots work.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מטמא מקדש עני שהפריש מעות לקינו, והעשיר",
+      "en": "A baraita on one who set aside money for birds, became wealthy and said which was for which; Rav Sheshet reads it as said earlier, and Rabbi Chagga's reading is that he purchased after.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "עשיר שהביא קרבן עני – לא יצא",
+      "en": "A baraita says a wealthy leper who brought a poor person's offering is not atoned; the answer is that the verse 'this' teaches it for a leper, but not for one who defiled the Temple.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כבשים קודמין את העזים בכל מקום",
+      "en": "Mishnah: Rabbi Shimon says lambs are mentioned before goats and doves before pigeons, but the verses reverse the order to teach they are equal; likewise father and mother are equal in the verses, though the Sages give the father precedence, and a teacher precedes a father.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבע צווחות צווחה עזרה",
+      "en": "Baraita: the Temple courtyard cried four cries, first to remove Chofni and Pinchas, then to admit Yochanan ben Nedavai, who ate enormous amounts of offerings, continuing on 28b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "A wealthy person who brings a poor person's offering",
+    "cols": [
+      "Rabbi Elazar (Rabbi Oshaya)",
+      "Rabbi Chagga (Rabbi Oshaya)"
+    ],
+    "rows": [
+      {
+        "label": "One who defiled the Temple",
+        "cells": [
+          "Not atoned",
+          "Atoned"
+        ]
+      },
+      {
+        "label": "A leper",
+        "cells": [
+          "Not atoned",
+          "Not atoned, from the verse"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

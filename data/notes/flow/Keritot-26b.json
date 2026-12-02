@@ -1,0 +1,92 @@
+{
+  "ref": "Keritot 26b",
+  "summary": "Abaye's answer on why a sin known only after Yom Kippur still brings a sin offering is completed using the verbal analogy and the three mentions of knowledge, and Rava explains the asham taluy as protection from suffering until the sin offering. The Gemara then clarifies the woman's bird offering when she learns, after the nape was pinched, that she did give birth: Rav says the blood atones and it may be eaten, while Rabbi Yochanan forbids it by decree. A new Mishnah on one who set aside two sela for a guilt offering and bought two rams follows, and the Gemara asks what 'his misuse' means, which continues on 27a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מכדי ״מצות״ ״מצות״ ילפי מהדדי",
+      "en": "Abaye: the three sin offerings are learned from each other by the analogy of 'mitzvot', so the three mentions of 'knowledge' teach that a sin known after Yom Kippur still brings a sin offering.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אימא כי מתיידע ליה בתר יום כפורים הוא דמייתי חטאת",
+      "en": "But perhaps one who already brought an asham taluy is atoned and need not bring a sin offering when it becomes known.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "״או הודע אליו״ – מכל מקום",
+      "en": "Rava: 'if his sin is made known' means in every case he brings a sin offering; the asham taluy then protects him from suffering until he brings it, since Rabbi Zeira's idea that he dies without sin is rejected.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "חטאת העוף הבא על הספק. אמר רב: וכיפר",
+      "en": "The Mishnah says a doubtful bird offering is buried once it is known; Rav says it atones, so why is it buried?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא מתניתין בנודע לה דלא ילדה",
+      "en": "The Mishnah means she learns she did not give birth, and burial is a rabbinic rule so that no one thinks a doubtful bird offering is eaten.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מזה דמה ומוצה דמה, וכפרה, [ו]מותרת באכילה",
+      "en": "Rav: if she learns after the nape was pinched that she gave birth, the blood is sprinkled and squeezed, she is atoned and the bird may be eaten; Levi's baraita agrees.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אסורה באכילה, גזירה שמא יאמרו",
+      "en": "Rabbi Yochanan: it is forbidden to eat by decree; a baraita supports him that it is forbidden even to benefit from it.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "המפריש שני סלעים לאשם ולקח בהן שני אילים",
+      "en": "Mishnah: he set aside two sela for a guilt offering and bought two rams; the one worth two sela is brought, and the other grazes until blemished and is sold for gift offerings.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לקח בהן שני אילים לחולין",
+      "en": "If he bought two non-sacred rams with it, he misused the money and brings one ram worth two sela as a guilt offering and the other as repayment worth two and a half sela, with the extra fifth.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "מאי ״מעילתו״ דקתני רישא",
+      "en": "What does 'his misuse' mean in the first clause? If the guilt-offering ram, then the fifth would come with the ram, but the verse puts the fifth with the repayment.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "אלא, ״מעילתו״ – מאי דאיתהני מהקדש",
+      "en": "It means the repayment for what he used from the consecrated money; the Gemara then asks how the latter clause fits, which continues on 27a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "A doubtful bird offering whose obligation becomes certain after the nape is pinched",
+    "cols": [
+      "Rav",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Does it atone and may it be eaten",
+        "cells": [
+          "Atones and may be eaten",
+          "Atones but forbidden to eat, even to benefit, by rabbinic decree"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

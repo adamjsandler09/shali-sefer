@@ -1,0 +1,79 @@
+{
+  "ref": "Keritot 14a",
+  "summary": "The Gemara finishes explaining how the Mishnah's four sin offerings for one olive-bulk of forbidden fat can each take effect, using inclusive and expanded prohibitions, and asks why it does not count a fifth (piggul) or a sixth (blood). It then examines Rabbi Meir's added case of carrying on Shabbat, and Rafram's inference about Yom Kippur is rejected. The amud ends by opening the next Mishnah, one act of intercourse that brings six sin offerings.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "נימא אית ליה לרבי מאיר איסור חל על איסור",
+      "en": "Does the Mishnah show that Rabbi Meir holds that a prohibition can take effect on something already prohibited?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "איסור כולל ואיסור מוסיף אית ליה",
+      "en": "No; he holds only that a second prohibition takes effect when it is inclusive (covers more than the first) or expanding (adds a new aspect), as impurity, consecration, notar and Yom Kippur each do to the fat.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ונתני חמש חטאות",
+      "en": "Why doesn't the Mishnah teach five sin offerings, with the fat also being piggul?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ונותר ופיגול בחדא בהמה לא משכחת לה",
+      "en": "The Mishnah speaks of one animal, and an offering that is piggul cannot also become notar; the Gemara then tries cases (a piggul limb burned on the altar, half a limb) and settles that the Mishnah means a single olive-bulk, which cannot be both.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והקתני יום הכפורים, וביום הכפורים כותבת",
+      "en": "But Yom Kippur needs a large-date volume, which holds two olive-bulks, so the case cannot be a single olive-bulk.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כגון שאכל כוליא בחלבה",
+      "en": "Rabbi Zeira: he ate a kidney with its fat; Rav Pappa: he completed the date-volume with dates. Rav Adda bar Aha instead counts five offerings by adding a piggul olive-bulk from another animal.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ונתני שש חטאות, ונוקמה כגון דאכל כזית דם",
+      "en": "Why not teach six sin offerings, with an added olive-bulk of blood?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ושיערו חכמים דאין בית הבליעה מחזיק יותר משני זיתים",
+      "en": "The Mishnah speaks of one act of eating, and the Sages measured that the throat holds no more than two olive-bulks at once.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ונתני אם הוציאו חייב, מאי טעמא קתני אם היתה שבת",
+      "en": "On Rabbi Meir's case, why does the Mishnah say 'if it was Shabbat' when carrying out on Yom Kippur would do?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "עירוב והוצאה לשבת, ואין עירוב והוצאה ליום הכפורים",
+      "en": "Rafram: this shows that eruv and the carrying prohibition apply on Shabbat but not Yom Kippur, supported by a baraita that the scapegoat is sent even on Shabbat.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "שאני שעיר המשתלח, דהכשירו ביום הכפורים בכך",
+      "en": "The scapegoat is no proof, since the Torah itself commands its sending on Yom Kippur; Rafram's statement is dismissed as an error.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "יש בא ביאה אחת וחייב עליה שש חטאות",
+      "en": "Mishnah: one act of intercourse can bring six sin offerings, e.g. with his daughter who is also his sister, his brother's wife, his father's brother's wife, a married woman and a niddah.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

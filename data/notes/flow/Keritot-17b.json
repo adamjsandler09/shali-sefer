@@ -1,0 +1,93 @@
+{
+  "ref": "Keritot 17b",
+  "summary": "The Mishnah of the new perek finishes: a provisional guilt offering (asham taluy) is brought for a doubt about forbidden fat, forbidden relations or Shabbat labor, one offering per lapse of awareness, with the same counting as for sin offerings. The Gemara asks whether the Mishnah means a single doubtful piece or one of two pieces, Rav Asi and Chiyya bar Rav disagreeing, and the amud tests Rav's ruling that a single piece is exempt against baraitot, with Rava and Rabbi Zeira giving different reasons for Rav.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שומן וחלב לפניו, ואכל אחד מהן",
+      "en": "Mishnah: one who ate one of two pieces without knowing which, who had relations with one of two women, or who did a labor on one of two days Shabbat or weekday, brings a provisional guilt offering.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כן על לא הודע שלהן אינו מביא אלא אשם תלוי אחד",
+      "en": "The counting follows the sin offering: one offering for doubts in one lapse of awareness, one for each if he became aware in between, and one for each kind (fat, blood, piggul, notar).",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "חתיכה אחת שנינו, ספק של חלב ספק של שומן",
+      "en": "Does the Mishnah mean one doubtful piece (Rav Asi) or one piece of two (Chiyya bar Rav)?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "יש אם למסורת, ״מצות״ כתיב",
+      "en": "They differ on the verse: Rav Asi follows the written singular 'mitzvat', Chiyya bar Rav follows the read plural 'mitzvot'.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "חלב ושומן לפניו ואכל אחת מהן",
+      "en": "Rav Huna objects that the Mishnah's last clause is two pieces, so the first is too; Rav Asi replies that the first clause is one piece, with the second added ('this, and it is needless to say that').",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "חתיכה אחת, ספק של חלב ספק של שומן ואכלה – פטור",
+      "en": "Rav (taught by Rav Yehuda and Rabbi Chiyya): with two pieces he brings a provisional guilt offering; with one doubtful piece he is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "״מצות״ כתיב, ״מצוות״ קרינן",
+      "en": "Rava: Rav reads the plural 'mitzvot', requiring doubt between two things; Rabbi Zeira: only two pieces can be checked, while one cannot.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "רבי אליעזר אומר: כוי – חייבין עליו אשם תלוי",
+      "en": "Abaye objects: Rabbi Eliezer obligates a provisional guilt offering for a koy, a single doubtful animal; Rava answers Rabbi Eliezer holds the written text decides.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ספק בן תשעה לראשון או בן שבעה לאחרון",
+      "en": "Further objections from the levirate-birth doubt and the niddah cloth, each answered as being Rabbi Eliezer's view.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי איכא בין טעמא דרבא לטעמא דרבי זירא",
+      "en": "The difference between Rava's and Rabbi Zeira's reasons is a case of an olive-bulk of fat and half an olive-bulk, which counts as one piece for Rava but can be checked for Rabbi Zeira.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A single doubtful piece of fat",
+    "cols": [
+      "Rav Asi",
+      "Chiyya bar Rav and Rav"
+    ],
+    "rows": [
+      {
+        "label": "One piece, doubt if forbidden fat",
+        "cells": [
+          "Brings asham taluy",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Two pieces, ate one, unsure which",
+        "cells": [
+          "Brings asham taluy",
+          "Brings asham taluy"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ref": "Keritot 25b",
+  "summary": "The Gemara completes the question of whether the asham taluy may be brought for a non-kosher carcass, explaining Rabbi Eliezer and the 'they said to him' view against the Sages, whose rule comes from a verbal analogy to the sin offering. It then explains a baraita that five guilt offerings atone fully while an asham taluy does not, and moves to the Mishnah that Yom Kippur does not atone for a definite sin offering or guilt offering. Rav Dimi, Abaye and Rabbi Yosei argue over the verse that shows this, and Rabbi Elazar derives from a verse that Yom Kippur atones for doubtful sins.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אשם תלוי בא על הנבלה",
+      "en": "A baraita says an asham taluy comes for a carcass of an animal; Rava objects that the Sages need karet, unless it is Rabbi Eliezer's gift offering.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי אליעזר היא דאמרו לו",
+      "en": "Rabba told Rabbi Chiyya it follows those who spoke to Bava ben Buta, who allow it for any real doubt, not Rabbi Eliezer's own view.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "״אשר לא תעשינה (בשגגה) ואשם״",
+      "en": "Rava: their reason is the verse about doing 'any of the mitzvot' and being guilty, which includes any sin.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "״מצות״ ״מצות״, מחטאת חלב",
+      "en": "The Sages' reason is the verbal analogy to the sin offering for forbidden fat, so only a karet sin is covered.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "חמשה אשמות מכפרין, אשם תלוי אין מכפר כפרה גמורה",
+      "en": "Baraita: five guilt offerings atone fully, an asham taluy not fully; Rav Yosef says one may still need a sin offering, and Ravina says other things (Yom Kippur) atone for the doubt.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חייבי חטאות ואשמות ודאין",
+      "en": "Why does Yom Kippur not atone for definite sin offerings and guilt offerings?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "חטאים דומיא דפשעים",
+      "en": "Rav Dimi from Rabbi Chanina: the verse likens sins to transgressions, which are not offering-bound, so Yom Kippur does not cover offering-bound sins.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "והא כי כתיב הדין קרא בשעיר הנעשה בפנים",
+      "en": "Abaye objects that the verse speaks of the inner goat, and the scapegoat could atone even for offering-bound sins, so Abaye uses the scapegoat verse instead.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ממאי דהני פשעים לאו בני קרבן נינהו",
+      "en": "Rav Dimi asks: perhaps those transgressions are offering-bound, as four who bring an offering for an intentional sin; Abaye replies that 'iniquities' covers intentional sins, and 'all' limits to the same kind.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "חטא שאין מכיר בו אלא המקום – יום הכפורים מכפר",
+      "en": "Rabbi Elazar: Yom Kippur atones for a sin only God knows, which is the doubtful sin of an asham taluy.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "קדמייתא נמי לא תיתי",
+      "en": "Rav Tachlifa in Rava's name begins to say that even the first clause, definite offerings after Yom Kippur, lacks a convincing proof, continuing on 26a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Which sins the asham taluy covers",
+    "cols": [
+      "The Sages",
+      "Those who spoke to Bava ben Buta"
+    ],
+    "rows": [
+      {
+        "label": "Sins covered",
+        "cells": [
+          "Only karet-sins (verbal analogy to a sin offering)",
+          "Any real doubt, including a carcass"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

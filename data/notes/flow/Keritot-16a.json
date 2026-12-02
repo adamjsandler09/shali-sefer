@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 16a",
+  "summary": "The Gemara finishes asking whether Rabbi Yehoshua accepted Rabbi Akiva's refutation, deciding it is a dispute of Tannaim, and then explains what 'five misuses' means. It then learns Rabbi Akiva's question to Rabbi Eliezer about many labors of one type on many Shabbatot in one lapse of awareness, with Rabbi Eliezer's a fortiori argument from a niddah and Rabbi Akiva's replies. The amud ends by asking what exactly the question was, and Rabba begins to answer, continuing on 16b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ואילו על ספיקו, מביא אשם תלוי לא קתני",
+      "en": "The baraita does not mention a provisional guilt offering for doubt in its misuse case; if it were Rabbi Akiva, who obligates one for doubtful misuse, it would have taught it.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שמע מינה: קיבלה מיניה",
+      "en": "So it is Rabbi Yehoshua, and its 'five lapses, five sin offerings' implies one lapse brings one, which would show he accepted Rabbi Akiva's refutation.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "שמע מינה: לא קיבלה מיניה",
+      "en": "On the contrary, its last clause charges each offering separately even in one lapse, which shows he did not accept it.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "תנאי היא, דאיכא תנא דקיבלה ואיכא תנא דלא קיבלה",
+      "en": "It is a dispute of Tannaim; or the baraita follows Rabbi Akiva on one lapse but disagrees with him about a provisional guilt offering for misuse.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "היכי דמי חמש מעילות",
+      "en": "What are 'five misuses' from one offering?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כאותה ששנינו: חמשה דברים בעולה מצטרפין",
+      "en": "Shmuel: five different parts of a burnt offering (meat, fat, wine, flour, oil); Chizkiya: five limbs; Reish Lakish: five parts of one shoulder; Rabbi Yitzchak Nappacha: five types of dish; Rabbi Yochanan: five flavors.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי עקיבא: שאלתי את רבי אליעזר",
+      "en": "Mishnah: Rabbi Akiva asked Rabbi Eliezer whether many labors that are subcategories of one primary labor, done on many Shabbatot in one lapse, bring one sin offering or one for each.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חייב על כל אחת ואחת, מקל וחומר",
+      "en": "Rabbi Eliezer: liable for each, a fortiori from a niddah, where one offering is owed for each act; Rabbi Akiva answers a niddah has two warnings, Rabbi Eliezer cites minors, Akiva says they will have two later, Eliezer cites an animal, and Akiva says it is like Shabbat.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי קבעי מיניה",
+      "en": "What precisely was Rabbi Akiva's question?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "תרתי בעא מיניה: שבתות כגופין דמיין ואי לא",
+      "en": "Rava (the school of Rav): two questions: are separate Shabbatot like separate bodies, and are subcategories like primary labors; Rabba then asks which kind of lapse of awareness the first question concerns.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

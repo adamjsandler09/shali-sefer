@@ -1,0 +1,81 @@
+{
+  "ref": "Keritot 16b",
+  "summary": "The Gemara decides what Rabbi Akiva's question about many Shabbatot really was, answering in terms of whether the person was unaware it was Shabbat or unaware the labors were forbidden. Rabba, Abaye and Rav Chisda each say which case Rabbi Akiva found obvious and which Rabbi Eliezer's answers he accepted, using the mishnah in Shabbat about forgetting the essence of Shabbat. Rav Chisda cites a baraita about writing two letters on two Shabbatot, which continues on 17a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מסתברא שגגת שבת וזדון מלאכות פשיטא ליה",
+      "en": "Rabba: it is obvious to Rabbi Akiva that, if he forgot it was Shabbat but knew the labors were forbidden, the days between divide the sins; his doubt was only when he knew it was Shabbat and not that the labors were forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כל השוכח עיקר שבת",
+      "en": "Rabba's proof is the Mishnah in Shabbat: forgetting the essence of Shabbat brings one offering; knowing the essence brings one per Shabbat; knowing it is Shabbat brings one per primary labor.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מני הא? אילימא רבי אליעזר",
+      "en": "Whose view is that Mishnah? Not Rabbi Eliezer's, since its last clause gives one offering for subcategories of one labor, so it is Rabbi Akiva's.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי: לעולם אימא לך",
+      "en": "Abaye: the proof stands otherwise, since the Mishnah itself shows Shabbatot are not like separate bodies; the question was whether the days between divide. Rabbi Eliezer said they divide and Rabbi Akiva accepted, but did not accept his answer on subcategories.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "רב חסדא אמר: זדון שבת ושגגת מלאכות",
+      "en": "Rav Chisda: even Rabbi Akiva holds Shabbatot are like separate bodies when the sin was ignorance of the labors; the question was only about the days between, accepted, and not about subcategories.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "הכותב שתי אותיות בהעלם אחד – חייב",
+      "en": "Rav Chisda's proof is a baraita on writing two letters on two Shabbatot, where Rabban Gamliel concedes exemption in one case; the Gemara continues to read it his way.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Rabbi Akiva's question about many Shabbatot",
+    "cols": [
+      "Rabba",
+      "Abaye",
+      "Rav Chisda"
+    ],
+    "rows": [
+      {
+        "label": "Knew Shabbat, unaware labors forbidden",
+        "cells": [
+          "Question: separate bodies?",
+          "Obvious: not separate",
+          "Obvious: separate bodies"
+        ]
+      },
+      {
+        "label": "Unaware it was Shabbat, knew labors forbidden",
+        "cells": [
+          "Obvious: days divide",
+          "Question: do days divide?",
+          "Question: do days divide?"
+        ]
+      },
+      {
+        "label": "Rabbi Akiva accepted Rabbi Eliezer's answers",
+        "cells": [
+          "Neither",
+          "Only that days divide",
+          "Only that days divide"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

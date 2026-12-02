@@ -1,0 +1,106 @@
+{
+  "ref": "Keritot 22b",
+  "summary": "The Gemara asks why Rabbi Akiva obligates an asham taluy for doubtful misuse of consecrated property and the Sages exempt, working through the 'and' (vav) at the start of the verse, a verbal analogy from the sin offering, and the juxtaposition of passages. It then explains Rabbi Tarfon's stipulated offering, and the amud ends with the Mishnah of the woman unsure whether she miscarried, then the Mishnah of a piece of non-sacred and a piece of sacred meat, with Rabbi Akiva, Rabbi Shimon and Rabbi Yosei's views continuing on 23a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "״ואם נפש״ – לחייב על ספק מעילות אשם תלוי",
+      "en": "Baraita: the opening 'and if anyone sin' obligates an asham taluy for doubtful misuse, according to Rabbi Akiva, while the Rabbis exempt.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דרבי עקיבא סבר: למדין עליון מתחתון",
+      "en": "Is this a dispute whether the earlier passage is learned from the later one? Rav Pappa: no, all agree it is, as shown by the burnt offering of a bull slaughtered in the north.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דגמירי ״מצות״ ״מצות״ מחטאת",
+      "en": "The Rabbis' reason is a verbal analogy to the sin offering: a doubt brings an asham taluy only where intentional sin brings karet, which excludes misuse.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מה להלן בקבועה, אף כאן בקבועה",
+      "en": "Rabbi Akiva uses the same analogy only to exclude sliding-scale offerings (defilement of the Temple, a false oath), not misuse.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ורבנן סברי: אין גזירה שוה למחצה",
+      "en": "The Gemara objects that this would assume a half-analogy, which no one holds, so each side needs another reason.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "״ואם נפש״ – ויו מוסיף על ענין ראשון",
+      "en": "Rabbi Akiva's reason is the 'and' (vav), which joins the verse to the earlier topic, while the Rabbis say it only teaches that the later passage is learned from the earlier (two-shekel value).",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "זאת תורת האשם",
+      "en": "Rabbi Akiva gets the two-shekel minimum from 'this is the law of the guilt offering', so the vav is free to teach liability; the Rabbis need the vav for the two shekels.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אם בספיקו עומד לעולם – יהא אשם תלוי",
+      "en": "Rabbi Tarfon: one brings the payment and a single two-sela guilt offering with a stipulation, definite if it was misuse and provisional if the doubt remains; Rava says the text reads 'if it stays in doubt forever'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "סוף סוף, כי מתידע ליה בעי לאיתויי אשם ודאי",
+      "en": "Even so, when the truth becomes known he needs a definite offering; Rava replies that a definite guilt offering needs no knowledge at the outset.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "האשה שהביאה חטאת העוף",
+      "en": "Mishnah: a woman who brought a bird offering for doubtful miscarriage and learns, before the pinch, that it was certain makes it a definite sin offering, since the same species is brought either way.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חתיכה של חולין וחתיכה של הקדש",
+      "en": "Mishnah: unsure whether he ate non-sacred or sacred meat, he is exempt, though Rabbi Akiva obligates an asham taluy; if two people ate one each, Rabbi Akiva has each bring one, Rabbi Shimon has them bring one definite offering together, and Rabbi Yosei's view continues on 23a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Doubtful misuse of consecrated property",
+    "cols": [
+      "Rabbi Akiva",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Asham taluy for doubtful misuse",
+        "cells": [
+          "Obligated",
+          "Exempt"
+        ]
+      },
+      {
+        "label": "Main source",
+        "cells": [
+          "The 'and' (vav) joins the passages",
+          "Verbal analogy to the sin offering"
+        ]
+      },
+      {
+        "label": "Two persons each ate one of two pieces",
+        "cells": [
+          "Each brings an asham taluy",
+          "Rabbi Shimon: one offering together"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

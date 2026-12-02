@@ -1,0 +1,61 @@
+{
+  "ref": "Keritot 17a",
+  "summary": "The Gemara finishes arguing over Rabbi Akiva's Shabbat question: Rabban Gamliel's two baraitot on writing letters on two Shabbatot are explained by Rav Chisda and by Rava, and Rabbi Eliezer's a fortiori argument from a niddah is tested against each view. A baraita then reports that Rabbi Akiva's question was really about repeated relations with a niddah wife, with the argument reversed. The perek ends here, and the amud opens a new perek with the Mishnah on doubtful forbidden fat.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דקסבר: אין ידיעה לחצי שיעור",
+      "en": "Rav Chisda: Rabban Gamliel's liable case is ignorance of Shabbat, since he holds the days between do not count as awareness after only half a measure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואלא הדתניא פטור, במאי מוקמת לה",
+      "en": "For Rava, who holds Shabbatot are one entity, in what case is the exempt baraita true, as both situations make him liable?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רבן גמליאל סבירא ליה כרבי אליעזר",
+      "en": "Rava: Rabban Gamliel follows Rabbi Eliezer that Shabbatot are separate bodies.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מכלל דפליגי אאחרנייתא",
+      "en": "But 'Rabban Gamliel concedes' implies a dispute elsewhere; Rava finds it in carrying half a fig twice, where Rabban Gamliel follows the first Tanna and Rabbi Eliezer follows Rabbi Yosei.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ומה נדה שאין בה תוצאות הרבה",
+      "en": "Support for Rav Chisda from Rabbi Eliezer's argument in the Mishnah: a niddah brings an offering per act because of intervening days (immersions), as Rava explains.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ליתני נדות",
+      "en": "For Rava, the Mishnah should say 'niddahs' in the plural; Rava answers that this is a variant text, which Rav Natan bar Oshaya accepts.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הבא על הקטנות יוכיח",
+      "en": "Rabbi Eliezer's 'minor girls' fits Rava's view of separate bodies, while for Rav Chisda it refers to minors in general.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לא כך שאלו רבי עקיבא לרבי אלעזר",
+      "en": "Rabbi Shimon ben Elazar's baraita: Rabbi Akiva asked about repeated relations with a niddah wife, Rabbi Eliezer argued from Shabbat, Rabbi Akiva refuted him, and the animal case, he answered, is like the niddah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ספק אכל חלב, ספק לא אכל",
+      "en": "New perek, Mishnah: one who is unsure whether he ate forbidden fat, or ate it but is unsure of the measure, brings a provisional guilt offering.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,97 @@
+{
+  "ref": "Keritot 23a",
+  "summary": "The Mishnah's cases continue: Rabbi Yosei says two people do not bring one offering, and the Mishnah lists doubtful pieces of forbidden fat with non-sacred meat, with sacrificial fat, and with notar, each with Rabbi Akiva's, Rabbi Shimon's and Rabbi Yosei's rulings. The Gemara asks what Rabbi Yosei adds beyond the first Tanna, why notar does not bring a guilt offering for misuse, and how Rabbi Shimon can hold a second prohibition takes effect on notar when he exempts eating a carcass on Yom Kippur. It answers that for sacrifices the Torah allows one prohibition to fall on another.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אין שנים מביאין אשם אחד",
+      "en": "Rabbi Yosei: two people do not bring one guilt offering, since atonement offerings cannot be offered on a condition.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חתיכת חלב וחתיכת חולין, אכל אחת מהן",
+      "en": "Mishnah: forbidden fat and non-sacred meat, one eaten, brings an asham taluy; both eaten brings a sin offering; two people each bring a provisional offering (Rabbi Akiva), one shared sin offering (Rabbi Shimon), or none shared (Rabbi Yosei).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חתיכת חלב וחתיכת קודש, אכל אחת מהן",
+      "en": "Fat with sacred permitted fat: one eaten brings an asham taluy; both bring a sin offering and a definite guilt offering for misuse; two people follow the same three views.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "חתיכת חלב וחתיכת חלב קודש",
+      "en": "Fat with sacred fat: one eaten brings a sin offering, with Rabbi Akiva adding an asham taluy; both eaten brings two sin offerings and a guilt offering for misuse.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "חתיכת חלב וחתיכת חלב נותר",
+      "en": "Fat with notar: one eaten brings a sin offering and an asham taluy; both brings three sin offerings; two people share a sin offering by stipulation (Rabbi Shimon) or none (Rabbi Yosei).",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "לרבי יוסי, חטאת הוא דלא מייתו שניהן",
+      "en": "If Rabbi Yosei denies only the shared sin offering, how does he differ from the first Tanna; the answer is that the first Tanna is Rabbi Yosei.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "וליתי נמי אשם ודאי, דנותר דקדש הוא",
+      "en": "Rava asks why notar brings no guilt offering for misuse, and Rav Nachman says the piece is not worth a peruta, since it has been left over, which is true of a small piece or in summer, unlike the case in the earlier Mishnah.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבי שמעון איסור חל איסור",
+      "en": "Rabbi Shimon seems to hold a prohibition takes effect on one that exists, yet he exempts eating a carcass on Yom Kippur.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כגון דאכל כוליא בחלבה",
+      "en": "Rav Sheshet: a kidney with its fat; the Gemara answers that the kidney is already forbidden as an altar portion, and the severity argument fails against the Yom Kippur-carcass case.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "בקדשים גלי רחמנא דאתי איסור חל על איסור",
+      "en": "The conclusion: for sacrifices the Torah revealed that one prohibition does take effect on another.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Two people who each ate one of two pieces",
+    "cols": [
+      "Rabbi Akiva",
+      "Rabbi Shimon",
+      "Rabbi Yosei"
+    ],
+    "rows": [
+      {
+        "label": "Forbidden fat and non-sacred meat",
+        "cells": [
+          "Each an asham taluy",
+          "One shared sin offering, by stipulation",
+          "No shared sin offering"
+        ]
+      },
+      {
+        "label": "Forbidden fat and sacred fat",
+        "cells": [
+          "Each a sin offering and an asham taluy",
+          "One shared guilt offering",
+          "No shared guilt offering"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

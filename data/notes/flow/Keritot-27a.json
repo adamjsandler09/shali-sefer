@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 27a",
+  "summary": "The Gemara finishes explaining 'his misuse' in the two clauses of the Mishnah, then asks whether a person can achieve atonement with an offering that rose in value while in his possession. It tries several baraitot and rejects each proof, then brings Rabbi Yochanan's reply to Rabbi Elazar, who asks about living animals that were disqualified and about the price of lambs falling below two sela. It ends with Rabbi Shimon ben Yochai's reason that the Torah set no fixed value for some offerings, which Abaye and Rava challenge.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רישא, דהוה ליה איל רובן קרן וחומשו",
+      "en": "In the first clause the bigger ram equals the principal plus the fifth, so 'his misuse' means repayment; in the second clause, 'his misuse' is the guilt-offering ram and he adds a sela and a fifth.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בכינוס חומשין מהו שיתכפר",
+      "en": "Rav Menashya: if fifths he owes accumulate to two sela, may he bring a guilt offering from them and be atoned?",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אדם מתכפר בשבח הקדש, או לא",
+      "en": "The question rests on whether one may be atoned by an offering that rose in value while in his possession.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "המפריש שני סלעים לאשם, ולקח בהן שני אילים",
+      "en": "The Mishnah of two rams is offered as proof, but it is rejected because it may mean the shepherd lowered the price.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "לקח איל בסלע, ופטמו והעמידו על שתים",
+      "en": "A baraita on one who bought a ram for a sela, fattened it and its value became two; the proof is rejected since he spent on it, and the Gemara gives the case of 4 + 3 + 1 dinars, where the baraita adds a payment.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "בשעת הפרשה יפה סלע, בשעת כפרה יפה שתי סלעים",
+      "en": "A baraita says a ram worth a sela when set aside and two sela at atonement is not valid, which shows one cannot be atoned by increase in value.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בעי רבי אלעזר: אדם מתכפר בשבח הקדש",
+      "en": "Rabbi Elazar asks the same question and Rabbi Yochanan wonders that he did not learn it; the Gemara shows that Rabbi Yochanan's ruling on the offspring of a thanks offering, which needs no loaves, assumes one can be atoned this way.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בעלי חיים נדחין או לא",
+      "en": "Rabbi Elazar asks whether living animals once disqualified remain so; Rabbi Yochanan's ruling on a half-consecrated animal teaches three rules, including that living animals can be disqualified.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "הוזלו טלאים בעולם, מהו",
+      "en": "If lambs became cheap, may one bring a ram worth less than two sela? Rabbi Yochanan says they never heard this, and the Gemara raises Rabbi Shimon ben Yochai's reason that the Torah set no fixed value for the offerings of the unatoned.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה, חטאת חלב, ינתן לה קצבה",
+      "en": "Abaye objects that a sin offering for forbidden fat would have a fixed value, and Rava objects with the nazirite's guilt offering; the Gemara leaves it difficult.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

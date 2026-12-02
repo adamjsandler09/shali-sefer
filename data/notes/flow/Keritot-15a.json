@@ -1,0 +1,105 @@
+{
+  "ref": "Keritot 15a",
+  "summary": "The Gemara finishes the parallel between Rabbi Yochanan ben Nuri and Sumakhos, then learns the Mishnah in which Rabbi Akiva asks Rabban Gamliel and Rabbi Yehoshua whether one woman forbidden under three names brings one sin offering or three. They answer by an a fortiori argument from five menstruating wives, which the Gemara refutes and replaces with a verse. The amud then discusses Rabbi Eliezer's rule on repeating an act in one lapse of awareness, and ends on a new Mishnah about a dangling limb of an animal, continuing on 15b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "סומכוס אומר משום רבי מאיר: סופג שמונים",
+      "en": "Sumakhos's rule: slaughtering a mother's granddaughter then her daughter earns two sets of lashes, though both come from one verse, like Rabbi Yochanan ben Nuri counting three prohibitions.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "עד כאן לא קאמר רבי יוחנן בן נורי הכא",
+      "en": "Rava: the two are not parallel, since Rabbi Yochanan ben Nuri counts separately only where the Torah gives different names, which is lacking in the slaughter case.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "עד כאן לא קאמר סומכוס אלא גבי אותו ואת בנו, דגופין מוחלקין",
+      "en": "Rav Nachman bar Yitzchak: Sumakhos may count separately only where there are different bodies (different animals), and for the mother-in-law line he may follow Rabbi Abbahu that the verse makes them one 'lewdness'.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הבא על אחותו ועל אחות אביו ועל אחות אמו, מהו",
+      "en": "Mishnah: Rabbi Akiva asks in Emmaus whether one who has relations with his sister, his father's sister and his mother's sister brings one sin offering or one for each.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הרי שמות מוחלקין, הרי גופין מוחלקין",
+      "en": "If those are three different women, the answer would be obvious, so the Gemara says he asked about one woman who is all three.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לא שמענו, אבל שמענו: הבא על חמש נשיו נדות",
+      "en": "They have no tradition, but they reason a fortiori from one who has relations with five menstruating wives in one lapse and brings five offerings.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מה לחמש נדות – שכן גופין מוחלקין",
+      "en": "The argument is refuted: five wives are different bodies, but here it is one woman.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ערות אחותו גלה, לחייב על אחותו שהיא אחות אביו",
+      "en": "Instead the verse 'he has uncovered his sister's nakedness' teaches a separate liability for each name, and Rav Adda bar Ahava describes how one woman can hold all three (a wicked man, son of a wicked man).",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "בא עליה, וחזר ובא עליה, וחזר ובא עליה",
+      "en": "Baraita: Rabbi Eliezer brings an offering for each repeated act with one forbidden woman in one lapse; the Sages say only one, but concede five menstruating wives bring five, because they are different bodies.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קצר וקצר – מה לי אמר רבי אליעזר",
+      "en": "Does Rabbi Eliezer also make one liable twice for reaping two fig-bulks in one lapse? Rabba says yes (two acts); Rav Yosef says no, since the amounts could be combined into one act.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "רבי אליעזר מחייב על ולדי מלאכות במקום אבות מלאכות",
+      "en": "Abaye objects from a baraita that implies a repeated primary labor in one lapse is exempt; the answer is that its case involves different names and different objects (a vine trellised over a fig tree).",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "אבר המדולדל בבהמה, מהו",
+      "en": "Mishnah: Rabbi Akiva's second question, whether a dangling limb of an animal is impure like a severed one; they have only heard that a dangling limb of a person is pure.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Repeated intercourse in one lapse of awareness",
+    "cols": [
+      "Rabbi Eliezer",
+      "Sages"
+    ],
+    "rows": [
+      {
+        "label": "Several acts with the same forbidden woman, one lapse",
+        "cells": [
+          "One offering per act",
+          "One offering in all"
+        ]
+      },
+      {
+        "label": "Five menstruating wives, one lapse",
+        "cells": [
+          "One offering for each wife",
+          "One offering for each wife"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

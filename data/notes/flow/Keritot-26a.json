@@ -1,0 +1,73 @@
+{
+  "ref": "Keritot 26a",
+  "summary": "Rav Tachlifa in Rava's name finishes the proof that Yom Kippur atones only for sins known to God alone, and says one liable for lashes is still flogged after Yom Kippur. The Gemara then raises, in order, a woman who gave birth, a leper, a nazirite, a sota and the heifer whose neck is broken, each answered by saying Yom Kippur atones for sins but not for impurity, or for some other reason. It then asks why a sin known only after Yom Kippur still brings an offering, with Rabbi Zeira using the three mentions of 'knowledge' for individual, Nasi and community, and begins Abaye's version, which continues on 26b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "חטא שאין מכיר בו אלא המקום הוא דיום הכפורים מכפר",
+      "en": "Rav Tachlifa: the proof of the first clause comes from Rabbi Elazar's verse, since Yom Kippur atones only for a sin only God knows, but not one the sinner knows.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חייבי מלקיות שעבר עליהן יום הכפורים – חייב",
+      "en": "Rava: one liable for lashes is still flogged after Yom Kippur; though the Mishnah says Yom Kippur atones for prohibitions, that is where he was not warned.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ספק יולדת שעבר עליה יום הכפורים לא תייתי",
+      "en": "A woman unsure whether she gave birth would not bring her offering after Yom Kippur; Rav Hoshaya says Yom Kippur atones for 'sins' but not for 'impurity', her offering being for purification.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ולרבי שמעון בן יוחי, דאמר יולדת חוטאת היא",
+      "en": "Even for Rabbi Shimon ben Yochai, who calls her a sinner, her offering permits her to eat sacred food and is not for atonement; Rav Ashi cites the Mishnah.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ספק מצורע שעבר יום הכפורים לא מייתי",
+      "en": "The leper is answered the same way, even though leprosy comes for seven sins, because his offering permits him to eat sacred food.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ספק נזיר שעבר עליו יום הכפורים",
+      "en": "The nazirite is answered the same way, even for Rabbi Elazar ben HaKappar, who calls him a sinner.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ספק סוטה, שעבר עליה יום הכפורים",
+      "en": "The sota: Rabbi Hoshaya says it is impurity; Abaye says the paramour knows; Rava says she brings it to clarify the sin, not to atone.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "עגלה ערופה שעבר עליה יום הכפורים",
+      "en": "The heifer whose neck is broken: Abaye says the murderer knows; Rava says 'no atonement for the land' except by the murderer's blood; Rav Pappa says it atones even for those who left Egypt.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אימא: כי מתיידע ליה בתר יום הכפורים נמי לא מייתי חטאת",
+      "en": "If Yom Kippur atones for doubtful sins, why bring a sin offering when the sin becomes known afterward?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דכתיב קרא ידיעה גבי חטאת, וגבי נשיא, וגבי צבור",
+      "en": "Rabbi Zeira: 'knowledge' is written for an individual, a Nasi and the community; each mention is needed because each could not be learned from the others, so the Nasi's one teaches this case.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "אביי אמר: אי דלא כתיב ידיעה גבי נשיא",
+      "en": "Abaye gives another version: without the mention for the Nasi, it could not be learned from the individual and community, which are set offerings, a thought that continues on 26b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

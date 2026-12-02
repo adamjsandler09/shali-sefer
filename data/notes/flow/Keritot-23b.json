@@ -1,0 +1,89 @@
+{
+  "ref": "Keritot 23b",
+  "summary": "The Gemara finishes the question of whether one prohibition takes effect on another with sacrificial food, bringing a baraita that 'which is the Lord's' includes the altar portions in the ban on eating while impure and in misuse, and noting Rabbi Shimon is quoted both ways. The perek ends and a new one opens: one who brought an asham taluy and learns he did not sin, with Rabbi Meir, the Rabbis and Rabbi Eliezer on the animal, and what is done with the blood and meat after slaughter, compared with other offerings. The Gemara begins to explain the dispute of Rabbi Meir and the Rabbis.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "״אשר לה׳״ – לרבות את האימורין",
+      "en": "Baraita: 'which belong to the Lord' includes the altar portions in the ban on eating peace offerings while impure, so even forbidden fat takes the added prohibition of impurity.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ומעילה איסור מיתה, וקא חייל על איסור חלב",
+      "en": "Rabbi Yehuda HaNasi: the prohibition of misuse (death by Heaven) applies to altar portions even though forbidden fat (karet) is already there, so in sacrifices a lighter prohibition falls on a heavier.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אין פיגול בעולין ואין נותר בעולין",
+      "en": "But a baraita of Rabbi Shimon says that piggul and notar do not apply to the altar portions, which seems to say there is no extra prohibition even in sacrifices.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אלא תנאי היא, ואליבא דרבי שמעון",
+      "en": "The Gemara says the reports of Rabbi Shimon are a dispute of Tannaim; the one who says there is no extra prohibition reads 'all the fat is the Lord's' as about offspring of sacrificial animals, when both prohibitions begin at once.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המביא אשם תלוי, ונודע לו שלא חטא",
+      "en": "Mishnah: one brought an asham taluy and learns he did not sin; before slaughter, Rabbi Meir says it grazes as non-sacred, the Sages say it grazes until blemished and is sold for gift offerings, and Rabbi Eliezer says it is offered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם משנשחט נודע לו – ישפך הדם",
+      "en": "After slaughter the blood is poured into the canal and the flesh burned; after sprinkling the meat is eaten; Rabbi Yosei says if the blood is still in the cup it is sprinkled and the meat eaten.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אשם ודאי אינו כן, עד שלא נשחט",
+      "en": "A definite guilt offering differs, the stoned ox and the heifer whose neck is broken are compared, because the heifer comes to atone for a doubt that remains after it is done.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "במאי פליגי? רבי מאיר סבר: כיון דלא צריך ליה",
+      "en": "On what do Rabbi Meir and the Sages differ? Rabbi Meir: he no longer needs it, so it was never consecrated; the Sages: his heart struck him, so he sincerely consecrated it.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "בין שנודע לו שחטא ובין נודע לו שלא חטא",
+      "en": "A baraita says they dispute whether he later learns he sinned or did not sin, showing Rabbi Meir's strength in the first and the Sages' in the second.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר רב ששת: מודה רבי מאיר לחכמים",
+      "en": "Rav Sheshet begins to name a case where Rabbi Meir concedes to the Sages, continuing on 24a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Asham taluy when he learns he did not sin, before slaughter",
+    "cols": [
+      "Rabbi Meir",
+      "The Sages",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Status of the animal",
+        "cells": [
+          "Non-sacred, grazes freely",
+          "Disqualified; grazes until blemished, then sold",
+          "Offered, for some other sin"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ref": "Keritot 27b",
+  "summary": "The Mishnah says a son cannot bring his father's designated sin offering, and one cannot bring an offering for a different sin than the one it was set aside for. The Gemara derives this from the repeated 'his offering' in the verses, working through several possible exceptions for animals and money. A second Mishnah follows: a sliding-scale sin offering can be changed to a lamb, goat, birds or flour according to the owner's means, with the Gemara deriving this from 'from his sin' and 'over his sin' and starting a statement by Rabbi Elazar about a wealthy person who set aside birds, continuing on 28a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "המפריש חטאתו ומת – לא יביאנו בנו תחתיו",
+      "en": "Mishnah: a son may not bring the sin offering his father designated, and one may not use an offering designated for one sin to atone for another, even for the same kind of fat on another day.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "״קרבנו״ – בקרבנו הוא יוצא, ואינו יוצא בקרבן אביו",
+      "en": "Baraita: 'his offering' means he is atoned with his own and not his father's.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "יכול לא יצא בקרבן אביו בבהמה שהפריש אביו",
+      "en": "The baraita tests the cases (lenient or severe sin, animal or money, the nazirite's example), each answered by the repeated 'his offering' and 'for his sin' that the offering must be his own and for its own sin.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי לא מעל ולא כיפר",
+      "en": "What does 'neither misused nor atoned' mean? Rav Shmuel bar Shimi: an animal cannot be misused, so it cannot be turned to another sin; for money the baraita teaches that this is also forbidden.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מביאין מהקדש כשבה – שעירה",
+      "en": "Mishnah: money designated for a female lamb may buy a goat and vice versa, birds from money for a lamb or goat, and flour from money for birds.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הפריש לכשבה או לשעירה, העני – יביא עוף",
+      "en": "If he set aside for a lamb or goat and became poor, he brings a bird or a tenth of an ephah; if he set aside flour and became wealthy, he brings a bird, then a lamb or goat.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "״מחטאתו״, ״מחטאתו״, ״על חטאתו״",
+      "en": "Baraita: the three phrases teach this, 'from his sin' for lamb and bird, 'over his sin' for flour.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הפריש עוף ונסתאב – לא יביא בדמיו עשירית האיפה",
+      "en": "If a bird becomes blemished, one cannot bring flour with its money, since there is no redemption of birds.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "ואיצטריך למכתב ״מחטאתו״ גבי כשבה או שעירה",
+      "en": "Why is each phrase needed? Without it, one might not be able to change blood offerings into flour, or to add money when wealthier.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מטמא מקדש עשיר שהפריש קן",
+      "en": "Rabbi Elazar in the name of Rabbi Oshaya begins a ruling on a wealthy person who defiled the Temple and set aside a pair of birds, continuing on 28a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

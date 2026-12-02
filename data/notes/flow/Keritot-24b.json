@@ -1,0 +1,86 @@
+{
+  "ref": "Keritot 24b",
+  "summary": "The Gemara finishes the question of a refused gift, resolving Reish Lakish against baraitot on a field and on slaves. It then clarifies the Mishnah on the asham taluy discovered to be unneeded: why Rabbi Eliezer needs 'another sin', why the flesh of a non-sacred animal slaughtered in the courtyard is burned or buried, how Rava and Rabbi Yosei explain sprinkling the blood when he already knows he did not sin, and from when a heifer whose neck is broken is forbidden.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא, דבריו קיימין – והוא נמי לא קני לה",
+      "en": "Rav Sheshet's 'his words stand' means neither giver nor receiver owns the item, so whoever takes it acquires it, as Reish Lakish holds.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ידי מסולקת הימנה",
+      "en": "A baraita says that 'my hand is removed from it' about a field means nothing, but the Gemara answers he removed himself from legal dealings, not from the field.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי אפשי בהן",
+      "en": "A baraita on slaves given as a gift: the first Tanna says that if the recipient refuses, the slaves still eat teruma of a priest, while Rabban Shimon ben Gamliel says the heirs already acquired them; the first Tanna holds that a slave of an ownerless master still needs a bill of freedom.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "לרבי אליעזר, למה לי חטא",
+      "en": "Why does Rabbi Eliezer need 'another sin', since he allows a volunteered asham taluy?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי אליעזר דאמרו לו הוא",
+      "en": "Rav Ashi: this follows what they said to Bava ben Buta, to wait until a real doubt arises, so it is not brought purely as a gift.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "חולין שנשחטו בעזרה – בשריפה",
+      "en": "The flesh is burned, but a definite guilt offering is buried; Rabbi Elazar says the Mishnah is disjointed, while Rabba says a definite offering was never consecrated if not needed, but a provisional one was, as Rav Ashi adds that it looks like a disqualified sacrifice.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ואמאי? הא הויא ליה ידיעה",
+      "en": "Why is the meat eaten after sprinkling when he now knows he did not sin?",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "והוא לא ידע ונסלח לו",
+      "en": "Rava: the verse requires he not know at the time of forgiveness, which is the sprinkling.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "כל העומד ליזרק – כזרוק דמי",
+      "en": "For Rabbi Yosei, blood ready to be sprinkled counts as sprinkled (Rabbi Shimon); in the West they say a service vessel consecrates a disqualified offering from the start.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "עגלה ערופה אימתי נאסרת",
+      "en": "When is a heifer whose neck is broken forbidden? Rav Hamnuna says from when it is alive, Rava says after the neck is broken.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "When the heifer whose neck is broken becomes forbidden",
+    "cols": [
+      "Rav Hamnuna",
+      "Rava"
+    ],
+    "rows": [
+      {
+        "label": "Moment of the prohibition",
+        "cells": [
+          "While still alive",
+          "After its neck is broken"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

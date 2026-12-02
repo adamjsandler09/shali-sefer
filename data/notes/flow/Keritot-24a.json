@@ -1,0 +1,86 @@
+{
+  "ref": "Keritot 24a",
+  "summary": "Rav Sheshet's concession that Rabbi Meir agrees with the Sages where two provisional guilt offerings were set aside as a safeguard is completed, and Rav Yehuda reports Rav's reverse concession where the doubt came from witnesses who were later disproved. Rava and Abaye test this against the Mishnah of the stoned ox, and Rabbi Elazar and Rabbi Yochanan dispute what the animal becomes, linked to the sota's meal offering. The amud then asks when 'whoever takes it acquires it', using the ox, the idolatrous city and a refused gift, and ends with a challenge about a gift that the receiver rejects.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "במפריש שני אשמות לאחריות ונתכפר באחת מהן",
+      "en": "Rabbi Meir concedes to the Sages where he set aside two guilt offerings as a safeguard; the spare one stays sacred, since the extra care shows his heart struck him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מודים חכמים לרבי מאיר באשם תלוי שהוזמו עדיו",
+      "en": "Rav: the Sages concede to Rabbi Meir when the doubt came from witnesses later proven false, since he did not rely on them and did not fully consecrate the animal.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבא: שור הנסקל אינו כן",
+      "en": "Rava objects from the stoned ox: if the second pair simply contradicted the first, there is no reason to prefer them, so the Mishnah must mean witnesses proven false, yet the Sages still dispute.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "כגון שבא הרוג ברגליו",
+      "en": "Abaye: the ox case is where the supposed victim walks in alive, and the guilt-offering case is a doubt he raised himself, so it does not touch Rav's rule.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אשם תלוי שהוזמו עדיו – רבי אלעזר אומר",
+      "en": "Rabbi Elazar says a guilt offering whose witnesses were disproved is like the sota's meal offering, which becomes non-sacred; Rabbi Yochanan says it grazes until blemished and is sold for gift offerings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ורבי יוחנן, נדמייה למנחת קנאות",
+      "en": "Rabbi Yochanan: the sota's offering only clarifies, while a guilt offering comes for atonement, so his heart is struck and it stays sacred.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "שור הנסקל שהוזמו עדיו – כל המחזיק בו זכה בו",
+      "en": "Rabbi Yochanan: if the witnesses against an ox are proven false, whoever takes it acquires it, since the owner gave it up.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "נרבע שורו. אבל אמרו: רבע שורו",
+      "en": "Rava: that holds only if they said his ox was used by another; if they accused the owner, he knows it is false and does not give up the ox.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "עיר הנדחת שהוזמו עדיה – כל המחזיק בה זכה בה",
+      "en": "The idolatrous city is compared, where each resident says others may have sinned and so gives up his property; the ox depends only on the owner.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הנותן מתנה לחבירו, ואמר הלה: אי אפשי בה",
+      "en": "Reish Lakish: if a gift is refused, whoever takes it acquires it; the Gemara asks how this fits Rav Sheshet on a gift the receiver rejects, which continues on 24b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Asham taluy whose witnesses were disproved",
+    "cols": [
+      "Rabbi Elazar",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Status of the animal",
+        "cells": [
+          "Like the sota's offering: becomes non-sacred",
+          "Grazes until blemished, then sold for gift offerings"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

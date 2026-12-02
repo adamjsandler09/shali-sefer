@@ -1,0 +1,57 @@
+{
+  "tractate": "Keritot",
+  "perek": 4,
+  "name": "ספק אכל חלב",
+  "terms": [
+    {
+      "he": "אשם תלוי",
+      "en": "Provisional guilt offering",
+      "explain": "A ram brought by someone unsure whether he committed a sin that would carry a sin offering. It does not fully atone: if he later learns he did sin, he must still bring a sin offering. Yom Kippur removes the duty to bring it."
+    },
+    {
+      "he": "חלב",
+      "en": "Forbidden fat (chelev)",
+      "explain": "The fat of an ox, sheep or goat that would be offered on the altar, which a person may not eat. Eating an olive-bulk intentionally brings karet and unwittingly brings a sin offering. Most of this perek's cases use it."
+    },
+    {
+      "he": "ספק",
+      "en": "Doubt",
+      "explain": "The perek's case where one is unsure whether he ate, or whether the amount was enough. The Torah treats real doubt over a serious sin as requiring the provisional offering, but only when the doubt is about a sin with a definite offering."
+    },
+    {
+      "he": "כזית",
+      "en": "Olive-bulk",
+      "explain": "The minimum amount of forbidden food one must eat to be liable. Doubts about whether the piece reached the measure are among the cases that bring the offering."
+    },
+    {
+      "he": "העלם",
+      "en": "Lapse of awareness",
+      "explain": "A stretch of time during which a person does not know he sinned. Many acts within one lapse count as one for the sin offering or the provisional guilt offering, but knowledge in between divides them."
+    },
+    {
+      "he": "ידיעות ספק מחלקות לחטאות",
+      "en": "Knowledge that divides",
+      "explain": "Finding out about a possible sin between two acts, which turns them into separate liabilities. The Gemara argues whether even knowledge of a doubt divides, and how Yom Kippur divides."
+    },
+    {
+      "he": "מתעסק",
+      "en": "One who acts unaware",
+      "explain": "Someone who does an act without knowing or intending it, such as cutting a plant he did not mean to cut. He is exempt on Shabbat, where only planned labor counts, but liable for forbidden fat and relations, where he enjoys the act."
+    },
+    {
+      "he": "איסור חל על איסור",
+      "en": "A prohibition falling on a prohibition",
+      "explain": "Whether a second prohibition can take effect on something already forbidden. The Gemara often says it does when the second one adds scope or is a wider prohibition, and Rabbi Meir and Rabbi Shimon are examined."
+    },
+    {
+      "he": "מקצת ידיעה כידיעה דמיא",
+      "en": "Partial knowledge",
+      "explain": "The Gemara asks whether knowing about a sin only in part, or only in doubt, counts as knowledge for a sin offering. Rabbi Yochanan holds that for impurity of the Temple it does."
+    },
+    {
+      "he": "שבת ויום הכיפורים",
+      "en": "Shabbat and Yom Kippur at twilight",
+      "explain": "An example in the Mishnah where one does labor between the two days without knowing which. It shows how doubt about the day, the item or the sin is treated, with Rabbi Eliezer obligating and Rabbi Yehoshua exempting."
+    }
+  ]
+}

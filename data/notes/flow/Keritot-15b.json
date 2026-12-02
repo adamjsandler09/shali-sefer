@@ -1,0 +1,99 @@
+{
+  "ref": "Keritot 15b",
+  "summary": "The Mishnah about the dangling limb ends with Rabbi Akiva's a fortiori argument, and the Gemara resolves Shmuel's teaching that a leek is made susceptible to impurity as water leaves it. The amud then learns Rabbi Akiva's third question, whether one who slaughters five offerings outside the Temple brings one or five sin offerings. Rabbi Shimon changes the question to eating notar from five offerings, and Rabbi Akiva rejects Rabbi Yehoshua's argument from misuse of consecrated property. The amud then asks whether Rabbi Yehoshua accepted that rejection.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מוכי שחין עושין בירושלים",
+      "en": "Mishnah: in Jerusalem the sick with boils had a dangling limb cut almost off and then pulled free, so doctor and patient stayed pure for the Paschal offering; an animal's dangling limb is therefore even more clearly pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וכרישה עצמה הוכשרה, מאי טעמא",
+      "en": "Shmuel says a leek itself becomes susceptible to impurity as the water leaves it; the Gemara objects that a dangling limb should likewise make the person impure when it separates.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בניתזין בכל כחן",
+      "en": "Rav Yosef: the limb is torn off with great force, so it never touches the person after leaving him, like drops flung from a garment.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "זב וטמא מת שהיו מהלכים וירדו עליהם גשמים",
+      "en": "The original source of Rav Yosef's explanation is a baraita on a zav and one impure from a corpse wringing out rain, where water is not impure until it fully leaves the garment.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "השוחט חמשה זבחים בחוץ",
+      "en": "Mishnah: Rabbi Akiva asks whether slaughtering five offerings outside the Temple in one lapse brings one sin offering or five; his teachers have no tradition.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמעתי באוכל מזבח אחד מחמשה תמחויין",
+      "en": "Rabbi Yehoshua argues a fortiori from one who eats one offering cooked in five pots and owes a guilt offering for each pot for misuse of consecrated property.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי שמעון: לא כך",
+      "en": "Rabbi Shimon says Rabbi Akiva asked about eating notar from five offerings; Rabbi Yehoshua gives the same pot argument.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אם הלכה נקבל, אם לדין יש תשובה",
+      "en": "Rabbi Akiva accepts a received tradition but rejects the argument, since misuse has special strictness (a feeder or giver counts like an eater, and benefit across time is combined) that notar lacks.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מה ראיה לשוחט מאוכל",
+      "en": "The Gemara explains Rabbi Shimon's difficulty: slaughter gives no benefit like eating, so an argument from eating does not suit a question about slaughter.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "קיבלה רבי יהושע להא תשובה מרבי עקיבא או לא",
+      "en": "Did Rabbi Yehoshua accept Rabbi Akiva's refutation?",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "אכל חמש חתיכות נותר מזבח אחד בהעלם",
+      "en": "A baraita says that five pieces of notar from one offering in five pots bring one sin offering, but five offerings in one lapse bring five, which Rabbi Yosei son of Rabbi Yehuda disputes, saying only one.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Notar from five separate offerings in one lapse",
+    "cols": [
+      "Tanna Kamma (baraita)",
+      "Rabbi Yosei son of Rabbi Yehuda"
+    ],
+    "rows": [
+      {
+        "label": "Five pieces from five offerings, one lapse",
+        "cells": [
+          "Five sin offerings",
+          "One sin offering"
+        ]
+      },
+      {
+        "label": "Doubt whether he ate",
+        "cells": [
+          "Offering for each",
+          "One provisional guilt offering"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

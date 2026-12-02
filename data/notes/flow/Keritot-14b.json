@@ -1,0 +1,92 @@
+{
+  "ref": "Keritot 14b",
+  "summary": "The Gemara first explains how six prohibitions can pile up on one act with his daughter, then moves to the next Mishnahs: intercourse with a granddaughter, daughter-in-law or mother-in-law bringing six or seven sin offerings. It spends most of the amud on Rabbi Yosei's extra 'wife of his father', asking how it fits his view that one prohibition does not land on another, and begins Rabbi Yochanan ben Nuri's dispute about counting the mother-in-law's mothers, which continues on 15a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והא לית ליה לרבי מאיר איסור חל על איסור",
+      "en": "Since Rabbi Meir does not hold that a prohibition falls on an existing one, how can six offerings be owed for one act?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כגון שבא על אמו והוליד בת",
+      "en": "He had relations with his mother and fathered a daughter, so 'daughter' and 'sister' begin together; each later marriage or status adds a prohibition that widens who is forbidden, so it is an expanding prohibition.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הבא על בת בתו – חייב עליה משום בת בתו",
+      "en": "Mishnah: relations with his daughter's daughter can bring seven sin offerings (granddaughter, daughter-in-law, brother's wife, father's brother's wife, wife's sister, married woman, niddah); Rabbi Yosei adds 'wife of his father' if his father married her.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חייב עליה משום אשת אב. מי שריא ליה",
+      "en": "How could the man's father marry her at all, since she was his brother's wife?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "כגון שנפלה לו ליבום",
+      "en": "Rabbi Yochanan: she fell to him for levirate marriage; Rabbi Yaakov: 'transgressed' means he broke the rabbinic ban on a son's daughter-in-law, a secondary relative.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ומי אית ליה לרבי יוסי איסור חל על איסור",
+      "en": "But Rabbi Yosei holds elsewhere that one is judged by the first prohibition that applied, which implies a prohibition does not take effect on another.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אשת איש ונעשת חמותו – נידון משום אשת איש",
+      "en": "A baraita shows this: a married woman who then becomes his mother-in-law carries the penalty of a married woman, not the heavier burning of a mother-in-law.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "מודה רבי יוסי באיסור מוסיף",
+      "en": "Rabbi Abbahu and Rabbi Yochanan: Rabbi Yosei concedes an expanding prohibition takes effect; here it applies because the father's marriage adds a ban for his other son.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הבא על חמותו חייב עליה משום חמותו, וכלתו",
+      "en": "Mishnah: relations with his mother-in-law, or the mother of his father-in-law or mother-in-law, can bring seven sin offerings.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הבא על חמותו חייב עליה משום חמותו, ואם חמותו, ואם חמיו",
+      "en": "Rabbi Yochanan ben Nuri counts the mother-in-law and her two mothers as separate offerings; the Sages answer that all three are one prohibition from one verse.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "רבי יוחנן בן נורי וסומכוס אמרו דבר אחד",
+      "en": "Rabbi Hoshaya says Rabbi Yochanan ben Nuri and Sumakhos said the same thing, and brings the matching Mishnah of Sumakhos, which continues on 15a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Counting prohibitions of the mother-in-law line",
+    "cols": [
+      "Sages",
+      "Rabbi Yochanan ben Nuri"
+    ],
+    "rows": [
+      {
+        "label": "Mother-in-law, her mother, his father-in-law's mother",
+        "cells": [
+          "One prohibition, one offering",
+          "Three separate offerings"
+        ]
+      }
+    ],
+    "ruling": [
+      "Mishnah: not counted separately",
+      "Not decided on this amud"
+    ]
+  }
+}

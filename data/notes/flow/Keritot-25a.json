@@ -1,0 +1,86 @@
+{
+  "ref": "Keritot 25a",
+  "summary": "The Gemara settles when the heifer whose neck is broken becomes forbidden: Rav Hamnuna proves from a Mishnah about slaughter that it is from its life, and Rava answers from the Mishnah that it grazes if the murderer is found first, with a baraita on the heifer and the birds of a leper cited for Rav Hamnuna. A new Mishnah gives Rabbi Eliezer's view that one may volunteer an asham taluy any day, the story of Bava ben Buta, and the rule that Yom Kippur frees one from an asham taluy but not from a sin offering. The Gemara then asks whether the asham taluy is a gift or an obligation, with Rabbi Eliezer and the Rabbis.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "גבול שמעתי בה ושכחתי",
+      "en": "Rabbi Yannai: he forgot the point at which the heifer becomes forbidden, though the Sages thought it is its descent to the dry stream.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "השוחט פרת חטאת, ושור הנסקל, ועגלה ערופה",
+      "en": "Rav Hamnuna's proof: Rabbi Shimon exempts one who slaughters such animals with its mother on one day, since the slaughter is not valid for eating; the Rabbis obligate. If it became forbidden only after the neck, Rabbi Shimon's exemption would be unexplained.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "פרה, בשחיטה – כשרה, בעריפה – פסולה",
+      "en": "The answer that Rabbi Shimon thinks slaughter is valid for a heifer fails against a Mishnah; Rava, silent at first, later says Rabbi Shimon may disagree with that Mishnah.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "עד שלא נערפה – תצא ותרעה בעדר",
+      "en": "Rava's proof is the Mishnah that the heifer grazes if the murderer is found before the neck is broken, and is buried after; the Gemara reads it as 'before it was fit to be broken'.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "כיפרה ספיקה והלכה לה",
+      "en": "Rava answers that the Mishnah's reason, that it came for a doubt and its neck-breaking atoned, shows it is permitted until broken.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "תנאי היא",
+      "en": "It is a dispute of Tannaim; a baraita compares the heifer and the leper's birds, so the heifer is forbidden while alive, as Rav Hamnuna says.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מתנדב אדם אשם תלוי בכל יום ובכל עת שירצה",
+      "en": "Mishnah: Rabbi Eliezer says one may volunteer an asham taluy any day (the guilt offering of the pious), like Bava ben Buta, who brought one every day except after Yom Kippur.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מביא אשם תלוי אלא על שזדונו כרת",
+      "en": "The Sages say it is brought only for a doubt about a sin that carries karet intentionally and a sin offering unwittingly; Yom Kippur frees one from an asham taluy, but not from a definite offering or a woman's bird offering.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי אליעזר",
+      "en": "Rabbi Eliezer's reason: if it were obligatory, he would not bring a sin offering once he learns he sinned, so it is a gift.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "דהתורה חסה על גופן של ישראל",
+      "en": "The Sages: a sin offering and guilt offering are obligations; the asham taluy before the sin is known protects him, as the Torah spares Jewish bodies, and Rav Ashi replies to Rav Acha that it is written chiefly as an obligation.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Volunteering an asham taluy",
+    "cols": [
+      "Rabbi Eliezer",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Is it a gift offering",
+        "cells": [
+          "Yes, brought any day",
+          "No, only when a real doubt about a karet-sin exists"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}
