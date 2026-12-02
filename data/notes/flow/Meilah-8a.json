@@ -1,0 +1,37 @@
+{
+  "ref": "Meilah 8a",
+  "summary": "A short amud that ends the first perek with Rabbi Chanina's point that even Rabbi Akiva agrees sprinkling does not make meat that left the courtyard permitted for eating. The second perek then opens with a Mishnah about a bird sin offering, which is subject to misuse from the moment it is consecrated and becomes open to disqualification once its neck is pinched, and the Gemara starts asking whose view the Mishnah is.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אבל לאכילה הוא דלא מרצה",
+      "en": "Ending Rabbi Chanina's explanation: Rabbi Akiva says sprinkling frees meat that left the courtyard from misuse, but even he agrees it does not make that meat permitted for eating.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חטאת העוף מועלין בה משהוקדשה",
+      "en": "Mishnah: one is liable for misuse of a bird sin offering from the moment it is consecrated. Once the neck is pinched it can be disqualified by an impure person who immersed that day, by a person who has not yet brought his atonement offering, or by its blood being left overnight.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הוזה דמה חייבין עליו משום פיגול נותר וטמא ואין בה מעילה",
+      "en": "Once its blood is sprinkled there is liability for piggul, notar and eating it while impure, but no misuse, since it is now permitted to the priests.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "קתני הוכשרה ליפסל בטבול יום ובמחוסר כפורים ובלינה",
+      "en": "The Gemara notes that the Mishnah speaks of the bird becoming open to disqualification, which implies it does not yet become able to make other things impure, and asks whose view this is.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מתניתין מני רבנן היא דתניא אבא שאול אומר",
+      "en": "It is the view of the Rabbis, as opposed to Abba Shaul, who in a baraita says something about one who immersed that day; the baraita continues on 8b.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": null
+}

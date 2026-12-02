@@ -1,0 +1,75 @@
+{
+  "ref": "Meilah 8b",
+  "summary": "The amud finishes the question of whose view the Mishnah's bird sin offering follows, with Abba Shaul, Rabbi Meir and the Rabbis disputing the impurity of one who immersed that day, and Rava reconciling the Mishnah with all of them. Then Rabbi Chanina's answer to the question of meat that is forbidden after sprinkling is repeated, and the Gemara turns to whether squeezing out the blood of a bird sin offering is essential, which Rav Huna and Rav Adda bar Ahava disagree about in Rav's name.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי מאיר אומר מטמא את הקדש ופוסל את התרומה",
+      "en": "The baraita says that Abba Shaul treats one who immersed that day as first-degree impure for sacred food, Rabbi Meir says he makes sacred food impure and disqualifies teruma, and the Rabbis say he only disqualifies, and the Mishnah seems to follow the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבא לאבא שאול מעלה עשו בקדשים",
+      "en": "Rava says the Mishnah can fit Abba Shaul and Rabbi Meir as well: by Torah law one who immersed that day only disqualifies, and the Sages made a stricter rule for sacred things, which the Mishnah is not mentioning, while the Rabbis made no such rule.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "הוזה דמה חייבין כו׳ מעילה הוא דליכא אבל איסורא איכא",
+      "en": "The Gemara asks again why the Mishnah's wording 'no misuse' implies a prohibition when the sprinkled meat belongs to the priests.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי חנינא ליוצאין ורבי עקיבא היא",
+      "en": "Rabbi Chanina answers that it speaks of meat that left the courtyard, following Rabbi Akiva, whose sprinkling frees it from misuse but does not make it fit for eating.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב הונא אמר רב מיצוי חטאת העוף אינו מעכב",
+      "en": "Rav Huna says in Rav's name that squeezing out the rest of the blood of a bird sin offering does not hold up atonement, as Rav's version of the Mishnah reads 'once its blood was sprinkled'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב אדא בר אהבה אמר רב מיצוי חטאת העוף מעכב",
+      "en": "Rav Adda bar Ahava says in Rav's name that squeezing is essential, since Rav's version reads 'once its blood was squeezed out'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והנשאר בדם ימצה אל יסוד המזבח חטאת היא",
+      "en": "The verse about the remaining blood being squeezed out and called a sin offering fits Rav Adda bar Ahava, and the Gemara asks how Rav Huna reads it.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כדתניא דבי רבי ישמעאל שאם נשאר",
+      "en": "Rav Huna follows the school of Rabbi Yishmael: if some blood remains it must be squeezed out, but one need not leave blood to squeeze, and 'it is a sin offering' refers to the sprinkling at the start of the verse.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה גבי מנחה דכתיב והנותרת",
+      "en": "Rav Acha son of Rava asks Rav Ashi whether the same reading would mean that for the meal offering the verse 'that which is left' does not require anything to be left, a question whose answer continues on 9a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Is squeezing out the blood of a bird sin offering essential?",
+    "cols": ["Rav Huna in Rav's name", "Rav Adda bar Ahava in Rav's name"],
+    "rows": [
+      {
+        "label": "Does squeezing hold up atonement?",
+        "cells": ["No", "Yes"]
+      },
+      {
+        "label": "Rav's wording of the Mishnah",
+        "cells": ["Once its blood was sprinkled", "Once its blood was squeezed out"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

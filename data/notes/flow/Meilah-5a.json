@@ -1,0 +1,59 @@
+{
+  "ref": "Meilah 5a",
+  "summary": "The amud finishes bar Kappara's question on what 'a period of fitness for the priests' means: fitness at slaughter, at sprinkling, or for eating. Chizkiyya says slaughter and Rabbi Yochanan says eating, and Rabbi Zeira tries to prove from the Mishnah that it is fitness for sprinkling. Rav Yosef objects from a Mishnah in Zevachim about the laundering of blood, and the discussion runs into 5b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "או היתר זריקה שנינו או היתר אכילה שנינו",
+      "en": "Does 'a period of fitness' mean fitness for sprinkling the blood, or fitness for eating the meat? Chizkiyya says fitness at slaughter, while Rabbi Yochanan says fitness for eating.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לא דייקא מתניתין דלא כחזקיה ודלא כרבי יוחנן",
+      "en": "Rabbi Zeira says the Mishnah matches neither of them exactly. The Mishnah says an offering left overnight is no longer subject to misuse, and that case could be one where the blood stayed unsprinkled overnight, which would show that fitness for sprinkling is enough.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא דלן בשר אבל דם איזדריק",
+      "en": "The Gemara answers that the Mishnah speaks of meat left overnight after the blood was properly sprinkled, which fits Rabbi Yochanan's view of fitness for eating.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ושקבלו פסולין וזרקו את דמה",
+      "en": "Rabbi Zeira tries again from the Mishnah's case of blood collected and sprinkled by unfit people. If both acts were done by the unfit, the second would be pointless, so it must mean the unfit collected and the fit sprinkled, which shows that fitness for sprinkling is enough.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב יוסף ואי סלקא דעתך איכא לפלוגי הכי",
+      "en": "Rav Yosef objects that this way of dividing the cases would be difficult for a Mishnah in Zevachim, about a disqualified sin offering whose blood needs no laundering, whether or not it had a period of fitness.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "היכי דמי אילימא דקבלוהו פסולין וזרקו פסולין",
+      "en": "That Mishnah lists the same cases, including blood collected and sprinkled by the unfit. If only that case meant no laundering, the other combinations would need laundering, which cannot be, since the verse speaks of blood that has not yet been sprinkled.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "אלא לאו דוקא",
+      "en": "So the Mishnah's wording there is not exact, and the same ruling applies even if the blood was collected and sprinkled by the fit; the Gemara goes on into 5b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "What counts as a period of fitness",
+    "cols": ["Chizkiyya", "Rabbi Yochanan"],
+    "rows": [
+      {
+        "label": "Fitness that ends misuse",
+        "cells": ["Fitness at slaughter", "Fitness for eating the meat"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

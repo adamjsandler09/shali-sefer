@@ -1,0 +1,75 @@
+{
+  "ref": "Meilah 11a",
+  "summary": "The amud finishes the Mishnah on sin offerings left to die, where animals found before the owner's atonement graze until blemished, are sold, and carry misuse. It then gives a Mishnah on a nazirite's undesignated money, which is not subject to misuse, and Reish Lakish's challenge that the same should apply to money for bird offerings. A further Mishnah has Rabbi Shimon on the leniency and stringency of blood and libations, and the Gemara opens its discussion of whether blood can be misused at all, which continues into 11b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואם עד שלא כיפרו הבעלים תרעה עד שתסתאב",
+      "en": "Mishnah completed: if the found animal was found before the owner's atonement, it grazes until blemished and is sold, with the money used to buy another animal, and it makes a substitute and is subject to misuse.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא רישא דלא קא מיפלגי ומאי שנא סיפא דקא מיפלגי",
+      "en": "The Gemara asks why the first clause does not distinguish whether the owner atoned, while the later clause does, and answers that the first clause is absolute while the other two cases depend on atonement. It adds that the Mishnah is repeated from Temurah because here it deals with misuse.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "המפריש מעות לנזירותו לא נהנין ולא מועלין",
+      "en": "Mishnah: money a nazirite set aside without saying which offering it is for may not be used, but carries no misuse, since all of it could buy a peace offering. If he dies, the undesignated money goes to communal gift offerings. For designated money, the sin offering money goes to the Dead Sea, the burnt offering money buys a burnt offering with misuse, and the peace offering money buys a peace offering eaten for one day, without loaves.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה ריש לקיש וליתני נמי המפריש מעות לקינים",
+      "en": "Reish Lakish asks why the Mishnah does not also teach that money set aside for bird offerings, undesignated between burnt and sin offering, carries no misuse since it could buy birds whose time has not come or has passed.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אמר רבא אמרה תורה במעות סתומין הבא שלמים",
+      "en": "Rava answers that for the nazirite the Torah itself said to bring a peace offering, but it never said to bring doves not yet fit, so such birds cannot be the purpose of the money.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "רבי שמעון אומר הדם קל בתחלה וחמור בסופו",
+      "en": "Mishnah: Rabbi Shimon says blood is lenient at first and stringent at the end, and libations are stringent at first and lenient at the end. Blood has no misuse until it flows out into the Kidron, and libations have misuse until they go down into the drainpipes.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מועלין בדמים דברי רבי מאיר ורבי שמעון",
+      "en": "A baraita says Rabbi Meir and Rabbi Shimon hold there is misuse of blood once it flows out into the Kidron, and the Rabbis say there is none.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר עולא אמר קרא ואני נתתיו לכם שלכם הוא",
+      "en": "For the Rabbis, Ulla learns from 'and I have given it to you' that the blood is yours and not Temple property. Rabbi Yochanan learns from 'it is the blood' that blood before atonement is like blood after it, which has no misuse.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ואימא מה לפני כפרה יש בו מעילה",
+      "en": "The Gemara objects that one could reverse the comparison, so that blood after atonement also has misuse, and asks whether anything can have misuse once its mitzva is done, a question that continues on 11b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Misuse of blood that flowed into the Kidron",
+    "cols": ["Rabbi Meir and Rabbi Shimon", "The Rabbis"],
+    "rows": [
+      {
+        "label": "Misuse of blood after it reaches the Kidron",
+        "cells": ["Liable", "Not liable"]
+      },
+      {
+        "label": "Reason given",
+        "cells": ["Not given on this amud", "Blood is given to you for atonement (Ulla); blood is the same before and after atonement (Rabbi Yochanan)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

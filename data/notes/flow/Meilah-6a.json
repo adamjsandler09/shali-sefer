@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 6a",
+  "summary": "The amud keeps trying to settle whether 'a period of fitness' means fitness for sprinkling or for eating, using baraitot of Rabbi Shimon about notar and piggul where benefit is taken before sprinkling. Each proof is answered by saying that the blood was collected just before sunset, so that it was not yet fit to sprinkle. It ends with a baraita whose wording leads to a general rule that only a proper sprinkling brings an offering into misuse, but any sprinkling can take it out.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "רבי שמעון אומר יש נותר שמועלין בו ויש נותר שאין מועלין בו",
+      "en": "Rabbi Shimon says some notar is subject to misuse and some is not: if the meat was used before the blood was sprinkled there is misuse, and after sprinkling there is none.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לאו דהוה שהות למיזרקיה דאי בעי זריק",
+      "en": "Is this not a case where there was still time to sprinkle, and misuse applies anyway? That would show fitness for sprinkling does not end misuse, and that it is fitness for eating.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא דקבליה סמוך לשקיעת החמה",
+      "en": "No, the blood was collected just before sunset, with no time to sprinkle. The Gemara asks why Rabbi Shimon speaks of sprinkling rather than sunset, and answers that he means before and after the blood was fit for sprinkling.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "רבי שמעון אומר יש פיגול שמועלין בו ויש פיגול שאין מועלין בו",
+      "en": "Rabbi Shimon says the same of piggul: misuse applies before sprinkling and not after.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא דלא הוה שהות למיזרקיה",
+      "en": "Again the blood was collected just before sunset so there was no time to sprinkle, and the question is answered in the same way, that he means before the blood was fit for sprinkling.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "הפיגול בקדשי קדשים מועלין",
+      "en": "Another baraita says piggul of the most sacred offerings is subject to misuse, which might mean even after sprinkling, showing a proper offering is released only by sprinkling.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אבל זרק מאי הכי נמי דאין מועלין בו",
+      "en": "The Gemara says it may mean before sprinkling, but asks why then the baraita contrasts offerings of lesser sanctity rather than before and after sprinkling.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "כל לאיתויי לידי מעילה זריקה כתיקנה מייתי לידי מעילה",
+      "en": "It answers with a general rule: where sprinkling brings an offering into misuse, as with lesser offerings, only a proper sprinkling does so, while where it takes the offering out of misuse, even an improper sprinkling does.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

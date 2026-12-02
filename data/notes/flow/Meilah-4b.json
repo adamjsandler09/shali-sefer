@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 4b",
+  "summary": "The amud finishes weighing baraitot that might support Rav Giddel's rule that piggul sprinkling does not end misuse, concluding that the proofs are not decisive. It then returns to Rabbi Yehoshua's principle in the Mishnah about offerings that had a period of fitness for the priests, and begins bar Kappara's challenge to bar Pedat about what 'fitness' means, which continues on 5a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ועוד דקתני סיפא לן דמה אף על פי שחזר וזרקו מועלין בו",
+      "en": "The same baraita's later clause says that if the blood was left overnight and sprinkled the next day, there is still misuse, which seems to support Rav Giddel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא אי אמרת בעולה צריכא למימר",
+      "en": "That clause only teaches something about a sin offering, since a burnt offering is never eaten and so would be obvious; the Gemara asks whether the first clause supports Rav Giddel as well.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מחשבה לא קא עביד בידים מהני ליה זריקה",
+      "en": "The later clause does not prove it: blood left overnight involves an act, so sprinkling does not undo it, whereas piggul is only intent, so sprinkling might still remove misuse.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "הפיגול בקדשי קדשים מועלין בו",
+      "en": "Another baraita says that piggul in the most sacred offerings carries misuse, which could support Rav Giddel if it means even after the blood was sprinkled.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אבל זרק מאי הכי נמי דאין מועלין בו",
+      "en": "The Gemara answers that it may speak of before sprinkling, but this meets the difficulty that its later clause says offerings of lesser sanctity carry no misuse; if sprinkling mattered, the baraita should have divided by sprinkling in its first clause.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "קדשים קלים פסיקא ליה הכא",
+      "en": "The baraita compares kinds of offering because the lesser case is clear-cut, never misused when piggul, while the most-sacred case is not clear-cut, so even this later clause is not a clear proof for Rav Giddel.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כלל אמר רבי יהושע כל שהיתה לה שעת היתר לכהנים",
+      "en": "Back to the Mishnah's principle: an offering that had a time of fitness for the priests (it went bad through staying overnight, impurity, or leaving the courtyard) is no longer subject to misuse, while one that never had such a time is.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בן אחותי ראה מה אתה שואלני למחר בבית המדרש",
+      "en": "Bar Kappara tells bar Pedat to prepare the question he will ask in the study hall, whether 'fitness' means fitness at the time of slaughter, which continues on 5a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

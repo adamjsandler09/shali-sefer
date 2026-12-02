@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 11b",
+  "summary": "The amud explains why the removal of the ashes, which has misuse even after its mitzva is done, cannot teach that rule for other things, because it is paired in the Gemara with other cases and carries limiting wording. It then asks whether the Mishnah's rule that libations lose misuse in the drainpipes disagrees with Rabbi Elazar bar Rabbi Tzadok, who has the congealed wine burned. A new Mishnah on ash from the inner altar and the Candelabrum's wicks, and on unfit doves and pigeons, begins and continues into 12a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "הרי תרומת הדשן שנעשה מצותו ויש בו מעילה",
+      "en": "Against the rule that nothing whose mitzva is done has misuse, the removal of the ashes still has misuse after its mitzva is done.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תרומת הדשן ואיברי שעיר המשתלח שני כתובין הבאין כאחד",
+      "en": "The ashes and the limbs of the scapegoat are two verses that come as one, and the Gemara says that two such verses do not teach their shared rule to other cases. For those who say the scapegoat's limbs may be used, the ashes pair with the priestly garments, and for Rabbi Dosa, with the heifer whose neck is broken.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הניחא למאן דאמר אין מלמדין אלא למאן דאמר מלמדין",
+      "en": "Someone who holds that two verses that come as one do teach the common rule would still need an answer.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "תרי מיעוטי כתיבי",
+      "en": "There are two limiting words, 'the one whose neck was broken' for the heifer and 'next to the altar' for the ashes, showing the rule is only for them.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "לימא מתניתין דלא כרבי אלעזר בר רבי צדוק",
+      "en": "The Mishnah says libations lose misuse once they reach the drainpipes. Rabbi Elazar bar Rabbi Tzadok says that once in seventy years the congealed wine was brought out and burned in sanctity, learned from the word 'in sanctity', and Ravina derives it from an analogy with leftover offerings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבי אלעזר בר רבי צדוק דאי קלט",
+      "en": "The Mishnah may agree with him if it speaks of libations caught in the gap and not yet at the bottom of the drainpipes. Another version says Rabbi Elazar's burning is only rabbinic, with the verse a mere support.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "דישון מזבח הפנימי והמנורה לא נהנין ולא מועלין",
+      "en": "New Mishnah: benefit is not allowed from the ashes of the inner altar or the Candelabrum's wicks, but there is no misuse. Misuse applies to one who consecrates ash anew, and to doves not yet fit and pigeons past their time.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גמ׳ בשלמא",
+      "en": "The Gemara begins its discussion of the ashes of the inner altar, a question that continues on 12a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

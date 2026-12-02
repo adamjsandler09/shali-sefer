@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 2a",
+  "summary": "Meilah opens with the rule that offerings of the most sacred order that were slaughtered or sprinkled improperly can still be 'misused' (benefit from them requires a guilt offering), and Rabbi Yehoshua's principle that this depends on whether the offering ever had a moment when the priests could eat it. The Gemara asks why the Mishnah lists so many cases and why even piggul and out-of-place offerings still count as consecrated.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "קדשי קדשים ששחטן בדרום מועלין בהן",
+      "en": "Mishnah: most-sacred offerings slaughtered in the south of the courtyard, or slaughtered rightly but with the blood collected in the wrong place, or the reverse, are still subject to misuse (me'ilah).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שחט ביום וזרק בלילה בלילה וזרק ביום",
+      "en": "Mishnah: the same applies if the time was wrong (slaughter by day and sprinkling at night, or the reverse), or if they were slaughtered with piggul or out-of-area intent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כלל אמר רבי יהושע כל שהיה לה שעת היתר לכהנים",
+      "en": "Rabbi Yehoshua's principle: an offering that had a time when the priests could eat it (it went bad later through notar, impurity or leaving the courtyard) is no longer subject to misuse, while one that never had such a time still is.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פשיטא משום דשחיטתן בדרום אפיקינון מידי מעילה",
+      "en": "The Gemara asks why the Mishnah must teach the south case at all, since improper slaughter obviously should not remove an offering from misuse.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "קדשים שמתו יצאו מידי מעילה דבר תורה",
+      "en": "It was needed because Ulla in the name of Rabbi Yochanan says animals that died leave Torah-level misuse, so one might think south slaughter is like strangling; the Mishnah teaches that south slaughter still counts as slaughter, being fit for lesser offerings, whereas dead animals are fit for nothing.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "למה לי למיתני כל הני",
+      "en": "The Gemara asks why the Mishnah lists so many different cases when one would teach the principle.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "צריכי אי תנא שחטן בדרום וקיבל דמן בצפון",
+      "en": "Each case teaches something the others would not: if only slaughter-in-south with north collection were listed, one might exempt the reverse, where the more basic rite of collection was wrong; and the day/night cases are needed so one does not think a wrong time removes the offering from misuse.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "חוץ לזמנו וחוץ למקומו למאי חזו",
+      "en": "The Gemara asks what piggul and out-of-place offerings are fit for, since they can be neither sacrificed nor eaten, and why they still count as consecrated.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הואיל ומרצין לפיגולין",
+      "en": "Because sprinkling the blood still gives acceptance in the sense that the offering becomes piggul, it keeps its consecrated status, and so misuse applies.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

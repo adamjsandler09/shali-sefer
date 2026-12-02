@@ -1,0 +1,67 @@
+{
+  "ref": "Meilah 3b",
+  "summary": "The amud completes Rabbi Elazar's ruling and his unresolved question about a private-altar burnt offering that was disqualified and went up, which ends in teiku. It then turns to Rav's rule that piggul sprinkling does not remove most-sacred offerings from misuse, which Abaye is challenged on from the thanks-offering loaves; Rabbi Abba and Rava answer for him, and the discussion continues on 4a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "קלטוה מחיצות לכל דבר",
+      "en": "Completing Rabbi Elazar's ruling: a private-altar burnt offering brought into the Temple courtyard is admitted by the partitions for all matters, with the status of a Temple burnt offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי רבי אלעזר עולת במת יחיד שהכניסה שנפסלה עלו מהו שירדו",
+      "en": "Rabbi Elazar asks about a private-altar burnt offering that was brought in and disqualified, such as by slaughter in the south, and whose limbs went up: do they come down?",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מדקמיבעיא ליה לחדא מכלל דאידך פשיטא ליה",
+      "en": "The Gemara infers that he asked only this case because the other, the ordinary Temple case, is obvious to him, according to Rabba or Rav Yosef; it answers that he asks one question on the basis of the other, and both are open for him.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "עד כאן לא קאמר רבה התם אם עלו ירדו",
+      "en": "Even if he follows Rabba, Rabba may say they come down only for an offering meant for the courtyard, where wrong slaughter disqualifies it entirely, while for a private altar the south does not fully disqualify it and so it does not come down.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "או דילמא אפילו לרב יוסף דאמר אם עלתה לא תרד",
+      "en": "Or perhaps even Rav Yosef says they stay only for an offering meant for the courtyard, while a private-altar offering is not admitted by the partitions and does come down. The question stands as teiku.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב גידל אמר רב זריקת פיגול אינו מוציא מידי מעילה",
+      "en": "Rav Giddel says in Rav's name: sprinkling with piggul intent does not remove a most-sacred offering from misuse, since it remains 'the sacred items of the Lord', and it does not bring offerings of lesser sanctity into misuse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "השוחט את התודה לפנים ולחמה חוץ",
+      "en": "Rav Pappa objects to Abaye from a Mishnah in Menachot: if the thanks offering was slaughtered with piggul intent, its loaves become sanctified and subject to misuse, which seems to contradict Rav's rule, and Abaye is silent.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "כי אתא לקמיה דרבי אבא אמר ליה בזריקה",
+      "en": "Rabbi Abba answers that Rav spoke of piggul intent at the sprinkling, which makes it full piggul, whereas the Mishnah is about piggul intent only at slaughter, with a proper sprinkling that brings it into misuse.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רב אשי לרבא והא אמר עולא קומץ פיגול שהעלו",
+      "en": "Rav Ashi objects to Rava from Ulla, who says piggul intent when taking the handful, which is the equivalent of slaughter, leaves the meal offering with its piggul status lapsed once burned, so slaughter alone should make full piggul.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "איסורא דמייתי לידי פיגול",
+      "en": "Rava answers that Ulla meant only that a prohibition was done that brings it to piggul, and full piggul needs the improper intent at the sacrificing of the handful, the equivalent of sprinkling.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

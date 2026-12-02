@@ -1,0 +1,67 @@
+{
+  "ref": "Meilah 6b",
+  "summary": "A new Mishnah: meat of most-sacred offerings, or the sacrificial portions of lesser offerings, that left the courtyard before the blood was sprinkled. Rabbi Eliezer says the later sprinkling does not help it, while Rabbi Akiva says it does, supporting himself from two sin offerings. The Gemara explains why both cases are needed and starts an argument about whether Rabbi Akiva meant meat that wholly left or only partly left, with Rav Asi's challenge to Rabbi Yochanan continuing on 7a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בשר קדשי קדשים שיצא לפני זריקת דמים",
+      "en": "Mishnah: most-sacred meat that left the courtyard before the blood was sprinkled and then returned. Rabbi Eliezer says misuse applies, with no piggul, notar or impurity liability, and Rabbi Akiva says misuse does not apply but those liabilities do.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמר רבי עקיבא והרי המפריש חטאתו ואבדה והפריש אחרת תחתיה",
+      "en": "Rabbi Akiva proves his view from a person who set aside a second sin offering after losing the first, then found the first. If both are slaughtered and one is sprinkled, its blood frees the other from misuse, so it should certainly free its own meat that went out.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אימורי קדשים קלים שיצאו לפני זריקת דמים",
+      "en": "The same dispute applies to the sacrificial portions of lesser offerings that left before the blood was sprinkled: Rabbi Eliezer says no misuse and no other liability, and Rabbi Akiva says both apply.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והני תרתי למה לי",
+      "en": "The Gemara asks why the Mishnah needs both disputes.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "צריכי דאי איתמר בקדשי קדשים הוה אמינא",
+      "en": "Each is needed. If only the most-sacred case were given, one might think Rabbi Eliezer concedes that an improper sprinkling can bring offerings into misuse, and if only the lesser case were given, one might think Rabbi Akiva agrees that an improper sprinkling cannot take most-sacred meat out of misuse.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי יוחנן כי אמר רבי עקיבא זריקה מועלת ליוצא שיצא מקצתו",
+      "en": "Rabbi Yochanan says Rabbi Akiva's rule that sprinkling helps meat that left the courtyard holds only where part of it left and part stayed in, not where all of it went out.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רב אסי לרבי יוחנן כבר לימדוני חבירי שבגולה",
+      "en": "Rav Asi begins to answer Rabbi Yochanan that his colleagues in Babylonia already taught him otherwise, a challenge that continues on 7a.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Meat that left the courtyard before the blood was sprinkled",
+    "cols": ["Rabbi Eliezer", "Rabbi Akiva"],
+    "rows": [
+      {
+        "label": "Is there misuse after the sprinkling?",
+        "cells": ["Yes", "No"]
+      },
+      {
+        "label": "Piggul, notar and impurity liability",
+        "cells": ["None", "Yes, liable"]
+      },
+      {
+        "label": "Sacrificial portions of lesser offerings",
+        "cells": ["No misuse, no liability", "Misuse and liability apply"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

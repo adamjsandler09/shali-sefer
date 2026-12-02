@@ -1,0 +1,75 @@
+{
+  "ref": "Meilah 2b",
+  "summary": "The amud asks whether offerings that were disqualified by being slaughtered in the south, but have already gone up on the altar, must come down again. Rabba says they come down and Rav Yosef says they stay, and the Gemara links this to Rabbi Shimon and then asks how Rabba can say the Mishnah's 'misuse' is only rabbinic. The discussion of why Ulla needed to teach this runs on into 3a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "איבעיא להו אי עלו מהו שירדו",
+      "en": "If offerings slaughtered in the wrong place already went up on the altar, are they taken down? Rabba says they come down; Rav Yosef says they do not.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אליבא דרבי יהודה לא תיבעי לך",
+      "en": "According to Rabbi Yehuda, who says disqualified offerings in the sacred area come down, there is no question: both agree they descend. The dispute arises only on Rabbi Shimon's view that they stay.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רב יוסף כרבי שמעון",
+      "en": "Rav Yosef simply follows Rabbi Shimon, so they stay up. Rabba says Rabbi Shimon only spoke of cases like blood placed above or below the red line on the wrong side, not of a case slaughtered in the south, where the offering is as if strangled and so comes down even for Rabbi Shimon.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "בשלמא לרב יוסף ניחא אלא לרבה קשיא",
+      "en": "The Mishnah says south-slaughtered offerings are subject to misuse: that fits Rav Yosef, since they remain consecrated, but is hard for Rabba, whose offerings must be taken down. Rabba answers that the Mishnah means misuse by rabbinic law.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי איכא בין דאורייתא לרבנן",
+      "en": "What is the difference between Torah-level and rabbinic misuse? The Gemara says that with Torah-level misuse one pays the added fifth, and with rabbinic misuse one does not.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "ומי איכא מעילה מדרבנן אין דאמר עולא אמר רבי יוחנן",
+      "en": "There is rabbinic misuse: Ulla says in Rabbi Yochanan's name that animals that died are free of Torah-level misuse, which implies they are still subject to it by rabbinic law.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "לימא תנינא להא דעולא אמר רבי יוחנן",
+      "en": "If the Mishnah already teaches rabbinic misuse, why did Ulla need to say it? The answer: the Mishnah's south case looks just like a proper offering so people might not keep away and the Sages made it forbidden, whereas dead animals, which people avoid, might have been left unrestricted.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מתו נמי תנינא הנהנה מן החטאת כשהיא חיה",
+      "en": "The Gemara objects that a later Mishnah (18a) already teaches that benefit from a dead sin offering counts as misuse once he gets one peruta of benefit, which can only be rabbinic, so Ulla still seems unnecessary.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "סלקא דעתך",
+      "en": "The Gemara begins to answer that one might have thought a sin offering is different, an answer completed on 3a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Offerings disqualified in the sacred area that went up",
+    "cols": ["Rabba", "Rav Yosef"],
+    "rows": [
+      {
+        "label": "Offerings slaughtered in the south, already on the altar",
+        "cells": ["They come down", "They do not come down"]
+      },
+      {
+        "label": "Misuse in the Mishnah",
+        "cells": ["Rabbinic only", "By Torah law"]
+      }
+    ],
+    "ruling": ["Rav Yosef's refutation of Rabba is accepted on 3a", "Rabba is refuted"]
+  }
+}

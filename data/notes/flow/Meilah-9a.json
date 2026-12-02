@@ -1,0 +1,75 @@
+{
+  "ref": "Meilah 9a",
+  "summary": "The amud finishes the discussion of squeezing out the blood of a bird sin offering, answering the meal-offering parallel and an objection from a Mishnah in Zevachim. It then gives a long Mishnah listing when misuse begins and ends for the bird burnt offering, burned bulls and goats, burnt offering, sin and guilt offerings, the two loaves, the shewbread and the meal offerings. The Gemara opens with Rav and Rabbi Yochanan on benefit from the ashes of the altar's heap.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והתניא מסלתה ומשמנה על כל לבנתה",
+      "en": "Against the idea that 'remainder' does not require anything to be left, a baraita on the meal offering says the verse excludes a missing part of its flour, oil or frankincense.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "התם כתיב והנותרת קרא יתירא כתיב",
+      "en": "The meal offering is special, because its verse about what is left is repeated and so teaches that something must remain, which does not apply to a bird sin offering.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מתיב אבוה דשמואל לרב הונא",
+      "en": "Shmuel's father objects from a Mishnah in Zevachim about intent when pinching the neck of a bird sin or burnt offering or squeezing out its blood, which suggests squeezing matters, but he answers it himself.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לצדדין קתני",
+      "en": "The Mishnah lists its cases separately: pinching applies to both birds, while squeezing applies only to the burnt offering, whose blood is not sprinkled, and a sin offering is affected only by intent at the sprinkling.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והא תנא דבי רבי ישמעאל התם שיריים מעכבין",
+      "en": "Another statement of the school of Rabbi Yishmael says the remainder of the blood does hold up the offering, and Rav Pappa says the difference between Rabbi Yishmael and Rabbi Akiva is squeezing a bird sin offering. The answer is that there are two tannaim with different views of Rabbi Yishmael.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עולת העוף מועלין בה משהוקדשה נמלקה הוכשרה ליפסל",
+      "en": "Mishnah: a bird burnt offering is subject to misuse from consecration until it leaves for the place of the ashes, and, like the burned bulls and goats, burnt offering, sin and guilt offerings and communal peace offerings, it is open to disqualification once pinched or slaughtered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שתי הלחם מועלין בהן משהוקדשו קרמו בתנור",
+      "en": "Mishnah: the two loaves, the shewbread and the meal offerings are likewise subject to misuse from consecration. They become open to disqualification when baked or placed in a vessel, and once the lambs' blood, the bowls of frankincense or the handful is offered, misuse ends on the part that becomes permitted.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הנהנה מאפר תפוח שעל גבי המזבח",
+      "en": "Rav says one who benefits from the ash of the heap on top of the altar is not liable for misuse, and Rabbi Yochanan says he is liable, and both agree misuse applies before the removal of the ashes.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב אמר אין מועלין בו הרי נעשה מצותו",
+      "en": "Rav says its mitzva was done, while Rabbi Yochanan says the priest still wears garments to carry the ashes outside, so they remain consecrated. Rav answers the Mishnah's wording 'until it leaves for the place of the ashes' as 'until it is fit to be taken there'.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Ash of the heap after the ashes are removed",
+    "cols": ["Rav", "Rabbi Yochanan"],
+    "rows": [
+      {
+        "label": "Misuse after the removal of the ashes",
+        "cells": ["Not liable", "Liable"]
+      },
+      {
+        "label": "Reason",
+        "cells": ["Its mitzva has been done", "Priestly garments are still needed to carry it out"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 10a",
+  "summary": "The amud finishes the baraita on misuse money by assigning its second clause to the Rabbis, then Rava teaches that there is no misuse for impure most-sacred meat that must be burned, or altar portions already on the altar. He also says that money for misuse goes to communal gift offerings, not the Dead Sea, if the man learned of his misuse only after atonement. A new Mishnah lists items burned entirely on the altar, such as the handful, frankincense and incense, which have misuse from consecration but no piggul.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "וסיפא רבנן אמר רב גביהא דבי כתיל לרב אשי",
+      "en": "The second clause of the baraita follows the Rabbis, who hold that a lost sin offering is left to die only if it was found after its replacement was offered. Abaye said the same, with Rabbi Shimon for the first clause and the Rabbis for the second.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא הכל מודים שאם נהנה מבשר קדשי קדשים שנטמא",
+      "en": "Rava says all agree there is no misuse for benefit from impure most-sacred meat before sprinkling, or from altar portions of lesser offerings already on the altar, since burning them is not part of the Temple service.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פשיטא מאי קא מפסיד",
+      "en": "The Gemara asks why Rava must say this, since it is obvious that nothing of value is lost.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מהו דתימא בשר קדשי קדשים שנטמא אית ליה מצות שריפה",
+      "en": "It was needed because one might think the mitzva of the priests to burn the meat, or to turn the portions on the altar with a fork, still makes them consecrated, and Rava teaches that such acts are not part of the sacrificial service.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא הא דאמרת כבר קרבה חטאת ילכו לים המלח",
+      "en": "Rava says that the money goes to the Dead Sea only if the man learned of his misuse before atonement, when he could have added to his offering. If he learned after atonement, it goes to communal gift offerings, since one does not set aside money to be destroyed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הקומץ והלבונה והקטורת ומנחת כהנים",
+      "en": "Mishnah: the handful, frankincense, incense, the priests' meal offering, the High Priest's meal offering and the meal offering of libations are subject to misuse from the moment they are consecrated.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קדשן בכלי הוכשר ליפסל בטבול יום",
+      "en": "Once they are consecrated in a vessel they can be disqualified and there is liability for notar and eating them while impure, but there is no liability for piggul.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "זה הכלל כל שיש לו מתירין אין חייבין עליו משום פיגול",
+      "en": "The principle: for an item that has permitting factors, liability for piggul, notar and impurity begins only when the permitting factors are offered. For one that has none, such as the handful and frankincense, liability for notar and impurity applies from consecration in the vessel, but there is no piggul.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

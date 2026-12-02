@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 7b",
+  "summary": "The amud finishes Rabbi Akiva's answer to Rabbi Shimon, then Reish Lakish calls it a 'stolen' answer, Rabbi Yochanan silences him, and a new Mishnah begins: the sprinkling of blood has both lenient and stringent effects on most-sacred offerings, but only stringent effects on lesser offerings. The Gemara asks how the Mishnah's wording about no misuse fits with a prohibition on the meat, and Rabbi Chanina limits it to meat that left the courtyard, a discussion continuing on 8a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "אי אתה מודה שכשם שדמה פוטר את בשרה מן המעילה",
+      "en": "Rabbi Akiva finishes his answer to Rabbi Shimon: if the blood of one sin offering is sprinkled, it exempts the other's meat from misuse, so it should surely exempt its own meat even if that left the courtyard.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תשובה גנובה השיבו רבי עקיבא לאותו תלמיד",
+      "en": "Reish Lakish says that was a deceptive answer, because the second sin offering is unfit either way, so why should it matter whether they were slaughtered together or one after the other?",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבי יוחנן לריש לקיש ואתה אי אתה אומר כן",
+      "en": "Rabbi Yochanan says Reish Lakish makes the same difference himself. With two guilt offerings set aside as a guarantee, if the portions of one went up before sprinkling they come down, though if they were one entity they would not, as Ulla says portions of lesser offerings that went up do not come down. Reish Lakish had no answer.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "יש מעשה דמים בקדשי קדשים להקל ולהחמיר",
+      "en": "Mishnah: sprinkling the blood has both lenient and stringent effects on most-sacred offerings, and only stringent effects on lesser offerings.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קדשי קדשים לפני זריקת דמים מועלין באימוריהן ובבשר",
+      "en": "Most-sacred offerings: before sprinkling, the portions and meat are subject to misuse. After sprinkling, the portions still are but the meat is not, which is the leniency. After sprinkling, liability for piggul, notar and impurity applies to both, which is the stringency.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "קדשים קלים לפני זריקת דמים אין מועלין לא באימורין",
+      "en": "Lesser offerings: before sprinkling there is no misuse at all. After sprinkling the portions are subject to misuse but the meat is not, and liability for piggul, notar and impurity applies, so the effects are all stringent.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "קתני אין מועלין בבשר מעילה הוא דליכא הא איסורא איכא",
+      "en": "The Gemara asks that the wording 'no misuse' would imply that eating the meat is still prohibited, which cannot be since the meat belongs to the priests. It answers that the Mishnah worded the second clause to match the first, so it implies nothing.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מעילה הוא דליכא הא איסורא איכא ואמאי הא ממונא דבעלים הוא",
+      "en": "The same problem is raised for the lesser offerings' meat, which belongs to the owners. Rabbi Chanina answers that the Mishnah speaks of meat that left the courtyard before sprinkling, following Rabbi Akiva, whose sprinkling frees it from misuse but still leaves it forbidden.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

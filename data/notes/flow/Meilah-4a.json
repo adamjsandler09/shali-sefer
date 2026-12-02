@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 4a",
+  "summary": "The amud continues the question of whether piggul intent at slaughter alone makes an offering piggul. Ravina uses Ilfa's explanation of the dispute between Rabbi Yehuda and the Rabbis to challenge Rav Giddel's rule, and Rav Ashi answers, then the Gemara reads the thanks-offering Mishnah accordingly and tries and fails to bring a baraita in support of Rav Giddel. It ends with that baraita being explained as speaking of a burnt offering, and carries on into 4b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והא קתני אם אחרים מביא לידי פיגול הוא עצמו לא כל שכן",
+      "en": "Back to Ulla's handful: he reasons that if the handful can bring the rest of the meal offering into piggul, the handful itself must all the more be piggul, so slaughter should make an animal offering piggul alone.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא נמי איסורא דמייתי לידי פיגול",
+      "en": "The same answer: Ulla only meant that a prohibited act was done that leads to piggul, with full piggul needing improper intent at the sacrificing too.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבינא לרב אשי והאמר אילפא מחלוקת בשתי עבודות",
+      "en": "Ravina objects that Ilfa limits the dispute between Rabbi Yehuda and the Rabbis on two intents (piggul then wrong place, or the reverse) to two separate rites, and with one rite all agree it is only disqualified, which suggests slaughter alone with piggul intent counts.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הכי נמי לכי זריק תיגלי מילתא",
+      "en": "Rav Ashi replies that Rav Giddel agrees: the piggul only becomes clear once the blood is sprinkled, which reveals whether the intents were in one rite or two.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אי הכי גבי תודה נמי עד דזריק",
+      "en": "If so, the thanks offering Mishnah must also mean the slaughter was followed by a piggul sprinkling, and then by Rav Giddel the loaves should not be called sanctified for misuse.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מאי קדש ליפסל דבעי שריפה",
+      "en": "The Mishnah's 'sanctified' only means the loaves become capable of being disqualified and need burning, not that they carry misuse.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הפיגול לעולם מועלין בו",
+      "en": "The Gemara suggests a baraita supports Rav Giddel: one is always liable for misuse of piggul, perhaps even after a piggul sprinkling.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא דלא זרק הדם",
+      "en": "The Gemara first says the baraita may mean the blood was not yet sprinkled, and then objects that this would be too obvious to state.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אלא לעולם דזריק וכי תניא ההיא בעולה",
+      "en": "Rather the baraita speaks of a burnt offering, always subject to misuse even after sprinkling, but this too is obvious since a burnt offering belongs wholly to God; the answer continues on 4b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

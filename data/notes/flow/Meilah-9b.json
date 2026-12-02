@@ -1,0 +1,71 @@
+{
+  "ref": "Meilah 9b",
+  "summary": "The amud tests Rav against a Mishnah in Zevachim about an ember that fell off the altar, and each side explains the ember in its own way. Then it turns to where the money paid for misuse goes, where Rav says communal gift offerings and Levi says something burned entirely on the altar. Baraitot support each view, and the Gemara resolves a seeming contradiction in one of them by assigning its first clause to Rabbi Shimon.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "וכולן שפקעו מעל גבי המזבח לא יחזיר וכן גחלת",
+      "en": "A Mishnah in Zevachim says that an unfit offering that fell off the altar is not put back, and likewise an ember, implying that an ember still on the altar must be put back, which seems against Rav.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שאני גחלת דאית ביה מששא",
+      "en": "Rav answers that an ember is different, because it has substance and is still fit to burn.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "איכא דאמר לה להך גיסא טעמא משום גחלת",
+      "en": "Another version turns it around: the Mishnah's reason is that it is an ember with substance, so ash without substance would not carry misuse, which is hard on Rabbi Yochanan.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "הוא הדין דאפילו אפר",
+      "en": "Rabbi Yochanan answers that even ash would be returned, and the Mishnah says 'ember' to teach that even an ember with substance is not returned once it has fallen.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הנהנה מבשר קדשי קדשים לפני זריקת דמים",
+      "en": "Where does the money for misuse go? Rav says it is used for communal gift offerings, and Levi says it is used to buy something burned entirely on the altar, not a burnt offering, whose hide goes to the priests.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מעילה זו להיכן הולכת הלמידין לפני חכמים",
+      "en": "A baraita supports Levi: those who learn before the Sages say the money buys something wholly consumed on the altar, which is incense.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הנהנה מדמי חטאת ומדמי אשם",
+      "en": "Another baraita supports Rav: for benefit from the money set aside for a sin or guilt offering, he adds a fifth and buys a better animal, but if the offering was already brought the sin offering's money is cast into the Dead Sea and the guilt offering's goes to communal gift offerings.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הא גופה קשיא עד שלא קרבה חטאתו יוסיף ויביא חטאתו",
+      "en": "That baraita seems to contradict itself, since its last line says all misuse money for altar offerings goes to the altar, with no difference whether atonement was reached.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רישא רבי שמעון היא דאמר כל חטאת שכיפרו בעליה תמות",
+      "en": "The first clause follows Rabbi Shimon, who says a sin offering whose owners already atoned by another animal must be left to die, so money after atonement is cast into the Dead Sea.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Where the money for misuse goes",
+    "cols": ["Rav", "Levi"],
+    "rows": [
+      {
+        "label": "Money paid for benefit from meat of most-sacred offerings before sprinkling",
+        "cells": ["Communal gift offerings", "Something burned entirely on the altar, such as incense"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

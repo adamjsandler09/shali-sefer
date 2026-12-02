@@ -1,0 +1,43 @@
+{
+  "ref": "Meilah 10b",
+  "summary": "The amud finishes the second perek by deriving, from a verse and a baraita, that liability for eating sacred food while impure applies even to items with no permitting factors, once they are placed in a vessel. The third perek then opens with the Mishnah, also found in Temurah, about the five sin offerings left to die and how misuse applies to them, which continues on 11a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מנא הני מילי דתנו רבנן יכול אין חייבין משום טומאה",
+      "en": "The Gemara asks where the Mishnah derives liability for notar and impurity even for items that lack permitting factors, and a baraita first thinks that impurity liability might apply only to items with permitting factors.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומה פיגול שהוא בידיעה אחת וקרבנו קבוע",
+      "en": "By a logical inference, piggul is easier and still applies only to items with permitting factors, so impurity, which needs two awarenesses and a sliding-scale offering, should apply only to such items too.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "תלמוד לומר אמר אלהם לדרתיכם כל איש אשר יקרב",
+      "en": "The verse about anyone approaching the sacred items while impure refers to all sacred items, with or without permitting factors, and the baraita first asks if liability begins at the verbal consecration.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי אלעזר וכי יש נוגע שהוא חייב",
+      "en": "Rabbi Elazar reads 'approaches' as 'is fit to be offered': for an item with permitting factors one is liable only after they are offered, and for an item without them only once it is sanctified in a vessel.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ולד חטאת ותמורת חטאת וחטאת שמתו בעליה ימותו",
+      "en": "Perek three, Mishnah: the offspring of a sin offering, its substitute, and one whose owners died are left to die.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ושעיברה שנתה ושאבדה ונמצאת בעלת מום אם משכיפרו הבעלים תמות",
+      "en": "Two more are left to die: a sin offering past its first year, and a lost one found blemished after the owners atoned by another animal, which does not make a substitute and may not be benefited from, but carries no misuse if benefited from.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

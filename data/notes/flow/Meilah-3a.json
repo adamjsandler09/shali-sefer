@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 3a",
+  "summary": "The amud finishes explaining why Ulla had to teach that animals that died are still subject to rabbinic misuse, then returns to Rabba and Rav Yosef, where Rav Yosef refutes Rabba from three Mishnayot in Zevachim. It ends by introducing Rabbi Elazar's own question about a burnt offering of a private altar, which carries into 3b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמינא חטאת הואיל ולכפרה קא אתיא לא בדילין מינה",
+      "en": "Finishing the answer: a sin offering comes for atonement, so people do not keep away from it after death and the Sages decreed misuse; other most-sacred offerings are not for atonement, so Ulla teaches that even they carry rabbinic misuse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וחטאת שמתה מי אית בה מעילה והתנן חטאות המתות",
+      "en": "The Gemara objects from a baraita that sin offerings left to die, and money sent to the Dead Sea, are forbidden but carry no misuse if one benefits.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אמרי חטאות המתות בחייהן בדילין מנהון",
+      "en": "Those sin offerings were already avoided during their lifetimes, so no decree was needed; the decree applies to a sin offering that was fit in life.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רב יוסף לרבה חדא מגו חדא",
+      "en": "Returning to the dispute over offerings that went up on the altar, Rav Yosef objects to Rabba by joining several sources.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "וכולן אין מטמאים בגדים אבית הבליעה ומועלין בהן",
+      "en": "A Mishnah in Zevachim says bird offerings pinched in the wrong place do not impurify garments when swallowed, and benefit from them is misuse, except for a bird sin offering done below the red line as a sin offering.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "כל שהיה פסולו בקדש אינו מטמא בגדים אבית הבליעה",
+      "en": "Another Mishnah says that any of them disqualified in the sacred area does not impurify garments when swallowed, which puts these birds in the group disqualified in the sacred area.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "כל שהיה פסולו בקדש אם עלו לא ירדו",
+      "en": "A third Mishnah says anything disqualified in the sacred area that went up does not come down. Together they show offerings subject to misuse do not come down, and the Gemara concludes that this is a conclusive refutation of Rabba.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "פשיטא ליה לרבי אלעזר דאמר רבי אלעזר עולת במת יחיד",
+      "en": "The dispute is obvious to Rabbi Elazar, who teaches that a private-altar burnt offering brought into the Temple courtyard during the period when private altars were permitted, a ruling that continues on 3b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

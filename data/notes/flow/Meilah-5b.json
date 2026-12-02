@@ -1,0 +1,43 @@
+{
+  "ref": "Meilah 5b",
+  "summary": "The amud continues the question of what 'a period of fitness' means. Rav Asi argues the Mishnah in Meilah is precise while the Zevachim one is not, which brings in the rule that an unfit person's sprinkling can make the rest of the blood 'leftovers', and the Gemara limits that rule with Rabbi Yochanan's statement. It then brings a baraita on piggul that could prove the question and explains it so that it supports Rav Giddel's rule instead.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אם כן למה לי למיתני תרתי",
+      "en": "Rav Asi says that if the Mishnah in Zevachim is not exact, there is no reason for both Mishnayot to be worded inexactly, so Meilah's wording must be precise, which means 'a period of fitness' is fitness for sprinkling.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "והא קא משמע לן דפסול עושה שיריים",
+      "en": "The Zevachim Mishnah then teaches that when an unfit person collects some of the blood, the rest becomes leftovers, so even a later proper sprinkling by a fit priest counts for nothing.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "בעא מיניה ריש לקיש מרבי יוחנן פסול מהו שיעשה שיריים",
+      "en": "The Gemara objects that Reish Lakish asked Rabbi Yochanan whether an unfit person can make leftovers, and Rabbi Yochanan answered that only sprinkling for piggul or out-of-place intent does, since it brings acceptance toward piggul.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אין לך דבר שאינו מרצה בציבור ועושה שיריים",
+      "en": "The answer is that Rabbi Yochanan meant only a sprinkling that does not bring acceptance for communal offerings, and an impure priest, who can bring acceptance when the community is impure, does make leftovers, but a blemished priest and other unfit people do not.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "תא שמע הפיגול לעולם מועלין בו",
+      "en": "A baraita says that piggul is always subject to misuse, and the Gemara asks whether it means the blood was not yet sprinkled, which would prove that fitness for sprinkling is what the Mishnah means.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא זרקה",
+      "en": "No, the baraita can mean the blood was sprinkled with piggul intent and misuse still remains, in line with fitness for eating, and its word 'always' teaches Rav Giddel's rule that piggul sprinkling does not remove misuse.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 7a",
+  "summary": "Rav Asi answers Rabbi Yochanan from a baraita that one can make an offering piggul with intent about portions already lost or burned, which seems to show Rabbi Akiva's sprinkling helps even when everything left. The Gemara first sets Rav Asi's own opinions against this and has Rava reword the baraita, then Rav Pappa limits Rabbi Akiva to meat that left, not blood. Rabbi Elazar limits his proof from the two sin offerings to ones slaughtered together, and Rabbi Shimon's account of how Rabbi Akiva defended the view begins and runs on into 7b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מחשבין על האבוד ועל השרוף",
+      "en": "Rav Asi cites a baraita that one can make an offering piggul by intent about portions already lost or burned, so sprinkling works even when the whole offering is gone, against Rabbi Yochanan.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רב אסי הכי הא בעא מיניה רב אסי מרבי יוחנן",
+      "en": "The Gemara objects that Rav Asi asked Rabbi Yochanan whether intent about the remnant of the blood, poured out tomorrow, makes an offering piggul, and Rabbi Zeira answered from a ruling of Rav Asi about meat residue that something about to be lost has no standing.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא דקתני על האבוד ועל השרוף קשיא",
+      "en": "By the same logic intent about meat that already left should not count, so the baraita is a difficulty. Rava resolves it by rewording: 'about what stands to be lost or burned', which is still present, while meat that already left is not.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לא אמר רבי עקיבא זריקה מועלת ליוצא אלא שיצא בשר",
+      "en": "Rav Pappa says Rabbi Akiva's rule applies only when the meat left and the blood was sprinkled inside, but if the blood itself left, sprinkling it after it returns is of no use.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שחט בשתיקה ויצא דם אף על פי שחזר וזרקו לא עשה",
+      "en": "A baraita supports Rav Pappa: if the blood left after a plain slaughter and was returned and sprinkled, nothing was accomplished, so most-sacred meat remains subject to misuse and the portions of a lesser offering remain free of it.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "אמר רבי עקיבא הא זה למה דומה",
+      "en": "Rabbi Akiva argues from the two sin offerings: the second, unfit one is exempted by the first one's blood, so meat is surely exempted by its own blood even if it left.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי אלעזר כי אמר רבי עקיבא בבת אחת",
+      "en": "Rabbi Elazar says Rabbi Akiva's teaching holds only if the two sin offerings were slaughtered together. If one came after the other, the second was already a leftover that was never permitted to the priests, so it is not exempted.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי שמעון כשהלכתי לכפר פאני",
+      "en": "Rabbi Shimon says an old man doubted that Rabbi Akiva taught this, and his colleagues in the Galilee agreed. Rabbi Akiva then answered him by pointing to the two sin offerings, both of which remain consecrated and subject to misuse.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}
