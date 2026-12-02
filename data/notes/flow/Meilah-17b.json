@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 17b",
+  "summary": "The story of Rabbi Shimon bar Yochai's mission to Rome ends with the decrees torn up, and then the Mishnayos continue on what does not join together, such as piggul with notar, and on impure foods and drinks that do join. The Gemara gives Shmuel's limit on the piggul and notar rule and explains Rabbi Shimon's reason for joining first- and second-degree impure food; the Mishnah on foods continues onto 18a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ילך רבי שמעון בן יוחאי שהוא מלומד בנסים",
+      "en": "The Sages send Rabbi Shimon bar Yochai, who is used to miracles, and Rabbi Elazar bar Rabbi Yosei; Rabbi Yosei fears for his son and goes in his place, Rabbi Shimon promising not to punish him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנין לדם השרץ שהוא טמא",
+      "en": "On the road the same question is asked, Rabbi Elazar answers quietly, and Rabbi Shimon says a student may not rule before his teacher and curses him not to return to his father.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "יצא לקראתו בן תמליון",
+      "en": "A demon, ben Temalyon, offers to help; Rabbi Shimon weeps that he needs a demon's help, then accepts. The demon possesses the emperor's daughter, Rabbi Shimon makes him leave, and in thanks the emperor lets them take the decree from his treasury and tear it up.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אני ראיתיה בעיר רומי",
+      "en": "This explains Rabbi Elazar's saying that he saw the Temple curtain in Rome with drops of blood on it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הפיגול והנותר אין מצטרפין, מפני שהן שני שמות",
+      "en": "Mishnah: piggul and notar do not join, being two different names; nor does a creeping animal with a carcass, or a carcass with a corpse, for impurity.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא שנו אלא לטומאת הידים",
+      "en": "Shmuel: that applies only to impurity of the hands, which is rabbinic; for eating, they join together, since a baraita of Rabbi Eliezer has the verse 'it shall not be eaten' forbid whatever sacred food is disqualified.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "האוכל שנטמא באב הטומאה ושנטמא בולד הטומאה",
+      "en": "Mishnah: food impure from a primary source and food impure from a secondary one join together to impart the lighter impurity, and all impure foods join to form the measure of half a peras and the Shabbat and Yom Kippur eating measures, and all liquids join as well.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מה טעם? שאפשר לשני שיעשה ראשון",
+      "en": "Rabbi Shimon's reason in a baraita is that the second can make a first, and the Gemara asks that a second-degree food cannot make another food first-degree.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "מי גרם לשני? לאו ראשון",
+      "en": "Rava: what made the second impure? The first, so they share a source. Rav Ashi: toward a third-degree food they are like members of one household.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

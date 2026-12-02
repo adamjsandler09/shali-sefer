@@ -1,0 +1,73 @@
+{
+  "ref": "Meilah 12b",
+  "summary": "The amud finishes the answer about blood, which was subject to misuse by Torah law at an earlier stage, then tests Rav's ruling that blood let from a sacrificial animal is subject to misuse against the rules for milk, eggs and dung. It then begins a Mishnah on milk and eggs of sacrificial animals versus Temple-maintenance animals, and Rav Pappa fills in a gap in its wording; a new Mishnah on what is fit for the altar begins at the end.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "המקיז דם לבהמת קדשים אסור בהנאה ומועלין בו",
+      "en": "Rav: blood let from a live sacrifice is subject to misuse by Torah law, so blood does have an early stage of misuse and the later rabbinic misuse is no surprise, unlike unripe doves.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב המנונא חלב המוקדשין וביצי תורין",
+      "en": "Rav Hamnuna objects from the Mishnah that milk and eggs of sacrifices carry no misuse liability, so why is blood treated differently?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דלא מתקיימת בלא דם",
+      "en": "Rav: an animal cannot live without blood, so blood counts as the animal itself, whereas it can live without milk.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הזבל והפרש שבחצר אין נהנין ואין מועלין",
+      "en": "Rav Mesharshiyya objects from a baraita: dung of offerings in the courtyard is not subject to misuse and its sale money goes to the Temple treasury, though an animal cannot live without dung.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הדין פרש דמן עלמא קאתי לה",
+      "en": "Dung comes from outside food that is replaced by other food, unlike blood, which is part of the animal's own body.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "כל מקום שאמרו חכמים קדוש ואינו קדוש דמיו יפלו ללשכה",
+      "en": "The baraita supports Rabbi Elazar: wherever the Sages call something 'consecrated and not consecrated' (forbidden, but no misuse), its sale money goes to the Temple treasury.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "חלב המוקדשין וביצי תורין לא נהנין ולא מועלין",
+      "en": "Mishnah: milk of sacrificial animals and eggs of sacrificial doves are forbidden to use, but one who benefits is not liable for misuse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבל בקדשי בדק הבית הקדיש תרנגולת",
+      "en": "That applies to altar offerings only; if one consecrated a hen or donkey for Temple upkeep, one is liable for misusing the hen and its egg, or the donkey and its milk.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "אלא גבי מזבח כי אקדשה קדושת דמים לא אית בה מעילה",
+      "en": "Even if an altar-type animal is consecrated only for its value, to be sold for an offering, why would its milk and eggs be free of misuse?",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "חסורי מיחסרא והכי קתני",
+      "en": "Rav Pappa: the Mishnah is missing words; the exemption holds when the animal itself was consecrated, but if consecrated only for its value it is treated like Temple-upkeep property and its milk and eggs are subject to misuse.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "כל הראוי למזבח",
+      "en": "A new Mishnah begins, dealing with items that are fit for the altar.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

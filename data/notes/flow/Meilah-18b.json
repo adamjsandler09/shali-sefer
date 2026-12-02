@@ -1,0 +1,49 @@
+{
+  "ref": "Meilah 18b",
+  "summary": "A baraita on the verse about misuse learns from a verbal link to teruma that liability requires damaging and benefiting together, applies only to detached items, and falls on the one who sent an agent. It then shows from the phrase 'in any case' that eating and benefit by several people or at different times combine to a peruta, and starts to raise a further challenge continuing on 19a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יכול פגם ולא נהנה, או נהנה ולא פגם",
+      "en": "Baraita: the comparisons to idolatry and to the unfaithful wife might suggest liability for damage alone, benefit alone, items attached to the ground, or the agent himself.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "נאמר חטא בתרומה, ונאמר חטא במעילה",
+      "en": "The word 'sin' links misuse to teruma: as with teruma, one damages and benefits at once, from the same item and the same person, the item is detached, and the one who sent the agent is liable.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ונהנה בדבר שאין בו פגם, מנין",
+      "en": "This covers eating; where do we learn that benefit from something that cannot be damaged also counts, and that two people's eating, benefit, or eating and benefit combine, even over a long time?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "תמעל מעל מכל מקום",
+      "en": "The repeated word for misuse teaches that in any case one is liable for a peruta's worth.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "לא צירף שתי אכילות כאחד",
+      "en": "Since teruma does not combine two acts of eating, perhaps misuse does not either; again 'in any case' teaches that eating today and tomorrow combine, however much later.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "פגימתו והנאתו כאחד, מנין לאכילתו ואכילת חברו",
+      "en": "Since damage and benefit with teruma are simultaneous, perhaps one person's eating and another's, even three years apart, would not combine; the same phrase teaches that they do.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אי מה חטא האמור בתרומה",
+      "en": "The baraita raises a further objection about what teruma and misuse share, which continues on 19a.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

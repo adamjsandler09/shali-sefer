@@ -1,0 +1,73 @@
+{
+  "ref": "Meilah 16a",
+  "summary": "Continuing the Mishnah on carcasses joining together, Rav says kosher and non-kosher carcasses join only for impurity, Levi says they join even for the prohibition on eating, and Rav Asi says each kind is separate. The Gemara tests Rav Asi from two baraitas about half-measures of a cow and a camel, and answers that those baraitas hold that one prohibition can take effect on top of another.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא שנו אלא לענין טומאה, אבל לענין אכילה",
+      "en": "Rav: carcasses of kosher and non-kosher animals join together only for impurity, but for the prohibition of eating each kind is separate; Levi says they join even for eating.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ורב אסי אמר טהורים לעצמן וטמאין לעצמן",
+      "en": "Rav Asi: kosher carcasses join with each other and non-kosher with each other; some say he disagrees with Rav, others that he agrees about impurity.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מיתת פרה וחיי גמל אין מצטרפין זה עם זה",
+      "en": "A baraita: half an olive-bulk of a dead cow and half of a live camel do not join, implying that two dead ones do join, which is difficult for Rav Asi.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "רבי יהודה היא דאמר אבר מן החי נוהג בטמאה",
+      "en": "The inference is that two live ones join, since Rabbi Yehudah holds a limb from a live non-kosher animal is forbidden too.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מאי איריא דרהיט ותני מיתת פרה וחיי גמל",
+      "en": "If two dead ones do not join, the baraita need not have chosen a cow dead and a camel live; and another baraita says a cow and camel join whether alive or dead.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "האי תנא סבר איסור חל על איסור",
+      "en": "Rav Asi: that Tanna holds a prohibition takes effect on top of an existing one, so the carcass prohibition applies to a non-kosher animal and the pieces join, whereas he himself holds it does not.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Do kosher and non-kosher carcasses join for the eating prohibition",
+    "cols": [
+      "Rav",
+      "Levi",
+      "Rav Asi"
+    ],
+    "rows": [
+      {
+        "label": "For impurity",
+        "cells": [
+          "Join together",
+          "Not stated",
+          "Join (on one reading)"
+        ]
+      },
+      {
+        "label": "For eating",
+        "cells": [
+          "Each kind separate",
+          "Join together",
+          "Each kind separate"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

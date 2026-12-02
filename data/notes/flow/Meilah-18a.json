@@ -1,0 +1,93 @@
+{
+  "ref": "Meilah 18a",
+  "summary": "The amud finishes perek 4 with Mishnayos on what joins together (orla with diverse kinds, and the cloth and hide materials), then opens perek 5 with the dispute between Rabbi Akiva and the Rabbis on whether benefit from a consecrated item without damaging it is misuse. The Gemara narrows the dispute to certain garments, and a baraita begins to interpret the verse on misuse, continuing on 18b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הערלה וכלאי הכרם מצטרפין זה עם זה",
+      "en": "Mishnah: orla and diverse kinds in a vineyard join together to forbid a mixture; Rabbi Shimon says they do not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי צריך רבי שמעון לצרופי",
+      "en": "Does Rabbi Shimon need them to join, since he holds that one is flogged for any amount; the answer is to read the Mishnah as saying that they need not join.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הבגד והשק, השק והעור, העור והמפץ כולן מצטרפין",
+      "en": "Mishnah: garment, sack, hide and mat, each with its own measure for impurity, join together, and Rabbi Shimon explains that all are fit to become impure as a seat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קיצע מכולן שלשה ועשה מהן בגד למשכב",
+      "en": "A baraita: pieces cut from these materials and sewn together need three handbreadths if made for lying, one handbreadth for sitting and any amount for holding.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי לאחיזה",
+      "en": "Why does a piece for holding count? Because it stands to protect a weaver's hands, or a fig cutter's.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הנהנה מן ההקדש שוה פרוטה אף על פי שלא פגם מעל",
+      "en": "Perek 5 begins. Mishnah: Rabbi Akiva says that benefit worth a peruta from a consecrated item is misuse even without damaging it; the Rabbis say that for something that can be damaged, one is liable only on damaging it a peruta's worth, but if it cannot be damaged, benefit alone is enough.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נתנה קטלא בצוארה, טבעת בידה, שתה בכוס של זהב",
+      "en": "Examples: wearing a gold chain or drinking from a gold cup is misuse on benefit alone, while wearing a robe, covering with a cloak or chopping with an ax is misuse only on damage; a living sin offering needs damage, a dead one only benefit.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מודה רבי עקיבא לחכמים בדבר שיש בו פגם. במאי קא מיפלגי",
+      "en": "A baraita says Rabbi Akiva agrees for things that can be damaged, so what is their dispute?",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "בלבוש מציעאה ומלמלא",
+      "en": "Rava: they agree about outer garments and garments next to the skin, which deteriorate; they differ about a middle garment and very fine cloth, which do not lose a peruta's worth in one wearing.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "נפש אחד היחיד, ואחד הנשיא, ואחד המשיח",
+      "en": "A baraita: the word 'anyone' means misuse applies equally to an individual, a king and an anointed High Priest, and the word for misuse means a deviation, as in the cases of an unfaithful wife and idolatry. It continues on 18b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Benefit from a consecrated item without damaging it",
+    "cols": [
+      "Rabbi Akiva",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Item that can be damaged (robe, ax)",
+        "cells": [
+          "Benefit worth a peruta is misuse (agrees as to outer and inner garments)",
+          "Misuse only on damage worth a peruta"
+        ]
+      },
+      {
+        "label": "Item that cannot be damaged (gold chain or cup)",
+        "cells": [
+          "Misuse on benefit",
+          "Misuse on benefit"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

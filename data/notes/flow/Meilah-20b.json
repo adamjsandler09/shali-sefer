@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 20b",
+  "summary": "The amud asks why giving liver instead of meat counts as deviating from the agent's mission, and links this to Rabbi Akiva's view on vows of vegetables, with Abaye answering that the agent simply did not consult. It then follows the baraita on a vow of meat to explain why bird meat counts as meat but fish does not, and ends with whether an agent who adds to his mission is still an agent.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מאן תנא דכל מילתא דמימלך עלה שליח תרתי מילי הויין",
+      "en": "The Mishnah treats meat and liver as different things; who holds that anything about which an agent would consult counts as a separate item?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דלא כרבי עקיבא, דתנן הנודר מן הירק",
+      "en": "Rav Hisda: not Rabbi Akiva, who forbids gourds to one who vowed off vegetables because an agent would consult about them.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבי עקיבא, מי לא בעי לאימלוכי",
+      "en": "Abaye: even Rabbi Akiva could agree, since the agent was liable not because liver is a different item but because he did not consult the owner; Rava agreed that Abaye spoke well.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא דפליג עליה דרבי עקיבא",
+      "en": "Who disagrees with Rabbi Akiva? Rabban Shimon ben Gamliel, who permits a person who vowed off meat to eat head, feet, windpipe, liver, heart and birds, and says innards are not meat.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא בבשר עופות",
+      "en": "The first Tanna counts bird meat as meat because an agent might say he found no animal meat and brought bird; but then he might say the same about fish.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ביום הקזה עסקינן, דלא אכיל איניש דגים",
+      "en": "Rav Pappa first says it is the day of bloodletting, when fish is avoided, but birds are also harmful then.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ביומא דכייבין ליה עיניה עסקינן",
+      "en": "Rav Pappa then says it speaks of a day when his eyes hurt, when fish is not eaten.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שמע מינה: מוסיף על שליחותו",
+      "en": "The Mishnah on the agent who says take two pieces seems to show that one who adds to his mission is still an agent.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דאמר שליח טול אחת מדעתו ואחת מדעתי",
+      "en": "Rav Sheshet: the agent told the guests to take one piece by the owner's wish and one by his own, so there is no proof.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

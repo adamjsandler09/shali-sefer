@@ -1,0 +1,99 @@
+{
+  "ref": "Meilah 19b",
+  "summary": "The amud covers Mishnayos on combining benefit and damage and on repeated misuse after misuse, which applies only to an animal and service vessels. The Gemara identifies the Mishnah with Rabbi Nechemyah and explains his reasoning. It then asks how Rabbi Yehuda HaNasi's rule differs from the first view, and a Mishnah on a stone or beam of the Temple begins.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נהנה כבחצי פרוטה ופגם כחצי פרוטה",
+      "en": "Mishnah: half a peruta of benefit and half a peruta of damage do not make misuse; one needs a peruta's worth of benefit and of damage from one item.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מועל אחר מועל במוקדשין אלא בהמה וכלי שרת בלבד",
+      "en": "Mishnah: misuse after misuse (a second person misusing what is already misused) applies only to an animal and service vessels, as with several people riding it, drinking from the gold cup or plucking the sin offering's wool; Rabbi Yehuda HaNasi says it applies to anything that cannot be redeemed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מתניתין רבי נחמיה היא",
+      "en": "The Mishnah follows Rabbi Nechemyah, since the first Tanna of the baraita says only an animal, being unredeemable, while vessels lose their sanctity through misuse.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דתנא קמא",
+      "en": "Why does the first Tanna limit it to an animal? Because the law of misuse is written about an animal, the guilt-offering ram.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אם אחרים מביא לקדושתן, הוא עצמו לא כל שכן",
+      "en": "Rabbi Nechemyah argues from reason: a service vessel makes things placed in it consecrated, so it itself must be subject to repeated misuse.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "היינו תנא קמא",
+      "en": "Rabbi Yehuda HaNasi's rule (anything not redeemable) seems the same as the first view; Rava: they differ about wood.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "עצים קרבן הן, וטעונין מלח, וטעונין תנופה",
+      "en": "A baraita: Rabbi Yehuda HaNasi holds that donated wood is an offering needing salt and waving, so it is subject to repeated misuse, unlike the first Tanna's view that it is only Temple-upkeep property.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "קדשי מזבח תמימין ונעשו בעלי מומין ועבר ושחטן",
+      "en": "Rav Pappa gives another difference: altar animals that became blemished and were slaughtered; Rabbi Yehuda HaNasi says they must be buried, being unredeemable, while the Rabbis say they are redeemed.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "נטל אבן או קורה של הקדש הרי זה לא מעל",
+      "en": "Mishnah: one who takes a consecrated stone or beam has not misused it, until he uses it.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Repeated misuse (misuse after misuse)",
+    "cols": [
+      "First Tanna (baraita)",
+      "Rabbi Nechemyah",
+      "Rabbi Yehuda HaNasi"
+    ],
+    "rows": [
+      {
+        "label": "Animal",
+        "cells": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Service vessels",
+        "cells": [
+          "No",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Other unredeemable items (e.g. wood)",
+        "cells": [
+          "No",
+          "Not stated",
+          "Yes"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

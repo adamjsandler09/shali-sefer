@@ -1,0 +1,93 @@
+{
+  "ref": "Meilah 13a",
+  "summary": "The amud completes the Mishnah on what is subject to misuse (items fit for the altar, for Temple upkeep, for neither), and on whether contents present at consecration are consecrated with the container. It then teaches that offspring may not nurse from consecrated or tithed mothers and that laborers and working animals may not eat Temple produce. The Gemara sources the nursing and ox rules and ends on Ravina's explanation of threshing in a consecrated field.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הקדיש בור מלא מים, אשפות מלאות זבל, שובך מלא יונים",
+      "en": "Mishnah: whether an item is fit only for Temple upkeep (a cistern of water), fit for neither (a dump of manure, a field of grass), or fit for the altar only (a dovecote of pigeons, a tree of fruit), one is liable for misusing it and its contents.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבל אם הקדיש בור ואחר כך נתמלא מים",
+      "en": "If the container was consecrated empty and filled later, one is liable for the container but not for what later came into it.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "המקדיש את השדה והאילן מועלין בהן ובגידולה",
+      "en": "Rabbi Yosei: for a field or tree consecrated empty, one is liable even for its later growth, because it is the growth of consecrated property.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ולד המעושרת לא ינק מן המעושרת",
+      "en": "Mishnah: an offspring born before its mother was tithed or consecrated may not nurse from her, though others stipulate that the milk is not consecrated; laborers may not eat Temple figs, nor a cow Temple vetch.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולד המעושרת לא ינק מן המעושרת. מנהני מילי",
+      "en": "Gemara: where are the rules about nursing from a tithed or consecrated mother derived?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אתיא העברה העברה מבכור",
+      "en": "Rav Achadvoi bar Ami: for a tithed animal, the word 'passing' links it to the firstborn, all of which is subject to misuse, so its milk is forbidden too; for a consecrated animal, the word 'its mother' links it to the firstborn in the same way.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא אמר רב אחדבוי בר אמי",
+      "en": "Why may a working cow not eat Temple vetch? (The laborer's rule is clear from the verse speaking of 'your neighbor's vineyard'.)",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לא תחסם שור בדישו, דישו שלך ולא דישו של הקדש",
+      "en": "The verse 'do not muzzle the ox in its treading' means your own treading, not that of consecrated produce, so the ox is muzzled there.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הדש קלעילין בשדה הקדש מעל",
+      "en": "One who threshes his own legumes in a consecrated field is liable for misuse, yet misuse requires something detached from the ground, and the field is the ground itself.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "שמע מינה אבקה מעלי לה",
+      "en": "Ravina: the field's dust benefits the legumes, and that dust is detached when threshed, so he misuses it.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Growth of an empty consecrated field or tree",
+    "cols": [
+      "Tanna Kamma",
+      "Rabbi Yosei"
+    ],
+    "rows": [
+      {
+        "label": "Field or tree consecrated empty, then grass or fruit grew",
+        "cells": [
+          "Liable for the field or tree only, not the growth",
+          "Liable for both, as growth of consecrated property"
+        ]
+      },
+      {
+        "label": "Container consecrated empty, later filled (cistern, dump, dovecote)",
+        "cells": [
+          "Liable for the container only",
+          "Not stated as disputed"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

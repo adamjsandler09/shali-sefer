@@ -1,0 +1,17 @@
+{
+  "tractate": "Meilah",
+  "perek": 5,
+  "name": "הנהנה מן ההקדש",
+  "terms": [
+    { "he": "פרוטה", "en": "Peruta", "explain": "The smallest coin, and the measure of benefit from consecrated property that makes one liable for misuse. Smaller amounts, such as half a peruta, add up only if they are combined within the rules of the perek." },
+    { "he": "פגם", "en": "Damage to the item's value", "explain": "Rabbi Akiva holds that benefit from consecrated property is misuse even if the item lost nothing. The Rabbis hold that for an item that wears down with use, such as a robe, one is liable only if he reduces its value by a peruta." },
+    { "he": "דבר שאין בו פגם", "en": "An item that is not damaged by use", "explain": "Items like a gold cup or ring do not lose value from one use, so the Rabbis agree that benefit alone is misuse. The Gemara discusses whether even gold is really never damaged." },
+    { "he": "נפש כי תמעל מעל", "en": "The verse on misuse", "explain": "The verse in Leviticus 5 that teaches the law of misuse and the guilt offering. The perek derives many rules from it, including that it applies to a king and a High Priest and means a deviation from the item's proper use." },
+    { "he": "גזרה שוה חטא חטא", "en": "Verbal link of sin to teruma", "explain": "Because the word 'sin' appears for both teruma and misuse, the law of misuse learns details from teruma: damage and benefit must be in one act, the item must be detached from the ground, and an agent's act counts for the sender." },
+    { "he": "מועל אחר מועל", "en": "Misuse after misuse", "explain": "Once someone misuses a consecrated item, can a second person misuse it again? Misuse takes the item out of its sanctity, so repeated misuse applies only where the item stays consecrated, such as an animal or service vessels." },
+    { "he": "קדושת הגוף וקדושת דמים", "en": "Inherent sanctity and sanctity of value", "explain": "An item consecrated for the altar itself has inherent sanctity, while one consecrated only so its price goes to the Temple has sanctity of value. This difference decides whether it can be redeemed and whether repeated misuse applies." },
+    { "he": "פדיון", "en": "Redemption", "explain": "Desacralizing a consecrated item by transferring its sanctity to money of equal value. Items that can be redeemed lose their sanctity after misuse, while unredeemable items remain sacred." },
+    { "he": "כלי שרת", "en": "Service vessels", "explain": "The sanctified vessels used in the Temple service. They stay sacred after use and make whatever is placed in them sacred." },
+    { "he": "מחובר ותלוש", "en": "Attached and detached", "explain": "Misuse applies only to consecrated property detached from the ground. The Gemara asks what happens when a detached item, such as a beam, becomes part of a built house." }
+  ]
+}

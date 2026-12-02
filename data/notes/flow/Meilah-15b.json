@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 15b",
+  "summary": "The amud covers items that join together to form a measure: the five parts of a burnt offering and six of a thanks offering, with a baraita corrected to speak about sprinkling the blood, and then the various kinds of teruma and the piggul and notar of different offerings. It begins a Mishnah on carcasses and repugnant creatures, whose explanation starts at the end of the amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "חמשה דברים בעולה מצטרפין זה עם זה",
+      "en": "Mishnah: five items of a burnt offering (meat, fat, flour, wine, oil) join together for the misuse and olive-bulk measures, and six for the thanks offering, adding its loaves.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מתני ליה רב הונא לרבא",
+      "en": "Rav Huna taught the Mishnah as 'five items in the world'; Rava objected that the thanks offering has six, and Rav Huna agreed to read it as 'in the burnt offering'.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "עולות ואימורים מצטרפין לכזית להעלותן בחוץ",
+      "en": "A baraita says burnt-offering meat and its fats join for an olive-bulk, to be liable for offering it outside and for piggul, notar and impurity.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "שלמים אמאי לא מחייב",
+      "en": "Peace offerings are different for offering outside, since their meat is not burned, but why not for piggul, notar and impurity, when the Mishnah says all piggul joins together?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אימא עולה ואימוריה מצטרפין זה עם זה לכזית ליזרק עליהן את הדם",
+      "en": "The baraita should read 'to sprinkle the blood': a burnt offering's meat and fats join to permit sprinkling, and only a valid sprinkling creates liability for piggul and notar. It follows Rabbi Yehoshua, who says that for other offerings an olive-bulk of meat or of fat is needed, but for a burnt offering the halves join since all of it is burned.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מנחה מאי עבידתיה? אמר רב פפא מנחת נסכים",
+      "en": "Rabbi Yehoshua also says that where only a meal offering remains the blood is not sprinkled; Rav Pappa explains this means a meal offering accompanying libations, when no meat of the animal remains.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "התרומה ותרומת מעשר ותרומת מעשר של דמאי והחלה והביכורים",
+      "en": "Mishnah: teruma, tithe teruma, demai tithe teruma, challah and first fruits join together to forbid a mixture and to require the added fifth; all piggul joins together and all notar joins together.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא כולהו איקרו תרומה",
+      "en": "The reason is that all are called teruma in the Torah: challah by 'you shall set apart challah as teruma', and first fruits by 'the offering of your hand'.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל הנבילות מצטרפין זו עם זו",
+      "en": "Mishnah: all carcasses join together for an olive-bulk, all repugnant creatures join together, and the eight creeping animals join for a lentil-bulk; the Gemara begins with a statement of Rav that continues on 16a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

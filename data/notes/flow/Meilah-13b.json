@@ -1,0 +1,100 @@
+{
+  "ref": "Meilah 13b",
+  "summary": "The amud teaches Mishnayos on roots and springs crossing from ordinary to consecrated land, the water for the Sukkot libation, willow branches for the altar, and nests in consecrated trees. The Gemara argues over how much of the libation water is consecrated, with Reish Lakish limiting it to three log and Rabbi Yochanan holding that all of it is, and continues into the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שרשי אילן של הדיוט הבאין בשל הקדש",
+      "en": "Mishnah: roots of an ordinary tree growing into consecrated land, and of a consecrated tree growing into ordinary land, are forbidden but carry no misuse liability; a spring flowing through consecrated land is the same, and water leaving that field may be used.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המים שבכד של זהב לא נהנין ולא מועלין",
+      "en": "Water in the golden jug for the Sukkot libation is forbidden but not subject to misuse; once placed in the service flask, one is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ערבה לא נהנין ולא מועלין",
+      "en": "Willow branches for the altar are forbidden but not subject to misuse before placement; Rabbi Elazar son of Rabbi Tzadok says the elders used them in their lulavim even before.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מועלין בכולן, אבל מועלין בשלש לוגין",
+      "en": "Reish Lakish first says that in the jug, one is not liable for the whole, but is liable for the three log needed for the libation.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והקתני סיפא נתנו לצלוחית מועלין בהן",
+      "en": "The Mishnah's second clause says water placed in the flask is subject to misuse, implying that the first clause means no liability even for three log, which contradicts Reish Lakish.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אי איתמר אסיפא איתמר",
+      "en": "Reish Lakish's statement refers to the flask clause: one is liable only if the flask holds exactly three log, but if it holds more, none of it is consecrated. Rabbi Yochanan holds that all of it is subject to misuse.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "למימרא דקסבר ריש לקיש יש שיעור למים",
+      "en": "Does Reish Lakish really hold that the water has a measure? Rabbi Eliezer (or Elazar) says one who pours Sukkot water outside the courtyard is liable, and Rabbi Yochanan says he follows Rabbi Akiva's reading of 'its libations' as including water.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "לטעמא דמנחם יודאפה קאמר",
+      "en": "Reish Lakish had asked that on that reading water should have the same three log measure as wine, which seems to mean he thinks water has no measure; the Gemara answers that he spoke only according to Rabbi Menachem Yodafa's explanation, while himself holding it has a measure.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הקן שבראש האילן של הקדש לא נהנין ולא מועלין",
+      "en": "Mishnah: a nest atop a consecrated tree is forbidden but not subject to misuse, and one in an idolatrous tree is knocked down with a pole.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המקדיש את החורש מועלין בכולו",
+      "en": "One who consecrates his forest is liable for misusing everything in it.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How much libation water is subject to misuse",
+    "cols": [
+      "Reish Lakish",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Flask holding exactly three log",
+        "cells": [
+          "Liable for misuse",
+          "Liable for misuse"
+        ]
+      },
+      {
+        "label": "Flask holding more than three log",
+        "cells": [
+          "No liability for any of it",
+          "Liable for all of it"
+        ]
+      },
+      {
+        "label": "Does water have a fixed measure?",
+        "cells": [
+          "Yes",
+          "No"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

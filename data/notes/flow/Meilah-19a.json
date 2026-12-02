@@ -1,0 +1,74 @@
+{
+  "ref": "Meilah 19a",
+  "summary": "The baraita on misuse finishes: misuse also applies when sacred money is moved to another sacred use that should have come from private funds. The Gemara then explains what each comparison (to the unfaithful wife, idolatry and teruma) teaches, asks whether gold can be damaged, and explains the Mishnah's sin offering as a blemished animal.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עד שיצא מן הקדש לחול",
+      "en": "Baraita (continuing from 18b): as with teruma, a non-priest is liable only on moving it out of holiness, one might say misuse is the same.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מן הקדש לקדש כגון לקח קיני זבים",
+      "en": "But there is also liability for moving funds from one sacred use to another, such as buying bird pairs for zavim, zavot or women after childbirth from the Temple treasury, which should be bought from private funds; the same for one's shekel, sin offering or guilt offering, where Rabbi Shimon says liability starts on spending and Rabbi Yehudah says on the sprinkling of the blood.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "פשיטא נפש כתיב",
+      "en": "Why teach that a king and a High Priest are included in 'anyone', when that is obvious?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ואשר יתן ממנו על זר",
+      "en": "Otherwise one might think they are not liable, since anointing oil is forbidden to a 'stranger' and they, anointed with it, are not strangers.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ואקשה רחמנא לסוטה ולעבודה זרה ולתרומה",
+      "en": "The Torah compared misuse to the unfaithful wife (benefit without damage is enough, as when a woman puts on a gold ring), to idolatry (for damageable items a change is needed, as in chopping with a consecrated ax), and to teruma (one who merely destroys it without benefit is exempt).",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ודהבא לאו בר איפגומי הוא",
+      "en": "Rav Kahana asks whether gold cannot be damaged, since the gold of Nun's daughter-in-law wore away; Rav Zevid answers that she was careless, and in any case gold does lose value over long periods.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מכדי אי בבהמה תמימה היינו כוס של זהב",
+      "en": "If a sin offering is unblemished, plucking its wool does not damage it, like a gold cup; so why does the Mishnah require damage?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "בבעלת מום עסקינן",
+      "en": "Rav Pappa: the Mishnah speaks of a blemished animal, which will be sold, so removing wool lowers its price.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Using sacred funds to pay a private obligation",
+    "cols": [
+      "Rabbi Shimon",
+      "Rabbi Yehudah"
+    ],
+    "rows": [
+      {
+        "label": "When misuse is complete (shekel, sin or guilt offering bought from sacred funds)",
+        "cells": [
+          "When the funds are spent",
+          "When the blood is sprinkled"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

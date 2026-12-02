@@ -1,0 +1,93 @@
+{
+  "ref": "Meilah 14a",
+  "summary": "Tied to the Mishnah's nest in an idolatrous tree, the amud opens with Rabbi Yochanan and Reish Lakish on an idol that broke by itself, and Reish Lakish tests Rabbi Yochanan from the nest Mishnah. It then moves to a Mishnah on wood bought by Temple treasurers, where Shmuel says that Temple building is done with ordinary materials which are consecrated only afterward; his reason continues on 14b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עבודה זרה שנשתברה מאליה",
+      "en": "Rabbi Yochanan says an idol that broke by itself is still forbidden, since no gentile nullified it; Reish Lakish says it is permitted, as its owner would have thought that a god that could not save itself cannot save him.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איתיביה ריש לקיש לרבי יוחנן הקן שבראש האילן",
+      "en": "Reish Lakish objects from the Mishnah that one may remove a nest from an idolatrous tree with a pole: surely the nest was built from branches that broke off the tree itself, yet it is allowed.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא, דאייתי עצים מעלמא",
+      "en": "Rabbi Yochanan: no, the bird brought the branches from elsewhere.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, אמאי של הקדש אין נהנין ואין מועלין",
+      "en": "If so, why does the Mishnah forbid the nest in a consecrated tree, which also would be made of outside branches?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "בגידולין הבאין לאחר מכאן, וקסבר אין מועלין בגידולין",
+      "en": "So the Mishnah must mean the nest is of the tree's own branches, which are later growth: the Tanna holds that growth of consecrated property is forbidden but not subject to misuse. This also explains why a pole is needed at the idolatrous tree.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לעולם דאייתי מעלמא, ומאי יתיז",
+      "en": "Rabbi Yochanan (reported by Rabbi Abbahu): the branches really came from elsewhere, and 'dislodge' means knocking off the chicks, since there is a risk one will climb the tree to take them.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אפרוחים כאן וכאן מותרין. ביצים כאן וכאן אסורין",
+      "en": "Rabbi Yaakov: chicks that can fly off are permitted in both cases, eggs are forbidden in both; Rav Ashi: chicks that still need their mother are like eggs.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הגזברים שלקחו עצים מועלין בעצים",
+      "en": "Mishnah: when the Temple treasurers buy wood, one is liable for misusing the wood but not its sawdust or fallen leaves.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בונין בחול ואחר כך מקדישין",
+      "en": "Shmuel: Temple building is done with ordinary materials, which are consecrated only after the work is done.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא מאן דמתנדב מעות מקדש להו",
+      "en": "What is the reason? Donated money is already consecrated, so paying it out to suppliers would cause misuse; the treasurer therefore says the money's sanctity takes effect on the finished building, after which the money is ordinary and can be paid to the workers.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "An idol that broke by itself",
+    "cols": [
+      "Rabbi Yochanan",
+      "Reish Lakish"
+    ],
+    "rows": [
+      {
+        "label": "Benefit from it",
+        "cells": [
+          "Forbidden",
+          "Permitted"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "No gentile nullified it",
+          "The owner would have given up on it"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

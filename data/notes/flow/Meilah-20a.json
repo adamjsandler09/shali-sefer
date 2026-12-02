@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 20a",
+  "summary": "The amud finishes perek 5 on when taking consecrated stones, beams or a peruta counts as misuse, including a house built with a consecrated beam. It then opens perek 6 with a Mishnah on an agent who does or does not carry out his mission, listing who is liable in each case.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בנאה בתוך ביתו",
+      "en": "Mishnah: taking a consecrated stone or beam is not misuse until he gives it to another (then he is liable), or builds it into his house and lives beneath it, with a peruta's worth of benefit; the same holds for a consecrated peruta, and one who gives it to a bathhouse attendant is liable even if he does not bathe.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכילתו ואכילת חברו",
+      "en": "One's eating or benefit and another's join together to a peruta even over a long time.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא הוא, ומאי שנא חבירו",
+      "en": "Why is he not liable when he takes it but is liable when he gives it? Shmuel: the Mishnah speaks of the Temple treasurer, who may hold sacred property so long as he does not give it away.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "למה לי עד שידור תחתיה",
+      "en": "Why wait until he lives under it, when changing the beam in building already makes misuse? Rav: he only placed it over a window without changing it.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "המשתחוה לבית אסרו",
+      "en": "This might support Rav's rule that bowing to a house forbids it, so a built-in item is treated as detached; Rav Acha son of Rav Ika answers that the Torah forbids any benefit visible to the eye.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "הדר בבית של הקדש כיון שנהנה ממנה מעל",
+      "en": "A baraita that one who lives in a consecrated house is liable; Reish Lakish limits it to one who consecrated the materials and then built.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הא פסיקא ליה, הא לא פסיקא ליה",
+      "en": "The baraita teaches the case of a cave house because there it is always exempt, whereas for a built house the answer varies.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "השליח שעשה שליחותו בעל הבית מעל",
+      "en": "Perek 6. Mishnah: if the agent did his mission, the homeowner is liable for misuse; if he did not, the agent is.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר לו תן בשר לאורחים, ונתן להם כבד",
+      "en": "Examples: giving liver instead of meat makes the agent liable; if told to give each a piece, the agent says take two and the guests take three, the owner is liable for the first, the agent for the second, and the guests for the third.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

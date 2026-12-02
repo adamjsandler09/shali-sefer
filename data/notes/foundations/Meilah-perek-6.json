@@ -1,0 +1,16 @@
+{
+  "tractate": "Meilah",
+  "perek": 6,
+  "name": "השליח שעשה שליחותו",
+  "terms": [
+    { "he": "שליח", "en": "Agent", "explain": "Someone sent to act for another. Normally the sender is responsible for what the agent does as instructed, but here the perek asks who is liable for misuse when an agent spends consecrated property." },
+    { "he": "אין שליח לדבר עבירה", "en": "No agent for a transgression", "explain": "In most areas of law, a person who carries out another's command to sin is liable himself, not the sender. Misuse is an exception: if the agent does as told, the one who sent him is liable." },
+    { "he": "עשה שליחותו", "en": "Did his mission", "explain": "When the agent follows the sender's instructions the sender is liable for misuse. When he deviates, he stops being an agent and becomes liable himself, so the Mishnah looks closely at what counts as deviating." },
+    { "he": "דברים שבלב אינם דברים", "en": "Thoughts in the heart are not binding", "explain": "A person's unspoken intent has no legal effect. So an owner cannot escape liability by saying he meant a different place or item than the one he named to the agent." },
+    { "he": "חרש שוטה וקטן", "en": "Deaf-mute, imbecile and minor", "explain": "People who lack legal competence and cannot normally be agents. The Mishnah has the owner liable if they carry out his errand, and the Gemara explains this by comparing them to other cases in which something acts in the owner's interest." },
+    { "he": "נזכר", "en": "Remembered that it was consecrated", "explain": "Misuse requires an unwitting act. Once the owner remembers that the coin is consecrated, spending it is no longer unwitting for him, and the liability falls on the storekeeper or the recipient." },
+    { "he": "מחולל", "en": "Desacralized", "explain": "One may redeem a consecrated coin by declaring its sanctity transferred to another coin or an object of equal value, so that the money spent is ordinary. The Mishnah teaches this as the way to avoid the storekeeper's liability." },
+    { "he": "חנווני ושולחני", "en": "Storekeeper and money changer", "explain": "A money changer may use deposited coins that are loose, so he is liable for misuse only if the coins were bound. A homeowner may not use deposits at all, and Rabbi Meir and Rabbi Yehudah dispute which one a storekeeper resembles." },
+    { "he": "כיס", "en": "The purse case", "explain": "Where a consecrated coin falls among many ordinary coins, Rabbi Akiva says that spending the first one makes him liable, and the Rabbis say that only spending all of them does. The Gemara explains the difference in wording that makes Rabbi Akiva agree with the Rabbis in one case." }
+  ]
+}

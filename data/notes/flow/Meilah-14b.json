@@ -1,0 +1,43 @@
+{
+  "ref": "Meilah 14b",
+  "summary": "The amud tests Shmuel's rule that Temple repairs are built with ordinary materials against the Mishnah in Shekalim on leftover incense, and Rav Pappa gives a reason for building with ordinary materials: workers might sit on consecrated stones. His reason is then challenged from the Mishnah on the treasurers' wood, and the tractate's third perek ends.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מיתיבי מותר הקטרת מה היו עושין בו",
+      "en": "A Mishnah in Shekalim says that leftover incense was set aside as the artisans' wages, redeemed for money, given to them, and bought back with the new shekels; against Shmuel, why not transfer its sanctity to the finished building?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דלא איכא בנין. והא מעות האומנין קתני",
+      "en": "There was no building under way, and when the objection is raised that artisans' wages imply building, the answer is that there was no building worth the incense's value.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הקדש שוה מנה שחיללו על שוה פרוטה מחולל",
+      "en": "Shmuel himself says that consecrated property worth a hundred, redeemed for a peruta's worth, is redeemed; the answer is that this applies only after the fact, not at the outset.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא נתנה תורה למלאכי השרת",
+      "en": "Rav Pappa gives Shmuel's reason: the Torah was not given to angels, so a worker may sit on the stones, and if they were already consecrated, he would misuse them.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הגזברין שלקחו את העצים מועלין בהן",
+      "en": "The Mishnah says that one is liable for misusing wood the treasurers bought, so why not build with ordinary wood to avoid the same concern about sitting on it?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אי בעצים דמכאן ואילך הכי נמי",
+      "en": "Rav Pappa: for wood bought for future use that would indeed be so, but the Mishnah speaks of wood for use that very day, where no one will sit on it. The perek closes here.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

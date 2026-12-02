@@ -1,0 +1,55 @@
+{
+  "ref": "Meilah 15a",
+  "summary": "The fourth perek opens with a Mishnah on which sacred items join together to make the peruta measure for misuse. The Gemara explains why the Mishnah divides its clauses, then records Rabbi Yannai's view that by Torah law misuse applies only to Temple-upkeep property and burnt offerings, and tests that against several Mishnayos. It ends by recasting his view so that altar offerings are subject to misuse by Torah law, from other verses.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "קדשי מזבח מצטרפין זה עם זה למעילה",
+      "en": "Mishnah: altar offerings join together for the misuse measure and for the olive-bulk of piggul, notar and impurity; Temple-upkeep items join together; and altar and upkeep items join with each other for misuse.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קדשי מזבח עם קדשי מזבח מיבעיא",
+      "en": "If altar and upkeep property join, it is obvious that altar items join each other; why does the Mishnah say it?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דקתני עלה לחייב עליהן משום פיגול נותר וטמא",
+      "en": "The first clause adds piggul, notar and impurity, which apply only to altar offerings, so it is separated from the later clause.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אין חייבין משום מעילה אלא על קדשי בדק הבית ועולה בלבד",
+      "en": "Rabbi Yannai: liability for misuse applies only to Temple-upkeep items and the burnt offering, since 'the sacred items of the Lord' means those wholly the Lord's, not offerings that have a share for the Kohanim or the owners.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תנן קדשי מזבח מצטרפין זה עם זה למעילה",
+      "en": "Our Mishnah, the Mishnah on offerings of the most sacred order slaughtered in the south, and the Mishnah on a dead sin offering all speak of misuse for altar offerings; the Gemara answers that these are rabbinic.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "כל חלב לה׳ לרבות אימורי קדשים קלים למעילה",
+      "en": "A baraita of Rabbi Yehudah HaNasi derives from 'all the fat is the Lord's' that portions of lesser offerings are subject to misuse, which looks like Torah law; the answer is that the verse is only a support.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "קדשים שמתו יצאו מידי מעילה דבר תורה",
+      "en": "Rabbi Yochanan's rule that dead sacrifices leave Torah misuse must concern altar offerings, since upkeep property stays subject to misuse even if dead; that would mean altar offerings are subject to misuse by Torah law.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מהאי קרא קדשי בדק הבית שמעין מינה",
+      "en": "Rabbi Yannai's school: that verse teaches only the law for Temple-upkeep items, while altar offerings are subject to misuse by Torah law from other verses, 'if a man eat of the sacred items' or 'all the fat is the Lord's'.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

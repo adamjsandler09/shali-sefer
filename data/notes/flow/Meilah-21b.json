@@ -1,0 +1,81 @@
+{
+  "ref": "Meilah 21b",
+  "summary": "The amud finishes the robe case and asks whether it teaches that an agent who partly carries out a mission still binds the owner, with Rabbi Yehudah's view explained. It then gives Mishnayos on consecrated money left with a money changer, homeowner or storekeeper, and on a consecrated peruta in a purse, where Rabbi Akiva and the Rabbis differ and Rabbi Yochanan answers three challenges from Reish Lakish.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "והלך והביא לו בשלשה חלוק ובשלשה טלית",
+      "en": "Mishnah: given a gold dinar to buy a robe, the agent buys a robe for three sela and a cloak for three; both are liable, but Rabbi Yehudah says the owner is not, since he wanted a large robe.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן דאמר לשלוחו זיל זבן לי כורא דארעא",
+      "en": "The Gemara draws from this an answer to a question in Ketubot: if an agent was told to buy a kor of land and bought only half, the buyer acquires it. Others say the Mishnah is not proof, since the robe was worth six sela and the owner got what he wanted.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אימא סיפא רבי יהודה אומר בעל הבית לא מעל",
+      "en": "But Rabbi Yehudah says the robe was small and poor, so the owner did not get exactly what he asked; the answer is that he could have got a finer robe for the full dinar.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מודה רבי יהודה בקטנית ששניהם מעלו",
+      "en": "Supported by a baraita that Rabbi Yehudah agrees for legumes that both are liable, since a small and a large amount are sold at fixed prices, and Rav Pappa explains it refers to places where they sell by the container.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המפקיד מעות אצל שולחני אם צרורין לא ישתמש בהן",
+      "en": "Mishnah: consecrated money deposited with a money changer is safe to use if loose and misuse if he spends it when it is bound; with a homeowner, never usable; Rabbi Meir says the storekeeper is like a homeowner, Rabbi Yehudah says like a money changer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נפלה פרוטה של הקדש בתוך כיסו",
+      "en": "If a consecrated peruta fell into his purse, Rabbi Akiva says he is liable when he spends the first coin; the Rabbis say only when he spends the whole purse. Rabbi Akiva agrees with the Rabbis where he said 'a peruta from this purse is consecrated'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי שנא רישא ומאי שנא סיפא",
+      "en": "Reish Lakish asks Rabbi Yochanan why the two clauses differ; Rabbi Yochanan: in the second he said the purse should not be free of consecration, meaning the last coin.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "האומר אחד משווריי הקדש היו לו שנים הגדול שבהן הקדש",
+      "en": "Reish Lakish also raises the Mishnah on 'one of my bulls', where the larger is consecrated, and Rabbi Yochanan gives the same answer.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A consecrated peruta fell into a purse",
+    "cols": [
+      "Rabbi Akiva",
+      "The Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "A consecrated peruta fell into the purse, or he said one peruta in this purse is consecrated",
+        "cells": [
+          "Liable once he spends the first coin",
+          "Liable only once he spends the whole purse"
+        ]
+      },
+      {
+        "label": "He said a peruta from this purse is consecrated",
+        "cells": [
+          "Liable only once he spends the whole purse",
+          "Liable only once he spends the whole purse"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ref": "Meilah 17a",
+  "summary": "Rava answers Rav Adda bar Ahava, then the Mishnah gives Rabbi Yehoshua's rule that items join together only when both their impurity and their measure are equal. The Gemara discusses whether blood and flesh of creeping animals from different animals join, and then, because Rabbi Shimon bar Yochai sourced the impurity of creeping animals' blood, tells how Rabbi Reuven ben Isterobeli tricked the Roman government into cancelling decrees, continuing on 17b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כי קא מקיש רחמנא לבל תשקצו, אבל לשיעורין לא",
+      "en": "Rava answers Rav Adda: the Torah links animals and creeping animals only for the prohibition 'do not make yourselves detestable', not for the measures, so there is no split in the measure of animal carcasses.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם השרץ והבשר מצטרפין זה עם זה",
+      "en": "Mishnah: blood and flesh of a creeping animal join together; Rabbi Yehoshua's rule is that things join only when their impurity and their measure are both the same, as with two creeping animals or two carcasses.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טומאתו ולא שיעורו, שיעורו ולא טומאתו",
+      "en": "Items equal in impurity but not measure (a creeping animal and a carcass), or equal in measure but not impurity (a corpse and a carcass), do not join.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חנין אמר רב זעירא",
+      "en": "Rav Zeira: blood and flesh join only if they come from the same animal.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הטמאין מלמד שהן מצטרפין, ואפילו שרץ ושרץ",
+      "en": "Rabbi Yosei bar Rabbi Chanina brings a baraita deriving from the plural 'the impure ones' that creeping animals join even if from different animals or kinds.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כאן בכולו, כאן במקצתו",
+      "en": "Rav Yosef: the baraita speaks of a whole animal, whose parts join because of its significance, while Rav Zeira speaks of parts of an animal. This is proved from a baraita on a quarter-log of corpse blood that spilled on a slope, where covering all of it makes one impure but covering part does not.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מנין לדם שרצים שהוא טמא",
+      "en": "In Rome, Rabbi Matya ben Charash asks Rabbi Shimon bar Yochai where we learn that the blood of creeping animals is impure; the answer is 'these are the impure for you'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תלמוד ערוך בפיו של רבי אלעזר בר רבי יוסי",
+      "en": "Rabbi Matya says the teaching came from Rabbi Elazar bar Rabbi Yosei, and explains how the government once decreed against Shabbat, circumcision and family purity.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "מי שיש לו אויב, יעני או יעשיר",
+      "en": "Rabbi Reuven ben Isterobeli, disguised as a gentile, argued that if they want the Jews poor, weak and few, then let them rest on Shabbat, circumcise at eight days, and avoid marital relations in niddah, and the decrees were cancelled.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הכירו בו שהוא יהודי, החזירום",
+      "en": "The Romans recognized he was a Jew and reinstated the decrees, so the Sages asked who would go to cancel them; the story continues on 17b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

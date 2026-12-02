@@ -1,0 +1,61 @@
+{
+  "ref": "Meilah 21a",
+  "summary": "The amud finishes Rav Sheshet's reading of the added-pieces case, then gives Mishnayos on an agent who brings from the wrong place, on agents who are not competent (deaf-mute, imbecile, minor), and on a homeowner who remembers the money is consecrated. The Gemara explains why unspoken intent counts for nothing and why incompetent agents still make the owner liable. The amud ends in the middle of a Mishnah about spending a peruta on lamps, wicks, an etrog or a robe.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עקר שליח שליחותיה דבעל הבית ולא למעול",
+      "en": "Rav Sheshet adds that the Mishnah must teach that the homeowner is liable for the first piece, lest one think the agent's addition cancelled the agency.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הבא לי מן החלון או מן הדלוסקמא והביא לו",
+      "en": "Mishnah: if the agent brings from the place named, the owner is liable even if he says he meant the other place; if the agent brings from the other place, the agent is liable.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דברים שבלב אינם דברים",
+      "en": "The point is that unspoken thoughts are of no legal weight.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שלח ביד חרש שוטה וקטן",
+      "en": "Mishnah: if the owner sends consecrated money with a deaf-mute, imbecile or minor and they do as told, he is liable; if not, the storekeeper is liable.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא לאו בני שליחותא נינהו",
+      "en": "They cannot be agents, so why is the owner liable? Rabbi Elazar: they are treated like the vat of olives, whose moisture counts as wanted since it helps the owner; Rabbi Yochanan: like a monkey or elephant carrying an eiruv, where the agency is still performed.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "שלח ביד פקח ונזכר עד שלא הגיע אצל חנווני",
+      "en": "Mishnah: if the owner sent it with a competent person and remembered before it reached the storekeeper, the storekeeper is liable when he spends it, and the owner can desacralize the peruta by saying it is redeemed on another coin or object.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נזכר בעל הבית ולא נזכר שליח השליח מעל",
+      "en": "A baraita says that if only the owner remembers the agent is liable, and the storekeeper only if both remember; Rav Sheshet: the Mishnah too speaks of both remembering.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר לו הבא לי בחציה נרות ובחציה פתילות",
+      "en": "Mishnah: told to buy lamps with half a peruta and wicks with the other half, an agent who spends it all on one makes neither liable, each having done only half.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר לו לך והבא לי אתרוג",
+      "en": "Given two perutot to buy an etrog and buying an etrog and a pomegranate, both are liable; Rabbi Yehudah says the owner is not, since he wanted a large etrog. The case of the gold dinar and the robe begins and continues on 21b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

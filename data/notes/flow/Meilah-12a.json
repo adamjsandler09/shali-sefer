@@ -1,0 +1,105 @@
+{
+  "ref": "Meilah 12a",
+  "summary": "The amud first finishes sourcing the rule that the ashes of the inner altar and of the Candelabrum are also subject to misuse, then opens a Mishnah in which Rabbi Shimon disagrees about unripe doves. The Gemara explains both views, and Ulla and Rav Hisda argue over whether dead sacrifices stay subject to misuse, ending on a challenge from blood that is resolved on the next amud.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מזבח הפנימי מנלן",
+      "en": "Having shown from 'beside the altar' that ashes of the outer altar are subject to misuse, the Gemara asks where we learn this for the ashes of the inner altar.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "והסיר את מראתו בנצתה",
+      "en": "Rabbi Elazar: the verse about the bird burnt offering, 'in the place of the ashes,' is not needed for the outer altar, so it applies to the inner altar's ashes.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אידי ואידי במזבח החיצון, ולקבוע לו מקום",
+      "en": "Perhaps both verses speak of the outer altar and the second only fixes the place, the east side.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מאי הדשן דאפילו מזבח הפנימי",
+      "en": "If it only fixed the place the verse could have said just 'beside the altar'; the extra words 'the place of the ashes' include even the inner altar. The definite article in 'the ashes' likewise includes the Candelabrum's ashes.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "תורין שלא הגיע זמנן מועלין בהן",
+      "en": "Mishnah: Rabbi Shimon says that doves not yet old enough for sacrifice are subject to misuse, while pigeons past their time are forbidden to use but one who benefits is not liable.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כל הראוי לאחר זמן והקדישו בתוך זמנו",
+      "en": "Rabbi Shimon's reason is his own teaching: an animal fit for sacrifice later, consecrated before its time, is treated as consecrated, though slaughtering it outside brings only a prohibition and no karet.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אלא רבנן מאי שנא ממחוסר זמן",
+      "en": "How do the Rabbis, who say unripe doves are not subject to misuse, differ from an animal not yet old enough, which can be consecrated?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כיון דאין מום פוסל בעופות אין לעופות פדיון",
+      "en": "An under-age animal can be consecrated as a blemished one can, because it can be redeemed; birds are never disqualified by a blemish, so they have no redemption and the comparison fails.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "קדשים שמתו יצאו מידי מעילה דבר תורה",
+      "en": "Ulla in the name of Rabbi Yochanan: sacrifices that died are out of the law of misuse by Torah law, since they are no longer fit for the altar.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וכי קדושה שבהן להיכן הלכה",
+      "en": "Rav Hisda objects: where did their sanctity go? Ulla answers that the Mishnah's pigeons past their time raise the same difficulty.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "מודינא לך דאיכא מעילה מדרבנן",
+      "en": "Rav Hisda concedes that misuse applies only by rabbinic law, but asks how something not subject to misuse at first can become subject to it later.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "דם בתחלה אין מועלין בו",
+      "en": "Blood is such a case: at first it is not subject to misuse, but once it flows out to the Kidron stream one is liable. The Sages begin to reply that blood is subject to misuse from the start, and the answer continues on 12b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Doves not yet fit and pigeons past their time",
+    "cols": [
+      "Tanna Kamma (Rabbis)",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Doves not yet fit (too young)",
+        "cells": [
+          "Forbidden to use; no liability for misuse",
+          "Liable for misuse"
+        ]
+      },
+      {
+        "label": "Pigeons past their time",
+        "cells": [
+          "Forbidden to use; no liability for misuse",
+          "Forbidden to use; no liability for misuse"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

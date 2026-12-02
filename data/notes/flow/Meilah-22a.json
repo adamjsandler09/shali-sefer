@@ -1,0 +1,37 @@
+{
+  "ref": "Meilah 22a",
+  "summary": "The last amud of Meilah gives Rav Pappa's version of Reish Lakish's challenge from the Mishnah in Demai on wine bought from Samaritans, where designating portions to be separated later is permitted by Rabbi Meir but forbidden by others. Rabbi Yochanan gives the same answer as before, that the Mishnah's second clause refers to a man who said his purse would not be free of consecration. The tractate ends.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "כיסין אלוגין רמא ליה",
+      "en": "Rav Pappa reports a third version of Reish Lakish's challenge, from the Mishnah in Demai on one who buys wine from Samaritans.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שני לוגין שאני עתיד להפריש הרי הן תרומה",
+      "en": "That Mishnah: he declares that the teruma and tithes that he will separate later are already set aside, and may then drink at once, according to Rabbi Meir.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "רבי יהודה ורבי יוסי ורבי שמעון אוסרים",
+      "en": "Rabbis Yehudah, Yosei and Shimon forbid this, since the portions are not yet known; the challenge is that in the purse case too, each coin might be the consecrated one, yet the Rabbis wait until the last.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "באומר לא יפטר כיס זה מן ההקדש",
+      "en": "Rabbi Yochanan gives the same answer: the Mishnah's second clause speaks of one who said the purse will not be exempt from consecration, meaning the last coin.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הדרן עלך השליח שעשה שליחותו וסליקא לה מסכת מעילה",
+      "en": "With this, the sixth perek and Tractate Meilah are complete.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

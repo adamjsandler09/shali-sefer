@@ -1,0 +1,49 @@
+{
+  "ref": "Meilah 16b",
+  "summary": "The amud concerns the measure for lashes for eating creeping animals. Rav says an olive-bulk, but a baraita derives a lentil-bulk from the verse in Leviticus 20, and the Gemara resolves this between dead and living creatures and between the eight named creatures and others. The amud ends with Rav Adda bar Ahava objecting to Rava's resolution from the case of animal carcasses.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אכילת שרצים לוקה עליו בכזית",
+      "en": "Rav: one is flogged for eating an olive-bulk of creeping animals, since the Torah's word for them is 'eating'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "פתח הכתוב באכילה, וסיים בטומאה",
+      "en": "A baraita taught before Rabbi Yochanan learns from the verse that begins with eating and ends with impurity that eating is measured like impurity, a lentil-bulk, and Rabbi Yochanan praised it.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כאן במיתתן, כאן בחייהן",
+      "en": "The baraita speaks of dead creatures, which carry impurity, and Rav speaks of living ones, which do not.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והא רב אמתניתין קאי, ומתניתין כל השרצים קתני",
+      "en": "Abaye: Rav was explaining the Mishnah, which includes dead creatures; Rav Yosef replies that this deduction is Abaye's own and Rav was simply stating a halakha.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "האיברין אין להן שיעור, אפילו פחות מכזית נבלה",
+      "en": "A Mishnah in Oholot says whole limbs impart impurity even below the measure; Rabbi Yochanan says that for lashes an olive-bulk is needed, which seems to contradict the lentil measure.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "במובדלין דבר הכתוב",
+      "en": "Rava: Rabbi Yochanan's lentil-bulk applies only to the eight creeping animals named and set apart in the Torah, while others need an olive-bulk.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "בהמה נמי ליפלגי בין מובדלת לשאינה מובדלת",
+      "en": "Rav Adda bar Ahava objects: the same distinction should then apply to animals, so that a kosher animal's carcass, set apart as permitted, would carry impurity at an olive-bulk and a non-kosher one at a larger measure.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}
