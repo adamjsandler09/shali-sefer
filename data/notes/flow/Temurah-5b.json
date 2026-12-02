@@ -1,0 +1,15 @@
+{
+  "ref": "Temurah 5b",
+  "summary": "The Gemara continues testing Abaye's and Rava's positions against more cases where a forbidden act does or does not take effect: the devoted item, substitution, the firstborn and animal tithe, terumah before first fruits, a widow marrying the High Priest, and blemished or unblemished consecrated animals. Each time one Amora gives a verse-based explanation for why that case is an exception. It continues on 6a.",
+  "steps": [
+    { "type": "a", "he": "ולרבא, האי הוא למעוטי בכור", "en": "Rava uses 'is most holy' to exclude a firstborn from the ban on sale, which can in fact be sold, while the animal tithe cannot.", "refTo": null },
+    { "type": "c", "he": "והרי תמורה, דאמר רחמנא", "en": "Substitution is forbidden but the Mishnah says it takes effect, which seems to refute Rava.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא", "en": "Rava says 'both it and its substitute shall be holy' makes it an exception; Abaye needs the phrase to say both animals become holy and not just the substitute.", "refTo": 2 },
+    { "type": "c", "he": "והרי בכור, דאמר רחמנא", "en": "A firstborn cannot be redeemed even if someone tries, which seems to refute Abaye; Abaye answers from 'they are holy', and Rava says that phrase teaches that the substitute of a firstborn is not offered.", "refTo": null },
+    { "type": "c", "he": "והרי מעשר, דאמר רחמנא", "en": "The animal tithe also cannot be redeemed, against Abaye; he says it is learned from the firstborn by a verbal analogy.", "refTo": null },
+    { "type": "c", "he": "הרי הקדימה תרומה לביכורים", "en": "Terumah separated before the first fruits stands, against Rava; Rava says 'from all your tithes you shall separate' makes it effective, and Abaye uses the verse for another law.", "refTo": null },
+    { "type": "c", "he": "והרי אלמנה לכהן גדול", "en": "A widow married to a High Priest: the marriage is valid and the child is only profaned, which seems to refute Rava; he answers from 'he shall not profane his seed'.", "refTo": null },
+    { "type": "c", "he": "והרי הקדיש בעלי מומין למזבח", "en": "A person who consecrates blemished animals for the altar makes them holy, against Rava; he answers from 'for a vow it shall not be accepted', and Abaye says that clause would otherwise permit it.", "refTo": null }
+  ],
+  "machlokes": null
+}

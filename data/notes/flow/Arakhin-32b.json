@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 32b",
+  "summary": "The Gemara explains the list of walled cities, then asks how a house in Jerusalem can be sold outright when the Gemara says it cannot. It takes up Rabbi Yishmael son of Rabbi Yosei's reason for naming these cities, whether the first sanctification of the land lasted, and how Ezra's generation counted Sabbatical and Jubilee years when the Jubilee was cancelled after the exile of Reuven, Gad and half of Menashe.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עד גמלא בגליל עד גדוד בעבר הירדן",
+      "en": "Abaye reads the list as 'until Gamla in the Galilee' and 'until Gedod across the Jordan', meaning all towns up to those; Rava says it only excludes other places called Gamla or Gedod.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וירושלים מי מיחלט בה",
+      "en": "Can a house in Jerusalem become final for a buyer, when a baraita lists ten matters of Jerusalem including that a house there is not sold outright?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כירושלים דמוקפת חומה מימות יהושע בן נון",
+      "en": "Rabbi Yochanan: the Mishnah means a city like Jerusalem that was walled since Joshua; Rav Ashi says there were two Jerusalems, as there were two Kedeshes.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "למה מנו חכמים את אלו",
+      "en": "Rabbi Yishmael son of Rabbi Yosei: the Sages named these cities because the returning exiles found and sanctified them, while the earlier ones lapsed, since the first sanctification lasted only for its time.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורמינהי אמר רבי ישמעאל ברבי יוסי וכי אלו בלבד היו",
+      "en": "A contradicting baraita of the same teacher says these were not the only walled cities, and any city one has a tradition about is included, since the first sanctification lasted forever.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "תרי תנאי ואליבא דרבי ישמעאל",
+      "en": "Either two tannaim disagree on Rabbi Yishmael's view, or one of the baraitot is by Rabbi Elazar bar Yosei, who reads 'which has a wall' to include a city that once had one.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דמאן דאמר קדושה ראשונה קידשה לשעתה",
+      "en": "What is the reason for the view that the first sanctification lasted only for its time? The verse compares the return in Ezra's day to Joshua's day, as when it says they had not lived in booths since Joshua, so that they too counted Sabbatical and Jubilee years and sanctified walled cities.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והא כתיב אשר ירשו אבותיך וירשתה",
+      "en": "The other side reads the verse as sanctified by the exile's prayer against idolatry and says Joshua is criticized for not praying for it himself; the verse about the fathers' possession is read as 'since they inherited, you inherit'.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ומי מנו שמיטין ויובלות",
+      "en": "Did Ezra's generation count Sabbatical and Jubilee years, since the Jubilee was cancelled once Reuven, Gad and half of Menashe were exiled?",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "מנו יובלות לקדש שמיטין",
+      "en": "A baraita says the Jubilee applies only when all its inhabitants live in their proper place, and Rav Nachman bar Yitzchak answers that they counted Jubilee years to sanctify the Sabbatical years.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Did the first sanctification of the land last?",
+    "cols": ["Sanctified only for its time", "Sanctified for all time"],
+    "rows": [
+      { "label": "Old walled cities", "cells": ["Lapsed; only cities found by the returning exiles count", "Any city with a tradition of a Joshua-era wall counts"] },
+      { "label": "Ezra's return", "cells": ["Resanctified the land, like Joshua", "No new sanctification needed"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

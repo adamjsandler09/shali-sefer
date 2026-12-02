@@ -1,0 +1,16 @@
+{
+  "ref": "Temurah 2b",
+  "summary": "The amud finishes Rabbi Meir's reasoning that an inheritor can substitute, and the verse that includes women. It then turns to Rami bar Chama's open questions: can a minor, and can a gentile, make a substitution? A baraita on gentiles' offerings is brought, and the amud continues onto 3a.",
+  "steps": [
+    { "type": "n", "he": "ויליף סוף הקדש מתחילת הקדש", "en": "Rabbi Meir learns the reverse of Rabbi Yehuda: since an inheritor can substitute at the start of consecration, he can also lay hands at its end.", "refTo": null },
+    { "type": "q", "he": "רבי יהודה, האי ואם המר ימיר מאי עביד ליה", "en": "If Rabbi Yehuda does not read 'hamer yamir' as including the inheritor, what does he learn from it? He learns that a woman can substitute; Rabbi Meir learns that from the extra 'and' in 've-im'.", "refTo": 1 },
+    { "type": "c", "he": "הא לא רבייה קרא", "en": "Without a verse, one might think a woman is not flogged for substituting; but the general rule makes women equal to men in all punishments.", "refTo": 2 },
+    { "type": "a", "he": "איצטריך, מהו דתימא", "en": "The verse is needed because that equality applies only where a punishment is the same for individuals and for the public, and a community or partners cannot substitute.", "refTo": 3 },
+    { "type": "q", "he": "קטן מהו שימיר", "en": "Rami bar Chama asks whether a minor who is old enough to make valid vows can substitute, since his consecration is valid but he is not subject to punishment.", "refTo": null },
+    { "type": "q", "he": "גוי מהו שימיר", "en": "And if a minor can, can a gentile, whose consecration is valid but who is not subject to the punishment?", "refTo": 5 },
+    { "type": "p", "he": "קדשי גוים לא נהנין ולא מועלין", "en": "Rava brings a baraita on gentiles' consecrated animals that says they cannot make a substitute, which seems to settle the question.", "refTo": 6 },
+    { "type": "a", "he": "בהקדיש גוי ומתכפר בישראל", "en": "Rami bar Chama says the baraita is about a gentile consecrating for his own atonement; his question is when a gentile consecrates on behalf of a Jew, whether we follow the one consecrating or the one atoning.", "refTo": 7 },
+    { "type": "c", "he": "תיפשוט ליה מדרבי אבהו", "en": "Rabbi Abbahu in Rabbi Yochanan's name says the one atoning is the one who substitutes (and one who separates terumah for another gets the choice of recipient), which seems to solve the question; this is answered on 3a.", "refTo": 8 }
+  ],
+  "machlokes": null
+}

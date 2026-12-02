@@ -1,0 +1,22 @@
+{
+  "ref": "Temurah 4a",
+  "summary": "The amud finishes the question of cursing another by God's name (the verses about cursing the deaf and fearing God), then turns to the other exception on Rabbi Yosei ben Chanina's list: one who separates terumah before first fruits. It tries to work out from other statements whether he or Rabbi Elazar held that this earns lashes. The discussion continues on 4b.",
+  "steps": [
+    { "type": "a", "he": "לא מצית אמרת, דכתיב לא תקלל חרש", "en": "The verse is about cursing another by God's name, since 'do not curse the deaf' supplies the warning for that case, while no warning would exist for pronouncing God's name in vain.", "refTo": null },
+    { "type": "c", "he": "אלמה לא? והכתיב", "en": "The Gemara says a warning for uttering the Name in vain does exist: 'You shall fear the Lord your God'; the answer is that this is only a positive command, which carries no lashes.", "refTo": 1 },
+    { "type": "n", "he": "אף המקדים תרומה לביכורים", "en": "Rabbi Yosei ben Chanina adds one who separates terumah before first fruits, learned from 'do not delay your fullness and your flow' (first fruits first, then terumah).", "refTo": null },
+    { "type": "q", "he": "הקדים תרומה לביכורים, רבי אלעזר ורבי יוסי ברבי חנינא", "en": "One of Rabbi Elazar and Rabbi Yosei ben Chanina says there are lashes for this and the other says there are not; which is which?", "refTo": 3 },
+    { "type": "p", "he": "תסתיים דרבי יוסי ברבי חנינא הוא דאמר לוקה", "en": "It seems to be Rabbi Yosei ben Chanina who says lashes, since he included it on the list of lashes.", "refTo": 4 },
+    { "type": "c", "he": "אדרבה, תסתיים דרבי אלעזר הוא דאמר לוקה", "en": "On the contrary, a Mishnah in Demai and Rabbi Elazar's ruling there, that one is flogged for taking second tithe of one basket before first tithe of the other, suggests Rabbi Elazar is the one for lashes.", "refTo": 5 },
+    { "type": "c", "he": "לימא קשיא דרבי יוסי ברבי חנינא אדרבי יוסי ברבי חנינא", "en": "If so, Rabbi Yosei ben Chanina says no lashes, and his own statement 'also one who separates terumah before first fruits' seems to contradict that.", "refTo": 6 },
+    { "type": "a", "he": "לא, רבי יוסי ברבי חנינא", "en": "No: his statement was about the exemption for a prohibition with no action; he meant 'they said in his name' that even this case is exempt. Continues on 4b.", "refTo": 7 }
+  ],
+  "machlokes": {
+    "title": "Terumah before first fruits",
+    "cols": ["Rabbi Elazar", "Rabbi Yosei ben Chanina"],
+    "rows": [
+      { "label": "Lashes for separating terumah before first fruits", "cells": ["Yes, according to the first proof", "No, according to that proof"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "ref": "Temurah 3a",
+  "summary": "The amud first answers Rami bar Chama's challenge from Rabbi Abbahu, then explains the Torah sources for each rule in the baraita on gentiles' consecrated animals (no misuse of consecration, no piggul, notar or impurity liability, no substitution). It then moves to the Mishnah's lashes: Rav says one is flogged only for a prohibition involving an action, and the Gemara asks how that fits substitution, leading into Rabbi Yosei HaGelili's list of exceptions, which runs onto 3b.",
+  "steps": [
+    { "type": "a", "he": "התם הוא דקאתי מכח ישראל", "en": "Rabbi Abbahu's case is a Jew's offering, so we follow the one atoning; Rami bar Chama's question is only whether the substituting must be in the hands of the one atoning from start to end. Left undecided.", "refTo": null },
+    { "type": "n", "he": "מוקדשי גוים לא נהנין ולא מועלין", "en": "On a gentile's consecrated animals, not benefiting from them is only rabbinic, and not being liable for misuse is by Torah law.", "refTo": null },
+    { "type": "p", "he": "נפש כי תמעל מעל וחטאה בשגגה", "en": "Misuse is learned from terumah by the word 'sin', and terumah is written about the children of Israel, not gentiles.", "refTo": 2 },
+    { "type": "p", "he": "ויליף נותר חילול חילול מטומאה", "en": "Verbal analogies tie notar to impurity, and piggul to notar, so all are limited to Israelites.", "refTo": 2 },
+    { "type": "p", "he": "ואין עושין תמורה, דכתיב", "en": "Substitution is limited to Israelites by the opening of the passage ('speak to the children of Israel'); another version says it is compared to the animal tithe, which is Israelite-only.", "refTo": 2 },
+    { "type": "n", "he": "רואה אני בכולן להחמיר", "en": "Rabbi Yosei is stricter on all of these, because the verse says 'to the Lord'; but he applies this to altar offerings only, not to Temple-maintenance property.", "refTo": 2 },
+    { "type": "n", "he": "כל לא תעשה בתורה, עשה בה מעשה", "en": "Rav says one is flogged for a prohibition only if he acted.", "refTo": null },
+    { "type": "c", "he": "והרי מימר, דלאו שאין בו מעשה הוא", "en": "Substitution involves no real action yet the Mishnah gives lashes; Rav answers that the Mishnah follows Rabbi Yehuda, who flogs even for a prohibition without action.", "refTo": 7 },
+    { "type": "c", "he": "ומי מצית מוקמת למתניתין כרבי יהודה", "en": "But the Mishnah's 'everyone' was just said not to follow Rabbi Yehuda; the Gemara answers that the Mishnah agrees with him on lashes but disagrees on the inheritor.", "refTo": 8 },
+    { "type": "n", "he": "חוץ מנשבע, ומימר, ומקלל חבירו בשם", "en": "Rabbi Yosei HaGelili lists three exceptions flogged even without an action: one who swears, one who substitutes, one who curses another by God's name.", "refTo": 7 },
+    { "type": "q", "he": "נשבע מנלן", "en": "Where is the oath case learned? Rabbi Yochanan in Rabbi Meir's name: from 'will not hold him guiltless', meaning the heavenly court does not, but the earthly court flogs him (continues on 3b).", "refTo": 10 }
+  ],
+  "machlokes": null
+}

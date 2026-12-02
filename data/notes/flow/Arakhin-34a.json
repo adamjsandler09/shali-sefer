@@ -1,0 +1,55 @@
+{
+  "ref": "Arakhin 34a",
+  "summary": "The last amud of the masechta finishes the question of walled Levite cities, answering that the Levites' cities and surrounding land may be walled to hide them and that sale makes them final. It then repeats the baraita on a Kohen's own dedicated field, and the Gemara asks why the verse is needed when a Kohen would obviously acquire a field of others' dedications. Rami bar Hama and Rav Nachman each give a reason, and the masechta ends with the Hadran.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "הן ומגרשיהן הן ומגרשיהן למיסתרינהו קיימי",
+      "en": "Continuing from 33b: Levite cities and their lots are meant to be dismantled and hidden, so how can they count as walled? Rav Ashi says the verse is needed lest one think they only get hidden and not become final when sold.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כשדה החרם לכהן תהיה אחזתו מה תלמוד לומר",
+      "en": "A baraita: 'like a field of cherem the Kohen's possession' teaches that even a Kohen who dedicated his own field cannot keep it because it is in his hand.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ודין הוא בשל אחרים אני זוכה בשל עצמי לא כל שכן",
+      "en": "The Kohen could argue that if he acquires others' fields, he surely may keep his own, and the verse about the field at the Jubilee answers him by comparing his cherem field to an ordinary ancestral field.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מקיש שדה חרמו לשדה אחוזה של ישראל",
+      "en": "So the field goes out from his hand and is divided among his fellow Kohanim, just as with an Israelite's ancestral field.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "בשל אחרים אני זוכה מי דמי",
+      "en": "Is that argument sound? When he acquires from others he only gains, but here he would be taking his own.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הואיל וכתיב ואיש את קדשיו לו יהיו",
+      "en": "Rami bar Hama: the verse is needed because one might compare it to a Kohen's own sacrifices, which are his; the Gemara rejects the comparison, since sacrifices are not in his own possession.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הואיל וכתיב כי אחוזת עולם הוא להם",
+      "en": "Rav Nachman: the verse is needed because one might compare it to Kohanim's own land, a permanent possession, so the verse teaches that only their ancestral field is secure, and not a field of cherem.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הדרן עלך המוכר שדהו וסליקא לה מסכת ערכין",
+      "en": "Closing: the Gemara returns to the chapter and the tractate of Arakhin ends.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

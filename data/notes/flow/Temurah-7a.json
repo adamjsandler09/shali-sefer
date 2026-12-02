@@ -1,0 +1,16 @@
+{
+  "ref": "Temurah 7a",
+  "summary": "The amud finishes the baraita's list of prohibitions for consecrating a blemished animal, including Rabbi Yosei ben Yehuda's extra prohibition for receiving its blood. It then asks whether the lashes apply when the animal was blemished from the start, where Reish Lakish compares it to a date palm and Rabbi Yochanan answers that it is disgraceful. It continues on 7b.",
+  "steps": [
+    { "type": "n", "he": "משום רבי יוסי ברבי יהודה אף קבלת הדם", "en": "Rabbi Yosei ben Yehuda adds receiving the blood of a blemished animal as a violation; the verse about crushed or cut animals teaches it.", "refTo": null },
+    { "type": "q", "he": "ולתנא קמא, האי לא תקריבו למה לי", "en": "The first tanna must have another use for 'you shall not offer' in that verse: to forbid blemished sacrifices on a private altar, or the sacrifice of a gentile's blemished animal.", "refTo": 1 },
+    { "type": "c", "he": "ורבי יוסי ברבי יהודה נמי, אורחיה דקרא הוא", "en": "If the phrase is just the verse's style, Rabbi Yosei ben Yehuda also has no proof; he learns receiving the blood from 'from the hand of a foreigner you shall not offer'.", "refTo": 2 },
+    { "type": "q", "he": "ורבנן אצטריך, סלקא דעתך אמינא", "en": "The Rabbis need that verse to teach that we do not accept from gentiles animals lacking limbs, which they are permitted to offer.", "refTo": 3 },
+    { "type": "c", "he": "מתקיף לה ריש לקיש", "en": "Reish Lakish says the baraita's list applies only to an animal that became blemished after consecration, since one blemished from the start is like a date palm, not a sacrifice.", "refTo": null },
+    { "type": "a", "he": "אמר ליה רבי חייא בר יוסף", "en": "Rav Chiya bar Yosef replies that the verse lists blemishes such as a limb too long or short, which are present from birth.", "refTo": 5 },
+    { "type": "c", "he": "אמר ליה רבי יוחנן: לא שמיע לך הא דאמר רבי ינאי", "en": "Rabbi Yochanan cites Rabbi Yannai's group ruling that it is five prohibitions, and if substitution were included it would be six; so it must mean an animal blemished from the start.", "refTo": 5 },
+    { "type": "a", "he": "דיקלא לאו זילא מילתא", "en": "Rabbi Yochanan: a date palm is only wood and one may burn it, but consecrating a blemished animal when a perfect one exists is disgraceful.", "refTo": 7 },
+    { "type": "n", "he": "אמר רבא: השתא דאמור טעמא", "en": "Rava learns that because the offense is disgraceful, one is flogged even if he consecrated it to be sold for the price of libations.", "refTo": 8 }
+  ],
+  "machlokes": null
+}

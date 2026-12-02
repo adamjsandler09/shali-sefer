@@ -1,0 +1,67 @@
+{
+  "ref": "Arakhin 26a",
+  "summary": "The amud finishes a derivation about the Jubilee, then turns to Rabbi Eliezer's Mishnah that the priests do not take a consecrated ancestral field at the Jubilee unless someone other than the owner has redeemed it. Rabba and Abaye each offer a reason for his view, and Abaye's baraita is tested at length; Rava gives a final reason. The discussion of whether an owner redeeming in the second Jubilee cycle counts as 'another' continues on 26b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואין דנין קדשי בדק הבית מקדשי מזבח",
+      "en": "Closing a derivation from the previous amud: a law about items consecrated for Temple upkeep is learned from other upkeep items, not from items consecrated for the altar.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורבי שמעון נמי נילף ממקדיש בית",
+      "en": "Why can't Rabbi Shimon also learn his law from one who consecrates a house, as Rabbi Yehuda does?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "דנין דבר שמתנה לכהנים מדבר שמתנה לכהנים",
+      "en": "A field that goes to the priests is learned from another gift to the priests, not from a consecrated house, which is not given to them.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר לא נכנסין ולא נותנין",
+      "en": "Mishnah: Rabbi Eliezer says the priests do not enter an unredeemed consecrated ancestral field at the Jubilee, and they do not pay its redemption price to the Temple, unless another person redeemed it first.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי אליעזר",
+      "en": "Rabba: Rabbi Eliezer reads the verses as two laws, so that an ancestral field that was not sold to another is not given to the priests, only one that has been sold or redeemed by another.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "סכינא חריפא מפסקא קראי",
+      "en": "Abaye objects that one cannot cut up the verses that way, and instead brings a baraita: the word 'anymore' means the field cannot be redeemed as an ancestral field again, but can be redeemed as a purchased field.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אלא פשיטא ביובל שני",
+      "en": "When does the baraita speak? It cannot be the first Jubilee cycle, where the field is still redeemable as ancestral, so it must mean the second cycle; and it fits only Rabbi Eliezer, since the others give the field to the priests at the first Jubilee.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ותסברא רבי יהודה ורבי שמעון האי עוד מאי דרשי ביה",
+      "en": "But then what would Rabbi Yehuda and Rabbi Shimon learn from 'anymore'? The Gemara answers that it applies to a field the priest received and then consecrated, when the original owner comes to redeem it.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "יכול יחזור לגזבר שלקחו ממנו",
+      "en": "A second baraita on 'the field returns to the one from whom it was bought' supports this reading, and the Gemara shows that 'not redeemed', 'to the one from whom it was bought' and 'anymore' are each needed.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "מאי הוי עלה",
+      "en": "Since both proposed reasons fail, what is Rabbi Eliezer's reason? Rava: the phrase 'when it goes out in the Jubilee' means the priests receive the field only when it leaves another person's hands.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

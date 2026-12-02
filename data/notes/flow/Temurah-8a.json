@@ -1,0 +1,14 @@
+{
+  "ref": "Temurah 8a",
+  "summary": "The Gemara tests Rav Nachman's view that, when the Temple stands, an unblemished firstborn may not be sold because the priest has a share in its body. Several sources are raised against him: a baraita on firstborn animals, a Mishnah in Yevamot, a Sanhedrin baraita on an idolatrous city, a Mishnah about blemished animals sold in the market, and a baraita on false oaths and misappropriation. Each is read by working out whether it speaks of the present, of blemished or unblemished animals. It continues on 8b.",
+  "steps": [
+    { "type": "c", "he": "איתיביה: בבכור נאמר לא תפדה ונמכר הוא", "en": "Rava challenges Rav Nachman from a baraita that says a firstborn may be sold; it cannot be speaking of today, since it ends with sprinkling blood on the altar.", "refTo": null },
+    { "type": "a", "he": "מידי איריא? רישא — בבעל מום, סיפא — בתם", "en": "Rav Nachman says the first half speaks of a blemished animal that may be sold and the second of an unblemished one that is offered.", "refTo": 1 },
+    { "type": "c", "he": "מתיב רב משרשיא", "en": "A Mishnah about a priestess's baby mixed with her maidservant's says their firstborn animals graze until blemished; the Gemara answers that this is about today, when the priest gets only a blemished animal.", "refTo": null },
+    { "type": "c", "he": "מיתיבי: רבי שמעון אומר", "en": "A baraita says that in a condemned idolatrous city the 'animals' destroyed exclude a firstborn and tithe animal; the Gemara first reads this as an unblemished animal, then answers that it speaks of a blemished one, which is not eaten like ordinary animals.", "refTo": null },
+    { "type": "n", "he": "כל פסולי המוקדשין נמכרין באיטליז", "en": "A Mishnah says blemished consecrated animals are sold in the market and weighed by the pound, except firstborn and tithe animals, whose benefit belongs to their owners.", "refTo": 4 },
+    { "type": "c", "he": "ומעלה מעל בה׳ — לרבות קדשים קלים", "en": "A baraita on someone who falsely denies holding another's property includes a firstborn as a gift due to the priest's partial ownership.", "refTo": null },
+    { "type": "c", "he": "במאי עסקינן? אילימא בזמן הזה", "en": "The Gemara examines the baraita and finds it must speak of an unblemished firstborn while the Temple stands, which seems to prove the priest has a share; Abaye answers this on 8b.", "refTo": 6 }
+  ],
+  "machlokes": null
+}

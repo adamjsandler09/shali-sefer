@@ -1,0 +1,23 @@
+{
+  "ref": "Temurah 10a",
+  "summary": "The amud finishes Rabbi Avin's unresolved questions, then turns to Rami bar Chama's question whether it is the one who consecrates or the one who atones who substitutes, with a proof from the nazirite and a statement of Rabbi Yochanan. A new Mishnah follows: one cannot substitute limbs for fetuses, fetuses for limbs, or whole animals for limbs (Rabbi Yosei differs), and the Gemara opens the dispute of Bar Padda and Rabbi Yochanan on whether sanctity applies to fetuses.",
+  "steps": [
+    { "type": "a", "he": "או דילמא: כל אותה קדושה אינו מוסיף חומש", "en": "Rabbi Avin's questions on adding a fifth end undecided: it is unclear whether the same sanctity or the same body matters.", "refTo": null },
+    { "type": "q", "he": "אמר רבא: אמר קרא", "en": "Rami bar Chama asks who adds the fifth when one consecrates for another to atone; Rava says the verse says 'the one who consecrates', not the one atoning.", "refTo": null },
+    { "type": "q", "he": "מקדיש עושה תמורה, או מתכפר עושה תמורה", "en": "Rami bar Chama then asks who substitutes; Rava says if the consecrator, a community or partners could substitute, but they can if they appoint a messenger.", "refTo": 2 },
+    { "type": "p", "he": "קרבנו לה׳ על נזרו מלבד אשר תשיג ידו", "en": "A baraita on the nazirite says the verse covers an offering someone else designated for him; this implies the nazirite, who atones, does the substituting.", "refTo": 3 },
+    { "type": "a", "he": "לא לענין תמורה, ודקא קשיא לך", "en": "The Gemara answers that the baraita is about atonement, not substitution, so it teaches that an offering given to him still atones.", "refTo": 4 },
+    { "type": "p", "he": "מקדיש מוסיף חומש, ומתכפר עושה תמורה", "en": "Rabbi Yochanan: the consecrator adds the fifth but the one atoning substitutes.", "refTo": 3 },
+    { "type": "n", "he": "אין ממירין, לא אברין בעוברין", "en": "Mishnah: one cannot substitute limbs for fetuses, fetuses for limbs, or fetuses and limbs for whole animals; Rabbi Yosei allows limbs for whole animals but not the reverse.", "refTo": null },
+    { "type": "q", "he": "בר פדא אמר: אין קדושה חלה על עוברין", "en": "Bar Padda says sanctity does not fall on a fetus; Rabbi Yochanan says it does, consistent with his ruling that the owner of a pregnant sin offering may atone with either the mother or the offspring.", "refTo": 7 }
+  ],
+  "machlokes": {
+    "title": "Does sanctity apply to fetuses?",
+    "cols": ["Bar Padda", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Sanctity falls on a fetus", "cells": ["No", "Yes"] },
+      { "label": "Pregnant sin offering gives birth", "cells": ["Not stated here", "Can atone with mother or offspring"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "ref": "Temurah 4b",
+  "summary": "The amud concludes that Rabbi Yosei ben Chanina's remark teaches an exemption from lashes, then examines why substitution is flogged even though its prohibition can be fixed by a positive command. It cites a dispute between Rabbi Yehuda and Rabbi Ya'akov about the Pesach remnant, and ends with Abaye and Rava on whether a forbidden act that is done still has effect.",
+  "steps": [
+    { "type": "a", "he": "אפטורא קאי", "en": "Rabbi Yosei ben Chanina means that one is not flogged for a prohibition without an action, and this includes terumah before first fruits.", "refTo": null },
+    { "type": "c", "he": "ומאי שנא מימר דלקי", "en": "Why is substitution flogged if it involves no action, only speech, while separating terumah early also involves speech?", "refTo": 1 },
+    { "type": "a", "he": "שאני התם, דלאו שניתק לעשה הוא", "en": "Rabbi Avin says terumah before first fruits is a prohibition that can be fixed by a positive commandment, and so it carries no lashes.", "refTo": 2 },
+    { "type": "c", "he": "וכל לאו שניתק לעשה לא לקי", "en": "Abaye points out that substitution is also fixed by a positive command (both animals become holy) yet is flogged; Rav Dimi says substitution has two prohibitions and only one positive command.", "refTo": 3 },
+    { "type": "c", "he": "והרי אונס, דחד לאו וחד עשה", "en": "A rapist who divorces his victim breaks one prohibition with one positive command; a Jew remarries her with no lashes but a Kohen is flogged, and the Gemara answers that Kohanim have extra holiness.", "refTo": 4 },
+    { "type": "n", "he": "לא ישאירו ממנו עד בקר", "en": "A baraita: Rabbi Yehuda says the Pesach remnant has no lashes because a positive command (burn it) follows the prohibition.", "refTo": null },
+    { "type": "n", "he": "רבי יעקב אומר: לא מן השם הוא זה", "en": "Rabbi Ya'akov disagrees: the exemption is because it is a prohibition with no action, which implies Rabbi Yehuda thinks such a prohibition is flogged.", "refTo": 6 },
+    { "type": "q", "he": "ורבי יעקב, האי והנתר ממנו עד בקר באש תשרופו למאי אתא", "en": "If Rabbi Ya'akov does not use the burning command for that, why is it written? It teaches that the remnant is burned on the second morning.", "refTo": 7 },
+    { "type": "n", "he": "כל מילתא דאמר רחמנא לא תעביד, אם עביד", "en": "Abaye says that what the Torah forbids still takes effect if done, and the person is flogged; Rava says it has no effect and the lashes are for defying the Torah's word.", "refTo": null }
+  ],
+  "machlokes": {
+    "title": "A forbidden act that was done",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "Is the act effective?", "cells": ["Yes, even though forbidden", "No, it has no effect"] },
+      { "label": "Why lashes", "cells": ["For the forbidden act itself", "For rebelling against the Torah's word"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

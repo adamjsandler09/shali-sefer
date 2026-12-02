@@ -1,0 +1,26 @@
+{
+  "ref": "Temurah 9a",
+  "summary": "The amud closes with a proverb ending the firstborn sale discussion, then gives two Mishnayos: one may substitute between kinds and conditions of animals (sheep for cattle, male for female, unblemished for blemished), and one may substitute one animal for many or many for one, though Rabbi Shimon allows only one for one. The Gemara gives the sources, and ends with Reish Lakish and Rabbi Yochanan on whether one can substitute and then substitute again, which continues on 9b.",
+  "steps": [
+    { "type": "n", "he": "בוצינא טב מקרא", "en": "A proverb ends the previous matter: a zucchini in hand is better than a gourd later; one should not give up an animal now for hope of another later.", "refTo": null },
+    { "type": "n", "he": "ממירין מן הצאן על הבקר", "en": "Mishnah: one can substitute sheep for cattle, goats for sheep, males for females, and unblemished for blemished animals and the reverse; the exception is when the blemish came before the consecration, learned from 'good for bad'.", "refTo": null },
+    { "type": "p", "he": "בהמה בבהמה — מכאן שממירין", "en": "A baraita derives each of these from the verse 'an animal for an animal'.", "refTo": 2 },
+    { "type": "q", "he": "מאי תלמודא", "en": "How does the verse teach that only an animal that was unblemished originally can make a substitute? Abaye says the second 'good' is extra; Rava says both 'good's are extra, one for lashes even for good for good.", "refTo": 3 },
+    { "type": "c", "he": "ואביי אמר: קל וחומר הוא", "en": "Abaye says good for good follows by a fortiori reasoning from good for bad; Rava says one does not give punishment from such reasoning.", "refTo": 4 },
+    { "type": "q", "he": "ולכתוב לא יחליפנו, ולא בעי לא ימיר אותו", "en": "A baraita says 'he shall not exchange it' means another's animal and 'nor substitute' means his own; the second phrase is needed so he would be flogged when he consecrates both.", "refTo": null },
+    { "type": "n", "he": "ממירין אחד בשנים, ושנים באחד", "en": "Mishnah: one may substitute one for two or a hundred, or the reverse; Rabbi Shimon says only one for one, from 'it', and the baraita learns from 'an animal for an animal' in the singular.", "refTo": null },
+    { "type": "a", "he": "מצינו בהמות שקרויה בהמה", "en": "The first tanna answers that a group of animals can be called 'behema', as in Jonah; the Gemara says Rabbi Shimon first used another verse and then also drew from this one.", "refTo": 7 },
+    { "type": "c", "he": "אמר ריש לקיש: מודה רבי שמעון שממירין וחוזרין וממירין", "en": "Reish Lakish says Rabbi Shimon agrees one may substitute again after substituting; Rabbi Yochanan says one may not, just as one may not substitute two for one; a baraita supports each.", "refTo": 7 }
+  ],
+  "machlokes": {
+    "title": "Substituting several animals at once",
+    "cols": ["Tanna Kamma", "Rabbi Shimon"],
+    "rows": [
+      { "label": "One for two, or two for one", "cells": ["Allowed", "Not allowed"] },
+      { "label": "One for a hundred", "cells": ["Allowed", "Only one for one"] },
+      { "label": "Source", "cells": ["'Behema' can mean a group", "'Behema bi-behema' and 'it' are singular"] },
+      { "label": "Substituting again and again", "cells": ["Not discussed", "Reish Lakish: allowed; Rabbi Yochanan: not"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

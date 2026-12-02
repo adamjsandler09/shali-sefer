@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 28b",
+  "summary": "The amud finishes the rules on who receives dedicated property: movables go to any Kohen, but land goes to the Kohanim of the priestly watch on duty, learned by verbal analogy from the robbed convert. It adds side points on the Jubilee year and a dispute whether movables are compared to land. A new Mishnah then teaches that a cherem for priests cannot be redeemed, and that an unspecified cherem belongs to the Kohanim according to the Rabbis but to Temple upkeep according to Rabbi Yehuda ben Beteira.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "החרים שדותיו נותנן לכהן שבאותו משמר",
+      "en": "Rabbi Chiyya bar Avin continues: movables go to any Kohen, but dedicated fields go to a Kohen of the priestly watch on duty, learned from the word 'to the Kohen' in the robbed convert's case.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והתם מנלן",
+      "en": "How do we know that the convert's restitution goes to the watch on duty? From the verse 'to the Lord, to the Kohen', and the mention of the ram of atonement, which belongs to that watch.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "פגע בו בשבת מאי",
+      "en": "A field that passes to the priests at the Jubilee goes to the watch then serving; if the Jubilee falls on Shabbat, Rav Chiyya bar Ami says in the name of Cholfanah it goes to the watch that is leaving.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "אחד יובל ואחד שביעית משמטין כאחד",
+      "en": "A baraita says the Jubilee and the Sabbatical year release together, except that the Jubilee does so at its start and the Sabbatical at its end.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא יובל בתחילתו ביום הכיפורים הוא",
+      "en": "The Jubilee is announced on Yom Kippur, so how can it start earlier? The Gemara answers that the baraita follows Rabbi Yishmael son of Rabbi Yochanan ben Beroka, who says the Jubilee takes effect from Rosh Hashana.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "וליקיש מטלטלי לקרקעות",
+      "en": "Chizkiya bar Bilutei objects to Rabbi Chiyya bar Avin that movables should be compared to land; Rabbi Abbahu replies that this is a dispute between tannaim, and Rabbi Chiyya follows the one who does not compare them.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חרמי כהנים אין להם פדיון",
+      "en": "Mishnah: a cherem for priests cannot be redeemed but is given to the Kohanim like terumah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סתם חרמים לבדק הבית",
+      "en": "Rabbi Yehuda ben Beteira says an unspecified cherem goes to Temple upkeep, citing 'every cherem is most holy to the Lord'; the Rabbis say it goes to the Kohanim, and that verse comes to include both most holy and lesser offerings.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מחרים אדם את קדשיו",
+      "en": "A person may dedicate his sacrificial animals: if the animal was a vow he gives their value, and if a gift offering he gives the benefit he would pay to bring it as a burnt offering.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הבכור בין תם בין בעל מום מחרימין אותו",
+      "en": "A firstborn animal, blemished or not, may be dedicated, and it is redeemed at what a person would pay to give it to his daughter's or sister's son, a Kohen.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Unspecified cherem",
+    "cols": ["Rabbi Yehuda ben Beteira", "The Rabbis"],
+    "rows": [
+      { "label": "Where it goes", "cells": ["Temple upkeep", "The Kohanim"] },
+      { "label": "Verse", "cells": ["Most holy to the Lord", "Field of cherem to the Kohen"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

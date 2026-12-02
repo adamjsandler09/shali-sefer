@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 27b",
+  "summary": "The Mishnah finishes its rules on the owner's competing bids: when a stranger outbids him, the owner adds a fifth only to his own original bid, not to the stranger's raise. The Gemara then explains how the loss is shared when several bidders back out, why the fifth beats a higher principal here but not for second tithe, and how to read the Mishnah's small figures, ending with Rav Hisda's qualification and the Beit Shammai and Beit Hillel baraita.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שאין מוסיפין חומש על עלויו של זה",
+      "en": "Mishnah: when the owner bids twenty and a stranger bids more, the owner pays the stranger's figure plus a fifth of his own bid only, up to thirty; a stranger bid of twenty-six forces him to pay thirty-one sela and a dinar or lose the field.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לא שנו אלא שבן ארבעים עומד במקומו",
+      "en": "Rav Hisda: the Mishnah's ten-sela collection from a bidder who backs out applies only when the next bidder stands in his place; otherwise the bidders share the loss.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "חזר בו של ארבעים ממשכנין עד עשר אמאי",
+      "en": "The Mishnah says the one who backs out is collected from alone, so why not have the higher bidder share? The Gemara first answers that the Mishnah means there is no higher bidder.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ליתב דבן עשרים בהדיה",
+      "en": "That fails on the last case, where the one who bid ten is collected from; so Rav Hisda distinguishes: they share if they back out together, but one pays alone if they back out one after another.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "חזרו כולן כאחד משלשין ביניהם",
+      "en": "A baraita supports this: if all back out at once, they divide the loss between them.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "למימרא דחומש עדיף",
+      "en": "Does the owner's fifth really beat a higher principal bid by another? A Mishnah on second tithe gives precedence to the bid that adds to the principal.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "חומשא רווחא דהקדש הוא",
+      "en": "Here the fifth is a gain for the Temple, so it counts; in second tithe the fifth belongs to the owner, so only the principal matters.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ולימרו הבעלים אתא גברא בחריקין",
+      "en": "At a stranger's bid of twenty-five, the owner could say that with his fifth he too offers only twenty-five. Rava answers that he had actually said twenty sela and a peruta, which the tanna does not bother to state.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא שלא נישום הקדש בשלשה",
+      "en": "Rav Hisda: the owner adds no fifth to the stranger's raise only if the field was not appraised by three people; if three appraised it at the higher figure, he does add the fifth.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "בית שמאי אומרים מוסיפין ובית הלל אומרים אין מוסיפין",
+      "en": "A baraita has Beit Shammai saying the owner adds the fifth and Beit Hillel not; the Gemara reads it as an unappraised field with Beit Shammai being stringent, so Rav Hisda follows Beit Hillel.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Fifth on the stranger's raise",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Owner adds a fifth to the stranger's raise", "cells": ["Yes", "No"] },
+      { "label": "Case (as the Gemara reads it)", "cells": ["Field not appraised by three", "Field not appraised by three"] }
+    ],
+    "ruling": ["Not decided on this amud", "Rav Hisda's limit follows this view"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ref": "Temurah 6b",
+  "summary": "Rav Acha challenges Rav Ashi's claim that Abaye and Rava dispute the same issue as Rabbi Elazar and Rabbi Yochanan on fixed interest, and the Gemara concludes their dispute is elsewhere (whether changing a thing acquires it). The amud then returns to blemished consecrated animals, listing the prohibitions one transgresses by consecrating one for the altar and the verses that teach each.",
+  "steps": [
+    { "type": "c", "he": "אמר ליה: התם בסברא פליגי", "en": "Rav Acha objects that Rabbi Elazar and Rabbi Yochanan dispute verses, not reasoning: Rabbi Yochanan says fixed interest cannot be reclaimed in court, and Rabbi Elazar says it can.", "refTo": null },
+    { "type": "p", "he": "רבא אמר מהכא", "en": "Rabbi Yochanan's verse is that interest is compared to bloodshed, which cannot be undone; Rabbi Elazar learns from 'that your brother may live with you' that the interest should be returned.", "refTo": 1 },
+    { "type": "a", "he": "אלא, כי קא מיפלגי אביי ורבא בשינוי קונה", "en": "So Abaye and Rava dispute something else: whether changing an object acquires it; the second version even shows Abaye also agrees interest is repossessed by court.", "refTo": 1 },
+    { "type": "n", "he": "כל אשר בו מום לא תקריבו", "en": "A baraita on the verse 'any blemished animal you shall not offer': one who consecrates a blemished animal for the altar violates several prohibitions: against offering, consecrating, slaughtering, sprinkling its blood, and burning all or part of it.", "refTo": null },
+    { "type": "q", "he": "אמר מר: אם בל תשחטו", "en": "The baraita implies the ban on slaughtering is already stated below; the Gemara cites a second baraita showing each ban comes from a different verse.", "refTo": 4 },
+    { "type": "q", "he": "אמר רבא: התם, מעניינא דקרא", "en": "Is 'to the Lord' meant to include the scapegoat? A baraita elsewhere uses that phrase to exclude animals that are not specifically for the Lord; Rava says the context of each verse explains it.", "refTo": 4 },
+    { "type": "c", "he": "טעמא דכתב קרא לה׳ הוא דלא מייתי שעיר המשתלח", "en": "If the verse is needed to forbid a blemished scapegoat, that implies lots only apply to fit animals; Rav Yosef explains the baraita as following Rabbi Shimon, and Rava says it applies where the goat became blemished that day.", "refTo": 6 }
+  ],
+  "machlokes": {
+    "title": "Fixed interest after it was paid",
+    "cols": ["Rabbi Elazar", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Court makes the lender return fixed interest", "cells": ["Yes", "No"] },
+      { "label": "Source", "cells": ["'That your brother may live with you'", "'He shall not live', and the fear-of-God verse"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ref": "Arakhin 33b",
+  "summary": "The amud defines the houses of unwalled courtyards, then moves to the Levites. A Mishnah teaches that an Israelite who inherits a house from a Levite does not redeem it by the usual rules, and Rabbi and the Rabbis differ on whether both a Levite and a Levite city are required. The next Mishnah forbids changing the status of the open land around a Levite city, and the Gemara learns the Levites' permanent redemption from the verse and asks how Levite cities can be walled.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שני חצרים של שני בתים",
+      "en": "Mishnah: houses in a city with two courtyards, each with two houses, are treated as unwalled courtyards even if the city has been walled since Joshua.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואימא בית וחצר",
+      "en": "Could 'houses of the courtyards' mean one house and one courtyard? The Gemara answers that it would then have said 'courtyards', and a courtyard without a house is only an open lot.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ישראל שירש אבי אמו לוי אינו גואל כסדר הזה",
+      "en": "Mishnah: an Israelite who inherits from his Levite grandfather, or a Levite who inherits from an Israelite one, does not redeem in the usual order; Rabbi requires both a Levite and a Levite city, and the Rabbis only a Levite city.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא לוי מנלן דכתיב ואשר יגאל מן הלוים",
+      "en": "The Levite city comes from the verse about houses of Levite cities, but where do we learn that the seller must be a Levite? From 'what is redeemed from the Levites', which excludes a Levite born of a forbidden union.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אין עושין שדה מגרש ולא מגרש שדה",
+      "en": "Mishnah: one may not change a Levite city's field into open space, open space into field, or city into open space; Rabbi Elazar says this applies only to Levite cities, while in Israelite cities some of these changes are allowed.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ושדה מגרש עריהם לא ימכר",
+      "en": "What is 'may not be sold'? Not sold at all, which cannot be since the Levites have permanent redemption; so it means it may not be changed.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "גאלת עולם תהיה ללוים מה תלמוד לומר",
+      "en": "A baraita: 'permanent redemption' excludes for Levites the two-year wait, the loss at the Jubilee, and the final sale of a house in a walled city.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "בתי ערי חומה ללוים מי אית להו",
+      "en": "Do Levites have walled-city houses, if a baraita says their cities may be neither villages nor large cities? Rav Kahana says one case is a city walled and then settled, the other settled and then walled.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "וכי האי גוונא מי הויא חומה",
+      "en": "But a baraita says a wall counts only if built first and then settled, and only by gentiles before the conquest, which the Gemara goes on to reconcile on 34a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Inheriting a house from a Levite",
+    "cols": ["Rabbi", "The Rabbis"],
+    "rows": [
+      { "label": "Levite city required", "cells": ["Yes", "Yes"] },
+      { "label": "Levite owner required", "cells": ["Yes", "No"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

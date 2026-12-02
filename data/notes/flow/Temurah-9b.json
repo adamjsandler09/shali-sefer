@@ -1,0 +1,14 @@
+{
+  "ref": "Temurah 9b",
+  "summary": "Rabbi Avin asks a pair of complicated cases about whether an animal can be substituted again, or whether a fifth must be added again, once its sanctity has been transferred to another animal, and Abaye questions the logic of the question. Both cases are left unresolved. It continues on 10a.",
+  "steps": [
+    { "type": "q", "he": "הומם וחללו על אחר, ונתכפר באשם אחר", "en": "Rabbi Avin asks: if a guilt offering became blemished and was redeemed onto another animal, and the owner then atoned with a different guilt offering so that the first became a burnt offering, can the owner substitute again?", "refTo": null },
+    { "type": "c", "he": "אמר אביי: מאי קא מיבעיא ליה", "en": "Abaye asks what the dilemma is: if it is about two bodies it would apply without atonement; if two sanctities, even without the blemish.", "refTo": 1 },
+    { "type": "a", "he": "ורבי אבין, חדא מגו חדא קמיבעיא ליה", "en": "Rabbi Avin says one question depends on the other: if two bodies with one sanctity cannot substitute again, what of two bodies and two sanctities? Left undecided.", "refTo": 2 },
+    { "type": "q", "he": "לישנא אחרינא, בעי רבי אבין לרבי יוחנן", "en": "In another version the question is put to Rabbi Yochanan's position that one cannot substitute again and again; the same reasoning and answer follow, ending undecided.", "refTo": 1 },
+    { "type": "n", "he": "הקדש ראשון מוסיף חומש, ואין הקדש שני מוסיף חומש", "en": "Rabbi Yehoshua ben Levi: an owner adds a fifth on redeeming the first consecration but not a second one; Rav Pappa learns this from 'the one who consecrated', not one who transfers sanctity.", "refTo": null },
+    { "type": "q", "he": "בעי רבי אבין: הפריש אשם להתכפר בו", "en": "Rabbi Avin asks the same kind of case about adding the fifth: if the animal had a fifth added, was redeemed by another, and later became a burnt offering, does a fifth apply again?", "refTo": 5 },
+    { "type": "c", "he": "אמר אביי: מאי קא מיבעיא ליה", "en": "Abaye again objects that the dilemma should arise without the extra details; Rabbi Avin answers that one question rests on the other, and it is left undecided.", "refTo": 6 }
+  ],
+  "machlokes": null
+}

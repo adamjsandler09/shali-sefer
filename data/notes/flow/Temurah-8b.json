@@ -1,0 +1,14 @@
+{
+  "ref": "Temurah 8b",
+  "summary": "Abaye and Ravina answer the objections to Rav Nachman by reading the sources as speaking of a firstborn outside Eretz Yisrael, following Rabbi Shimon, who allows unblemished ones to be offered. Then Rav Chisda limits the permit to sell a firstborn to a priest selling to another priest, with the reasons given, and a story of Mar Zutra at Rav Ashi's table shows the rule in practice.",
+  "steps": [
+    { "type": "a", "he": "אמר אביי: לא, לעולם בתם", "en": "Abaye says the baraita means an unblemished firstborn outside Eretz Yisrael, following Rabbi Shimon, who says unblemished firstborns that arrived are offered.", "refTo": null },
+    { "type": "c", "he": "מיתיבי: אמר לו רבי יוחנן בן נורי", "en": "Rabbi Yochanan ben Nuri's argument in the Mishnah (that priests acquire a firstborn while alive) seems to require an unblemished animal; Ravina answers that this too is outside Eretz Yisrael.", "refTo": 1 },
+    { "type": "q", "he": "לימא כתנאי: בכור, בבית הבעלים", "en": "Is this dispute among Tannaim? A baraita says a firstborn in the owner's house gets a substitute and in the priest's house does not; Rabbi Shimon ben Elazar says once it reaches a priest, it does not.", "refTo": 2 },
+    { "type": "a", "he": "לא קשיא, הא רבי יוחנן בן נורי", "en": "The two opinions look the same; the Gemara suggests the first may mean the priest, not the owner, substitutes, and resolves the difficulty by saying one source follows Rabbi Yochanan ben Nuri and the other Rabbi Akiva.", "refTo": 3 },
+    { "type": "n", "he": "לא שנו אלא כהן לכהן, אבל כהן לישראל — אסור", "en": "Rav Chisda: a priest may sell an unblemished firstborn only to another priest; to an Israelite it is forbidden, because the Israelite could blemish it and claim the priest gave it blemished.", "refTo": null },
+    { "type": "c", "he": "ומי שרי חכם הכי", "en": "Rav says no authority may examine a firstborn for an Israelite unless a priest is present; Rav Huna says the real reason is that the priest appears like one who helps at the threshing floors for pay.", "refTo": 5 },
+    { "type": "p", "he": "מר זוטרא איקלע לבי רב אשי", "en": "Mar Zutra visits Rav Ashi and is served meat from a firstborn bought from a priest; he cites a Mishnah and Rav Sheshet to show this is forbidden, and they answer that they bought it rather than took it as a favor.", "refTo": 5 }
+  ],
+  "machlokes": null
+}

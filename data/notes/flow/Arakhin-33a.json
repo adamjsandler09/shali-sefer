@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 33a",
+  "summary": "The Gemara finishes the question of whether the Jubilee was counted in Ezra's time, resolving it by Jeremiah's return of the tribes under King Josiah. A new Mishnah teaches that houses in unwalled villages have the stronger features of both houses in walled cities and fields: they may be redeemed at once and within the year, and leave the buyer at the Jubilee. The Gemara derives this from the verse and works out, with Rav Huna and Rabbi Oshaya, what the verse adds for a consecrated house.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אלא לרבי יהודה דאמר שנת חמשים עולה לכאן ולכאן",
+      "en": "Rav Nachman's answer suits the Rabbis, but Rabbi Yehuda counts the fiftieth year in both cycles, so counting the Jubilee would be unneeded; so the answer does not follow Rabbi Yehuda.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא מנו שמיטין ויובלות",
+      "en": "Did they not count Jubilees? Jeremiah says 'at the end of seven years you shall let go every man'; the Gemara says that verse is a reproof, then says Rabbi Yochanan instead holds that Jeremiah brought the tribes back.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ירמיה החזירן ויאשיה בן אמון מלך עליהן",
+      "en": "Proof: 'the seller shall not return to what was sold' is said by a prophet, so the Jubilee was in force, and Josiah ruled over them, shown by his altar at Beth El.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בתי החצרים נותנין להם כח יפה שבבתי ערי חומה",
+      "en": "Mishnah: houses in unwalled villages take the better rule of each: redeemable at once and within twelve months like houses, and leave the buyer at the Jubilee and by deduction of money like fields.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "על שדה הארץ יחשב",
+      "en": "A baraita: 'reckoned with the fields of the country' compares them to fields, which leave at the Jubilee, while 'redemption shall be his' means at once, and 'in the Jubilee it shall go out' is stated further.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מאי קאמר",
+      "en": "Why would one think the house does not leave at the Jubilee? Rav Huna says it is needed for a consecrated house redeemed by another, which could have been treated as final like a walled city or as going to the priests like an ancestral field.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מאי איריא גאלו אחר",
+      "en": "Rav Zeira asks why another must have redeemed it; Abaye says the verse is needed so that people do not say consecrated property leaves without redemption.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "ויצא ממכר",
+      "en": "This is learned from a Levite, whose power over what he sold is strong but weak over what he consecrates, and from 'that was sold', which means it goes free from sale but consecrated property leaves only by redemption.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הכל היו בכלל ונתן הכסף וקם לו",
+      "en": "Rabbi Oshaya disagrees: everything is covered by 'he shall give the money and it shall stand to him', and only the field is taken from the owner to the priests, so in his view the other houses stay as they are.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "המקדיש בית בבתי החצרים הרי זה גואל מיד",
+      "en": "A baraita supports Rav Huna and refutes Rabbi Oshaya: one who consecrates a house in unwalled villages redeems it at once and always, and if another redeems it and the Jubilee arrives, it returns to the owner.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Consecrated house in an unwalled village, redeemed by another",
+    "cols": ["Rav Huna", "Rabbi Oshaya"],
+    "rows": [
+      { "label": "At the Jubilee", "cells": ["Returns to the original owner", "Not stated here"] },
+      { "label": "Why 'and in the Jubilee it shall go out'", "cells": ["For the consecrated house", "For a house sold, not consecrated"] }
+    ],
+    "ruling": ["Baraita supports this view", "Refuted by the baraita"]
+  }
+}

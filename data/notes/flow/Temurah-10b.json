@@ -1,0 +1,14 @@
+{
+  "ref": "Temurah 10b",
+  "summary": "The Gemara explains why Rabbi Yochanan needed two statements about fetuses, then Rabbi Yirmeya raises a series of objections to Bar Padda from the Mishnah on how to circumvent the firstborn, from a baraita on shearing, from the Mishnah on substitution, and from the Mishnah in 16b. Rabbi Zeira answers each, mainly by saying they speak of sanctity of value or of already-consecrated offspring.",
+  "steps": [
+    { "type": "a", "he": "ואי אשמעינן בתרייתא", "en": "Both of Rabbi Yochanan's statements are needed: one where the owner consecrated the fetus itself and one where he consecrated the pregnant mother.", "refTo": null },
+    { "type": "c", "he": "איתיביה רבי ירמיה לרבי זירא", "en": "Rabbi Yirmeya objects to Bar Padda from a Mishnah: one who says 'what is in this animal's womb is a burnt offering' makes the male born a burnt offering, so a fetus is consecrated.", "refTo": 1 },
+    { "type": "a", "he": "אמר ליה: כי מתניא ההיא בקדושת דמים", "en": "Rabbi Zeira replies that the Mishnah means sanctity of value, which the Mishnah in Bekhorot shows is strong enough to exempt from the firstborn rule.", "refTo": 2 },
+    { "type": "c", "he": "האומר מה שבמעיה של זו עולה", "en": "A baraita says the mother may be shorn but not worked because of the fetus in her; Rabbi Zeira says this too is sanctity of value, which does forbid work, as shown by a Mishnah.", "refTo": 3 },
+    { "type": "c", "he": "אין ממירין לא אברין בעוברין, ולא עוברין באברין", "en": "The Mishnah on substitution implies that fetuses cannot be substituted but are consecrated; Rabbi Zeira says it speaks of offspring of already-consecrated animals.", "refTo": 4 },
+    { "type": "c", "he": "אי ולד קדשים, במעי אמן הוא דלא עבדין", "en": "If so, the Mishnah would imply that after birth they do substitute, but a baraita says offspring do not make a substitute; Rabbi Zeira answers that the Mishnah follows Rabbi Yehuda.", "refTo": 5 },
+    { "type": "c", "he": "מקדישין אברין ועוברין, אבל לא ממירין", "en": "Rabbi Yirmeya objects from the Mishnah in 16b that one may consecrate limbs and fetuses; the Gemara asks what 'consecrate' means if they are already consecrated, and the discussion continues on 11a.", "refTo": 6 }
+  ],
+  "machlokes": null
+}

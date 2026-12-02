@@ -1,0 +1,67 @@
+{
+  "ref": "Arakhin 30b",
+  "summary": "Continuing from 30a, a Sage challenges Abaye's claim that the redemption of a Hebrew slave is lenient. Abaye answers from the verses on the slave's treatment, and a long teaching of Rabbi Yosei son of Rabbi Chanina traces how sin with Sabbatical produce leads to ruin and finally to selling oneself. The Gemara then explains how the price rules of a slave sold to a gentile are derived from the verses, and derives the Mishnah's restrictions on redeeming a field from verses, ending with Rabbi Shimon's reason that they do not apply to Temple property.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ממאי דלקולא אימא לחומרא",
+      "en": "A Sage asks Abaye how he knows the verses on redeeming a slave are meant leniently and not strictly.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי טוב לו עמך",
+      "en": "Abaye: the Torah was lenient toward the slave, as 'it is good for him with you' means the owner shares the same food, drink and bed, so that buying a Hebrew slave is like buying a master for oneself.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "בא וראה כמה קשה אבקה של שביעית",
+      "en": "The Sage objects that Rabbi Yosei son of Rabbi Chanina shows how severe the dust of the Sabbatical year is: one who trades in its produce ends by selling his movables, then his fields, then his house.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "כיון שעבר אדם עבירה ושנה בה הותרה לו",
+      "en": "Rav Huna explains that repeated sin becomes as if permitted to him; Rabbi Yosei continues that the same man ends by borrowing at interest, selling his daughter, and finally selling himself, even to an idolater.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "תנא דבי רבי ישמעאל הואיל והלך ומכר עצמו לעבודה זרה",
+      "en": "Abaye answers that the Torah still restores such a slave, since he is redeemed to keep him from being absorbed among the gentiles.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אם עוד רבות בשנים",
+      "en": "Rav Nachman bar Yitzchak: two verses cover redeeming someone sold to a gentile, 'many years' and 'few years', meaning the price rises or falls, and he is redeemed by the lesser of 'the money of his purchase' or 'according to his years'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לא ימכור ברחוק כו׳ מנא הני מילי",
+      "en": "Where are the Mishnah's restrictions learned? A baraita reads 'his hand reaches' as his own money, so he may not borrow, and 'finds' as excluding what he already had, so he may not sell far or poor land.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למימרא ד מצא השתא משמע",
+      "en": "Does 'finds' mean only what is found now? A baraita on 'finds' in a different law implies something already there, and Rava answers that each is read by its own context.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "ואם גאל יגאל מלמד שלוה וגואל",
+      "en": "For Temple property: 'if he redeems, he shall redeem' teaches that he may borrow and redeem, and redeem in parts.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "מצינו במוכר שדה אחוזה שיפה כחו",
+      "en": "Rabbi Shimon gives the reason: a seller's power is strengthened because his field returns at the Jubilee, so he is stricter, while one who consecrates loses the field to the Kohanim, so he is given leniency.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

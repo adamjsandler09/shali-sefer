@@ -1,0 +1,69 @@
+{
+  "ref": "Arakhin 29a",
+  "summary": "The amud continues the discussion of an unspecified cherem, including the baraita on a Kohen's own dedicated field, and brings Rav's ruling like Rabbi Yehuda ben Beteira, and a case from Pumbedita. It asks whether the laws of cherem apply today, then ends the perek with Rabbi Yishmael's Mishnah on reconciling the two verses about firstborn animals.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "חרמי כהנים אין להן פדיון ונותנין לכהן",
+      "en": "A baraita: while the cherem stays in the owner's house it has the status of Temple property, but once given to a Kohen it is like ordinary property.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבי יהודה בן בתירא האי כשדה החרם מאי עביד ליה",
+      "en": "What does Rabbi Yehuda ben Beteira learn from 'like a field of cherem'? A baraita says it teaches that even a Kohen's own dedicated field leaves his hands and is divided among the Kohanim, like an ordinary ancestral field.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ורבי יהודה בן בתירא דחל על קדשי קדשים ועל קדשים קלים",
+      "en": "The Rabbis learn from the extra word 'the cherem' that unspecified cherem goes to the Kohanim, and Rabbi Yehuda ben Beteira learns that it applies to sacrifices from his own reading, following Rabbi Yishmael.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אמר רב הלכה כרבי יהודה בן בתירא",
+      "en": "Rav rules like Rabbi Yehuda ben Beteira, and the Gemara explains that Rav had a tradition in which the Mishnah and baraita are reversed, so it fits his ruling.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ההוא גברא דאחרמינהו לנכסיה בפומבדיתא",
+      "en": "A man in Pumbedita dedicated all his property, and Rav Yehuda told him to desacralize it with four zuz and throw them in the river, showing he holds an unspecified cherem goes to Temple upkeep; Ulla says he would have given it to the Kohanim.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אין עבד עברי נוהג אלא בזמן שהיובל נוהג",
+      "en": "A baraita says the laws of the Hebrew slave, the field of cherem and houses in walled cities apply only when the Jubilee does; yet the Pumbedita case applied cherem today.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מקרקעי דחוצה לארץ כמטלטלי דארץ ישראל דמי",
+      "en": "The baraita speaks of land in Israel; the Pumbedita case was movable property, and land outside Israel counts as movable.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כתוב אחד אומר תקדיש וכתוב אחד אומר לא יקדיש",
+      "en": "Mishnah: Rabbi Yishmael says one verse says to consecrate the firstborn and another says not to, so one may consecrate it as a vow of value, but not as an altar offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבנן אל תקדיש מיבעי ליה ללאו",
+      "en": "The Rabbis take 'do not consecrate' as a prohibition and 'consecrate' as teaching the mitzva to declare a firstborn holy; Rabbi Yishmael answers that it is holy from the womb and needs no declaration.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The two verses on the firstborn",
+    "cols": ["Rabbi Yishmael", "The Rabbis"],
+    "rows": [
+      { "label": "'Consecrate it'", "cells": ["Consecrate its value", "A mitzva to declare it holy"] },
+      { "label": "'Do not consecrate'", "cells": ["Not as an altar offering", "A prohibition"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

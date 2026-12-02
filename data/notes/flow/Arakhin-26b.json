@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 26b",
+  "summary": "The Gemara asks whether, for Rabbi Eliezer, an owner who redeems his own consecrated ancestral field in the second Jubilee cycle counts as 'another person', and resolves it from a baraita and a conversation between Ravina and Rav Ashi. A new Mishnah then asks whether land bought from one's father counts as ancestral if the father dies before or after the consecration, a dispute of Rabbi Meir against Rabbi Yehuda and Rabbi Shimon, which the Gemara traces to whether owning only the produce is like owning the land itself.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בעלים ביובל שני כאחר דמו או לא",
+      "en": "Does an owner who redeems his ancestral field in the second Jubilee cycle count as 'another person', so that the priests take it at the next Jubilee?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תא שמע לא יגאל יכול לא תהא נגאלת",
+      "en": "The earlier baraita on 'anymore' seems to show that such an owner is like another, but it is then re-read as dealing with a field the priest had consecrated, so it proves nothing.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "רבי אליעזר אומר גאלה בעלים ביובל שני",
+      "en": "Another baraita settles it: Rabbi Eliezer says that if the owner redeemed it in the second cycle, the field goes out to the priests at the Jubilee.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "האנן לא תנן הכי",
+      "en": "Ravina objects that the Mishnah says the priests do not enter until another redeems it; Rav Ashi answers that in the second cycle the owner counts as another.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אי ממתניתין הוה אמינא",
+      "en": "In a second version the baraita says the opposite, and Rav Ashi explains it is still needed: from the Mishnah alone one might have thought the second-cycle owner counts as another.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הלוקח שדה מאביו ומת אביו ואחר כך הקדישה",
+      "en": "Mishnah: if a son who bought land from his father consecrates it after the father dies, it is treated as ancestral; if before, it is a purchased field, says Rabbi Meir.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה ורבי שמעון אומרים הרי היא כשדה אחוזה",
+      "en": "Rabbi Yehuda and Rabbi Shimon say it is ancestral even if he consecrated it before his father died, since the verse excludes only a field that is not due to become his ancestral field.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שדה מקנה אינה יוצאה לכהנים ביובל",
+      "en": "A purchased field never goes to the priests, because a person cannot consecrate what is not his; priests and Levites may consecrate and redeem their ancestral fields at any time.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מנין ללוקח שדה מאביו והקדישה",
+      "en": "A baraita gives the verse 'which is not of his ancestral field' for each side, with Rabbi Meir excluding a field that is already ancestral and the others a field that is due to become so.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "לימא בהא קא מיפלגי",
+      "en": "Do they differ over whether acquiring the produce of a field is like acquiring the field itself? Rav Nachman bar Yitzchak begins to reply that in general Rabbi Shimon and Rabbi Yehuda do treat it as the same, and the answer continues on 27a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Land bought from one's father",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda and Rabbi Shimon"],
+    "rows": [
+      { "label": "Consecrated after father's death", "cells": ["Ancestral field", "Ancestral field"] },
+      { "label": "Consecrated before father's death", "cells": ["Purchased field", "Ancestral field"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

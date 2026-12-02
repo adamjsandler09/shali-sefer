@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 30a",
+  "summary": "The Gemara finishes the dispute about a slave or field sold in a way the Torah forbids, then clarifies the Mishnah's years and Rabbi Eliezer's three crops. A new Mishnah asks how the owner calculates his redemption when the field was resold at a different price, and lists what he may not do when redeeming: sell far to redeem near, or redeem in halves. The Gemara derives the price rule from verses and from the Hebrew slave, and the amud ends in the middle of an Abaye statement that continues on 30b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אינה מכורה ומעות מתנה",
+      "en": "Rav Anan could not decide Shmuel's view from the baraita; perhaps for Shmuel the money is a gift to the buyer, like the dispute over one who betroths his sister, where Rav says the money returns and Shmuel says it is a gift.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי חזית דקנסינן ליה ללוקח",
+      "en": "Abaye asks why we penalize the buyer rather than the seller; Rav Yosef answers that it is not the mouse but the hole that steals, so we penalize the one who is party to the prohibition.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "השתא הובירה עולה לו נרה מיבעיא",
+      "en": "If a fallow year counts toward the two years, why mention a plowed one? Because one might have said the seller must repay him for the improvement and let him go.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "פעמים שאדם אוכל שלש תבואות בשתי שנים",
+      "en": "A baraita for Rabbi Eliezer: the verse says 'the number of crops', so a buyer who bought before Rosh Hashana a field full of produce may eat three crops in two years.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מכרה לראשון במנה ומכר ראשון לשני במאתים",
+      "en": "Mishnah: if the first buyer paid a maneh and the second two hundred, the owner calculates only with the first; if the first paid two hundred and the second a maneh, he calculates with the second.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא ימכור ברחוק ויגאל בקרוב",
+      "en": "The owner may not sell a distant or poor field to redeem a near or good one, may not borrow to redeem, and may not redeem in parts; all of these are permitted with Temple property, a stricter rule for an ordinary person.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "אשר מכר לו",
+      "en": "A baraita learns the first case from 'to the man to whom he sold' and the second from 'to the man within whose hands it is', according to Rabbi (Yehuda HaNasi).",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "רבי דוסתאי בן יהודה אומר מכרה לו במנה והשביחה",
+      "en": "Rabbi Dostai ben Yehuda says if sold for a maneh and it rose to two hundred, only a maneh counts, from 'the surplus in his hands'; if it fell, the lower value counts, from 'the surplus in the land'.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "וממאי דלקולא דלמא לחומרא",
+      "en": "How do we know the rule is lenient to the owner, not strict? A verbal analogy to the redemption of a Hebrew slave, who is always redeemed at the lesser figure, as a baraita derives from 'the money of his purchase' and 'according to his years'.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ואין לי אלא עבד עברי הנמכר לגוי",
+      "en": "That covers a slave sold to a gentile; for one sold to a Jew, a verbal analogy of 'hired worker' to 'hired worker' includes him, and then Abaye begins a statement that continues on 30b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Redeeming after the field's price changed",
+    "cols": ["Rabbi (Yehuda HaNasi)", "Rabbi Dostai ben Yehuda"],
+    "rows": [
+      { "label": "Basis of calculation", "cells": ["The price with the one in whose hands it is", "The lesser of the original price or the field's value"] },
+      { "label": "Case of price rising, falling, rising", "cells": ["Differs (inferred)", "Differs (inferred)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

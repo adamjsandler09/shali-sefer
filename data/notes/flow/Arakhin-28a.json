@@ -1,0 +1,76 @@
+{
+  "ref": "Arakhin 28a",
+  "summary": "After the last case of the owner's bidding, the amud opens a new topic: the cherem, an item dedicated to the priests. The Mishnah and Gemara teach that a person may not dedicate everything he owns, and the Gemara derives this from the verse, with Rabbi Elazar ben Azarya adding a limit on charity. The next Mishnah on what cannot be dedicated and whether Kohanim and Levites may dedicate (Rabbi Yehuda against Rabbi Shimon) is analysed, running into Rabbi Chiyya bar Avin's statement that continues on 28b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מחרים אדם מצאנו ומבקרו",
+      "en": "Mishnah: a person may dedicate part of his flock, cattle, Canaanite slaves and ancestral field, but if he dedicates all of them it does not take effect, says Rabbi Eliezer; Rabbi Elazar ben Azarya adds an argument from what is owed to oneself.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי",
+      "en": "Where is this learned? A baraita reads the verse 'of all that he has, of man, of animal, of his ancestral field' as meaning not all of each, and its 'notwithstanding' means that if he dedicated all, it does not take effect.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "וצריכא דאי כתב רחמנא מכל אשר לו",
+      "en": "Each category must be written: the verse could not teach one and let the others follow, since slaves and land are needed for a livelihood, but movable goods might otherwise have been dedicated entirely.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "בהמה למה לי",
+      "en": "Why does the verse mention animals? To teach that only what a person may always sell can be dedicated, which excludes his children, Hebrew slaves and bought field.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "היינו תנא קמא",
+      "en": "Rabbi Elazar ben Azarya seems to repeat the first tanna; the difference is Rabbi Ila's rule from Usha that a person giving charity should not give more than a fifth.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ולא הניחו לו חבריו",
+      "en": "In an incident, a person wanted to give away more than a fifth, and his colleague, named as Rabbi Yeshevav or Rabbi Akiva, did not let him.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המחרים בנו ובתו ועבדו ושפחתו העברים",
+      "en": "Mishnah: a person cannot dedicate his children, Hebrew slaves or a purchased field, as they are not his; Rabbi Yehuda says Kohanim and Levites cannot dedicate, while Rabbi Shimon says Kohanim cannot but Levites can.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נראין דברי רבי יהודה בקרקעות",
+      "en": "Rabbi (Yehuda HaNasi) says Rabbi Yehuda is right about land, since Levite land is a permanent possession, and Rabbi Shimon is right about movable property, which is not theirs.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ורבי יהודה בשלמא כהנים אין מחרימין",
+      "en": "Why can't Levites dedicate movable goods under Rabbi Yehuda? Because the verse links movable property to land.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ורבי שמעון בשלמא כהנים כדאמרן",
+      "en": "If Levites can dedicate under Rabbi Shimon, why not land? The Gemara says he means only movables, and Rabbi's statement means Rabbi Shimon agrees with Rabbi Yehuda about land.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Dedicating by Kohanim and Levites",
+    "cols": ["Rabbi Yehuda", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Kohanim dedicate", "cells": ["No", "No (cherem is theirs)"] },
+      { "label": "Levites: movable goods", "cells": ["No (linked to land)", "Yes"] },
+      { "label": "Levites: land", "cells": ["No", "No (agrees)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

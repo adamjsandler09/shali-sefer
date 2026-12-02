@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 29b",
+  "summary": "A new perek begins with the rules of a field sold while the Jubilee is observed: the seller may not redeem it before two years of crops have passed, and the Mishnah lists which years count. The Gemara asks whether the wording means redeeming is forbidden, then takes up the dispute of Rav and Shmuel over a field sold in the Jubilee year itself, and whether a slave sold to a gentile is freed. The discussion continues on 30a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "המוכר את שדהו בשעת היובל",
+      "en": "Mishnah: one who sells a field when the Jubilee is in force may not redeem it before two years, since the verse speaks of 'the number of years of the crops'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היתה שנת שדפון וירקון או שנת שביעית",
+      "en": "A year of blight or mildew, or a Sabbatical year, does not count toward the two years, but a year the field was plowed or left fallow does; Rabbi Eliezer says that if he sold before Rosh Hashana a field full of fruit, the buyer eats three crops in two years.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אלא אינו מותר לגאול אלמא קסבר איסורא נמי איכא",
+      "en": "The Mishnah says he is 'not permitted' to redeem, not just that he cannot, so there is a prohibition, even against showing him the money; the seller breaks a positive mitzva and the buyer too, since the verse requires him to buy for years.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "המוכר שדהו בשנת היובל עצמה",
+      "en": "Rav and Shmuel disagree: Rav says a field sold in the Jubilee year itself is sold but leaves the buyer at once, while Shmuel says it is not sold at all.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "קל וחומר ומה מכורה כבר יוצאה",
+      "en": "Shmuel argues a fortiori: if a field already sold goes out in the Jubilee, one not yet sold should not be sold.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ולרב לא אמרינן קל וחומר כי האי גוונא",
+      "en": "A baraita uses the same reasoning to forbid selling a daughter as a maidservant after she matures; Rav answers that she is never sold again, but a field may later be sold again.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אחר היובל שנים תקנה",
+      "en": "A baraita says that in the Jubilee year itself one may not sell, and if he did, it is not sold; Rav answers that it is not sold for the number of crops, but is sold and goes out.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ואי איזדבוני מיזדבנה תיקום ברשותיה עד בתר יובל",
+      "en": "If sold, the buyer could keep it until after the Jubilee to eat two crops; the answer is that he entered the field to eat produce there and here he did not.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "המוכר עבדו לגוים או בחוצה לארץ יצא לחירות",
+      "en": "Rav Anan heard two rulings from Shmuel: the Jubilee-year sale and a slave sold to a gentile or outside Israel goes free; he does not remember in which Shmuel said the sale is cancelled and the money returned.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "המוכר עבדו בחוצה לארץ יצא לחירות וצריך גט שיחרור מרבו שני",
+      "en": "Rav Yosef answers from a baraita that calls the buyer 'his master', so the sale of the slave stands, and Shmuel's cancelled sale is the field.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Field sold in the Jubilee year itself",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Is it sold", "cells": ["Sold, but goes out at once", "Not sold at all"] },
+      { "label": "The money", "cells": ["Buyer loses it", "Returned"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

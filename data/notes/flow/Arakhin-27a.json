@@ -1,0 +1,69 @@
+{
+  "ref": "Arakhin 27a",
+  "summary": "The amud finishes the previous perek, explaining why Rabbi Yehuda and Rabbi Shimon read the verse as they do and why the Mishnah mentions priests and Levites. It then opens the next perek, the procedure for redeeming a field consecrated when the Jubilee does not apply: the owner must bid first, because he adds a fifth. The Gemara examines why, and Rabbi Yosei's dispute over a bid of an egg's worth, and the next Mishnah begins on competing bids, which continues on 27b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לכתוב רחמנא אם משדה מקנתו אשר לא שדה אחוזתו",
+      "en": "Rabbi Yehuda and Rabbi Shimon find an extra word in the verse, 'of his ancestral field', which teaches that a field due to become ancestral is excluded from being purchased.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא מקדישין מאי איריא כהנים ולוים",
+      "en": "Priests and Levites may always redeem, which is new, but why does the Mishnah say they may always consecrate, since an Israelite may do so too? The answer: the Mishnah is simply matching the wording of the earlier Mishnah's rules.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המקדיש את שדהו בשעה שאין היובל",
+      "en": "Mishnah: when someone consecrates his field at a time when the Jubilee is not in force, the treasurer tells the owner to bid first, since the owner adds a fifth and others do not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אומרין והתניא כופין",
+      "en": "The Mishnah says the treasurer only 'says' this, but a baraita says he compels him; so 'says' means compels, or he first asks and then compels.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי איריא שהבעלים נותנין חומש",
+      "en": "Why give the fifth as the reason, when the owner loves the field and will pay more, and when redemption is his mitzva anyway? The Gemara says the tanna gives one reason and there are others besides.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מעשה באחד שהקדיש שדהו מפני רעתה",
+      "en": "Incident: an owner who consecrated a poor field bid an issar; Rabbi Yosei says he actually bid an egg's worth, and the treasurer then said the field was his, so he lost the issar and kept the field.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לימא בהא קמיפלגי",
+      "en": "Do they differ over whether something worth money is like money itself? The Gemara answers that everyone agrees it is, and they differ over whether one may redeem with something whose fifth is worth less than a peruta.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר אחד הרי היא שלי בעשר סלעים",
+      "en": "Mishnah: five people bid ten, twenty, thirty, forty and fifty sela, and if the top bidder backs out, the treasurer collects up to ten sela from his property and the field goes to the next highest.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הבעלים אומרים בעשרים וכל אדם אומרים בעשרים",
+      "en": "If the owner and a stranger bid the same twenty, the owner takes precedence because he adds a fifth; the Mishnah goes on to a one-sela raise, which continues on 27b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The owner's bid of an issar",
+    "cols": ["Tanna Kamma", "Rabbi Yosei"],
+    "rows": [
+      { "label": "What he bid", "cells": ["An issar", "An egg's worth"] },
+      { "label": "Redeeming with something worth less", "cells": ["Needs a fifth worth a peruta", "Even an egg works"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

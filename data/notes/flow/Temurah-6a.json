@@ -1,0 +1,15 @@
+{
+  "ref": "Temurah 6a",
+  "summary": "The Gemara finishes testing Abaye and Rava against cases of effective forbidden acts (unblemished animals for Temple upkeep, robbery, collateral, and leaving the corner of the field). Then Rav Acha asks Rav Ashi what, after all the explanations, they still dispute, and Rav Ashi points to fixed interest, which continues on 6b.",
+  "steps": [
+    { "type": "c", "he": "נדבה תעשה אתו", "en": "An unblemished animal consecrated for Temple upkeep takes effect despite the prohibition, against Rava; he answers that the same verse that includes blemished animals for the altar includes unblemished ones for upkeep.", "refTo": null },
+    { "type": "c", "he": "והרי גזל, דרחמנא אמר", "en": "A thief who turned stolen wood into vessels pays by the value at the time of the theft, even though the object changed, which seems to refute Rava.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא אשר גזל", "en": "Rava answers that 'what he robbed' means exactly as he robbed it, while Abaye uses the phrase for the fifth added when one swears falsely about what he stole himself, not his father's theft.", "refTo": 2 },
+    { "type": "c", "he": "והרי משכון, דרחמנא אמר", "en": "Taking collateral by force from the borrower's house is forbidden, yet the Mishnah says the lender must return the pillow at night and the plow by day, which seems to refute Rava.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא השב תשיב", "en": "Rava answers that 'you shall surely return' obliges return; Abaye says it teaches there is a duty to return and not just a choice.", "refTo": 4 },
+    { "type": "c", "he": "והרי פאה, דרחמנא אמר", "en": "If one did not leave the corner of the field, he may still give pe'a from the sheaves or the pile before smoothing, which seems to refute Abaye.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא תעזוב", "en": "Abaye says the extra word 'leave' creates an exception; Rava says it refers to a person who renounced his vineyard and then harvested it early.", "refTo": 6 },
+    { "type": "q", "he": "והשתא דשנינן כל הני שינויי, דאביי ורבא במאי פליגי", "en": "Rav Acha asks what Abaye and Rava still dispute now that all cases have been explained; Rav Ashi says they differ on fixed interest, as Rabbi Elazar and Rabbi Yochanan do.", "refTo": 6 }
+  ],
+  "machlokes": null
+}

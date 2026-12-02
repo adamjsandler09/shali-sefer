@@ -1,0 +1,15 @@
+{
+  "ref": "Temurah 7b",
+  "summary": "The amud finishes the discussion of consecrating blemished animals for Temple upkeep and for the altar, then considers Abaye and Rava on whether lashes apply to a prohibition that covers several acts. A new Mishnah on who may substitute opens: priests and Israelites each substitute for their own offerings, but priests cannot for sin offerings, guilt offerings or firstborns. It continues on 8a.",
+  "steps": [
+    { "type": "p", "he": "נדבה תעשה אתו — זה קדשי בדק הבית", "en": "A baraita derives that one may consecrate blemished animals for Temple upkeep, both as a gift and as a vow, but not for the altar.", "refTo": null },
+    { "type": "q", "he": "ואלא אותו למה לי", "en": "The word 'it' teaches that one may not consecrate an unblemished animal for Temple upkeep as a gift offering, which transgresses a positive command and a prohibition from the opening of the passage, per Rabbi Yehuda.", "refTo": 1 },
+    { "type": "n", "he": "המעלה אברי בעלי מומין לגבי מזבח", "en": "Rava says one who burns a blemished animal's parts on the altar violates both burning all of it and burning part of it; Abaye says one is not flogged for a prohibition that covers many cases together.", "refTo": null },
+    { "type": "c", "he": "המקדיש בעלי מומין לגבי מזבח — עובר משום חמשה שמות", "en": "A baraita on the five prohibitions against one person refutes Abaye, who answers it speaks of separate men; the Gemara says this does not work.", "refTo": 3 },
+    { "type": "n", "he": "הכהנים ממירין בשלהן, וישראל ממירין בשלהן", "en": "Mishnah: priests and Israelites each substitute only for their own offerings; priests do not substitute for a sin offering, guilt offering or firstborn.", "refTo": null },
+    { "type": "q", "he": "מפני מה אין ממירין בבכור", "en": "Rabbi Yochanan ben Nuri asks why not for the firstborn; Rabbi Akiva says the sin offering, guilt offering and firstborn are all gifts to the priest.", "refTo": 5 },
+    { "type": "c", "he": "תאמר בבכור שזכין בו בחייו", "en": "Rabbi Yochanan ben Nuri objects: priests have no claim to a sin offering in its lifetime but do to a firstborn; Rabbi Akiva says the holiness of a substitute attaches in the owner's house like the original.", "refTo": 6 },
+    { "type": "q", "he": "בכור מוכרין אותו תם חי", "en": "A Mishnah elsewhere lets one sell a living unblemished firstborn; Rav Nachman says that is only today when the priest has a share, and not when the Temple stands (continues on 8a).", "refTo": 5 }
+  ],
+  "machlokes": null
+}

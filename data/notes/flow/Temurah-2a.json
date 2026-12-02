@@ -1,0 +1,26 @@
+{
+  "ref": "Temurah 2a",
+  "summary": "Temurah opens with the Mishnah that anyone, man or woman, can make a substitute animal holy by designating it in place of a consecrated one, although doing so is forbidden and earns lashes. The Gemara first resolves a seeming contradiction in the Mishnah's wording, then shows that 'everyone' includes an inheritor, which leads to Rabbi Meir and Rabbi Yehuda's dispute about whether an inheritor may lay hands on an offering or substitute. The discussion continues into 2b.",
+  "steps": [
+    { "type": "n", "he": "הכל ממירין, אחד אנשים ואחד נשים", "en": "Mishnah: everyone, men and women alike, can substitute; this does not mean it is permitted, only that if one did substitute, the substitution takes effect and he receives the forty lashes.", "refTo": null },
+    { "type": "c", "he": "הא גופא קשיא: אמרת הכל ממירין", "en": "The Mishnah contradicts itself: 'everyone substitutes' sounds like permission to do so from the start, yet it then says this is effective only after the fact.", "refTo": 1 },
+    { "type": "a", "he": "אלא אמר רב יהודה: הכי קתני", "en": "The verse itself forbids substitution, so Rav Yehuda reads the Mishnah as 'everyone can make a substitute holy' (it takes effect), not as permission to do it.", "refTo": 2 },
+    { "type": "q", "he": "הכל לאיתויי מאי", "en": "What does the word 'everyone' add?", "refTo": 1 },
+    { "type": "a", "he": "לאיתויי יורש, ודלא כרבי יהודה", "en": "It includes an inheritor of a consecrated animal, so the Mishnah is not like Rabbi Yehuda.", "refTo": 4 },
+    { "type": "p", "he": "יורש סומך, יורש ממיר", "en": "A baraita records the dispute: Rabbi Meir says an inheritor lays hands on the offering and also substitutes; Rabbi Yehuda says he does neither.", "refTo": 5 },
+    { "type": "q", "he": "מאי טעמא דרבי יהודה", "en": "What is Rabbi Yehuda's reason?", "refTo": 6 },
+    { "type": "a", "he": "יליף תחילת הקדש מסוף הקדש", "en": "He learns the start of consecration (substitution) from its end (laying hands): since an inheritor does not lay hands, he does not substitute either.", "refTo": 7 },
+    { "type": "q", "he": "וסמיכה גופה מנלן", "en": "And where does the rule that an inheritor does not lay hands come from? The word 'his offering' appears three times, excluding a gentile's offering, another person's offering, and one's father's offering.", "refTo": 8 },
+    { "type": "c", "he": "ולרבי מאיר דאמר יורש סומך, והכתיב", "en": "Rabbi Meir should then be contradicted by the third 'his offering'; the Gemara answers that he uses it to include joint owners, who must all lay hands, and that Rabbi Yehuda can either reject joint owners or get that law from one verse that covers both gentile and another's offering.", "refTo": 9 }
+  ],
+  "machlokes": {
+    "title": "An inheritor of a consecrated animal",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Lays hands on the offering", "cells": ["Yes", "No"] },
+      { "label": "Can substitute", "cells": ["Yes", "No"] },
+      { "label": "Reasoning", "cells": ["'Hamer yamir' includes the inheritor", "Learns start of consecration from its end"] }
+    ],
+    "ruling": ["The Mishnah's 'everyone' follows him", "Mishnah is not like him"]
+  }
+}

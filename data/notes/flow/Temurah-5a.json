@@ -1,0 +1,25 @@
+{
+  "ref": "Temurah 5a",
+  "summary": "Abaye and Rava's dispute from 4b (does a forbidden act still take effect?) is tested against a series of cases where the law seems to go the other way. For each, the Gemara shows how each Amora explains it: the rapist who divorces, terumah from poor produce, terumah from one kind for another, and a devoted item. It continues on 5b.",
+  "steps": [
+    { "type": "c", "he": "אונס שגירש, אם ישראל הוא", "en": "A baraita says an Israelite rapist who divorced his victim remarries her without lashes, which seems to refute Rava, who says the act has no effect and is flogged.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא", "en": "Rava says 'all his days' makes him liable to remarry and so the prohibition is fixable by a positive command; Abaye says the verse teaches there is no option to refuse.", "refTo": 1 },
+    { "type": "c", "he": "והרי תורם מן הרעה על היפה", "en": "Separating terumah from poor produce for good produce is forbidden, yet a Mishnah says his terumah is terumah; this seems to refute Rava.", "refTo": null },
+    { "type": "a", "he": "שאני התם, כרבי אילעא", "en": "Rava follows Rabbi Ila'a, who learns from 'you shall not bear sin' that such terumah takes effect; Abaye says that verse teaches only that it is a sin to give less than the best.", "refTo": 3 },
+    { "type": "c", "he": "והרי ממין על שאינו מינו", "en": "Separating terumah from one kind for another is forbidden and does not take effect, which seems to refute Abaye.", "refTo": null },
+    { "type": "a", "he": "שאני התם, דאמר קרא", "en": "Abaye says the word 'first part of them' requires a separate terumah for each kind; Rava says it teaches this only for wine and oil, where 'best' is written twice, but not for wine and grain.", "refTo": 5 },
+    { "type": "c", "he": "והרי חרמים, דאמר רחמנא", "en": "A devoted item given to the priests cannot be redeemed despite the verse, which looks like a ban that is effective, against Abaye.", "refTo": null },
+    { "type": "a", "he": "קדש קדשים הוא", "en": "Abaye says the words 'most holy' show it must stay as it is; the Gemara continues with Rava's use of the word on 5b.", "refTo": 7 }
+  ],
+  "machlokes": {
+    "title": "Does a forbidden act take effect? (cases tested)",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "General rule", "cells": ["Effective though forbidden", "Not effective"] },
+      { "label": "Rapist who divorces", "cells": ["Verse 'all his days' is needed to allow remarriage", "Verse makes it a fixable prohibition"] },
+      { "label": "Terumah from poor produce", "cells": ["Verse teaches it is a sin not to give best", "Verse says it takes effect"] },
+      { "label": "Terumah from a different kind", "cells": ["'First part' verse makes it ineffective", "Only where 'best' is written twice"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

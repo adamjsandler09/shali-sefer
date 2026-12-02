@@ -1,0 +1,75 @@
+{
+  "ref": "Arakhin 31b",
+  "summary": "The amud finishes the interest question, then examines the Mishnah's rules on a house in a walled city: heirs, a resale, whose the house becomes at the end of the year, and how a leap year or an extra month counts. It derives that the house becomes the buyer's outright, even if given as a gift, and ends with Hillel's rule to stop a buyer from hiding, whose logic the Gemara applies to a husband's condition on a divorce.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דכולי עלמא צד אחד ברבית אסור",
+      "en": "Rava: everyone forbids interest that may go in only one direction; the Rabbis and Rabbi Yehuda differ over interest given on condition that it be returned.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מת המוכר יגאל בנו פשיטא",
+      "en": "It is obvious that the seller's son can redeem; the Gemara says the verse's 'and a man who sells' might have excluded him, but 'its redemption shall be' includes any redeemer, and likewise the buyer's son.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למי חלוט",
+      "en": "If the house was resold, to whom does it become final after a year? Rabbi Elazar says to the first buyer, Rabbi Yochanan to the second, since the first sold him whatever rights would come.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מכר שני בתי ערי חומה אחד בחמשה עשר באדר הראשון",
+      "en": "Rabbi Abba bar Memel: with two houses sold in a leap year, one in the first Adar and one in the second Adar, the later one completes its year earlier, on the first of the next Adar; and he gives the same for two lambs born on those dates.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולימא ליה אנא קדים שחין נורא מקמא דידך",
+      "en": "Ravina objects that the first buyer could say he was first; the Gemara answers that the other can reply that the first went into the leap month, and the second did not.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מונה שלש מאות וששים וחמשה ימים כמנין ימות החמה",
+      "en": "A baraita: Rabbi says one counts 365 days like the solar year, while the Sages say twelve months from day to day, adding the extra month if it is a leap year.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לצמיתות לרבות את המתנה",
+      "en": "The word 'in perpetuity' means outright and also includes a gift, by a verbal analogy; Rav Pappa says this works even for Rabbi Meir, and the Gemara rejects that and says it does not follow Rabbi Meir.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המקדיש בית בבתי ערי חומה הרי זה גואל וגואל לעולם",
+      "en": "A baraita: one who consecrates a house in a walled city may always redeem it, and if another redeems it and a year passes it is final for him; Shmuel learns this from 'to the one who buys it', and 'for his generations' excludes the Temple.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לא יצא ביובל למה לי",
+      "en": "Why 'it shall not go out at the Jubilee' when 'in perpetuity' is written? Rav Safra says it is needed for a sale where the Jubilee arrives within the year.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "התקין הלל שיהא חולש מעותיו ללשכה",
+      "en": "Mishnah: the buyer used to hide on the last day so the house would become his; Hillel decreed the seller may leave his money in the chamber, break the door and enter, and Rava applies this to a divorce on condition that the wife give money, where it works only if she gives it willingly.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A resold house in a walled city",
+    "cols": ["Rabbi Elazar", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "To whom the house becomes final", "cells": ["The first buyer", "The second buyer"] },
+      { "label": "Reason", "cells": ["The year is counted for him", "The first sold him all rights that would come"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

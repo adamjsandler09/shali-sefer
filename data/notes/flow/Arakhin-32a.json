@@ -1,0 +1,76 @@
+{
+  "ref": "Arakhin 32a",
+  "summary": "The Gemara finishes the inference from Hillel's decree about forced payment and its use for a divorce condition, then explains what counts as a house of a walled city: the Mishnah includes whatever is inside the wall, and Rabbi Meir adds even fields. It also covers a house built into the wall, and a new Mishnah on which cities count, requiring a wall from the time of Joshua; the amud ends in the middle of the list of such cities.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מדאיצטריך ליה להלל לתקוני נתינה בעל כרחו הויא נתינה",
+      "en": "Since Hillel had to decree that forced payment counts as giving, in general forced giving would not count, and Rava applies this to a divorce on condition that the wife pay.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ודילמא כי איצטריכא ליה להלל לתקוני שלא בפניו",
+      "en": "Rav Pappa or Rav Ashi objects that Hillel may have needed his decree only when the seller paid in the buyer's absence; and in another version of the same debate, the inference is similarly questioned by Rav Pappa or Rav Shimi bar Ashi.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל שהוא לפנים מן החומה הרי הוא כבתי ערי חומה",
+      "en": "Mishnah: whatever is inside the wall counts like houses of walled cities, except fields; Rabbi Meir includes fields; for a house built into the wall, Rabbi Yehuda says no and Rabbi Shimon says its outer wall is the city wall.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בתי בדים ובתי מרחצאות ומגדלות ושובכין",
+      "en": "A baraita: Rabbi Yehuda reads 'in the city' as including olive presses, bathhouses, towers, dovecotes and pits, but 'house' excludes fields; Rabbi Meir includes even fields.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ואלא הא כתיב בית",
+      "en": "If Rabbi Meir includes fields, what does 'house' exclude? Rav Chisda says in the name of Rav Ketina they differ on a salt-pit and a pond, which Rabbi Meir treats like houses and Rabbi Yehuda like fields.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ושניהם מקרא אחד דרשו",
+      "en": "Rabbi Yochanan: both Rabbi Yehuda and Rabbi Shimon learn from the verse about Rahab, who lived in the wall; Rabbi Shimon reads it plainly, while Rabbi Yehuda says it speaks of living in a wall and not in a walled city.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "עיר שגגותיה חומתה",
+      "en": "Mishnah: a city whose roofs form its wall, or one not walled since the time of Joshua son of Nun, is not a walled city; it then names the walled cities, among them old Tzippori, Gush Chalav, Yodfat, Gamla, Gedod, Chadid, Ono and Jerusalem.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חומה ולא שור איגר",
+      "en": "A baraita: 'wall' and not a roof-wall, and 'around' excludes Tiberias, whose wall is only on one side.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "אף על פי שאין לו עכשיו והיה לו קודם לכן",
+      "en": "Rabbi Eliezer bar Yosei reads 'which has a wall' to include a city that had a wall at the earlier time even if it has none now.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "גמלא בגליל וגדוד בעבר הירדן",
+      "en": "A teaching places Gamla in the Galilee, Gedod across the Jordan, and Chadid, Ono and Jerusalem in Judea; the Gemara asks what this statement means, and the answer is on 32b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "What counts as a house in a walled city",
+    "cols": ["Rabbi Yehuda", "Rabbi Meir"],
+    "rows": [
+      { "label": "Fields inside the wall", "cells": ["Not included", "Included"] },
+      { "label": "Salt-pit and pond", "cells": ["Like fields", "Like houses"] },
+      { "label": "House built in the wall", "cells": ["Not like a walled city", "Not stated here"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "ref": "Arakhin 31a",
+  "summary": "The Gemara resolves the conflicting baraitot on borrowing to redeem Temple land as a dispute between the Rabbis and Rabbi Shimon. A new Mishnah turns to houses in walled cities: the seller may redeem at once and for twelve months, after which the house is the buyer's permanently. The Gemara asks how Rabbi Yehuda HaNasi differs on counting the year, and why the Mishnah calls the redemption a form of interest that is not interest, tied to Rabbi Yehuda's view on uncertain interest.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "לוה וגואל וגואל לחצאין ותניא אידך אינו לוה וגואל",
+      "en": "Two baraitot disagree on whether one may borrow to redeem Temple land and redeem it in parts; the Gemara says one follows the Rabbis and the other Rabbi Shimon.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוכר בית בבתי ערי חומה",
+      "en": "Mishnah: one who sells a house in a walled city may redeem it at once and for twelve months, which looks like interest but is not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מונין שנה אלא משעה שמכר",
+      "en": "The year is counted from the time of the sale, and the heirs of seller and buyer have the same rights.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הגיע יום שנים עשר חדש ולא נגאלה היתה חלוטה לו",
+      "en": "If twelve months pass without redemption the house is the buyer's outright, whether he bought it or received it as a gift; 'complete' includes the extra month in a leap year, and Rabbi says it gives the seller a year plus its leap month.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מתניתין דלא כרבי",
+      "en": "The Mishnah does not follow Rabbi, who reads 'days' as meaning at least two, so that the seller may not redeem within the first two days of the year.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ורבנן האי ימים מאי עבדי ליה",
+      "en": "What do the Rabbis learn from 'days'? That the year runs from the day of sale to the same day, and that it is the buyer's year from the sale and not a calendar year.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ורבי מעת לעת מנא ליה",
+      "en": "How does Rabbi learn that it runs from the same hour? From the word 'complete', and the Gemara concludes he learns both day-to-day and hour-to-hour from 'until the end of the year of his sale'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הרי זה כמין רבית ואינו רבית",
+      "en": "The Mishnah says it is not interest, but a baraita calls it complete interest that the Torah permitted.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא קשיא הא רבי יהודה והא רבנן",
+      "en": "Rabbi Yochanan: the Mishnah follows Rabbi Yehuda, the baraita the Rabbis, in the case of a debtor who sells his field to his creditor so that the creditor eats its produce.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "צד אחד ברבית",
+      "en": "They differ over interest in which one side may gain and it is uncertain; the Rabbis forbid it and Rabbi Yehuda permits, as shown by the sale of Baitos ben Zunin.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "A debtor's field sold to his creditor",
+    "cols": ["The Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Seller eats the produce", "cells": ["Permitted", "Permitted"] },
+      { "label": "Buyer eats the produce", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Interest that may go one way", "cells": ["Forbidden", "Permitted"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

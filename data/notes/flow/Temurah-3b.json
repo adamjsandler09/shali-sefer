@@ -1,0 +1,17 @@
+{
+  "ref": "Temurah 3b",
+  "summary": "Continuing Rabbi Yosei HaGelili's exceptions to 'no lashes without action', the amud discusses the sources for flogging for a vain oath, a false oath about the past or future, and cursing another by God's name. It also defends the Mishnah's own wording about substitution. It ends in the middle of the curse discussion and continues on 4a.",
+  "steps": [
+    { "type": "q", "he": "ואימא לא תיהוי ליה נקיות כלל", "en": "Rav Pappa asks why the verse 'will not hold him guiltless' doesn't mean he is never cleared; Abaye says 'the Lord' is written to show only the heavenly court withholds clearing, while the earthly court flogs and clears him.", "refTo": null },
+    { "type": "q", "he": "שבועת שקר מנלן", "en": "Having found a source for a vain oath, where is a false oath learned? From the repeated word 'in vain': if one does not teach the vain oath, take it as teaching the false oath.", "refTo": 1 },
+    { "type": "c", "he": "מתקיף לה רבי אבהו: שבועת שקר היכי דמי", "en": "Rabbi Abbahu objects: if it means swearing not to eat and then eating, that involves an action; if it means swearing to eat and not eating, Rabbi Yochanan and Reish Lakish say no lashes.", "refTo": 2 },
+    { "type": "a", "he": "אלא אמר רבי אבהו", "en": "Rabbi Abbahu says the case is an oath about the past ('I ate' or 'I did not eat'), which is violated by speech alone; Rava says the Torah explicitly made the false oath like the vain oath, both about the past.", "refTo": 3 },
+    { "type": "c", "he": "איתיביה רבי ירמיה לרבי אבהו", "en": "Rabbi Yirmeya objects from the Mishnah in Shevuot that calls oaths 'this' (about the future) the ones with lashes; the Gemara answers with 'this' meaning one that brings a sacrifice if unintentional, following Rabbi Yishmael.", "refTo": 4 },
+    { "type": "c", "he": "אימא סיפא: זוהי שבועת שוא", "en": "The latter clause says 'this is the vain oath', which suggests past-tense oaths bring no sacrifice; this clause is answered as Rabbi Akiva, and the Gemara concludes that the Mishnah excludes an oath about the future, not the past.", "refTo": 5 },
+    { "type": "n", "he": "אמר ליה רבי יוחנן לתנא: לא תתני ומימר", "en": "Rabbi Yochanan tells the reciter not to list substituting among the exceptions, because the spoken words themselves count as an action.", "refTo": null },
+    { "type": "q", "he": "המקלל את חבירו בשם. מנלן", "en": "Where is cursing another by God's name learned? Rabbi Elazar in Rabbi Oshaya's name: the verse 'if you do not observe...' and 'the Lord will make your plagues wondrous' shows lashes.", "refTo": 7 },
+    { "type": "c", "he": "אימר: אפילו שבועת אמת", "en": "Why not say it applies even to a true oath? The verse says 'the oath of the Lord shall be between them' and 'by His name you shall swear'; the second verse also teaches oaths to keep mitzvot, so the 'wondrous' verse is for cursing another.", "refTo": 8 },
+    { "type": "q", "he": "ואימא למוציא שם שמים לבטלה", "en": "The Gemara asks why it isn't about uttering God's name in vain; the reply is that one who curses a fellow with the Name does two wrongs, and lashes alone shouldn't be his only punishment.", "refTo": 9 }
+  ],
+  "machlokes": null
+}
