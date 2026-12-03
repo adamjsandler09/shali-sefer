@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 19b",
+  "summary": "The amud finishes the Mishnah's colors: Akavya ben Mahalalel's green and Rabbi Meir's reasons for calling green blood impure, which the Rabbis answer in turn, and Rabbi Yosei is named as the first Tanna. It then asks what 'red like the blood of a wound' means, and offers several measures: a slaughtered ox, a living bird, a head louse, the finger of an unmarried young man, and Rav Nachman's bloodletting. The last of these meets an objection from an incident involving Rabbi Meir that continues on 20a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "לתלות",
+      "en": "Beit Shammai's extra colors and Beit Hillel's view differ about whether to leave them as a doubt: the first Tanna treats them as doubtful, Beit Hillel as fully pure; the same applies to the Rabbis and green blood.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולית ליה לעקביא ״דמיה״ ״דמיה״",
+      "en": "Akavya's green is again asked against the four types, with the same answer that he rejects the count or sees green as faded red.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ירד רבי מאיר לשיטת עקביא בן מהללאל, וטימא",
+      "en": "Rabbi Yochanan: Rabbi Meir took Akavya's view that green blood from her body is impure, while a green stain on a cloth is not hers.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אם אינו מטמא משום כתם, מטמא משום משקה",
+      "en": "But Rabbi Meir spoke of impurity as a liquid; the Gemara reads him as saying green blood after red blood is impure like a zav's fluids, which the Rabbis answer by limiting this to a fluid that gathers and comes out like saliva.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "להוי כמשקה להכשיר את הזרעים",
+      "en": "So Rabbi Meir says green blood should at least make seeds susceptible like the seven liquids, and the Rabbis require blood like that of the slain; he finally brings a verbal analogy between a woman's blood and water, which the Rabbis reject because a person may not derive one himself.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "היינו תנא קמא! הא קא משמע לן: מאן תנא קמא",
+      "en": "Rabbi Yosei seems the same as the first Tanna; the Mishnah names him as the source, and whoever speaks in the name of the sayer brings redemption to the world.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי ״כדם המכה״",
+      "en": "What does 'like the blood of a wound' mean? Shmuel says like an ox's blood at slaughter, meaning at the first stroke of the knife.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עולא אמר: כדם צפור חיה",
+      "en": "Ulla says like a living bird's blood, and the Gemara cannot decide whether 'living' excludes a slaughtered bird or a weak one.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "כדם מאכולת של ראש",
+      "en": "Rabbi Chanina says like a head louse's blood, and the Mishnah allowing a woman to blame a louse she killed is explained as speaking of a head louse.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כדם אצבע קטנה של יד",
+      "en": "Rabbi Abbahu: like the blood of a small finger that was hurt, healed and hurt again, of an unmarried young man under twenty, which fits the mishnah allowing blame on her husband only where he has not yet been with her.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "רב נחמן אמר: כדם הקזה",
+      "en": "Rav Nachman says like the blood of bloodletting.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: מעשה ותלה רבי מאיר",
+      "en": "An objection is raised from an incident in which Rabbi Meir blamed a stain on something, which continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

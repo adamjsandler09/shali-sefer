@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 24a",
+  "summary": "The amud finishes how much of a body must be missing for it to count as a 'sealed body' (above the knee, the orifices, or the navel), tied to whether a tereifa can live and to Rabbi Elazar on a missing thigh. It then asks about fetuses with a skull that is sealed, a palm-branch shape, a mashed face or a flat face, and tells how Rabbi Chiyya corrected his sons' stringent ruling. It ends with Rav and Shmuel on a fetus with two backs and two spines, whether it is a child and whether it may be eaten, which continues on 24b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עד הארכובה. רבי ינאי אומר: עד לנקביו",
+      "en": "Rabbi Zakkai says a body missing until above the knee is sealed, Rabbi Yannai says until the orifices, and Rabbi Yochanan for Rabbi Yosei ben Yehoshua says until the navel.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "איכא בינייהו ״טרפה חיה״",
+      "en": "Rabbi Zakkai and Rabbi Yannai differ on whether a tereifa can live a year; Rabbi Yannai and Rabbi Yochanan differ on Rabbi Elazar's rule that an animal missing a thigh and its socket is like a carcass.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת מלמטה למעלה",
+      "en": "Rav Pappa: the dispute is about a lower part missing, but if any part of the skull is missing from above she is pure, and a fetus whose skull is sealed, or shaped like a palm branch, also leaves its mother pure.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "המפלת מי שפניו מוסמסים",
+      "en": "Rabbi Yochanan calls a woman impure if her fetus has a mashed face, and Reish Lakish calls her pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ליתני: שמא מגוף אטום או ממי שפניו מוסמסין",
+      "en": "Rabbi Yochanan objects from the baraita on a shaped hand or foot, which would have mentioned a mashed-face fetus if it left her pure.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בפניו טוחות, ואיפכא איתמר",
+      "en": "Rav Pappi: all call a mashed face impure, and the dispute is about a flat face, with the opinions reversed; Reish Lakish does not object because the sealed body already covers it.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כלום בא מעשה לידכם",
+      "en": "Rabbi Chiyya's sons ruled a flat-faced discharge impure, and he told them to reverse it, since that stringency gives her the thirty-three days of purity after birth, which is a leniency.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת בריה שיש לה שני גבים ושני שדראות",
+      "en": "Rav: a creature with two backs and two spines is no child in a woman and is forbidden if found in an animal; Shmuel says it counts as a child and is permitted to eat.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "״השסועה״ — בריה שיש לה שני גבין ושני שדראות",
+      "en": "They differ on Rav Chanin bar Abba's reading of 'hashesua' as such a creature: Rav says none exists and the verse speaks of one inside its mother, Shmuel says it exists in the world and is permitted inside its mother.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "כל שיש לו שני גבין ושני שדראות פסול לעבודה",
+      "en": "Rav Shimi objects from Rabbi Chanina ben Antigonus, who disqualifies a priest with two backs, showing such a person lives; Rav answers that he means a crooked spine.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "יש בעוברין שהן אסורין — בן ארבעה לדקה",
+      "en": "A baraita on forbidden fetuses excludes one with two backs, which seems to say it is forbidden even in its mother's womb, against Shmuel.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "רב מתרץ לטעמיה, ושמואל מתרץ לטעמיה",
+      "en": "Each explains the baraita his own way: Rav says the fetuses listed are forbidden once born, permitted inside their mothers, but the two-backed one is forbidden even inside, and Shmuel's reading continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "How much missing makes a 'sealed body'",
+    "cols": ["Rabbi Zakkai", "Rabbi Yannai", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Missing from below until", "cells": ["Above the knee", "The orifices", "The navel"] },
+      { "label": "Does a tereifa live a year", "cells": ["No", "Yes", "Yes"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

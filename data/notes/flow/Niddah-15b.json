@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 15b",
+  "summary": "The amud finishes Rav Huna's view on a returning husband (a woman whose cycle depends on days alone is forbidden to him, because he holds fixed cycles are Torah law, while Rabba bar bar Chana permits her). It then looks at Rabbi Yochanan's ruling that a husband may calculate that his wife has immersed, and at the rule that a doubt does not override a certainty, which the Gemara tests with a baraita on a deceased haver's produce and another on a newborn cast into a pit. The last answer about the pit is cut off and continues on 16a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אלא יש לה וסת לימים ולקפיצות",
+      "en": "Rav Huna's presumption of purity covers a woman whose cycle also depends on an action such as jumping, since she may not have acted; a woman with a cycle of days alone is forbidden once her day arrives, because he holds fixed cycles are Torah law, while Rabba bar bar Chana permits her even then.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעלה מחשב ימי וסתה, ובא עליה",
+      "en": "Rav Shmuel for Rabbi Yochanan: a husband may count the days of his wife's fixed cycle and, if she had time to immerse, relies that she did so.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אפילו ילדה דבזיזא למטבל",
+      "en": "Would that hold even for a young girl who is embarrassed to go to the mikveh?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אין ספק מוציא מידי ודאי",
+      "en": "Rabbi Abba: Rabbi Yochanan spoke only where it is a doubt whether she saw blood; if she definitely saw blood, a doubt about immersion cannot override that certainty, and the girl is permitted because her seeing is also doubtful.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "חבר שמת והניח מגורה מלאה פירות",
+      "en": "A baraita says the produce a haver left behind is presumed tithed, though it was certainly untithed at first, so a doubt seems to override a certainty.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן",
+      "en": "There it is certainty against certainty, since a haver never releases untithed produce; or it is doubt against doubt, because a person may feed his animal from grain still in its chaff, which is exempt from tithe.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ואכתי אין ספק מוציא מידי ודאי",
+      "en": "Still, a baraita tells of a maidservant in Rimon who cast a stillborn into a pit and a priest looked in, and the Sages declared him pure because hyenas and martens are common there.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ספק גררוהו ספק לא גררוהו",
+      "en": "Here the birth in the pit was certain, and a mere doubt that an animal dragged it away overrode it.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "לא תימא ״הטילה נפל לבור״",
+      "en": "The Gemara rejects the challenge by saying the baraita should be read differently, and the answer continues on the next amud.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

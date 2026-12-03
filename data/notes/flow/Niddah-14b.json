@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 14b",
+  "summary": "The amud finishes the dispute between Rabbi and Rabbi Chiyya over blood found on an unchecked cloth left in a box, and uses it to settle the earlier dilemma. It then explains how long 'immediately after intercourse' is, why the Mishnah has no provisional guilt offering for the delayed case, and how the Mishnah's 'after time' fits with a baraita that sets a shorter time. A new challenge to Rav Ashi's answer, from a question of Rabbi Elazar son of Rabbi Tzadok, begins at the end and continues on 15a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אי אתה מודה שצריכה כגריס ועוד",
+      "en": "Rabbi Chiyya presses Rabbi: since you require a stain bigger than a split bean to rule out a louse, you too treat the blood as only a stain, for otherwise size would not matter.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "וכיון דנפק לה מדם מאכולת",
+      "en": "Rabbi answers that the size rule only rules out a louse; once that is excluded, the blood certainly came from her body and she is definitely impure.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מאי לאו בזקנותו קאי",
+      "en": "Since Rabbi Chiyya argued with his teacher only in old age, in his youth he must have ruled her a definite niddah, which settles the earlier dilemma in favor of the first reading.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משתבח ליה רבי לרבי ישמעאל ברבי יוסי",
+      "en": "Rabbi praised Rabbi Chama bar Bisa to Rabbi Yishmael son of Rabbi Yosei, who asked about this case and was told to answer as Rabbi would; Rabbi Yishmael was shocked that he chose the student's view over the teacher's, but Rabbi Chama held Rabbi's view sharper because he heads the yeshiva and his words are constantly tested.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי רבי, ומאי רבי יוסי",
+      "en": "What exactly were the two views? A baraita says Rabbi declares her impure and Rabbi Yosei pure.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כשטימא רבי — כרבי מאיר",
+      "en": "Rabbi Zeira: Rabbi follows the reasoning of Rabbi Meir, who calls a woman impure for blood in urine if she was standing, while Rabbi Yosei, who calls her pure in both cases, is acting on his own reasoning.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "כשטימא רבי מאיר לא טימא אלא משום כתם",
+      "en": "But another statement says Rabbi Meir made her impure only as a stain, while Rabbi meant a definite niddah; Rav Ashi answers that the statement was originally made about niddah.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "איזהו שיעור וסת",
+      "en": "Immediately after intercourse is the time it takes for a cloth to be passed at the entrance as the organ leaves, which applies to wiping and not to a full internal examination.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וחייבין אשם תלוי. ותנא דידן, מאי טעמא",
+      "en": "A baraita says they bring a provisional guilt offering in the delayed case; why does our Mishnah not say so? Because that offering needs a doubt of one piece out of two, and here there is only one woman.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כדי שתושיט ידה תחת הכר או תחת הכסת",
+      "en": "A baraita from Rabbi Eliezer son of Rabbi Tzadok sets 'after time' at only the time to reach under the pillow for a cloth, shorter than the Mishnah's time to get off the bed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רב חסדא: מאי ״אחר״? אחר אחר",
+      "en": "Rav Chisda: 'after' means after that shorter time, so the Mishnah's period is a third stage in which only the husband's seven-day impurity is disputed; another answer says the two times are one, and Rav Ashi says they differ only by whether she already holds a cloth.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: איזהו ״אחר זמן״",
+      "en": "Rav Ashi's answer is challenged by a baraita in which Rabbi Elazar son of Rabbi Tzadok put this very question to the Sages in Usha, and it continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 22a",
+  "summary": "The amud finishes the dispute between Rabbi Eliezer's and the Rabbis' readings of blood inside tissue, with Rava saying all agree it is not a woman's normal way and the real dispute is whether the uterus makes blood impure. It then turns to a parallel case, a man who draws semen out with a splinter, which leads to Rabba and Rav Huna on how a seminal emission affects a zav's count. A new question is raised about dry blood, whether 'flow' excludes it, and Rabbi Elazar points to the Mishnah's casting of items into water, which continues on 22b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מר סבר: דרכה של אשה לראות דם בחתיכה",
+      "en": "The first Tanna and the Rabbis differ only about blood in tissue: one holds it is a woman's way to see blood there, and the other holds it is not.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: דכולי עלמא אין דרכה של אשה",
+      "en": "Rava: all agree it is not a woman's normal way to see blood in tissue, and the real dispute is whether the woman can be pure while the uterus is impure; Rabbi Eliezer says yes, the Rabbis say the uterus is pure.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "הרואה קרי בקיסם מהו",
+      "en": "Rabba asks Rav Huna about a man who draws out semen with a splinter: does 'from him' mean it must leave his flesh by itself?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תיפוק ליה דהוא עצמו אינו מטמא אלא בחתימת פי האמה",
+      "en": "Rav Huna: semen is impure only in an amount that blocks the tip of the organ, and a splinter cannot draw out that much.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "למימרא דנוגע הוי? אלא מעתה, אל יסתור בזיבה",
+      "en": "Rabba objects that a minimum amount implies the impurity comes from touching the semen, so it should not cancel a zav's seven clean days; yet a baraita learns that it does, like ziva.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לפי שאי אפשר לה בלא צחצוחי זיבה",
+      "en": "Rav Huna: it cancels because a zav's emission always includes traces of ziva.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה, תסתור כל שבעה",
+      "en": "Then it should cancel all seven days, but the baraita says 'so that he is impure by it' limits it to one day.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "גזירת הכתוב היא, זיבה גמורה דלא ערבה בה",
+      "en": "Rav Huna: it is a Torah decree that pure ziva cancels all seven days, but ziva traces mixed with semen cancel only one.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "דם יבש מהו",
+      "en": "Rabbi Yosei son of Rabbi Chanina asks whether dry blood is impure, since the verse says 'a flow of her blood'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "דם הנדה ובשר המת מטמאין לחים ויבשים",
+      "en": "Rabbi Elazar answers from the Mishnah that blood of a niddah and flesh of a corpse impart impurity wet or dry, but Rabbi Yosei says he means blood that was dry from the start.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "המפלת כמין קליפה, כמין שערה, כמין עפר",
+      "en": "Rabbi Elazar replies that the Mishnah on red shell-like items cast into water answers this too, which continues on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

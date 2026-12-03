@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 22b",
+  "summary": "The amud finishes the Mishnah's test of items cast into water (an item that does not dissolve is a separate creature, shown by two cases brought to Yavne) and the lukewarm-water rule. It asks why Rabbi Yehuda does not also dispute the case of fish-like discharges, answered by Reish Lakish and Rabbi Yochanan. It then turns to Rabbi Meir's view that an animal-shaped discharge makes a woman impure as after birth, because the Torah uses 'formed' for both man and animals, and tests this against sea monsters through the rules of a verbal analogy free on one or both sides, which continues on 23a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אם נמוחו טמאה. אי הכי, בלא נמוחו נמי",
+      "en": "If dry blood is impure, why does the Mishnah test by dissolving? Rabba: an item that does not dissolve is not blood but a separate creature.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שני מעשים העלה אבא מטבעין ליבנה",
+      "en": "Rabbi Elazar son of Rabbi Tzadok: his father brought two cases from Tivin to Yavne, a woman discharging red shell-like pieces (a wound) and red hairs (a mole), and the Sages sent them to be tested in water.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר ריש לקיש: ובפושרין",
+      "en": "Reish Lakish: the water must be lukewarm; Rabban Shimon ben Gamliel instead says to crush the item with saliva on a fingernail, differing on whether crushing by pressure counts.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כמה היא שרייתן בפושרין? מעת לעת",
+      "en": "A dried creeping animal is soaked a full day to test it; must this item be soaked a day too? Left unresolved.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "המפלת כמין דגים. וליפלוג נמי רבי יהודה בהא",
+      "en": "Why does Rabbi Yehuda not also dispute the case of fish and creeping things, saying she is impure with no blood?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אבל בריה — לא הוי",
+      "en": "Reish Lakish says this case is also within the dispute and the Mishnah follows the Rabbis, while Rabbi Yochanan says even Rabbi Yehuda agrees, since blood can clot into tissue but not into a creature.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המפלת כמין בהמה",
+      "en": "Mishnah: she who discharges the likeness of an animal or bird keeps the periods of a woman after birth, according to Rabbi Meir; Shmuel says Rabbi Meir learns this because 'formed' is said of man and of animals.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "המפלת דמות תנין, תהא אמו טמאה לידה",
+      "en": "By that reasoning a sea-monster discharge should also be impure, since it says 'created'; the Sages answer that a verbal analogy is drawn from formation to formation, not from creation to formation.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ועוד, נגמר בריאה מבריאה",
+      "en": "Why not learn creation from 'God created man'? The Gemara answers that 'created' is needed for man himself while 'formed' is free for the analogy, and the reverse is argued before it settles that 'formed' is free on both sides.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "ומאי נפקא מינה בין מופנה מצד אחד למופנה משני צדדין",
+      "en": "What difference is there between free on one side and free on both? An analogy free on neither cannot be used; free on one side Rabbi Yishmael says is unrefutable but the Rabbis say refutable; free on both sides all agree is unrefutable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבי ישמעאל, מאי איכא בין מופנה מצד אחד",
+      "en": "What then is the difference for Rabbi Yishmael? Where two contradictory analogies exist, he prefers the one free on both sides, a point that continues on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 25b",
+  "summary": "The amud finishes how to examine a sac with formed tissue (oil and sunlight, a smooth sliver to tell male from female, the look of the limbs) and Shmuel's caution not to rule on an embryo until it has hair. It then turns to the Mishnah's sandal fetus, which resembles a fish and needs the shape of a face, with Rabbi Yannai disagreeing, and asks why the Mishnah mentions it if a twin always accompanies it. Several reasons are given about the sex of the twin and the counting of days, and the Gemara starts to compare it with a sandal in another Mishnah, which continues on 26a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אלא בודקין אותו בשמן — שהשמן רך ומצחצחו",
+      "en": "The baraita finishes: the sac is examined with oil, not water, in sunlight.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מביא קיסם שראשו חלק, ומנענע באותו מקום",
+      "en": "To tell the sex, Abba Shaul says to run a smooth sliver along the spot; if it catches it is male, if not female, and Rabba bar Avuh adds only from below upward.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ודילמא חוט של ביצים נינהו",
+      "en": "Rav Nachman asks if the line is just the space between testes, and Abaye answers that testes are not yet visible at that stage; Rabbi Amram describes thighs and arms like threads.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לא תעביד עובדא עד שישעיר",
+      "en": "Shmuel tells Rav Yehuda not to rule on an embryo until it has hair, though elsewhere he said she must be concerned; the answer is that she is concerned for impurity but is not given the days of purity until it has hair.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למימרא דמספקא ליה לשמואל",
+      "en": "Is Shmuel then unsure? He once judged a sac to be forty-one days old when the woman had immersed only forty days before and caught the husband, and the answer is that Shmuel was exceptionally expert, so his caution is for others.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "סנדל דומה לדג של ים, מתחלתו ולד הוא",
+      "en": "A baraita: a sandal resembles a sea fish and was a child that got pressed flat; Rabban Shimon ben Gamliel says it is like an ox's tongue, and students testify that it needs the shape of a face.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סנדל צריך צורת פנים, ואפילו מאחוריו",
+      "en": "Shmuel rules it needs the shape of a face, and Rabbi Yitzchak says even if the face was pushed to the back.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "טיהרתם את הוולדות",
+      "en": "Rabbi Yannai told the Sages who wished to purify a faceless sandal that they were purifying children; the answer is that the face rule is the individual view of Rabbi Nechunya, and Rav Beivai's report of Rabbi Yochanan is accepted.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "למה הזכירו סנדל, והלא אין סנדל שאין עמו ולד",
+      "en": "Why does the Mishnah mention the sandal, since it always comes with a twin that already makes her impure after birth?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "הכא במאי עסקינן — דאתיליד זכר בהדיה",
+      "en": "The twin was male, and one might think the sandal is male too because the woman emitted seed first; the Mishnah teaches she may have the two emitting together, making the sandal female.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "שאם תלד נקבה לפני שקיעת החמה",
+      "en": "Alternatively, if the twin was a female born before sunset and the sandal after, the sandal's sex changes when she counts her days of blood as a niddah.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "סנדל דתנן",
+      "en": "The Gemara next compares this with a sandal in another Mishnah, which continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

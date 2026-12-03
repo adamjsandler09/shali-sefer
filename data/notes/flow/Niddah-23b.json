@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 23b",
+  "summary": "The amud tests whether an animal-shaped discharge can live, using a Mishnah about the firstborn, and Rava explains that the father would not mourn it. It asks about a human fetus in an animal's womb, and then turns to the Rabbis' rule that a discharge must have human form: Rav says a goat-bodied human-faced fetus is human, while the dispute is over a face with one human eye. The amud measures what counts as a human face and body (Rabbi Yochanan and Chasa, Rava on position and esophagus), and begins the definition of a 'sealed body', which continues on 24a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "המפלת כמין בהמה חיה ועוף — ולד מעליא הוא",
+      "en": "A Mishnah on the firstborn says that if an animal-shaped discharge precedes a son, Rabbi Meir calls the son a firstborn for inheritance without redemption, and the Rabbis disagree; this might show such a fetus does not live.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואי סלקא דעתך דחיי, הבא אחריו בכור לנחלה",
+      "en": "The Mishnah calls the son who follows a sandal-fish or afterbirth a firstborn for inheritance; if the animal-shaped fetus could live, it should not be so.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ראשית אונו — מי שלבו דוה עליו",
+      "en": "Rava: even if it lives, inheritance requires a child whose death the father would mourn, which the verse reads from 'ono'.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אדם במעי בהמה מאי",
+      "en": "Rav Adda asks Abaye, if Rabbi Meir calls an animal-shaped discharge a real child, whether a human fetus inside a slaughtered animal is permitted to eat.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "השוחט את הבהמה ומצא בה דמות יונה",
+      "en": "Rabbi Yochanan forbids a pigeon-shaped fetus found in a slaughtered animal, but the case differs, since a human fetus at least has solid feet; the question stays open.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "גופו תייש ופניו אדם — אדם",
+      "en": "Rav: all agree that a goat's body with a human face counts as human, and a human body with a goat's face counts for nothing; they differ only on a face with one human eye, where Rabbi Meir requires part of human form and the Rabbis all of it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא איפכא תניא",
+      "en": "A baraita has the opinions reversed, and Rav Yirmeya bar Abba answers that if a baraita says so, it stands.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מצח, והגבינים, והעינים, והלסתות",
+      "en": "Rabbi Yochanan requires forehead, brows, eyes, cheeks and chin all human, while Chasa says one side of the face is enough.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "צורת פנים שאמרו — אפילו פרצוף אחד",
+      "en": "A baraita says even one feature suffices, apart from the ear; Abaye reads it as needing all of them, or as one of each paired feature.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "נברא בעין אחת ובירך אחד — מן הצד, אמו טמאה",
+      "en": "Rava: a fetus with one eye or one thigh is human if it is at the side where those belong and not if it is in the middle; a punctured esophagus makes it human, a sealed one does not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת גוף אטום — אין אמו טמאה לידה",
+      "en": "A baraita: a woman who discharges a sealed body is not impure from childbirth; Rabbi defines it as a body lacking a part whose removal from a living person would kill him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכמה ינטל מן החי וימות? רבי זכאי אומר",
+      "en": "How much must be missing? Rabbi Zakkai begins an answer, which continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

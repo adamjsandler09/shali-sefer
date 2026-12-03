@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 19a",
+  "summary": "The amud first finishes the dispute over Rabbi Yehuda's 'follow the majority' about an unknown piece of flesh. It then opens a Mishnah on the colors of impure blood in a woman (red, black, saffron, red-earth water and diluted wine, with Beit Shammai adding two more and Akavya ben Mahalalel adding green). The Gemara proves from 'between blood and blood' that some blood is pure, shows why the rebellious elder's laws only make sense if so, and counts the colors from the plural 'dameha', a discussion that continues on 19b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "זיל בתר רוב חתיכות",
+      "en": "Where she does not know what the flesh looked like, Rabbi Yehuda follows the majority of pieces, most of which are the color of impure blood, while the Rabbis do not follow that majority; this is what Rabbi Yochanan's limit of three excludes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חמשה דמים טמאים באשה",
+      "en": "Mishnah: five blood colors are impure: red, black, saffron, red-earth water and diluted wine; Beit Shammai add fenugreek water and roast-meat drippings, which Beit Hillel call pure; and Akavya ben Mahalalel calls green impure while the Rabbis call it pure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איזהו אדום — כדם המכה",
+      "en": "Each color has a measure: red like a wound's blood, black like ink-black chet or darker, saffron like the brightest part of the flower, water of the Beit Kerem valley's red earth, and two parts water to one of Sharon wine.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מנלן דאיכא דם טהור באשה",
+      "en": "From where do we know that any blood from a woman is pure? Perhaps all of it is impure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בין דם לדם",
+      "en": "Rabbi Oshaya reads the verse 'between blood and blood' as between pure and impure blood.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה, בין נגע לנגע",
+      "en": "By that logic 'between mark and mark' would mean pure and impure marks, but no leprous mark is pure; it could just mean the kinds of marks, as in people, houses and garments, and so 'blood and blood' could mean niddah versus zav blood, all impure.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "האי מאי? בשלמא התם",
+      "en": "The verse is the source for the rebellious elder, who is liable only when there is a real dispute with the Sanhedrin, and such disputes exist for the marks of people, houses and garments (the Gemara cites each).",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אי דם טהור ליכא, במאי פליגי",
+      "en": "But if no blood were pure there would be no dispute for the elder about blood, so the verse must refer to pure blood too.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "וממאי דהני טהורין, והני טמאין",
+      "en": "How do we know which colors are impure? Rabbi Abbahu cites 'water as red as blood', but that would mean only red blood.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמר קרא ״דמיה״ ״דמיה״, הרי כאן ארבעה",
+      "en": "Rabbi Abbahu: 'dameha' is written twice in plural form in the laws of a woman, which gives four kinds of blood.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "והא אנן ״חמשה״ תנן",
+      "en": "The Mishnah lists five; Rabbi Chanina answers that black blood is really red blood that has darkened after leaving the body, as a baraita also says.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "ובית הלל מטהרין. היינו תנא קמא",
+      "en": "Beit Shammai's extra colors raise two questions: do they not accept the four-kind teaching, answered by saying they treat those colors as faded red, and Beit Hillel's view seems the same as the first Tanna's, which the Gemara starts to answer.",
+      "refTo": 2
+    }
+  ],
+  "machlokes": {
+    "title": "Colors of impure blood",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Fenugreek water", "cells": ["Impure", "Pure"] },
+      { "label": "Roast-meat drippings", "cells": ["Impure", "Pure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

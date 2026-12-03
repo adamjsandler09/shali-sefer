@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 21b",
+  "summary": "The amud finishes the dispute behind Rabbi Yehuda's ruling (whether the womb can open without blood), which Rav Nachman bar Yitzchak and Rav Yehuda tie to Rabbi Yehoshua's offering ruling. It then collects baraitot on tearing open a discharged piece of tissue to check inside it (Sumakhos, Rabbi Acha, Rabbi Binyamin, Rabbi Shimon ben Yochai). The Gemara also asks whether blood seen in a tube makes a woman impure, using 'in her flesh', and compares it with the view of Rabbi Eliezer and the Rabbis about blood inside tissue. Abaye says no one disagrees that a tube is pure, which continues on 22a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי יהושע אומר: מביאה קרבן ונאכל, שאי אפשר לפתיחת הקבר בלא דם",
+      "en": "The baraita on a woman in two days of hard labor who miscarried unknowingly: the first Tanna says she brings an uneaten offering as a doubt, while Rabbi Yehoshua says it is eaten, since the womb cannot open without blood; this is the dispute behind Rabbi Yehuda and the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איני? והא כי אתא רב הושעיא מנהרדעא",
+      "en": "A second version of Shmuel's view meets the same baraita of Rav Hoshaya, which has the Rabbis calling green and white tissue pure while Rabbi Yehuda calls it impure, and in that version too the only answer is the womb-opening dispute.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קורעה, אם יש דם בתוכה — טמאה",
+      "en": "Sumakhos in the name of Rabbi Meir: tear the tissue open and if there is blood inside she is impure; this follows the Rabbis' view that the womb can open without blood, but is stricter than them since they look only for blood that came with it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם תוכה מאדים — טמאה",
+      "en": "Rabbi Acha is stricter even than Sumakhos: if the inside merely looks red she is impure.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אם יש בה עצם — אמו טמאה לידה",
+      "en": "Rabbi Binyamin: if the torn tissue contains a bone, she is impure as after childbirth; Rav Chadya's pair of scholars say the same for a white piece.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם יש בה דם אגור — טמאה",
+      "en": "Rabbi Yochanan for Rabbi Shimon ben Yochai: tear it, and only if there is gathered blood inside is she impure, the most lenient of these views.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הרואה דם בשפופרת מהו",
+      "en": "Rabbi Yirmeya asks Rabbi Zeira about blood seen in a tube inserted into the vagina, given that the verse says 'in her flesh'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שמע מינה תרתי",
+      "en": "Rabbi Zeira: 'in her flesh' teaches two things: blood inside her makes her impure and blood in a tube does not.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "והא אמר רבי יוחנן משום רבי שמעון בן יוחי",
+      "en": "But Rabbi Shimon ben Yochai makes blood inside tissue impure; the answer is that women normally see blood in tissue and not in a tube.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "לימא שפופרת תנאי היא",
+      "en": "Is the tube a dispute of tannaim? Rabbi Eliezer reads 'in her flesh' as excluding blood in a sac or in tissue.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אין זה דם נדה אלא דם חתיכה",
+      "en": "The Rabbis say it is only the tissue's own blood, differing from the first Tanna on a cracked piece whose blood touches her flesh; the Gemara first suggests the Rabbis would make even a tube impure.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "בשפופרת כולי עלמא לא פליגי דטהורה",
+      "en": "Abaye rejects that: everyone agrees that blood in a tube is pure, a point that continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Tearing open a discharged piece of tissue",
+    "cols": ["Sumakhos", "Rabbi Acha", "Rabbi Shimon ben Yochai"],
+    "rows": [
+      { "label": "What makes her impure", "cells": ["Blood inside", "Inside looks red", "Gathered blood inside"] },
+      { "label": "Relative strictness", "cells": ["Strict", "Strictest", "Most lenient"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

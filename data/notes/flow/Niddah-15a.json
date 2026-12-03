@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 15a",
+  "summary": "The amud finishes the baraita on how long 'after time' lasts, which turns out to be hard for Rav Ashi's answer, and then asks why Rabbi Yehuda son of Rabban Yochanan ben Zakkai lets such a husband serve in the Temple. It then explains the Mishnah's closing rule that a stain makes a woman impure to her husband, in a dispute between Rav and Shmuel. A new Mishnah follows: wives are presumed pure for their husbands, even a husband back from a journey, and the Gemara starts to test this with Rav Huna and the fixed cycle (vest), continuing on 15b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שהתה כדי שתרד מן המטה ותדיח את פניה",
+      "en": "Rabbi Elazar son of Rabbi Tzadok reports the ruling of Yavne: if she examined herself within the time it takes to get off the bed, they are impure as a doubt and bring a provisional guilt offering; if she waited longer, it is 'after time'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בועלה מטמא משום מגע, ואינו מטמא משום בועל",
+      "en": "When she waited a day or examined herself between two checks, the husband is impure only until evening for touching a niddah; Rabbi Akiva says seven days, and Rabbi Yehuda son of Rabban Yochanan ben Zakkai says he is not impure at all and may even offer incense.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא לרב אשי, אמאי מטהרי רבנן",
+      "en": "This fits Rav Chisda, but on Rav Ashi's view the Rabbis should still make him impure while she holds a cloth, and a distinction between a cloth in her hand and not in her hand is not in the baraita; the baraita stays a difficulty for Rav Ashi.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ותיפוק ליה דהוה נוגע במעת לעת שבנדה",
+      "en": "Why would the husband in the incense case not be impure by touching a woman in her retroactive twenty-four hours, or as one who had an emission? Because he holds like Shammai that a woman's own time suffices, and the case is one where he did not finish.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ומודים חכמים לרבי עקיבא ברואה כתם, אמר רב למפרע",
+      "en": "On the Mishnah's closing rule about a stain, Rav says she makes the man impure retroactively, like Rabbi Meir, while Shmuel says only from then on, like the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מכאן ולהבא פשיטא",
+      "en": "Why would the Mishnah need to teach 'from now on' at all, since it seems obvious?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הואיל ומעת לעת דרבנן, וכתמים דרבנן",
+      "en": "One might have thought stains, like the retroactive twenty-four hours, are only rabbinic and so do not make the husband impure; the Mishnah teaches they do, because with a stain the evidence is physically present, as if the slaughtered ox were in front of you.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "רבי יוחנן אמר: מכאן ולהבא, ורבנן היא",
+      "en": "Reish Lakish agrees with Rav and Rabbi Yochanan with Shmuel.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל הנשים בחזקת טהרה לבעליהן",
+      "en": "Mishnah: all women are presumed pure for their husbands, even a husband returning from a journey.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למה ליה למתני ״הבאין מן הדרך״",
+      "en": "Why mention a husband back from a journey? Because one might think the presumption holds only when he is in town and she examines herself for him, but not when he is away.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "והוא שבא ומצאה בתוך ימי עונתה",
+      "en": "Reish Lakish in the name of Rabbi Yehuda Nesia: this is only if he finds her within thirty days of her last period; after that she must examine herself first.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא שאין לה וסת",
+      "en": "Rav Huna, in the Gemara's corrected version, applies the presumption only if her expected period time had not yet arrived, since he holds fixed cycles are Torah law; Rabba bar bar Chana permits her even then, as he holds cycles are only rabbinic.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Does a stain make a woman impure to her husband",
+    "cols": ["Rav and Reish Lakish", "Shmuel and Rabbi Yochanan"],
+    "rows": [
+      { "label": "When she makes the husband impure", "cells": ["Retroactively", "Only from the stain onward"] },
+      { "label": "Follows", "cells": ["Rabbi Meir", "The Rabbis"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

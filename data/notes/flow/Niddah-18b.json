@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 18b",
+  "summary": "The amud finishes the pregnant woman who miscarried into a river and brings her offering by following the majority of women, and asks why Rabbi Yochanan's list of three majority cases omits it. The Gemara then asks what Rabbi Yochanan's limit of three excludes. It first rejects the case of a majority opposed by a presumption, the child found next to dough, and instead says it excludes Rabbi Yehuda's majority view in the Mishnah on a woman who miscarries a piece of flesh, which opens a dispute between Shmuel and Rabbi Yochanan that continues on 19a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מביאה קרבן ונאכל",
+      "en": "Rabbi Yehoshua ben Levi: a woman who miscarried into a river without knowing if the fetus was formed brings the offering after childbirth, and the bird is eaten, because most women give birth to a proper child.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתניתין קאמרינן, שמעתתא לא קאמרינן",
+      "en": "If this is a majority case about a woman's impurity, why is it missing from Rabbi Yochanan's three? Because his list counts only cases from a Mishnah or baraita, not from an amora's teaching.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי יוסי בר רבי חנינא טועה",
+      "en": "Ravin reports that Rabbi Yosei son of Rabbi Chanina challenged Rabbi Yehoshua ben Levi from a baraita but he did not understand the objection; the Gemara says it is not necessarily support either.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "למעוטי מאי",
+      "en": "What does Rabbi Yochanan's limit of three exclude?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למעוטי רובא, דאיכא חזקה בהדיה",
+      "en": "It cannot exclude a majority that runs against a presumption, since Rabbi Yochanan already said that elsewhere.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "תינוק הנמצא בצד העיסה, ובצק בידו",
+      "en": "That earlier rule comes from the child found by dough: Rabbi Meir calls the dough pure, since the minority of children who do not touch things joins the presumption of purity, while the Rabbis say the majority wins and the minority counts as if it did not exist.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "זו היא חזקה ששורפין עליה את התרומה",
+      "en": "Reish Lakish says teruma is burned over such a case, while Rabbi Yochanan says it is only a doubt, so teruma is neither burned nor eaten.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אלא למעוטי רובא דרבי יהודה",
+      "en": "Rather, the limit excludes the majority argument of Rabbi Yehuda, who calls impure a woman who miscarries a piece of flesh whether or not blood came with it, while the Mishnah calls her impure only if blood came.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לא טימא רבי יהודה אלא בחתיכה של ארבע מיני דמים",
+      "en": "Shmuel: Rabbi Yehuda makes her impure only when the flesh has the color of one of the four impure bloods; Rabbi Yochanan says that for that color all agree she is impure, and for other colors all agree she is pure, so the dispute is only about a plain piece of flesh, a point that continues on the next amud.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

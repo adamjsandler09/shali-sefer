@@ -1,0 +1,75 @@
+{
+  "ref": "Niddah 16a",
+  "summary": "The amud finishes the baraita about the stillborn in the pit, then asks whether a woman's duty to examine at her fixed cycle time is from the Torah or from the Rabbis. The Gemara cites Rav Nachman, the dispute of Rav and Shmuel over a woman who examined late, and tannaitic parallels (Rabbi Eliezer and Rabbi Yehoshua, Rabbi Meir, and Rabbi and Rabban Shimon ben Gamliel on blood from a wound). It ends by opening a new Mishnah on how many examination cloths Beit Shammai and Beit Hillel require for repeated intercourse in one night.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כמין נפל",
+      "en": "On the pit baraita, she cast something like a stillborn that may have been only congealed blood, so it is doubt against doubt; the baraita's 'male or female' really means he first checked whether it was a formed stillborn or just a mass, or else the animals certainly dragged it away.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעו מיניה מרב נחמן: וסתות דאורייתא או דרבנן",
+      "en": "The Sages asked Rav Nachman whether the concern for a woman's fixed cycle time is from the Torah or from the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חוששת לוסתה, וחוששת לראייתה. אלמא וסתות דאורייתא",
+      "en": "Rav Nachman brings Rav's rule that if she did not examine at her cycle time and later saw blood, she must be concerned both from her cycle time and for the previous twenty-four hours, so cycles are from the Torah; a second version reads the same rule as showing the opposite, that if she saw nothing there is no concern.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ושמואל אמר: אפילו בדקה ומצאת טהורה נמי טמאה",
+      "en": "Rav says that if she examined late, her status follows what she finds, while Shmuel says she is impure even if she finds herself clean, since a period comes at its time.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לימא, בוסתות קמיפלגי",
+      "en": "Do Rav and Shmuel then disagree on whether cycles are from the Torah? Rabbi Zeira says all agree they are from the Torah and Rav speaks of one who examined within the right span of time; Rav Nachman bar Yitzchak says they truly differ on that point.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "רבי אליעזר אומר: טמאה נדה",
+      "en": "Rav Sheshet compares this to tannaim: Rabbi Eliezer makes a woman who skipped the examination a niddah while Rabbi Yehoshua says she should now examine; Rabbi Meir and the Rabbis dispute the same way.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "אם היתה במחבא והגיע שעת וסתה",
+      "en": "Abaye adds the Mishnah in which Rabbi Meir calls a woman hiding in fear pure because fear stops the blood, implying that without fear she would be impure, so cycles are from the Torah.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "הרואה דם מחמת מכה, אפילו בתוך ימי נדתה",
+      "en": "Do Rabban Shimon ben Gamliel, who calls a woman pure when blood comes from a wound even in her period days, and Rabbi, who is concerned if she has a fixed cycle, disagree on the same question?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "דכולי עלמא וסתות דרבנן, והכא במקור מקומו טמא",
+      "en": "Ravina: no, all hold cycles are only rabbinic, and the dispute is whether the uterus makes blood passing through it impure; Rabban Shimon ben Gamliel calls the woman pure but the blood impure, and Rabbi replies that he should then make her impure too, or call the place pure.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: צריכה שני עדים על כל תשמיש ותשמיש",
+      "en": "Mishnah: Beit Shammai require two cloths for every act of intercourse, or intercourse by lamplight, while Beit Hillel say two cloths suffice for the whole night.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Examination cloths on a night of repeated intercourse",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "How many cloths", "cells": ["Two for each act", "Two for the whole night"] },
+      { "label": "Alternative", "cells": ["Intercourse by lamplight", "None needed"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

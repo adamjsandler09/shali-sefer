@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 21a",
+  "summary": "The amud finishes perek 2 (the diluted wine must be tested in a thin Tiberian cup) and opens perek 3 with a Mishnah on a woman who discharges a piece of tissue, a shell-like item, or the likeness of an animal: when she is a niddah and when she counts the days of a woman after childbirth. The Gemara then returns to Shmuel's and Rabbi Yochanan's readings of Rabbi Yehuda, and Rav Hoshaya's baraita (red, black, green and white pieces) is shown to be a difficulty for both. Rav Nachman bar Yitzchak offers a new reading, based on a baraita about a woman in difficult labor, that continues on 21b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "השרוני נידון ככרמלי, חי ולא מזוג",
+      "en": "Closing the diluted-wine color: Sharon wine is judged like undiluted, new Carmel wine, and it is tested in a thin Tiberian cup, since a thin cup shows the color best.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת חתיכה, אם יש עמה דם — טמאה",
+      "en": "Mishnah of the new perek: a woman who discharges a piece of tissue is impure if blood came with it and pure if not, but Rabbi Yehuda says she is impure either way.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת כמין קליפה, כמין שערה",
+      "en": "If she discharges a red shell, hair, dust or gnat-like thing she casts it into water; if it dissolves it is blood and she is impure, and for fish, grasshoppers or creeping things she is impure only if blood came with them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת מין בהמה, חיה ועוף",
+      "en": "If she discharges the likeness of an animal or bird, she counts as after a birth, seven and thirty-three days for a male, fourteen and sixty-six for a female, and both if unknown (Rabbi Meir); the Rabbis say that anything without human form is no child.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא טימא רבי יהודה אלא בחתיכה של ארבעת מיני דמים",
+      "en": "Shmuel: Rabbi Yehuda calls her impure with no blood only if the flesh looks like one of the four impure bloods; Rabbi Yochanan says all agree on that and on the other colors, and they differ only if she lost it and does not know what it looked like.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "המפלת חתיכה אדומה, שחורה, ירוקה, ולבנה",
+      "en": "Rav Hoshaya brings a baraita listing red, black, green and white pieces, where the Rabbis say pure only if there is no blood, while Rabbi Yehuda says impure either way; it contradicts Shmuel once and Rabbi Yochanan twice.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "לשמואל בחדא, דאמר שמואל",
+      "en": "Against Shmuel, the baraita shows Rabbi Yehuda disputing the Rabbis even on green and white, which are not among the four colors.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אילימא רבנן — השתא אדומה ושחורה מטהרי רבנן",
+      "en": "Saying Rabbi Yehuda concedes on green and white does not help, because then the Rabbis would not need to say pure on green and white after saying pure on red and black.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ותו, לרבי יוחנן דאמר",
+      "en": "Against Rabbi Yochanan, the baraita shows the Rabbis disagreeing on red and black, which he said all call impure.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אילימא רבי יהודה — השתא ירוקה ולבנה טמאה",
+      "en": "The same argument shows the baraita's red and black would then be needless for Rabbi Yehuda, so the Rabbis must be disputing him there.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "באפשר לפתיחת הקבר בלא דם קמיפלגי",
+      "en": "Rav Nachman bar Yitzchak: the real dispute is whether the womb can open without blood, the same as a dispute among tannaim on a woman in hard labor for two days.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "A woman who discharges a piece of tissue",
+    "cols": ["Rabbi Yehuda", "The Rabbis"],
+    "rows": [
+      { "label": "Blood came with it", "cells": ["Impure", "Impure"] },
+      { "label": "No blood came with it", "cells": ["Impure (the womb opens with blood)", "Pure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

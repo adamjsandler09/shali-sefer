@@ -1,0 +1,82 @@
+{
+  "ref": "Niddah 17b",
+  "summary": "The amud closes the snow discussion (an earthenware vessel's airspace makes even mustard-sized items inside impure), then opens a Mishnah that compares a woman's body to a house: inner room, corridor and upper story. Blood from the uterus is impure, blood from the bladder is pure, and blood found in the corridor is impure because it is presumed to come from the source. The Gemara refines where in the corridor this applies, and Rabbi Chiyya and Rav Ketina differ on whether such blood is definite or doubtful impurity, a discussion that continues on 18a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אפילו מלא חרדל",
+      "en": "Closing the snow discussion: even items as small as mustard seeds inside an earthenware vessel's airspace all become impure, and so does snow passed through it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משל משלו חכמים באשה: החדר, והפרוזדור, והעלייה",
+      "en": "Mishnah: the Sages compare a woman's body to a house, with the uterus as the inner room, the vaginal canal as the corridor, and the bladder as the upper story.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם החדר — טמא, דם העלייה — טהור",
+      "en": "Blood from the room is impure, blood from the upper story is pure, and blood found in the corridor is of doubtful origin but still impure, since it is presumed to come from the source.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ועלייה בנויה על שתיהן, ולול פתוח בין עלייה לפרוזדור",
+      "en": "Two students explained to Rabba bar Rav Huna that the upper story is built over both, with an opening between it and the corridor; blood found from that opening inward is a doubtful case treated as impure, and from it outward is a doubtful case treated as pure.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ספקו טמא אמרת לן מר",
+      "en": "Rabba tells his father that the Mishnah says the blood is impure because it is presumed to come from the source, which is a definite ruling and not a doubt.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מן הלול ולפנים ודאי טמא",
+      "en": "Rav Huna: from the opening inward it is definitely impure, as in the Mishnah; from the opening outward it is a doubtful impurity, since she may have bent over and the blood moved out.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "דדלמא שחתה, ומחדר אתא",
+      "en": "Abaye objects that if blood outside the opening may have moved when she bent, blood inside could equally have come from the upper story when she leaned back, so the inner case should be a doubt too.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אי בתר חששא אזלת",
+      "en": "Abaye restates it as two options: if one follows the concern that blood moved, both places are doubtful, but if one follows presumption, blood inside is definitely impure and outside is definitely pure.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "דם הנמצא בפרוזדור — חייבין עליו על ביאת מקדש",
+      "en": "Rabbi Chiyya says blood found in the corridor is definite impurity, carrying Temple liability and teruma burning; Rav Ketina says it is only a doubt, with neither.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מסייע ליה לרב קטינא, ופליגא דרבי חייא",
+      "en": "On Abaye's 'follow the concern' option, he supports Rav Ketina and contradicts Rabbi Chiyya.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "מסייע ליה לרבי חייא",
+      "en": "On the 'follow the presumption' option, he supports Rabbi Chiyya, whose ruling is read as speaking about blood found in the inner part, and the point continues on the next amud.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Blood found in the corridor",
+    "cols": ["Rabbi Chiyya", "Rav Ketina"],
+    "rows": [
+      { "label": "Status of the blood", "cells": ["Definitely impure", "Impure as a doubt"] },
+      { "label": "Temple entry liability", "cells": ["Yes", "No"] },
+      { "label": "Teruma burned", "cells": ["Yes", "No"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 18a",
+  "summary": "The amud settles the dispute about blood in the corridor by dividing the cases: blood inside the opening, or on the floor of the corridor, is definitely impure, while blood on the roof or outside the opening is doubtful. Rabbi Yochanan then lists three places where the Sages follow the majority and treat a doubt as certain (the source of the blood, the afterbirth, and a shaped limb). The Gemara tests this list with nine stores and nine frogs, limiting it to cases of a woman's impurity, and starts one more challenge from a pregnant woman crossing a river, which continues on 18b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לרב הונא, לא פליגי",
+      "en": "On Rav Huna's view Rabbi Chiyya and Rav Ketina do not disagree: Rabbi Chiyya speaks of blood found from the opening inward, and Rav Ketina of blood from the opening outward.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לימא פליגא דרבי חייא",
+      "en": "But the students who call blood outside pure and inside impure as a doubt would then oppose Rabbi Chiyya.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כשנמצא בקרקע פרוזדור",
+      "en": "No: Rabbi Chiyya speaks of blood found on the floor of the corridor, presumed to come from the uterus, and Rav Ketina of blood on its roof, which might come from the bladder.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בשלשה מקומות הלכו בו חכמים אחר הרוב",
+      "en": "Rabbi Yochanan: in three places the Sages follow the majority and treat a doubt as a certainty, namely the source of the blood, the afterbirth and a shaped limb.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שליא בבית, הבית טמא",
+      "en": "An afterbirth in a house makes the house impure because there is no afterbirth without a child, though Rabbi Shimon says the child may have dissolved first.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "המפלת יד חתוכה ורגל חתוכה",
+      "en": "A woman who miscarries a shaped hand or foot is impure as after childbirth, and we do not suspect it came from a deficient body, since most fetuses are whole.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ותו ליכא? והאיכא תשע חנויות",
+      "en": "Are there no more? A baraita rules that meat bought from one of ten shops, nine of them kosher, is forbidden, though meat found in the street follows the majority.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "טומאה קאמרינן, איסור לא קאמרינן",
+      "en": "Rabbi Yochanan's list speaks of impurity and not of prohibitions.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "והאיכא תשע צפרדעין ושרץ אחד ביניהם",
+      "en": "But with nine frogs and one creeping animal, touching one of them in a private domain is a doubt treated as impure, while a creature found elsewhere follows the majority.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "טומאה דאשה קאמרינן",
+      "en": "Rabbi Yochanan's list speaks only of a woman's impurity, not of impurity in general.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "והאיכא הא דאמר רבי יהושע בן לוי: עברה בנהר",
+      "en": "Another challenge comes from Rabbi Yehoshua ben Levi on a pregnant woman who crossed a river, which continues on the next amud.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 25a",
+  "summary": "The amud finishes the list of tall sages, then asks Rabbi about a gestational sac full of flesh, where Rabbi Yishmael cites his father but Rabbi rejects the report as possibly following Rabbi Yehoshua. It turns to whether Rabbi Yehoshua and the Rabbis dispute a sac with clear or turbid fluid, using a verse about God making skin for Adam and Eve, and a Mishnah on firstborn animals. Rav and Shmuel disagree on whether she must be concerned, and a baraita describes a sac with formed tissue, which continues on 25b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שאלו לפני רבי: המפלת שפיר מלא בשר מהו",
+      "en": "Rabbi is asked about a sac full of flesh and says he has not heard; Rabbi Yishmael son of Rabbi Yosei quotes his father that full of blood makes her a niddah and full of flesh makes her impure after birth.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אילמלי דבר חדש אמרת לנו משום אביך",
+      "en": "Rabbi will not accept the report, since the first half matches Sumakhos's lone view and the second may follow Rabbi Yehoshua, whom the law does not follow.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "המפלת שפיר שאינו מרוקם, רבי יהושע אומר: ולד",
+      "en": "A baraita: for a sac without developed tissue, Rabbi Yehoshua calls it a child while the Rabbis do not.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת בעכור, אבל בצלול דברי הכל אינו ולד",
+      "en": "Reish Lakish for Rabbi Oshaya: the dispute is only where the fluid is turbid, and with clear fluid all say it is no child; Rabbi Yehoshua ben Levi says the dispute is about clear fluid, which is left unresolved.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מלמד שאין הקדוש ברוך הוא עושה עור לאדם",
+      "en": "Rabbi Yehoshua ben Chananya's verse that God made skin only for an already formed person shows his view depends on skin, not on clear or turbid, which supports the dispute being about clear fluid.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "סימן ולד בבהמה דקה — טינוף",
+      "en": "Rava objects to Rav Nachman from the Mishnah that a sac in a woman but not in a large animal exempts later births from firstborn status; if the dispute is about turbid fluid, the difference between woman and animal makes no sense.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "רבי יהושע ספוקי מספקא ליה",
+      "en": "Rabbi Yehoshua is only in doubt, so he is lenient in money matters for a woman and stringent in matters of prohibition for an animal, and the verse is a mere rabbinic support.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מר כמאן סבירא ליה",
+      "en": "Rav Chanina bar Shelamya asks Rav which of these views he follows; Rav says she need not be concerned in either case, while Shmuel says she must in both, except for the sac he found transparent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איזהו שפיר מרוקם",
+      "en": "A baraita: a sac with developed tissue has a head with eyes like two drops of a fly, a nose of similar drops, a mouth like a hair, and a body like a lentil.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחתוך ידים ורגלים אין לו",
+      "en": "At this stage it has no shaped limbs, and if female its sex shows as a line like a split barley grain; the Gemara cites Job for the formation.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ואין בודקין אותו במים — שהמים עזין",
+      "en": "It is not tested in water, since water is too strong for it; the rest of the baraita continues on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Sac without developed tissue",
+    "cols": ["Rabbi Yehoshua", "The Rabbis"],
+    "rows": [
+      { "label": "Is it a child", "cells": ["Yes, mother is impure after birth", "No, mother is pure"] },
+      { "label": "Fluid", "cells": ["Turbid or clear (debated)", "Turbid or clear (debated)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
