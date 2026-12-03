@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 36a",
+  "summary": "The amud finishes the question whether a shofar and trumpet may be moved on Shabbat, assigning the three baraitot to Rabbi Yehuda, Rabbi Shimon and Rabbi Nechemya. Then, from Rav Chisda's remark that shofar and trumpet swapped names after the Temple's destruction, the Gemara lists other names that changed and their practical effects: willow branches, tables, animal stomachs and the city of Babylon. The amud ends just before the Mishnah of the third perek begins on 36b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "בציבור נמי, חזי לגמע לתינוק עני",
+      "en": "Continuing from 35b: a shofar can give water to a child, so even a community's shofar has a permitted use. And another baraita says one may move trumpets just like a shofar, so the baraitot seem to clash.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא רבי יהודה, הא רבי שמעון, הא רבי נחמיה",
+      "en": "The three baraitot follow three Tannaim: Rabbi Yehuda permits moving a shofar but not a trumpet, Rabbi Shimon permits both, and Rabbi Nechemya forbids both.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ומאי שופר — נמי חצוצרות. כדרב חסדא",
+      "en": "The odd mention of a trumpet is explained by Rav Chisda: three names switched after the Temple's destruction, so 'shofar' in that baraita means what is now called a trumpet; this matters for the Rosh Hashana shofar.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "״ערבה״ — ״צפצפה״, ״צפצפה״ — ״ערבה״",
+      "en": "Another name switched is arava and tzaftzafa (willow), which matters for the lulav; and 'petora' and 'petorata', large and small table, which matters for buying and selling.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "״הובלילא״ — ״בי כסי״, ״בי כסי״ — ״הובלילא״",
+      "en": "Abaye adds that the first and second stomachs of a cud-chewing animal swapped names, which matters for a needle found in the wall, since the case is kosher in one stomach and a tereifa in the other.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "״בבל״ — ״בורסיף״, ״בורסיף״ — ״בבל״",
+      "en": "Rav Ashi adds that Babylon and Bursif swapped names; the next Mishnah starts on 36b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Moving a shofar and trumpet on Shabbat",
+    "cols": ["Rabbi Yehuda", "Rabbi Shimon", "Rabbi Nechemya"],
+    "rows": [
+      {
+        "label": "Shofar",
+        "cells": ["Permitted (can feed a child)", "Permitted", "Forbidden"]
+      },
+      {
+        "label": "Trumpet",
+        "cells": ["Forbidden", "Permitted", "Forbidden"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

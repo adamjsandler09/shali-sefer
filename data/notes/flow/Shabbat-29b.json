@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 29b",
+  "summary": "The amud finishes the Kelim dispute about a small cloth and says Rabbi Akiva retracted. It then opens a Mishnah in which the Rabbis forbid dripping extra oil into a Shabbat lamp from an eggshell or a bowl while Rabbi Yehuda permits it, explains why three cases were needed, and tells stories showing when a Sage's silence is no proof of permission. A tangent about dragging furniture on Shabbat follows, and the amud ends by opening a Mishnah on extinguishing a lamp for different reasons, continuing on 30a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הניחו בקופסא — דברי הכל טמא",
+      "en": "In the Kelim dispute about a small cloth, all agree that a cloth kept in a box is impure; they differ about one hung on a peg or left behind a door. Rabbi Akiva follows Rabbi Eliezer on the first case and Rabbi Yehoshua on the second.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "והדר ביה רבי עקיבא לגביה דרבי יהושע",
+      "en": "Rava says Rabbi Akiva retracted, proven by the Mishnah's phrase 'wick of a garment', which shows it is still a garment yet he calls it pure.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לא יקוב אדם שפופרת של ביצה וימלאנה שמן",
+      "en": "Mishnah: one may not fill a pierced eggshell or clay tube with oil and set it over a lamp so it drips in, nor put the wick's end into a bowl of oil; Rabbi Yehuda permits both. If a potter attached the tube from the start, it is permitted as one vessel.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וצריכא. דאי אשמעינן שפופרת של ביצה",
+      "en": "The three cases (eggshell, clay tube, bowl) are all needed: each one might otherwise be thought to differ for the Rabbis or for Rabbi Yehuda, based on disgust or separation from the lamp.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "תנא אם חברה בסיד ובחרסית מותר",
+      "en": "A baraita permits even a homeowner's attachment with plaster or clay, but the Mishnah says 'potter'; the Gemara says it means any attachment like a potter's.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "פעם אחת שבתנו בעליית בית נתזה בלוד",
+      "en": "Rabbi Yehuda cites Rabbi Tarfon and the Elders being silent when an eggshell was used in Lod. The Rabbis answer that the house of Nitza was careful and needed no warning, so it proves nothing.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "גזירה עליתא דשישא אטו עליתא דעלמא",
+      "en": "Rabbi Yitzchak ben Elazar tells Avin, who dragged a bench on a marble floor, that silence would lead to damage, so a ban is placed on marble upper floors because of ordinary earth-floored ones where dragging makes a furrow.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כמאן, כרבי שמעון",
+      "en": "Rabbi Yirmeya asks the head of the Batzra synagogue, who dragged a bench, whether he follows Rabbi Shimon, who allows dragging only large benches. This contradicts Ulla, who says the dispute is about small benches and all permit large ones.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב יוסף: רבי שמעון אומר גורר אדם מטה כסא וספסל",
+      "en": "Rav Yosef objects from Rabbi Shimon's baraita that lists bed, chair and bench; each of the two sides explains the baraita to fit his own view.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבה: מוכרי כסות מוכרין כדרכן",
+      "en": "Rabba objects from clothing sellers, who may carry mixed-fabric garments if they do not intend to benefit, though pious ones carry them on a stick. This shows Rabbi Shimon permits small items too, so Rabbi Yirmeya is refuted.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "המכבה את הנר מפני שהוא מתירא מפני גוים ומפני ליסטים",
+      "en": "Mishnah: one who extinguishes a lamp from fear of gentiles, thieves or an evil spirit, or so a sick person can sleep, is exempt, but is liable if sparing the lamp, oil or wick; Rabbi Yosei exempts all except sparing the wick, which makes charcoal.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Dripping extra oil into the lamp",
+    "cols": ["The Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      {
+        "label": "Pierced eggshell or clay tube over the lamp",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Bowl of oil with the wick's end in it",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Tube attached by a potter",
+        "cells": ["Permitted, one vessel", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

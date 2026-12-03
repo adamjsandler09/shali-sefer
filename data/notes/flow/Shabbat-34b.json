@@ -1,0 +1,59 @@
+{
+  "ref": "Shabbat 34b",
+  "summary": "The amud gives the reason one may not insulate hot water in something that adds heat, then turns to the definition of twilight (bein hashemashot): a baraita gives three Tannaim's views and says its stringencies are those of both day and night. The Gemara resolves a contradiction in the baraita through two readings from Shmuel and starts to work out his time measure for twilight, which continues on 35a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אין טומנין בדבר המוסיף הבל ואפילו מבעוד יום",
+      "en": "Rava: the ban on insulating in something that adds heat, even by day, is a decree lest one cover food in hot ashes with a live coal; Abaye asks why not allow ashes, and Rava answers it is lest one stoke the coals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מטילין אותו לחומר שני ימים",
+      "en": "A baraita: twilight is doubtful, perhaps part day and part night, so it takes the stricter rules of both days.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משתשקע החמה כל זמן שפני מזרח מאדימין",
+      "en": "Rabbi Yehuda: twilight lasts from sunset while the east is still red until the upper sky matches the lower one. Rabbi Nechemya says it is the time to walk half a mil, and Rabbi Yosei says it is a blink of an eye.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "למאי הלכתא",
+      "en": "For what law does twilight take both days' stringencies? Rav Huna son of Rav Yehoshua: impurity, such as a zav who sees an emission at twilight, which is doubtful for impurity and sacrifice.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הא גופה קשיא",
+      "en": "The baraita contradicts itself: it first implies that when the lower sky loses its color it is already night, then says it is still twilight.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "כרוך ותני",
+      "en": "Rabba citing Shmuel says to read it together, so the lower sky losing color is also twilight. Rav Yosef citing Shmuel says the red period is day, the lower fading is twilight, and the upper fading is night.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "שיעור בין השמשות בכמה",
+      "en": "How long is twilight? Rabba citing Shmuel says three parts of a mil, which the Gemara reads as three quarters, and Rav Yosef says two parts of a mil, a question that continues on 35a.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": {
+    "title": "How long is twilight",
+    "cols": ["Rabbi Yehuda", "Rabbi Nechemya", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "Its measure",
+        "cells": ["Until the upper sky matches the lower", "Half a mil of walking", "A blink of an eye"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

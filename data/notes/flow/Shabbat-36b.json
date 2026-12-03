@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 36b",
+  "summary": "The amud finishes why the name change of Babylon matters (for women's divorce documents), ends the second perek, and opens the third perek (Kira) with a Mishnah on leaving food on a stove from Friday: stoves heated with straw are fine, while stoves heated with wood must be swept or covered with ashes. Beit Shammai and Beit Hillel disagree on what may be left and returned. The Gemara asks whether the Mishnah's 'one may not place' is about leaving food or returning it, and resolves the doubt from the structure of the Mishnah.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "למאי נפקא מינה — לגיטי נשים",
+      "en": "The change of name for Babylon matters for women's divorce documents, which must name the place accurately.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כירה שהסיקוה בקש ובגבבא — נותנים עליה תבשיל",
+      "en": "Mishnah: on a stove fired with straw or stubble one may place food, but if fired with pomace or wood, one must first sweep out the coals or cover them with ashes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: חמין, אבל לא תבשיל",
+      "en": "Beit Shammai allow only hot water on a swept stove and not food that still needs cooking, and allow removing a pot but not returning it. Beit Hillel permit both water and food, and returning.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: האי ״לא יתן״ — לא יחזיר הוא",
+      "en": "Does 'may not place' mean returning only, so leaving food from before Shabbat is fine even on an unswept stove (as with Chananya's ben Drosai rule), or does it mean leaving, so returning is even more forbidden?",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "תא שמע מדקתני תרי בבי במתניתין",
+      "en": "The Mishnah has two disputes. If 'place' means leaving, the first covers leaving and the second covers returning, each with a purpose. This fits well.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "הא תו למה לי",
+      "en": "If 'place' meant returning, the second dispute would repeat the first, so the Mishnah must be about leaving food from before Shabbat.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Food on a stove on Shabbat",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "What may be left on a swept stove",
+        "cells": ["Hot water, not food to cook", "Both water and food"]
+      },
+      {
+        "label": "Removing a pot",
+        "cells": ["Permitted", "Permitted"]
+      },
+      {
+        "label": "Returning the pot",
+        "cells": ["Forbidden", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

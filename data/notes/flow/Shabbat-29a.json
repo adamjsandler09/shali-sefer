@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 29a",
+  "summary": "Continuing from 28b, the Gemara shows Rav Adda bar Ahava did not himself follow Rabbi Yehuda, then gives Rava's different reason for Rabbi Eliezer on the wick. It then brings Rav's dispute between Rabbi Yehuda and Rabbi Shimon over burning broken vessels, date pits and nutshells on Yom Tov, how Rav himself behaved, and a second explanation of the Mishnah by Rav Hamnuna that carries into 29b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לדבריהם דרבי אליעזר ורבי עקיבא קאמר ליה, וליה לא סבירא ליה",
+      "en": "Rav Adda once allowed a Jew to burn a vessel that a gentile carved on Yom Tov, which seems to reject Rabbi Yehuda; the answer is that he only explained the Tannaim and does not hold that way himself.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "היינו טעמא דרבי אליעזר: לפי שאין מדליקין בפתילה שאינה מחורכת",
+      "en": "Rava gives another reason: Rabbi Eliezer holds one may not light with an unsinged wick or rags. So Rav Yosef's 'exactly three by three' is not about lighting but about impurity, where Rabbi Shimon excludes the hem and the Rabbis include it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מסיקין בכלים ואין מסיקין בשברי כלים, דברי רבי יהודה",
+      "en": "Rav: Rabbi Yehuda forbids burning broken vessels, date pits or nutshells on Yom Tov, since they are new or set aside, and Rabbi Shimon permits all three; each case is needed because it adds something.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קבלה מיניה או לא קבלה מיניה",
+      "en": "Rav threw date pits into the oven, and Rabbi Chiyya said this is forbidden on Yom Tov; did Rav accept that? The Gemara shows he later threw pits to animals, but those were Aramean dates with fruit still on the pit.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "וכי קא מהפך — באיסורא קא מהפך",
+      "en": "Rav Shmuel bar bar Chana objects that on Rabbi Yehuda's view a whole vessel becomes broken once partly burned, so turning it over would be forbidden; the answer follows Rav Mattana, who has one add prepared wood until it is the majority.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הכא בפחות משלשה על שלשה עסקינן",
+      "en": "Rav Hamnuna: the Mishnah is about a cloth smaller than three by three, and each Tanna follows his view in Kelim about small cloths used for plugging a bath, with Rabbi Eliezer calling it impure, Rabbi Yehoshua pure, and Rabbi Akiva impure only if it was prepared.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Kindling on Yom Tov with broken or leftover items",
+    "cols": ["Rabbi Yehuda", "Rabbi Shimon"],
+    "rows": [
+      {
+        "label": "Broken vessels",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Pits of dates eaten",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Shells of nuts eaten",
+        "cells": ["Forbidden", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

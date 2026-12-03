@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 27a",
+  "summary": "Continuing from 26b, the Gemara asks where Rabbi Shimon ben Elazar learns that other fabrics can become impure, and Abaye and Rava argue whether leprosy impurity can teach creeping-animal impurity. It then sets one statement of the school of Rabbi Yishmael against another and offers three ways to resolve it, and the last answer carries into 27b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "נפקא מ״או בגד״",
+      "en": "Rabbi Shimon ben Elazar learns it from the verse on impurity from creeping animals, where the extra word 'or' includes a handbreadth-sized cloth of other fabrics.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואביי, האי ״או בגד״ מאי עביד ליה",
+      "en": "What does Abaye do with that 'or a garment'? He uses it to include a small wool or linen swatch, which becomes impure from creeping animals despite its size.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ורבא, גלי רחמנא גבי נגעים, והוא הדין לשרצים",
+      "en": "Rava answers that the Torah revealed the size rule for leprosy and the same applies to creeping animals; Abaye replies that leprosy is stricter since even threads of warp and woof become impure from it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי סלקא דעתך נגעים חמירי, לכתוב רחמנא גבי שרצים",
+      "en": "Rava answers that if leprosy were the stricter case, the Torah could have written creeping animals and let leprosy be learned from them; Abaye replies that the reverse is refuted too, since creeping animals impart impurity even at lentil size.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "האי תנא דבי רבי ישמעאל מפיק מאידך תנא דבי רבי ישמעאל",
+      "en": "Abaye: this statement of the school of Rabbi Yishmael contradicts another from the same school, which uses 'or a garment' to include camel and rabbit wool, goat hair and silks.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי לית ליה להך תנא דבי רבי ישמעאל בשאר בגדים",
+      "en": "Rava resolves it: the first statement excludes only the small swatch, and a handbreadth-sized cloth of other fabrics is impure.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הדר ביה רבא מההיא",
+      "en": "But Rava said earlier that the school of Rabbi Yishmael excludes that size. The Gemara answers that Rava retracted, or that the earlier statement was really Rav Pappa's.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "רב פפא אמר: אף כל, לאתויי כלאים",
+      "en": "Rav Pappa says the 'all garments' teaching includes diverse kinds: the wool-and-linen ban applies only to wearing, and the rule is needed to show that merely draping any two kinds on oneself is not forbidden.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ולאו קל וחומר הוא",
+      "en": "That is rejected as a kal vachomer: if wearing, which benefits the whole body, is forbidden only for wool and linen, draping certainly is no worse, so the statement must be a mistake attributed to Rav Pappa.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "רב נחמן בר יצחק אמר: אף כל",
+      "en": "Rav Nachman bar Yitzchak says the teaching is not about impurity but another topic; the explanation continues on 27b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

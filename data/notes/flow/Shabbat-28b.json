@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 28b",
+  "summary": "The amud completes Rava from Barnish's kal vachomer that a non-kosher hide is a corpse-impure tent, then asks what Rav Yosef's rule about kosher hides is for, which is the straps of tefillin, and what the tachash of Moses was. It then opens a Mishnah in which Rabbi Eliezer and Rabbi Akiva disagree about a folded cloth wick, and the Gemara explains their dispute for impurity and for lighting on a Yom Tov that falls on Shabbat eve, ending in a question about Rav Adda bar Ahava that continues on 29a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אתיא בקל וחומר מנוצה של עזים",
+      "en": "Rava from Barnish: goat hair is not impure from leprosy yet is impure as a corpse tent, so non-kosher hide, which takes leprosy impurity, certainly becomes a corpse tent.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לא הוכשרו במלאכת שמים אלא עור בהמה טהורה בלבד — למאי הלכתא",
+      "en": "If the Tabernacle's covering could have been non-kosher hide, what is Rav Yosef's rule for? Not for the tefillin text, the box, the knots or stitching, which are other laws, so it is for the straps of tefillin.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תחש שהיה בימי משה בריה בפני עצמה היה",
+      "en": "Rabbi Meir: the tachash of Moses' day was a unique creature with one horn on its forehead, which came to Moses at that moment and was then hidden away.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליפשוט מיניה דמין בהמה הוא",
+      "en": "A one-horned animal like Adam's ox implies it was kosher, but whether it was a domestic animal or a wild one was left undecided, since the wild keresh also has one horn.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "פתילת הבגד שקיפלה ולא הבהבה",
+      "en": "Mishnah: for a folded but unsinged cloth wick, Rabbi Eliezer says it is still impure and may not be lit with, while Rabbi Akiva says it is pure and may be lit with.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא לענין הדלקה במאי פליגי",
+      "en": "On impurity, Rabbi Eliezer holds folding changes nothing and Rabbi Akiva holds it ends the cloth's garment status. What is their dispute about lighting?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הכא בשלש על שלש מצומצמות עסקינן",
+      "en": "Rav Oshaya and Rav Adda: the case is a three-by-three cloth on a Yom Tov that falls on Shabbat eve, where only whole vessels may be burned and one must light most of the wick. For Rabbi Eliezer the burned part leaves a broken vessel, but for Rabbi Akiva folding already made it mere wood.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ומי אמר רב אדא בר אהבה הכי",
+      "en": "Since Rav Adda explained it according to Rabbi Yehuda, he must hold like Rabbi Yehuda; but did he really say this? The question continues on 29a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A folded, unsinged garment wick",
+    "cols": ["Rabbi Eliezer", "Rabbi Akiva"],
+    "rows": [
+      {
+        "label": "Effect of folding",
+        "cells": ["Does not change it", "Ends its garment status"]
+      },
+      {
+        "label": "Impurity",
+        "cells": ["Still impure", "Pure"]
+      },
+      {
+        "label": "Lighting with it",
+        "cells": ["Forbidden", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

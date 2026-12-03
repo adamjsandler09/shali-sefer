@@ -1,0 +1,83 @@
+{
+  "ref": "Shabbat 26a",
+  "summary": "The amud finishes a discussion of why tar may not be used for Shabbat lights, then moves through a story and a verse about balsam and the snail dye. It then turns to a baraita on what may not be used as lamp fuel, with a string of Tannaim naming different limits, and starts a side-teaching of Rabbi Shimon ben Elazar about the status of tree products, which continues on 26b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "לימא מר: מפני שהוא עף",
+      "en": "Why not give a simpler reason for the ban on lighting with tar: that it is volatile and may flare up?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "חדא ועוד קאמר",
+      "en": "The teaching gives two reasons: it is volatile, and there is also a decree lest one take some of the sap for use.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ההיא חמתא דהות סניא לה לכלתה",
+      "en": "Because balsam oil came up: a mother-in-law who hated her daughter-in-law told her to anoint herself with balsam and then to light the lamp, and the girl caught fire and was burned.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כורמים — תני רב יוסף אלו מלקטי אפרסמון",
+      "en": "Rav Yosef explains the verse about the poor left in the land: the vinedressers were balsam gatherers from Ein Gedi to Ramata, and the husbandmen were hunters of the snail used for sky-blue dye, from Tyre to Haifa.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין מדליקין בטבל טמא בחול",
+      "en": "A baraita: one may not light with impure untithed produce even on a weekday, and certainly not on Shabbat; likewise not with white naphtha.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אבל טבל טמא מאי טעמא",
+      "en": "White naphtha is understandable because it is volatile, but why is impure tevel forbidden?",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ואני הנה נתתי לך את משמרת תרומותי",
+      "en": "The verse speaks of two terumot, pure and impure; a Kohen may benefit from either only from the time it is separated, so unseparated tevel, which contains terumah, may not be used.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "רבי שמעון בן אלעזר אומר: אין מדליקין בצרי",
+      "en": "The Tannaim disagree on lamp fuel: Rabbi Shimon ben Elazar bars tzori (balsam sap), Rabbi Yishmael bars anything from a tree, Rabbi Yishmael ben Beroka permits only what comes from fruit, and Rabbi Tarfon permits only olive oil.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מה יעשו אנשי בבל שאין להם אלא שמן שומשמין",
+      "en": "Rabbi Yochanan ben Nuri objects that Babylonians, Medians, Alexandrians and Cappadocians have only sesame, nut, radish oil or naphtha, so only what the Sages explicitly listed is forbidden.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "ומדליקין בשמן דגים ובעטרן",
+      "en": "Also taught: one may light with fish oil and tar; Rabbi Shimon Shezuri adds gourd oil and naphtha, and Sumakhos permits only fish oil from animal products. Sumakhos and the first view differ only about molten fat mixed with oil, and we do not know which side permits it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל היוצא מן העץ אין בו משום שלש על שלש",
+      "en": "A baraita of Rabbi Shimon ben Elazar: tree products (except linen) lack the status of a three-by-three-fingerbreadth cloth, so a sukka may be roofed with them; Abaye's comment follows on 26b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What may be used to light the Shabbat lamp",
+    "cols": ["Rabbi Shimon ben Elazar", "Rabbi Yishmael", "Rabbi Yishmael ben Beroka", "Rabbi Tarfon"],
+    "rows": [
+      {
+        "label": "Permitted fuel",
+        "cells": ["Not tzori (sap of balsam)", "Nothing from a tree", "Only what comes from fruit", "Olive oil alone"]
+      }
+    ],
+    "ruling": ["Challenged by Rabbi Yochanan ben Nuri", "Rejected by Rabbi Yochanan ben Nuri", "Rejected by Rabbi Yochanan ben Nuri", "Rejected by Rabbi Yochanan ben Nuri"]
+  }
+}

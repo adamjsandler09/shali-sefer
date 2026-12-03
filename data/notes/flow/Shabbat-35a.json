@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 35a",
+  "summary": "The amud finishes Rabba's and Rav Yosef's measures of twilight and links their dispute to the size of a basket that may be carried on Shabbat. It then clarifies what 'the face of the east' means, gives Rabbi Chanina's way to find Rabbi Nechemya's measure, adds a tradition about Miriam's well, and asks when priests may immerse during twilight. It ends with Rabbi Yochanan's ruling that the halakha follows Rabbi Yehuda for Shabbat and Rabbi Yosei for terumah, a ruling the Gemara begins to question, continuing on 35b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "תרי תילתי מיל. מאי בינייהו",
+      "en": "Rav Yosef's measure is two thirds of a mil; the difference between the two views is only one twelfth of a mil.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחילופה בחלתא",
+      "en": "They differ in the reverse on a large wicker vessel: Rabba permits carrying one of two kor but not three, while Rav Yosef allows up to three kor and forbids four.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כוורת הקש וכוורת הקנים ובור ספינה אלכסנדרית",
+      "en": "Abaye says Rabba ruled strictly even for two kor in practice, following a Mishnah that large containers holding forty se'ah of liquid (two kor of dry goods) are pure, so no longer vessels.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "והתניא כל זמן שפני מזרח מאדימין",
+      "en": "Abaye, seeing Rava look west, asked about the baraita's 'face of the east'. Rava replied that it means the side of the sky that reddens the east.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרוצה לידע שיעורו של רבי נחמיה יניח חמה בראש הכרמל",
+      "en": "Rabbi Chanina: to know Rabbi Nechemya's measure, leave the sun on top of Mount Carmel, go down, dip in the sea and come up. Rabbi Chiyya adds that Miriam's well can be seen from there like a sieve in the sea.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בין השמשות דרבי יהודה, כהנים טובלין בו",
+      "en": "Shmuel: during Rabbi Yehuda's twilight impure Kohanim may immerse and eat terumah that evening, which is true only according to Rabbi Yosei, who calls it day, and the Gemara notes Rabbi Yosei's twilight begins after Rabbi Yehuda's ends.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה לענין שבת, והלכה כרבי יוסי לענין תרומה",
+      "en": "Rabbi Yochanan: the halakha follows Rabbi Yehuda for Shabbat and Rabbi Yosei for terumah. The Gemara asks what the lenient terumah case is, since immersion at twilight is also a Torah doubt; the answer continues on 35b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Rabba and Rav Yosef on twilight and baskets",
+    "cols": ["Rabba", "Rav Yosef"],
+    "rows": [
+      {
+        "label": "Length of twilight (parts of a mil)",
+        "cells": ["Three quarters of a mil", "Two thirds of a mil"]
+      },
+      {
+        "label": "Largest basket one may carry",
+        "cells": ["Two kor", "Three kor"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 28a",
+  "summary": "The amud finishes the proof that only a linen tent, like the Tabernacle's, is a corpse-impure tent, and explains why beams are not included. It then examines Rabbi Elazar's question whether the hide of a non-kosher animal can become impure as a tent over a corpse, asking what the question hinges on and whether it can be learned from leprosy or from creeping animals. The search for a source runs into 28b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מה להלן של פשתן קרוי ״אהל״ — אף כאן של פשתן קרוי ״אהל״",
+      "en": "The word 'tent' in the corpse-impurity verse matches 'tent' in the Tabernacle verse; since the Tabernacle's tent was linen, only a linen tent counts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אי מה להלן שזורין וחוטן כפול ששה",
+      "en": "Then the linen should also have to be twisted and six-fold as in the Tabernacle. The repeated word 'tent' adds that it need not be, and while it cannot include everything, the analogy plus the amplification limits it to linen.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ואימא: מה להלן קרשים, אף כאן קרשים",
+      "en": "Why not include beams as the Tabernacle had? The verse calls the curtains 'the Tabernacle' and not the beams; and the covering of hides is still a tent because the verse joins the upper covering to the lower one.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי קמיבעיא ליה",
+      "en": "What exactly was behind Rabbi Elazar's question about the hide of a non-kosher animal? Rav Adda bar Ahava: whether the tachash of Moses' time was kosher; Rav Yosef: only the hide of a kosher animal was used for heavenly service.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי אבא, רבי יהודה אומר: שני מכסאות היו",
+      "en": "Rabbi Abba objects from Rabbi Nechemya, who says the covering resembled a 'tela ilan', which is non-kosher. The Gemara explains he meant only that it was multicolored, and Rav Yosef notes this fits the Aramaic translation 'sasgona'.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "רבא אמר: עור בהמה טמאה דמטמא באהל המת מהכא",
+      "en": "Rava learns that a non-kosher hide becomes impure as a corpse tent from the leprosy verse 'or in a hide', but this is refuted because leprosy is stricter, as even warp and woof can become impure from it.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אלא גמר משרצים",
+      "en": "Learning from creeping animals fails because they impart impurity even at lentil size; leprosy counters that, and then the two together share only that hide is impure in both, which is brought back to the corpse tent.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "איכא למיפרך — מה להצד השוה שבהן שכן טמאין בפחות מכזית",
+      "en": "Rava from Barnish refutes that too: both leprosy and creeping animals impart impurity in less than an olive-bulk, while a corpse requires an olive-bulk. He offers a different derivation, which continues on 28b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

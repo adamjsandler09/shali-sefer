@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 37a",
+  "summary": "The amud keeps testing whether the Mishnah's 'may not place' means leaving a pot on the stove or returning it, bringing a statement of Rav and a Tosefta where Rabbi Meir and Rabbi Yehuda report different disputes between Beit Shammai and Beit Hillel. The question stays open. The Gemara then asks if one may lean a pot against an unswept stove, which is permitted from a Tosefta, and ends with a ruling about a stove that reignited on Shabbat, continuing on 37b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לעולם אימא לך להחזיר תנן, וחסורי מיחסרא",
+      "en": "The earlier proof is rejected: the Mishnah may be about returning if it is read with an added clause permitting leaving on an unswept stove, so the question stays unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לא שנו אלא על גבה, אבל לתוכה — אסור",
+      "en": "Rav: placing food is allowed only on top of the stove, not inside it. This could point to the Mishnah being about returning, but the Gemara says it refers to Beit Hillel's last statement, so there is still no proof.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "שתי כירות המתאימות, אחת גרופה וקטומה",
+      "en": "A Tosefta on two adjoining stoves: Rabbi Meir says Beit Shammai allow nothing, Beit Hillel only hot water, and returning a pot is barred for all. Rabbi Yehuda reports the same dispute as in the Mishnah.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי רבי מאיר — קשיא לבית שמאי בחדא",
+      "en": "If the Mishnah is about leaving, it matches Rabbi Yehuda. If it is about returning, it matches neither Tanna, which makes that reading harder.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "סבר לה כרבי יהודה בחדא ופליג עליה בחדא",
+      "en": "The Mishnah may be about returning if our Tanna follows Rabbi Yehuda on what may be left and returned, but differs by permitting leaving food even on an unswept stove.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מהו לסמוך בה",
+      "en": "May one lean a pot against an unswept stove, to be warmed by its side? The adjoining stoves case suggests yes, but the Gemara says the pot there is raised and cooled by the air.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קטמה ונתלבתה, סומכין לה ומקיימין עליה",
+      "en": "Rav Chiyya's ruling on a covered stove that reignited seems to imply that leaning needs it covered, but the Gemara says 'leaning' was taught only beside 'leaving' and proves nothing.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "סומכין לה, ואין מקיימין אלא אם כן גרופה וקטומה",
+      "en": "A Tosefta settles it: for a stove fired with wood or pomace one may lean a pot against it, but may leave one on it only if swept or covered; coals that have dimmed count as covered.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "קטמה והובערה משהין עליה חמין שהוחמו כל צורכן",
+      "en": "Rav Oshaya: on a stove covered with ashes that reignited, one may leave fully heated water and fully cooked food, since there is no need to stoke it. This continues on 37b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What Beit Shammai and Beit Hillel dispute (Tosefta)",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      {
+        "label": "Beit Shammai on leaving food",
+        "cells": ["Nothing at all", "Hot water, not food to cook"]
+      },
+      {
+        "label": "Beit Hillel on leaving food",
+        "cells": ["Hot water, not food to cook", "Hot water and food"]
+      },
+      {
+        "label": "Returning a removed pot",
+        "cells": ["Forbidden for both", "Beit Shammai forbid, Beit Hillel permit"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

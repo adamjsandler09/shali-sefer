@@ -1,0 +1,71 @@
+{
+  "ref": "Shabbat 32b",
+  "summary": "The amud finishes Rabban Shimon ben Gamliel's remark that the laws of terumah and tithes were given to ordinary people, then lists sins blamed for the death of a person's wife or young children: vows, neglect of Torah, mezuza and tzitzit. It adds a list of sins that cause hatred at home and lack of blessing, drought and famine, and continues to 33a with the sin of robbery.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ונמסרו לעמי הארץ",
+      "en": "Finishing Rabban Shimon ben Gamliel: the laws of consecrated items, terumah and tithes were given to ignoramuses, who are punished if they are careless with them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעון נדרים מתה אשה של אדם",
+      "en": "Rabbi Natan says that unfulfilled vows cause a man's wife to die, and Rabbi Yehuda HaNasi says they cause young children to die, as they are 'the work of a person's hands'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בעון נדרים בנים מתים, דברי רבי אלעזר ברבי שמעון",
+      "en": "A baraita has Rabbi Elazar son of Rabbi Shimon blame vows and Rabbi Yehuda HaNasi blame neglect of Torah, each with a verse. The Gemara reconciles it by saying Rabbi first held neglect of Torah and then changed to Rabbi Elazar's view.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "פליגי בה רבי חייא בר אבא ורבי יוסי",
+      "en": "Rabbi Chiyya bar Abba and Rabbi Yosei differ on mezuza or neglect of Torah, depending on whether a verse is read with the one just before it or also with the one before that.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חד אמר בעון מזוזה, וחד אמר בעון ציצית",
+      "en": "Rabbi Meir and Rabbi Yehuda differ on mezuza or tzitzit; the mezuza view rests on the verse after the mezuza verse, and the tzitzit view on the verse about 'blood of the innocent poor in your corners'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הזהיר בציצית זוכה ומשמשין לו שני אלפים ושמונה מאות עבדים",
+      "en": "Reish Lakish: whoever is careful with tzitzit will have 2,800 servants, reading the verse where ten men from each of seventy nations hold the corner of a Jew's garment, on each of four corners.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעון שנאת חנם מריבה רבה בתוך ביתו של אדם",
+      "en": "Rabbi Nechemya: baseless hatred brings strife at home, miscarriages and child deaths. Rabbi Elazar son of Rabbi Yehuda: neglecting challah brings no blessing on stored grain, but giving it brings blessing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעון ביטול תרומות ומעשרות שמים נעצרין",
+      "en": "Neglecting terumah and tithes holds back rain and dew and brings dear prices, but giving them brings blessing until one says 'enough'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעון גזל הגובאי עולה",
+      "en": "Robbery brings locusts and famine so that people eat their children, and Rava's comment on the 'cows of Bashan' continues on 33a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What causes the death of young children",
+    "cols": ["Rabbi Elazar son of Rabbi Shimon", "Rabbi Yehuda HaNasi", "Rabbi Meir / Rabbi Yehuda"],
+    "rows": [
+      {
+        "label": "Cause named",
+        "cells": ["Unfulfilled vows", "Neglect of Torah study", "One says mezuza, the other tzitzit"]
+      }
+    ],
+    "ruling": ["Rabbi later agreed with this view", "Rabbi later agreed with Rabbi Elazar", "Not decided"]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 27b",
+  "summary": "The amud completes the school of Rabbi Yishmael discussion by showing that the same teaching limits tzitzit to wool and linen, and explains why a blind person's garment still needs tzitzit while a night garment does not. It then links Sumakhos to Rabbi Meir on spun thread and a sukka, opens the Mishnah that only flax among tree products may be used for lighting and becomes impure as a tent, and begins the proof that flax counts as a tree.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לאתויי ציצית",
+      "en": "Rav Nachman bar Yitzchak: the 'all garments are wool or linen' teaching includes tzitzit, which apply only to those materials, since Rava's view that wool or linen fringes might work on any garment would otherwise have been assumed.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לתנא דבי רבי ישמעאל, מאי שנא לענין טומאה דמרבי שאר בגדים",
+      "en": "Rav Acha son of Rava asks Rav Ashi why the school of Rabbi Yishmael includes other fabrics in impurity from 'or a garment' but not in tzitzit from the phrase 'with which you cover yourself'.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ההוא — לאתויי כסות סומא הוא דאתא",
+      "en": "That phrase includes a blind person's garment; a baraita shows that 'that you may look' excludes a night garment, and the blind person's garment is included because others can still see it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואימא לרבות שאר בגדים",
+      "en": "Perhaps the phrase includes other fabrics. No: a verse discussing wool and linen garments is naturally adding to wool and linen cases, not bringing in other fabrics.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רבי שמעון בן אלעזר וסומכוס אמרו דבר אחד",
+      "en": "Abaye: Rabbi Shimon ben Elazar and Sumakhos say the same thing, since Sumakhos disqualifies a sukka roofed with spun thread because it can become impure with leprosy.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שתי וערב מטמא בנגעים מיד",
+      "en": "This fits Rabbi Meir's Mishnah that warp and woof threads become impure immediately; Rabbi Yehuda sets later stages, and Sumakhos was Rabbi Meir's student.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל היוצא מן העץ אין מדליקין בו, אלא פשתן",
+      "en": "Mishnah: of tree products one may light only with flax, and only flax becomes impure as a tent over a corpse.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנלן דפשתן איקרי ״עץ״",
+      "en": "How do we know flax is called a tree? Mar Zutra brings the verse about Rachav hiding the spies under the 'trees of flax' on the roof.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מנלן? אמר רבי אלעזר: גמר ״אהל״ ״אהל״",
+      "en": "How do we know only flax becomes a corpse-impure tent? Rabbi Elazar learns it by verbal analogy of the word 'tent'; the answer continues on 28a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

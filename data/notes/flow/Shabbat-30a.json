@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 30a",
+  "summary": "The amud first asks whose view the Mishnah on extinguishing a lamp follows and what its opening clause covers. It then moves to a long aggadic section arising from a question asked of Rabbi Tanchum, in which he defends King Solomon's seemingly contradictory verses about the dead, the living and a living dog, by way of stories about David and Solomon. It carries on into 30b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מדקתני סיפא חייב — שמע מינה רבי יהודה היא",
+      "en": "Since the end of the Mishnah makes one liable for extinguishing, it follows Rabbi Yehuda, who holds one is liable even for a labor not wanted for its own result. But then what does the first clause, calling the case exempt, discuss? For a dangerously ill person it should say permitted, and for a non-dangerous case it should say liable.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואיידי דבעי למתני סיפא ״חייב״, תנא נמי רישא ״פטור״",
+      "en": "It speaks of a dangerously ill person, where it is permitted, and uses 'exempt' to match the 'liable' of the last clause. Rabbi Oshaya's baraita, which forbids extinguishing but exempts, follows Rabbi Shimon on a non-dangerous case.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מהו לכבות בוצינא דנורא מקמי באישא בשבתא",
+      "en": "Rabbi Tanchum of Nevi was asked whether one may extinguish a lamp before a sick person on Shabbat. He answered by rebuking Solomon, whose verses seem to contradict David and each other on whether the dead or the living are better.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לעולם יעסוק אדם בתורה ובמצות קודם שימות",
+      "en": "David's verse that the dead do not praise God teaches that one should do Torah and mitzvot before death, since after death he is free of them, as Rabbi Yochanan reads 'set free among the dead'.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ושבח אני את המתים שכבר מתו",
+      "en": "Solomon praised certain dead: Moses was answered only when he invoked the forefathers, and Moses' decrees last forever, unlike a king's.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מחול לי על אותו עון",
+      "en": "Another reading: David asked for a sign that his sin was forgiven, and God said it would come in Solomon's time. When Solomon could not open the Temple gates for the Ark, he was answered only when he asked God to remember David's good deeds, and everyone knew David was forgiven.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "וילכו לאהליהם שמחים וטובי לב",
+      "en": "The verse about the people leaving joyful is read to mean wives found pure, they enjoyed the Divine Presence, and each wife conceived a son. It also notes forgiveness for David and for the unobserved Yom Kippur.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "כי לכלב חי הוא טוב מן האריה המת",
+      "en": "Solomon's 'living dog' verse is explained through David asking to know his end; God said Shabbat, and David could not choose Sunday or Friday, since God valued a day of David's Torah study over a thousand offerings of Solomon. This continues on 30b.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": null
+}

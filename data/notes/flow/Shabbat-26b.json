@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 26b",
+  "summary": "Continuing from 26a, Abaye says Rabbi Shimon ben Elazar and the school of Rabbi Yishmael teach the same thing, that only wool and linen garments become impure; Rava says they differ. The amud works through the verses that make a three-by-three cloth of wool or linen impure with leprosy and why other fabrics are excluded, and runs into 27a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי שמעון בן אלעזר ותנא דבי רבי ישמעאל אמרו דבר אחד",
+      "en": "Abaye: the two Tannaim say one thing. Because the Torah specifies wool and linen where it names garments in leprosy, every Torah garment means wool or linen only.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שלשה על שלשה בשאר בגדים איכא בינייהו",
+      "en": "Rava disagrees: they differ about other fabrics. Rabbi Shimon ben Elazar holds a cloth three handbreadths square of other materials can become impure, and the school of Rabbi Yishmael holds it cannot.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "דכולי עלמא מיהת שלש על שלש בצמר ופשתים מיטמא בנגעים. מנלן",
+      "en": "All agree a three-fingerbreadth swatch of wool or linen takes leprosy impurity; the Gemara asks how we know. A baraita says the extra 'and the garment' includes it, and the idea that it includes a larger cloth is dismissed because that would follow from a kal vachomer from single threads.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, שלש על שלש נמי ליתי בקל וחומר",
+      "en": "If so, the small swatch would also follow from that kal vachomer. The answer: the larger cloth is useful to rich and poor so it is derived by kal vachomer, but the small one suits only the poor, so it needs the verse.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ואימא לרבות שלשה על שלשה בשאר בגדים",
+      "en": "Perhaps 'and the garment' includes a handbreadth-sized cloth of other fabrics. No: the verse says 'wool or linen', and two such exclusions are written, one for each size, matching Abaye.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ולרבא דאמר שלשה על שלשה בשאר בגדים איכא בינייהו",
+      "en": "According to Rava, from where does Rabbi Shimon ben Elazar learn that handbreadth-size cloth of other fabrics can become impure? The answer begins on 27a.",
+      "refTo": 2
+    }
+  ],
+  "machlokes": {
+    "title": "Cloth of other materials (Rava's view of the dispute)",
+    "cols": ["Rabbi Shimon ben Elazar", "School of Rabbi Yishmael"],
+    "rows": [
+      {
+        "label": "Cloth 3x3 handbreadths of non-wool, non-linen",
+        "cells": ["Can become impure", "Cannot become impure"]
+      },
+      {
+        "label": "Abaye's reading",
+        "cells": ["Same as Rabbi Yishmael's school", "Only wool and linen are garments"]
+      }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

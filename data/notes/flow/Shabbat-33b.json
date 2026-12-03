@@ -1,0 +1,77 @@
+{
+  "ref": "Shabbat 33b",
+  "summary": "The amud gives opinions on what causes the disease askara, ending with Rabbi Shimon's view that it comes from neglect of Torah and the Gemara's answer to the objections. It then explains why Rabbi Yehuda was called head of the speakers, which leads to the story of Rabbi Shimon bar Yochai being sentenced by Rome, hiding in a cave for twelve years, and emerging to rebuild. The story is cut off before its end and runs into 34a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי אלעזר ברבי יוסי אומר: על לשון הרע",
+      "en": "Continuing the baraita: askara comes for neglecting tithes, but Rabbi Elazar son of Rabbi Yosei says it is for slander, as the verse says the mouths of liars will be shut.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מכה זו, מפני מה מתחלת בבני מעיים וגומרת בפה",
+      "en": "Why does askara start in the intestines and end in the mouth? Rabbi Yehuda says the mouth completes speech, Rabbi Elazar son of Rabbi Yosei says it is for eating untithed food, and Rabbi Shimon says it is for neglect of Torah.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "נשים יוכיחו",
+      "en": "They object that women, gentiles and small children, who are not obligated to learn, also catch it. Rabbi Shimon says they cause others to neglect Torah, and the last objection, schoolchildren, is answered by Rabbi Guryon: when no righteous people are around, schoolchildren are seized for the generation's sins.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שמע מינה: אף על לשון הרע נמי קאמר",
+      "en": "The Gemara concludes from this that Rabbi Elazar son of Rabbi Yosei did mean askara also comes from slander, since the baraita lists an additional cause.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ואמאי קרו ליה ״ראש המדברים בכל מקום״",
+      "en": "Why was Rabbi Yehuda called head of the speakers? He praised Roman roads, markets and bathhouses, Rabbi Yosei was silent, and Rabbi Shimon said they built them for themselves, which a bystander reported to the authorities.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יהודה שעילה — יתעלה. יוסי ששתק — יגלה לציפורי. שמעון שגינה — יהרג",
+      "en": "The government ruled that Yehuda would be raised up, Yosei exiled to Tzippori, and Shimon killed.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אזל הוא ובריה, טשו בי מדרשא",
+      "en": "Rabbi Shimon and his son hid, first in the study hall and then in a cave where a carob tree and a spring appeared; they sat in sand and studied for twelve years until Elijah announced the emperor was dead.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מניחין חיי עולם ועוסקין בחיי שעה",
+      "en": "On emerging they burned whatever they looked at while seeing people farm, and a heavenly voice sent them back for twelve months. When they left again, Rabbi Elazar wounded and Rabbi Shimon healed.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "חזי כמה חביבין מצות על ישראל",
+      "en": "Seeing an old man run with two myrtle bundles for Shabbat, matching 'remember' and 'keep', Rabbi Shimon saw how Israel loves mitzvot and his mind was soothed.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הואיל ואיתרחיש ניסא איזיל אתקין מילתא",
+      "en": "His son-in-law Rabbi Pinchas ben Yair wept at his cracked skin, but Rabbi Shimon said that suffering sharpened his Torah. Then, since a miracle happened to him, he decided to repair something for the people, a story that continues on 34a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "What causes askara",
+    "cols": ["First view in the baraita", "Rabbi Elazar son of Rabbi Yosei", "Rabbi Shimon"],
+    "rows": [
+      {
+        "label": "Cause",
+        "cells": ["Neglecting tithes", "Slander (and tithes, per the Gemara)", "Neglecting Torah study"]
+      }
+    ],
+    "ruling": ["Not decided", "Conclusion: also slander", "Not decided"]
+  }
+}

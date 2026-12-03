@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 37b",
+  "summary": "The amud finishes the rulings of Rabbi Yochanan on stoves that reignite and on leaving food on a stove from before Shabbat, with Rav Sheshet's version that the Mishnah is about returning a pot. It then opens the dispute between Rav and Shmuel, who forbid leaving food that shrivels and improves with cooking, and Rabbi Yochanan, who permits it. Rav Nachman gives a rule about which foods improve or spoil as they shrivel. The amud ends with a question raised to Rabbi Chiyya bar Abba, which continues on 38a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "שמע מינה מצטמק ויפה לו מותר",
+      "en": "From Rav Oshaya's ruling it seems food that shrivels and improves may be left on a stove; the answer is that it was a case where the coals were covered, and the new point is that reignited coals are still fine.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואפילו גחלים של רותם",
+      "en": "Rabbi Yochanan permits fully cooked food on a covered stove that reignited, even with broom-tree coals, which are hot and long-burning.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כירה שהסיקוה בגפת ובעצים משהין עליה חמין שלא הוחמו כל צורכן",
+      "en": "Rav Sheshet citing Rabbi Yochanan: on a stove fired with wood one may leave hot water or food that is not fully done, but a removed pot may be returned only if the stove was swept or covered. Rava says this is already in the Mishnah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משהין עליה תבשיל שבישל כל צורכו וחמין שהוחמו כל צורכן",
+      "en": "Rav Shmuel bar Yehuda citing Rabbi Yochanan: fully cooked food may be left on a wood-fired stove even if it shrivels and improves.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הא רב ושמואל דאמרי תרווייהו מצטמק ויפה לו אסור",
+      "en": "A Sage objects that Rav and Shmuel forbid such food. Rav Shmuel bar Yehuda says he knows that and was reporting Rabbi Yochanan, and Rav Ukva tells Rav Ashi that those near Rav and Shmuel follow them, while his town follows Rabbi Yochanan.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה אביי לרב יוסף: מהו לשהות",
+      "en": "Abaye asks if one may leave food from before Shabbat. Rav Yosef cites Rav Yehuda, but Abaye says he was ill, and then Sura's practice and Rav Ashi's view of Rav Huna, whose fish dish might have spoiled and not improved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מצטמק ויפה לו — אסור, מצטמק ורע לו — מותר",
+      "en": "Rav Nachman: food that shrivels and improves is forbidden, and food that shrivels and spoils is permitted. Anything with flour spoils, except turnip dish with meat, and food needed for guests spoils, as do fig, porridge or date dishes.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "בעו מיניה מרבי חייא בר אבא",
+      "en": "A further question is raised to Rabbi Chiyya bar Abba, which continues on 38a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Leaving food that shrivels and improves on a stove",
+    "cols": ["Rav and Shmuel", "Rabbi Yochanan"],
+    "rows": [
+      {
+        "label": "Fully cooked food that improves as it shrivels",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Food that spoils as it shrivels",
+        "cells": ["Permitted", "Permitted"]
+      }
+    ],
+    "ruling": ["Followed near Rav and Shmuel, e.g. Rav Ashi", "Followed in Meishan, e.g. Rav Ukva"]
+  }
+}

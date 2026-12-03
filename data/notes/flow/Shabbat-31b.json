@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 31b",
+  "summary": "The amud finishes the teaching that Torah without fear of Heaven is like a treasurer with only the inner keys, and adds teachings on fear of sin and on the wicked. It then returns to the Mishnah on extinguishing a lamp, where Ulla and Rabbi Yochanan explain why Rabbi Yosei makes the wick different from the lamp and oil. It ends by opening the Mishnah that women die in childbirth over three sins, with the first sin explained here and the rest on 32a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יראת שמים, דומה לגזבר",
+      "en": "Continuing from 31a: Torah without fear of Heaven is like a treasurer given inner keys but not the outer ones. Rabbi Yannai: woe to one who builds a fence for a courtyard he lacks. Rav Yehuda: God created the world so people would fear Him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ניקו מקמיה, דגבר דחיל חטאין הוא",
+      "en": "Two Sages disagree whether to stand for Rabbi Yaakov bar Acha because he fears sin or because he knows Torah, and the first says fear of sin is the greater praise. The Gemara identifies him as Rabbi Elazar, who taught that God has in His world only fear of Heaven.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אל תרשע הרבה",
+      "en": "Rav Ulla and Rava bar Rav Ulla: 'do not be very wicked' does not allow a little wickedness, like not eating a second garlic after the first; and the wicked feel no fear at death, since their hearts are hardened.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי יוסי כמאן סבירא ליה",
+      "en": "Back in the Mishnah: Rabbi Yosei exempts extinguishing to spare the lamp or oil but makes one liable to spare the wick. Whose view is he following? Rabbi Yehuda would make all liable, and Rabbi Shimon would exempt even the wick.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "סותר על מנת לבנות במקומו הוי סותר",
+      "en": "Ulla: he follows Rabbi Yehuda, but dismantling counts only if it is to rebuild in the same place; one who extinguishes to save the wick means to relight it. Rabba objects from the Tabernacle, which was dismantled to rebuild elsewhere, and Ulla answers that it was all by God's command.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ורבי יוחנן אמר: לעולם כרבי שמעון סבירא ליה",
+      "en": "Rabbi Yochanan: he follows Rabbi Shimon, and the wick differs because it needs to be singed first. Extinguishing it prepares a vessel, which even Rabbi Shimon forbids, and Rava notes the Mishnah's wording fits this.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "על שלש עבירות נשים מתות בשעת לידתן",
+      "en": "Mishnah: women die in childbirth for three sins: carelessness with niddah, challah and kindling the Shabbat light.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "נדה מאי טעמא",
+      "en": "Why for niddah? Rabbi Yitzchak: she sinned in the chambers of her womb and is struck there. For challah and the lamp, a Galilean teaches before Rav Chisda that God warned about the blood placed in a woman, and the answer continues on 32a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Extinguishing a lamp on Shabbat to spare something",
+    "cols": ["Tanna Kamma", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "To spare the lamp",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "To spare the oil",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "To spare the wick",
+        "cells": ["Liable", "Liable (makes charcoal)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

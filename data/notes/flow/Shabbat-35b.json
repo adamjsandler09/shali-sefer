@@ -1,0 +1,71 @@
+{
+  "ref": "Shabbat 35b",
+  "summary": "The amud finishes the question on Rabbi Yochanan's ruling and then gives signs for telling when Shabbat starts, including stars, and Rava's methods on cloudy days. It then presents the six shofar blasts on Friday afternoon, the dispute over what the third blast signals, and the school of Rabbi Yishmael's details. It ends with whether the synagogue shofar may be carried on Shabbat, a discussion that continues on 36a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא לאכילת תרומה",
+      "en": "The lenient ruling of Rabbi Yosei for terumah applies to eating terumah, since priests may not eat it until Rabbi Yosei's twilight ends.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כוכב אחד — יום, שנים — בין השמשות, שלשה — לילה",
+      "en": "Shmuel and a baraita: one star means day, two means twilight, three means night; Rabbi Yosei adds that this means medium-sized stars, not very big or very small ones.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "העושה מלאכה בשני בין השמשות — חייב חטאת ממה נפשך",
+      "en": "Rabbi Yosei son of Rabbi Zevida: one who works during both twilights is liable for a sin-offering either way. Rava told his servant to light the lamp when the sun is at the palm tops, and on cloudy days to watch roosters, ravens or plants.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שש תקיעות תוקעין ערב שבת",
+      "en": "A baraita: six blasts on Friday: the first stops field work, the second stops city work and closes stores, and the third is to light the lamp according to Rabbi Natan, or to remove tefillin according to Rabbi Yehuda HaNasi. After a pause comes the last blast, which brings Shabbat in.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מה נעשה להם לבבליים",
+      "en": "Rabban Shimon ben Gamliel says Babylonians blow a tekia and terua and accept Shabbat then. The Gemara says that would be five blasts, so they must blow tekia, tekia, terua.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "שלישית להדליק את הנר. כמאן — כרבי נתן",
+      "en": "Rav Yehuda's teaching that the second blast is for lighting the lamp fits no one, so it must mean the third, like Rabbi Natan.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "התחיל לתקוע תקיעה שלישית — סילק המסלק",
+      "en": "The school of Rabbi Yishmael details the stages: at the third blast one removes pots from the stove, insulates food and lights the lamp, and after a short pause the final blasts begin Shabbat.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "שאם בא להדליק אחר שש תקיעות — מדליק",
+      "en": "Rabbi Yosei bar Chanina says one may still light after the six blasts since the sexton had time to take his shofar home; the others reply this would make Shabbat vary by place and say the shofar was kept in a spot on the roof.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והתניא: שופר מיטלטל וחצוצרות אינם מיטלטלין",
+      "en": "A baraita says a shofar may be moved on Shabbat and trumpets may not. Rav Yosef says the first is a private shofar and the second a community's, and Abaye asks what use a private one has, a question that continues on 36a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The purpose of the third blast on Friday",
+    "cols": ["Rabbi Natan", "Rabbi Yehuda HaNasi"],
+    "rows": [
+      {
+        "label": "What the third blast signals",
+        "cells": ["To light the Shabbat lamp", "To remove tefillin"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

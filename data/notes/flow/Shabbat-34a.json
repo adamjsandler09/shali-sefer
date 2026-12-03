@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 34a",
+  "summary": "The amud finishes the story of Rabbi Shimon bar Yochai, who purified a doubtful marketplace and then struck down a critic and Yehuda ben Gerim. It then opens the Mishnah on three things to say at home as Shabbat approaches and what may still be done at twilight, and the Gemara resolves the Mishnah's internal contradiction. The amud ends with Rava's rulings on twilight and insulating food, continuing on 34b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "איכא איניש דידע דאיתחזק הכא טהרה",
+      "en": "Continuing from 33b: Rabbi Shimon purified a place that priests avoided because of a suspected buried corpse, after an elder recalled that Rabbi Yochanan ben Zakkai had once planted terumah lupines there; he marked soft ground as doubtful and declared hard ground pure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טיהר בן יוחי בית הקברות",
+      "en": "An elder mocked that Ben Yochai had purified a cemetery. Rabbi Shimon, angry at someone who had taken part in the decision, killed him with a glance and did the same to Yehuda ben Gerim.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה דברים צריך אדם לומר בתוך ביתו ערב שבת עם חשכה",
+      "en": "Mishnah: at dusk on Friday one must ask whether the produce was tithed, whether the eiruv was set, and say to light the lamp. At doubtful twilight one may not tithe certain produce, immerse vessels or light the lamps, but may tithe demai, set an eiruv and insulate hot food.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי",
+      "en": "Rabbi Yehoshua ben Levi finds the source in the verse 'you shall visit your habitation and not sin'; Rabba bar Rav Huna adds that the questions must be asked gently.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "הא גופא קשיא",
+      "en": "The Mishnah contradicts itself: it says to ask at nightfall, not at doubtful twilight, yet it says an eiruv may be placed at doubtful twilight.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "כאן בעירובי תחומין, כאן בעירובי חצרות",
+      "en": "Rav: the first clause is about the eiruv of Shabbat limits, which has a Torah basis and must be set in daylight, while the second is about the eiruv of courtyards, a lighter rabbinic matter.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמרו לו שנים צא וערב עלינו",
+      "en": "Rava: if one set an eiruv for one person in daylight and for another at twilight, and the first was eaten at twilight and the second after dark, both are valid, because twilight is doubtful and a rabbinic doubt is ruled leniently.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אין טומנין בדבר שאינו מוסיף הבל משחשכה",
+      "en": "Rava: insulating hot food is barred after dark lest one boil it. Abaye asks why twilight is not barred too, and Rava answers that pots are usually still boiling then.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ואמר רבא",
+      "en": "Another statement of Rava begins at the end of the amud and continues on 34b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}
