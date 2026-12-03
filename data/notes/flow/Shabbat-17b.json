@@ -1,0 +1,77 @@
+{
+  "ref": "Shabbat 17b",
+  "summary": "The amud finishes counting the eighteen decrees: growths of teruma, giving a purse to a gentile when darkness falls, and the group of decrees on gentile bread, oil, wine, daughters and children. It then opens the Mishnah of the second perek's theme here: Beit Shammai forbid starting various processes (soaking, baking, dyeing, trapping, giving work to gentiles) unless they finish before Shabbat, and Beit Hillel permit them. The Mishnah continues onto the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אף גידולי תרומה תרומה, בו ביום גזרו",
+      "en": "Shmuel says produce grown from teruma is itself teruma, decreed that day; Rabbi Chanina says the reason is to stop a non-priest from avoiding giving teruma by planting it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אי דחשידי להכי, אפרושי נמי לא ליפרשו",
+      "en": "Rava objects that people who would plant teruma would not separate it at all, since one grain would be enough; so the real concern is a priest who keeps impure teruma until sowing time and later stumbles.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אף מי שהחשיך לו בדרך נותן כיסו לגוי",
+      "en": "Another decree, from Ulla: one overtaken by dark on the way carrying a purse should give it to a gentile, not carry it in short stretches.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פתן ושמנן ויינן ובנותיהן — כולן משמונה עשר דבר הן",
+      "en": "Bali says the prohibitions on gentile bread, oil, wine and daughters count as one of the eighteen; this works for Rabbi Meir but gives Rabbi Yosei only seventeen.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "גזרו על פתן משום שמנן, ועל שמנן משום יינן",
+      "en": "Rav Acha bar Adda says each decree was made because of the next, so they count separately, and the Gemara reworks the chain: bread and oil because of wine, wine because of daughters, and daughters because of something else, idolatry.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, לרבי מאיר נמי תשסרי הויין",
+      "en": "If so, Rabbi Meir would have nineteen, and the answer is that he counts foods and vessels made impure by liquids as one decree.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: אין שורין דיו וסמנים וכרשינין",
+      "en": "Mishnah: Beit Shammai say one may not soak ink, dyes or vetch, or put flax in an oven or wool in a dye kettle, unless the process completes before Shabbat, and Beit Hillel permit it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין פורסין מצודות חיה ועופות ודגים אלא כדי שיצודו מבעוד יום",
+      "en": "Beit Shammai also forbid spreading traps, selling or loading on a gentile, or giving skins or clothes to a gentile tanner or launderer, unless it all ends in time, and Beit Hillel permit; the Mishnah continues onto the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Starting a process before Shabbat that continues into Shabbat",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "Soaking ink, dyes, vetch",
+        "cells": ["Only if done before Shabbat", "Permitted"]
+      },
+      {
+        "label": "Flax in oven, wool in dye kettle",
+        "cells": ["Only if done before Shabbat", "Permitted"]
+      },
+      {
+        "label": "Spreading traps",
+        "cells": ["Only if caught before Shabbat", "Permitted"]
+      },
+      {
+        "label": "Giving work to a gentile",
+        "cells": ["Only if finished before Shabbat", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

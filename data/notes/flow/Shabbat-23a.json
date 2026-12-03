@@ -1,0 +1,71 @@
+{
+  "ref": "Shabbat 23a",
+  "summary": "The Gemara concludes that lighting, not placing, is what fulfills the Chanukah mitzvah, with practical results for who may light: women and guests are included, but a deaf-mute, a person of limited mind, or a minor may not. It then covers the best oil, the blessings (who says them and which, and why the rabbinic mitzvah can say 'who commanded us'), why demai and second-day Yom Tov differ, and how many lamps a courtyard with two entrances needs, ending with a proof about suspicion that continues on the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עששית שהיתה דולקת והולכת כל היום כולו, למוצאי שבת מכבה ומדליקה",
+      "en": "A lantern burning all Shabbat is put out and relit at Shabbat's end for Chanukah, and the blessing says 'to light', so lighting is what fulfills the mitzvah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הדליקה חרש שוטה וקטן לא עשה ולא כלום",
+      "en": "So if a deaf-mute, a person of limited mind or a minor lights, even if an adult then places it, nothing is done; a woman may light, since women shared in the miracle.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אכסנאי חייב בנר חנוכה",
+      "en": "Rav Sheshet says a guest is obligated, and Rabbi Zeira used to share coins with his host until he married and his wife lit for him at home.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל השמנים כולן יפין לנר, ושמן זית מן המובחר",
+      "en": "Rabbi Yehoshua ben Levi says all oils are good for the lamp and olive oil is best, which led Rabba to switch from sesame oil, and he says the same for ink, kneaded or smoked.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "המדליק נר של חנוכה צריך לברך",
+      "en": "Rav says the lighter blesses and Rabbi Yirmeya says the one who sees the light blesses; Rav Yehuda says on the first night the viewer says two blessings and the lighter three, then two and one, omitting the blessing for the season, not the miracle.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והיכן צונו? רב אויא אמר",
+      "en": "Where did God command Chanukah, which is not in the Torah? Rav Avya says in the verse 'do not turn aside' and Rav Nechemya says in 'ask your father and he will tell you'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הדמאי, מערבין בו ומשתתפין בו ומברכין עליו",
+      "en": "If every rabbinic mitzvah gets a blessing, how can one separate tithes from demai while naked? Abaye says a definite rabbinic mitzvah needs a blessing, a doubtful one does not, and Rava adds that most amei ha'aretz tithe.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "חצר שיש לה שני פתחים צריכה שתי נרות",
+      "en": "Rav Huna says a courtyard with two entrances needs two lamps, and Rava says only when they face two directions, because of suspicion by local residents who pass one entrance and not the other.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בשביל ארבעה דברים אמרה תורה להניח פיאה בסוף שדהו",
+      "en": "That suspicion matters is shown by Rabbi Shimon's four reasons for leaving peah at the end of the field, the first being that the owner could otherwise rob the poor; his explanation continues on the next amud.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Who recites the Chanukah blessing",
+    "cols": ["Rav", "Rabbi Yirmeya"],
+    "rows": [
+      {
+        "label": "Who must bless",
+        "cells": ["The one who lights", "The one who sees the lights"]
+      }
+    ],
+    "ruling": ["Rav Yehuda: lighter blesses, and viewer too", "Rav Yehuda: viewer also blesses"]
+  }
+}

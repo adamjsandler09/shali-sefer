@@ -1,0 +1,85 @@
+{
+  "ref": "Shabbat 14a",
+  "summary": "The amud continues the list of the Sages' eighteen decrees, asking the reason behind each: one who eats or drinks impure food, one who immerses in drawn water, a Torah scroll, and hands. It also identifies the opinion behind the first ruling as Rabbi Yehoshua's, and ends by asking which decree came first, a question that continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר רבה בר בר חנה, רבי יהושע היא",
+      "en": "Rabba bar bar Chana says the ruling that a person who eats impure food does not make teruma impure, only disqualified, follows Rabbi Yehoshua, who gives the eater a lower status than Rabbi Eliezer does.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא גזרו ביה רבנן טומאה? דזימנין דאכיל אוכלין טמאין",
+      "en": "Why did the Sages make one who eats impure food impure? Because he may swallow impure food, then take teruma liquid into his mouth and disqualify it.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "שותה משקין טמאין",
+      "en": "Why a separate decree for one who drinks impure liquids, when the reason seems identical? The answer is that eating while drinking is rare, so one might have thought no decree was made for it, and the Mishnah teaches that there was.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "והבא ראשו ורובו במים שאובין",
+      "en": "Why is one impure who puts his head and most of his body into drawn water? Rav Asi says people used to immerse in foul cave water and then rinse with drawn water, and once this became a fixed habit the Sages made the drawn water impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קבע? אמר אביי",
+      "en": "What does 'fixed habit' mean? Abaye says people began to say the cave water and drawn water purify together; Rava objects that they still immersed properly, and says the concern was that they would say the drawn water alone purifies.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "דאי לא הא, לא קיימא הא",
+      "en": "The same decree applies to a pure person on whom three log of drawn water fall, because otherwise the first decree would not stand: people would not tell a pure person from one who had just immersed.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "וספר — מאי טעמא גזרו ביה רבנן טומאה",
+      "en": "Why is a Torah scroll made impure? Rav Mesharshiya says priests used to store teruma beside the scroll, as both are holy, and mice attracted to the food gnawed the scroll, so the Sages made the scroll impure to stop this.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והידים — מפני שהידים עסקניות הן",
+      "en": "Hands are impure because hands are busy and touch unclean things without attention.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אף ידים הבאות מחמת ספר פוסלות את התרומה",
+      "en": "A baraita adds that even hands made impure by touching a Torah scroll disqualify teruma, because Rabbi Yochanan taught that one who holds a scroll bare is buried naked, which the Gemara refines to mean without that mitzvah.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "הי גזור ברישא",
+      "en": "Which of these decrees did the Sages issue first? The Gemara begins by supposing it was the decree on hands, and the question continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Status of one who eats impure food",
+    "cols": ["Rabbi Eliezer", "Rabbi Yehoshua"],
+    "rows": [
+      {
+        "label": "Eats first-degree food",
+        "cells": ["First degree", "Second degree"]
+      },
+      {
+        "label": "Eats second-degree food",
+        "cells": ["Second degree", "Second degree"]
+      },
+      {
+        "label": "Eats third-degree food",
+        "cells": ["Third degree", "Second degree for holy items only"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Taken as the source of the ruling under discussion"]
+  }
+}

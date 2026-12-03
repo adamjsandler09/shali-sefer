@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 20b",
+  "summary": "The amud finishes the rules on how much of a bonfire must catch fire before Shabbat, then ends the first perek and opens the second perek, 'Bameh Madlikin', with a Mishnah listing wicks and oils that may not be used for the Shabbat lamp. The Gemara identifies each Mishnah term (cedar bast, uncombed flax, silk, willow bast, desert weed, moss), telling stories of Ravin and Abaye finding them, and starts to separate wicks from fuels.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ארבע מדורות אין צריכין רוב",
+      "en": "Rav Kahana restates the rule on reeds and seeds, and a baraita lists bonfires of pitch, sulfur, dry cheese, fat, and also straw and brush, that need not be mostly lit before Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עצים של בבל אין צריכין רוב",
+      "en": "Rabbi Yochanan says Babylonian wood needs no majority lit; Rav Yosef objects to the wood slivers explanation and says it means the cedar branch, while Rami bar Abba says it is hyssop.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "במה מדליקין ובמה אין מדליקין",
+      "en": "New Mishnah: one may not light the Shabbat lamp with wicks of cedar bast, uncombed flax, raw silk, willow bast, desert weed or green moss, nor with oils or fats such as pitch, wax, castor oil, burnt oil, tail fat and tallow.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נחום המדי אומר: מדליקין בחלב מבושל",
+      "en": "Nachum the Mede permits boiled tallow, while the Sages forbid tallow whether boiled or not.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "לכש — שוכא דארזא. שוכא דארזא עץ בעלמא הוא",
+      "en": "Lekhesh is cedar branch, but wood is not a wick, so the Gemara says it means the woolly layer under the bark.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ולא בחוסן. אמר רב יוסף: נעורת של פשתן",
+      "en": "Rav Yosef says chosen is flax tow, but Abaye quotes Isaiah to show tow is something else, and says it is flax crushed but not yet combed.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ולא בכלך. אמר שמואל",
+      "en": "Kalach is a type of silk by name according to Shmuel and Rav Yitzchak bar Zeira calls it the silkworm's cocoon.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "השיראים והכלך והסריקין חייבין בציצית, תיובתא דרבין",
+      "en": "Ravin identified kalach with the silk Rabbana Nechemya wore, but a baraita lists kalach separately from silk, refuting him; or else the answer is that plain silk is different from shira peranda.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ולא בפתילת האידן — אחוינא",
+      "en": "Idan is willow, whose bark has a wool-like layer, which Ravin showed Abaye in a valley, and the desert wick is mullein, which burns poorly.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אוכמתא דארבא",
+      "en": "The green moss in the Mishnah is the moss on ships, since moss in standing water is brittle, and a baraita adds wool and hair, which the Mishnah omits as they shrink or scorch.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "עד כאן פסול פתילות, מכאן ואילך פסול שמנים",
+      "en": "Up to pitch the Mishnah lists wicks and from there oils; wax is listed since one might have thought it is allowed as coating for wicks, and tar and wax are by-products of pitch and honey.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": {
+    "title": "Lighting with boiled tallow",
+    "cols": ["Nachum the Mede", "The Sages"],
+    "rows": [
+      {
+        "label": "Boiled tallow",
+        "cells": ["Permitted", "Forbidden"]
+      },
+      {
+        "label": "Unboiled tallow",
+        "cells": ["Forbidden (implied)", "Forbidden"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

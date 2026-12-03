@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 24b",
+  "summary": "The Gemara rules that mention of the day in prayer follows Rabbi Yehoshua ben Levi, using Yom Kippur on Shabbat, and answers an apparent contradiction with Rava. It then clarifies the disagreement in the Mishnah about cooked tallow. A new Mishnah gives the dispute of Rabbi Yishmael, the Sages and Rabbi Tarfon over which oils may light the Shabbat lamp, and the Gemara starts looking for the Torah source for the rule that consecrated items may not be burned on Yom Tov, with Rav Ashi's source continuing on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יום הכפורים שחל להיות בשבת — המתפלל נעילה צריך להזכיר של שבת",
+      "en": "The Gemara concludes that none of the earlier rules hold; rather, on Yom Kippur that falls on Shabbat, Shabbat is mentioned even in Ne'ilah, because the whole day is obligated in four prayers.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קשיא הילכתא אהילכתא",
+      "en": "This conflicts with Rava's law that on a Yom Tov falling on Shabbat the leader need not mention the Festival in the evening shortened repetition.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "התם בדין הוא דאפילו בשבת נמי לא צריך",
+      "en": "Rava's case differs, since that repetition was only instituted by the Sages for safety and is not tied to the day, while on Yom Kippur the day itself obligates four prayers.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "חכמים היינו תנא קמא! איכא בינייהו דרב ברונא אמר רב",
+      "en": "In the Mishnah on tallow, the Sages seem to match the first view; the difference between them is Rav Beruna's rule that cooked fat mixed with oil may be lit, though the Gemara says the two opinions are not clearly defined.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מדליקין בשמן שריפה ביום טוב",
+      "en": "Mishnah: burnt oil may not light on Yom Tov; Rabbi Yishmael forbids tar out of respect for Shabbat; the Sages allow sesame, nut, turnip, fish, gourd, tar and naphtha oils; Rabbi Tarfon allows only olive oil.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אין שורפין קדשים ביום טוב. מנהני מילי",
+      "en": "Why may consecrated items not be burned on Yom Tov, and from where is it known? Chizkiyah reads the second 'until morning' in the Paschal lamb verse as giving a second morning for burning, after the Festival day.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "עולת שבת בשבתו — ולא עולת חול בשבת",
+      "en": "Abaye derives it from 'the burnt-offering of Shabbat on its Shabbat', meaning not a weekday offering on Shabbat or Yom Tov.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "הוא לבדו יעשה לכם",
+      "en": "Rava derives it from 'that alone may be done by you' on a Festival, excluding preparations for food and a delayed circumcision, so burning consecrated items is not permitted either.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "רב אשי אמר",
+      "en": "Rav Ashi derives it from the word 'shabbaton', and his explanation continues on the next amud.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Which oils may light the Shabbat lamp",
+    "cols": ["Rabbi Yishmael", "The Sages", "Rabbi Tarfon"],
+    "rows": [
+      {
+        "label": "Tar (itran)",
+        "cells": ["Forbidden, for Shabbat's honor", "Permitted", "Forbidden"]
+      },
+      {
+        "label": "Sesame, nut, turnip, fish, gourd oil, naphtha",
+        "cells": ["Not stated", "Permitted", "Forbidden"]
+      },
+      {
+        "label": "Olive oil",
+        "cells": ["Not stated", "Permitted", "Permitted, the only one"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

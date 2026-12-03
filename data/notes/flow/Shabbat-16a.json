@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 16a",
+  "summary": "The Gemara finishes testing the rule that glass vessels are impure like earthenware, and concludes they were instead compared to metal vessels because broken glass can be melted and recast. It then asks why glass lacks a metal vessel's 'previous impurity' when recast, and why flat glass vessels are pure, answering that the Sages deliberately set glass apart so that no one would burn teruma touched by it. The amud is short and runs into the Mishnah on 16b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אלמה תנן: כלי חרס וכלי נתר טומאתן שוה",
+      "en": "A Mishnah puts earthenware and natron vessels together in their impurity rules, but never lists glass with them, so glass was not equated to earthenware.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כיון דכי נשתברו יש להם תקנה, שוינהו ככלי מתכות",
+      "en": "Since broken glass can be melted and recast, the Sages equated glass to metal vessels instead.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה, יחזרו לטומאתן ישנה ככלי מתכות",
+      "en": "If glass equals metal, recast glass should regain its former impurity as metal vessels do, yet the Mishnah says glass vessels become impure only from the point they are remade onward.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "טומאת כלי זכוכית דרבנן, וטומאה ישנה דרבנן",
+      "en": "Glass impurity is rabbinic, and 'previous impurity' is also rabbinic; the Sages added the extra rule only where the basic impurity is from the Torah, not where it is rabbinic.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "פשוטיהן מיהא ליטמו, דהא פשוטי כלי מתכות דאורייתא נינהו",
+      "en": "Even so, flat glass vessels should be impure, since flat metal vessels are impure by Torah law.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "עבדי בהו רבנן הכירא כי היכי דלא לשרוף עלייהו תרומה וקדשים",
+      "en": "The Sages marked a difference from metal vessels so that people would not mistake glass impurity for Torah law and burn teruma or consecrated items that touched it.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

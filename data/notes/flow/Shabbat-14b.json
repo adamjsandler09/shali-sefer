@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 14b",
+  "summary": "The Gemara resolves which decree came first (the Torah scroll's impurity, then hands in general), and then tests the Mishnah's list against Torah law, removing one who immersed during the day and reinterpreting the cases of foods and vessels made impure by liquids. It then asks how the Mishnah can credit the decree on hands to the students of Shammai and Hillel when a baraita credits Shammai and Hillel themselves, and begins to ask about Solomon's earlier decree on hands, which runs into the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא הך גזור ברישא, והדר גזור בכולהו ידים",
+      "en": "If hands in general had been decreed impure first, the extra decree on hands that touched a scroll would be pointless, so the scroll decree came first and the general decree on hands came afterward.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "טבול יום דאורייתא הוא, דכתיב",
+      "en": "One who immersed during the day is already impure by Torah law until sunset, so it cannot be a rabbinic decree; the Gemara answers that this item should be deleted from the Mishnah's list.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והאוכלין שנטמאו במשקין — במשקין דמאי",
+      "en": "Foods made impure by liquids cannot refer to liquids impure from a creeping animal, which is Torah law; the Gemara says it means liquids made impure by hands, decreed because of the creeping-animal liquids.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והכלים שנטמאו במשקין — כלים דאיטמאו במשקין דמאי",
+      "en": "Likewise vessels made impure by liquids cannot mean the liquids of a zav, which are Torah law; it means liquids from a creeping animal, decreed because they resemble a zav's liquids.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וידים תלמידי שמאי והלל גזור? שמאי והלל גזור",
+      "en": "A baraita says Shammai and Hillel themselves decreed impurity on hands, not their students as the Mishnah implies, after listing earlier pairs and Shimon ben Shatach's decrees.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אתו אינהו גזור ולא קבלו מינייהו",
+      "en": "The baraita cannot mean their factions, since Shammai and Hillel themselves disagreed in only three places and never in these eighteen matters, and Ilfa says hands were decreed with burning from the start; so Shammai and Hillel decreed and the people did not accept it, and their students decreed and it was accepted.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ואכתי, שלמה גזר",
+      "en": "Still, King Solomon already instituted the washing of hands, with a Divine Voice praising him, so how can the decree on hands begin with Shammai and Hillel? The answer begins at the end of this amud and continues on the next.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

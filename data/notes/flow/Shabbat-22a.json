@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 22a",
+  "summary": "The amud sets the height limit and placement of the Chanukah lamp, then asks whether its light may be used, starting with Rav's ban on counting money by it and Rav Yosef's comparison to covering blood. It then lists three disputes of Rav and Shmuel (lighting from one lamp to another, moving fringes, dragging) and Rava's rulings, and gives two reasons for Rav's ban on lighting from lamp to lamp, ending with an objection that continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נר של חנוכה שהניחה למעלה מעשרים אמה — פסולה",
+      "en": "A Chanukah lamp placed above twenty cubits is invalid, like a sukkah or alley beam that high, since people do not look up that far; the Gemara then adds an aside from Rav Tanchum on the empty pit of Joseph, which held snakes and scorpions.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבה: נר חנוכה מצוה להניחה בטפח הסמוך לפתח",
+      "en": "Rabba says the lamp goes within a handbreadth of the entrance, and the law is on the left so the lamp is left and the mezuzah right, surrounding one with mitzvot.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אסור להרצות מעות כנגד נר חנוכה",
+      "en": "Rav forbids counting coins opposite the Chanukah light; Shmuel asks if the lamp has sanctity, and Rav Yosef answers with the covering of blood, which must not be done with the foot lest mitzvot be treated with contempt.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו להסתפק מנויי סוכה כל שבעה",
+      "en": "Rabbi Yehoshua ben Levi was asked about using sukkah decorations and cited the ban on counting money by the Chanukah light; Rav Yosef objects that a rule not taught should not decide one that is taught, and says blood is the source of all such cases.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רב אמר אין מדליקין מנר לנר, ושמואל אמר מדליקין",
+      "en": "Three disputes of Rav and Shmuel: lighting from one Chanukah lamp to another, moving fringes from one garment to another, and whether the law follows Rabbi Shimon on dragging.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כל מילי דמר עביד כרב לבר מהני תלת דעביד כשמואל",
+      "en": "Abaye says Rabba followed Rav except in these three, where he followed Shmuel, backed by Rabbi Shimon's baraita that one may drag a bed, chair or bench if he does not intend to make a furrow.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "טעמא דרב משום ביזוי מצוה",
+      "en": "One Sage says Rav forbids lighting from lamp to lamp out of contempt for the mitzvah, while Rav Adda bar Ahava says it is because it weakens the mitzvah by using up its oil.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "איכא בינייהו דקא מדליק משרגא לשרגא",
+      "en": "The difference between the reasons is lighting directly from one Chanukah lamp to another: allowed if the concern is contempt, forbidden if the concern is weakening the mitzvah.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב אויא",
+      "en": "Rav Avya raises an objection from a Tosefta that begins at the end of this amud and continues on the next.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Rav and Shmuel's three disputes",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      {
+        "label": "Lighting from one Chanukah lamp to another",
+        "cells": ["Not allowed", "Allowed"]
+      },
+      {
+        "label": "Moving fringes from garment to garment",
+        "cells": ["Not allowed", "Allowed"]
+      },
+      {
+        "label": "Dragging on Shabbat like Rabbi Shimon",
+        "cells": ["Law is not like him", "Law is like him"]
+      }
+    ],
+    "ruling": ["Rabba followed Shmuel on all three", "Rabba followed Shmuel on all three"]
+  }
+}

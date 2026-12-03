@@ -1,0 +1,59 @@
+{
+  "ref": "Shabbat 24a",
+  "summary": "A baraita supports Rav Chisda that burnt oil is banned on Yom Tov because consecrated items may not be burned, though other oils are allowed. The Gemara then asks where to mention Chanukah and Rosh Chodesh in Grace after Meals and in prayer, with disputes between amoraim, and ends by comparing mention of Chanukah in the Musaf prayer to the haftarah on Shabbat Rosh Chodesh and Yom Tov.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "כל אלו שאמרו אין מדליקין בהן בשבת, מדליקין בהן ביום טוב",
+      "en": "A baraita agrees with Rav Chisda: the oils forbidden on Shabbat may be used on Yom Tov, except burnt oil, since consecrated items may not be burned on Yom Tov.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו להזכיר של חנוכה בברכת המזון",
+      "en": "May Chanukah be mentioned in Grace after Meals? Rav Huna says no, but if one does, it goes in the blessing of thanks, as Rav Sheshet says it works in Grace as it does in the Amidah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו להזכיר ראש חודש בברכת המזון",
+      "en": "May Rosh Chodesh, which is from the Torah, be mentioned in Grace? Rav says yes and Rabbi Chanina says no, and Rav Zerika tells us to follow Rav, since Rabbi Oshaya's baraita says days with a Musaf sacrifice are mentioned in Grace.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שני וחמישי ושני של תעניות ומעמדות",
+      "en": "On fast days for rain and the ma'amadot, one mentions the day in 'Who listens to prayer' without needing to repeat if forgotten, and does not mention it in Grace.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מהו להזכיר של חנוכה במוספין",
+      "en": "May Chanukah be mentioned in Musaf on a Shabbat or Rosh Chodesh during Chanukah? Rav Huna and Rav Yehuda say no; Rav Nachman and Rabbi Yochanan say yes.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הא דרב הונא ורב יהודה דרב הוא",
+      "en": "Abaye ties Rav Huna's and Rav Yehuda's view to Rav's rule that the haftarah on Shabbat Rosh Chodesh does not mention Rosh Chodesh, since without Shabbat there would be no haftarah.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מי דמי?! התם נביא בדראש חדש ליכא כלל",
+      "en": "The Gemara rejects that comparison, since Chanukah has all its prayers, and instead compares it to Rav's rule that the afternoon haftarah on Shabbat Yom Tov does not mention the Festival, as it is read only on Shabbat.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Mentioning Chanukah in Musaf",
+    "cols": ["Rav Huna and Rav Yehuda", "Rav Nachman and Rabbi Yochanan"],
+    "rows": [
+      {
+        "label": "Musaf on Shabbat or Rosh Chodesh in Chanukah",
+        "cells": ["Do not mention", "Mention"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 20a",
+  "summary": "The amud finishes the Mishnah on kindling a bonfire before Shabbat, then explains how much roasting is enough (like the food of ben Drosai), which side of bread must form a crust, and why the Paschal lamb and the Temple fire are exceptions. It then asks what 'most of the bonfire' means, with Rav and Shmuel disagreeing, and tests the measure for a single log, reeds and seeds, ending with a cited verse. The discussion of reeds and seeds continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ובגבולין, כדי שתאחוז האור ברובו",
+      "en": "Mishnah end: outside the Temple one may light a bonfire at dusk only if the fire takes hold in most of it before Shabbat, while Rabbi Yehuda allows any amount for a coal fire.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רבי אלעזר אמר רב: כדי שיצולו מבעוד יום כמאכל בן דרוסאי",
+      "en": "How much roasting is enough? Rav says like the half-cooked food of ben Drosai, a robber who could not wait; Rabbi Yochanan applies the same measure to the law of food cooked by gentiles, and Chananya to leaving food on an unswept stove.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו, תחתון האיך דגבי תנור",
+      "en": "In Rabbi Eliezer's rule, is the 'bottom' crust the side near the oven wall or near the fire? A baraita settles it as the surface stuck to the oven.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "משלשלין את הפסח: מאי טעמא? — משום דבני חבורה זריזין הן",
+      "en": "Why may the Paschal lamb be lowered into the oven at dusk? Because members of its group are careful, since it is roasted whole and slowly, unlike the kid cut into pieces that was allowed for another reason.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנהני מילי אמר רב הונא: לא תבערו אש בכל מושבותיכם",
+      "en": "Whence the permission for the Temple bonfire? Rav Huna reads 'in all your dwellings' as excluding the Chamber of the Hearth, but Rav Chisda says that would permit it on Shabbat too, so the verse permits only burning limbs and fats and the Kohanim are careful.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי רובן? אמר רב: רוב כל אחד ואחד",
+      "en": "What is 'most' of the bonfire? Rav says most of every branch, while Shmuel says enough that no one will fetch thin sticks to put underneath; Rav Chiyya's baraita on the candelabrum supports Shmuel.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "עץ יחידי, רב אמר: רוב עביו",
+      "en": "For a single log, Rav requires most of its thickness or most of its circumference, and Rav Pappa requires both; Rabbi Chiyya and Rabbi Yehuda ben Beteira dispute a similar measure, with a verse from Ezekiel as a hint.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אמר רב הונא: קנים אין צריכין רוב, אגדן — צריכין רוב",
+      "en": "Rav Huna says reeds and seeds need no majority lit, but bundled reeds or seeds in baskets do; Rav Chisda objects that the reverse is logical, and the discussion continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How much of the bonfire must be lit before Shabbat",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      {
+        "label": "Measure of 'most' of a bonfire",
+        "cells": ["Most of every branch", "Enough that no one needs more kindling"]
+      },
+      {
+        "label": "Single log",
+        "cells": ["Most of its thickness (or circumference)", "Not stated"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Supported by Rav Chiyya's baraita"]
+  }
+}

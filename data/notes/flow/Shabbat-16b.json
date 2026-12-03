@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 16b",
+  "summary": "The Gemara gives Rav Ashi's alternative reason for glass vessels, then explains why metal vessels return to their previous impurity (the sprinkling of the purification water must not be bypassed by breaking them). It then continues counting the eighteen decrees: rainwater collected in vessels left under a drainpipe, the disputed ruling of Beit Shammai and Beit Hillel, how Rabbi Yosei's view fits the count, and the start of the next decree about the width of an ox goad.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לעולם לכלי חרס דמו, ודקא קשיא לך לא ליטמו מגבן",
+      "en": "Rav Ashi says glass was equated to earthenware after all, and the objection that it should be pure from outside is answered because glass looks the same inside and outside.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כלי מתכות דאורייתא נינהו",
+      "en": "Metal vessels are already impure by Torah law, so what did Shimon ben Shatach decree? The Gemara answers: previous impurity after a broken vessel is recast, as happened to the vessels of Queen Shel Tziyyon.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "משום גדר מי חטאת נגעו בה",
+      "en": "The reason is a fence around the purification water: otherwise people would break impure metal vessels to avoid sprinkling on the third and seventh days.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "הניחא למאן דאמר לא לכל הטומאות אמרו",
+      "en": "That reason fits only if the decree applies to corpse impurity alone; if it applies to every impurity, which needs only immersion, what is the reason?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "גזירה שמא לא יקבנו בכדי טהרתו",
+      "en": "Abaye says the concern is that a person will not make a big enough hole to purify the vessel; Rava says people would think immersion on the same day purifies it, and they differ where he broke it completely.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ואידך מאי היא? דתנן: המניח כלים תחת הצינור",
+      "en": "What is another decree? A Mishnah teaches that vessels placed under a drainpipe to catch rain make the water drawn water, disqualifying a mikveh, even if forgotten there according to Beit Shammai, while Beit Hillel declare water pure when the vessels were forgotten.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נמנו ורבו בית שמאי על בית הלל",
+      "en": "Rabbi Meir says that the vote went to Beit Shammai, who admit that vessels forgotten in a courtyard hold pure water, while Rabbi Yosei says the dispute stays in place.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "לא נחלקו אלא שהניחם בשעת קישור עבים",
+      "en": "Rav Mesharshiya explains the dispute is only about vessels set out as the clouds gathered, then the clouds scattered and later gathered again, with Beit Hillel saying the first intent was canceled.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ולרבי יוסי דאמר מחלוקת עדיין במקומה עומדת, בצרי להו",
+      "en": "According to Rabbi Yosei, who sees no agreement, the count of eighteen is short; Rav Nachman bar Yitzchak says the decree that Samaritan girls are impure from the cradle was passed that day.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "כל המטלטלין מביאין את הטומאה בעובי המרדע",
+      "en": "What is the other decree? A Mishnah teaches that any movable object the width of an ox goad carries impurity as a tent over a corpse, and Rabbi Tarfon begins a statement that continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Vessels placed or forgotten under a drainpipe",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "Vessels placed deliberately",
+        "cells": ["Water is drawn, disqualifies mikveh", "Water is drawn, disqualifies mikveh"]
+      },
+      {
+        "label": "Vessels forgotten there",
+        "cells": ["Water is drawn, disqualifies", "Water is pure, mikveh stays fit"]
+      }
+    ],
+    "ruling": ["Held by a majority vote, says Rabbi Meir; Rabbi Yosei disagrees", "Overruled in the vote, says Rabbi Meir"]
+  }
+}

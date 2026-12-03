@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 22b",
+  "summary": "The Gemara continues testing Rav's ban on lighting from one Chanukah lamp to another, from a Tosefta on weighing with second-tithe money and from the Temple candelabrum, finding that the question stays partly open. It then asks the underlying question of whether lighting or placing the lamp is what fulfills the Chanukah mitzvah, and brings proofs from Rava's rulings, with the discussion continuing on the next amud.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מעשר שני אין שוקלין כנגדו דנרי זהב",
+      "en": "Rav Avya's Tosefta says one may not weigh gold dinars against second-tithe money, even to redeem other tithe, which would refute Shmuel if lighting from a wood chip is allowed; Rabba answers that this is a decree lest the weights be wrong and the money be treated as ordinary, a worry that does not apply to lighting.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מחוץ לפרוכת העדות יערוך, וכי לאורה הוא צריך",
+      "en": "Rav Sheshet cites the Temple candelabrum, whose western lamp, with the same oil as the others, burned all day and was used to light the rest, which would seem to challenge both reasons for Rav's ban.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "תרגמה רב פפא בפתילות ארוכות",
+      "en": "Rav Pappa says the lamps had long wicks, so they were lit directly from lamp to lamp; but the Gemara concedes that for the view that this weakens the mitzvah, the difficulty remains.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אי הדלקה עושה מצוה — מדליקין מנר לנר",
+      "en": "Rav Huna son of Rav Yehoshua concludes that if lighting is what fulfills the mitzvah, one may light from lamp to lamp, and if placing it is what fulfills it, one may not.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הדלקה עושה מצוה, או הנחה עושה מצוה",
+      "en": "The question itself: for Chanukah, does the lighting accomplish the mitzvah, or the placing of the lit lamp?",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "היה תפוש נר חנוכה ועומד — לא עשה ולא כלום",
+      "en": "Rava says one who stands holding the lit lamp does nothing, which suggests placing is the key; the Gemara answers that an onlooker would think he is holding it for his own use.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הדליקה בפנים והוציאה — לא עשה כלום",
+      "en": "Rava also says one who lights inside and carries the lamp out does nothing, which fits lighting being the act; the Gemara answers that onlookers would think he lit it for his own needs.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "תא שמע דאמר רבי יהושע בן לוי",
+      "en": "Another proof is brought from Rabbi Yehoshua ben Levi, and it continues on the next amud.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

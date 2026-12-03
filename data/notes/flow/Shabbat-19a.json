@@ -1,0 +1,77 @@
+{
+  "ref": "Shabbat 19a",
+  "summary": "The amud completes the baraita on selling leaven and then lists related limits on dealings with gentiles before Shabbat: feeding a dog or gentile, renting utensils, sending letters, sailing, and besieging cities. It then explains the custom of giving white and colored clothes to a launderer, and why the Mishnah agrees that presses may be loaded before Shabbat, ending with the question of whose view allows results that come on their own, which continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כותח הבבלי וכל מיני כותח אסור למכור שלשים יום קודם הפסח",
+      "en": "The baraita on selling leaven ends with kutach, a spice with leavened crumbs, which may not be sold to a gentile within thirty days before Passover because it keeps for a long time.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נותנין מזונות לפני הכלב בחצר. נטלו ויצא — אין נזקקין לו",
+      "en": "One may put food before a dog in the courtyard on Shabbat even if it carries it out, and the same applies to a gentile; the second case is taught because the owner is responsible for his dog but not for a gentile.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא ישכיר אדם כליו לגוי בערב שבת, ברביעי ובחמישי מותר",
+      "en": "One may not rent utensils or send a letter with a gentile on Shabbat eve, but Wednesday and Thursday are fine; Rabbi Yosei the Priest was so careful that no letter of his was ever found in a gentile's hand.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין משלחין איגרת ביד גוי ערב שבת",
+      "en": "A letter may be sent with a gentile before Shabbat only if a fixed fee is agreed, and the baraita adds Beit Shammai's and Beit Hillel's distances of his own house or a house by the town wall.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והלא קצץ? אמר רב ששת, הכי קאמר",
+      "en": "If he fixed a fee, why do the schools give a distance at all? Rav Sheshet says the distances apply when no fee was fixed, and the Gemara resolves a further contradiction by saying the lenient case is where a post office is permanently in the town.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין מפליגין בספינה פחות משלשה ימים קודם לשבת",
+      "en": "One may not set sail within three days of Shabbat for an optional matter, but may for a mitzvah if he stipulates that he will rest; Rabban Shimon ben Gamliel says no stipulation is needed, and Tyre to Sidon is allowed even on Shabbat eve.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין צרין על עיירות של גוים פחות משלשה ימים קודם לשבת",
+      "en": "One may not begin besieging a gentile city within three days of Shabbat, but once begun it continues on Shabbat, as Shammai taught from the verse 'until it falls'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וצבועים אפילו בערב שבת",
+      "en": "Rabbi Tzadok says Rabban Gamliel's house gave white clothes three days early but colored ones even on Shabbat eve, since white is harder to launder, and Abaye advises measuring clothes given to a launderer.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא קורות בית הבד ועיגולי הגת דלא גזרו",
+      "en": "Why did Beit Shammai not forbid loading the olive-press beam? In the forbidden cases doing the act on Shabbat would carry a sin-offering, but here it would not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא דכל מידי דאתי ממילא, שפיר דמי",
+      "en": "Whose view allows anything that happens on its own? Rabbi Yosei bar Chanina says it is Rabbi Yishmael, who lets one finish after dark garlic and unripe grapes crushed in the day; Rabbi Akiva's statement continues on the next amud.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Sending a letter with a gentile on Shabbat eve",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "Time needed before Shabbat",
+        "cells": ["To reach his own house", "To reach a house by the town wall"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

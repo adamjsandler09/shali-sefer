@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 23b",
+  "summary": "The amud finishes Rabbi Shimon's reasons for peah, then gives further Chanukah and Shabbat-light laws: one lamp with two spouts, priority between home lamp, Chanukah lamp and kiddush, and rewards for those careful with lights and for honoring Sages. It returns to the Mishnah to explain burnt oil (impure teruma oil) and the reasons Rabba and Rav Chisda give for not lighting with it.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ומפני ביטול עניים — שלא יהו עניים יושבין ומשמרין",
+      "en": "Rabbi Shimon's other reasons for peah at the end: so the poor do not sit waiting, so passersby do not curse an owner who seems not to have left it, and Rava says the last is so cheaters cannot claim they gave it from the middle; suspicion thus counts in the law.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נר שיש לה שני פיות — עולה לשני בני אדם",
+      "en": "A lamp with two spouts counts for two people, and Rava says a bowl with wicks all around counts for several if covered so each wick looks separate, but not at all if it looks like a bonfire.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נר ביתו ונר חנוכה — נר ביתו עדיף, משום שלום ביתו",
+      "en": "Rava says the home Shabbat lamp comes before the Chanukah lamp and before kiddush, for peace in the home, and rules that the Chanukah lamp takes precedence over kiddush because of publicizing the miracle.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרגיל בנר הויין ליה בנים תלמידי חכמים",
+      "en": "Rav Huna says one careful with lamps has scholar sons, with mezuzah a fine home, with fringes a fine garment and with kiddush full wine jars; two stories show him and Rav Chisda predicting great sons from houses full of lamps.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דביתהו דרב יוסף הות מאחרה ומדלקה",
+      "en": "Rav Yosef's wife kindled late, so he cited the cloud and fire pillars overlapping to say to light early, but an Elder reminded her that one may neither light too early nor too late.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרחים רבנן, הוו ליה בנין רבנן",
+      "en": "Rava says one who loves Sages has Sage sons, one who honors them has Sage sons-in-law, and one who fears them becomes a scholar or is heard like one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שמן שריפה? אמר רבה: שמן של תרומה שנטמאה",
+      "en": "What is burnt oil, forbidden for the Shabbat lamp? Rabba says it is impure teruma oil that must be burned, and the ban is lest he tilt the lamp to hasten burning; Abaye asks why it is banned on Yom Tov, and the answer is a decree on Yom Tov because of Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב חסדא אמר: לשמא יטה לא חיישינן",
+      "en": "Rav Chisda says there is no worry about tilting; the Mishnah means a Yom Tov that falls on Shabbat eve, when consecrated items may not be burned, and the Gemara reads the later Mishnah as asking 'what is the reason'.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Why burnt oil may not light the Shabbat lamp",
+    "cols": ["Rabba", "Rav Chisda"],
+    "rows": [
+      {
+        "label": "Reason for the ban",
+        "cells": ["Lest he tilt the lamp to hasten burning", "Consecrated items may not be burned on Yom Tov"]
+      },
+      {
+        "label": "Case of the Mishnah",
+        "cells": ["Shabbat itself", "Yom Tov that falls on Shabbat eve"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

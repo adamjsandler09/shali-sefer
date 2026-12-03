@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 15b",
+  "summary": "The Gemara reconciles the dating of the decree on foreign land by laying out stages of increasing severity, from Yosei ben Yoezer's generation to the Sages at Usha, with the Mishnah of six uncertain impurities and a dispute of Rabbi Yosei and the Sages. It then asks why glass vessels were made impure, answering that glass comes from sand, and tests this against a Mishnah where glass is purified by immersion. The question of glass continues on the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אתו אינהו גזור אגושא לשרוף ואאוירא ולא כלום",
+      "en": "First attempt: the early Yoseis decreed burning for teruma touching a clump of foreign earth and nothing for its airspace, and the Sages of the last eighty years decreed abeyance for the airspace.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ידים תחלת גזירתן לשריפה",
+      "en": "Ilfa taught that only for hands did the decree begin with burning, which implies other decrees did not, so the stages must be reordered.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "גזור אגושא לתלות ואאוירא ולא כלום",
+      "en": "Revised: the early Yoseis decreed abeyance for contact with a clump and nothing for airspace, and the later Sages raised the clump to burning and the airspace to abeyance.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואכתי, באושא גזור",
+      "en": "A Mishnah lists six uncertain impurities for which teruma is burned, including uncertain earth from foreign lands, and Ulla says these were instituted at Usha, long after the Temple's destruction.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ברשות היחיד תולין, ברשות הרבים — טהורין",
+      "en": "Rabbi Yosei says even uncertain contact in a private domain is burned, while the Sages say in a private domain the teruma is held in abeyance and in a public domain it is pure.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ואתו באושא גזור אגושא לשרוף, ואאוירא — כדקאי קאי",
+      "en": "Final version: the early Yoseis decreed abeyance for the clump, the later Sages abeyance for both clump and airspace, and the Sages of Usha burning for the clump, with the airspace left in abeyance.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "כלי זכוכית — מאי טעמא גזור בהו רבנן טומאה",
+      "en": "Why did the Sages make glass vessels impure? Reish Lakish says glass begins as sand, so they equated it to earthenware.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלמה תנן: ואלו חוצצין בכלים — הזפת והמור בכלי זכוכית",
+      "en": "But earthenware cannot be purified by immersion, and a Mishnah treats glass as immersible, since pitch and myrrh stuck to glass vessels block immersion.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "כגון שניקבו והטיף לתוכן אבר",
+      "en": "That Mishnah speaks of glass vessels that were perforated and sealed with molten lead, following Rabbi Meir that everything follows the material that completes the vessel; the baraita records that Rabbi Meir makes them impure and the Rabbis pure.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה",
+      "en": "The Gemara pushes the point further: if glass is equated with earthenware, a new difficulty arises, which continues on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Uncertain contact with the six doubtful impurities",
+    "cols": ["Rabbi Yosei", "The Sages"],
+    "rows": [
+      {
+        "label": "Uncertain contact, private domain",
+        "cells": ["Teruma is burned", "Teruma held in abeyance"]
+      },
+      {
+        "label": "Uncertain contact, public domain",
+        "cells": ["Not stated", "Teruma is pure"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

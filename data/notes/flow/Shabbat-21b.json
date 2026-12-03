@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 21b",
+  "summary": "The Gemara completes the dispute on Chanukah lights with forbidden wicks and oils by giving Rav Chisda's and Rav's reasons, then fills in the laws of Chanukah: how long the mitzvah lasts, the basic and meticulous ways of kindling, and the dispute of Beit Shammai and Beit Hillel over the number of lights each night. It covers where to place the lamp, using its light, the story of the miracle, and a Mishnah about damage by a camel carrying flax that shows the lamp's height, ending with a teaching that continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מדליקין בהן בחנוכה, בין בחול בין בשבת",
+      "en": "Rav Chisda's reason is that an extinguished light need not be relit but its light may be used, so he must make sure it burns well on Shabbat; Rav holds that the light may not be used and need not be relit, so even forbidden wicks and oils may be used on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמרוה רבנן קמיה דאביי משמיה דרבי ירמיה, ולא קבלה",
+      "en": "Abaye did not accept this when said in Rabbi Yirmeya's name but accepted it when told in Rabbi Yochanan's name, and regretted not having learned it earlier, since learning in youth is better remembered.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "וכבתה אין זקוק לה? ורמינהו: מצותה משתשקע החמה",
+      "en": "A baraita says the mitzvah lasts from sunset until the market empties, which seems to require relighting; the Gemara reads it as allowing late lighting or as setting the measure of the oil, and says traffic means the people of Tadmor.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "מצות חנוכה, נר איש וביתו. והמהדרין, נר לכל אחד ואחד",
+      "en": "The basic mitzvah is one light for the household, the meticulous light one for each person, and the most meticulous adjust the number nightly, where Beit Shammai start with eight and decrease while Beit Hillel start with one and increase.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "טעמא דבית שמאי כנגד ימים הנכנסין",
+      "en": "Two amoraim give reasons: Beit Shammai follow days still to come and Beit Hillel days gone by, or Beit Shammai follow the bulls of Sukkot and Beit Hillel the rule that one raises holiness and does not lower it; two Elders in Sidon acted on each view.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "נר חנוכה מצוה להניחה על פתח ביתו מבחוץ",
+      "en": "The lamp is placed outside at the house entrance, or in a window facing the public domain if one lives upstairs, and in time of danger on the table; Rava adds that one needs a separate light to use, since the Chanukah light may not be used.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בכ״ה בכסליו יומי דחנוכה תמניא אינון",
+      "en": "Why Chanukah: when the Greeks defiled the oils, one cruse with the High Priest's seal was found and lasted eight days, so the Sages made these days of Hallel and thanksgiving.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גמל שטעון פשתן והוא עובר ברשות הרבים",
+      "en": "A Mishnah on damages makes a camel owner liable if flax on his camel is lit by a store lamp, and the storekeeper liable if his lamp was outside, but Rabbi Yehuda frees the storekeeper if it was a Chanukah lamp.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "זאת אומרת נר חנוכה מצוה להניחה בתוך עשרה",
+      "en": "Rabba infers from Rabbi Yehuda that the lamp is placed within ten handbreadths of the ground, or else the storekeeper could be asked to place it higher than the camel; the Gemara answers that he was exempted only so as not to discourage the mitzvah.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר רב כהנא, דרש רב נתן בר מניומי משמיה דרבי תנחום",
+      "en": "A new teaching of Rabbi Tanchum begins at the end of this amud and continues on the next.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Number of Chanukah lights each night",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "Pattern over the eight nights",
+        "cells": ["Start with eight, decrease nightly", "Start with one, increase nightly"]
+      },
+      {
+        "label": "Reason given",
+        "cells": ["Days still to come, or Sukkot bulls", "Days gone by, or raise holiness"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ref": "Shabbat 25b",
+  "summary": "The Gemara finishes comparing teruma and consecrated items, then explains Rabbi Yishmael's ban on tar for the Shabbat lamp (lest one leave the light), which leads to the obligation of the Shabbat light and the custom of washing for Shabbat. A homiletic reading of a verse in Lamentations lists the pleasures of Shabbat, and Rabbi Meir, Rabbi Tarfon, Rabbi Akiva and Rabbi Yosei define who is rich. It ends opening Rabbi Shimon ben Elazar's ban on balsam sap, which continues on the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואין לה פדיון, ואסורה לזרים. הנך נפישן",
+      "en": "Teruma also has stringencies (no redemption, forbidden to non-priests), but those of consecrated items are more numerous, or simply consecrated items carry karet, so impure teruma is the one excluded from the ban on burning.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ולא לאורו. מכלל דבת אורו הוא",
+      "en": "Rav Nachman bar Yitzchak adds that 'give him' means pure teruma, not teruma fit only for his fire, so impure teruma is suited to his fire.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "רבי ישמעאל אומר כו׳: מאי טעמא",
+      "en": "Why does Rabbi Yishmael forbid tar for the Shabbat lamp? Rava says its smell is bad, so one might leave the light; Abaye asks why that matters, and Rava says the Shabbat light is an obligation, as opposed to optional washing in hot water, which he says is a mitzvah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ערב שבת מביאים לו עריבה מלאה חמין ורוחץ פניו ידיו ורגליו",
+      "en": "Rabbi Yehuda bar Ilai washed in hot water on Shabbat eve and sat wrapped in fringed linen cloaks like an angel; the students hid their garment corners, thinking linen with fringes forbidden because of night garments, though he held like Beit Hillel.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ותזנח משלום נפשי נשיתי טובה",
+      "en": "Reading a verse in Lamentations, Rabbi Abbahu says peace is the Shabbat light, and 'prosperity' is the bathhouse, hot water for hands and feet, a fine bed, or a made bed and an adorned wife for scholars.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "איזהו עשיר? — כל שיש לו נחת רוח בעשרו",
+      "en": "Who is rich? Rabbi Meir says one who is content with his wealth, Rabbi Tarfon one with a hundred vineyards, fields and slaves, Rabbi Akiva one with a good wife, and Rabbi Yosei one with a bathroom near his table.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבי שמעון בן אלעזר אומר: אין מדליקין בצרי",
+      "en": "Rabbi Shimon ben Elazar forbids lighting with balsam sap; Rabba says its pleasant smell would tempt one to take some from the lamp, and Abaye's reply continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Who is wealthy",
+    "cols": ["Rabbi Meir", "Rabbi Tarfon", "Rabbi Akiva", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "Definition of a rich person",
+        "cells": ["Content with his wealth", "100 vineyards, 100 fields, 100 slaves", "A wife of good deeds", "A bathroom near his table"]
+      }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Not decided"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 19b",
+  "summary": "The Gemara reconciles the Mishnah on crushed garlic and grapes with Rabbi Elazar's view on honeycombs, and shows Rabbi Yosei bar Chanina and Rabbi Elazar each arguing over which Tanna the Mishnah follows. It then adds Rav and Shmuel's dispute over set-aside (muktzeh) items, and a story about a student rebuked for ruling in Rav's town. The amud ends by opening a new Mishnah on foods that must be nearly cooked before Shabbat, with a dispute of Rabbi Eliezer and exceptions for the Paschal lamb and the Temple fire.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ורבי אלעזר אמר: רבי אלעזר היא",
+      "en": "Rabbi Akiva's view in the earlier Mishnah is that one may not finish crushing after dark, and the amora Rabbi Elazar says the Mishnah follows Rabbi Elazar the tanna, who permits eating honey that flowed out of honeycombs on its own.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבי יוסי בר חנינא מאי טעמא לא אמר כרבי אלעזר",
+      "en": "Why did Rabbi Yosei bar Chanina not say it follows Rabbi Elazar? Because honeycombs were food and remain food, whereas garlic and grapes become liquid, and Rabbi Elazar replies that a baraita permits olives and grapes too, which Rabbi Yosei had not heard.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ורבי אלעזר מאי טעמא לא אמר כרבי יוסי בר חנינא",
+      "en": "Why did Rabbi Elazar not say it follows Rabbi Yishmael? Because Rabbi Yochanan limited that dispute to items still needing pounding, while these still lack grinding, and Rabbi Yosei bar Chanina ruled in practice like Rabbi Yishmael.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "שמן של בדדין ומחצלות של בדדין — רב אסר ושמואל שרי",
+      "en": "Linked to the press: Rav forbids moving oil and mats set aside for the press, merchant mats, and animals kept for milk, wool, eggs or plowing, while Shmuel permits, in the same dispute as Rabbi Yehuda and Rabbi Shimon about set-aside items.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ההוא תלמידא דאורי בחרתא דארגיז כרבי שמעון, שמתיה רב המנונא",
+      "en": "Rav Hamnuna excommunicated a student who ruled like Rabbi Shimon in Rav's town, even though the law follows Rabbi Shimon, because it was disrespectful toward Rav; the story then turns to two students and how many vessels to rescue from a fire.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין צולין בשר בצל וביצה אלא כדי שיצולו מבעוד יום",
+      "en": "Mishnah: one may only roast meat, an onion or an egg if it can roast before Shabbat, and may put bread in the oven or a cake on coals only early enough for a crust to form.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר: כדי שיקרום התחתון שלה",
+      "en": "Rabbi Eliezer says it is enough that the bottom crust forms, which takes less time.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "משלשלין את הפסח בתנור עם חשכה",
+      "en": "Exceptions: the Paschal lamb may be lowered into the oven at dusk, and fire may be lit in the Chamber of the Hearth's bonfire, even close to Shabbat.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Set-aside items on Shabbat",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      {
+        "label": "Oil and mats of the olive pressers",
+        "cells": ["Forbidden to move", "Permitted"]
+      },
+      {
+        "label": "Goat for milk, hen for eggs, plowing oxen",
+        "cells": ["Forbidden for food or slaughter", "Permitted"]
+      }
+    ],
+    "ruling": ["Not the practice, as the law follows Rabbi Shimon", "Same as Rabbi Shimon, as the amud implies"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 18a",
+  "summary": "The Mishnah's last clause is completed (Rabban Shimon ben Gamliel's custom of giving laundry to a gentile three days early, and the agreed case of loading a press). The Gemara then asks whose view makes adding water to ink a forbidden act, tying it to a dispute over kneading, and brings a baraita permitting processes that start before Shabbat. It asks why a water mill is forbidden and connects this to resting of utensils, which leads to an argument about whether this is Beit Shammai's position alone.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נוהגין היו בית אבא שהיו נותנין כלי לבן לכובס גוי",
+      "en": "Mishnah end: Rabban Shimon ben Gamliel's family gave white clothes to a gentile launderer three days before Shabbat, and both schools agree one may load the olive-press beam and wine-press wheels before Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא נתינת מים לדיו זו היא שרייתן",
+      "en": "Who holds that merely adding water to ink counts as soaking it, so that doing it on Shabbat is forbidden? Rav Yosef says it is Rabbi, who makes the one adding water after flour liable for kneading, while Rabbi Yosei requires actual kneading.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ודילמא עד כאן לא קאמר רבי יוסי אלא בקמח, דבר גיבול הוא",
+      "en": "Abaye suggests Rabbi Yosei requires kneading only for flour, which can be kneaded, and not for ink; Rav Yosef answers with a baraita where Rabbi Yosei's son says the same about ashes.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ודילמא מאי אפר — עפר דבר גיבול הוא",
+      "en": "Perhaps that baraita means soil, which can be kneaded; the Gemara answers that the dispute appears separately with both words, though the two baraitot were not taught side by side so this is not a full proof.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "פותקין מים לגינה ערב שבת עם חשיכה",
+      "en": "A baraita permits starting these at dusk before Shabbat: opening a water channel to a garden, incense under clothes, sulfur under silver, and eye salve or a bandage, but one may not put wheat in a water mill unless it finishes before Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא? אמר רבה: מפני שמשמעת קול",
+      "en": "Why is the mill forbidden? Rabba says because its noise is heard; Rav Yosef says it is because of the rest of utensils, learned from the words 'in all that I said to you, take heed'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "גפרית ומוגמר מאי טעמא שרו? משום דלא קעביד מעשה",
+      "en": "If resting utensils is a Torah rule even for Beit Hillel, why are sulfur, incense, flax in an oven and traps allowed? Because the utensil takes no action there, and traps meant are hooks and nets that do not act.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "בית שמאי היא ולא בית הלל",
+      "en": "Rav Oshaya says in Rav Asi's name that the rule of resting utensils is Beit Shammai's alone, who forbid whether the utensil acts or not, while Beit Hillel permit even an acting utensil; the Gemara then asks how this fits, a question that continues on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Adding water to flour or ashes",
+    "cols": ["Rabbi Yehuda HaNasi", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "One adds flour, another adds water",
+        "cells": ["The one adding water is liable", "Not liable until he kneads"]
+      },
+      {
+        "label": "Same, with ashes",
+        "cells": ["The one adding water is liable", "Not liable until he kneads (Rabbi Yosei son of Rabbi Yehuda)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

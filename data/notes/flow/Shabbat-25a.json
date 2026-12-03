@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 25a",
+  "summary": "The Gemara finishes the source for not burning consecrated items on Yom Tov (Rav Ashi) and explains why burnt teruma oil may be used on a weekday: the Torah allows benefit from impure teruma while it is burned. It brings two sources and asks whether the same holds for impure consecrated items, arguing over which is the more stringent category. The comparison between teruma and consecrated items continues on the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "והוה ליה יום טוב עשה ולא תעשה",
+      "en": "Rav Ashi: 'shabbaton' is a positive command to rest, so Yom Tov is both a positive and a negative command, and the positive command to burn consecrated items does not override it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ביום טוב הוא דאסיר, הא בחול — שפיר דמי: מאי טעמא",
+      "en": "So burnt oil is banned on Yom Tov but allowed on a weekday; why may one benefit from impure teruma? Rav says there is a mitzvah to burn it and the Torah allows benefit from it while it burns, from the verse 'My terumot', which implies pure and impure teruma, 'to you', to burn under your cooking.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ולא בערתי ממנו בטמא",
+      "en": "Rabbi Abbahu in Rabbi Yochanan's name learns it from the tithe confession: 'from it' one may not burn while impure, but one may burn impure teruma oil.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואימא: ממנו אי אתה מבעיר, אבל אתה מבעיר שמן של קדש שנטמא",
+      "en": "Perhaps that verse excludes impure consecrated oil instead, which would then be allowed to burn for benefit.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מה מעשר הקל אמרה תורה לא בערתי ממנו בטמא",
+      "en": "If even lenient tithes may not be burned while impure, consecrated items, which are stricter, certainly may not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, תרומה נמי לימא קל וחומר הוא",
+      "en": "By that logic teruma, which is stricter than tithes, would also be forbidden; the answer is that the word 'from it' shows something is excluded.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ומה ראית! — מסתברא קדש לא ממעיטנא",
+      "en": "Why exclude teruma and not consecrated items? Consecrated items are more stringent, as shown by piggul, notar, the guilt-offering for misuse, karet and the ban on an acute mourner eating them.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אדרבה, תרומה לא ממעיטנא, שכן מחפ״ז",
+      "en": "On the contrary, teruma has its own stringencies (death at the hand of Heaven, the added fifth, and more), so it should not be excluded; the list continues on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

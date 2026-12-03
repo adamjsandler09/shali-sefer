@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 21a",
+  "summary": "The Gemara continues explaining the Mishnah's list: the forbidden wicks and oils may still be burned as a bonfire, and kik oil is identified. Rabba gives the reason for each ban, and Abaye tests whether forbidden oil may be mixed with permitted oil. It then extends the same wicks and oils to the Temple candelabrum and finally to Chanukah lights, where Rav Huna and Rav Chisda disagree, a dispute that continues on the next amud.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אבל עושין מהן מדורה — בין להתחמם כנגדה בין להשתמש לאורה",
+      "en": "A baraita says the forbidden materials may still be burned as a bonfire for warmth or light; they are forbidden only as wicks for a lamp.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שמן קיק? אמר שמואל",
+      "en": "What is kik oil? Shmuel says it comes from a seashore bird; others say cotton oil; Reish Lakish says it is the castor plant of Jonah, which Rabba bar bar Chana describes as a shade plant of the swamps.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מפני שהאור מסכסכת בהן",
+      "en": "Rabba explains the forbidden wicks because the flame flickers on them and the forbidden oils because the wick does not draw them well.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו שיתן לתוכן שמן כל שהוא וידליק",
+      "en": "Abaye asks whether one may mix a little permitted oil into a forbidden oil and light it; Rabba answers that one may not.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "כרך דבר שמדליקין בו על גבי דבר שאין מדליקין בו",
+      "en": "Abaye cites a baraita about winding a good wick around a forbidden nut, where Rabban Shimon ben Gamliel's family did light; the Gemara reads the baraita as speaking only of using the nut to float the wick, not to burn it.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "חלב מהותך וקרבי דגים שנמוחו, אדם נותן לתוכן שמן כל שהוא ומדליק",
+      "en": "But Rav permits melted fat and dissolved fish innards mixed with a little oil; Rabba answers that those are drawn by the wick anyway, and the Sages would not make a decree to guard another decree.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "אין מדליקין בהן במקדש, משום שנאמר: להעלות נר תמיד",
+      "en": "Rami bar Chama teaches that the same forbidden wicks and oils may not be used in the Temple, reading 'to light the lamp continually' as requiring the flame to rise on its own.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מבלאי מכנסי כהנים ומהמיניהם היו מפקיעין",
+      "en": "A Mishnah says priests' worn trousers and belts were unraveled for wicks at the Water-Drawing Celebration, answered by saying that celebration lit special lanterns, and a baraita on priestly garments is answered by saying they were only linen.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אין מדליקין בהן בחנוכה, בין בשבת בין בחול",
+      "en": "Rav Huna says the forbidden wicks and oils may not be used for Chanukah lights either, since a lit Chanukah light that goes out must be relit; Rav Chisda says they are fine on a weekday but not on Shabbat, and his reason continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Forbidden wicks and oils for Chanukah lights",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      {
+        "label": "Chanukah on a weekday",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Chanukah on Shabbat",
+        "cells": ["Forbidden", "Forbidden"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

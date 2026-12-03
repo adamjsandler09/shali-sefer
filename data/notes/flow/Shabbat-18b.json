@@ -1,0 +1,65 @@
+{
+  "ref": "Shabbat 18b",
+  "summary": "The Gemara continues asking how Beit Shammai can permit incense, sulfur and similar cases if resting of utensils is their rule, and answers with ownerless utensils. It then explains a baraita forbidding food left in an oven at dusk as a decree against stoking coals, and works out when raw or cooked meat may be left. It ends with baraitot on selling to gentiles before Shabbat, with Beit Shammai, Beit Hillel and Rabbi Akiva giving different distances, and a parallel dispute about selling leaven before Passover that continues on the next amud.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מוגמר וגפרית מאי טעמא שרו בית שמאי",
+      "en": "Why do Beit Shammai allow incense and sulfur, tubs, lamps, pots and spits? The Gemara answers that the incense is on the ground, and the other utensils are declared ownerless before Shabbat so they have no Jewish owner to rest.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לא תמלא אשה קדרה עססיות ותורמסין ותניח לתוך התנור",
+      "en": "A baraita forbids a woman or baker to leave a filled pot or barrel in the oven at dusk and forbids the food even after Shabbat for the time it would take to cook; the Gemara says this fits even Beit Hillel, as a decree lest he stoke the coals.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי הכי מוגמר וגפרית נמי לגזור",
+      "en": "If the decree is about stoking, incense and sulfur, flax and wool should be covered too, and the answer is that stoking would damage them, wind would harm the flax, and the dye pot is removed from the fire and sealed with clay.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "האי קדרה חייתא שרי לאנוחה ערב שבת עם חשיכה בתנורא",
+      "en": "So a pot of raw meat may be left in an oven at dusk, since it will not be ready that night and he will not think of stoking; cooked meat is fine too, but meat that is half cooked is forbidden.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "האי בשרא דגדיא ושריק — שפיר דמי",
+      "en": "Kid meat in a sealed oven is permitted and ram meat in an unsealed oven is forbidden; the mixed cases are disputed between Rav Ashi, who permits, and Rav Yirmeya of Difti, who forbids.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "דגדיא בין שריק בין לא שריק — שפיר דמי",
+      "en": "Others say the dispute is only about ram meat in an unsealed oven, and Ravina adds that a raw gourd is allowed since wind harms it, like kid meat.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לא ימכור אדם חפצו לגוי, ולא ישאילנו, ולא ילונו",
+      "en": "A baraita on selling to a gentile before Shabbat: Beit Shammai say only if he can reach his house before Shabbat, Beit Hillel say reaching a house by the town wall, and Rabbi Akiva says leaving the doorway; Rabbi Yosei son of Rabbi Yehuda says Akiva only clarifies Beit Hillel.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא ימכור אדם חמצו לגוי אלא אם כן יודע בו שיכלה",
+      "en": "A parallel baraita on selling leaven before Passover: Beit Shammai allow it only if the gentile will consume it first, Beit Hillel allow it as long as one may still eat leaven, and Rabbi Yehuda's statement continues on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Selling to a gentile just before Shabbat",
+    "cols": ["Beit Shammai", "Beit Hillel", "Rabbi Akiva"],
+    "rows": [
+      {
+        "label": "Time needed before Shabbat",
+        "cells": ["To reach his own house", "To reach a house by the town wall", "To step out of the doorway"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Said to clarify Beit Hillel"]
+  }
+}

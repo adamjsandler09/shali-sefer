@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 17a",
+  "summary": "The amud continues the eighteen decrees: the Mishnah on the ox goad as explained by Rabbi Tarfon, Rabbi Akiva and Rabbi Yannai, how the count works out for Rabbi Tarfon, and then the decree on grapes harvested for the press. The Gemara recounts the heated dispute between Shammai and Hillel, then offers three reasons for the decree from Rabbi Chanina and Rava, and ends asking what the next decree is.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אקפח את בני שזו הלכה מקופחת",
+      "en": "Rabbi Tarfon swears that the ox-goad halakha is a distorted one: the original case was a farmer whose goad on his shoulder stuck out over a grave, making the goad itself impure, not other things.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אני אתקן שיהו דברי חכמים קיימים",
+      "en": "Rabbi Akiva repairs the ruling: a movable object as thick as an ox goad makes its carrier impure, and covers a corpse for itself at any size, but affects others only at a handbreadth.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אין בעביו טפח ויש בהיקפו טפח",
+      "en": "Rabbi Yannai adds that the goad in question is one whose thickness is under a handbreadth but whose circumference is a handbreadth, and the Sages decreed on the circumference because of the thickness.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ולרבי טרפון דאמר אקפח את בני שהלכה זו מקופחת — בצרו להו",
+      "en": "If Rabbi Tarfon rejects the ox-goad ruling, the count of eighteen is short; the answer is that the Samaritan girls decree fills it, with Rabbi Tarfon following Rabbi Meir on drawn water.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ואידך — הבוצר לגת, שמאי אומר: הוכשר",
+      "en": "Another decree: grapes harvested for the press. Shammai says the juice that seeps out makes them susceptible to impurity, while Hillel says it does not, and Hillel asks why people harvest grapes in purity but not olives.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נעצו חרב בבית המדרש",
+      "en": "Shammai threatens to decree impurity on olive picking too; a sword is planted in the study hall to keep everyone in, and Hillel sits bowed before Shammai, a day as hard as the Golden Calf, until the decree is passed.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "גזירה שמא יבצרנו בקופות טמאות",
+      "en": "Rabbi Chanina says the reason for the decree is a worry that he will gather grapes in impure baskets.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "גזירה שמא יבצרנו בקופות מזופפות",
+      "en": "That reason works only if an impure vessel counts liquids as wanted, so Rabbi Chanina gives another: he may gather in sealed pitched baskets, where the seeping juice is welcome.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: גזירה משום הנושכות",
+      "en": "Rava says the concern is for juice squeezed by hand when a person tests the grapes' ripeness and sprays it on them.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "ואידך, אמר",
+      "en": "The Gemara asks what the remaining decree is; the answer begins at the end of this amud and continues on the next.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Grapes harvested for the press",
+    "cols": ["Shammai", "Hillel"],
+    "rows": [
+      {
+        "label": "Does seeping juice make the grapes susceptible to impurity?",
+        "cells": ["Yes, susceptible", "No, not susceptible"]
+      },
+      {
+        "label": "Hillel's challenge to Shammai",
+        "cells": ["Would decree on olives too", "Why harvest grapes in purity but not olives?"]
+      }
+    ],
+    "ruling": ["Decree passed that day", "Overruled that day"]
+  }
+}

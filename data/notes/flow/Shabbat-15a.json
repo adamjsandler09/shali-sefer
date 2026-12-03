@@ -1,0 +1,85 @@
+{
+  "ref": "Shabbat 15a",
+  "summary": "The amud settles the question of the decree on hands (Solomon decreed for consecrated items, and the later Sages extended it to teruma), then examines Shmuel's statement that the eighteen decrees were passed after disputes. Rav Huna lists the three places where Shammai and Hillel themselves disagreed, and the Gemara asks why other disputes between them do not count. It ends by asking when the decrees on foreign land and glass were made, a question that continues on the next amud.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שלמה גזר לקדשים, ואתו אינהו וגזור אף לתרומה",
+      "en": "Solomon decreed impurity on hands to protect consecrated items, and Shammai, Hillel and their students later extended it to protect teruma too.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והתניא הושוו! בו ביום נחלקו, ולמחר הושוו",
+      "en": "If they disagreed over the eighteen decrees, a baraita says they came to agree; the Gemara answers that they disagreed on that day and agreed the next day.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בשלשה מקומות נחלקו שמאי והלל",
+      "en": "Rav Huna lists the first of three disputes between Shammai and Hillel: the minimum dough that requires separating challah, which Shammai sets at a kav, Hillel at two kav, and the Sages at a kav and a half.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הלל אומר: מלא הין מים שאובים פוסלים את המקוה",
+      "en": "The second dispute is how much drawn water disqualifies a mikveh, with Hillel saying a full hin and Shammai nine kav, until two weavers testified in the name of Shemaya and Avtalyon that three log do, and the Sages accepted it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שמאי אומר: כל הנשים דיין שעתן",
+      "en": "The third dispute is how far back a woman's impurity reaches when she finds blood, with Shammai saying only from now, Hillel from her last examination, and the Sages a compromise based on a full day.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ותו ליכא? והאיכא הלל אומר לסמוך",
+      "en": "Are there no other disputes between them, such as leaning hands on an offering on a Festival? The Gemara answers that Rav Huna meant only disputes that were not already argued by earlier Sages, and that one was.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "והאיכא הבוצר לגת — שמאי אומר: הוכשר",
+      "en": "What about grapes harvested for the press, where Shammai says they became susceptible to impurity and Hillel does not? The Gemara says there Hillel eventually stayed silent and accepted Shammai.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "והא רבנן דשמנים שנה גזור",
+      "en": "The baraita says Yosei ben Yoezer and Yosei ben Yochanan decreed impurity on foreign land and glass, yet Rabbi Yishmael ben Rabbi Yosei reports his father saying the decree came eighty years before the Temple fell.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבעים שנה עד שלא חרב הבית גלתה לה סנהדרין",
+      "en": "His father also said that forty years before the Temple's destruction the Sanhedrin left its chamber, which the Gemara corrects to mean they stopped judging capital cases.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "הלל ושמעון, גמליאל ושמעון, נהגו נשיאותן לפני הבית מאה שנה",
+      "en": "The two Yoseis lived long before Hillel, whose family held the leadership for a hundred years, so they could not have belonged to those last eighty years; the question continues on the next amud.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The three disputes of Shammai and Hillel",
+    "cols": ["Shammai", "Hillel", "The Sages"],
+    "rows": [
+      {
+        "label": "Dough requiring challah",
+        "cells": ["One kav", "Two kav", "One and a half kav"]
+      },
+      {
+        "label": "Drawn water disqualifying a mikveh",
+        "cells": ["Nine kav", "A full hin", "Three log (by witnesses)"]
+      },
+      {
+        "label": "Woman's impurity retroactive",
+        "cells": ["Only from now", "From last examination", "A full day, or last examination"]
+      }
+    ],
+    "ruling": ["Not accepted", "Not accepted", "Accepted as the law"]
+  }
+}
