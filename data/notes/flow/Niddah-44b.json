@@ -1,0 +1,93 @@
+{
+  "ref": "Niddah 44b",
+  "summary": "The amud ends the discussion of the one-day-old boy: inheritance, the firstborn's double portion, a killer's liability and mourning. It then opens a Mishnah on a girl of three years and one day, who can be betrothed or acquired through intercourse, and the Gemara begins to clarify whether Rabbi Meir's three years differs from the Rabbis' three years and one day, a question that runs into 45a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ופרכס עד תלת פרכוסי",
+      "en": "The Gemara objects that a fetus once twitched after its mother died, and Mar son of Rav Ashi answers that this is like a lizard's severed tail, not life.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לומר שממעט בחלק בכורה",
+      "en": "Mar son of Rav Yosef in Rava's name gives another reading: a one-day-old reduces the firstborn's share, but a son born after his father's death does not, and in the Pumbedita version a firstborn born after his father's death gets no double portion. The Gemara says the halakha follows all these versions.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ואיש כי יכה כל נפש",
+      "en": "A person who kills a one-day-old is liable, from 'any man'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והרי הוא לאביו ולאמו ולכל קרוביו כחתן שלם",
+      "en": "Rav Pappa says the Mishnah's comparison to a full groom is for mourning.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "כל ששהה שלשים יום באדם אינו נפל",
+      "en": "This might contradict Rabban Shimon ben Gamliel's thirty-day rule, but the Gemara answers that the Mishnah deals with a child known to have been carried to full term.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בת שלש שנים ויום אחד — מתקדשת בביאה",
+      "en": "Mishnah: a girl of three years and one day is betrothed by intercourse, is acquired by a yavam, makes the other man liable for adultery, and the man who has intercourse with her is impure and affects bedding, and other rulings follow for teruma, priesthood and forbidden relations.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פחות מכן — כנותן אצבע בעין",
+      "en": "A girl younger than that is treated like a finger in the eye, as the hymen returns to its original state.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו? אמרי דבי רבי ינאי",
+      "en": "In a baraita Rabbi Meir says a girl of three years is betrothed through intercourse and the Rabbis say three years and one day; the school of Rabbi Yannai says the difference is the eve of the first day of the fourth year.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשים יום בשנה חשובין שנה איכא בינייהו",
+      "en": "Rabbi Yochanan says the difference is whether thirty days in a year count as a year, so Rabbi Meir would allow betrothal at two years and thirty days.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "בת שלש שנים, ואפילו בת שתי שנים ויום אחד",
+      "en": "A baraita has Rabbi Meir allowing even a girl of two years and one day, which seems to challenge the explanations of both Rabbi Yannai's school and Rabbi Yochanan (continues on 45a).",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Age for betrothal by intercourse",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Age of the girl",
+        "cells": [
+          "Three years",
+          "Three years and one day"
+        ]
+      },
+      {
+        "label": "Possible difference",
+        "cells": [
+          "Eve of the fourth year, or thirty days count as a year",
+          "Full day of the fourth year"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not the Mishnah's wording",
+      "Matches the Mishnah's wording"
+    ]
+  }
+}

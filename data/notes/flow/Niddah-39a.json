@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 39a",
+  "summary": "The amud completes the Mishnah on the eleven days of ziva, where a woman is presumed pure and need not be treated as impure for failing to check herself, and then asks what that opening line teaches. Rav Yehuda, Rav Chisda, Rava and Shmuel each give a different answer, and Shmuel's answer, that no menstrual cycle is fixed during ziva days, leads into a question from Rav Pappa that continues on 39b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ישבה לה ולא בדקה",
+      "en": "Mishnah: a woman who sat and did not check herself, whether by mistake, by force or on purpose, is still pure, since she is only impure if she checked and found blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הגיע שעת וסתה ולא בדקה",
+      "en": "If the time of her cycle arrived and she did not check, she is impure; Rabbi Meir says if she was in hiding the fear holds back blood, and the days of a zav or zava are presumed impure.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אמר רב יהודה: לומר שאינה צריכה בדיקה",
+      "en": "What does it teach that the eleven days are presumed pure? Rav Yehuda says that no check is needed then, though the later clause on 'sat and did not check' seems to imply a check is needed ab initio.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "סיפא אתאן לימי נדה",
+      "en": "The Gemara answers that the later clause speaks of her menstrual days, when a check is required even though failing to do it does not make her impure.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אשה שאין לה וסת אסורה לשמש",
+      "en": "Rav Chisda says the first clause is needed for Rabbi Meir's rule that a woman with no fixed cycle may not have relations, which applies only in her menstrual days and not in her days of ziva.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמאי אמר רבי מאיר: יוציא ולא יחזיר עולמית",
+      "en": "If so, why does Rabbi Meir say she must be divorced for good; the Gemara answers that it is a safeguard in case they come to have relations in the menstrual days.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "חסורי מחסרא והכי קתני",
+      "en": "The Mishnah is read as incomplete and the whole thing as Rabbi Meir's: during ziva she is permitted to her husband and needs no check, while with a fixed cycle she needs a check and is impure if its time arrives and she did not check.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "לומר שאינה מטמאה מעת לעת",
+      "en": "Rava says the line teaches that blood in the ziva days does not make her impure retroactively for the previous twenty-four hours.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הנדה, והזבה, והשומרת יום כנגד יום, והיולדת",
+      "en": "A baraita says even a woman who keeps a day for a day imparts impurity retroactively, which refutes Rava.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "שאינה קובעת לה וסת בתוך ימי זיבתה",
+      "en": "Rav Huna bar Chiya in Shmuel's name says the line teaches that a woman does not fix a cycle during her days of ziva, though Rav Yosef says he never heard this from Shmuel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי: את אמרת ניהלן",
+      "en": "Abaye reminds Rav Yosef that he himself taught this with the Mishnah about deviating from a fixed day, which Shmuel limited to the fifteenth day from immersion and not from the sighting.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "מקבע לא קבעה, מיחש מהו דניחוש לה",
+      "en": "Rav Pappa asks Rav Yehuda of Diskarta whether, though no cycle is fixed in ziva days, one must still be concerned about her usual day, and gets no answer, so he looks for a proof in the Mishnah (continued on 39b).",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

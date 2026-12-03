@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 39b",
+  "summary": "Continuing from 39a, Rav Pappa tries to prove from the Mishnah about a woman who changed her usual day that we still worry about a usual day inside the ziva days. Rav Huna son of Rav Yehoshua rejects the proof by counting the cycle from the day she actually bled, and the two argue over how this fits Reish Lakish and Rabbi Yochanan on fixing a cycle during menstrual days.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא שנא אלא חמשה עשר לטבילתה",
+      "en": "Continuing Abaye's quote, Shmuel limits the Mishnah's rule to a cycle counted fifteen days from immersion, which is twenty-two days from the sighting.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "זה וזה אסורין — אלמא דחיישינן לה",
+      "en": "Rav Pappa reads the Mishnah as meaning she deviated to day twenty-seven, so the usual day twenty-two falls in her ziva days and is still forbidden, proving we worry about a usual day even then.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עשרין ותרתין מעשרין ותרתין מנינן",
+      "en": "Rav Pappa holds the usual twenty-second day is counted from the usual start of her cycle, whereas the menstrual days are counted from the day she actually bled.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ממאי? דלמא עשרין ותרתין נמי מעשרין ושבעה מנינן",
+      "en": "Rav Huna son of Rav Yehoshua asks how Rav Pappa knows this, since the twenty-two days may also count from day twenty-seven, putting that day inside her menstrual days and removing the proof.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "האי תרנגולתא דרמיא יומא וכבשה יומא",
+      "en": "He supports this with a hen that lays on alternate days: after it breaks its routine it resumes the pattern from the new point, so the woman also counts from when she actually bled.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אשה קובעת לה וסת בתוך ימי זיבתה",
+      "en": "Rav Pappa objects from Reish Lakish, who says a woman fixes a cycle in her ziva days but not in her menstrual days, and Rabbi Yochanan, who says she can fix it in her menstrual days; he asks what the case could be.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לאו כגון דחזאי ריש ירחא",
+      "en": "Rav Pappa's answer is a woman who bled on the first and fifth of the month and then only on the fifth in the third month, so the cycle counts from the first even though she did not bleed then, supporting his way of counting.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "הכי אמר רבי יוחנן: כגון דחזאי ריש ירחא",
+      "en": "Rav Huna says the case is different: she bled on the first, then on the first and twenty-fifth, then on the first again, where the twenty-fifth is treated as extra blood and so does not cancel her cycle.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כרב הונא בריה דרב יהושע",
+      "en": "Ravin and the sea-farers who brought Rabbi Yochanan's teachings from Eretz Yisrael reported it as Rav Huna explained.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Fixing a menstrual cycle by blood seen inside menstrual or ziva days",
+    "cols": [
+      "Reish Lakish",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Sightings during ziva days",
+        "cells": [
+          "Fix a cycle",
+          "Not stated here"
+        ]
+      },
+      {
+        "label": "Sightings during menstrual days",
+        "cells": [
+          "Do not fix a cycle",
+          "Fix a cycle"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

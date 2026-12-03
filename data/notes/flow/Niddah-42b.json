@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 42b",
+  "summary": "The amud settles Rabbi Zeira's ruling on a woman after childbirth, explaining it as blood that left her body after her immersion, and reads the baraita on the woman after childbirth as a dry birth in which the head comes out. It then turns to Abaye and Rava's two disputes on whether the vagina and the throat count as encapsulated or concealed places for impurity, and begins Rava's rulings on a creeping animal and a carcass carried in a fold of the body that run into 43a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "הכא נמי כשיצא לחוץ",
+      "en": "Rabbi Yirmeya concludes that Rabbi Zeira's ruling must be about blood that came out after her immersion, since blood inside her body would not impart impurity.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מהו דתימא: מגו דמהני טבילה לדם דאיכא גואי",
+      "en": "The Gemara explains that the ruling is needed lest one think her immersion also covers blood that leaves her body afterward.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "שמעתין איפריק, אלא יולדת",
+      "en": "This settles Rabbi Zeira's statement but not the baraita's listing of the woman after childbirth, which the Gemara answers is a dry birth where the offspring puts its head out of the corridor.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "גזרה שמא יוציא הולד ראשו חוץ לפרוזדור",
+      "en": "Rav Oshaya's rule that a midwife who touches a dead fetus is impure follows the same idea that a child with its head out already counts as born.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ההוא דאתא לקמיה דרבא",
+      "en": "A man asks Rava whether one may circumcise on Shabbat; Rava realizes the baby was heard crying before Shabbat, so the head was out and the child counts as born then, and that circumcision would not override Shabbat.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אותו מקום של אשה, בלוע הוי או בית הסתרים הוי",
+      "en": "The Gemara asks whether a woman's vagina counts as encapsulated, which blocks impurity, or as a concealed place, where carrying still counts, as when another woman places an olive-bulk of carcass in it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אביי אמר: בלוע הוי, רבא אמר: בית הסתרים הוי",
+      "en": "Abaye says encapsulated and Rava says concealed, citing Rabbi Shimon's baraita calling semen impurity of a concealed place and a Torah edict; Abaye answers that it is a double reason, and even if concealed, it is an edict.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מקום נבלת עוף טהור — בלוע הוי, או בית הסתרים הוי",
+      "en": "The same question is asked about a bird carcass in the throat, with the same result: Abaye says encapsulated, learning from a baraita that an animal carcass does not impart impurity in the throat.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותיתי בקל וחומר מנבלת עוף טהור",
+      "en": "The Gemara asks why an animal carcass should not impart impurity in the throat from a fortiori; it answers that 'through it' means only the bird carcass, and the verse 'and who eats' gives the olive-bulk measure for touching and carrying.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "שרץ בקומטו — טהור, נבלה בקומטו — טמא",
+      "en": "Rava rules that a creeping animal in a fold of the body leaves a person pure, since a concealed place is not subject to contact impurity, while an animal carcass in it makes him impure through carrying; the discussion goes on to an oven in 43a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

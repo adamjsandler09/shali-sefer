@@ -1,0 +1,107 @@
+{
+  "ref": "Niddah 40a",
+  "summary": "A new perek opens with the Mishnah on a child born by caesarean section: the Rabbis say the mother observes no days of impurity or purity and brings no offering, while Rabbi Shimon says it is like a normal birth. The Gemara traces each side to verses and then asks whether Rabbi Shimon would also treat a caesarean animal as ordinary for consecration, ending with a baraita on the burnt offering that continues on 40b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יוצא דופן — אין יושבין עליו ימי טומאה וימי טהרה",
+      "en": "Mishnah: after a caesarean birth the mother does not keep the days of impurity and purity and brings no birth offering, but Rabbi Shimon says it is like a normal birth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הנשים מטמאות בבית החיצון",
+      "en": "The Mishnah adds that women become impure once blood reaches the outer chamber, but a zav or a man with a seminal emission is impure only when it leaves the body, so a Kohen eating teruma who feels an emission coming holds himself and swallows the teruma.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "עד שתלד במקום שהיא מזרעת",
+      "en": "Rabbi Mani bar Patish says the Rabbis learn from 'if a woman emits seed and gives birth' that the laws apply only to a birth from the place where she emits seed.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אמר ריש לקיש: אמר קרא תלד לרבות יוצא דופן",
+      "en": "Rabbi Shimon reads 'emits seed' as including a fetus that dissolved before coming out, and learns from the extra word 'she gives birth' that a caesarean birth counts too.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "האי מבעי ליה לרבות טומטום ואנדרוגינוס",
+      "en": "The Rabbis say that extra word is needed to include a child of unclear sex, which Rabbi Shimon learns instead from 'for a son' and 'for a daughter'.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לחייב על כל בן ובן, ולחייב על כל בת ובת",
+      "en": "The Rabbis use 'for a son or for a daughter' to require a separate offering for each child, even when born from one pregnancy as in the case of Rabbi Chiyya's twins, while Rabbi Shimon learns that from 'this is the law'.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ומודה רבי שמעון בקדשים שאינו קדוש",
+      "en": "Rabbi Yochanan says Rabbi Shimon agrees that a caesarean animal is not consecrated, learning birth from the firstborn, which also requires opening the womb.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולגמר לידה לידה מאדם",
+      "en": "The Gemara asks why Rabbi Shimon does not instead compare consecrated animals to human birth, where a caesarean counts.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "מסתברא מבכור הוה ליה למילף",
+      "en": "The firstborn comparison is chosen because it shares five features with consecrated animals, against four for the human one, and the firstborn matches more.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "תניא דמסייע ליה לרבי יוחנן",
+      "en": "Rav Chiya son of Rav Huna cites a baraita supporting Rabbi Yochanan, in which Rabbi Yehuda finds three limiting words in 'this is the law of the burnt offering'.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Birth by caesarean section",
+    "cols": [
+      "Rabbis",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Mother's days of impurity and purity",
+        "cells": [
+          "None",
+          "Same as a normal birth"
+        ]
+      },
+      {
+        "label": "Birth offering",
+        "cells": [
+          "Not brought",
+          "Brought"
+        ]
+      },
+      {
+        "label": "Source",
+        "cells": [
+          "'Emits seed' means the usual place",
+          "The extra word 'she gives birth'"
+        ]
+      },
+      {
+        "label": "Consecrating a caesarean animal",
+        "cells": [
+          "Not stated here",
+          "Not consecrated (Rabbi Yochanan)"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

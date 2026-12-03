@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 49b",
+  "summary": "The amud finishes the tests for a hole in an earthenware vessel, then the limbs and treading impurity from the Mishnah, including Rav's ruling about an extra finger. It then opens a Mishnah on who may judge capital and monetary cases and testify, with Rav Yehuda adding the mamzer and the convert, and Rabbi Yochanan adding a man blind in one eye, a question on whose opinion that follows continues on 50a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "כופף אזני קדרה לתוכה ומציף עליה מים",
+      "en": "Rabbi Yehuda tests the hole by turning the pot over in a tub and flooding it, or by putting the pot of liquid on a fire, and Rabbi Yosei by hot ash or by whether it drips drop after drop.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי איכא בין תנא קמא לרבי יהודה",
+      "en": "Ulla says the difference between the first tanna and Rabbi Yehuda is whether water that enters by pressure counts as entering.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "יש בו צפורן — מטמא במגע ובמשא ובאהל",
+      "en": "The Gemara explains that a limb with a nail imparts impurity in a tent even in a small amount, while a limb with only a bone does not impart it in a tent unless it is an olive-bulk.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אצבע יתרה שיש בו עצם ואין בו צפורן",
+      "en": "Rav says an extra finger with a bone but no nail imparts impurity by touch and carrying but not in a tent, and Rabbi Yochanan adds this applies only if it is not in line with the other fingers.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל דחזי למדרס — מטמא טמא מת",
+      "en": "The Mishnah's last pair is explained as follows: whatever is fit for treading impurity is fit for corpse impurity, while a measuring vessel for a se'ah or half-se'ah is impure from a corpse but not by a zav sitting, since it is not for sitting.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כל הראוי לדון דיני נפשות — ראוי לדון דיני ממונות",
+      "en": "New Mishnah: anyone fit for capital cases is fit for monetary ones, and some are fit only for monetary cases.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לאתויי ממזר",
+      "en": "Rav Yehuda says the Mishnah teaches that a mamzer may judge monetary cases, and the Gemara says that both this Mishnah and the one in Sanhedrin are needed, one for the convert and one for the mamzer.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל הכשר לדון — כשר להעיד",
+      "en": "Mishnah: anyone fit to judge is fit to testify, but some are fit to testify and not to judge.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לאתויי סומא באחת מעיניו. ומני",
+      "en": "Rabbi Yochanan says this adds a man blind in one eye, and the Gemara asks whose opinion this follows (continued on 50a).",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

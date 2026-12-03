@@ -1,0 +1,103 @@
+{
+  "ref": "Niddah 47b",
+  "summary": "The amud ends the signs of a woman's maturity, including Rabbi Shimon ben Yochai's three signs above and below, and Rabbi's rule to follow all of them stringently. A new Mishnah gives the ages at which a woman or man with no signs becomes an ailonit or saris, with Beit Shammai, Beit Hillel and Rabbi Eliezer disagreeing, and the Gemara asks whether years are counted in full or by the calendar, a question that continues on 48a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלשה סימנין נתנו חכמים באשה מלמטה, וכנגדן מלמעלה",
+      "en": "Rabbi Shimon ben Yochai says each of the three stages has a sign above that corresponds to one below, so the upper signs show whether she has hairs and whether the mons has softened.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי כף? אמר רב הונא",
+      "en": "The Gemara asks what the protuberance is, and Rav Huna says it is a swollen area that softens as she grows; Rabbi rules to follow all the signs stringently.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חד מתני אהא, וחד מתני אחצר צורית",
+      "en": "Rav Pappa and Rav Chinana disagree whether Rabbi's 'stringent like all of them' was said about these signs or about the Tyrian courtyard, which must have its produce tithed, with the Mishnah listing five views on what makes it so.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בת עשרים שנה שלא הביאה שתי שערות",
+      "en": "Mishnah: a woman of twenty with no hairs, once her age is proved, is an ailonit and neither does chalitza nor levirate marriage, and likewise a man of twenty is a saris.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זה וזה בן שמונה עשרה",
+      "en": "Beit Shammai set both ages at eighteen; Rabbi Eliezer says the man follows Beit Hillel and the woman Beit Shammai, since women mature sooner.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ורמינהי: אחד לי בן תשע שנים ויום אחד",
+      "en": "A Mishnah in Yevamot says a nine-year-old boy and a twenty-year-old with no hairs are alike for levirate marriage, which seems to contradict this one.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "והוא שנולדו בו סימני סריס",
+      "en": "Rav says our Mishnah applies only where signs of a saris appeared, and Rava notes that the wording 'and he is a saris' supports this.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "וכי לא נולדו לו סימני סריס, עד כמה",
+      "en": "If no signs appeared, until when is he a minor? Rabbi Chiya says most of his years, and he would tell a thin man to fatten and a fat man to slim, since the signs can come from either.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הלכתא בכולי פרקא — מעת לעת",
+      "en": "Rav says that in this chapter ages are counted from day to the same day, even without 'and one day', while Ulla says where the Mishnah writes 'and one day' it means full years, and where it does not part of a year counts as a year.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שנת עשרים שיצאו ממנה שלשים יום",
+      "en": "A baraita says Rabbi Yosei ben Keifar in Rabbi Eliezer's name counts thirty days of the year as the year, which fits Ulla and Rabbi, and so is a difficulty for Rav.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "תנאי היא, דתניא: שנה האמורה בקדשים",
+      "en": "The Gemara answers it is a dispute among tannaim, and Rav follows the baraita that counts full years for sacrificial animals, houses of walled cities, ancestral fields, a Hebrew slave and others, learned from words like 'its year' and 'its sale'.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Age for an ailonit or saris without signs",
+    "cols": [
+      "Beit Shammai",
+      "Beit Hillel",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Woman",
+        "cells": [
+          "Eighteen",
+          "Twenty",
+          "Eighteen"
+        ]
+      },
+      {
+        "label": "Man",
+        "cells": [
+          "Eighteen",
+          "Twenty",
+          "Twenty"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ref": "Niddah 40b",
+  "summary": "This short amud finishes the baraita of Rabbi Yehuda and Rabbi Shimon on the burnt offering: Rabbi Yehuda finds three exclusions in the verse, while Rabbi Shimon uses it to include almost every disqualified offering, once they are placed on the altar. He then lists the blemished or forbidden animals that are still excluded, including a caesarean animal, and asks what reason there is to include some and exclude others, a question that continues on 41a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "פרט לנשחטה בלילה",
+      "en": "Rabbi Yehuda's three exclusions are an offering slaughtered at night, one whose blood spilled, and one whose blood went out of the courtyard; these must be taken down if they were put on the altar.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עולה — אין לי אלא עולה כשרה",
+      "en": "Rabbi Shimon asks where we learn that many other disqualified offerings, such as one left overnight or taken out, or slaughtered with wrong intent, are also not taken down once they went up.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ושקבלו פסולין וזרקו את דמן",
+      "en": "He lists further cases, such as blood received by unfit people or placed on the wrong part of the altar, and a Pesach or sin offering slaughtered for the wrong purpose.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ריבה תורה אחת לכל העולין",
+      "en": "The verse 'this is the law of the burnt offering' joins all these in one law, so if they went up they do not come down.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "יכול שאני מרבה את הרובע, והנרבע",
+      "en": "One might have thought it includes an animal that was involved in a sin, set aside or worshipped, a crossbreed, a tereifa and a caesarean animal, but 'this' excludes them.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ומה ראית לרבות את אלו ולהוציא את אלו",
+      "en": "Rabbi Shimon asks what reason there is to include the first group and exclude the second, which carries into the next amud.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

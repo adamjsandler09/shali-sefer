@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 45b",
+  "summary": "The amud finishes Rav's answer on the nine-year-old yavam and opens a Mishnah on when a child's vows count: they are examined in the twelfth year for a girl and the thirteenth for a boy. The Gemara explains why each line of the Mishnah is needed, notes Rabbi Shimon ben Elazar's reversal of the ages, and asks whether signs of adulthood that appear during the examined year count. Rav Hamnuna's proof from the Mishnah is under discussion as the amud ends.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לכשיגדיל יבעול ויתן גט",
+      "en": "Rav explains that when the boy grows up he has relations again and then, if he wishes, gives a divorce without chalitza.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בת אחת עשרה שנה ויום אחד — נדריה נבדקין",
+      "en": "Mishnah: a girl's vows are examined from eleven years and one day, are valid from twelve years and one day, and the boy's are examined from twelve and valid from thirteen; before the examined period even a child who says she knows to Whom she vowed has no valid vow.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "בת שתים עשרה שנה ויום אחד נדריה קיימין למה לי",
+      "en": "The Gemara asks why each line of the Mishnah is needed, and answers that each one prevents a mistake, such as thinking vows are examined forever, that thirty days counts as a year, that a sharp girl is examined in her eleventh year, or that the child's own claim is relied on.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אלו דברי רבי. רבי שמעון בן אלעזר אומר",
+      "en": "A baraita says that this is Rabbi Yehuda HaNasi's view, while Rabbi Shimon ben Elazar reverses it and says boys develop sooner.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מלמד שנתן הקדוש ברוך הוא בינה יתירה באשה",
+      "en": "Rav Chisda says Rabbi's reason is the verse 'He built the rib', teaching that a woman has extra understanding, while Rabbi Shimon ben Elazar uses the verse for braiding Eve's hair, and holds that boys, who are in the teacher's house, become clever first.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "תוך זמן — כלפני זמן, או כלאחר זמן",
+      "en": "A dilemma: if signs of puberty appear during the examined year, does it count as before the time or after it? For vows the examination decides, so the question concerns punishments.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ורבי חנינא דאמרי תרווייהו",
+      "en": "Rav and Rabbi Chanina say it counts as before the time, so no punishment, while Rabbi Yochanan and Rabbi Yehoshua ben Levi say it counts as after the time; the mnemonic is 'vezot lefanim'.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב המנונא",
+      "en": "Rav Hamnuna argues against Rabbi Yochanan from the Mishnah's wording that after the time, even a child who says he does not know has a valid vow, which suggests that during the time it is like before.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אימא רישא — קודם הזמן הזה",
+      "en": "Rava replies that the first clause would suggest the opposite, but the Gemara says Rava erred in thinking Rav Hamnuna relied on an extra phrase; Rav Hamnuna reads the 'after the time' line itself (continued on 46a).",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Signs of adulthood during the examined year",
+    "cols": [
+      "Rav and Rabbi Chanina",
+      "Rabbi Yochanan and Rabbi Yehoshua ben Levi"
+    ],
+    "rows": [
+      {
+        "label": "Two hairs appear during the examined year",
+        "cells": [
+          "Counts as before the time",
+          "Counts as after the time"
+        ]
+      },
+      {
+        "label": "Punishment for transgression",
+        "cells": [
+          "Not punished",
+          "Punished"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

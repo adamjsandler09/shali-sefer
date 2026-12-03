@@ -1,0 +1,105 @@
+{
+  "ref": "Niddah 38b",
+  "summary": "The amud finishes the pious men's practice and the timing of births, then explains Rabbi Yosei and Rabbi Shimon's two-week limit for labor-blood and the baraita that counts twenty-five days. A new Mishnah follows on blood seen with labor pains during the eighty days after a female birth, where Rabbi Eliezer's argument that the blood is still impure as niddah blood is tested, and a Mishnah on the eleven days of ziva opens.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אימא: מרביעי ואילך",
+      "en": "If the pious men only wanted to avoid Shabbat births, why Wednesday alone? The Gemara answers that the baraita means from Wednesday onward each week.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בגימטריא מאתן ושבעים וחד",
+      "en": "Mar Zutra gives the pious men a source in 'herayon', whose letters add up to 271, and adds that a seven-month birth can come early, as the verse about Hannah and Shmuel implies.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אין קושי יותר משתי שבתות",
+      "en": "Mishnah: Rabbi Yosei and Rabbi Shimon limit labor-blood to two weeks before birth; Shmuel learns this from 'impure two weeks as in her niddah', meaning not as in her ziva.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "יש מקשה עשרים וחמשה יום",
+      "en": "A baraita shows twenty-five days of bleeding without becoming a greater zava, and says twenty-six days with a child must produce three ziva days in a row.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בלא ולד? בתלתא נמי סגי",
+      "en": "The baraita says 'without a child', but then three days would be enough anyway; Rav Sheshet suggests reading 'where there is a child' and Rava rejects changing the text.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "במקום שיש ולד ולא תהא יולדת בזוב",
+      "en": "Rava explains that twenty-six days applies where a real child is born, whereas with a non-viable birth three days of bleeding already make her a zava, since labor-blood protection does not apply to such births.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המקשה בתוך שמונים של נקבה",
+      "en": "Mishnah: blood seen with labor pains within the eighty days after a female birth is pure until the child emerges, though Rabbi Eliezer says it is impure.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תשב לרבות המקשה בתוך שמונים של נקבה",
+      "en": "A baraita derives the same ruling from the word 'she shall observe', which also covers labor pains inside the eighty days.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ומה במקום שהחמיר בשופי שלפני הולד",
+      "en": "The Rabbis argue from a fortiori that blood with labor pains should be pure here; Rabbi Eliezer answers 'it is enough for the conclusion to match its source', so the blood is still niddah-impure, and he repeats this against two further versions.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "בהא זכינהו רבי אליעזר לרבנן",
+      "en": "Rava says Eliezer won the exchange, because the Rabbis' own reading of 'her blood' as blood from herself also limits the purity after birth to blood not caused by the child.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "אימא: בימי נדה — נדה",
+      "en": "The Gemara asks whether the blood might be niddah only in the menstrual days and pure in the ziva days, and answers that 'she shall observe' is one rule for all the days.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "כל אחד עשר יום בחזקת טהרה",
+      "en": "New Mishnah: during the eleven days of ziva a woman is presumed pure.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blood with labor pains inside the eighty days after a female birth",
+    "cols": [
+      "Rabbis",
+      "Rabbi Eliezer"
+    ],
+    "rows": [
+      {
+        "label": "Blood with labor pains in the eighty days",
+        "cells": [
+          "Pure until the child emerges",
+          "Impure with niddah impurity"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "'She shall observe' includes it",
+          "Dayo: the conclusion is no more lenient than its source"
+        ]
+      }
+    ],
+    "ruling": [
+      "Taught first as the Mishnah's view",
+      "Taught as a dissenting view"
+    ]
+  }
+}

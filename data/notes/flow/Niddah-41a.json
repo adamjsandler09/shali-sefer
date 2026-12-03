@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 41a",
+  "summary": "The amud ends Rabbi Shimon's baraita on the burnt offering and uses it to ask whether it supports Rabbi Yochanan on a caesarean animal. The Gemara first suggests the baraita means a firstborn, then insists it means an offspring of a consecrated animal, needing two verses for each excluded animal, and then moves to a baraita about a woman in labor for three days whose child comes out by caesarean section, a question that continues on 41b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מרבה אני את אלו שהיה פסולן בקדש",
+      "en": "Rabbi Shimon ends his baraita: the offerings that stay on the altar are those disqualified inside the sacred area, while those already disqualified before the service began are excluded.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קתני מיהת יוצא דופן דלא",
+      "en": "The baraita excludes a caesarean animal, so presumably it means one that was consecrated; Rav Huna son of Rav Natan says it means a firstborn.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "בכור — מ״פטר רחם״ נפקא",
+      "en": "The Gemara objects that a firstborn born by caesarean section is not sacred at all, from 'opens the womb', so it would need no special exclusion from the altar.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אלא מאי, דקדשים? מ״אמו״ ״אמו״ נפקא",
+      "en": "The same applies to an ordinary animal that was consecrated, since Rabbi Yochanan already learned it is not consecrated by the 'its mother' comparison.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "היינו דאצטריכי תרי קראי",
+      "en": "The Gemara explains that the baraita means the offspring of an already consecrated animal born by caesarean section, which is holy by its mother's holiness and so needs the verse to be taken down from the altar, while the comparison handles an ordinary animal.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "הרובע והנרבע והמוקצה והנעבד והכלאים",
+      "en": "Support for this reading: the same baraita lists animals like those that were bestiality victims or crossbreeds, which are already learned from other verses.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הני מהכא נפקא? מהתם נפקא",
+      "en": "These animals are excluded by other verses for ordinary animals, so in each case two verses are needed, one for an ordinary animal and one for the offspring of a consecrated animal, and the same must hold for a caesarean animal.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "המקשה שלשה ימים, ויצא ולד דרך דופן",
+      "en": "A baraita says a woman in labor for three days who gave birth by caesarean section counts as giving birth in ziva, but Rabbi Shimon says she does not, and the blood from there is impure according to the first view and pure according to him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא סיפא במאי פליגי",
+      "en": "The first part follows each side's view of a caesarean birth, so Ravina is asked what the later clause on the blood is about, and begins to explain (continued on 41b).",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

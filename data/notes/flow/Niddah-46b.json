@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 46b",
+  "summary": "The amud finishes Rav Huna bar Yehuda's baraita, which the Gemara reads as showing at most a rabbinic law, and states the dispute whether a child who understands vows is an adult by Torah law or rabbinic law. Tests from an orphan's vow, from a minor's teruma and from a source in Seder Olam follow, ending with a baraita on dough mixed with teruma that continues on 47a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לפי שמצינו שהשוה הכתוב הקטן כגדול לזדון שבועה",
+      "en": "The baraita equates a minor who understands vows with an adult for oaths, vows of prohibition and 'he shall not profane his word', but 'this is the matter' means he does not bring an offering for misuse of consecrated property.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהת לאיסר ול״בל יחל״ חייב",
+      "en": "The baraita seems to support Rav Huna that such a minor is liable under 'he shall not profane his word'.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מדרבנן, וקרא אסמכתא בעלמא",
+      "en": "The Gemara answers that the prohibition for the minor is only rabbinic, with the verse a mere support; it also considers the case of a minor who consecrates and others who eat.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מר סבר: מופלא סמוך לאיש דאורייתא",
+      "en": "Rav Kahana says others who eat what a minor consecrated are not flogged, while Rabbi Yochanan and Reish Lakish say they are; the disagreement is whether such a minor is an adult by Torah law or by rabbinic law.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "יתומה שנדרה — בעלה מפר לה",
+      "en": "Rav Yirmeya objects from a baraita that the husband of an orphan girl, married by rabbinic law, can annul her vow; this suits only a rabbinic status, and Shmuel answers that either way there is no problem.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בעלה מפר לה כל שעה ושעה",
+      "en": "Rabba bar Livai says that her husband annuls her vows continuously, and the Gemara adds Rav Pinchas' point that every woman vows on her husband's consent.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "קטן שלא הביא שתי שערות, רבי יהודה אומר",
+      "en": "Abaye brings a Mishnah in which Rabbi Yosei lets a minor who reached the age of vows give valid teruma, suggesting he holds that teruma today is Torah law.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ירושה ראשונה ושניה — יש להן, שלישית — אין להן",
+      "en": "The Gemara asks whether Rabbi Yosei holds that teruma today is rabbinic, since Rabbi Yochanan says Seder Olam, which teaches that the land's sanctity remains, is Rabbi Yosei's.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רבי יוסי תני לה, ולא סבר לה",
+      "en": "The Gemara answers that Rabbi Yosei taught it but does not hold it, and cites a baraita on dough leavened with teruma as support.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Child who understands vows (mufla samuch le-ish)",
+    "cols": [
+      "Rav Kahana",
+      "Rabbi Yochanan and Reish Lakish"
+    ],
+    "rows": [
+      {
+        "label": "Status as an adult for vows",
+        "cells": [
+          "By rabbinic law",
+          "By Torah law"
+        ]
+      },
+      {
+        "label": "Others eating what the minor consecrated",
+        "cells": [
+          "Not flogged",
+          "Flogged"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

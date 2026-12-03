@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 41b",
+  "summary": "The amud first settles what the baraita's second clause means about the blood of a woman whose child was born by caesarean section, and whether the uterus itself transmits impurity. It then returns to the Mishnah's rule that a woman becomes impure when blood reaches the outer chamber, asking where that chamber begins, and to the question of semen she discharges after intercourse, leaving Rava's rule of three days to be tested on 42a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואזדא רבי שמעון לטעמיה ורבנן לטעמייהו",
+      "en": "Ravina says the baraita means the child came out through the incision while the blood came vaginally, so each side follows its view on whether a caesarean is a birth.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב יוסף",
+      "en": "Rav Yosef objects that this repeats the first clause, and that 'from there' means the place the child came out.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ובמקור מקומו טמא קמיפלגי",
+      "en": "Rav Yosef says both child and blood came out through the abdomen, and the dispute is whether the place of the woman's source is itself impure.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לדברי המטמא בדם — מטמא באשה",
+      "en": "Reish Lakish says whoever calls the blood impure also calls the woman impure, while Rabbi Yochanan says she is pure even then, because a woman is impure only if the blood comes out through her genitals.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מקור שנעקר ונפל לארץ — טמאה",
+      "en": "Reish Lakish adds that a uterus that fell out makes her impure only until evening, and Rabbi Yochanan says two pearl-like drops from it have the same effect, though one drop might come from elsewhere.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "הי ניהו בית החיצון",
+      "en": "The Mishnah says a woman is impure once blood reaches the outer chamber; Reish Lakish places it where a seated girl's body is visible, Rabbi Yochanan objects that this is already exposed, and he sets it at the area between the teeth-like folds, which count as internal.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בבשרה מלמד שמטמאה בפנים כבחוץ",
+      "en": "A baraita learns from 'in her flesh' that a niddah and a zava are impure when blood is still inside, and 'shall be' includes a woman who discharges semen after intercourse.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "דיה כבועלה",
+      "en": "Rabbi Shimon says a woman who discharges semen is impure only when it leaves her body, like the man.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "וסבר רבי שמעון דיה כבועלה",
+      "en": "Another baraita of Rabbi Shimon implies a woman is impure from the semen even inside her body, since the verse about both bathing teaches a Torah edict for concealed contact.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כאן במשמשת, כאן בפולטת",
+      "en": "The Gemara answers that the second baraita speaks of a woman during intercourse, and the first of a woman who discharges later, and that case was after she immersed.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "למימרא דמשמשת בטומאת ערב סגי לה",
+      "en": "This seems to say she is impure only until evening, but Rava says a woman is barred from teruma for three days after intercourse because she cannot avoid discharging.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "שהטבילוה במטה",
+      "en": "The Gemara answers that the baraita is about a woman immersed while lying in bed, and Rava speaks of one who walked to the mikveh.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

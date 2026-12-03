@@ -1,0 +1,55 @@
+{
+  "ref": "Niddah 49a",
+  "summary": "The amud finishes the baraita on who examines a girl, then asks why the Mishnah repeats that the upper sign cannot precede the lower one, and moves on to a Mishnah that gives three paired rules: an earthenware vessel's holes, a limb with a nail and a bone, and items impure by treading and by a corpse. The Gemara explains the vessel's holes and a baraita on testing them, which continues on 49b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רבי שמעון, ולאחר הפרק, ולית ליה חזקה דרבא",
+      "en": "The baraita might instead be Rabbi Shimon speaking of the time after the age of majority, since he does not accept Rava's presumption.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הא תו למה לי",
+      "en": "The Mishnah says again that the lower sign can come first but not the upper, which was already stated, so the Gemara asks why it is repeated.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מהו דתימא: מסתברא טעמא דרבי מאיר",
+      "en": "The repetition tells us the halakha follows the Rabbis even though Rabbi Meir's view seems supported by the verses, or it serves as a transition to the next Mishnah.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "כיוצא בו, כל כלי חרס שהוא מכניס — מוציא",
+      "en": "Mishnah: similarly, an earthenware vessel with a hole through which liquid enters also lets it leave, but some holes only let it out, so it is still a vessel.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל אבר שיש בו צפורן — יש בו עצם",
+      "en": "Likewise, any limb with a nail has a bone, but a limb can have a bone without a nail; and anything that gets zav impurity by treading also gets impurity from a corpse, but not the reverse.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מכניס — פסול למי חטאת, ופסול משום גסטרא",
+      "en": "The Gemara explains that a vessel with an entering hole no longer holds the water of the red heifer and is only a shard, while one with a leaking hole is fit for the water but is still a shard.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כלי חרס שיעורו בכונס משקה",
+      "en": "Rav Asi says the measure for the vessel is the hole that lets liquid in, and the smaller hole matters only for a shard, since nobody puts a shard under a shard.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "כיצד בודקין כלי חרס לידע אם ניקב בכונס משקה",
+      "en": "A baraita says to test the hole by putting the pot in a tub of water to see whether water enters.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

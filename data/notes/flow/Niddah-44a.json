@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 44a",
+  "summary": "The amud finishes the Mishnah on a one-day-old boy and then gives a verse for each rule: impurity as a niddah, a zava, a zav, from leprous marks and from a corpse, levirate bonds, and the effect on a mother's teruma. It ends by asking why the Mishnah says 'one day old' rather than a fetus and by explaining the inheritance rule, which continues into 44b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ונוחל ומנחיל, וההורגו חייב",
+      "en": "The end of the Mishnah says a one-day-old boy inherits, bequeaths, makes his killer liable for murder, and is mourned like a full groom.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בת יום אחד לנדה מנין",
+      "en": "Where is it learned that a girl of one day can be a niddah or, at ten days, a zava? The Sages derive both from the extra 'and a woman' in the two verses.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לרבות בן יום אחד שמטמא בזיבה",
+      "en": "Rabbi Yehuda learns from the extra word in 'any man' that a one-day-old boy can be a zav, while Rabbi Yishmael says it is unneeded since the verse says 'male or female' for any age, and 'any man' is just the Torah's usual speech.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אדם כי יהיה בעור בשרו",
+      "en": "Leprous marks apply to a baby from 'a person', and corpse impurity from 'the people who were there'.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כי ישבו אחים יחדו",
+      "en": "The levirate bond applies to brothers who lived in the world together, and a baby exempts his mother because the verse requires that the dead man 'has no child'.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ויליד ביתו הם יאכלו בלחמו",
+      "en": "A baby son of a Kohen lets his Israelite mother keep eating teruma, reading the verse as 'they feed with his bread'.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "וזרע אין לה אמר רחמנא",
+      "en": "A child disqualifies a priest's daughter from her father's teruma by 'and has no child', while a mere fetus does so by 'as in her youth', and the Gemara says both verses are needed.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מתניתין מאי אריא בן יום אחד",
+      "en": "Since a fetus has the same effect on a mother's teruma, why does the Mishnah say a one-day-old child? Rav Sheshet says it is about a Kohen's slaves, which the one-day-old disqualifies from teruma, against Rabbi Yosei who says even a fetus does.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "נוחל ומנחיל. נוחל, ממאן",
+      "en": "From whom does he inherit and to whom does he bequeath? The paternal brother could inherit from the father anyway.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "נוחל בנכסי האם להנחיל לאחיו מן האב",
+      "en": "Rav Sheshet says it means he inherits his mother's property when she died on his birth day and passes it to a paternal half-brother, but a fetus does not, since it presumably died first (continued on 44b).",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

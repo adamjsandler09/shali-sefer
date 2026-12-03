@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 43b",
+  "summary": "The amud ends Rava's question about a gentile zava and then examines the Mishnah's rule that a zav's discharge and semen impart impurity in any amount, with Shmuel following Rabbi Natan that a zav needs a discharge that seals the tip. It asks whether the any-amount rule applies to the emitter or also to one who touches, and ends by opening a new Mishnah on how young a baby girl or boy can become impure.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "גויה זבה דטמאה דרבנן",
+      "en": "Rava's last question is about a gentile zava whose urine was uprooted before she converted and immersed; since she is impure only by rabbinic law, the question is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זב צריך כחתימת פי האמה",
+      "en": "Shmuel says a zav must have a discharge large enough to seal the tip of the organ, learning from 'or his flesh be stopped', which is the view of Rabbi Natan in the name of Rabbi Yishmael, while the Mishnah follows the Rabbis who say any amount.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ההוא מבעי ליה: לח מטמא, ואינו מטמא יבש",
+      "en": "The Rabbis use the verse for the rule that only a moist discharge imparts impurity, and take the numbers of emissions from the words 'his issue', 'run' and 'with his issue', while Rabbi Yishmael learns the numbers elsewhere.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מנה הכתוב שתים וקראו טמא, שלש וקראו טמא",
+      "en": "Rabbi Simai's baraita explains the two verses: two emissions are enough for impurity and three are needed for a zav's offering.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שכבת זרע — לרואה במשהו, לנוגע בכעדשה",
+      "en": "Rav Chanilai in Rabbi Elazar's name says semen impurity in any amount applies to the emitter, and one who touches it is impure only for a lentil-bulk; the Mishnah is read as speaking of the emitter.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חומר בשכבת זרע מבשרץ, וחומר בשרץ מבשכבת זרע",
+      "en": "A baraita says semen is more stringent than a creeping animal in that it imparts impurity in any amount, which the Gemara again reads as about the emitter, answering a challenge from Oholot that a whole limb stands for the lentil measure.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "שכבת זרע דחלוקה טומאתו — מאי היא",
+      "en": "The baraita says semen is divided in its impurity, which the Gemara explains as the difference between a minor's emission and an adult's, since gentile versus Jew would not work.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כתנאי, מנין לרבות נוגע בשכבת זרע",
+      "en": "Rav Pappa says the amount for one who touches semen is a dispute of tannaim, depending on whether we learn from 'or whoever' and apply all of its details or only part of them.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ממאי דמ״או איש״ דשרץ קמרבי ליה",
+      "en": "Rav Huna son of Rav Natan challenges that the baraita might learn from the verse on semen itself, and when the Sages asked those who recite baraitot, some taught it one way and some the other.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "תנוקת בת יום אחד — מטמאה בנדה",
+      "en": "Mishnah: a baby girl of one day can be impure as a niddah, and one of ten days can be impure as a zava.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנוק בן יום אחד — מטמא בזיבה",
+      "en": "A baby boy of one day can become impure with ziva, with leprous marks, and from a corpse; he also creates or removes levirate ties and affects a mother's right to teruma.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

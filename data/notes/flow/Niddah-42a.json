@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 42a",
+  "summary": "The amud resolves Rava's three-day rule by distinguishing a woman who turns in bed from one who does not, then takes up Rav Shmuel bar Bisna's question whether a woman who discharges semen is treated as having an emission of her own or only as touching an impure substance. Abaye rules she counts as having an emission for two of the matters, and the amud then examines a woman after childbirth who bleeds internally while going to immerse, which opens a challenge that continues on 42b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כאן במתהפכת, כאן בשאינה מתהפכת",
+      "en": "Rava speaks of a woman who turns over in bed and so certainly discharges, while Rabbi Shimon speaks of one who does not turn and so does not discharge.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פולטת שכבת זרע, רואה הויא או נוגעת הויא",
+      "en": "Rav Shmuel bar Bisna asks Abaye whether a woman who discharges semen is like one who had an emission or like one who only touched impurity, which matters for three things: negating her seven clean days, impurity in any amount, and impurity while inside.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מה נפשך? אי שמיע ליה מתניתין",
+      "en": "The Gemara objects that if he knew the baraita the answer is clear, and if he did not, touching seems the natural answer.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אליבא דרבי שמעון",
+      "en": "The question is only according to Rabbi Shimon, and only about the two matters not already settled by his statement that she is impure only once it leaves her body.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מדאחמיר רחמנא אבעלי קריין בסיני",
+      "en": "In another version, he never heard the baraita and asks whether Sinai's strict rule on men with a seminal emission means a woman who discharges counts as having an emission, or whether Sinai is no source for laws since it was exceptional.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה: רואה הויא",
+      "en": "Abaye, Rava and Rav Yosef all say she counts as having an emission, and when the questioner mocks them, Abaye explains that Rabbi Shimon's 'sufficient like the man' only means she is impure not inside but outside, not that she is merely touching.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "כולן מטמאות בפנים כבחוץ",
+      "en": "A baraita teaches a niddah, a zava, a woman keeping a day for a day, and a woman after childbirth are all impure while blood is still inside; the Gemara asks why the woman after childbirth needs to be listed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שירדה לטבול מטומאה לטהרה",
+      "en": "The case is a woman who finished her days of impurity and went to immerse, and Rav teaches that blood moving inside her on the way down leaves her impure, while on the way up she is pure.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "בירידה אמאי טמאה? טומאה בלועה היא",
+      "en": "Rabbi Yirmeya asks why she is impure on the descent, since impurity inside the body does not usually spread, and Rabbi Zeira sends him to Rabbi Avin.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "עשאוה כנבלת עוף טהור שמטמאה בגדים בבית הבליעה",
+      "en": "Rabbi Avin says the Sages treated this blood like the carcass of a kosher bird, which makes clothes impure even when swallowed, but Rabbi Yirmeya asks whether the two are really comparable.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

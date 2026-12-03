@@ -1,0 +1,100 @@
+{
+  "ref": "Niddah 48a",
+  "summary": "The amud finishes the sources for counting full years, asks what the baraita's 'son and daughter' refers to, and records Rabbi Elazar's ruling like Rabbi Yosei ben Keifar. It closes the fifth perek and opens the sixth with a Mishnah on which sign of puberty appears first, where Rabbi Meir allows that the upper sign may come first and the Rabbis do not, and begins reading the verses from Ezekiel that continue on 48b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ובשביעית נמי יעבוד",
+      "en": "The Gemara finishes the proofs for whole years: a Hebrew slave serves until six full years pass, since 'and in the seventh' shows he may serve into the seventh calendar year.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שבבן ושבבת, למאי הלכתא",
+      "en": "The baraita lists the years of a son and daughter among full years; Rav Giddel in Rav's name says valuations, while Rav Yosef says the chapter of Yotzei Dofen, and Rav Yosef says they do not really disagree.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "הוא אמר חדא, ואנא אמינא חדא, ולא פליגינן",
+      "en": "The Gemara explains that Rav also holds full years in this chapter, but reads 'son and daughter' as years written in the Torah, i.e., valuations, while Rav Yosef notes that valuations use 'male and female'.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יוסי בן כיפר",
+      "en": "Rabbi Elazar says the halakha follows Rabbi Yosei ben Keifar, but when Rabbi Zeira came to Eretz Yisrael to ask him, Rabbi Elazar said it only seemed reasonable, since this Mishnah alone omits 'and one day'.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הדרן עלך יוצא דופן",
+      "en": "The fifth perek, Yotzei Dofen, ends here.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בא סימן התחתון עד שלא בא העליון",
+      "en": "New perek, Mishnah: if the lower sign, two pubic hairs, appears before the upper sign, the young woman is an adult and does chalitza or yibbum.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בא העליון עד שלא בא התחתון",
+      "en": "If the upper sign appears first, Rabbi Meir says she does neither chalitza nor yibbum, since she may still be a minor, while the Rabbis say she is an adult, since the upper sign cannot come first.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אף על פי שאי אפשר. והלא בא",
+      "en": "The Gemara asks why the Mishnah says 'although impossible' when it says it did appear, and explains it follows both views, 'appeared' for Rabbi Meir and 'impossible' for the Rabbis.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רוב נשים תחתון אתי ברישא",
+      "en": "The phrase teaches that Rabbi Meir considers the minority of women while the Rabbis do not, and that even if she was examined and no hairs found, the Rabbis hold they appeared and fell out.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "שדים נכונו ושערך צמח",
+      "en": "Rabbi Meir fits Ezekiel's verses listing the breasts before the hair, but for the Rabbis the verses must mean that since the breasts appeared the hair has certainly come (continued on 48b).",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Upper sign of puberty before the lower sign",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbis"
+    ],
+    "rows": [
+      {
+        "label": "Can the upper sign appear first",
+        "cells": [
+          "Yes, it is possible",
+          "No, impossible"
+        ]
+      },
+      {
+        "label": "Her status for chalitza and yibbum",
+        "cells": [
+          "Neither chalitza nor yibbum",
+          "Either chalitza or yibbum"
+        ]
+      },
+      {
+        "label": "Reason",
+        "cells": [
+          "Concern for the minority",
+          "No concern for the minority"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

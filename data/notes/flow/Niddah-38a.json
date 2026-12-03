@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 38a",
+  "summary": "Continuing from 37b, the amud tests Levi's view that blood with labor pains is pure only during the days of ziva against the Mishnah's forty or fifty days, and brings Rabbi Meir's baraitas showing how long a woman can bleed without becoming a zava. It then turns to Rabbi Yehuda's rule of one month before the due date, which leads to a question about when births happen and the practice of the early pious men that runs into 38b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "כמה הוא קשויה? רבי מאיר אומר",
+      "en": "The Mishnah lets labor-blood stay pure for forty or fifty days before birth, which seems impossible on Levi's view that such blood is pure only during the days of ziva.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מי קתני טהורה בכולן",
+      "en": "Levi replies that the Mishnah never says she is pure throughout: blood in her menstrual days still makes her a niddah, and the point is only that she does not become a zava.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אין הולד מטהר אלא ימים הראויין להיות בהן זבה גדולה",
+      "en": "In another version Levi says birth purifies only blood seen in days fit for a greater zava, learning this from the verse's words 'many days'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "התם כתיבי",
+      "en": "Abba Shaul in Rav's name says even days fit only for a lesser zava are included, since the verse also says plain 'days'.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "יש מקשה מאה וחמשים יום",
+      "en": "A baraita gives Rabbi Meir's case of a woman bleeding for 150 days without ever becoming a greater zava, by alternating menstrual days, two ziva days, fifty days of labor-blood and eighty days after a female birth.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמרו לו אם כן יש מקשה כל ימיה",
+      "en": "The Rabbis say that by this logic a woman could avoid being a zava all her life; Rabbi Meir answers that labor-blood protection does not apply to non-viable births.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "יש רואה מאה יום ואין זיבה עולה בהן",
+      "en": "A second baraita gives a 100-day version and teaches that a birth can happen without any blood, against the view that opening of the womb always brings blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דיה חדשה",
+      "en": "Rabbi Yehuda in Rabbi Tarfon's name: bleeding only within a month of the due date is treated as labor-blood, which is lenient in some cases and stringent in others depending on how the days fall across the eighth and ninth months.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב אדא בר אהבה: שמע מינה",
+      "en": "Rav Adda bar Ahava infers that Rabbi Yehuda holds the ninth month itself, once it begins, makes bleeding count as labor-blood.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והא אמר שמואל",
+      "en": "This is challenged from Shmuel, who says a woman gives birth only at 271 to 273 days, which is after the ninth month is complete.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "חסידים הראשונים לא היו משמשין מטותיהן",
+      "en": "The Gemara answers that Shmuel followed the early pious men, who had relations only on Wednesday so that their wives would not give birth early; the explanation continues on 38b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

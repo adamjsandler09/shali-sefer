@@ -1,0 +1,106 @@
+{
+  "ref": "Niddah 48b",
+  "summary": "Continuing on the signs of puberty, the amud first finishes the verses from Ezekiel and shows from 'a man or a woman' that the lower sign alone is enough for a woman. It adds baraitas on how city, village, rich and poor girls develop differently, and then on who may examine a girl: women do, with Rabbi Yehuda and Rabbi Shimon disagreeing about the examined year and agreeing that a woman is trusted only to be stringent.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "איכרפו דדיך — לא הדרת בך",
+      "en": "Ending the Ezekiel verse, the breasts developing and then growing fully did not make Israel reform, so the verse is a rebuke, not a statement on the order of signs.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דכולי עלמא מיהא אתחתון סמכינן, מנלן",
+      "en": "Both sides agree the lower sign decides; Rav Yehuda in Rav's name learns it from 'a man or a woman', so a woman is like a man, who is an adult by the lower sign alone.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "כיון שבא תחתון — שוב אין משגיחין על עליון",
+      "en": "Rabbi Eliezer son of Rabbi Tzadok reports the study hall of Yavne taught that once the lower sign comes, the upper sign no longer matters.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בנות כרכים — תחתון ממהר לבא",
+      "en": "Rabban Shimon ben Gamliel says city girls develop the lower sign first because of bathhouses, and village girls the upper because of grinding, and Rabbi Shimon ben Elazar adds differences between rich and poor girls.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "צד שמאל קודם לצד ימין",
+      "en": "A baraita says the left side develops first, though Rabbi Chanina says he saw it only once, where the right then caught up.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כל הנבדקות נבדקות על פי נשים",
+      "en": "A baraita says girls are examined by women, as Rabbi Eliezer and Rabbi Yishmael did with their wife and mother.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לפני הפרק ולאחר הפרק — נשים בודקות אותן",
+      "en": "Rabbi Yehuda says women examine only before and after the period of eleven to twelve, since uncertain cases are not decided by women, while Rabbi Shimon says even during it, and that a woman is credible only for stringency, as for refusal and chalitza.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "לאחר הפרק, למה לי בדיקה",
+      "en": "The Gemara asks why examination is needed after the period given Rava's presumption, and answers Rava's presumption works for refusal but chalitza still needs an examination.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "קסבר: תוך הפרק כלאחר הפרק",
+      "en": "Rabbi Yehuda treats the period as after the age, so signs count and women cannot decide, and where Rava's presumption applies women may be relied on.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "קסבר: תוך הפרק כלפני הפרק",
+      "en": "Rabbi Shimon treats it as before the age, so the girl is a minor whatever the result, and the examination only prevents hairs from being counted later as a mole.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "האי מאן קתני לה? איבעית אימא: רבי יהודה",
+      "en": "The Gemara asks who the author is of 'a woman is credible to be stringent' and suggests it is Rabbi Yehuda in the period (continued on 49a).",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Women examining a girl in the eleventh-to-twelfth year",
+    "cols": [
+      "Rabbi Yehuda",
+      "Rabbi Shimon"
+    ],
+    "rows": [
+      {
+        "label": "Women may examine during the period",
+        "cells": [
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "label": "How the period is treated",
+        "cells": [
+          "Like after the age of majority",
+          "Like before the age of majority"
+        ]
+      },
+      {
+        "label": "Before and after the period",
+        "cells": [
+          "Women may examine",
+          "Not stated here"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}
