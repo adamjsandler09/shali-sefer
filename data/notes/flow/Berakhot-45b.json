@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 45b",
+  "summary": "The amud keeps testing whether two people who ate together may form an optional zimmun, and identifies Rabbi Yochanan as the one who says they may not. It then covers a diner who stepped out, the need for ten for a zimmun with God's name, whether two should interrupt to join a third, and how to respond to a zimmun and to Grace's blessing 'who builds Jerusalem'. It continues on 46a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "נשים מזמנות לעצמן ועבדים מזמנים לעצמן",
+      "en": "A baraita says women and slaves form a zimmun among themselves, though a hundred women count as only two men; answered that three women are three minds, while the ban on mixed groups of women and slaves is due to promiscuity.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תסתיים דרב דאמר אם רצו לזמן אין מזמנין",
+      "en": "Proof attempt that Rav forbids optional zimmun, since Rav says to call back a diner who left for the market; rejected because that group was obligated from the start.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שנים שאכלו כאחת אחד מהן יוצא בברכת חבירו",
+      "en": "Rabbi Yochanan: of two who ate together one fulfills his duty with the other's blessing, which shows there is no zimmun between them; so he is the one who forbids it, while the Western Sages who allow it heard it from Rav in Eretz Yisrael.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ויצא אחד מהם לשוק קוראין לו",
+      "en": "Rav: if one of three goes out they call him and form a zimmun with him; Abaye: only if he hears and answers; Mar Zutra: this is for three, but for ten he must come back, and the halakha follows Mar Zutra because God's Name needs ten present.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תשעה נראין כעשרה שנים אין נראין כשלשה",
+      "en": "Rav Ashi objects that nine look like ten but two do not look like three, so the opposite seems more logical.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "שנים שאכלו כאחת מצוה ליחלק",
+      "en": "Abaye: two who ate together should separate and each bless for himself, unless one is learned and one is an ignoramus, in which case the learned one blesses and the other fulfills his duty.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה שאכלו כאחת אחד מפסיק לשנים",
+      "en": "Rava: one interrupts his meal to join two for a zimmun but two do not interrupt for one; Rav Pappa's interrupting for his son was beyond the strict law.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הני מילי היכא דאיכא אדם גדול",
+      "en": "Three equals asked whether a zimmun applies only with a great man among them, so they blessed separately; Mareimar said they fulfilled the blessing but not zimmun, which cannot be made retroactively.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בא ומצאן כשהן מברכים מהו אומר אחריהם",
+      "en": "How does a latecomer respond to a zimmun? Rav Zevid says 'blessed and blessed', Rav Pappa says 'amen'; both are right, depending on whether the group said 'let us bless' or 'blessed be'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "העונה אמן אחר ברכותיו הרי זה משובח",
+      "en": "One baraita praises answering amen after one's own blessing and another condemns it; the first refers to 'who builds Jerusalem' and the second to other blessings.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "אביי עני ליה בקלא",
+      "en": "Abaye answered amen aloud so hired workers could stand and go back to work, since 'the good and doing good' is not from the Torah; Rav Ashi whispered so it would not be treated with contempt.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Optional zimmun of two",
+    "cols": ["Rav", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Two who ate together and want a zimmun", "cells": ["May form one (as the Western Sages heard)", "May not form one"] },
+      { "label": "Practice cited by Abaye", "cells": ["Two should separate", "Two should separate"] }
+    ],
+    "ruling": ["Abaye: two separate and each blesses alone", "Abaye: two separate and each blesses alone"]
+  }
+}

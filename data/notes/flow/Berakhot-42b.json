@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 42b",
+  "summary": "The amud finishes the Mishnah on wine during and after a meal and explains that a single wine blessing covering later cups applies on Shabbat, festivals and similar occasions when the meal is based on wine. It raises two unresolved questions: whether wine drunk during the meal exempts wine after it, and what exactly Beit Shammai disagree about. It then asks whether sitting, not only reclining, makes a group's meal joint, and a story of Rav's students begins an inquiry that continues on 43a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בא להם יין בתוך המזון כל אחד ואחד מברך לעצמו",
+      "en": "Mishnah: wine brought during a meal is blessed by each person; wine after the meal is blessed by one for all, who also says the blessing over incense.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא בשבתות וימים טובים",
+      "en": "Rabbi Yochanan: one blessing on wine before the meal covers wine after it only on Shabbat and festivals, when one bases the meal on wine; otherwise each cup needs its own blessing. Rabbi Yehoshua ben Levi adds leaving the bathhouse and bloodletting.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "איקלע לבי רבא בחול",
+      "en": "Rabba bar Mari praised Rava for blessing again after the meal on a weekday, and Abaye blessed each cup on a festival because he had not originally intended to drink more.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "בא להם יין בתוך המזון מהו שיפטור את היין שלאחר המזון",
+      "en": "Does wine drunk during the meal, to moisten the food, exempt wine drunk after the meal for its own sake?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רב אמר פוטר ורב כהנא אמר אינו פוטר",
+      "en": "Rav and Rav Nachman say it exempts; Rav Kahana, Rav Sheshet and Rav Huna with Rav Yehuda say it does not; Rav Nachman reads the Mishnah as two separate cases.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים אף לא מעשה קדרה",
+      "en": "Mishnah recalled: bread exempts appetizers but not the reverse, and Beit Shammai say appetizers do not even exempt a cooked dish.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בית שמאי ארישא פליגי או דילמא אסיפא פליגי",
+      "en": "Do Beit Shammai disagree with the first clause (bread does not even exempt a cooked dish) or with the last (appetizers do not exempt a cooked dish)? The question stays unresolved (teiku).",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "היו יושבין כל אחד ואחד",
+      "en": "Mishnah: if they sat each blesses for himself, if they reclined one blesses for all.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ישבו לאכול אף על פי שכל אחד ואחד אוכל מככרו",
+      "en": "A baraita says that if they sat to eat, one blesses for all even though each has his own loaf, so sitting seems enough without reclining.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כגון דאמרי ניזיל וניכול לחמא בדוך פלן",
+      "en": "Rav Nachman bar Yitzchak: the travelers in the baraita are those who agreed to eat in a particular place.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "כי נח נפשיה דרב אזול תלמידיה בתריה",
+      "en": "After Rav's burial, his students ate by the river and wondered whether agreeing on a place counts as reclining; Rav Adda bar Ahava then stood up, a story that continues on 43a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Does wine during the meal exempt wine after it",
+    "cols": ["Exempts", "Does not exempt"],
+    "rows": [
+      { "label": "Who holds it", "cells": ["Rav, Rav Nachman", "Rav Kahana, Rav Sheshet, Rav Huna, Rav Yehuda, Rav's students"] },
+      { "label": "Reason", "cells": ["All drinking is the same", "Wine in the meal moistens food; wine after it is for drinking"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

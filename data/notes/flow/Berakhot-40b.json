@@ -1,0 +1,88 @@
+{
+  "ref": "Berakhot 40b",
+  "summary": "The amud finishes the rule for 'ha'etz' (only where the branch stays and bears again) and asks whether 'shehakol' covers even bread and wine. Rav Huna says no and Rabbi Yochanan says yes, and the Gemara tests this against Rabbi Meir and Rabbi Yosei on altered blessing formulas. It then discusses Binyamin the shepherd's Aramaic blessing and whether a blessing must mention God's name or sovereignty, and starts the next Mishnah on shehakol foods, ending on the meaning of 'novelot', which continues on 41a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "היכא דכי שקלת ליה לפירי ליתיה לגווזא",
+      "en": "Where the branch does not remain and fruit again after the fruit is taken, the blessing is 'ha'adama', not 'ha'etz'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רב הונא אמר חוץ מן הפת ומן היין",
+      "en": "Rav Huna: 'shehakol' fulfills one's duty after the fact for everything except bread and wine; Rabbi Yochanan: even those.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ראה פת ואמר כמה נאה פת זו",
+      "en": "A baraita tests this: Rabbi Meir says a different praise over bread or a fig is valid, while Rabbi Yosei says deviating from the Sages' wording is not; the Gemara tries to match Rav Huna to Rabbi Yosei and Rabbi Yochanan to Rabbi Meir.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "עד כאן לא קאמר רבי מאיר התם",
+      "en": "Not so: Rabbi Meir validates it only if bread is named, which agrees with Rav Huna; and Rabbi Yosei invalidates only a blessing the Sages never set up, so Rabbi Yochanan agrees with him on 'shehakol'.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "בנימין רעיא כרך ריפתא ואמר",
+      "en": "Binyamin the shepherd said in Aramaic 'blessed is the All-Merciful, master of this bread', and Rav says he fulfilled his duty; this means only the first blessing of Grace, and it teaches that another language and even a changed formula are acceptable after the fact.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כל ברכה שאין בה הזכרת השם אינה ברכה",
+      "en": "Rav says a blessing without God's name is no blessing; Rabbi Yochanan says it needs God's sovereignty as well (malchut).",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לא עברתי מלברכך ולא שכחתי מלהזכיר שמך עליו",
+      "en": "Abaye backs Rav from the tithe confession, where 'I did not forget' means mentioning God's name and no baraita mentions malchut; Rabbi Yochanan reads the phrase as including both name and sovereignty.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ועל דבר שאין גדולו מן הארץ אומר שהכל",
+      "en": "Mishnah: over food that does not grow from the ground, and over vinegar, spoiled dates (novelot) and locusts, one says 'shehakol'; Rabbi Yehuda: nothing that comes from a curse needs a blessing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היו לפניו מינין הרבה",
+      "en": "If many foods are before him, Rabbi Yehuda says he blesses first over one of the seven species, and the Rabbis say whichever he wishes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "על החלב ועל הביצים ועל הגבינה אומר שהכל",
+      "en": "Baraita: meat, fish, milk, eggs, cheese, spoiled food, salt, brine, truffles and mushrooms all take 'shehakol'; truffles and mushrooms grow in the ground but draw no nourishment from it, so the baraita is read 'does not draw sustenance'.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "ועל הנובלות מאי נובלות",
+      "en": "What are novelot? Rabbi Zeira and Rabbi Il'a differ: dates burned early by the sun, or dates fallen from the wind.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "בשלמא למאן דאמר בושלי כמרא היינו דקרי ליה מין קללה",
+      "en": "If novelot are fallen dates, why call them a curse, or why bless them with 'shehakol'? Answered that Rabbi Yehuda's remark refers only to vinegar and locusts; the question continues into 41a through the Mishnah on demai.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Shehakol over bread and wine",
+    "cols": ["Rav Huna", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Shehakol over bread or wine, after the fact", "cells": ["Not valid", "Valid"] },
+      { "label": "Matching tannaitic view (Gemara's attempt)", "cells": ["Rabbi Yosei", "Rabbi Meir"] },
+      { "label": "After the Gemara's rejection", "cells": ["Rabbi Meir validates only if bread is named", "Rabbi Yosei invalidates only an unfixed blessing"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

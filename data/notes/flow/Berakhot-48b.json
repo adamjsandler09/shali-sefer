@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 48b",
+  "summary": "The amud finishes the rule that one needs an olive-bulk of grain to lead Grace for others, then sets out the history and order of the four blessings of Grace after Meals, with the Shabbat addition and a dispute over where to mention it. It gives the Torah sources for Grace after meals and for blessings before eating and over the Torah, and begins a baraita on what must be mentioned in the blessings, continuing on 49a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אכל עלה ירק ושתה כוס של יין מצטרף",
+      "en": "Rava: one who ate a vegetable leaf and drank a cup of wine joins the diners, but cannot lead them without an olive-bulk of grain.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משה תקן לישראל ברכת הזן",
+      "en": "Rav Nachman: Moses instituted 'who feeds' at the manna, Joshua the land blessing, David and Solomon 'who builds Jerusalem', and 'good and doing good' was instituted at Yavne for the slain of Beitar, thanking God that they did not decay and were buried.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ובשבת מתחיל בנחמה ומסיים בנחמה",
+      "en": "Baraita: the order of Grace is four blessings; on Shabbat the third starts and ends with consolation with the day's holiness in the middle. Rabbi Eliezer allows mentioning Shabbat in the consolation, the land or the Yavne blessing; the Rabbis only in consolation.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "חכמים היינו תנא קמא איכא בינייהו דיעבד",
+      "en": "The Rabbis seem the same as the first tanna; the difference lies in the case after the fact, if Shabbat was mentioned in another blessing.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מנין לברכת המזון מן התורה שנאמר ואכלת ושבעת וברכת",
+      "en": "Tosefta: Grace is from the Torah through 'you shall eat, be satisfied and bless': 'bless' is 'who feeds', 'the Lord your God' is the zimmun, 'the land' is the land blessing, 'good' is 'who builds Jerusalem', and 'He gave you' is 'good and doing good'; a blessing before eating follows a fortiori.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי אומר אינו צריך",
+      "en": "Rabbi Yehuda HaNasi differs: zimmun comes from 'praise God with me', 'good and doing good' was set at Yavne, and the blessing before food comes from 'that He gave you', from the moment God gave it.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "וברך את לחמך ואת מימיך",
+      "en": "Rabbi Yitzchak reads 'and He will bless your bread' as 'and you will bless', a blessing before eating; Rabbi Natan cites Samuel blessing the sacrifice before the people ate.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "וכל כך למה לפי שהנשים דברניות הן",
+      "en": "Why did the maidens talk to Saul so long? Because women are talkative; Shmuel says to gaze at Saul's beauty; Rabbi Yochanan says God delayed so that no kingdom overlaps another even by a hair.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "ברכת התורה מנין אמר רבי ישמעאל קל וחומר",
+      "en": "Blessing over the Torah: Rabbi Yishmael says it follows a fortiori from food, and his student says the same word 'give' links the land and the Torah; Rabbi Meir adds that one blesses over bad as well as good.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה בן בתירא אומר אינו צריך",
+      "en": "Rabbi Yehuda ben Beteira reads 'tova' as the Torah and 'hatova' as the rebuilding of Jerusalem.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "כל שלא אמר ארץ חמדה טובה ורחבה",
+      "en": "Baraita on what Grace must mention: Rabbi Eliezer demands 'a desirable, good and spacious land' and the Davidic kingdom; Nachum the Elder the covenant, Rabbi Yosei the Torah, and Pelimu the covenant before the Torah, which continues on 49a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Where to mention Shabbat in Grace",
+    "cols": ["Rabbi Eliezer", "The Rabbis"],
+    "rows": [
+      { "label": "Consolation blessing (Who builds Jerusalem)", "cells": ["May mention Shabbat there", "May mention Shabbat there"] },
+      { "label": "Land blessing or Yavne blessing", "cells": ["May mention Shabbat there", "May not"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

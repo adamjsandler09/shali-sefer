@@ -1,0 +1,69 @@
+{
+  "ref": "Berakhot 39b",
+  "summary": "The amud settles how to break bread: Rava holds one blesses over the whole loaf and then breaks it, and the halakha follows him. It then takes up whether to bless over a whole loaf or a piece, comparing Rav Huna and Rabbi Yochanan to a dispute about teruma from onions, and finally gathers rules about breaking bread on Pesach and Shabbat and using the eiruv bread. It continues on 40a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אלא אמר רבא מברך ואחר כך בוצע",
+      "en": "Rava: one blesses over the whole loaf and only then breaks it. The Neharde'a Sages followed Rabbi Chiyya (finishing the blessing as the bread is broken) but the halakha follows Rava.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הביאו לפניהם פתיתין ושלמין",
+      "en": "If pieces and whole loaves are set out, Rav Huna says one may bless over the pieces and exempt the whole loaves; Rabbi Yochanan says a whole loaf is the best way. Everyone agrees that a piece of wheat is blessed over before a whole loaf of barley.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תורמין בצל קטן שלם אבל לא חצי בצל גדול",
+      "en": "Rabbi Yirmeya bar Abba compares this to the dispute over teruma from onions: the Tanna Kamma prefers a whole small onion, Rabbi Yehuda half of a large one, apparently on whether significance or wholeness takes precedence.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "היכא דאיכא כהן כולי עלמא לא פליגי",
+      "en": "Rejected: where a Kohen is present all agree to separate from the best; they differ only where there is no Kohen, on whether to take the best or what will last.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "וירא שמים יוצא ידי שניהן",
+      "en": "Rav Nachman bar Yitzchak: a God-fearing person satisfies both views by putting the piece inside the whole loaf and breaking them together, as Mar son of Ravina did; a tanna's baraita says the same, earning praise as one who made peace.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הכל מודים בפסח שמניח פרוסה בתוך שלמה",
+      "en": "Rav Pappa: on Pesach all agree one places the piece inside the whole matza, as 'bread of affliction' is the bread of the poor, eaten in pieces.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ובשבת חייב אדם לבצוע על שתי ככרות",
+      "en": "Rabbi Abba: on Shabbat one must break bread over two loaves, since the Torah says 'twice as much bread'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חזינא ליה לרב כהנא דנקיט תרתי ובצע חדא",
+      "en": "Rav Ashi saw Rav Kahana take two loaves and break one, and Rabbi Zeira break one large piece for the whole meal; this does not look gluttonous, since on Shabbat it is done to honor the mitzva.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ריפתא דערובא מברכין עליה המוציא",
+      "en": "Rav Ami and Rav Asi would use the bread of the eiruv for the Shabbat meal, since one mitzva was already done with it, so they would do another.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing over whole loaf or piece",
+    "cols": ["Rav Huna", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Pieces and whole loaves both present", "cells": ["Bless over the pieces; this exempts the whole", "A whole loaf is the best way"] },
+      { "label": "Piece of wheat and whole barley loaf", "cells": ["Bless the wheat piece", "Bless the wheat piece (all agree)"] }
+    ],
+    "ruling": ["Not decided; a God-fearing person fulfills both", "Not decided; a God-fearing person fulfills both"]
+  }
+}

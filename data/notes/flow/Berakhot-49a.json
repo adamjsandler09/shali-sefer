@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 49a",
+  "summary": "The amud finishes what Grace after Meals must mention (thanks, covenant, Torah, the Davidic kingdom) and which endings are wrong, then asks whether the blessing 'good and doing good' needs God's sovereignty. It discusses whether a blessing may end with two themes, how the third blessing should end, and what to say if one forgot Shabbat, a festival or the New Moon. It ends on a story of Rav Nachman forgetting Shabbat, continuing on 49b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וזו נתנה בשלש עשרה בריתות",
+      "en": "Pelimu's baraita ends: the covenant of circumcision was given with thirteen covenants; Rabbi Abba adds that thanks must be said at the beginning and end of the thanksgiving blessing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרי זה בור",
+      "en": "One who closes the land blessing with 'who bequeaths lands' or the Jerusalem blessing with 'who redeems Israel' is an ignoramus, and one who omits covenant, Torah and the Davidic kingdom has not fulfilled his duty, as Rabbi Il'a also says in Rabbi Yehuda HaNasi's name.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "פליגי בה אבא יוסי בן דוסתאי ורבנן",
+      "en": "Does 'good and doing good' need God's sovereignty? One side says yes, since it is rabbinic and independent; the other says no, since it is from the Torah and continues the earlier blessings.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מושיע ישראל אין בונה ירושלים לא",
+      "en": "Rabbi Yosei son of Rabbi Yehuda says to end the Jerusalem blessing with 'who redeems Israel'; the Gemara corrects this to 'also' 'who redeems Israel'.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "גבורתא למחתם בתרתי",
+      "en": "Rav Chisda mocks Rabba bar Rav Huna for ending with two themes, since Rabbi Yehuda HaNasi says one may not close a blessing with two.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "איתיביה לוי לרבי על הארץ ועל המזון",
+      "en": "Levi objects with 'for the land and for the food', 'for the land and for the fruits', and 'who sanctifies Israel and the seasons'; Rabbi answers that each is one theme (the land that produces food), except for Shabbat with a festival.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לפי שאין עושין מצות חבילות חבילות",
+      "en": "The reason one does not end a blessing with two themes: mitzvot are not done in bundles.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאי הוי עלה",
+      "en": "What is the ruling for ending the Jerusalem blessing? Rav Sheshet: end according to the opening, 'compassion on Israel' with 'who redeems Israel' and 'compassion on Jerusalem' with 'builds Jerusalem'; Rav Nachman: always 'builds Jerusalem'.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ברכת מזונא לא גמירנא ותנויי מתנינא",
+      "en": "Rav Chisda admits that Rav Sheshet was angry with him for omitting covenant, Torah and kingdom, relying on Rav that these may be omitted since they do not apply to women and slaves; Rabbi Zeira says he abandoned many tannaim and amoraim for Rav.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הטוב והמטיב צריכה מלכות",
+      "en": "Rabba bar bar Chana for Rabbi Yochanan: 'good and doing good' needs sovereignty; Rabbi Zeira says it means two mentions, one for itself and one for the Jerusalem blessing, and Rav Pappa says two besides its own.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "טעה ולא הזכיר של שבת אומר",
+      "en": "Rav Giddel, in Rav's name: one who forgot Shabbat says 'who gave Shabbatot for rest... who sanctifies the Shabbat'; for a festival, 'who gave festivals... who sanctifies Israel and the seasons'; and for the New Moon, 'who gave the New Moons for commemoration'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גידל בר מניומי הוה קאי קמיה דרב נחמן",
+      "en": "Giddel bar Manyumi stood before Rav Nachman when he forgot Shabbat in Grace, a story that continues on 49b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Ending the Jerusalem blessing",
+    "cols": ["Rav Sheshet", "Rav Nachman"],
+    "rows": [
+      { "label": "Opened with 'compassion on Israel'", "cells": ["End with 'who redeems Israel'", "End with 'builds Jerusalem'"] },
+      { "label": "Opened with 'compassion on Jerusalem'", "cells": ["End with 'builds Jerusalem'", "End with 'builds Jerusalem'"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

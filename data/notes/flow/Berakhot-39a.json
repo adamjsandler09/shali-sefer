@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 39a",
+  "summary": "The amud finishes the salted-olive question (a medium olive keeps its measure even without the pit), then tests the boiled-vegetable dispute against the story of Bar Kappara's two students, where the order of blessings was at issue. It goes on to blessings over cut turnips, floured dishes and the water of boiled vegetables, and opens a question about blessing over soaked bread, which continues on 39b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מי סברת כזית גדול בעינן",
+      "en": "Answering Rabbi Yirmeya: the measure is a medium olive, and the olive brought to Rabbi Yochanan was large, so it kept its measure even without the pit; the Mishnah's medium olive is the 'aguri', named for the oil stored inside it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "נימא כתנאי דהנהו תרי תלמידי",
+      "en": "Is the boiled-vegetable dispute the same as a tannaitic one? Two students sat before Bar Kappara with cooked cabbage, plums and pullets; one hurried to bless the pullets and the other mocked him, and Bar Kappara was angry at both, and they did not live out the year.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מאי לאו בהא קא מיפלגי",
+      "en": "Proposal: they differ on boiled vegetables; one holds both take 'shehakol' so the preferred food goes first, the other holds vegetables take 'ha'adama', which is more specific and goes first.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא דכולי עלמא שלקות ופרגיות",
+      "en": "Rejected: both agree both take 'shehakol'; they differ on whether the preferred food or the nourishing cabbage takes precedence.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הני גרגלידי דלפתא פרמינהו פרימא רבא",
+      "en": "Rabbi Zeira: Rav Huna said turnip heads cut in large slices take 'ha'adama' and small pieces 'shehakol'; Rav Yehuda said both take 'ha'adama', as the cutting only sweetens them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תבשילא דסלקא דלא מפשו בה קמחא",
+      "en": "Rav Kahana first distinguished a beet dish (ha'adama) from a floured turnip dish (mezonot), then retracted: both take 'ha'adama', since the flour only binds the dish.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תבשיל של תרדין יפה ללב",
+      "en": "Rav Chisda: a dish of beets is good for the heart, eyes and intestines; Abaye adds, only when it bubbles on the stove.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי רב פפא מיא דשיבתא מאי",
+      "en": "Rav Pappa: water of boiled beets, turnips or any vegetable has the status of the vegetable. What of dill water: is dill added for flavor or just to remove scum?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תא שמע השבת משנתנה טעם בקדירה",
+      "en": "Proof from the Mishnah: dill that has given its flavor to the pot is no longer teruma food, showing dill is used to sweeten taste, so its water counts as flavored food.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "פת צנומה בקערה מברכין עליה המוציא",
+      "en": "Rav Chiyya bar Ashi: over dried bread soaking in a bowl one says hamotzi, which disagrees with Rabbi Chiyya's rule that the blessing must end together with the bread being broken.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי שנא צנומה דלא משום דכי כליא ברכה",
+      "en": "Rava objects: even for a whole loaf the blessing ends when the bread is already cut, so dried bread is no different; the amud ends here.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

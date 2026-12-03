@@ -1,0 +1,76 @@
+{
+  "ref": "Berakhot 41a",
+  "summary": "The amud closes the question of 'novelot' and then explains the Mishnah's dispute about which food to bless first when several are before one: Ulla limits it to foods with the same blessing, while others apply it more broadly, and the verse describing Eretz Yisrael's seven species sets the order. A baraita about a radish and an olive tests this, and the list in that verse is then tied to halakhic measures, a discussion that continues on 41b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אלא למאן דאמר בושלי כמרא ניתני אידי ואידי",
+      "en": "If novelot temara in Demai means burned dates, the two Mishnayot should use the same term; this question is left unanswered for that view.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת בשברכותיהן שוות",
+      "en": "Ulla: Rabbi Yehuda (seven species first) and the Rabbis (preferred food first) disagree only when the foods have the same blessing; when blessings differ, all agree to bless each in turn.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "היו לפניו צנון וזית",
+      "en": "A baraita says that with a radish and an olive before him one blesses the radish and exempts the olive, although the blessings differ; this is answered by the radish being the main food, with the olive only to temper it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי הכי אימא סיפא",
+      "en": "Then Rabbi Yehuda's last clause, blessing the olive as a seven-species food, seems to ignore the principle that the main food exempts the secondary; yet another baraita has him say the radish exempts an olive that came for it.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ושני מינין בעלמא שברכותיהן שוות",
+      "en": "The baraita is incomplete: the radish exempts the olive only if the radish is main; otherwise each is blessed, and the dispute between Rabbi Yehuda and the Rabbis concerns two foods with the same blessing.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "פליגי בה רבי אמי ורבי יצחק נפחא",
+      "en": "Rabbi Ami and Rabbi Yitzchak Nappacha differ: one says the dispute applies only to equal blessings; the other says it applies even to different blessings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי ירמיה להקדים",
+      "en": "Rabbi Yirmeya: if the blessings differ, the dispute is only which blessing comes first.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "כל המוקדם בפסוק זה מוקדם לברכה",
+      "en": "Rav Yosef (or Rabbi Yitzchak): a food named earlier in the verse praising Eretz Yisrael ('wheat and barley, vine, fig, pomegranate, olive oil, honey') is blessed first.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "כל הפסוק כולו לשיעורין נאמר",
+      "en": "Rabbi Chanan disagrees and reads the verse as a list of halakhic measures; wheat gives the measure for a person in a leprous house, and barley gives the bone that defiles by contact and carrying.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "גפן כדי רביעית יין לנזיר",
+      "en": "The vine gives the quarter-log for a Nazirite, the fig gives the dried-fig measure for carrying on Shabbat, and the pomegranate begins the measure for household wooden utensils, which continues on 41b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Which food to bless first",
+    "cols": ["Rabbi Yehuda", "The Rabbis"],
+    "rows": [
+      { "label": "Several foods with the same blessing", "cells": ["A seven-species food first", "Whichever he chooses, the preferred one"] },
+      { "label": "Foods with different blessings (Ulla)", "cells": ["Bless each in turn", "Bless each in turn"] },
+      { "label": "Foods with different blessings (other view)", "cells": ["Seven species blessed first", "He chooses the order"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

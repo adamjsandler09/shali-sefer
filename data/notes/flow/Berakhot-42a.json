@@ -1,0 +1,67 @@
+{
+  "ref": "Berakhot 42a",
+  "summary": "The amud finishes explaining why wine is blessed even during a meal, then deals with bread that comes as dessert (pat haba'a bekisnin): when it is treated as real bread and needs Hamotzi and Grace. It asks when one who finished eating may eat again without a new blessing and what marks the end of a meal. It then opens the next Mishnah on how a blessing over wine, appetizers or bread exempts other foods, continuing on 42b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דגורם ברכה לעצמו",
+      "en": "Wine is different from other foods because it causes a blessing of its own: it gets one even on other occasions like kiddush, so bread does not exempt it during a meal.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב הונא אכל תליסר ריפתי בני תלתא תלתא בקבא",
+      "en": "Rav Huna ate thirteen sweet loaves and said no Grace; Rav Nachman called this hunger and ruled that anything substantial enough that others would base a meal on it requires Grace.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פת הבאה בכסנין מברכין עליה המוציא",
+      "en": "Rav Yehuda hears the household blessing Hamotzi over dessert bread, quoting Rabbi Mona that Shmuel ruled thus; Rav Yehuda says Shmuel in fact did not follow Rabbi Mona.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לחמניות מערבין בהן ומברכין עליהן המוציא",
+      "en": "They object that Rav Yehuda himself said in Shmuel's name that wafers count as bread for an eiruv and take Hamotzi; he answers that this is when one bases his meal on them, but not otherwise.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בתר דגמרי סעודתייהו אייתו לקמייהו מידי למיכל",
+      "en": "Rav Pappa ate after the meal ended without a new blessing; asked whether finishing already forbids eating, he says the rule is that it applies once the table is removed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אנן אתכא דריש גלותא סמכינן",
+      "en": "Rava ate food sent after the table was cleared at the Exilarch's, since the guests depend on the Exilarch's table, which is not yet finished; Rabbi Zeira did not eat.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הרגיל בשמן שמן מעכבו",
+      "en": "Rav and Rav Kahana: for those used to oil after a meal, the oil delays the end of the meal; but the halakha is not like these views.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "שלש תכיפות הן תכף לסמיכה שחיטה",
+      "en": "Rav: three things follow each other without a gap: slaughter after laying hands on a sacrifice, the Amida after the blessing of redemption, and Grace after washing the hands; Abaye adds that a blessing comes right after Torah scholars enter a home, proven from Laban and from Potiphar's house.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ברך על היין שלפני המזון פטר את היין שלאחר המזון",
+      "en": "Mishnah: a blessing on wine or appetizers before the meal exempts those after it; bread exempts the appetizers but appetizers do not exempt bread, and Beit Shammai say appetizers do not even exempt a cooked dish.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היו יושבין כל אחד מברך לעצמו",
+      "en": "If they sat to eat, each blesses for himself; if they reclined together, one blesses for all, a rule the Gemara continues on 42b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

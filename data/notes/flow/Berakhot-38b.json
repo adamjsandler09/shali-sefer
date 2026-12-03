@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 38b",
+  "summary": "The amud closes the story of the man who said 'motzi' (he avoided taking sides) and rules that the bread blessing is 'hamotzi'. It then spends most of its length on the blessing over boiled vegetables, comparing the conflicting reports of Rabbi Yochanan's view, and breaks off in a question about the salted olive Rabbi Yochanan ate, which continues on 39a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואיהו דעבד לאפוקי נפשיה מפלוגתא",
+      "en": "Saying 'motzi' would teach nothing new, since all agree it is valid; the man simply wished to avoid taking sides in the dispute. The halakha follows the Rabbis, so one says 'hamotzi'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קתני ירקות דומיא דפת",
+      "en": "The Mishnah pairs vegetables with bread, so as bread keeps its blessing after being changed by fire, boiled vegetables keep 'who creates fruit of the ground', as Rabbenai says in Abaye's name.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרש רב חסדא משום רבינו",
+      "en": "Rav Chisda in the name of Rav: over boiled vegetables say 'ha'adama'; the Eretz Yisrael Sages (Ulla for Rabbi Yochanan) say 'shehakol'. Rav Chisda adds his own middle view: a vegetable normally eaten raw changes to 'shehakol' when boiled, and one not normally eaten raw changes to 'ha'adama'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא כל שתחלתו בורא פרי האדמה שלקו שהכל היכי משכחת לה",
+      "en": "Cabbage, chard and pumpkin fit the second half, but where does the first half occur? Rav Nachman bar Yitzchak: garlic and leeks, which boiling spoils.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "דרש רב נחמן משום רבינו",
+      "en": "Rav Nachman in Shmuel's name also says 'ha'adama' for boiled vegetables, against the Eretz Yisrael Sages; he suggests this is a tannaitic dispute (Rabbi Meir and Rabbi Yosei on boiled matza).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ולא היא דכולי עלמא שלקות מברכין עליהן",
+      "en": "Rejected: everyone says 'ha'adama' for boiled vegetables; Rabbi Yosei disqualified boiled matza only because it lacks the taste of matza.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "רבי חייא בר אבא אמר רבי יוחנן",
+      "en": "Two reports of Rabbi Yochanan conflict: Rabbi Chiyya bar Abba says 'ha'adama', Rabbi Binyamin bar Yefet says 'shehakol'; Ulla followed the latter. Rabbi Zeira trusts Rabbi Chiyya, as he was more careful and reviewed his learning.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "דההוא תורמסא דשלקי ליה שבע זמנין",
+      "en": "Proof for 'ha'adama': Rabbi Yochanan ruled that lupin boiled seven times takes 'ha'adama'.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "אני ראיתי את רבי יוחנן שאכל זית מליח",
+      "en": "Further proof: Rabbi Chiyya saw Rabbi Yochanan bless before and after a salted olive, which implies boiled items keep their original blessing. The Gemara answers that the after-blessing could be 'who creates many living things'.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ירקות שאדם יוצא בהן ידי חובתו בפסח",
+      "en": "Rabbi Yitzchak bar Shmuel objects from a baraita that boiled bitter herbs do not fulfill the mitzva on Pesach; answered that bitter herbs require the taste of maror, which boiling removes.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "רבי יוחנן היכי מברך על זית מליח",
+      "en": "Rabbi Yirmeya asks Rabbi Zeira how Rabbi Yochanan could bless over a salted olive after removing the pit, a question that continues on 39a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing over boiled vegetables",
+    "cols": ["Rav, Shmuel, Rabbi Chiyya bar Abba", "Ulla / Rabbi Binyamin bar Yefet", "Rav Chisda (own view)"],
+    "rows": [
+      { "label": "Boiled vegetable", "cells": ["Ha'adama", "Shehakol", "Depends on the vegetable"] },
+      { "label": "Normally eaten raw", "cells": ["Ha'adama", "Shehakol", "Shehakol once boiled"] },
+      { "label": "Not eaten raw", "cells": ["Ha'adama", "Shehakol", "Ha'adama once boiled"] }
+    ],
+    "ruling": ["Supported by the proofs here", "Said to be a mistaken tradition", "Not decided"]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 40a",
+  "summary": "The amud asks what counts as an interruption between the bread blessing and eating, then moves through a run of health advice (salt, water, lentils, mustard, small fish, black cumin). It returns to the Mishnah's blessings: Rabbi Yehuda's 'various kinds of herbs' is not the halakha, and a general blessing covers a specific food after the fact but not the reverse. The Gemara explains the Mishnah through Rabbi Yehuda's view that the tree depends on the earth and that wheat is a tree, continuing on 40b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "טול ברוך טול ברוך אינו צריך לברך",
+      "en": "Rav, Rabbi Yochanan and Rav Sheshet disagree about what counts as an interruption after the bread blessing before eating: asking for salt or relish, or telling someone to feed the oxen.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין הבוצע רשאי לבצוע עד שיביאו מלח",
+      "en": "Rava bar Shmuel in Rabbi Chiyya's name: one may not break bread until salt or relish is set before everyone; he himself broke at once in the Exilarch's house since fine bread needs no salt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מי רגלים כלים אלא בישיבה",
+      "en": "Urine fully leaves the body only when sitting; on loose soil even standing is fine, otherwise stand on high ground and urinate down a slope.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחר כל אכילתך אכול מלח",
+      "en": "Health advice, also in baraitot: after eating take salt and after drinking take water to avoid harm, bad breath by day and diphtheria by night.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המקפה אכילתו במים אינו בא לידי חולי מעים",
+      "en": "One who drinks plenty of water with his food avoids intestinal illness, a jug for each loaf according to Rav Chisda.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרגיל בעדשים אחת לשלשים יום",
+      "en": "Rabbi Yochanan: lentils (or mustard) once in thirty days protects the household, but not daily, since lentils cause bad breath and mustard weakens the heart; Rav says small fish prevent intestinal illness.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרגיל בקצח אינו בא לידי כאב לב",
+      "en": "Black cumin is good for the heart, yet Rabban Shimon ben Gamliel calls it deadly; resolved: its taste helps and its smell harms, so Rabbi Yirmeya's mother stuck it to his bread and peeled it off.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר בורא מיני דשאים",
+      "en": "Rabbi Yehuda's 'various kinds of herbs' is not the halakha; his reason is the verse 'blessed be the Lord day by day', teaching a fitting blessing for each kind of food.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מלא מחזיק ריקן אינו מחזיק",
+      "en": "Aggadah: a person's vessel holds what is poured in when empty, but God's gifts of knowledge stay only with one already full, as the verse 'shamo'a tishma' hints.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בירך על פירות האילן בורא פרי האדמה יצא",
+      "en": "Mishnah: one who said ha'adama over tree fruit has fulfilled his duty; ha'etz over ground produce has not; shehakol over anything is valid.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא דעיקר אילן ארעא היא",
+      "en": "Who holds that the tree is essentially ground? Rav Nachman bar Yitzchak: Rabbi Yehuda, who holds that one reads the bikkurim passage even if the tree was cut down.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "לא נצרכה אלא לרבי יהודה דאמר חטה מין אילן היא",
+      "en": "The clause that ha'etz fails over ground produce is needed only for Rabbi Yehuda, who says wheat was Adam's tree; one might have thought ha'etz suits wheat, so the Mishnah teaches ha'etz applies only where the branch stays and fruits again.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "What interrupts the bread blessing",
+    "cols": ["Rav", "Rabbi Yochanan", "Rav Sheshet"],
+    "rows": [
+      { "label": "Bring salt or relish", "cells": ["Interrupts", "Does not interrupt", "Does not interrupt (inferred)"] },
+      { "label": "Mix food for the oxen", "cells": ["Not stated", "Interrupts", "Does not interrupt"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

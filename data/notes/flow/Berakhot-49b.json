@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 49b",
+  "summary": "The amud finishes the case of one who forgot a special day in Grace: he returns to the beginning if he already began 'good and doing good', and Rav Nachman explains why Grace differs from the Amida for the New Moon. It then explains the Mishnah's dispute over the zimmun minimum (olive or egg) against a contradictory Mishnah on returning with sanctified meat, and opens the Mishnah on the wording of the zimmun for groups of different sizes, with Shmuel's rule not to exclude oneself, continuing on 50a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "טעה חוזר לראש",
+      "en": "Rav Nachman returned to the beginning of Grace after forgetting, since Rabbi Sheila says in Rav's name that one who erred returns to the start.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא אמר רב הונא אמר רב טעה אומר ברוך שנתן",
+      "en": "But Rav Huna says in Rav's name that one says 'who gave'; answered that the short formula applies only before he began 'good and doing good'.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "טעה ולא הזכיר של ראש חדש בתפלה מחזירין אותו",
+      "en": "Shmuel: forgetting the New Moon in the Amida requires returning, but in Grace it does not, since Grace is not a full obligation, as eating is optional.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה שבתות וימים טובים דלא סגי דלא אכיל",
+      "en": "On Shabbat and festivals one cannot avoid eating, so one returns to the beginning, which is consistent with Rabbi Sheila's rule.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "למימרא דרבי מאיר חשיב ליה כזית ורבי יהודה כביצה",
+      "en": "In our Mishnah Rabbi Meir takes an olive-bulk and Rabbi Yehuda an egg-bulk, yet in the Mishnah on carrying sanctified meat out of Jerusalem Rabbi Meir says an egg and Rabbi Yehuda an olive.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מוחלפת השיטה אביי אמר לעולם לא תיפוך",
+      "en": "Rabbi Yochanan says the opinions are reversed in one source; Abaye says no, since here they differ on the verse 'eat and be satisfied' (olive for eating, egg for eating with satisfaction).",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "חזרתו כטומאתו",
+      "en": "There they differ on reasoning: Rabbi Meir likens returning to impurity (egg-bulk) and Rabbi Yehuda likens it to the prohibition (olive-bulk).",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כיצד מזמנין בשלשה אומר נברך",
+      "en": "Mishnah: with three the leader says 'let us bless', with three and himself 'bless'; ten adds 'our God', a hundred 'the Lord our God', a thousand 'the God of Israel', and ten thousand 'God of Hosts who sits on the cherubim'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כענין שהוא מברך כך עונים אחריו",
+      "en": "The others answer in the same words as the leader; Rabbi Yosei HaGelili says the formula follows the size of the crowd, Rabbi Akiva says as in synagogue one says 'bless the Lord', and Rabbi Yishmael says 'the blessed Lord'.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לעולם אל יוציא אדם את עצמו מן הכלל",
+      "en": "Shmuel: one should never exclude himself from the community.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בשלשה והוא אומר ברכו",
+      "en": "The Mishnah says the leader says 'bless' (without himself), which seems to exclude him; the Gemara begins to reinterpret the Mishnah, continuing on 50a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Minimum eaten to join a zimmun",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Zimmun (Abaye's reading)", "cells": ["Olive-bulk ('you shall eat')", "Egg-bulk ('eat and be satisfied')"] },
+      { "label": "Returning for sanctified meat", "cells": ["Egg-bulk (like impurity)", "Olive-bulk (like the prohibition)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

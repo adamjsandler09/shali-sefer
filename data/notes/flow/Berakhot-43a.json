@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 43a",
+  "summary": "The amud continues from 42b: a visiting elder resolves the sitting-versus-reclining contradiction (agreeing on a place counts as reclining). It then asks whether reclining matters for wine as it does for bread, explains why one blesses for all after the meal but not during it, and why the one who washed first also blesses over incense. It ends with the blessing over scents and oils, continuing on 43b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כיון דאמרי ניזיל וניכול לחמא בדוך פלן כהסבו דמי",
+      "en": "Continuing from 42b: Rav Adda bar Ahava tears his garment in grief, and an elder resolves the contradiction for Rav's students: agreeing to eat in a named place counts as reclining.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רב לא שנו אלא פת דבעי הסבה",
+      "en": "Rav: reclining matters only for bread, and not for wine; Rabbi Yochanan: reclining also matters for wine (a second version says Rav means reclining does not help wine).",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כיצד סדר הסבה אורחין נכנסין ויושבין",
+      "en": "A Tosefta describes the order of a reclining meal: guests who sit first bless wine each for himself, but after they recline one blesses for all, which strains both versions of Rav.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שאני אורחין דדעתייהו למיעקר",
+      "en": "First version: guests are different since they intend to leave the hall and go in to dine; second version: since reclining works for bread, it works for wine as well.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מפני מה אמרו בא להם יין בתוך המזון",
+      "en": "Ben Zoma explains why each blesses wine himself during the meal but one blesses for all after it: during eating the throat is not free, so waiting for others would burden them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מדקתני והוא אומר על המוגמר מכלל דאיכא עדיף מיניה",
+      "en": "Why does the one who blessed the wine also bless the incense, since the wording implies someone has priority? The Gemara: he washed his hands first after the meal.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "הנוטל ידיו תחלה באחרונה הוא מזומן לברכה",
+      "en": "Supporting Rav, who says the first to wash after the meal is designated to bless; Rabbi Yehuda HaNasi told Rav to wash his hands first and Rabbi Chiyya explained that this meant he would lead Grace.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאימתי מברכין על הריח משתעלה תמרתו",
+      "en": "When does one bless over incense? When its smoke rises; Rava bar Yirmeya compares this to blessing Hamotzi before actually eating.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המוגמרות מברכין עליהן בורא עצי בשמים",
+      "en": "All incense takes 'creates fragrant trees' except musk, from an animal, which takes 'creates various spices'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין מברכין בורא עצי בשמים אלא על אפרסמון של בית רבי",
+      "en": "A baraita limits that blessing to balsam of Rabbi's house, Caesar's house and myrtle, a conclusive refutation of the broad rule.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "האי משחא דאפרסמון מאי מברכין עלויה",
+      "en": "Balsam oil: Rav Yehuda says 'creates the oil of our land' but Rabbi Yochanan says 'creates pleasant oil'; Rav Adda and Rav Kahana debate whether pressed or ground spiced oils take 'fragrant trees', with the Neharde'a Sages including even ground oil.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Does reclining help for wine",
+    "cols": ["Rav", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Bread", "cells": ["Reclining is needed", "Reclining is needed"] },
+      { "label": "Wine", "cells": ["Reclining is not needed (or not effective)", "Reclining is needed"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

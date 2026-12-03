@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 44a",
+  "summary": "The amud covers the Mishnah on a primary food exempting a secondary one (salted food with bread), explained through the sweet fruits of Genosar, with a run of exaggerated tales of abundance. It then opens the next Mishnah on after-blessings: Rabban Gamliel, the Rabbis and Rabbi Akiva disagree about what needs three blessings, and the Gemara gives the abridged blessing and how it ends, continuing on 44b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הביאו לפניו מליח תחלה ופת עמו",
+      "en": "Mishnah: if salted food and bread are brought, he blesses the salted food and exempts the bread, since the bread is secondary; the general rule is that one blesses the main food and exempts the secondary.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי איכא מידי דהוי מליח עיקר ופת טפלה",
+      "en": "Is salted food ever primary? Rav Ashi: yes, for those who eat the very sweet fruits of Genosar, who take salty food and bread to temper the sweetness.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כי הוה אזלינן בתריה דרבי יוחנן למיכל פירות גנוסר",
+      "en": "Exaggerated praise of Genosar fruit: Rabbi Yochanan ate huge amounts and swore he had not tasted sustenance, and other Sages ate until they lost their hair or their senses.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עיר אחת היתה לו לינאי המלך בהר המלך",
+      "en": "Tales of abundance: King Yannai's city shipped six hundred thousand bowls of sardines for fig cutters, his tree yielded forty se'a of pigeons a month, and a city of Gufnit had eighty priestly brother pairs married to eighty priestly sister pairs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל סעודה שאין בה מלח אינה סעודה",
+      "en": "Rav: a meal without salt is no meal; Rabbi Yochanan: a meal without a cooked dish with gravy is no meal.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל ענבים ותאנים ורמונים מברך אחריהם שלש ברכות",
+      "en": "Mishnah: Rabban Gamliel says grapes, figs and pomegranates need three blessings after; the Rabbis say one abridged blessing; Rabbi Akiva says even boiled vegetables eaten as one's main food need three; water for thirst takes 'shehakol' (Rabbi Tarfon: 'creates many living things').",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבן גמליאל",
+      "en": "Rabban Gamliel's reason: the verses praising the land's seven fruits are followed by the command to eat, be satisfied and bless, so they are included in that blessing.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ורבנן ארץ הפסיק הענין",
+      "en": "The Rabbis say the word 'land' breaks off the topic, so the blessing refers only to bread; the reply is that Rabban Gamliel needs that verse to exclude chewing raw wheat.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל שהוא מחמשת המינין בתחלה מברך עליו בורא מיני מזונות",
+      "en": "Rabbi Chanina: from the five grains one says 'various kinds of nourishment' before and one abridged blessing after; Rabbi Yehoshua ben Levi: from the seven species one says 'fruit of the tree' before and one abridged blessing after.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי ניהו ברכה אחת מעין שלש",
+      "en": "Rav Dimi gives the text of the abridged blessing: for the tree and its fruit, the produce of the field, the good land, mercy on Israel, Jerusalem, the Temple and altar, and rebuilding Jerusalem; for the five grains it says 'for the nourishment and sustenance'.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "מיחתם במאי חתים",
+      "en": "How does it conclude? Rav Chisda says 'for the land and for its fruits' and Rabbi Yochanan 'for the land and for the fruits'; Rav Amram says one is for Babylonia and one for Eretz Yisrael.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "אינהו אכלי ואנן מברכין",
+      "en": "Rav Nachman bar Yitzchak objects that Babylonians should not bless over Eretz Yisrael's fruits as if eating them, so the two opinions are reversed.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "After-blessing for fruit and vegetables",
+    "cols": ["Rabban Gamliel", "The Rabbis", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Grapes, figs, pomegranates", "cells": ["Three blessings", "One abridged blessing", "Three blessings (inferred)"] },
+      { "label": "Boiled vegetables as main food", "cells": ["Not stated", "Not stated", "Three blessings"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

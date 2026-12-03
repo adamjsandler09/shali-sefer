@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 38a",
+  "summary": "The amud finishes the discussion of which foods count as bread or mezonot and which count as plain 'shehakol' foods: dough of the ground, date honey, pressed dates, and a thick or thin barley mixture. It then turns to the wording of the blessing over bread (hamotzi versus motzi) and begins a story of Rabbi Zeira's reaction to a guest who said it wrongly, which continues on 38b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "האי כובא דארעא מאי מברכין עלויה",
+      "en": "Abaye asks Rav Yosef what blessing goes on 'dough of the ground'; Rav Yosef says it is not bread but merely kneaded dough, so like other cooked grain it takes 'who creates various kinds of nourishment' (Mar Zutra, who based his meal on it, said Hamotzi and Grace).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואדם יוצא בהן ידי חובתו בפסח",
+      "en": "Mar bar Rav Ashi: a person can fulfill the matza obligation on Pesach with these, since they are called 'bread of affliction'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי דובשא דתמרי מברכין עלויה",
+      "en": "Mar bar Rav Ashi: over date honey one says 'shehakol', because it is only moisture that drips from the fruit, not the fruit itself.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דבש תמרים ויין תפוחים וחומץ ספוניות",
+      "en": "He follows the view of Rabbi Yehoshua in the Mishnah on teruma, who exempts a non-priest who drank such fruit liquids from paying the added fifth, treating them as byproducts and not as the fruit; Rabbi Eliezer obligates him.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "טרימא מהו",
+      "en": "A student asks Rava about 'terima'; after Ravina helps Rava realize that pressed dates are meant, Rava recalls Rav Asi that one may press teruma dates into terima, and rules that over such dates one says 'who creates fruit of the tree', since they stay as they were.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שתיתא, רב אמר",
+      "en": "Roasted-barley mixture (shetita): Rav says 'shehakol' and Shmuel says 'various kinds of nourishment'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ולא פליגי הא בעבה הא ברכה",
+      "en": "Rav Chisda: they do not disagree; a thick mixture is made as food (mezonot), a thin one as medicine (shehakol).",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ושוין שבוחשין את השתות בשבת",
+      "en": "Rav Yosef objects from the Mishnah that permits stirring shetita on Shabbat; if it were medicine it would be forbidden. Abaye replies that the Mishnah allows ordinary foods and drinks for healing, since the person intends to eat; the Gemara adds that Rav and Shmuel are still needed to teach that one who intends medicine but enjoys the taste must bless.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מה הוא אומר המוציא לחם מן הארץ",
+      "en": "Baraita: the blessing over bread is 'hamotzi'; Rabbi Nechemya says 'motzi'. Rava explains that 'motzi' is past tense for all, and the dispute is whether 'hamotzi' means 'who brought forth' (Rabbis, from the water from the rock) or 'who brings forth' (Rabbi Nechemya, from Egypt's burdens).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ורבנן ההוא הכי קאמר להו קודשא בריך הוא",
+      "en": "The Rabbis reply that Rabbi Nechemya's verse also means 'who brought you out': God would show them a sign so they would know He is the one who took them out of Egypt.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "משתבחין ליה רבנן לרבי זירא",
+      "en": "The Sages praise a man to Rabbi Zeira as an expert in blessings; when brought bread, he begins 'motzi', and Rabbi Zeira is annoyed, the story continuing on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Wording of the bread blessing",
+    "cols": ["Rabbis", "Rabbi Nechemya"],
+    "rows": [
+      { "label": "Wording", "cells": ["Hamotzi lechem", "Motzi lechem"] },
+      { "label": "Meaning of 'hamotzi'", "cells": ["Who brought forth (past)", "Who brings forth (present)"] }
+    ],
+    "ruling": ["Hamotzi, as the Mishnah states", "Not decided here"]
+  }
+}

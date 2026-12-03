@@ -1,0 +1,76 @@
+{
+  "ref": "Berakhot 46a",
+  "summary": "The amud opens with a story of Rabbi Zeira and Rabbi Abbahu that teaches who breaks bread and who leads Grace: the host breaks and a guest blesses, with a blessing for the host. It then asks where the zimmun blessing ends, Rav Nachman says at 'let us bless' and Rav Sheshet at 'who feeds all', and tests this against baraitot on whether Grace is two and three or three and four blessings. It ends with proofs that 'who is good and does good' is not from the Torah, continuing on 46b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בעל הבית בוצע",
+      "en": "At a feast Rabbi Abbahu made after Rabbi Zeira recovered, Rabbi Zeira says the host breaks bread (Rabbi Yochanan) and that the one who broke bread should bless (Rav Huna of Babylonia).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואיהו כמאן סבירא ליה",
+      "en": "Whom does Rabbi Abbahu follow in asking Rabbi Zeira to lead Grace? He follows Rabbi Yochanan in the name of Rabbi Shimon bar Yochai: the host breaks so he does so generously, and a guest blesses so as to bless the host.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "יהי רצון שלא יבוש בעל הבית בעולם הזה",
+      "en": "The guest's blessing: that the host not be shamed in this world nor humiliated in the next; Rabbi Yehuda HaNasi adds success in his possessions and no rule of Satan or thought of sin over them.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "עד היכן ברכת הזמון",
+      "en": "Where does the zimmun blessing extend? Rav Nachman says to 'let us bless'; Rav Sheshet says to the end of 'who feeds all'.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ברכת המזון שנים ושלשה",
+      "en": "The Gemara tries to link this to two baraitot, one saying Grace is two and three blessings and another three and four, with the assumption that everyone agrees 'good and doing good' is rabbinic.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "רב נחמן מתרץ לטעמיה ורב ששת מתרץ לטעמיה",
+      "en": "Rejected: each Amora can explain the baraitot by his own view without a tannaitic dispute.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הכא בברכת פועלים עסקינן",
+      "en": "Rav Nachman: the 'two and three' baraita is about laborers, who may start with 'who feeds' and include 'builds Jerusalem' in the land blessing.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "קסבר הטוב והמטיב דאורייתא היא",
+      "en": "Rav Sheshet: the 'three and four' baraita holds 'good and doing good' to be from the Torah.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "שהרי פועלים עוקרים אותה",
+      "en": "Rav Yosef: 'who is good and does good' is not from the Torah, since laborers may leave it out.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שהרי פותח בה",
+      "en": "Rav Yitzchak bar Shmuel bar Marta: it opens with 'blessed' but does not close with it, the form of blessings that are not mandated by the Torah, such as those over fruit and mitzvot; the baraita listing these continues on 46b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Where the zimmun blessing ends",
+    "cols": ["Rav Nachman", "Rav Sheshet"],
+    "rows": [
+      { "label": "Extent of zimmun blessing", "cells": ["Only until 'let us bless'", "Until the end of 'who feeds all'"] },
+      { "label": "Baraita 'Grace is two and three'", "cells": ["Speaks of laborers", "Speaks of zimmun covering 'who feeds'"] },
+      { "label": "Baraita 'Grace is three and four'", "cells": ["Zimmun plus three blessings", "Holds 'good and doing good' is from the Torah"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

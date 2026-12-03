@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 47b",
+  "summary": "The amud works through the Mishnah's list of who counts toward a zimmun, explaining why each seemingly obvious case needed stating, then asks why a Samaritan counts although an am ha'aretz does not, which leads to a baraita defining an am ha'aretz. It then turns to who can complete a quorum of ten (a slave, a cradle child, a mature minor) and ends in the question of a minor with signs of puberty, continuing on 48a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אידגן והאי לא אידגן",
+      "en": "Abaye answers Rav Pappa: grain already piled counts as grain, so the priest's right has taken hold and the Levite owes teruma gedola; on the stalks, the grain is not yet grain.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשר שני והקדש שנפדו פשיטא",
+      "en": "Why the Mishnah states cases that seem obvious: second tithe or holy produce redeemed without the added fifth still counts, and a waiter who ate an olive-bulk counts though he stood to serve.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והכותי מזמנין עליו אמאי",
+      "en": "Why does a Samaritan count when a baraita says one does not form a zimmun on an am ha'aretz?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אביי אמר בכותי חבר",
+      "en": "Abaye: he is a scrupulous chaver; Rava: even if he is an am ha'aretz, he is one only by Rabbi Meir's definition (not eating in purity), but by the Rabbis' definition (not tithing properly) he is not, as Kutim are careful.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "איזהו עם הארץ כל שאינו קורא קריאת שמע",
+      "en": "Baraita: an am ha'aretz is one who does not recite Shema (Rabbi Eliezer), wear tefillin (Rabbi Yehoshua), have tzitzit (Ben Azzai), have a mezuza (Rabbi Natan), teach his sons Torah, or serve Torah scholars (Acherim); Rav Huna rules like Acherim.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רמי בר חמא לא אזמין עליה דרב מנשיא",
+      "en": "Rami bar Chama did not include Rav Menashya in a zimmun and was said to have died for it; the Gemara explains that Rav Menashya had served the Sages, and Rami did not check carefully.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אכל טבל ומעשר וכו׳ טבל פשיטא",
+      "en": "The Mishnah's other cases are also needed: tevel that is only rabbinically untithed (in an unperforated pot), a Levite's tithe after piling (against Rav Pappa), improperly redeemed items (an unminted coin, or land), a convert who has not immersed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קטן המוטל בעריסה מזמנין עליו",
+      "en": "Rabbi Yosei says a cradle child counts for a zimmun, and the Gemara reads it, with Rabbi Yehoshua ben Levi, as meaning only that he joins as an adjunct to complete ten.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תשעה ועבד מצטרפין",
+      "en": "Rabbi Yehoshua ben Levi: nine and a slave count as ten; Rabbi Eliezer freed a slave to complete a quorum, which is permitted for a communal mitzva.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לעולם ישכים אדם לבית הכנסת",
+      "en": "One should go early to synagogue to be among the first ten, receiving a reward equal to the reward of all who come after.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תשעה וארון מצטרפין",
+      "en": "Rav Huna said nine and an ark count, which Rav Nachman rejected, so he said 'nine who look like ten' (together or apart); Rav Ami said two Torah scholars who sharpen each other count as three.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "קטן פורח מזמנין עליו",
+      "en": "Rabbi Yochanan: a minor showing signs of puberty is included, as a baraita says; the question of what 'one is not exacting with a minor' adds continues on 48a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Who is an am ha'aretz",
+    "cols": ["Rabbi Meir", "The Rabbis"],
+    "rows": [
+      { "label": "Definition", "cells": ["One who does not eat unconsecrated food in purity", "One who does not tithe his produce properly"] },
+      { "label": "A Samaritan who tithes carefully (Rava)", "cells": ["Not stated", "Not an am ha'aretz"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

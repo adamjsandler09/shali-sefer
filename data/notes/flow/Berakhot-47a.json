@@ -1,0 +1,75 @@
+{
+  "ref": "Berakhot 47a",
+  "summary": "The amud finishes the rule about deference (only at a doorway fit for a mezuza, not on roads or bridges), then gives table etiquette: who tastes first, waiting for the one who breaks bread, and how to answer amen. It returns to zimmun questions, such as whether a latecomer can join and who leads the blessing, and begins the Mishnah's list of produce one may eat and still join the three, continuing on 47b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אין מכבדין אלא בפתח שיש בה מזוזה",
+      "en": "Ravin offered Abaye precedence only at the synagogue door, citing Rabbi Yochanan that one defers only at a doorway fit for a mezuza, not on roads or bridges.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין המסובין רשאין לאכול כלום עד שיטעום הבוצע",
+      "en": "Rav: diners may not eat until the one who broke bread tastes; Rav Safra says Rav said 'taste', teaching that one must keep the exact words of his teacher.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שנים ממתינין זה לזה בקערה",
+      "en": "Baraita: two eating from one bowl wait for each other, three need not; the one who broke bread reaches first, but may defer to a teacher.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אין הבוצע רשאי לבצוע עד שיכלה אמן",
+      "en": "Rabba bar bar Chana taught his son that the breaker must wait until all the 'amen's finish; Rav Chisda says only until most are finished, since an overlong amen is a mistake.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי שנא רובא דאכתי לא כליא ברכה",
+      "en": "Rami bar Chama asks why the majority matters if the blessing is not complete until the minority also finishes; Rav Chisda answers that anyone who prolongs amen too much is mistaken.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין עונין לא אמן חטופה ולא אמן קטופה",
+      "en": "One may not say a hurried, a clipped or an orphaned amen (without knowing the blessing); Ben Azzai says the one who does will suffer in his children and days, while a lengthened amen lengthens days.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מה דעתך לאיצטרופי בהדן אנן אכילנא לן",
+      "en": "Rav told the late Rav Shimi bar Chiyya that they had finished and he could not join the zimmun; Shmuel said that if truffles were brought they would eat, so the meal was not finished.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מי סבריתו דגדול מברך עיקר שבסעודה מברך",
+      "en": "Rav Acha, who arrived late, said the one who leads is the main person at the meal, but the halakha is that the greatest leads, even if he came at the end.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל דמאי וכו׳ הא לא חזי ליה",
+      "en": "Mishnah's list: demai is forbidden to the wealthy, yet it counts because one could make himself poor by renouncing his property, and the poor may eat demai.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשר ראשון שנטלה תרומתו פשיטא",
+      "en": "First tithe whose teruma was taken seems obvious; the Mishnah needs it for a Levite who took it from the stalks and set aside only the tithe's teruma, as Reish Lakish teaches from the verse 'a tenth part of the tithe'. Rav Pappa's challenge continues on 47b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "How long the breaker waits for amen",
+    "cols": ["Rabba bar bar Chana", "Rav Chisda"],
+    "rows": [
+      { "label": "Waiting before breaking bread", "cells": ["Until all the amens end", "Until the majority's amens end"] },
+      { "label": "Reason", "cells": ["The blessing is not complete before", "Prolonging amen is a mistake"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

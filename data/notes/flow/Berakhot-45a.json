@@ -1,0 +1,74 @@
+{
+  "ref": "Berakhot 45a",
+  "summary": "The amud finishes the Mishnah on water for thirst (a choked person needs no blessing; the practical ruling is to follow the people's custom) and ends the sixth perek. It then opens the seventh perek, whose Mishnah says three who ate together must form a zimmun (invitation to Grace), lists who counts toward the three, and gives the minimum eaten. The Gemara finds the source for zimmun and asks whether two may form one optionally, a question that continues on 45b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דחנקתיה אומצא",
+      "en": "The excluded case of drinking for thirst is one choked by meat who drinks to wash it down, who need not bless; Rabbi Tarfon says 'creates many living things', and the practical ruling is to see what the people do.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה שאכלו כאחת חייבין לזמן",
+      "en": "Mishnah (new perek): three who ate together must form a zimmun; one who ate demai, redeemed produce, a waiter who ate an olive-bulk or a Samaritan counts, but one who ate tevel, unredeemed holy produce, a gentile, women, slaves and minors do not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עד כמה מזמנין עד כזית",
+      "en": "How much must be eaten to be counted? An olive-bulk, but Rabbi Yehuda says an egg-bulk.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי אמר רב אסי",
+      "en": "Source of zimmun: Rav Asi cites 'praise God with me, and we will exalt His name together' and Rabbi Abbahu cites 'when I call the Name, give greatness to our God'.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מנין לעונה אמן שלא יגביה קולו",
+      "en": "Learned from the same verse: one who answers amen may not raise his voice above the one who blessed.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מנין שאין המתרגם רשאי להגביה קולו",
+      "en": "Likewise the translator may not be louder than the Torah reader, from 'Moses spoke and God answered in a voice', meaning Moses' voice; a baraita says the reader should soften his voice if the translator cannot match it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שנים שאכלו כאחת פליגי רב ורבי יוחנן",
+      "en": "Can two who ate together form an optional zimmun? Rav and Rabbi Yochanan disagree, one saying yes and one saying no.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "שלשה אין שנים לא",
+      "en": "The Mishnah says 'three', not two, yet the Gemara answers that the Mishnah speaks of an obligatory zimmun and the dispute concerns an optional one.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ואין רשאין ליחלק",
+      "en": "A baraita that three may not split up is answered by saying they began as an obligated group and cannot give up an obligatory zimmun for an optional one.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "השמש שהיה משמש על השנים",
+      "en": "A baraita says a waiter serving two may eat with them without permission, but one serving three needs it; the Gemara begins to answer this, continuing on 45b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Minimum amount to join a zimmun",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Minimum eaten to count among the three", "cells": ["An olive-bulk", "An egg-bulk"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

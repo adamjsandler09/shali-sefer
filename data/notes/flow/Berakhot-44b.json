@@ -1,0 +1,88 @@
+{
+  "ref": "Berakhot 44b",
+  "summary": "The amud decides how far the after-blessing 'creates many living things' extends: Rav Yitzchak bar Avdimi, Rabbi Yitzchak and Rav Pappa differ over vegetables and water, and the Mishnah's rule that some foods need no blessing afterward is matched to each. It then gives Rabbi Akiva's cabbage stalk and a long baraita of food and health sayings (spleen, leeks, raw vegetables, turnips, salted fish), and starts the question of what 'water for thirst' excludes, continuing on 45a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "על הביעא ועל מיני קופרא בתחלה מברך שהכל",
+      "en": "Rav: over eggs and meats one blesses 'shehakol' before and 'creates many living things' after, but not after vegetables; Rabbi Yitzchak: after vegetables too, but not water; Rav Pappa: even after water.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מר זוטרא עביד כרב יצחק בר אבדימי",
+      "en": "Mar Zutra acted like Rav Yitzchak bar Avdimi and Rav Shimi bar Ashi like Rabbi Yitzchak (mnemonic: one like two, two like one); Rav Ashi, when he remembers, follows all of them, even after water.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "כל שטעון ברכה לאחריו טעון ברכה לפניו",
+      "en": "The Mishnah says some foods need a blessing before but not after; this excludes vegetables (Rav Yitzchak bar Avdimi) or water (Rabbi Yitzchak), but for Rav Pappa it excludes mitzva blessings, and for the westerners who bless after tefillin it excludes fragrances.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל שהוא כביצה ביצה טובה ממנו",
+      "en": "Sayings on the egg: anything of an egg's size, an egg is better, a soft-cooked egg is better than six logs of fine flour, except for meat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי איכא מידי דהוה שלק מזוני",
+      "en": "Rabbi Akiva's boiled vegetables as sustenance: Rav Ashi says the Mishnah means a cabbage stalk, which is nourishing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טחול יפה לשינים וקשה לבני מעים",
+      "en": "Baraita: spleen helps the teeth and hurts the intestines (chew and spit it out); leeks do the reverse (boil and swallow them); raw vegetables turn the face pale, said of the first meal after bloodletting.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל האוכל ירק קודם ארבע שעות אסור לספר הימנו",
+      "en": "Rabbi Yitzchak: do not talk with one who ate raw vegetables before the fourth hour because of the smell, and do not eat them that early at all; Mar Zutra refrained on that second ground.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל קטן מקטין אמר רב חסדא",
+      "en": "Small animals harm growth, even a kid worth a zuz, unless it has reached a quarter of its size; an animal eaten whole restores the soul; the neck is close to the soul, so Rava asked for a piece from the place of the blessing.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "כרוב למזון ותרדין לרפואה",
+      "en": "Cabbage is for food and beets for healing, but another baraita lists cabbage among cures, so the saying means cabbage is for food as well as healing.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אוי לו לבית שהלפת עוברת בתוכו",
+      "en": "Woe to the house where turnips come, yet Rava told his servant to buy them; the harm is only when eaten without meat, wine or wood (proper cooking), and Rav Pappa's wife cooked it with eighty palm pieces.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "דג קטן מליח פעמים שהוא ממית",
+      "en": "A small salted fish may kill on certain days after salting, if it is not well roasted and not followed by beer.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לאפוקי מאי אמר רב אידי בר אבין",
+      "en": "What does 'water for thirst' in the Mishnah exclude? Rav Idi bar Avin begins to answer, continuing on 45a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing after eating eggs, vegetables or water",
+    "cols": ["Rav Yitzchak bar Avdimi (Rav)", "Rabbi Yitzchak", "Rav Pappa"],
+    "rows": [
+      { "label": "Eggs and meats", "cells": ["Many living things after", "Many living things after (inferred)", "Many living things after (inferred)"] },
+      { "label": "Vegetables", "cells": ["No blessing after", "Blessing after", "Blessing after (inferred)"] },
+      { "label": "Water", "cells": ["No blessing after (inferred)", "No blessing after", "Blessing after"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

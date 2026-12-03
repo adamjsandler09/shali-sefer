@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 43b",
+  "summary": "The amud finishes the blessings over scents (jasmine, spikenard, daffodils, fruit, blossoming trees) and moves through several aggadic teachings, including that one should let oneself be burned rather than shame another. It then gives the dispute between Beit Shammai and Beit Hillel on blessing oil before myrtle or wine, where Rabban Gamliel decides in favor of oil, and closes with six things unbecoming for a Torah scholar, continuing on 44a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "האי סמלק מברכין עלויה בורא עצי בשמים",
+      "en": "Jasmine, spikenard and the garden daffodil take 'creates fragrant trees' (even soft plants can be called 'trees', as with flax); the wild daffodil and violets take 'fragrant plants'; fragrant fruit like an etrog takes 'who gave fragrance to fruit'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי מאן דנפיק ביומי ניסן וחזי אילני",
+      "en": "Rav Yehuda: one who sees blossoming trees in Nisan blesses 'who withheld nothing from His world'; and Rav proves from 'every soul shall praise' that scent, which only the soul enjoys, needs a blessing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "את הכל עשה יפה בעתו",
+      "en": "Rav: God made each person's work seem pleasant to him, as the proverb about a pig and heart of palm shows, since every creature follows its own taste.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אבוקה כשנים בהדי דידיה",
+      "en": "Rav: a torch is like two on a dark road and the moon like three; the Gemara asks whether the torch-bearer counts, and proves from the demon rule that he does.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נוח לו לאדם שיפיל עצמו לתוך כבשן האש",
+      "en": "It is better to be thrown into a fiery furnace than to shame another in public, learned from Tamar, who sent Judah the signs without naming him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הביאו לפניו שמן והדס בית שמאי אומרים",
+      "en": "Beit Shammai: oil first, then myrtle; Beit Hillel: myrtle first. Rabban Gamliel decides for oil, since we enjoy both its scent and anointing, and Rabbi Yochanan says the halakha follows the decisor.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה לא סבר לה מר הלכה כדברי המכריע",
+      "en": "Rav Huna questions Rav Pappa for blessing myrtle first; Rav Pappa cites Rava following Beit Hillel, which the Gemara rejects as an excuse.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הביאו לפניהם שמן ויין בית שמאי אומרים",
+      "en": "Oil and wine: Beit Shammai hold the oil in the right hand and bless it first; Beit Hillel hold wine in the right hand and bless it first; the oil is then smeared on the servant's head, or on the wall if he is a scholar.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ששה דברים גנאי לו לתלמיד חכם",
+      "en": "Six things are unbecoming for a Torah scholar: going perfumed into the market, going out alone at night, patched shoes, talking with a woman in the market, dining with ignoramuses, and being last into the study hall; some add long strides and walking upright.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אל יצא כשהוא מבושם לשוק",
+      "en": "The details: perfume matters where there is suspicion and applies to clothes not to the body (and the hair is debated); going out at night is fine at a fixed time; patched shoes only when patched twice, on the upper, outdoors, in summer.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ואל יספר עם אשה בשוק",
+      "en": "Rav Chisda: even with his wife, since people do not all know his relatives; he avoids ignoramuses lest he be drawn after them, and the last in the study hall is called negligent.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ואל יהלך בקומה זקופה",
+      "en": "A long stride costs a five-hundredth of one's eyesight (restored by the kiddush wine), and walking upright, even four cubits, pushes away the feet of the Shechinah, since the world is full of His glory.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Order of blessing oil, myrtle and wine",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Oil and myrtle", "cells": ["Oil first", "Myrtle first"] },
+      { "label": "Oil and wine", "cells": ["Oil first, held in the right hand", "Wine first, held in the right hand"] }
+    ],
+    "ruling": ["Oil before myrtle, per Rabban Gamliel's decision and Rabbi Yochanan", "Not decided"]
+  }
+}

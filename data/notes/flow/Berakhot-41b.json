@@ -1,0 +1,63 @@
+{
+  "ref": "Berakhot 41b",
+  "summary": "The amud finishes reading the verse of the seven species as a list of halakhic measures, then returns to precedence in blessings with a story of Rav Hamnuna. Its main subject is fruit eaten during a meal: Rav Huna and Rav Nachman, Rav Sheshet and Rabbi Chiyya differ on whether bread exempts it, and Rav Pappa gives a three-part rule. It ends with Ben Zoma's reason and the question why wine is different, continuing on 42a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ארץ שכל שיעוריה כזיתים",
+      "en": "Rabbi Yosei son of Rabbi Chanina: 'a land of olive oil' means a land most of whose measures are an olive-bulk; 'honey' (dates) gives the large-date measure on Yom Kippur.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הני שיעורין בהדיא מי כתיבי",
+      "en": "To the view that the verse sets the order of blessings, the Gemara answers that these measures are rabbinic and the verse is only a hint, so the two readings do not conflict.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אייתו לקמייהו תמרי ורמוני",
+      "en": "Rav Chisda objects when Rav Hamnuna blesses dates before pomegranates, since the pomegranate comes earlier in the verse; Rav Hamnuna replies that the date is second to the word 'land' and the pomegranate fifth, and Rav Chisda praises him.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "הביאו לפניהם תאנים וענבים בתוך הסעודה",
+      "en": "If figs and grapes are brought during a meal, Rav Huna and Rav Nachman say a blessing is needed before but not after, because Grace covers it after.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורב ששת אמר טעונין ברכה בין לפניהם בין לאחריהם",
+      "en": "Rav Sheshet says they need a blessing before and after, since only dessert bread is exempted afterward; Rabbi Chiyya differs from both and says bread exempts all foods and wine all drinks.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "הלכתא דברים הבאים מחמת הסעודה בתוך הסעודה",
+      "en": "Rav Pappa's ruling: food that comes because of the meal needs no blessing before or after; fruit brought during a meal needs a blessing before only; food after the meal needs both.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "שאלו את בן זומא מפני מה אמרו",
+      "en": "Ben Zoma is asked why food that comes because of the meal needs no blessing; he says bread exempts it.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אי הכי יין נמי נפטריה פת",
+      "en": "If bread exempts these, it should exempt wine too, yet wine is blessed during a meal; the Gemara begins to explain why wine is different, continuing on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Fruit eaten during the meal",
+    "cols": ["Rav Huna and Rav Nachman", "Rav Sheshet", "Rabbi Chiyya"],
+    "rows": [
+      { "label": "Blessing before", "cells": ["Needed", "Needed", "None; bread exempts all foods"] },
+      { "label": "Blessing after", "cells": ["None; Grace covers it", "Needed", "None; bread exempts all foods"] }
+    ],
+    "ruling": ["Matches Rav Pappa's ruling for fruit during a meal", "Not followed by Rav Pappa's ruling", "Not followed by Rav Pappa's ruling"]
+  }
+}

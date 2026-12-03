@@ -1,0 +1,68 @@
+{
+  "ref": "Berakhot 48a",
+  "summary": "The amud finishes the question of which minors join a zimmun and rules like Rav Nachman, that a child who knows to Whom one blesses counts. It then asks how many must eat grain when others ate vegetables, tells the story of Shimon ben Shatach blessing for King Yannai, and concludes that a person must eat an olive-bulk of grain to lead the blessing for others, continuing on 48b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לאתויי קטן פורח",
+      "en": "The baraita's 'one is not exacting with a minor' includes a mature minor, one showing two hairs without checking his age.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "קטן היודע למי מברכין מזמנין עליו",
+      "en": "The halakha is not like all these views but like Rav Nachman: a minor who knows to Whom one blesses is included in a zimmun.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "אביי ורבא הוו יתבי קמיה דרבה",
+      "en": "The child Abaye and Rava answered Rabba that one blesses God, and pointed to the heavens when asked where He is; Rabba predicted they would be Sages, as a cucumber is known from its blossom.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "תשעה אכלו דגן ואחד אכל ירק מצטרפין",
+      "en": "Rav: nine who ate grain and one who ate vegetables join for a zimmun of ten; Rabbi Zeira asked about eight or seven and was told it is the same, and Rabbi Yirmeya says only a majority matters while Rabbi Zeira requires an obvious one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ינאי מלכא ומלכתא כריכו ריפתא בהדי הדדי",
+      "en": "King Yannai had killed the Sages, so no one could lead their Grace; his wife brought her brother Shimon ben Shatach, who said the Torah, not the king, honors him, so Yannai said he does not accept authority.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היכי אבריך ברוך שאכל ינאי וחביריו משלו",
+      "en": "Shimon ben Shatach drank the first cup of wine so he could say the blessing, since he had not eaten with them, and blessed over a second cup.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "שמעון בן שטח דעבד לגרמיה הוא דעבד",
+      "en": "Rabbi Yochanan says Shimon ben Shatach acted on his own, since the rule is that one cannot discharge others until he eats an olive-bulk of grain.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "עלה והסיב עמהם אפילו לא טבל עמהם אלא בציר",
+      "en": "Rabban Shimon ben Gamliel's baraita lets one who dipped a bit or ate a fig join them; answered that he joins but can lead them only with an olive-bulk of grain.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "איתמר נמי אמר רב חנא בר יהודה",
+      "en": "Rav Chana bar Yehuda in Rava's name states the same rule, a statement that continues on 48b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Which minor joins a zimmun",
+    "cols": ["Rabbi Yochanan and the baraita", "Rav Nachman"],
+    "rows": [
+      { "label": "Test for a minor", "cells": ["He has grown two hairs", "He knows to Whom one blesses"] }
+    ],
+    "ruling": ["Not the halakha", "The halakha follows him"]
+  }
+}
