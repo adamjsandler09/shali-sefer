@@ -1,0 +1,106 @@
+{
+  "ref": "Berakhot 4b",
+  "summary": "The Sages' 'midnight' is explained as a fence around the Torah so people do not postpone Shema and fall asleep. The baraita's order, Shema and then prayer, brings in the dispute between Rabbi Yochanan and Rabbi Yehoshua ben Levi over joining redemption to the evening prayer. The amud then moves to Ashrei (why it brings a share in the World-to-Come and why it has no verse starting with nun), to Michael and Gabriel, and starts Rabbi Yehoshua ben Levi's rule to read Shema again on one's bed, which continues into 5a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ואי כרבן גמליאל סבירא להו לימרו כרבן גמליאל",
+      "en": "And if the Sages follow Rabban Gamliel's reading of 'when you lie down', they should also say 'until dawn'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לעולם כרבן גמליאל סבירא להו",
+      "en": "They do follow him, and said 'midnight' as a fence so a man home from the field does not plan to eat, drink and nap first and then sleep through the night; instead he goes to the synagogue, learns, reads Shema and prays.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא בכל דוכתא דלא קתני חייב מיתה",
+      "en": "The baraita adds that whoever breaks the Sages' words is liable to death; why is this said here and nowhere else?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "משום דאיכא אונס שינה",
+      "en": "Either because sleep is a real pressure here, or to exclude the view that the evening prayer is optional.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "איזהו בן העולם הבא זה הסומך גאולה לתפלה של ערבית",
+      "en": "The baraita's order, Shema and then prayer, supports Rabbi Yochanan, who says one who joins redemption to the evening prayer is assured of the World-to-Come; Rabbi Yehoshua ben Levi says the prayers were set between the two Shemas.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי קא מפלגי",
+      "en": "What is their dispute? Either whether the redemption from Egypt already began at night (Rabbi Yochanan yes; Rabbi Yehoshua ben Levi no, only a full one in the morning), or how they derive 'lying down and rising' from the verse.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מתיב מר בריה דרבינא",
+      "en": "Mar son of Ravina objects that the blessing Hashkivenu, 'help us lie down', comes between redemption and prayer, so redemption is not joined to the prayer.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כיון דתקינו רבנן השכיבנו כגאולה אריכתא דמיא",
+      "en": "Since the Sages instituted Hashkivenu it counts as one long blessing of redemption, just as 'Lord, open my lips' counts as part of the prayer in the morning.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל האומר תהלה לדוד בכל יום שלש פעמים",
+      "en": "Whoever says Ashrei three times a day is assured of the World-to-Come, because it has both an alphabetical order and the verse about God providing food; and it omits a verse beginning with nun since the verse 'she has fallen' starts with that letter, though David then promised support in the verse that follows.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גדול מה שנאמר במיכאל יותר ממה שנאמר בגבריאל",
+      "en": "Michael reaches his mission in one flight and Gabriel in two; a baraita adds that Elijah needs four and the Angel of Death eight, but one in a plague.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אף על פי שקרא אדם קריאת שמע בבית הכנסת",
+      "en": "Rabbi Yehoshua ben Levi: even after reading Shema in the synagogue it is a mitzvah to read it on one's bed, which Rabbi Yosei finds in 'say to your heart upon your bed'.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Redemption and the evening prayer",
+    "cols": [
+      "Rabbi Yochanan",
+      "Rabbi Yehoshua ben Levi"
+    ],
+    "rows": [
+      {
+        "label": "Order at night",
+        "cells": [
+          "Shema, redemption, then the prayer",
+          "Prayers placed between the two Shemas"
+        ]
+      },
+      {
+        "label": "Redemption from Egypt",
+        "cells": [
+          "Began at night too",
+          "Full redemption only in the morning"
+        ]
+      },
+      {
+        "label": "Reading of 'lying down and rising'",
+        "cells": [
+          "Like rising: Shema then prayer",
+          "Like rising: Shema near one's bed"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ref": "Berakhot 3a",
+  "summary": "The Gemara resolves apparent contradictions in the views of Rabbi Meir and Rabbi Eliezer, then turns to Rabbi Eliezer's 'first watch' and teaches that the night has three watches, over each of which God mourns the Temple. Rabbi Yosei's story of meeting Elijah in a ruin brings in rules about praying in ruins, short prayer on the road, and the heavenly voice that cries over the exile. The amud ends asking why entering a ruin is forbidden, continuing into 3b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "קשיא דרבי מאיר אדרבי מאיר",
+      "en": "Rabbi Meir seems to contradict himself, and so does Rabbi Eliezer; the Gemara says two tannaim reported each in his name, or that the Mishnah's opening clause is not Rabbi Eliezer's at all.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קסבר רבי אליעזר",
+      "en": "Does Rabbi Eliezer hold the night has three watches or four? If three, why not say 'until the fourth hour', and if four, 'until the third hour'?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לעולם קסבר שלש משמרות הוי הלילה",
+      "en": "He holds three watches, and the word teaches that heaven has watches too: God roars like a lion over each one, mourning the destroyed Temple, as the verse in Jeremiah repeats the root for 'roar' three times.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "משמרה ראשונה חמור נוער",
+      "en": "The baraita gives signs of the watches: in the first the donkey brays, in the second dogs bark, and in the third a baby nurses and a wife talks with her husband.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קא חשיב רבי אליעזר",
+      "en": "If the signs mark the start of the first watch or the end of the last, they are pointless, since those are plainly evening and day.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "חשיב סוף משמרה ראשונה ותחלת משמרה אחרונה",
+      "en": "The signs mark the end of the first watch, the start of the last, and the middle of the middle; the last sign helps someone in a dark house know it is time to rise and read Shema.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יצחק בר שמואל משמיה דרב",
+      "en": "Rav: over each watch God roars like a lion and says 'Woe that I destroyed My house, burned My Temple and exiled My children'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פעם אחת הייתי מהלך בדרך ונכנסתי לחורבה",
+      "en": "Rabbi Yosei entered a ruin in Jerusalem to pray, and Elijah, who guarded the door, taught him three things: do not enter a ruin, pray on the road, and pray a short prayer there.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמעתי בת קול שמנהמת כיונה",
+      "en": "In the ruin he heard a voice cooing like a dove and mourning the exile, which Elijah said it does three times each day; when Israel answers 'may His great name be blessed', God shakes His head over the sorrow of the exiled children.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "מפני שלשה דברים אין נכנסין לחורבה",
+      "en": "A baraita gives three reasons not to enter a ruin: suspicion, collapse and demons; the Gemara asks why suspicion is needed when collapse already forbids it.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

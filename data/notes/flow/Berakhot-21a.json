@@ -1,0 +1,76 @@
+{
+  "ref": "Berakhot 21a",
+  "summary": "The amud finishes the question of why one impure from an emission thinks Shema but not prayer, concluding Shema and Grace are from the Torah and prayer is rabbinic. It then derives the Torah source of Grace after meals and the Torah blessing, tests a kal vachomer by Rabbi Yochanan, and discusses cases of doubt about having said Shema, Emet Veyatziv or the Amidah, ending with a rule on repeating prayer that continues on 21b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והרי תפלה דדבר שהצבור עסוקין בו",
+      "en": "Prayer is also done by the community, so why does the impure person not contemplate it; the answer that prayer lacks the kingdom of Heaven is refuted by Grace, so the difference must be that Shema and Grace are from the Torah and prayer is rabbinic.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנין לברכת המזון לאחריה מן התורה שנאמר ואכלת ושבעת וברכת",
+      "en": "Rav Yehuda learns Grace after Meals from 'you shall eat and be satisfied and bless', and the blessing on the Torah before learning from 'when I call the name of Hashem, give greatness to our God'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "למדנו ברכת התורה לאחריה מן ברכת המזון מקל וחומר",
+      "en": "Rabbi Yochanan derives two blessings by a kal vachomer: the Torah's after-blessing from Grace, and a blessing before food from the Torah's blessing before.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "איכא למפרך מה למזון שכן נהנה",
+      "en": "Each kal vachomer can be refuted because food gives pleasure and Torah gives eternal life, and the Mishnah says one impure from an emission blesses after food but not before; the Gemara concludes the statement is refuted.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ספק קרא קריאת שמע ספק לא קרא אינו חוזר וקורא",
+      "en": "Rav Yehuda: one in doubt whether he recited Shema does not repeat it, since Shema is rabbinic, but one in doubt about Emet Veyatziv repeats it, since that is from the Torah.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב יוסף ובשכבך ובקומך",
+      "en": "Rav Yosef objects with 'when you lie down and when you rise'; Abaye answers that the verse is about words of Torah study, not Shema.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ואי סלקא דעתך אמת ויציב דאורייתא לברוך לאחריה",
+      "en": "If Emet Veyatziv were from the Torah, the impure person would say it after Shema; the Gemara answers that the Exodus is already mentioned in Shema, which is preferable since it also has kingship of Heaven.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ורבי אלעזר אמר ספק קרא קריאת שמע ספק לא קרא חוזר וקורא",
+      "en": "Rabbi Elazar says one in doubt about Shema repeats it but one in doubt about the Amidah does not; Rabbi Yochanan says he does repeat, if only one could pray all day.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "היה עומד בתפלה ונזכר שהתפלל פוסק",
+      "en": "Shmuel: if one is standing in prayer and remembers he already prayed, he stops even in the middle of a blessing; this differs from those who erred and said a weekday blessing on Shabbos, who finish it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "התפלל ונכנס לבית הכנסת ומצא צבור שמתפללין",
+      "en": "Shmuel: one who prayed and enters a synagogue where a congregation is praying may pray again only if he can add something new to his prayer; the need to state both rulings is explained, and continues on 21b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Doubt whether one already said Shema or prayed",
+    "cols": ["Rav Yehuda", "Rabbi Elazar", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Doubt about Shema", "cells": ["Does not repeat (rabbinic)", "Repeats it", "Not stated here"] },
+      { "label": "Doubt about Emet Veyatziv", "cells": ["Repeats (Torah)", "Not stated here", "Not stated here"] },
+      { "label": "Doubt about the Amidah", "cells": ["Not stated here", "Does not repeat", "Repeats it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "ref": "Berakhot 7a",
+  "summary": "The amud teaches that God Himself prays that His mercy overcome His anger, then discusses God's moment of anger, which Balaam alone could time, and why one should not exploit it. It brings the three requests of Moses on the Golden Calf, including why the righteous suffer and the wicked prosper, and ends by showing that God never takes back a promise of good. It continues into 7b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מנין שהקדוש ברוך הוא מתפלל",
+      "en": "Rabbi Yochanan in Rabbi Yosei's name: God prays, from 'the house of My prayer' rather than 'their prayer'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי מצלי",
+      "en": "What does God pray? Rav: that His mercy overcome His anger, that He act with mercy toward His children, and that He go beyond the strict law.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "פעם אחת נכנסתי להקטיר קטורת",
+      "en": "Rabbi Yishmael ben Elisha saw God in the Holy of Holies, was asked to bless Him, said that same prayer and was nodded to, so one should not take an ordinary person's blessing lightly.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מנין שאין מרצין לו לאדם בשעת כעסו",
+      "en": "One does not appease a person in his anger: God told Moses to wait until the 'face' of wrath passed before He would give him rest.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי איכא רתחא קמיה",
+      "en": "Is there anger before God? Yes, 'God is furious every day', but for only a moment, a tiny fraction of an hour, which only Balaam could know; in his days God held back His anger, otherwise Israel's enemies would have perished.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ואימת רתח",
+      "en": "When is God angry? Abaye: in the first three hours, when the rooster's crest is white with no red streaks and it stands on one leg; Rabbi Yehoshua ben Levi tried to use this against a heretic, fell asleep, and concluded one must not curse, since God's mercy is over all His works.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "טובה מרדות אחת בלבו של אדם יותר מכמה מלקיות",
+      "en": "Rabbi Yochanan: one pang of regret in the heart is better than many lashes, and Resh Lakish says better than a hundred lashes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה דברים בקש משה מלפני הקדוש ברוך הוא",
+      "en": "Moses asked three things and was given them: that God's Presence rest on Israel, that it not rest on the nations, and to know God's ways, why the righteous suffer and the wicked prosper.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איני והא כתיב פקד עון אבות על בנים",
+      "en": "The answer that a righteous man suffers as the son of a wicked man contradicts 'children shall not die for the fathers'; it is resolved when children hold on to their fathers' deeds, and then re-read as complete and incomplete righteous and wicked.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "ופליגא דרבי מאיר",
+      "en": "Rabbi Meir says only two requests were granted, not the knowledge of God's ways ('I will be gracious to whom I will be gracious'); Moses was also shown the knot of God's head tefillin.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל דבור ודבור שיצא מפי הקדוש ברוך הוא לטובה",
+      "en": "Any word of good God has spoken, even a conditional one, He did not take back; Moses' descendants through Rechavya became a nation of over 600,000, as promised.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Moses' three requests",
+    "cols": [
+      "Rabbi Yochanan",
+      "Rabbi Meir"
+    ],
+    "rows": [
+      {
+        "label": "God's Presence rests on Israel",
+        "cells": [
+          "Granted",
+          "Granted"
+        ]
+      },
+      {
+        "label": "Presence not on the nations",
+        "cells": [
+          "Granted",
+          "Granted"
+        ]
+      },
+      {
+        "label": "Knowing God's ways",
+        "cells": [
+          "Granted",
+          "Not granted"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

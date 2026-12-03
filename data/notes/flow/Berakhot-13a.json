@@ -1,0 +1,112 @@
+{
+  "ref": "Berakhot 13a",
+  "summary": "The Sages' answer on the Exodus is finished (it becomes secondary, like Jacob's name), and the Gemara turns to the changed names of Abraham and Sarah and whether calling Abraham 'Abram' is forbidden. The chapter ends and the second perek opens with the Mishnah on reading Shema with intent and on greeting during the paragraphs, where Rabbi Meir and Rabbi Yehuda differ. The Gemara asks whether intent is required for mitzvot and whether Shema may be said in any language, a debate between Rabbi Yehuda HaNasi and the Sages, and starts Rabbi Eliezer's limit on intent, continuing into 13b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא שיעקר יעקב ממקומו",
+      "en": "The Sages' answer continues: like Jacob's name, which stays but is secondary to Israel, the Exodus will be secondary to the future redemption; a parable of a man who forgets the wolf and lion once he escapes a snake shows later troubles erase earlier ones.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אברם הוא אברהם",
+      "en": "Abram became Abraham, father of the whole world and not just of Aram, and Sarai became Sarah, a princess to all the world.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הקורא לאברהם אברם עובר בעשה",
+      "en": "Bar Kappara: calling Abraham 'Abram' breaks a positive command; Rabbi Eliezer says a negative one.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אלא מעתה הקורא לשרה שרי הכי נמי",
+      "en": "Then calling Sarah 'Sarai' or Jacob 'Jacob' should also be wrong; the answer is that Sarah was commanded to Abraham alone and God Himself later called 'Jacob, Jacob', and the Nehemiah verse is a prophet recounting history.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "היה קורא בתורה והגיע זמן המקרא",
+      "en": "New Mishnah, starting the second perek: one reading the Torah when the time for Shema comes fulfills his duty if he directs his heart.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בפרקים שואל מפני הכבוד ומשיב",
+      "en": "Between paragraphs, Rabbi Meir allows greeting out of respect and replying; in the middle, greeting out of fear and replying; Rabbi Yehuda says in the middle one greets out of fear and replies out of respect, and between paragraphs replies to anyone.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אלו הן בין הפרקים",
+      "en": "The breaks are between the first and second blessing, the second blessing and Shema, Shema and 'Vehaya im shamoa', that and 'Vayomer', and 'Vayomer' and 'Emet veyatziv', where Rabbi Yehuda forbids stopping.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "למה קדמה פרשת שמע",
+      "en": "Rabbi Yehoshua ben Korcha: 'Shema' comes first to accept the yoke of Heaven before the yoke of mitzvot, and 'Vehaya im shamoa' precedes 'Vayomer' since it applies by day and night.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "שמע מינה מצות צריכות כוונה",
+      "en": "Does the Mishnah show that mitzvot need intent? The answer is that the reader may have been reading to correct the text, so 'directed his heart' means to read it as Shema.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קריאת שמע ככתבה דברי רבי",
+      "en": "Rabbi says Shema must be recited as written in Hebrew, from 'and they shall be'; the Sages say any language, from 'hear', meaning in a language you understand, and each side finds another use for the other's verse.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "שלא יקרא למפרע",
+      "en": "The Sages learn from 'and they shall be' that one may not read out of order, while Rabbi gets it from 'the words'; the Gemara then asks whether each opinion implies the rest of the Torah may be read in any language.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "האלה עד כאן צריכה כוונה",
+      "en": "Baraita: Rabbi Eliezer says intent is needed only up to 'these'; Rabbi Akiva begins to answer from a verse, and the answer continues on 13b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Greeting while reading Shema",
+    "cols": [
+      "Rabbi Meir",
+      "Rabbi Yehuda"
+    ],
+    "rows": [
+      {
+        "label": "In the middle of a paragraph",
+        "cells": [
+          "Greet and reply out of fear",
+          "Greet out of fear, reply out of respect"
+        ]
+      },
+      {
+        "label": "Between paragraphs",
+        "cells": [
+          "Greet and reply out of respect",
+          "Greet out of respect; reply to anyone"
+        ]
+      },
+      {
+        "label": "Between 'Vayomer' and 'Emet veyatziv'",
+        "cells": [
+          "Counts as a break between paragraphs",
+          "May not interrupt"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

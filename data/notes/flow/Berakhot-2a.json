@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 2a",
+  "summary": "The Talmud opens with the Mishnah on the time for the evening Shema, where Rabbi Eliezer, the Sages and Rabban Gamliel set three different limits, and Rabban Gamliel explains why the Sages said 'midnight'. The Gemara then asks why the Mishnah begins with the evening Shema and why it says 'when the priests eat teruma', and starts to ask how we know that this means nightfall. The proof from a verse about purification continues onto 2b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מאימתי קורין את שמע בערבין",
+      "en": "Mishnah: the evening Shema is read from when the priests enter to eat their teruma until the end of the first watch, according to Rabbi Eliezer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחכמים אומרים עד חצות",
+      "en": "The Sages say until midnight, and Rabban Gamliel says until the dawn rises.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מעשה ובאו בניו מבית המשתה",
+      "en": "Rabban Gamliel told his sons, who came home late from a feast, that they must still read Shema, since wherever the Sages say 'until midnight' the mitzvah really lasts until dawn.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "הקטר חלבים ואברים",
+      "en": "He supports this from the burning of fats and limbs and the eating of one-day offerings, which by Torah law last until dawn; the Sages said 'midnight' only to keep a person far from sin.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "תנא היכא קאי דקתני מאימתי",
+      "en": "On what earlier teaching does the Mishnah rely when it asks 'from when', given that this is the very first Mishnah?",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא דתני בערבית ברישא",
+      "en": "Why does the Mishnah teach the evening Shema before the morning one, when most mitzvot belong to the day?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תנא אקרא קאי דכתיב בשכבך ובקומך",
+      "en": "The Mishnah follows the verse 'when you lie down and when you arise', which puts lying down first, or the creation account 'there was evening and there was morning'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "סיפא דקתני בשחר מברך שתים לפניה",
+      "en": "But the Mishnah's later clause teaches the morning blessings before the evening ones; the Gemara answers that it began with the evening Shema, turned to the morning, and after finishing the morning laws returned to the evening.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מכדי כהנים אימת קא אכלי תרומה",
+      "en": "Since the priests eat teruma only when the stars come out, why doesn't the Mishnah just say 'from the emergence of the stars'?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מלתא אגב אורחיה קמשמע לן",
+      "en": "The Mishnah teaches a side law: a priest who has immersed but not yet brought his atonement offering may still eat teruma, as the baraita derives from 'and the sun sets and he is purified'.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "וממאי דהאי ובא השמש ביאת השמש",
+      "en": "How do we know that 'and the sun sets' means the full setting of the sun and 'and he is purified' means the day is cleared, not that the sun's light has gone and the person becomes clean?",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

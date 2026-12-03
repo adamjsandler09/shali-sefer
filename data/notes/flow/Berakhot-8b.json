@@ -1,0 +1,79 @@
+{
+  "ref": "Berakhot 8b",
+  "summary": "The amud finishes the rule to complete one's weekly portion with the congregation and gives Rabbi Yehoshua ben Levi's and Rava's practical advice, including not passing behind a synagogue during prayer. It then returns to the Mishnah: Shmuel rules like Rabban Gamliel, and a baraita of Rabbi Shimon bar Yochai shows one may read Shema twice around dawn. The Gemara spots a contradiction in whether the dawn hour is day or night and starts to ask the same about a parallel baraita, which continues into 9a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואפילו עטרות ודיבן",
+      "en": "Even a verse of place-names must be read twice with its Targum, since one who completes his portions with the congregation has his days and years extended.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ביבי בר אביי סבר לאשלומינהו לפרשייתא דכלא שתא",
+      "en": "Rav Beivai thought to catch up on the whole year's portions on the eve of Yom Kippur, but was told that day is for eating, and that one must neither read early nor late relative to the congregation.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "והזהרו בורידין כרבי יהודה",
+      "en": "Rabbi Yehoshua ben Levi also advised care with the jugular veins in slaughter and respect for an old scholar who forgot his learning, as broken tablets also lay in the Ark.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כשאתם חותכין בשר אל תחתכו על גב היד",
+      "en": "Rava's advice to his sons: do not cut meat on your hand, do not sit on an Aramean woman's bed, and do not pass behind a synagogue while the congregation prays.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרב פפא אזל לגבי ארמית",
+      "en": "The Aramean bed warning rests on Rav Pappa, who asked a woman to lift the bed cover before sitting and found a dead baby there.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "אסור לו לאדם שיעבור אחורי בית הכנסת",
+      "en": "This supports Rabbi Yehoshua ben Levi, and Abaye limits it to when there is no other door or synagogue and he carries no load, does not run and wears no tefillin.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בשלשה דברים אוהב אני את המדיים",
+      "en": "Rabbi Akiva likes the Medes for cutting meat on the table, kissing the back of the hand and consulting in the field; Rabban Gamliel likes the Persians for modesty, though they are also called 'consecrated for Gehenna'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר שמואל הלכה כרבן גמליאל",
+      "en": "Back to the Mishnah: Shmuel rules like Rabban Gamliel, that the evening Shema is read until dawn.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פעמים שאדם קורא קריאת שמע שתי פעמים בלילה",
+      "en": "Rabbi Shimon bar Yochai: one may read twice in the night, before and after dawn, and thus fulfill both the night and day Shema.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "הא גופא קשיא",
+      "en": "The baraita contradicts itself: 'twice at night' makes the dawn hour night, yet reading in it fulfills the day obligation.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "לעולם ליליא הוא",
+      "en": "It is still night, and the baraita calls it 'day' only because some people already rise then.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי שמעון בן יוחי",
+      "en": "Rav Acha bar Chanina: the halakha follows Rabbi Shimon bar Yochai; some link it to a parallel baraita on reading twice before and after sunrise, which seems to have the same contradiction.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

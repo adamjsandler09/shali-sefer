@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 18a",
+  "summary": "The amud finishes the baraita on how a mourner whose relative is unburied lives, including the difference on Shabbat, and reconciles it with the Mishnah's exemption by saying the exemption lasts while he must still bury the deceased. It then extends the exemption to one who guards a corpse, limits it to within four cubits for others, and ends with teachings about honoring the dead, including a story that the dead know what is done around them.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואין מברכין עליו ואין מזמנין עליו",
+      "en": "The baraita ends: the mourner is exempt from all mitzvos, but on Shabbat he eats meat and wine and is obligated in all mitzvos; Rabban Shimon ben Gamliel says one who is obligated in these is obligated in all.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו תשמיש המטה איכא בינייהו",
+      "en": "Rabbi Yochanan says the difference between the two opinions is marital relations on Shabbat, which the first Tanna forbids and Rabban Shimon ben Gamliel requires.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהת פטור מקריאת שמע ומן התפלה",
+      "en": "The baraita gives the exemption even though the Mishnah limits it to when the deceased lies before him; Rav Pappa limits the baraita to one who turns his face and eats.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כיון שמוטל עליו לקוברו כמוטל לפניו דמי",
+      "en": "Rav Ashi: as long as he must still bury the deceased it counts as lying before him, as Abraham 'rose from before his dead' while still having to buy a burial place.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "המשמר את המת אף על פי שאינו מתו",
+      "en": "The Mishnah mentions the relative, but a baraita says even one who guards a corpse not his own is exempt; the Gemara says both are exempt, a relative even if not guarding and a guard even if not a relative.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "לא יהלך אדם בבית הקברות ותפילין בראשו",
+      "en": "But walking in a cemetery with tefillin or a Torah scroll is forbidden as mocking the poor; the Gemara answers that this applies within four cubits of a grave, while a relative or guard is exempt even beyond four cubits.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "בן עזאי אומר היו באים בספינה מניחו בזוית זו",
+      "en": "A baraita says two guards take turns guarding and reciting, while Ben Azzai says on a ship they may set the body in one corner and both pray in another; Ravina says they differ on whether to fear mice even on a ship.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המוליך עצמות ממקום למקום",
+      "en": "One who transports bones may not put them in a saddlebag on a donkey and ride on them, except from fear of gentiles or robbers, and the same holds for a Torah scroll.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הרואה המת ואינו מלוהו עובר משום",
+      "en": "One who sees a funeral and does not escort it transgresses 'one who mocks the poor mocks his Maker', while one who escorts it is called a lender to God.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רבי חייא ורבי יונתן הוו שקלי ואזלי בבית הקברות",
+      "en": "Rabbi Chiyya told Rabbi Yonatan to lift his dangling tzitzis in a cemetery lest the dead say they will join them tomorrow and are mocking them now.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "והמתים אינם יודעים מאומה",
+      "en": "Rabbi Yonatan objects with 'the dead know nothing'; Rabbi Chiyya explains that 'the living know they will die' refers to the righteous, who are called living even after death, as with Benayahu son of Yehoyada.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "A mourner before burial on Shabbat",
+    "cols": ["Tanna Kamma", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Meat, wine, blessings and zimmun", "cells": ["Obligated on Shabbat", "Obligated on Shabbat"] },
+      { "label": "Other mitzvos (such as marital relations)", "cells": ["Not all; relations forbidden (Rabbi Yochanan)", "All mitzvos apply, including relations"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

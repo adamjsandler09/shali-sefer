@@ -1,0 +1,93 @@
+{
+  "ref": "Berakhot 12b",
+  "summary": "The amud collects teachings of Rav through Rabba bar Chinnana: the Ten Days of Repentance wording, praying for one's fellow and for a scholar, and that shame over a sin brings forgiveness, shown through Saul. It then asks why the portion of Balak was considered and why the portion of tzitzit is in Shema, with its five themes, and the Mishnah's dispute between Ben Zoma and the Sages on mentioning the Exodus at night. It ends with the Sages' answer that the Exodus will become secondary in Messianic times, which continues into 13a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כל השנה כולה אדם מתפלל האל הקדוש",
+      "en": "Rav: during the Ten Days of Repentance one says 'the holy King' and 'the King of justice'; Rabbi Elazar says 'the holy God' also works, and the halakha is like Rabba, who follows Rav.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שאפשר לו לבקש רחמים על חבירו ואינו מבקש נקרא חוטא",
+      "en": "One who can pray for his fellow and does not is called a sinner, and for a Torah scholar one should even make himself ill with worry, as David did for Doeg and Ahitophel.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל העושה דבר עבירה ומתבייש בו מוחלין לו",
+      "en": "Rav: one who sins and is ashamed is forgiven all his sins; the Gemara proves it from Saul, who did not ask the Urim and Tummim because he had killed the priests of Nov, yet Samuel told him 'tomorrow you and your sons will be with me' and a heavenly voice called him 'chosen of God'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בקשו לקבוע פרשת בלק בקריאת שמע",
+      "en": "The Sages wanted to add the portion of Balak to Shema but did not, to avoid burdening the congregation; the reason is 'He lay down like a lion', reminiscent of 'lying down and rising'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פרשת ציצית מפני מה קבעוה",
+      "en": "Why is the portion of tzitzit in Shema? Rabbi Yehuda bar Chaviva: it contains the mitzvah of tzitzit, the Exodus, the yoke of mitzvot, and warnings against heresy, lust and idolatry.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דעת מינים הרהור עבירה והרהור עבודה זרה מנלן",
+      "en": "A baraita reads 'after your hearts' as heresy, 'after your eyes' as sinful thoughts, and 'you go astray' as idolatry.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מזכירין יציאת מצרים בלילות",
+      "en": "Mishnah: the Exodus is mentioned at night; Rabbi Elazar ben Azarya says he was not able to prove it until Ben Zoma drew it from 'all the days of your life', where 'all' adds the nights.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וחכמים אומרים ימי חייך העולם הזה",
+      "en": "The Sages read 'the days of your life' as this world and 'all' as adding the days of Messiah.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "וכי מזכירין יציאת מצרים לימות המשיח",
+      "en": "Ben Zoma objects that Jeremiah says people will no longer say 'who brought us out of Egypt' in the days to come.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "לא שתעקר יציאת מצרים ממקומה",
+      "en": "The Sages answer that the Exodus will not be removed but become secondary to the redemption from the kingdoms, like Jacob's name 'no longer' being Jacob but Israel; the point continues on 13a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Mentioning the Exodus at night",
+    "cols": [
+      "Ben Zoma",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Meaning of 'all the days of your life'",
+        "cells": [
+          "'All' adds the nights",
+          "'All' adds the days of the Messiah"
+        ]
+      },
+      {
+        "label": "Mention at night",
+        "cells": [
+          "Required by the Torah",
+          "Not learned from this verse"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Berakhot 3b",
+  "summary": "The Gemara shows that each of the three reasons for not entering a ruin is needed in some case, then records the dispute between Rabbi (four watches) and Rabbi Natan (three), with its verse proofs. It follows King David, who rose at night to learn, asking how he knew midnight, and ends with David's lyre and the advisers he consulted before war. The list of advisers carries on into 4a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בחדתי",
+      "en": "Each reason for not entering a ruin is needed in a different case: suspicion applies even to a new ruin or to two immoral men, collapse to two upright men, and demons to a new ruin in a field or a place where demons are known.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבע משמרות הוי הלילה דברי רבי",
+      "en": "Rabbi says the night has four watches; Rabbi Natan says three.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ויבא גדעון ומאה איש אשר אתו בקצה המחנה",
+      "en": "Rabbi Natan proves three from Gideon's 'middle watch', which implies one before and one after; Rabbi answers it could be one of two middle watches, and Rabbi Natan says the verse does not say that.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "חצות לילה אקום להודות לך",
+      "en": "Rabbi's proof: David says he rises 'at midnight' and 'my eyes forestall the watches', which fits only if midnight is two watches before dawn, so there are four.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ורבי נתן סבר לה כרבי יהושע",
+      "en": "Rabbi Natan reads it with Rabbi Yehoshua's third hour, when kings rise: from midnight to the third hour is two watches; Rav Ashi says one and a half watches are also called 'watches'.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין אומרין בפני המת אלא דבריו של מת",
+      "en": "Before the dead one speaks only of matters concerning the dead; Rabbi Abba bar Kahana's two versions disagree on whether this includes non-Torah talk or only Torah.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ודוד בפלגא דליליא הוה קאי",
+      "en": "Did David really rise at midnight? Another verse says he rose at the 'neshef', which means evening.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מעולם לא עבר עלי חצות לילה בשינה",
+      "en": "Several answers: midnight never passed him asleep; he dozed like a horse until midnight, then rose like a lion; or he learned Torah until midnight and sang praise after.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הא נשף צפרא הוא",
+      "en": "But 'neshef' also seems to mean morning; Rava resolves that the word covers both twilights, one when day gives way to night and one when night gives way to day.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ודוד מי הוה ידע פלגא דליליא אימת",
+      "en": "Even Moses said 'about midnight' because he was unsure of it, so how could David know exactly?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כנור היה תלוי למעלה ממטתו של דוד",
+      "en": "A lyre hung over David's bed and the north wind played it at midnight; then he learned Torah until dawn, when the sages came to him about the people's livelihood, and he sent them to war.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "מיד יועצים באחיתופל",
+      "en": "Before going to war they consulted Ahitophel as adviser, the Sanhedrin, and the Urim and Tummim, as Rav Yosef derives from a verse in Chronicles.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

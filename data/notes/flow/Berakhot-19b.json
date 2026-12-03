@@ -1,0 +1,69 @@
+{
+  "ref": "Berakhot 19b",
+  "summary": "The amud explains which consolers in the row are exempt from Shema, then asks how far human dignity (kevod haberiyot) overrides a Torah prohibition. Rav says one removes forbidden mixed fibers even in the street, and the Gemara tests this against several sources, concluding that human dignity only sets aside the rabbinic fences built on 'lo sasur', until a Nazirite source begins a further proof that continues on 20a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שורה הרואה פנימה פטורה ושאינה רואה פנימה חייבת",
+      "en": "A baraita: the row that sees the mourners is exempt and the one that does not is obligated; Rabbi Yehuda says those who came on account of the mourner are exempt and those who came for their own reasons are obligated.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוצא כלאים בבגדו פושטן אפילו בשוק",
+      "en": "Rav: one who finds forbidden mixed wool and linen on his clothing takes it off even in the street, since where God's name is profaned no honor is given to a teacher or to human dignity.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בא בטמאה באין עמו בטמאה",
+      "en": "A baraita has a funeral party take an impure path to honor a mourner; Rabbi Abba answers it was a beit haperas, where impurity is only rabbinic, as Shmuel's blowing of dust and Rav's trodden field show.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מדלגין היינו על גבי ארונות של מתים",
+      "en": "Rabbi Elazar bar Tzadok says priests jumped over coffins to greet kings; Rava answers that most coffins have a handbreadth of air, so the impurity is only rabbinic, and the Sages did not extend the decree for kings' honor.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "גדול כבוד הבריות שדוחה את לא תעשה",
+      "en": "A baraita says human dignity overrides a prohibition of the Torah, and Rav bar Shaba says it means the prohibition of 'lo sasur', at which the students laughed.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "גברא רבה אמר מילתא לא תחיכו עליה",
+      "en": "Rav Kahana rebukes them: all rabbinic enactments rest on 'lo sasur', so dignity sets aside a rabbinic law, and thus technically a Torah command, but nothing more.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "פעמים שאתה מתעלם מהם ופעמים שאין אתה מתעלם מהם",
+      "en": "A baraita on lost objects says one may disregard a lost object that is beneath his dignity, such as a kohen at a cemetery or an elder; the Gemara answers that the verse itself creates the exception and monetary laws are not a source for prohibitions.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ולאחתו מה תלמוד לומר",
+      "en": "A baraita on the Nazirite asks why 'and for his sister' is written, to teach that if one was going to slaughter his Pesach or circumcise his son and a relative died, he does not become impure.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לאחותו הוא דאינו מטמא",
+      "en": "The baraita learns that the Nazirite avoids impurity for his sister but does become impure for a met mitzvah, a corpse with no one to bury it, which leads to the question of whether this shows dignity overriding a Torah law; it continues on 20a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Which consolers in the row are exempt from Shema",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Exempt", "cells": ["The row that sees the mourners", "Those who came on account of the mourning"] },
+      { "label": "Obligated", "cells": ["The row that does not see inside", "Those who came for their own reasons"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

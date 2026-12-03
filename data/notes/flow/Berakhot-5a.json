@@ -1,0 +1,105 @@
+{
+  "ref": "Berakhot 5a",
+  "summary": "The Gemara continues Shema on one's bed: the advice to fight the evil inclination, the protection it brings, and the principle that all of Torah was given at Sinai. It then moves to suffering: examining one's deeds, 'afflictions of love', and the view of Rabbi Yochanan that both kinds of affliction in the dispute count as love. It ends with the three gifts that come through suffering and the start of a baraita on Torah and acts of kindness, which continues into 5b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אף תלמיד חכם מיבעי ליה למימר חד פסוקא דרחמי",
+      "en": "A Torah scholar need not read the full Shema on his bed, but Abaye says he should still say one verse of mercy, such as 'into Your hand I entrust my spirit'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לעולם ירגיז אדם יצר טוב על יצר הרע",
+      "en": "Resh Lakish: one should rouse the good inclination against the evil one; if that fails, study Torah, then read Shema, and then remember the day of death.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואתנה לך את לחת האבן והתורה והמצוה",
+      "en": "Resh Lakish reads 'tablets, Torah, mitzvah, which I wrote, to teach them' as the Ten Commandments, Scripture, Mishnah, Prophets and Writings, and Talmud, all given to Moses at Sinai.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הקורא קריאת שמע על מטתו כאלו אוחז חרב",
+      "en": "Rabbi Yitzchak: reading Shema on one's bed is like holding a double-edged sword, and it keeps demons away.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל העוסק בתורה יסורין בדילין הימנו",
+      "en": "Resh Lakish: one who learns Torah keeps suffering away; Rabbi Yochanan replies that even schoolchildren know that, and the verse really warns that one able to learn who does not is sent painful afflictions.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יפשפש במעשיו",
+      "en": "If suffering comes, one should examine his deeds, then blame neglect of Torah, and if he finds nothing he can be sure it is 'afflictions of love'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שהקדוש ברוך הוא חפץ בו מדכאו ביסורין",
+      "en": "Rav Huna: one whom God desires He crushes with suffering, provided he accepts it knowingly and with love; his reward is children, long life and lasting Torah.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "פליגי בה רבי יעקב בר אידי ורבי אחא בר חנינא",
+      "en": "Which afflictions are of love: those that do not prevent Torah study, or those that do not prevent prayer? Rabbi Yochanan says both count.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "קל וחומר משן ועין",
+      "en": "A slave goes free when a master destroys a tooth or an eye, so suffering that cleanses the whole body surely frees a person from his sins.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "נאמר ברית במלח ונאמר ברית ביסורין",
+      "en": "Resh Lakish links the 'covenant' of salt, which sweetens meat, to the 'covenant' of suffering, which cleanses all of a person's sins.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "שלש מתנות טובות נתן הקדוש ברוך הוא לישראל",
+      "en": "Rabbi Shimon bar Yochai: Torah, the Land of Israel and the World-to-Come were each given only through suffering, each with a verse beside a word about rebuke.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תני תנא קמיה דרבי יוחנן",
+      "en": "A tanna recites to Rabbi Yochanan a baraita about one who engages in Torah and in acts of kindness; the sentence is cut off and continues on 5b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Which afflictions are 'of love'",
+    "cols": [
+      "Rabbi Yaakov bar Idi or Rabbi Acha bar Chanina",
+      "The other of them"
+    ],
+    "rows": [
+      {
+        "label": "Afflictions of love are those that do not stop",
+        "cells": [
+          "Torah study",
+          "Prayer"
+        ]
+      },
+      {
+        "label": "Verse",
+        "cells": [
+          "'Happy is the man whom You afflict, and teach from Your Torah'",
+          "'Blessed is God who did not turn away my prayer'"
+        ]
+      }
+    ],
+    "ruling": [
+      "Rabbi Yochanan: both kinds are afflictions of love",
+      "Rabbi Yochanan: both kinds are afflictions of love"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "ref": "Berakhot 13b",
+  "summary": "The amud finishes the dispute over how much of Shema needs intent: Rabbi Akiva says the whole first paragraph, and Rabbi Yochanan follows him and Rabbi Acha. It then covers extending the word 'echad', Rabbi Yehuda HaNasi's one-verse Shema, falling asleep after the first verse, and reading Shema while lying on one's back. It ends by smoothing out Rabbi Meir's and Rabbi Yehuda's rules on greetings in the Mishnah, continuing into 14a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אשר אנכי מצוך היום על לבבך",
+      "en": "Rabbi Akiva answers Rabbi Eliezer that the verse 'which I command you this day' shows the whole paragraph needs intent, and Rabbi Yochanan rules like him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הקורא את שמע צריך שיכוין את לבו",
+      "en": "A Tosefta says one must direct his heart throughout, but Rabbi Acha in Rabbi Yehuda's name says intent in the first paragraph is enough, and Rabbi Yochanan rules like him.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עד כאן מצות כוונה",
+      "en": "Rav Zutra says up to 'upon your heart' is the mitzvah of intent and after it the mitzvah of reading; Rabbi Yoshiya says the reverse.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא מכאן ואילך מצות קריאה",
+      "en": "The Gemara asks why each switches at that point, since the same phrases appear in the second paragraph; it answers that up to there both intent and reading apply, and afterward only one, as the second paragraph's verses are used for other laws.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "עד כאן צריכה כוונת הלב דברי רבי מאיר",
+      "en": "Rabbi Meir says intent is required only up to the first verse 'Hear, Israel', and Rava rules like Rabbi Meir.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סומכוס אומר כל המאריך",
+      "en": "Sumakhos: one who lengthens 'echad' has his days and years lengthened, but must stress the dalet and not rush the chet; Rabbi Yirmeya was told that once he had crowned God over heaven, earth and four directions, no more is needed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "על לבבך בעמידה",
+      "en": "Rav Yehuda says one stands for Shema up to 'upon your heart', but Rabbi Yochanan says for the whole first paragraph, consistent with his ruling like Rabbi Acha.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זו קריאת שמע של רבי יהודה הנשיא",
+      "en": "A baraita says one verse was Rabbi Yehuda HaNasi's Shema, and Rav was told he accepted the yoke of Heaven by passing his hands over his face.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חוזר וגומרה או אינו חוזר וגומרה",
+      "en": "Bar Kappara says he did not finish it later and Rabbi Shimon his son says he did; Bar Kappara asks why Rabbi would then teach topics of the Exodus, and the answer is to mention it at its proper time.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר שמע ישראל ה׳ אלהינו ה׳ אחד ונאנס בשינה",
+      "en": "Rav: one who said the first verse and fell asleep has fulfilled his duty; Rav Nachman and Rav Yosef would strain to say the first verse only.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פרקדן לא יקרא קריאת שמע",
+      "en": "Rav Yosef says one lying on his back may not read Shema, but Rabbi Yehoshua ben Levi cursed one who sleeps like that, and Rabbi Yochanan, who read in a leaning position, did so because he was heavy.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "משיב מחמת מאי",
+      "en": "In Rabbi Meir's Mishnah, replying seems redundant, since greeting is already allowed; the Gemara says the Mishnah is missing words, and Rabbi Meir allows replying all the more so.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How much of Shema needs intent",
+    "cols": [
+      "Rabbi Eliezer",
+      "Rabbi Akiva",
+      "Rabbi Acha for Rabbi Yehuda",
+      "Rabbi Meir"
+    ],
+    "rows": [
+      {
+        "label": "Intent needed for",
+        "cells": [
+          "Only up to 'these' in the first paragraph",
+          "The whole first paragraph",
+          "The first paragraph",
+          "Only the first verse 'Hear, Israel'"
+        ]
+      },
+      {
+        "label": "Ruled by",
+        "cells": [
+          "Not ruled",
+          "Rabbi Yochanan (Rabba bar bar Chana)",
+          "Rabbi Yochanan (Rabba bar bar Chana)",
+          "Rava"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Rabbi Yochanan: the halakha follows him",
+      "Rabbi Yochanan: the halakha follows him",
+      "Rava: the halakha follows him"
+    ]
+  }
+}

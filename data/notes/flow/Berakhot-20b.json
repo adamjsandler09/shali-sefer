@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 20b",
+  "summary": "The amud explains why the Mishnah bothers to list each obligation or exemption of women (Shema, tefillin, prayer, mezuzah, Grace after Meals), and why women are still obligated in kiddush by Torah law. It asks whether women's Grace is from the Torah and can exempt others, then opens the next Mishnah: one who is impure from a seminal emission contemplates Shema but does not say the blessings, and the Gemara debates whether thought is like speech, continuing into 21a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "קריאת שמע פשיטא מצות עשה שהזמן גרמא",
+      "en": "Why does the Mishnah say women are exempt from Shema when that is obvious from the rule exempting women from time-bound positive mitzvos? It teaches that one might have thought they were obligated because Shema accepts God's kingship.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומן התפלין פשיטא מהו דתימא הואיל ואתקש למזוזה",
+      "en": "Each item is likewise explained: tefillin might have been thought to follow mezuzah, which is grouped with it; prayer, though tied to times, is a plea for mercy; mezuzah might be like Torah study; and Grace after Meals might be tied to mealtimes.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "נשים חייבות בקדוש היום דבר תורה",
+      "en": "Rav Adda bar Ahava says women are obligated in kiddush by Torah law, though it is time-bound; Abaye says this is rabbinic, but Rava objects that then the Rabbis would have made all such mitzvos obligatory.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "זכור ושמור כל שישנו בשמירה ישנו בזכירה",
+      "en": "Rava answers from 'Remember' and 'Keep' the Shabbos day: whoever is bound to observe it is bound to remember it, so women, who must observe it, must also say kiddush.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "נשים בברכת המזון דאורייתא או דרבנן",
+      "en": "Ravina asks whether women's obligation in Grace is from the Torah or the Rabbis, which matters for whether a woman can fulfill the obligation for a group.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בן מברך לאביו ועבד מברך לרבו ואשה מברכת לבעלה",
+      "en": "A baraita says a son, slave or wife may bless on behalf of the father, master or husband, but a curse comes to the man whose wife and children bless for him; the Gemara answers that this baraita may speak of a rabbinic-level meal, which a minor or a woman can fulfill for another.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמרו מלאכי השרת לפני הקדוש ברוך הוא",
+      "en": "The angels ask God how He can show favor to Israel when the Torah says He takes no bribe; He answers that the Torah told them to bless only when satisfied, but they bless even over an olive-sized or egg-sized amount.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בעל קרי מהרהר בלבו ואינו מברך",
+      "en": "Mishnah: one who is impure from an emission contemplates Shema in his heart and says no blessings before or after; over food he blesses afterward but not before; Rabbi Yehuda says he blesses before and after.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "זאת אומרת הרהור כדבור דמי",
+      "en": "Ravina infers that thought counts like speech, since otherwise he would not need to think the words; the Gemara asks why he may not speak them, and answers by comparing it to Sinai, where speech required purification.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "הרהור לאו כדבור דמי דאי סלקא דעתך",
+      "en": "Rav Chisda argues the opposite, that thought is not like speech, since otherwise he would speak it; Rabbi Elazar answers that he thinks it so that he not sit idle while everyone else is reciting.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "בדבר שהצבור עוסקין בו",
+      "en": "Rav Adda bar Ahava adds that it is fitting to occupy oneself with the matter the community is engaged in, which is why he thinks Shema and not another chapter.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Is thought like speech? (one impure from an emission)",
+    "cols": ["Ravina", "Rav Chisda"],
+    "rows": [
+      { "label": "Contemplating Shema in the heart", "cells": ["Counts like speech", "Does not count like speech"] },
+      { "label": "Why he contemplates", "cells": ["It fulfills the obligation", "So he is not idle while others recite (Rabbi Elazar)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

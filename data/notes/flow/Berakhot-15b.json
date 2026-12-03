@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 15b",
+  "summary": "The amud finishes the long discussion of whether the Mishnah on a deaf person reading the Megilla follows Rabbi Yosei, and settles that Rabbi Yehuda himself allows a deaf person's act only after the fact in Shema, so the halakha is like Rabbi Yehuda in the name of Rabbi Elazar ben Azarya. It then covers hearing in other mitzvos, 'both rulings lenient', the resurrection of the dead from a verse, and rules for writing and clearly pronouncing the words of Shema. It ends by starting a new teaching of Rabbi Chama son of Rabbi Chanina, which continues on 16a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "דילמא רבי יהודה היא ולכתחלה הוא דלא",
+      "en": "Perhaps the Megilla Mishnah is Rabbi Yehuda, who forbids a deaf person only ab initio; the Gemara answers that the Mishnah lists a deaf person alongside the fool and the minor, whose reading is invalid even after the fact.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי יהודה מכשיר בקטן מכלל דרישא לאו רבי יהודה היא",
+      "en": "If Rabbi Yehuda is the author, why does the end of the Mishnah say he allows a minor? The Gemara answers that the Mishnah is abbreviated: the minor excluded is one too young for training, while Rabbi Yehuda explains that an older minor is fine.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא הא דתני רבי יהודה בריה דרבי שמעון בן פזי",
+      "en": "The earlier baraitos about teruma and Grace are again tested against Rabbi Yehuda and Rabbi Yosei and still do not fit neatly, until the Gemara explains again that Rabbi Yehuda follows his teacher Rabbi Elazar ben Azarya in some places and Rabbi Meir in others.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חסדא אמר רב שילא הלכה כרבי יהודה",
+      "en": "The halakha follows Rabbi Yehuda in the name of Rabbi Elazar ben Azarya: one must hear oneself ab initio, but if one did not, it still counts afterward; both statements are needed to avoid two wrong conclusions.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת בקריאת שמע אבל בשאר מצות",
+      "en": "Rav Yosef first says the dispute is only about Shema, and in other mitzvos everyone requires hearing; a baraita on Grace refutes this, so he is corrected to say everyone allows a deaf person's act in other mitzvos, and the verse 'Hasket ushma' is about words of Torah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הלכה כדברי שניהם להקל",
+      "en": "Rabbi Tavi in the name of Rabbi Yoshiya: in both Mishnah disputes (hearing oneself, and precise pronunciation) the halakha follows the lenient view.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מה רחם מכניס ומוציא אף שאול מכניס ומוציא",
+      "en": "Rabbi Tavi also teaches that Scripture joins the grave and the womb, since both take in and give back, and a fortiori the grave, entered with loud mourning, can give back loudly, which answers those who deny resurrection from the Torah.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "וכתבתם הכל בכתב אפילו צואות",
+      "en": "A baraita says 'u'chtavtam' means writing everything, even the commands; Rava says this is Rabbi Yehuda, who excludes commands from the sota scroll, and the verse is needed to prevent a comparison to sota.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ולמדתם שיהא למודך תם",
+      "en": "Another baraita reads 'u'limadtem' as one's learning being 'complete', leaving a pause between words where one ends with the same letter the next begins, as in 'al levavecha' and 'bechol levavecha'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הקורא קריאת שמע ומדקדק באותיותיה מצננין לו גיהנם",
+      "en": "Rabbi Chama son of Rabbi Chanina: whoever recites Shema and carefully pronounces its letters has Gehinnom cooled for him, reading the verse about snow in Tzalmon as a hint.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואמר רבי חמא ברבי חנינא למה נסמכו",
+      "en": "Rabbi Chama son of Rabbi Chanina begins another teaching on why two things are placed next to each other, which continues on 16a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Hearing one's own Shema and a deaf person",
+    "cols": ["Rabbi Yehuda", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Shema not heard by own ear", "cells": ["Valid after the fact (ab initio forbidden)", "Not valid even after the fact"] },
+      { "label": "Imprecise pronunciation", "cells": ["Not valid", "Valid"] }
+    ],
+    "ruling": ["Halakha like Rabbi Yehuda (in the name of Rabbi Elazar ben Azarya) on hearing; Rabbi Yoshiya rules leniently on both", "Not the halakha on hearing"]
+  }
+}

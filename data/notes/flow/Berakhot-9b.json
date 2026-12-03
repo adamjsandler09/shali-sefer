@@ -1,0 +1,104 @@
+{
+  "ref": "Berakhot 9b",
+  "summary": "The midrash on the Egyptian spoils and Elijah's double 'answer me' ends, and the Mishnah on the morning Shema begins: from when one can tell blue from white, with Rabbi Eliezer, Rabbi Yehoshua and the baraita's other signs. Rav Huna and Abaye set the practice, and the Gemara explains the vatikin custom of joining redemption to prayer, how this fits with 'Lord, open my lips', and why 'may the words of my mouth' ends the Amida after eighteen psalms. It continues into 10a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ועבדום וענו אתם קיים בהם",
+      "en": "God asked Israel to borrow the Egyptians' vessels so Abraham would not say that only the slavery was fulfilled; Israel would have preferred to leave at once, like a prisoner told he would be freed tomorrow with money.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וישאלום אמר רבי אמי",
+      "en": "'They lent them' means against the will of the Egyptians or of Israel, who feared the burden; they left Egypt like a trap without grain or a pool without fish.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אהיה אשר אהיה",
+      "en": "God told Moses to say 'I was with you and will be with you in later subjugations'; Moses replied 'enough for each trouble in its time', so God said only 'I will be has sent me'. Likewise Elijah's two 'answer me' ask for fire and for their hearts to be turned.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מאימתי קורין את שמע בשחרית משיכיר בין תכלת ללבן",
+      "en": "Mishnah: the morning Shema starts when one can tell blue from white (Rabbi Eliezer: blue from leek-green) and is finished by sunrise; Rabbi Yehoshua says by the third hour; later reading loses nothing, like reading Torah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בין תכלת ללבן",
+      "en": "The Gemara asks what 'blue and white' means, since wool of both colors is distinguishable at night, and says it means the blue and white threads of one tzitzit.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "משיכיר בין זאב לכלב",
+      "en": "A baraita: Rabbi Meir says wolf from dog, Rabbi Akiva donkey from wild donkey, and Acherim say seeing an acquaintance four cubits away.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הלכה כאחרים",
+      "en": "Rav Huna rules like Acherim; Abaye says that for tefillin, but for Shema act like the vatikin, who finished it at sunrise to join redemption to the prayer, from 'they shall fear You with the sun'.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל הסומך גאולה לתפלה אינו נזוק כל היום כולו",
+      "en": "Joining redemption to prayer protects from harm all day; Rabbi Zeira says he was harmed, but is told that was merely bringing myrtle to the king, which has its own reward.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "היכי מצי סמיך",
+      "en": "How can one join redemption to prayer, given that 'Lord, open my lips' comes first?",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כיון דקבעוה רבנן בתפלה כתפלה אריכתא דמיא",
+      "en": "Rabbi Elazar tried limiting the verse to certain prayers, but Rav Ashi says that since the Sages fixed it as part of the prayer it counts as one long prayer, just like Hashkivenu with redemption.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא תקנוהו רבנן לאחר שמונה עשרה ברכות",
+      "en": "Why is 'may the words of my mouth' said after the eighteen blessings rather than before? Because David said it after eighteen psalms.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הני שמונה עשרה תשע עשרה הוין",
+      "en": "There are nineteen psalms before that verse; the answer is that psalms 1 and 2 count as one, shown by David saying 'Halleluya' only after 103 psalms, a proof that continues on 10a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "When the morning Shema may begin",
+    "cols": [
+      "Rabbi Eliezer",
+      "Rabbi Meir",
+      "Rabbi Akiva",
+      "Acherim"
+    ],
+    "rows": [
+      {
+        "label": "Sign of the time",
+        "cells": [
+          "Blue from leek-green",
+          "Wolf from dog",
+          "Donkey from wild donkey",
+          "An acquaintance four cubits away"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided",
+      "Rav Huna: the halakha follows Acherim"
+    ]
+  }
+}

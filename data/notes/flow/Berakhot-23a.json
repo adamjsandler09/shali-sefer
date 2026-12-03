@@ -1,0 +1,80 @@
+{
+  "ref": "Berakhot 23a",
+  "summary": "The amud finishes the dispute over where one resumes prayer after stopping, which Rav Ashi explains by whether a person who needed to relieve himself is unfit to pray, then teaches that one who needs the bathroom may not pray and how long he can hold himself. It then turns to wearing tefillin near a bathroom: the disputes of Beit Shammai, Beit Hillel and Rabbi Akiva, how the practice changed, and how to carry them. The amud ends with Rabbi Yochanan's custom, which continues on 23b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אם שהה כדי לגמור את כולה חוזר לראש",
+      "en": "Rav Chisda and Rav Hamnuna differ on whether one resumes at the start if he delayed long enough to finish the whole prayer; Rav Ashi says both agree on that, and the real dispute is about one who did not delay.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "גברא דחויא הוא ואין ראוי",
+      "en": "One Sage holds that the person was unfit to pray when he began because he needed to relieve himself, so he repeats from the start; the other holds he was fit and resumes where he stopped.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הנצרך לנקביו אל יתפלל ואם התפלל תפלתו תועבה",
+      "en": "A baraita says one who needs the bathroom may not pray, and if he did his prayer is an abomination; Rav Zevid or Rav Yehuda limits it to one who cannot hold himself, up to a parsah, and it is learned from 'prepare to meet your God'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמור רגלך כאשר תלך אל בית האלהים",
+      "en": "Rabbi Shmuel bar Nachmani reads 'guard your foot' as guard against sin and bring a sacrifice if you sin; Rava adds that fools sacrifice without repenting, and Rav Ashi says it also means to guard one's orifices when praying.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנכנס לבית הכסא חולץ תפיליו ברחוק ארבע אמות",
+      "en": "One entering a bathroom removes his tefillin four cubits away; Rav Sheshet says that applies to a fixed bathroom, while for a temporary one he removes them and relieves himself immediately.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו שיכנס אדם בתפילין לבית הכסא קבוע להשתין מים",
+      "en": "May one enter a fixed bathroom wearing tefillin just to urinate? Ravina permits and Rav Adda bar Mattana forbids; Rava forbids, fearing he will relieve himself or pass wind in them.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ובית הלל אומרים אוחזן בידו ונכנס",
+      "en": "Beit Shammai: he leaves them in a window facing the public area; Beit Hillel: he holds them in his hand; Rabbi Akiva: in his garment, corrected to garment and hand together.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "ומעשה בתלמיד אחד שהניח תפיליו",
+      "en": "A student left tefillin in a hole near the public road, a prostitute took them and falsely claimed he had paid her with them, and he died by falling from a roof, so the Sages decreed to hold them in garment and hand.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "בראשונה היו מניחין תפילין בחורין הסמוכים לבית הכסא",
+      "en": "The practice changed: first holes near the bathroom (mice took them), then windows facing the public road (passersby took them), finally holding them in hand.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הלכה גוללן כמין ספר ואוחזן בימינו כנגד לבו",
+      "en": "Roll them like a scroll and hold them in the right hand opposite the heart with no strap hanging a handbreadth; if there is no time left in the day to put them on, make a handbreadth pouch for them at night.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כי הוה בעי למיעל לבית הכסא כי הוה נקיט ספרא דאגדתא",
+      "en": "Rabba bar bar Chana saw that Rabbi Yochanan would hand over a book of aggadah before entering the bathroom but not tefillin, because the Sages permitted carrying them, which continues on 23b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Tefillin when entering a fixed bathroom",
+    "cols": ["Beit Shammai", "Beit Hillel", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Where are they kept", "cells": ["Left in a window facing the public road", "Held in his hand", "Held in his garment"] }
+    ],
+    "ruling": ["Not the practice (rabbinic decree)", "Practice is to hold them in hand and garment", "Corrected to garment and hand together"]
+  }
+}

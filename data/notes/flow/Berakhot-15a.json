@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 15a",
+  "summary": "The amud finishes the teaching that the complete acceptance of Heaven's kingdom includes washing hands, tefillin, Shema and prayer in order, and what to do if no water is at hand. It then opens a Mishnah about reciting Shema inaudibly, imprecisely or out of order, and spends most of the amud on whether the dispute of Rabbi Yosei and Rabbi Yehuda about hearing one's own words is about ab initio or after the fact, testing this against rulings on a deaf person, teruma, Grace after Meals and the Megilla. The Megilla discussion continues onto 15b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ויטול ידיו ויניח תפילין ויקרא קריאת שמע ויתפלל",
+      "en": "One who relieves himself, washes his hands, puts on tefillin, recites Shema and prays has accepted the complete kingdom of Heaven; Rabbi Yochanan adds that Scripture counts it as if he built an altar and offered a sacrifice.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מי שאין לו מים לרחוץ ידיו מקנח ידיו בעפר",
+      "en": "A scholar from Eretz Yisrael says one without water may wipe his hands with earth, a stone or a splinter, and Rava agrees because the verse says 'in cleanness', not 'in water'; one need not chase water for Shema, but for prayer must go up to a parsa ahead.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הקורא את שמע ולא השמיע לאזנו יצא",
+      "en": "Mishnah: one who recites Shema without hearing himself has fulfilled his duty, but Rabbi Yosei says not; with imprecise pronunciation Rabbi Yosei says he has, Rabbi Yehuda says he has not; reading out of order does not count, and after an error one returns to the place of the mistake.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי יוסי",
+      "en": "Rabbi Yosei learns from the word 'Shema' that one must hear what one says, while the first Tanna uses it to teach that Shema may be said in any language; Rabbi Yosei takes both lessons from the word.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "חרש המדבר ואינו שומע לא יתרום",
+      "en": "Another Mishnah says a deaf person who speaks may not separate teruma, but if he did, it is valid teruma; whose view is a ruling that is valid after the fact only?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי יוסי היא",
+      "en": "Rav Chisda says it is Rabbi Yosei, who invalidates Shema even after the fact because it is from the Torah, while teruma is only a concern because of the rabbinic blessing and still takes effect without it.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "דילמא רבי יהודה היא",
+      "en": "Perhaps it is Rabbi Yehuda, valid after the fact but not ab initio; the Gemara answers that the Mishnah's wording of an already-done case shows how far Rabbi Yosei goes, since Rabbi Yehuda would allow it even ab initio.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "לא יברך אדם ברכת המזון בלבו ואם בירך יצא",
+      "en": "A baraita says one may not say Grace silently, but if he did he has fulfilled his duty; this fits neither Rabbi Yosei nor Rabbi Yehuda as just explained, so the Gemara returns to Rabbi Yehuda being valid only after the fact.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "חרש המדבר ואינו שומע תורם לכתחלה",
+      "en": "A baraita of Rabbi Yehuda son of Rabbi Shimon ben Pazi lets a deaf person separate teruma ab initio, which fits neither Rabbi Yehuda nor Rabbi Yosei as explained.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "הא דידיה הא דרביה",
+      "en": "Rabbi Yehuda himself allows it even ab initio, while his teacher Rabbi Elazar ben Azarya requires hearing; Rabbi Meir argues that the words follow the heart's intention, so the baraitos reflect Rabbi Meir and Rabbi Yehuda differently.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "הכל כשרים לקרות את המגילה חוץ מחרש",
+      "en": "The Mishnah on the Megilla excludes a deaf person; Rav Mattana says that fits Rabbi Yosei, and the Gemara asks how we know it follows Rabbi Yosei that even after the fact it is invalid, a discussion that continues on 15b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Reciting Shema without hearing oneself",
+    "cols": ["Tanna Kamma / Rabbi Yehuda", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Shema not audible to own ear", "cells": ["Fulfilled the duty", "Did not fulfill"] },
+      { "label": "Imprecise pronunciation of the letters", "cells": ["Rabbi Yehuda: did not fulfill", "Fulfilled the duty"] },
+      { "label": "Source from the word 'Shema'", "cells": ["Any language you understand", "Any language, and hear your own words"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

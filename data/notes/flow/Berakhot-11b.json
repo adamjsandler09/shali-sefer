@@ -1,0 +1,131 @@
+{
+  "ref": "Berakhot 11b",
+  "summary": "The Gemara explains the blessings before Shema: why the morning blessing says 'creates darkness', and whether the second is 'Ahavah Rabbah' or 'Ahavat Olam'. That leads to the blessing on Torah study, where Rav Huna, Rabbi Elazar, Rabbi Yochanan and Rava differ on which study requires a blessing, and to the formulas to use. It ends with the Mishnah from Tamid about the priests' 'one blessing', and whether it was Ahavah Rabbah or Yotzer Or, which continues into 12a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יוצר אור ובורא חשך",
+      "en": "The morning blessing before Shema quotes Isaiah: 'Who forms light and creates darkness'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לימא יוצר אור ובורא נוגה",
+      "en": "Why not say 'brightness' instead of 'darkness'? We say it as written, though the Gemara objects that 'evil' in the same verse is changed to 'all things'.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כדי להזכיר מדת יום בלילה ומדת לילה ביום",
+      "en": "Rava: it is to mention the quality of night by day and of day by night, and Abaye finds day mentioned at night in 'rolling away light before darkness'.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ואידך מאי היא",
+      "en": "What is the second blessing? Shmuel says Ahavah Rabbah, and a baraita says not Ahavat Olam, but the Sages say Ahavat Olam, quoting Jeremiah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "השכים לשנות עד שלא קרא קריאת שמע צריך לברך",
+      "en": "Shmuel: one who rises to learn before Shema must say a blessing on Torah, but after Shema he is covered by Ahavah Rabbah.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "למקרא צריך לברך ולמדרש אינו צריך לברך",
+      "en": "The sages disagree on what study needs a blessing: Rav Huna says Scripture only, Rabbi Elazar Scripture and midrash, Rabbi Yochanan also Mishnah, and Rava even Talmud, as Rav washed his hands and blessed before teaching the Sifra.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי מברך",
+      "en": "What is the Torah blessing? Shmuel: 'Who commanded us to engage in words of Torah'; Rabbi Yochanan adds 'make the words of Your Torah sweet'; Rav Hamnuna: 'Who chose us and gave us His Torah'; and the Gemara concludes to say all of them.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אמר להם הממונה ברכו ברכה אחת",
+      "en": "A Mishnah in Tamid says the priests were told to bless one blessing before reciting Shema; what was that blessing?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הכי אמר שמואל אהבה רבה",
+      "en": "Rav Yehuda, in Shmuel's name, says it was Ahavah Rabbah.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "רבי זריקא אמר רבי אמי אמר רבי שמעון בן לקיש יוצר אור",
+      "en": "Rabbi Zerika in Resh Lakish's name says it was Yotzer Or, but Rav Yitzchak bar Yosef says Resh Lakish only implied it.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "זאת אומרת ברכות אין מעכבות זו את זו",
+      "en": "The implied rule: blessings do not hold each other up, so if only one is said the other is not required for the first to count.",
+      "refTo": 10
+    },
+    {
+      "type": "p",
+      "he": "אי אמרת בשלמא יוצר אור הוו אמרי",
+      "en": "That fits if the priests said only Yotzer Or and not Ahavah Rabbah, yet they were counted as having fulfilled their obligation.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Which study needs a Torah blessing",
+    "cols": [
+      "Rav Huna",
+      "Rabbi Elazar",
+      "Rabbi Yochanan",
+      "Rava"
+    ],
+    "rows": [
+      {
+        "label": "Scripture",
+        "cells": [
+          "Yes",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Midrash",
+        "cells": [
+          "No",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Mishnah",
+        "cells": [
+          "No",
+          "No",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Talmud",
+        "cells": [
+          "No",
+          "No",
+          "No",
+          "Yes"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

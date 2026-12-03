@@ -1,0 +1,80 @@
+{
+  "ref": "Berakhot 22a",
+  "summary": "The amud finishes the mishnah on a zav and a woman who saw blood after relations, and concludes that Rabbi Yehuda lets one impure from an emission contemplate the blessings, or rather treats them like derech eretz teachings. It then lists the Tannaim's different limits on Torah study for one impure from an emission, Rabbi Yehuda ben Beteira's view that words of Torah do not become impure, and the dispute over whether such a person must immerse, or whether nine kav poured is enough. It ends with a story from Usha that continues on 22b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא תימא מברך אלא מהרהר",
+      "en": "Rabbi Yehuda requires immersion for a simple emission, so his permission to bless in the Mishnah must mean contemplating the blessings in the heart.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומי אית ליה לרבי יהודה הרהור",
+      "en": "A baraita has Rabbi Meir say such a person thinks the blessings without speaking, while Rabbi Yehuda says he says them aloud, so Rabbi Yehuda does not accept thought; Rav Nachman bar Yitzchak answers that Rabbi Yehuda treats the blessings as derech eretz teachings, which are permitted.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "מה להלן באימה וביראה וברתת ובזיע",
+      "en": "A baraita learns from the Horeb verse that Torah is studied with awe; zavim, lepers and those who had relations with a niddah may therefore study, while those impure from an emission may not.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שונה הוא ברגיליות ובלבד שלא יציע את המשנה",
+      "en": "The Tannaim differ on how much he may study: Rabbi Yosei only what he knows; Rabbi Yonatan the Mishnah but not Gemara; Rabbi Natan also Gemara without God's names; Rabbi Yochanan the Cobbler not at all; Rabbi Yehuda only derech eretz.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אף על פי שמיקל אני על אחרים מחמיר אני על עצמי",
+      "en": "Rabbi Yehuda himself immersed in the river before teaching derech eretz to his students, saying he is strict with himself though lenient with others.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין דברי תורה מקבלין טומאה",
+      "en": "Rabbi Yehuda ben Beteira says words of Torah do not become impure, as fire does not, and told a hesitant student to open his mouth and let his words shine.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מציע את המשנה ואינו מציע את הגמרא",
+      "en": "Rav rules like Rabbi Meir that one may teach Mishnah but not Gemara; the others say both are forbidden (like Rabbi Yochanan the Cobbler) or both are permitted (like Rabbi Yehuda ben Beteira).",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "נהוג עלמא כהני תלת סבי",
+      "en": "Rav Nachman bar Yitzchak says practice follows Rabbi Elai on reishit hagez, Rabbi Yoshiya on diverse kinds, and Rabbi Yehuda ben Beteira on Torah study; Zeiri adds that they abolished immersion, or abolished handwashing for prayer.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "בעל קרי שנתנו עליו תשעה קבין מים טהור",
+      "en": "A baraita says nine kav of water poured over him purify one impure from an emission, a secret passed from Nachum Ish Gam Zu to Rabbi Akiva to Ben Azzai, who taught it in the market or whispered it to his students.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מה טיבן של טובלי שחרין",
+      "en": "Rabbi Yehoshua ben Levi asks what the point is of morning immersers when nine kav suffice; Rabbi Chanina answers that the requirement works as a fence against sin, since a woman once said 'you have forty se'ah to immerse in?' and the man stopped.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "רב נחמן תקן חצבא בת תשעה קבין",
+      "en": "Rav Nachman had a nine-kav jug made, but Rav Dimi says Rabbi Akiva and Rabbi Yehuda Gelostera allowed it only for a sick person with an involuntary emission, and Ravin begins an incident from Usha that continues on 22b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Torah study by one impure from an emission",
+    "cols": ["Rabbi Yosei", "Rabbi Natan ben Avishalom", "Rabbi Yochanan the Cobbler", "Rabbi Yehuda ben Beteira"],
+    "rows": [
+      { "label": "Study allowed", "cells": ["Only familiar mishnayot", "Mishnah and Gemara, no Divine Names", "None at all", "All; Torah does not become impure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud", "Practice follows him (Rav Nachman bar Yitzchak)"]
+  }
+}

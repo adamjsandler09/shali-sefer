@@ -8,7 +8,7 @@ Flow files: valid shape, 5–12 steps, known types, refTo points back, and every
 in Sefaria's Hebrew of that amud (nikud, HTML and punctuation ignored). Foundations files: valid shape, 6–10 terms.
 Prints one line per problem; exits 1 if there were any.
 """
-import json, os, re, sys, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, urllib.parse
 
 NIKUD = re.compile(r"[֑-ׇ]")
 TYPES = {"q", "a", "c", "p", "n"}
@@ -25,9 +25,9 @@ def norm(t):
 def hebrew_of(ref):
     if ref not in _cache:
         url = "https://www.sefaria.org/api/v3/texts/" + urllib.parse.quote(ref) + "?version=hebrew"
-        req = urllib.request.Request(url, headers={"User-Agent": "notes-check"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            d = json.load(r)
+        # curl, not urllib: Python's urllib has hung on Sefaria for some writers
+        out = subprocess.run(["curl", "-s", "-m", "40", "--retry", "2", "-A", "notes-check", url], capture_output=True, timeout=130).stdout
+        d = json.loads(out)
         def flat(x):
             return [z for y in x for z in flat(y)] if isinstance(x, list) else [x or ""]
         _cache[ref] = norm(" ".join(flat(d["versions"][0]["text"])))

@@ -1,0 +1,112 @@
+{
+  "ref": "Berakhot 10b",
+  "summary": "Hezekiah's prayer from the wall leads to his six innovations, the principle of relying on others' merit, and the Shunamite woman's room for Elisha with its lessons on hosting scholars. The Gemara then gives rules of prayer (a low place, feet together, no eating first), and returns to the Mishnah's morning Shema until the third hour, and what blessings one may say later. The amud ends with the new Mishnah in which Beit Shammai and Beit Hillel dispute the posture for Shema, continuing into 11a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מיד ויסב חזקיהו פניו אל הקיר ויתפלל",
+      "en": "Even if a true dream tells a person he will die tomorrow he should keep praying, so Hezekiah immediately turned to the wall; Resh Lakish reads 'wall' as the inner chambers of his heart, and Rabbi Levi as the wall the Shunamite built, pleading for a king who covered the Temple.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מאי והטוב בעיניך עשיתי",
+      "en": "Hezekiah's 'what was good in Your eyes I did' means he joined redemption to prayer (Rav) or hid the Book of Remedies (Rabbi Levi).",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ששה דברים עשה חזקיהו המלך",
+      "en": "Of six things Hezekiah did, the Sages approved hiding the Book of Remedies, grinding the copper snake and dragging his father's bones on a rope bed; they did not approve stopping the Gihon waters, cutting the Temple doors for Assyria, or leaping Nisan in Nisan.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי לית ליה לחזקיהו החדש הזה לכם",
+      "en": "How could he add a second Nisan? The answer is that he erred by thinking that the 30th of Adar, which could still be made the new month of Nisan, could be used for intercalation.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל התולה בזכות עצמו תולין לו בזכות אחרים",
+      "en": "One who relies on his own merit is answered through the merit of others, and the reverse; Moses cited the patriarchs but was saved through his own merit, while Hezekiah cited his own merit but was saved for David's sake.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נעשה נא עלית קיר קטנה",
+      "en": "Rav and Shmuel disagree whether the Shunamite's little room was an open upper room that was roofed or a veranda divided in two, and each explains the words 'wall' and 'upper room' accordingly.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרוצה להנות יהנה כאלישע",
+      "en": "A great man may accept gifts like Elisha or refuse them like Samuel; the Shunamite knew he was holy because no fly landed on his table and no stain was on his sheet, and a host who feeds a scholar is credited as if he offered a daily sacrifice.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אל יעמוד אדם במקום גבוה ויתפלל",
+      "en": "Rabbi Eliezer ben Yaakov: pray in a low place, with feet together like the angels, and not before eating, since one who eats first has cast God behind his back.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר שמואל הלכה כרבי יהושע",
+      "en": "The halakha is like Rabbi Yehoshua, that the morning Shema may be read until the third hour, and one who reads later loses nothing.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ובלבד שלא יאמר יוצר אור",
+      "en": "Rav Chisda says one may not say the blessing 'Yotzer Or' after that time, but a baraita says he says two blessings before and one after, so he is refuted; in another version he says 'loses nothing' means he still keeps the blessings.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "גדול הקורא קריאת שמע בעונתה יותר מהעוסק בתורה",
+      "en": "Rabbi Mani: reading Shema in its time is greater than studying Torah, since the Mishnah says reading later is 'like reading Torah'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים בערב כל אדם יטה ויקרא",
+      "en": "New Mishnah: Beit Shammai say recline at night and stand in the morning; Beit Hillel say each reads as he is, the verse meaning only the time. Rabbi Tarfon reclined as Beit Shammai and was endangered by robbers.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Posture for reading Shema",
+    "cols": [
+      "Beit Shammai",
+      "Beit Hillel"
+    ],
+    "rows": [
+      {
+        "label": "At night",
+        "cells": [
+          "Recline",
+          "As one is (any posture)"
+        ]
+      },
+      {
+        "label": "In the morning",
+        "cells": [
+          "Stand",
+          "As one is (any posture)"
+        ]
+      },
+      {
+        "label": "Meaning of 'lying down and rising'",
+        "cells": [
+          "The posture itself",
+          "The time of day"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided yet; discussed on the next amud",
+      "Not decided yet; discussed on the next amud"
+    ]
+  }
+}

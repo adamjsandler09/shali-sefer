@@ -1,0 +1,112 @@
+{
+  "ref": "Berakhot 9a",
+  "summary": "The Gemara resolves the dawn-hour contradiction and discusses when one may rely on Rabbi Shimon bar Yochai's ruling. It then explains Rabban Gamliel's reply to his sons and notices that the Mishnah leaves out the Paschal lamb, which leads to the dispute between Rabbi Elazar ben Azarya and Rabbi Akiva on when it may be eaten, with their verses and reasons. The amud closes with the start of the midrash on borrowing silver and gold from the Egyptians, continuing into 9b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לעולם יממא הוא",
+      "en": "For the parallel baraita the answer is the opposite: the hour before sunrise is day, and called 'night' only because some are still asleep then.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי שמעון שאמר משום רבי עקיבא",
+      "en": "Rabbi Yehoshua ben Levi's ruling is like Rabbi Shimon, but without Hashkivenu; Rav Yitzchak bar Yosef says he only implied it, and told two drunken rabbis that one can rely on Rabbi Shimon in an emergency.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ועד השתא לא שמיע להו הא דרבן גמליאל",
+      "en": "Didn't Rabban Gamliel's sons know his view? They asked whether the Sages disagree with him, in which case the majority rules, or hold with him and meant 'midnight' as a fence; he said the Sages agree with him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ורבן גמליאל מי קאמר עד חצות דקתני ולא זו בלבד אמרו",
+      "en": "Rabban Gamliel does not himself say 'until midnight'; the answer is that he meant that even for the Sages, who say 'midnight', the mitzvah really lasts until dawn.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ואילו אכילת פסחים לא קתני",
+      "en": "The Mishnah lists burning fats and eating offerings that last until dawn but omits the Paschal lamb.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורמינהי קריאת שמע ערבית והלל בלילי פסחים ואכילת פסח",
+      "en": "A baraita includes eating the Paschal lamb among mitzvot that last until dawn.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "לא קשיא הא רבי אלעזר בן עזריה הא רבי עקיבא",
+      "en": "The Mishnah is Rabbi Elazar ben Azarya, who learns 'on that night' from the night of the plague, so until midnight, while the baraita is Rabbi Akiva, who reads 'in haste' as the time Israel left, so until dawn.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "בשלמא לרבי אלעזר בן עזריה דאית ליה גזירה שוה",
+      "en": "What does Rabbi Akiva do with the word 'that' in 'that night'? It excludes eating on a second night, as one might compare the Paschal lamb to peace-offerings.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "לא תותירו עד בקר נפקא",
+      "en": "Rabbi Elazar ben Azarya gets the exclusion from 'leave nothing until morning', and Rabbi Akiva says 'morning' could mean the second morning; Rabbi Elazar says unspecified 'morning' means the first.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "והני תנאי כהני תנאי",
+      "en": "The same dispute appears between Rabbi Eliezer (you slaughter at evening, eat at sunset, burn at the time of exodus) and Rabbi Yehoshua (eat until the time of exodus).",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי אבא הכל מודים כשנגאלו ישראל ממצרים",
+      "en": "Rabbi Abba: all agree they were redeemed at night but left by day, and the dispute is whether 'haste' means the Egyptians' haste at midnight or Israel's haste in the morning.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "דבר נא באזני העם",
+      "en": "The school of Rabbi Yannai: 'na' is a request, as God begged Moses to tell Israel to borrow vessels from Egypt; the sentence continues on 9b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Until when is the Paschal lamb eaten?",
+    "cols": [
+      "Rabbi Elazar ben Azarya",
+      "Rabbi Akiva"
+    ],
+    "rows": [
+      {
+        "label": "Time limit",
+        "cells": [
+          "Until midnight",
+          "Until dawn"
+        ]
+      },
+      {
+        "label": "Key word",
+        "cells": [
+          "'On that night', like the plague of the firstborn",
+          "'In haste', the Israelites' departure"
+        ]
+      },
+      {
+        "label": "Meaning of 'haste'",
+        "cells": [
+          "Egyptians' haste at midnight",
+          "Israel's haste in the morning"
+        ]
+      }
+    ],
+    "ruling": [
+      "Mishnah follows him",
+      "Baraita follows him; not decided here"
+    ]
+  }
+}

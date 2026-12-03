@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 18b",
+  "summary": "The amud finishes explaining the verse about Benayahu and then asks whether the dead know what happens among the living. The Gemara brings a series of stories (a pious man in the cemetery, Zeiri's innkeeper, Shmuel's father) as proofs that they do, answering each, and ends with Rabbi Yonatan retracting his own earlier objection, taking from a verse that the dead speak with each other.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בן איש חי אטו כולי עלמא בני מתי נינהו",
+      "en": "'Son of a living man' means one who is called living even in death; 'many deeds from Kabtzeel' means he gathered workers for Torah; and 'slew two lions of Moab' means he had no equal in either Temple.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והמתים אינם יודעים מאומה אלו רשעים",
+      "en": "'The dead know nothing' refers to the wicked, who are called dead even while alive, and the Gemara proves this from a verse calling a wicked prince 'slain' and the rule that the sinner is 'put to death' before judgment.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ידע אבון בהאי צערא",
+      "en": "Rabbi Chiyya's sons, struggling in their studies, ask whether their father knows their distress; one cites 'his sons are honored and he does not know', the other 'his flesh feels pain over him', and they settle that the dead know their own pain but not others'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מעשה בחסיד אחד שנתן דינר לעני בערב ראש השנה",
+      "en": "A baraita tells of a pious man sleeping in a cemetery who overheard two spirits discussing what they heard from behind the heavenly curtain, so that he sowed in the right rainy season two years in a row.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "הניחיני דברים שביני לבינך כבר נשמעו בין החיים",
+      "en": "In the third year one spirit refuses to go, saying their private talk was already heard among the living, which suggests the dead know what happens among us.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "דילמא איניש אחרינא שכיב ואזיל ואמר להו",
+      "en": "The Gemara answers that perhaps someone else died afterward and told them that they had been overheard.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "דזעירי הוה מפקיד זוזי גבי אושפיזכתיה",
+      "en": "Zeiri's deceased innkeeper told him from her grave where his deposit lay and asked him to send her comb and eye-paint with a woman who would arrive next day.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "דלמא דומה קדים ומכריז להו",
+      "en": "The Gemara answers that perhaps the angel Dumah announces beforehand who is about to arrive.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "דאבוה דשמואל הוו קא מפקדי גביה זוזי דיתמי",
+      "en": "Shmuel went to the cemetery to ask his father where the orphans' money was; he met his friend Levi outside the heavenly yeshiva, got him admitted, and his father told him the money was in the millhouse, with his own money above and below it.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "שאני שמואל כיון דחשיב",
+      "en": "The Gemara says Shmuel is different because he was so important that the dead were told to make room for his arrival beforehand.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "מנין למתים שמספרים זה עם זה",
+      "en": "Rabbi Yonatan retracted and taught that the dead speak with each other, from the word 'saying' in 'the land I swore to Avraham, Yitzchak and Yaakov, saying', as Moshe was to tell them that the oath was fulfilled.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": null
+}

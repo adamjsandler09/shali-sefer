@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 23b",
+  "summary": "The amud continues the laws of tefillin: holding them while praying or relieving oneself, whether Beit Hillel's leniency fits the baraita, wearing them at a meal, bundling them with money, and sleeping with them. Most of the amud tests Rava's claim that the baraita on holding tefillin follows Beit Shammai and ends with Rava ruling like Shmuel that tefillin may be placed under one's head, with the reason continuing on 24a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כי הוה נקיט תפילין לא יהיב לן",
+      "en": "Rava saw that Rav Nachman would not hand over tefillin before entering a bathroom, saying that since the Sages allowed carrying them, they will protect him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יאחז אדם תפילין בידו וספר תורה בזרועו ויתפלל",
+      "en": "A baraita forbids praying while holding tefillin or a Torah scroll, urinating or sleeping with them; Shmuel adds a knife, coins, a bowl or a loaf.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לית הלכתא כי הא מתניתא דבית שמאי היא",
+      "en": "Rava in the name of Rav Sheshet: the halakha does not follow this baraita since it is Beit Shammai; Beit Hillel permit a fixed bathroom, so all the more a temporary one.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "דברים שהתרתי לך כאן אסרתי לך כאן",
+      "en": "A baraita says 'what I permitted here I forbade there', which seems to refer to tefillin; the Gemara tries to read it instead as about uncovering a handbreadth, but finds that reading fails.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "תיובתא דרבא אמר רב ששת",
+      "en": "The Gemara concludes the baraita does refer to tefillin and refutes Rava in the name of Rav Sheshet, then explains that a fixed bathroom is allowed because there are no splashes, while a temporary one has them.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הרוצה ליכנס לסעודת קבע מהלך עשרה פעמים ארבע אמות",
+      "en": "One about to enter a regular meal walks around first to relieve himself, and Rabbi Yitzchak says he removes tefillin before entering, while Rabbi Chiyya says he puts them on the table until the time for blessing.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "צורר אדם תפיליו עם מעותיו באפרקסותו",
+      "en": "One baraita allows tying tefillin with money in a cloth and another forbids it; the Gemara says it depends on whether the cloth was designated for tefillin.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזמנה מילתא היא",
+      "en": "Rav Chisda says only a cloth already used for tefillin, and designated, is forbidden for money, whereas Abaye says designation alone is enough.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מהו שיניח אדם תפיליו תחת מראשותיו",
+      "en": "Rav Yosef son of Rav Nechunya asks whether one may put tefillin under his head in bed, and Rav Yehuda says Shmuel permits it even with his wife present.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואם היתה אשתו עמו אסור",
+      "en": "A baraita forbids it if his wife is with him unless the tefillin are three handbreadths higher or lower, refuting Shmuel.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "אף על גב דתניא תיובתא דשמואל הלכתא כוותיה",
+      "en": "Rava says that despite the refutation the halakha follows Shmuel, and he begins to give his reason, which continues on 24a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "A cloth used for tefillin and for money",
+    "cols": ["Rav Chisda", "Abaye"],
+    "rows": [
+      { "label": "Designated but not yet used for tefillin", "cells": ["Money may be tied in it", "Forbidden"] },
+      { "label": "Used for tefillin but not designated", "cells": ["Money may be tied in it", "Permitted"] },
+      { "label": "Both designated and used", "cells": ["Forbidden", "Forbidden"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

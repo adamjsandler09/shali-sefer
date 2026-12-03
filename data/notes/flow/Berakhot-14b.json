@@ -1,0 +1,80 @@
+{
+  "ref": "Berakhot 14b",
+  "summary": "The amud finishes the dispute over whether one repeats the word 'emet' when moving from Shema into the next blessing, and uses it to discuss how Eretz Yisrael reads the fringes paragraph at night. It then explains why Shema precedes Vehaya im Shamoa (Rabbi Yehoshua ben Korcha and Rabbi Shimon bar Yochai), tests Rav's practice of reciting Shema before putting on tefillin, and begins the teaching that Shema without tefillin is incomplete, which continues on 15a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "חוזר ואומר אמת או אינו חוזר ואומר אמת",
+      "en": "After reciting 'Hashem Eloheichem emet' at the end of Shema, does one repeat 'emet' when starting the blessing of 'Emet veyatziv'?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי אבהו אמר רבי יוחנן חוזר ואומר אמת",
+      "en": "Rabbi Yochanan says he repeats it; Rabba says he does not, and mocked a prayer leader who said 'emet emet' twice.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמרי במערבא ערבית דבר אל בני ישראל ואמרת אליהם",
+      "en": "Rav Yosef praises a report that in Eretz Yisrael at night people say only a short form of the fringes paragraph, from 'Speak to the children of Israel' to 'I am Hashem your God, emet'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי מעליותא והא אמר רב כהנא אמר רב לא יתחיל",
+      "en": "Abaye asks what is excellent about it, since Rav says one should not begin the fringes paragraph at night, though if he began he finishes; Rav Pappa answers that in Eretz Yisrael the beginning counts only at 'and make fringes', so Abaye concludes we begin and therefore finish it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר אני ה׳ אלהיכם צריך לומר אמת",
+      "en": "Chiyya bar Rav: one who said 'I am Hashem your God' must continue with 'emet ve'emuna'; if he skipped it he need not, since at night he can instead say a short 'We thank You' for the Exodus.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "למה קדמה פרשת שמע",
+      "en": "Rabbi Yehoshua ben Korcha asks why the Shema paragraph comes before 'Vehaya im shamoa': so one first accepts the yoke of Heaven and only then the yoke of the mitzvos.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רבי שמעון בן יוחי אומר בדין הוא שיקדים שמע",
+      "en": "A baraita gives Rabbi Shimon bar Yochai's reason: Shema is for learning, Vehaya im shamoa for teaching, and Vayomer only for doing; the Gemara objects that each paragraph has all three and corrects it to Shema having all three, Vehaya im shamoa teaching and doing, and Vayomer doing only.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ותיפוק ליה מדרבי יהושע בן קרחה",
+      "en": "Why did he not just give Rabbi Yehoshua ben Korcha's reason? The Gemara answers he gives that reason and adds a second.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "רב משי ידיה וקרא קריאת שמע ואנח תפילין וצלי",
+      "en": "Rav washed his hands, recited Shema, put on tefillin and prayed; but a baraita says one digging a grave must stop, wash, put on tefillin, recite Shema and pray, in a different order.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רב כרבי יהושע בן קרחה סבירא ליה",
+      "en": "Rav follows Rabbi Yehoshua ben Korcha, putting accepting the yoke of Heaven first; the Gemara challenges that this reason covers only ordering paragraphs, and adds that Rav Chiyya bar Ashi saw Rav put on tefillin before Shema. It answers that this shows even Mishnah study needs a blessing, and that Rav's slip was caused by a late messenger.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "כל הקורא קריאת שמע בלא תפילין כאילו מעיד עדות שקר בעצמו",
+      "en": "Ulla: reciting Shema without tefillin is like giving false testimony against oneself; Rabbi Yochanan adds it is like an offering brought without its meal-offering, and starts another teaching about accepting the yoke of Heaven in full, which continues on 15a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Repeating 'emet' at the end of Shema",
+    "cols": ["Rabbi Yochanan", "Rabba"],
+    "rows": [
+      { "label": "Saying 'emet' again at the start of the blessing", "cells": ["Repeats it", "Does not repeat it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

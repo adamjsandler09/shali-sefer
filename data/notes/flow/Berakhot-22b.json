@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 22b",
+  "summary": "The amud finishes the discussion of Ezra's immersion decree for one impure from an emission, with Abaye and Rava differing on what Ezra himself instituted and Rava's ruling on healthy and sick people. It then covers pouring nine kav for oneself versus forty se'ah for teaching others, and Mishnah 3:4: one who realizes mid-prayer that he is impure, one who must cover himself to say Shema, and the four-cubit distance from filth. The amud ends as the Gemara starts to link a dispute about where to resume prayer, continuing on 23a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר להו לא שנו אלא לחולה המרגיל",
+      "en": "Rav Asi says the nine-kav pouring was taught only for a sick person with a regular emission, and a sick person with an involuntary one needs nothing, so Rav Nachman's jug is useful again.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ונחזי עזרא היכי תקן",
+      "en": "Since Tannaim and Amoraim differ over Ezra's decree, the Gemara asks what Ezra actually instituted.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר אביי עזרא תקן לבריא המרגיל ארבעים סאה",
+      "en": "Abaye says Ezra instituted forty se'ah for a healthy person with a regular emission and nine kav for a healthy person with an involuntary one, and the Amoraim only differ about the sick.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "נהי דתקן עזרא טבילה נתינה מי תקן",
+      "en": "Rava objects that Ezra only decreed immersion, not pouring, so Ezra decreed forty se'ah for a healthy man with a regular emission and the Rabbis later added nine kav for an involuntary emission.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא הלכתא בריא המרגיל וחולה המרגיל ארבעים סאה",
+      "en": "Rava rules that a healthy or sick person with a regular emission needs forty se'ah, a healthy person with an involuntary emission needs nine kav, and a sick person with an involuntary emission needs nothing.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "במה דברים אמורים לעצמו אבל לאחרים ארבעים סאה",
+      "en": "A baraita says nine kav purify a man for his own study but he needs forty se'ah to teach others, while Rabbi Yehuda says forty se'ah in every case; Amoraim in two pairs differ on how far this goes, with the Gemara saying 'in any case' includes drawn water.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רב פפא ורב הונא בריה דרב יהושע ורבא ברבי בר שמואל",
+      "en": "Rav Pappa, Rava son of Rabbi bar Shmuel and Rav Huna each claim the right to lead Grace after Meals by their own way of purity, and Rav Chama's immersion on Pesach eve to lead others is rejected as halakha.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "היה עומד בתפלה ונזכר שהוא בעל קרי לא יפסיק אלא יקצר",
+      "en": "Mishnah: one who remembers during prayer that he is impure does not interrupt but shortens it; one who went to immerse may come up, cover himself and say Shema before sunrise, or else cover himself in the water.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולא יתכסה לא במים הרעים ולא במי המשרה",
+      "en": "One may not cover himself in foul water or flax-soaking water until he pours other water in, and one must keep four cubits from urine and feces.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "היה קורא בתורה ונזכר שהוא בעל קרי",
+      "en": "A baraita: one reading the Torah who remembers he is impure continues quickly without stopping, but Rabbi Meir says he may not read more than three verses.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "היה עומד בתפלה וראה צואה כנגדו",
+      "en": "If one sees feces during prayer he walks ahead four cubits or moves aside if he cannot; one who finds it afterward is told by Rava that his prayer is an abomination and he must repeat it, and one whose knees are wet with urine stops until it ends, and Rav Chisda and Rav Hamnuna differ on where he resumes, continuing on 23a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "What Ezra decreed for one impure from an emission",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "Healthy, regular emission", "cells": ["Forty se'ah (Ezra)", "Forty se'ah (Ezra)"] },
+      { "label": "Healthy, involuntary emission", "cells": ["Nine kav (Ezra)", "Nine kav (later Rabbis)"] },
+      { "label": "Sick person", "cells": ["Amoraim differ", "Amoraim differ; Rava rules regular needs forty se'ah, involuntary exempt"] }
+    ],
+    "ruling": ["Not decided on this amud", "Rava rules as stated"]
+  }
+}

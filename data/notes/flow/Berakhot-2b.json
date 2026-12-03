@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 2b",
+  "summary": "The Gemara finishes proving that the evening Shema begins at nightfall, then compares the Mishnah with baraitas that give other starting times: the poor man's meal, Shabbat-eve meals, the sanctifying of the day, and the priests' immersion. It works out that the poor man's time is separate from, and later than, the priests', and ends with Rabbi Meir answering Rabbi Yehuda from Rabbi Yosei's view of twilight. It continues into 3a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "דילמא ביאת אורו הוא",
+      "en": "Perhaps 'the sun sets' means only the sun's light going, and 'he is purified' means the person is clean; this continues the question from 2a.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבה בר רב שילא אם כן לימא קרא ויטהר",
+      "en": "Rabba bar Rav Sheila: then the verse would say 'and he will be purified'; so 'and it is purified' means the day is purified, as people say 'the sun set and the day is clean'. The Land of Israel could not decide this and settled it from a baraita giving the emerging stars as the sign.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ורמינהו מאימתי קורין את שמע בערבין משהעני נכנס",
+      "en": "A baraita says the evening Shema begins when the poor man enters to eat his bread with salt and ends when he rises from his meal; its ending clearly disagrees with the Mishnah, and the Gemara first says the poor man's time and the priest's are the same.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאימתי מתחילין לקרות קריאת שמע בערבית משעה שבני אדם נכנסין",
+      "en": "A Tosefta has Rabbi Meir say it begins when people sit to their Shabbat-eve meal, while the Sages say when the priests may eat teruma, with the emerging stars as the sign; this raises the question of whether the poor man's time equals the people's time or the priest's.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי ואומר",
+      "en": "Why did the Sages cite a second verse (Nehemiah 4:16) after the first?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "וכי תימא מכי ערבא שמשא ליליא הוא",
+      "en": "The first verse alone might mean the workers simply worked late; the second, 'the night to guard and the day to labor', calls everything up to the stars 'day'.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ועני וכהן חד שעורא הוא",
+      "en": "If the poor man and the priest were the same time, then in a baraita Rabbi Chanina would equal Rabbi Yehoshua, yet they are listed as two views, so the two times are different.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "משעה שקדש היום בערבי שבתות",
+      "en": "That baraita lists Rabbi Eliezer (when the day is sanctified), Rabbi Yehoshua (priests may eat), Rabbi Meir (priests immerse), Rabbi Chanina (poor man) and Rabbi Achai (most people recline to eat).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הי מינייהו מאוחר",
+      "en": "The Gemara reasons that the poor man's time is later than the priest's, since otherwise Rabbi Chanina would be identical to Rabbi Eliezer's earlier time.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה רבי יהודה והלא כהנים מבעוד יום הם טובלים",
+      "en": "Rabbi Yehuda objects to Rabbi Meir that priests immerse while it is still day, so immersion cannot mark nightfall.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אנא אבין השמשות דרבי יוסי קא אמינא",
+      "en": "Rabbi Meir replies that he follows Rabbi Yosei, for whom twilight is a blink of an eye, so immersion just before the stars is already night.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

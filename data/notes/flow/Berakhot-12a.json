@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 12a",
+  "summary": "The Gemara tests Resh Lakish's inference about the priests' one blessing and leaves the identity of that blessing open, then explains why the Ten Commandments were removed from the daily prayers. It takes up the question of a blessing whose opening and ending do not match, using a baraita that 'everything follows the ending', and the requirement to say 'emet veyatziv' and 'emet ve'emunah'. The amud ends with Rav's rule on bowing at 'Barukh' and rising at God's name, continuing into 12b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אי אמרת אהבה רבה הוו אמרי",
+      "en": "If the priests said Ahavah Rabbah, how would Resh Lakish learn that blessings do not hold each other up? Perhaps they said Yotzer Or later, when its time came.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואי מכללא מאי",
+      "en": "If it was only an inference, then Resh Lakish may have meant only that the order of the blessings does not matter, so the priests' blessing is not settled by his statement.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אף בגבולין בקשו לקרות כן",
+      "en": "Rav Yehuda in Shmuel's name: outside the Temple they also wanted to read the Ten Commandments daily but cancelled it because of the heretics' claims, and Rabba bar bar Chana and Ameimar were told the same.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ובשבת מוסיפין ברכה אחת למשמר היוצא",
+      "en": "On Shabbat the outgoing watch blesses the incoming one: 'May He who placed His name in this house place love, brotherhood, peace and friendship among you.'",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "קסבר דחמרא הוא",
+      "en": "If someone holds beer thinking it is wine and starts the wine blessing but ends with the beer blessing, do we follow the beginning or the ending?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הכל הולך אחר החתום",
+      "en": "A baraita on mismatched blessings of Shema says 'everything follows the ending'; but it is answered that those are long blessings that end with their own blessing, unlike short ones.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "שאני התם דקאמר ברוך יוצר המאורות",
+      "en": "The ending is itself a full blessing, which works for Rav, who needs God's name; for Rabbi Yochanan, who needs God's kingship, Rabba bar Ulla says the kingship at the start covers both day and night.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "כללו של דבר לאתויי מאי",
+      "en": "Does the baraita's general rule include the beer and wine case? No, it covers someone who ate dates but thought it was bread, who is covered because dates also nourish, so the question stays unresolved.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל שלא אמר אמת ויציב שחרית",
+      "en": "Rav: one who does not say 'emet veyatziv' in the morning and 'emet ve'emunah' at night has not fulfilled his duty, from 'Your kindness in the morning and Your faith in the nights'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המתפלל כשהוא כורע כורע בברוך",
+      "en": "Rav: when praying one bows at 'Barukh' and rises at God's name, as 'God raises the bowed', and Shmuel repeated it to Rav's son.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מפני שמי נחת הוא",
+      "en": "Doesn't the verse about the priest say 'he was in awe before My name'? The answer is that it says 'before' the name, so one bows before saying it.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,86 @@
+{
+  "ref": "Berakhot 16b",
+  "summary": "The amud finishes the groom's exemption from Shema, then covers Mishnah 2:6-7: Rabban Gamliel's bathing and accepting condolences for his slave Tavi, and the dispute over whether a groom may recite Shema if he wishes. It then digresses to how one honors slaves, the title of the patriarchs and matriarchs, and gathers the private prayers various Sages said after the Amidah. It breaks off partway through Rav Safra's prayer, which continues on 17a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אי הכי מאי איריא הכונס את הבתולה",
+      "en": "Why does the baraita single out one who marries a virgin when one who marries a widow also performs a mitzvah? The answer is that the groom of a virgin is preoccupied and the other is not, and preoccupation from a mitzvah is stronger than that of a mourner or shipwreck.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רחץ לילה הראשון שמתה אשתו",
+      "en": "Mishnah: Rabban Gamliel bathed the first night after his wife died, saying he was delicate, and accepted condolences for his slave Tavi, who he said was upright; a groom who wants to recite Shema the first night may, but Rabban Shimon ben Gamliel says not everyone who wants the name of piety may take it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קסבר אנינות לילה דרבנן",
+      "en": "What is Rabban Gamliel's reason? He holds that night-time mourning is only rabbinic, from the verse 'its end like a bitter day', and the Rabbis did not decree against someone delicate.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "עבדים ושפחות אין עומדין עליהם בשורה",
+      "en": "A baraita: for slaves and maidservants no one stands in a row of comforters or says the mourners' blessing, and Rabbi Eliezer chased his students away when they came to comfort him for his maidservant, telling them to say only 'May the Omnipresent replace your loss'.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "עבדים ושפחות אין מספידין אותן",
+      "en": "Another baraita: slaves are not eulogized, but Rabbi Yosei says a good slave may be called a good, faithful man who enjoyed his labor; the Sages answer that this leaves nothing to say of the righteous.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין קורין אבות אלא לשלשה",
+      "en": "A baraita: only three are called Avos and only four Imahos; the Gemara says the reason is not doubt about ancestry but that only they reached such importance.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ושל רבן גמליאל היו קורים אותם אבא פלוני",
+      "en": "Another baraita says slaves are not called 'Abba so-and-so', yet Rabban Gamliel's slaves were; the answer is that his slaves were distinguished.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כן אברכך בחיי זו קריאת שמע",
+      "en": "Rabbi Elazar reads a verse as Shema ('I will bless You in my life') and the Amidah ('in Your name I raise my hands'), and one who does both inherits this world and the next.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יהי רצון מלפניך ה׳ אלהינו שתשכן בפורינו אהבה",
+      "en": "Rabbi Elazar's own prayer after the Amidah asks for love and peace among us, many students, a portion in Gan Eden and a good inclination and companion.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יוחנן בתר דמסיים צלותיה",
+      "en": "Short prayers of Rabbi Yochanan, Rabbi Zeira and Rabbi Chiyya follow: for God's mercy, for not shaming our forefathers, and for Torah to be our craft and our eyes not to dim.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב בתר צלותיה אמר הכי",
+      "en": "Rav asks for a life of peace, blessing, livelihood, fear of sin and love of Torah, and Rabbi Yehuda HaNasi asks to be saved from arrogant people, a bad neighbor, Satan and harsh judgment, even though guards stood over him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ספרא בתר צלותיה אמר הכי",
+      "en": "Rav Safra's prayer begins, asking God to place peace among the Sages, and continues on 17a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A groom reciting Shema the first night",
+    "cols": ["Tanna Kamma", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Groom who wants to recite Shema", "cells": ["May recite it", "Not everyone who wants the name of piety may take it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

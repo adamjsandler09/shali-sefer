@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 14a",
+  "summary": "The amud finishes the dispute about greeting people during Shema (Rabbi Meir versus Rabbi Yehuda, now seen in a baraita), then moves to related questions: interrupting Hallel and the Megilla, tasting food on a fast, and the rule against greeting people or doing one's errands before praying. It ends by starting the discussion of Rabbi Yehuda's ruling that one may not pause between the end of Shema and the next blessing, which continues on 14b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ובפרקים שואל מפני הכבוד ומשיב שלום לכל אדם",
+      "en": "Between the paragraphs of Shema one may greet out of respect and answer anyone's greeting, which removes the earlier difficulty with the Mishnah.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תניא נמי הכי הקורא את שמע ופגע בו רבו",
+      "en": "A baraita gives the same dispute: Rabbi Meir allows greeting a teacher out of respect between paragraphs and out of fear in the middle, and answering too, while Rabbi Yehuda allows only greeting out of fear and answering out of respect in the middle.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "בהלל ובמגילה מהו שיפסיק",
+      "en": "Achai asks Rabbi Chiyya whether one may interrupt Hallel or the Megilla to greet someone: if one may stop Shema, a Torah duty, surely one may stop a rabbinic one; or perhaps publicizing the miracle takes priority.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה פוסק ואין בכך כלום",
+      "en": "Rabbi Chiyya says one may interrupt without concern; Rabba refines this: on days when the individual recites full Hallel one may pause only between paragraphs, but on days of partial (custom) Hallel one may pause even mid-paragraph.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "רב בר שבא איקלע לגביה דרבינא",
+      "en": "Rav bar Shaba once came to Ravina on a partial-Hallel day and Ravina did not pause for him; the Gemara answers that Rav bar Shaba was not important to Ravina.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "השרוי בתענית מהו שיטעום",
+      "en": "Ashyan asks Rabbi Ami whether a person fasting may taste food while cooking: he took on abstaining from eating and drinking, which tasting is not, or he took on abstaining from enjoyment, which tasting is.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "טועם ואין בכך כלום",
+      "en": "Rabbi Ami says he may taste, and a baraita agrees; Rabbi Ami and Rabbi Asi themselves tasted up to a quarter of a log.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל הנותן שלום לחבירו קודם שיתפלל",
+      "en": "Rav: greeting someone in the morning before praying is like building a private altar (bama), reading the verse about man 'accounted' (bameh) as bama; Shmuel reads it plainly: why give this person priority over God?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב ששת בפרקים שואל מפני הכבוד",
+      "en": "Rav Sheshet objects from our Mishnah, which permits greeting between paragraphs of Shema; Rabbi Abba answers that Rav's ban applies only to one who goes early to someone's door to greet him.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל העושה חפציו קודם שיתפלל",
+      "en": "Rabbi Yona: doing one's own errands before praying is forbidden, based on 'Righteousness goes before Him'; one who prays first and then sets out has God tend to his affairs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הלן שבעת ימים בלא חלום נקרא רע",
+      "en": "Rabbi Yona (via Rabbi Zeira) teaches that one who sleeps seven nights without a dream is called evil, while Rabbi Yochanan says one who goes to sleep full of Torah is spared bad tidings.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה דאמר בין",
+      "en": "Rabbi Yochanan rules like Rabbi Yehuda that one may not pause between 'Eloheichem' and 'Emet veyatziv', and begins to give his reason from a verse, which continues on 14b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Greeting a teacher during Shema",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Between paragraphs", "cells": ["Greet out of respect and answer", "Greet out of respect; answer anyone"] },
+      { "label": "In the middle of a paragraph", "cells": ["Greet out of fear, and answer too", "Greet out of fear; answer out of respect"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

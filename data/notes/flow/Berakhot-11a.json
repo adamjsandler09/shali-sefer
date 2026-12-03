@@ -1,0 +1,109 @@
+{
+  "ref": "Berakhot 11a",
+  "summary": "The Gemara explains Beit Shammai's reasoning on posture and what they and Beit Hillel learn from 'when you walk along the way', which leads to the exemption of a groom and of anyone busy with a mitzvah. It tells of Rabbi Yishmael and Rabbi Elazar ben Azarya and then of three views on whether acting like Beit Shammai counts. The new Mishnah begins the blessings of Shema, two before and one after in the morning, and its first Gemara question starts the next amud.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בית שמאי מאי טעמא לא אמרי כבית הלל",
+      "en": "Beit Shammai answer that if 'lying down and rising' only meant the times, the verse would say 'evening and morning'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ובית שמאי האי ובלכתך בדרך מאי עביד להו",
+      "en": "Beit Shammai use 'when you walk along the way' for another law: 'when you sit in your house' excludes one busy with a mitzvah and 'when you walk' excludes a groom, who is exempt if marrying a virgin but not a widow.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי משמע",
+      "en": "Rav Pappa learns the exemption from 'your' sitting and walking, meaning one's own voluntary affairs, not a mitzvah.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי הכי אפילו כונס את האלמנה נמי",
+      "en": "If a mitzvah exempts, so should marrying a widow; the answer is that only a virgin's groom is preoccupied with worry.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אי משום טרדא אפילו טבעה ספינתו בים נמי",
+      "en": "A man whose ship sank would also be exempt, and even a mourner is obligated in Shema; the answer is that a groom is preoccupied with a mitzvah, while the other has only an optional concern, and Beit Hillel say 'walking' shows that outside such a case one reads even on the road.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בית הלל אומרים עומדין וקורין",
+      "en": "A baraita: Beit Hillel allow Shema in any position, and Rabbi Elazar ben Azarya reclined for Shema when Rabbi Yishmael sat up, annoying him, but Rabbi Yishmael said he followed Beit Hillel and feared students would set the halakha like Beit Shammai.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי ולא עוד",
+      "en": "Why add 'and furthermore'? Because Beit Hillel allow reclining, but someone who was upright and suddenly reclines looks like he follows Beit Shammai.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "עשה כדברי בית שמאי עשה",
+      "en": "Rav Yechezkel: one who followed either Beit Shammai or Beit Hillel acted properly.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מי שהיה ראשו ורובו בסוכה",
+      "en": "Rav Yosef: one who followed Beit Shammai did nothing, like the sukkah case where Beit Shammai told Rabbi Yochanan ben HaChoranit he never fulfilled sukkah that way.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "רב נחמן בר יצחק אמר עשה כדברי בית שמאי חייב מיתה",
+      "en": "Rav Nachman bar Yitzchak: one who follows Beit Shammai is liable to death, like Rabbi Tarfon, whom the sages said deserved his danger.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "בשחר מברך שתים לפניה ואחת לאחריה",
+      "en": "New Mishnah: in the morning one says two blessings before Shema and one after; in the evening two before and two after; one is long and one is short.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מקום שאמרו להאריך אינו רשאי לקצר",
+      "en": "Where the Sages said to say a long blessing one may not shorten it, nor lengthen a short one, nor skip or add a concluding blessing; then the Gemara asks what the blessing is, continuing into 11b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "If one read Shema like Beit Shammai",
+    "cols": [
+      "Rav Yechezkel",
+      "Rav Yosef",
+      "Rav Nachman bar Yitzchak"
+    ],
+    "rows": [
+      {
+        "label": "One who acted like Beit Shammai",
+        "cells": [
+          "Has acted properly",
+          "Has done nothing",
+          "Liable to death"
+        ]
+      },
+      {
+        "label": "Proof",
+        "cells": [
+          "Not given here",
+          "Sukkah mishnah",
+          "Rabbi Tarfon's incident"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

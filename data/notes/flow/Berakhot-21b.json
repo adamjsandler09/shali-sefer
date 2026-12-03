@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 21b",
+  "summary": "The amud finishes why Shmuel's two rules on repeating prayer are both needed, then gives Rav Huna and Rabbi Yehoshua ben Levi's dispute on joining a congregation mid-prayer, which hinges on whether an individual may say Kedushah. It then asks how Rabbi Yehuda, who lets one impure from an emission say blessings, fits with the verse that bars such a person from Torah, and proceeds through Rabbi Yehuda's use of juxtaposed verses. It ends with the mishnah on a zav and a woman who engaged in relations, continuing into 22a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואי אשמעינן הכא משום דלא אתחיל בה",
+      "en": "Both of Shmuel's rules on praying again are needed: one applies even when a congregation is praying and one even when he has not yet begun.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנכנס לבית הכנסת ומצא צבור שמתפללין",
+      "en": "Rav Huna: one who enters and can finish his Amidah before the leader reaches Modim should pray; Rabbi Yehoshua ben Levi: only if he can finish before Kedushah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי קא מפלגי מר סבר יחיד אומר קדושה",
+      "en": "They differ on whether an individual may say Kedushah alone; Rav Adda bar Ahava rules he may not, learning from 'I shall be sanctified among the children of Israel' that holy matters need ten.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "אתיא תוך תוך כתיב הכא ונקדשתי בתוך בני ישראל",
+      "en": "The source is a gezeirah shavah of 'among' with Korach's congregation, which is learned in turn from the ten spies.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו מהו להפסיק",
+      "en": "May one interrupt the Amidah to answer 'Yehei shmei rabba'? Disciples of Rabbi Yochanan allow it even in the middle of the Divine Chariot, but the halakha is not like them.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי יהודה אומר מברך לפניהם ולאחריהם",
+      "en": "Rabbi Yehuda lets one impure from an emission say blessings, yet Rabbi Yehoshua ben Levi derives the ban on Torah study for him from the verse about teaching children next to the Horeb verse.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו מאן דלא דריש סמוכים בכל התורה במשנה תורה דריש",
+      "en": "Rav Yosef says Rabbi Yehuda does not derive from juxtaposed verses in most of the Torah but does in Deuteronomy.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "מכשפה לא תחיה ונאמר כל שוכב עם בהמה",
+      "en": "Rabbi Yehuda rejects ben Azzai's stoning of a sorceress from juxtaposition, and in Deuteronomy bars marrying a woman raped by one's father from 'uncover his father's skirt' beside the verse on rape.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "והני סמוכין מבעי ליה לאידך דרבי יהושע בן לוי",
+      "en": "If Rabbi Yehuda does use it in Deuteronomy, the answer is that he needs that juxtaposition for another lesson, that teaching one's child Torah is like receiving it at Horeb.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "זב שראה קרי ונדה שפלטה שכבת זרע",
+      "en": "Mishnah: a zav who had an emission, a niddah who expelled semen and a woman who saw blood after relations all need immersion, but Rabbi Yehuda exempts them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עד כאן לא פטר רבי יהודה אלא בזב שראה קרי",
+      "en": "Rabbi Yehuda exempts only the zav, who could not purify by immersion anyway; the Gemara asks whether he exempts a simple emission too, testing it from the last case in the Mishnah, a continuation into 22a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Joining a congregation already praying",
+    "cols": ["Rav Huna", "Rabbi Yehoshua ben Levi"],
+    "rows": [
+      { "label": "Must finish before", "cells": ["Modim", "Kedushah"] },
+      { "label": "Can an individual say Kedushah?", "cells": ["Yes", "No, needs ten"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud (Rav Adda bar Ahava supports this view)"]
+  }
+}

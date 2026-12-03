@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 26a",
+  "summary": "The amud finishes the previous perek: how far to keep from filth when praying, and whether a seminal emission on top of a worse impurity still requires immersion (Rabbi Yehuda says no). It then opens the fourth perek with the deadlines for each prayer, and discusses making up a missed prayer, which carries on into 26b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "סֵפֶר תּוֹרָה צָרִיךְ לַעֲשׂוֹת לוֹ מְחִיצָּה עֲשָׂרָה".replace("ֵ","").replace("ְ","").replace("ָ","").replace("ּ","").replace("ׂ","").replace("ַ","").replace("ִ","").replace("ֹ",""),
+      "en": "Rabbi Yehoshua ben Levi: if a Torah scroll is in a room where one wishes to have marital relations, a ten-handbreadth partition must be set up; Mar Zutra tells Mar bar Rav Ashi this applies only when he has no other room, and the latter admits he had not thought of it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כמה ירחיק מהן ומן הצואה ארבע אמות",
+      "en": "Mishnah's four cubits from waste: Rav Huna says this is only when the filth is behind him; if it is in front, he must be beyond eyesight, and the same holds for prayer.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "עומד אדם כנגד בית הכסא ומתפלל",
+      "en": "Rav Chisda allows standing opposite a bathroom to pray; this is answered that he speaks of a bathroom with no filth, and when Rav Yosef bar Chanina's rule is raised (even an empty bathroom counts), that he means a new, not-yet-used structure.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הני בתי כסאי דפרסאי אף על גב דאית בהו צואה",
+      "en": "Rava adds that Persian bathrooms count as sealed even with waste in them, since they slope so the waste rolls away underground.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "זב שראה קרי ונדה שפלטה שכבת זרע",
+      "en": "Mishnah: a zav who has an emission, a niddah who discharges semen, and a woman who had relations and then saw menstrual blood all require immersion; Rabbi Yehuda exempts them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעל קרי שראה זיבה לרבי יהודה מהו",
+      "en": "Would Rabbi Yehuda also exempt one who first had an emission (and could have immersed) and then became a zav, since in the Mishnah's zav case immersion could never have helped?",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "תנו רבי חייא בהדיא",
+      "en": "Resolved from the Mishnah's last case, which is the same pattern of lesser impurity then greater, and from Rabbi Chiyya's explicit baraita: Rabbi Yehuda exempts him too.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תפלת השחר עד חצות",
+      "en": "Opening the fourth perek: the Rabbis allow morning prayer until noon, Rabbi Yehuda until four hours; afternoon until evening versus the midpoint of the afternoon; evening has no fixed limit; Musaf all day versus seven hours.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כדי שיסמוך גאולה לתפלה",
+      "en": "A baraita says the ideal time is at sunrise; answered that this is for the vatikin, the zealous, who finish at sunrise, as Rabbi Yochanan said.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "טעה ולא התפלל ערבית מתפלל בשחרית שתים",
+      "en": "Rabbi Yochanan says one who missed evening prayer prays twice in the morning, implying morning prayer lasts past noon; answered that one may keep praying all day, but after noon gets only the reward of prayer, not of prayer at its time.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "טעה ולא התפלל מנחה מהו שיתפלל ערבית שתים",
+      "en": "May one who missed the afternoon prayer pray twice at night? Perhaps the morning case works because evening and morning are one day, while prayer stands in for a sacrifice whose day has passed; or prayer is supplication and may be said any time. Rabbi Yochanan, through Rav Huna bar Yehuda, says he prays twice, and the verse about the crooked that cannot be straightened is limited to deliberate omission.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Latest time for each prayer",
+    "cols": ["Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Morning prayer", "cells": ["Until noon", "Until four hours"] },
+      { "label": "Afternoon prayer", "cells": ["Until evening", "Until the midpoint of the afternoon"] },
+      { "label": "Musaf", "cells": ["All day", "Until seven hours"] }
+    ],
+    "ruling": ["Not decided yet on this amud", "Not decided yet on this amud"]
+  }
+}
