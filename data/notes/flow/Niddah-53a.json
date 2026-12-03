@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 53a",
+  "summary": "Continuing the stain baraita, Rabbi Yehuda HaNasi says Rabbi Yehuda ben Agra is right where the woman did not examine herself and the Rabbis are right where she did, and the Gemara spends most of the amud pinning down what 'examined' means, with reference to the two definitions of twilight. It then raises a contradiction between two baraitos attributed to Rabbi Yehuda ben Agra and begins to answer that they are two different Tannaim, which carries into 53b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר רבי נראין דברי רבי יהודה בן אגרא",
+      "en": "Rabbi Yehuda HaNasi: Rabbi Yehuda ben Agra, who fears she saw blood at twilight, is right where she did not examine herself; the Rabbis, who do not fear it, are right where she did.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בדקה ומאי לא בדקה אמר רבא",
+      "en": "What does examining mean? Rav's students say she examined herself but not her robe, and only during Rabbi Yehuda's twilight, not Rabbi Yosei's, since the Rabbis treat Rabbi Yosei's twilight as already night while Rabbi Yosei treats it as uncertain.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ואמינא להו אנא אילמלי ידיה בעיניה כל",
+      "en": "Rava objects that she may have seen blood when she removed her hand; they answer that the case is where her hand stayed in place throughout twilight.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אלא פשיטא דלא בדקה לא בדרבי יהודה",
+      "en": "The Gemara tests the first half: 'did not examine' must mean neither twilight, since examining Rabbi Yehuda's twilight alone gives no concern, making Rabbi Yosei's twilight night; the second half, in its turn, implies it is uncertain.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלמא בין השמשות דרבי יוסי לרבי ספקא",
+      "en": "Rabbi Yehuda HaNasi's two halves seem to contradict each other; the answer is that Rabbi Yehuda ben Agra is right for the Rabbis only where she did not examine at all, as even the Rabbis agree to concern then.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ורמינהו הרואה כתם לראיה מרובה חוששת לראיה",
+      "en": "A baraita of Rabbi Yehuda ben Agra in Rabbi Yosei's name says concern only for a large stain, while Rabbi Yehuda HaNasi heard from Rabbi Yosei concern for both, since a woman who did not separate by the afternoon of her seventh day is presumed impure.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מאי בדקה אילימא דבדקה בדרבי יהודה ולא",
+      "en": "Again the Gemara asks what 'examined' means in this second statement, and concludes she examined both twilights, so Rabbi Yehuda ben Agra treats Rabbi Yosei's twilight as night, which contradicts his own earlier view.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "בשלמא בלא רבי לא קשיא התם דבדקה",
+      "en": "Without Rabbi Yehuda HaNasi's remark, the two baraitos of Rabbi Yehuda ben Agra could be about different cases of examining, but in light of it that answer fails.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "תרי תנאי ואליבא דרבי יהודה בן אגרא",
+      "en": "The Gemara answers that two Tannaim differ on what Rabbi Yehuda ben Agra held; this Tanna holds that Rabbi Yehuda's twilight ends the day, and the explanation continues on 53b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

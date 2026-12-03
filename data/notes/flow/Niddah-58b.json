@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 58b",
+  "summary": "The amud finishes the borrowed-robe case, then moves to the Mishnah that a woman may attribute a stain to any available cause (a slaughtered animal, a louse, a wound, stain-cleaning), with a baraita that she must be sure of the cause and Rabbi Akiva's lenient ruling for a healed wound. The Gemara discusses whether she must have killed the louse, and how large a stain may be blamed on a louse or bedbug, with Rav Huna and Rav Chisda disagreeing on 'up to a split bean'. The amud ends with an objection that continues on 59a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מאי שנא מהא דתניא שתי נשים שנתעסקו",
+      "en": "Why does the lender stay pure when two women with one bird both become impure? Because there each woman's stain is a full sela, so there is an extra sela of blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן לבשה שלשה חלוקות הבדוקין לה",
+      "en": "A baraita: a woman who wore three robes she had checked may attribute a stain to an outside cause if she can, even on the lowest robe, and if she cannot, she is impure even on the top one, as in the butcher's market example.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ותולה בכל דבר שהיא יכולה לתלות שחטה",
+      "en": "Mishnah: she may blame a stain on anything possible: slaughtering an animal, cleaning stains, sitting beside such work, killing a louse, or a wound that has scabbed over and may reopen; Rabbi Chanina ben Antigonus says up to a split bean.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מעשה באשה אחת שבאת לפני רבי עקיבא",
+      "en": "A woman came to Rabbi Akiva with a stain and a healed wound that could reopen, and he declared her pure; he told his surprised students that the Sages' stain law is lenient, since by Torah law only blood, not a stain, makes her impure.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "עד שהוא נתון תחת הכר ונמצא עליו דם",
+      "en": "Mishnah: blood on a cloth under the pillow makes her pure if round and impure if long, per Rabbi Eliezer son of Rabbi Tzadok.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תנינא להא דתנו רבנן עברה בשוק של טבחים",
+      "en": "Baraitos on attributing the stain: Rabbi Meir blamed an eye salve and Rabbi Yehuda HaNasi tree sap; she must be certain she sat near stain-cleaning or passed the butchers, and doubt about whether she passed means she is impure.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הרגה מאכולת הרגה אין לא הרגה לא",
+      "en": "Must she have killed the louse? The Mishnah follows Rabban Shimon ben Gamliel, who says yes, while the Rabbis let her blame a louse in either case; he says his view and theirs have 'no limit' and 'no end'.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אבל נראין דברי רבי חנינא בן אנטיגנוס",
+      "en": "Rabban Shimon ben Gamliel prefers Rabbi Chanina ben Antigonus's limit of a split bean; for the Rabbis, Rav Nachman bar Yitzchak says up to a bedbug's size, a lupine seed wide.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן פשפש זה ארכו כרחבו וטעמו",
+      "en": "A baraita on the bedbug: a stain as long as it is wide may be blamed on one, its taste matches its smell for teruma, and a covenant means anyone crushing it smells it.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר רב אשי עיר שיש בה חזירים",
+      "en": "Rav Ashi: in a town with pigs one need not worry about stains, and Rav Nachman bar Yitzchak says the town of Dukeret is like that.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עד כמה היא תולה וכו אמר רב",
+      "en": "How should we read 'up to a split bean'? Rav Huna says a full bean is not blamed on a louse, and Rav Chisda says a full bean may be, citing Rabbi Abbahu that this measure is lenient; the Gemara tests whether this is the 'up to and including' dispute.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איכא דאמרי לה להא שמעתא באפי נפשה",
+      "en": "Another version: Rav Huna treats a full bean as more than a bean, and Rav Chisda as less, and an objection is raised that continues on 59a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

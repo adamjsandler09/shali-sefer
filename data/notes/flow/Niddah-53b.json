@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 53b",
+  "summary": "The amud finishes the two-Tannaim answer on twilight, then records baraitos on how far back a stain makes a woman and consecrated items impure, and on whether a stain followed by bleeding is attributed to that bleeding, where Rabbi Yehuda HaNasi and Rabbi Shimon ben Elazar differ. Rabbi Asi tells Rabbi Zeira that a stain needs a separating examination, and the amud opens a new Mishnah on blood seen at twilight, with Rabbi Yehoshua's remark about women who are confused, questioned as the amud ends.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "והדר חייל בין השמשות דרבי יוסי והאי",
+      "en": "Finishing the answer: the first Tanna holds Rabbi Yosei's twilight begins only after Rabbi Yehuda's ends, so it remains uncertain, while the second holds it is inside Rabbi Yehuda's, so an examination of that twilight covers both.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן הרואה כתם מטמאה עצמה וקדשים",
+      "en": "A baraita: Rabbi Yehuda HaNasi says a woman with a stain makes herself and consecrated things impure retroactively from her last laundering; Rabbi Shimon ben Elazar says her stain should not be stricter than seeing blood, so she makes them impure only for the past twenty-four hours.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא מצינו כתמה חמור מראייתה לענין קדשים",
+      "en": "The Gemara asks that he himself treats a stain more strictly for consecrated items, and corrects the baraita so Rabbi Shimon ben Elazar exempts even those.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ראתה כתם ואחר כך ראתה דם תולה",
+      "en": "A baraita: if she saw a stain and then blood, Rabbi Yehuda HaNasi attributes the stain to the blood if within twenty-four hours, while Rabbi Shimon ben Elazar does so only if the blood came the same day; Rabbi Yehuda HaNasi calls Rabbi Shimon's view the more correct one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מתקנה עוותי מעוית לה אמר רבינא איפוך",
+      "en": "The Gemara asks whether Rabbi Shimon ben Elazar really fixes her situation; Ravina reverses the attribution, while Rav Nachman keeps it, since Rabbi Shimon's view helps her count toward being a zava.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "בעי מיניה רבי זירא מרבי אסי כתמים",
+      "en": "Rabbi Zeira asks Rabbi Asi whether stains need a clean examination before immersion; he first stays silent, then reports Rabbi Yehuda HaNasi's view and the dispute where Reish Lakish requires an examination and Rabbi Yochanan does not.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה מכלל דכתמים צריכין הפסקת הפסק",
+      "en": "Rabbi Zeira concludes that stains do need a clean examination, and Rabbi Asi agrees, saying it came back to him in the course of his studies.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הרואה יום אחד עשר בין השמשות תחלת",
+      "en": "Mishnah: blood seen at twilight on the eleventh day of the zava days, or on the fortieth or eightieth day after birth, leaves the woman's count uncertain, and Rabbi Yehoshua says to remedy the competent women who know the day but are confused.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תחלת נדה וסוף נדה תחלת נדה וסוף זיבה",
+      "en": "The Mishnah says beginning and end of menstruation, but only the beginning of menstruation or the end of ziva fits; Rav Chisda corrects it to those cases, and the seventh day twilight case to end of menstruation or start of ziva.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "אמר רבי יהושע עד שאתם מתקנין את",
+      "en": "The Gemara begins to ask whether the women Rabbi Yehoshua calls competent are really those who see blood at twilight, a question that continues on 54a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

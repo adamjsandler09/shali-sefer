@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 50b",
+  "summary": "Rabbi Yochanan rules that endives planted for animals need fresh intent once detached to become impure as food, and Rava brings support from the carcass of a kosher bird, which the Gemara tests with the Yavne chicken. A baraita then records Rabbi Yochanan ben Nuri's a fortiori argument that a kosher bird carcass is impure as food even without intent, and the Gemara spends the rest of the amud working out what the Rabbis meant by their reply that food impurity 'assumes its status with thought'; the discussion runs into 51a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "צריכות מחשבה לכשיתלשו קסבר מחשבת חבור לא",
+      "en": "Rabbi Yochanan: endives first planted for animals need intent for human eating after they are detached, because intent while still attached to the ground does not count.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמר רבא אף אנן נמי תנינא שלשה",
+      "en": "Rava supports this from the Mishnah on a kosher bird's carcass, which needs intent to eat it and gets none from intent while alive; likewise intent while attached is no intent.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "רבי זירא אמר הכא בגוזל שנפל מן",
+      "en": "Rabbi Zeira says the Mishnah's case is a young bird that fell from a height and was never present beforehand to be designated, so the proof is inconclusive.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי תרנגולת שביבנה מאי איכא",
+      "en": "Abaye objects with the chicken of Yavne, which was present while alive yet was impure only through intent after death; Rabbi Zeira answers that it was a wild chicken.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אחיכו עליה תרנגול ברא עוף טמא הוא",
+      "en": "Listeners laugh that a wild chicken is non-kosher and cannot become impure this way; Abaye explains it was a chick of a chicken that ran away to the wild, so it too was never present beforehand.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "רב פפא אמר תרנגולתא דאגמא הואי רב",
+      "en": "Rav Pappa gives another reading: it was a marsh hen, kosher because the marsh hen, unlike the marsh rooster, is permitted; Mareimar disagrees and calls the marsh hen the forbidden geiruta.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "תנו רבנן גוזל שנפל לגת וחשב עליו",
+      "en": "A baraita: a young bird fallen dead into a winepress that was meant to be drawn up for a Samaritan is impure, but if meant for a dog it is pure; Rabbi Yochanan ben Nuri says it is impure even then.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמר רבי יוחנן בן נורי קל וחומר",
+      "en": "Rabbi Yochanan ben Nuri argues a fortiori: if a kosher bird carcass imparts severe impurity without intent, it should impart the lighter food impurity without intent.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אמרו לו לא אם אמרת בטומאה חמורה",
+      "en": "The Rabbis reject this: severe impurity does not 'assume its status with thought', whereas food impurity does; he cites the Yavne chicken, and they reply that Samaritans were there and the townspeople had them in mind.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "במאי עסקינן אילימא בכרכים למה לה מחשבה",
+      "en": "The Gemara asks whether the winepress case is a city or a village, since in cities a bird carcass needs no intent; Rabbi Zeira bar Chanina answers it is a city, but the winepress made it repulsive like a village carcass.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "מאי אינה יורדת לכך אמר רבא הכי",
+      "en": "The Gemara asks what 'does not assume its status with thought' means; Rava first explains it as a difference in what the impurity can do to others, which continues on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

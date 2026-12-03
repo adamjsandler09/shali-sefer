@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 50a",
+  "summary": "The amud opens by finishing the previous discussion of whether a blind person may judge, deriving the disqualification from Rabbi Meir's comparison of disputes to leprous marks, and asking why Rabbi Yochanan tolerated a blind judge. It then turns to two Mishnayos on how obligations overlap (tithes and food impurity, then pe'ah and tithes), analysing the pe'ah criteria, and begins Rabbi Yochanan's ruling on endives planted for animals, which continues on 50b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "היה רבי מאיר אומר מה תלמוד לומר",
+      "en": "Rabbi Meir derives from the verse 'every dispute and every leprous mark' that disputes and leprous marks are compared: both are handled only by day, a blind person may neither judge nor examine a mark, and relatives may not do either; but three are not required for marks, since one priest suffices.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ההוא סמיא דהוה בשבבותיה דרבי יוחנן דהוה",
+      "en": "A blind man used to judge cases near Rabbi Yochanan, who said nothing; how, when Rabbi Yochanan holds the halakha follows an unattributed Mishnah that makes even one blind in one eye unfit to judge?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי יוחנן סתמא אחרינא אשכח דתנן דיני",
+      "en": "Rabbi Yochanan found another unattributed Mishnah (Sanhedrin) saying monetary cases are judged by day and concluded at night, so judging is not compared to leprous marks and the blind-judge disqualification does not follow.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ומאי אולמיה דהאי סתמא מהאי סתמא איבעית",
+      "en": "Why is the Sanhedrin Mishnah stronger than this one? Because it records the view of the many Sages, or because it is taught in the main place for the laws of judges.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל שחייב במעשרות מטמא טומאת אוכלין ויש",
+      "en": "Mishnah: whatever is obligated in tithes is subject to food impurity, but some foods are subject to food impurity without being obligated in tithes.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לאתויי בשר ודגים וביצים",
+      "en": "The last clause adds meat, fish and eggs, which become impure as food but carry no tithes.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל שחייב בפאה חייב במעשרות ויש שחייב",
+      "en": "Mishnah: whatever is obligated in pe'ah is obligated in tithes, but some produce owes tithes and not pe'ah.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לאתויי תאנה וירק שאינו חייב בפאה דתנן",
+      "en": "The last clause adds figs and vegetables, which owe tithes but not pe'ah, as the Mishnah's principle says pe'ah applies only to food that is guarded, grows from the earth, is gathered at once and is stored.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אוכל למעוטי ספיחי סטיס וקוצה ונשמר למעוטי",
+      "en": "Each criterion excludes something: dye plants are not food, ownerless crops are not guarded, mushrooms do not grow from the earth, figs are not gathered at once, and vegetables are not stored.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "ואילו גבי מעשר תנן כל שהוא אוכל",
+      "en": "By contrast the tithe Mishnah lists only food, guarded and grown from the earth, so figs and vegetables owe tithes even though they owe no pe'ah; garlic and onions, which are stored, do owe pe'ah.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "אמר רבה בר בר חנה אמר רבי",
+      "en": "Rabba bar bar Channa in the name of Rabbi Yochanan begins a ruling on endives that were first planted for animals and then redesignated for people; the ruling continues on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

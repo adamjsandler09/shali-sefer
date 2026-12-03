@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 54a",
+  "summary": "The Gemara corrects Rabbi Yehoshua's word from 'misguided' to 'mistaken', then brings a long baraita on women with a fixed pattern of impure and pure days, listing on which days each may be with her husband (one day impure and one pure, two and two, up to eight and eight). The amud closes by objecting that the sixteen-day pattern should give fourteen permitted days, not fifteen, and Rav Adda bar Yitzchak begins to answer with an earlier dilemma, which continues on 54b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "שוטות נינהו טועות נינהו אלא תני טועות",
+      "en": "The women in doubt are not 'misguided' but 'mistaken', so the Mishnah should read 'mistaken' instead of 'misguided'.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דתניא יום אחד טמא ויום אחד טהור",
+      "en": "A baraita on a woman who bleeds one day and is clean the next: she may be with her husband on the eighth day and night, and on four nights of the eighteen-day cycle, but if she sees blood in the evening only on the eighth.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "שני ימים טמאין ושני ימים טהורין משמשת",
+      "en": "If she bleeds two days and is clean two days, she may be with her husband on the eighth, twelfth, sixteenth and twentieth days.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ותשמש נמי בתשסר אמר רב ששת זאת",
+      "en": "The Gemara asks why she may not also be with him on the nineteenth day; Rav Sheshet says the Mishnah's 'glutton' for not waiting shows this is forbidden, and Rav Ashi says she must still keep the tenth day of ziva clean.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "שלשה ימים טמאין ושלשה ימים טהורין משמשת",
+      "en": "If she bleeds three days and is clean three days, she may be with him for two days only (the eleventh and twelfth), and after that never again, since she becomes a greater zava without ever having seven clean days.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ארבעה ימים טמאים וארבעה ימים טהורין משמשת",
+      "en": "With four days and four days she may be with him one day, with five and five three days, and with six and six five days, and never again after that.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "שבעה ימים טמאין ושבעה ימים טהורין משמשת",
+      "en": "With seven days and seven days she may be with him a quarter of her days, seven of every twenty-eight.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "שמונה ימים טמאין ושמונה ימים טהורין משמשת",
+      "en": "With eight and eight she may be with him fifteen days of every forty-eight.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "הני ארביסר הוו",
+      "en": "The Gemara objects that only fourteen days are permitted, because clean days counted for ziva cannot fall on days that might be menstruation.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אמר רב אדא בר יצחק זאת אומרת",
+      "en": "Rav Adda bar Yitzchak answers that days of menstrual time without bleeding do count toward the seven clean days of ziva, citing a dilemma raised earlier that continues on 54b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

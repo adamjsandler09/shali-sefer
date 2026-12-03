@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 57b",
+  "summary": "A new perek opens with a Mishnah on where a blood stain on a woman's body or garment makes her impure, namely where uterine blood could have reached. Shmuel holds that a woman is impure only if she felt the blood come out, and the Gemara tests this against a series of Mishnayos and a baraita, answering each by saying she may have felt something else. The amud ends with an objection that Rav Yirmeya of Difti answers by limiting Shmuel's rule to Torah law, which carries into 58a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הרואה כתם על בשרה כנגד בית התורפה",
+      "en": "Mishnah: a stain on her flesh next to the womb's opening, or on the heel, big toe or inner leg, makes her impure; on the outer leg or sides she is pure; on a robe below the belt she is impure, above it pure, and a robe she covers herself with at night is impure anywhere.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר שמואל בדקה קרקע עולם וישבה עליה",
+      "en": "Shmuel: if she checked the ground, sat, and found blood on it she is pure, since the verse says 'in her flesh' and she is impure only if she feels it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "האי בבשרה מיבעי ליה שמטמאה בפנים כבחוץ",
+      "en": "Why not use 'in her flesh' to teach other things, like impurity from blood inside the body or not from a sac? The answer is that it teaches several rulings at once, including the need to feel it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תא שמע האשה שהיא עושה צרכיה וראתה",
+      "en": "A later Mishnah: a woman urinating who sees blood is impure standing and pure sitting, according to Rabbi Meir; this seems to ignore feeling, but the Gemara says she may have felt the urine.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תא שמע עד שהיה נתון תחת הכר",
+      "en": "A Mishnah on a checking cloth under the pillow says a round stain is pure and a long one impure; this too seems independent of feeling, but she may have felt the cloth.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תא שמע נמצא על שלו טמאין וחייבין",
+      "en": "The Mishnah on blood found on cloths after intercourse makes them impure and liable to an offering; the Gemara answers that the feeling may have been of intercourse.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "תא שמע נמצאת אתה אומר שלשה ספקות",
+      "en": "A baraita on three uncertainties tells us to follow the majority for touching and moving; the Gemara answers it means a woman who usually sees blood with a sensation, so the sensation may simply have escaped her notice.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אמר מר על בשרה ספק טמא ספק טהור",
+      "en": "In the same baraita, flesh is impure and robe pure; the Gemara asks how this fits the Mishnah, and answers with cases such as passing a butcher's market or jumping backward.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהת על בשרה ספק טמא ספק",
+      "en": "The baraita and the Mishnah make a stain on her flesh impure even without feeling; Rav Yirmeya of Difti says Shmuel's rule applies only by Torah law, and the discussion continues on 58a.",
+      "refTo": 2
+    }
+  ],
+  "machlokes": null
+}

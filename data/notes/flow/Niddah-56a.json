@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 56a",
+  "summary": "The amud finishes why a zav's urine is impure and his blood is not, with Rabbi Shimon ben Yochai's rule that severe-impure fluids must gather, emerge and be reabsorbed like saliva. It then discusses whether a dried creeping animal with its skeleton intact is impure, gives the verse sources for impure things being impure only when moist, and ends with a Mishnah on retroactive impurity from a carcass found in an alleyway and a stain found on a robe, and a dilemma about sweeping.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ממקום טמא אינו דין שיהו טמאין דם",
+      "en": "The baraita finishes: the a fortiori for urine fails, since blood from the opening of the penis comes from an impure place yet is pure, so 'and this' is needed to include urine.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "דם היוצא מפי האמה מנלן דטהור דתניא",
+      "en": "How do we know blood from the mouth or the penis is pure? The word 'it' in 'his issue, it is impure' excludes it.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ואיפוך אנא אמר רבי יוחנן משום רבי",
+      "en": "Perhaps reverse it and include blood and exclude urine; Rabbi Yochanan for Rabbi Shimon ben Yochai answers that the fluid must be like saliva, which gathers and then exits, so blood, which does not gather, is excluded.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והרי חלב שבאשה שמתעגל ויוצא ואמר מר",
+      "en": "But milk gathers and exits and is not severely impure; the answer adds that saliva also is reabsorbed if not expelled, a mark milk lacks.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ונילף מ זובו מה זובו שאין מתעגל",
+      "en": "Why not learn from ziva, which does not gather, that blood and milk also transmit impurity? Rava answers that ziva is different since it causes impurity to others.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "והשרץ אמר ריש לקיש שרץ שיבש ושלדו",
+      "en": "Reish Lakish says a dried creeping animal with its skeleton intact is impure, while the Mishnah says dry creeping animals are pure; Rabbi Zeira answers that the Mishnah means a partial skeleton, supported by a baraita on 'them' and 'of them'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר רבא הני זבוגי דמחוזא כי שלדן",
+      "en": "Reish Lakish also says a burnt creeping animal with its skeleton intact is impure; a Mishnah says a burnt one found on olives is pure, and Rabbi Zeira again answers that it means a partial one.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "מטמאין לחין זב דכתיב רר בשרו כיחו",
+      "en": "The Gemara gives the sources for the Mishnah's list: ziva, saliva, a creeping animal, a carcass and fit semen are impure only when moist, from verses that speak of them as at death or as saliva.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אם יכולין להשרות בעי רבי ירמיה תחילתו",
+      "en": "Rabbi Yirmeya asks whether the soaking water must stay lukewarm throughout; a baraita says Yehuda ben Nekosa requires it only at the start, and Rabban Shimon ben Gamliel throughout.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יוסי אומר בשר המת כו אמר",
+      "en": "Shmuel on Rabbi Yosei's view: dry corpse flesh that cannot be restored is pure as an olive-bulk but impure as decayed flesh, and a baraita says the same.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "השרץ שנמצא במבוי מטמא למפרע עד שיאמר",
+      "en": "Mishnah: a creeping animal found in an alleyway makes things impure back to the last examining or sweeping; a stain found on a robe works the same way back to the last check or washing, and dry and moist alike, except Rabbi Shimon limits the moist one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו עד שעת כבוד חזקתו בדוק",
+      "en": "The Gemara asks whether sweeping makes the alley presumed examined or merely cleared, which differs where the sweeper says he swept without examining.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

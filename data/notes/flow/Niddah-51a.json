@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 51a",
+  "summary": "The amud completes the Rabbis' reply to Rabbi Yochanan ben Nuri, with Rava, Abaye, Rav Sheshet and the school of Rabbi Yishmael each proposing what 'assumes its status with thought' means. It then shows that Rabbi Yochanan accepts intent while attached for tithes, and debates whether the opening Mishnah's rule that whatever owes tithes is food-impure speaks of general types of food or of every case. It ends by opening a Mishnah in Pe'ah on dill and mustard sown in separate patches.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בטומאה חמורה שכן אינה עושה כיוצא בה",
+      "en": "Rava's explanation: the carcass's severe impurity in the throat does not make another person impure like itself, while food impurity does make other food impure, so the two are not alike.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר ליה אביי כל דכן הוא ומה",
+      "en": "Abaye objects that this makes the a fortiori stronger, not weaker: if the lighter impurity needs no intent, the heavier one, which spreads to others, should need none either.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רב ששת הכי קאמר לא",
+      "en": "Rav Sheshet gives a new reading: the severe impurity needs no contact with liquid to become susceptible, while food impurity does need it, so the two are not comparable.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ומי צריכה הכשר והתנן שלשה דברים נאמרו",
+      "en": "The Gemara asks from a baraita that a kosher bird carcass does not need to be made susceptible by liquid; it answers that it needs no creeping animal to do this, but does need water.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "דתנא דבי רבי ישמעאל על כל זרע זרוע",
+      "en": "The school of Rabbi Yishmael, from the verse on seed that touches a carcass, teaches that things which never carry severe impurity need water; a kosher bird carcass, which can carry it in the throat, is excluded and needs none.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רבא ואיתימא רב פפא שום",
+      "en": "Rava (or Rav Pappa) finally says the Rabbis speak of the categories: nothing called severe impurity needs liquid, while lenient impurity as food in general does, even if the bird carcass is an exception.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא ומודה רבי יוחנן לענין מעשר",
+      "en": "Rava says Rabbi Yochanan concedes that for tithes intent while attached does count, proving it from a Mishnah that obligates hyssop-type plants in a courtyard if they are guarded.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר רב אשי הכא בחצר שעלו מאיליהן",
+      "en": "Rav Ashi replies that the Mishnah means a courtyard where the plants grew on their own and are assumed to be for people, so only guarding matters, and no proof follows.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב אשי כל שחייבין במעשרות מטמאין",
+      "en": "Rav Ashi objects from the opening Mishnah that whatever owes tithes is food-impure, since endives redesignated for people owe tithes yet are not impure; Rava answers that the Mishnah speaks of types of food, not every case.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "הכי נמי מסתברא מדקתני סיפא כל שחייב",
+      "en": "Support that the Mishnah speaks of types: its last clause says whatever owes the first shearing owes priestly gifts, yet a tereifa owes the first shearing and no gifts; Ravina answers that this follows Rabbi Shimon, who exempts a tereifa from the shearing.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "אמר רב שימי בר אשי תא שמע",
+      "en": "Rav Shimi bar Ashi brings a baraita on an ownerless vineyard that owes pe'ah and the other gifts to the poor but not tithes, showing the Mishnah on pe'ah and tithes is also about types; the Gemara agrees.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "תנן התם מודים חכמים לרבי עקיבא בזורע",
+      "en": "A Mishnah in Pe'ah: the Rabbis concede to Rabbi Akiva that one who sows dill or mustard in two or three places gives pe'ah from each place.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

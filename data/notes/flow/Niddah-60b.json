@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 60b",
+  "summary": "The amud finishes reconciling the baraita on blaming a stain on a woman already impure, then examines Rabbi Nechemya's rule that what cannot become impure takes no stain, with its reason, its scope, and whether the halakha follows him. A new Mishnah has three women sleeping in one bed with blood found beneath one, and the Gemara explains the timing of Rav's examination rule, Rabbi Oshaya's disagreement over pure items, and the baraita on women who can blame each other, which continues on 61a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מכל מקום קשיא אמר רבינא לא קשיא",
+      "en": "Ravina resolves the baraita's two clauses by saying the second speaks of a gentile or a woman in the days of purity-blood, so no case of blaming a stain on a woman with a stain follows for Rabban Shimon ben Gamliel.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שלש שלבשו כו שהיה רבי נחמיה כו",
+      "en": "Why does Rabbi Nechemya say what cannot become impure takes no stain? Rav Mattana cites 'clean she shall sit upon the ground', so once she sits on the ground she is clean.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב הונא אמר רבי חנינא מטהר",
+      "en": "Rabbi Nechemya also makes her pure on the outside of an earthenware vessel, which needs saying lest one decree it like the inside; Abaye adds rags smaller than three by three fingerbreadths.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "דרש רב חייא בר רב מתנה משמיה דרב",
+      "en": "Rav Chiya bar Rav Mattana teaches the halakha follows Rabbi Nechemya; Rav Nachman objects that the Sages declared two women impure in the baraita of the hand mill, the bathtub and the olive leaf, and the answer is that it is a dispute of Tannaim, with the Sages ruling like Rabbi Nechemya.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שלש נשים שהיו ישנות במטה אחת ונמצא",
+      "en": "Mishnah: three women sleeping in one bed with blood under one are all impure; if one checks and is impure, she alone is impure; if none or all are checked they blame each other, and if none are fit to bleed they are all treated as fit.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר רב והוא שבדקה",
+      "en": "Rav: the others may blame the one who checked herself only if she checked within the time it takes for bleeding to start, per bar Padda's three periods for blood after intercourse.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "סבר לה כבר פדא דאמר כל שבעלה בחטאת",
+      "en": "Bar Padda: if her husband would owe a sin offering, her pure items are impure; if a provisional guilt offering, they are in doubt; if no offering, they stay pure.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ורבי אושעיא אמר אפילו בעלה בחטאת טהרותיה",
+      "en": "Rabbi Oshaya says even in the sin-offering case the items she touched are only in doubt, since in intercourse the blood is held back while with food nothing holds it, and Rabbi Yirmeya and Abaye give parables of a child on the road and a finger in the eye.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ותולות זו בזו תנו רבנן כיצד תולות",
+      "en": "A baraita on how women blame each other: a pregnant woman blames a non-pregnant one, a nursing woman a non-nursing one, an old woman a younger one, a virgin a non-virgin; if both are the same, they are treated as fit to see blood, as the Mishnah says.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

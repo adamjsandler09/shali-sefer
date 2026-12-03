@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 56b",
+  "summary": "The amud finishes the dilemma on whether a swept alleyway or laundered robe is presumed examined or only cleaned, and resolves it from a baraita of Rabbi Meir that Jews are presumed to examine at those times. It then covers whether Rabbi Shimon's leniency on a moist stain applies, and two Mishnayos on which stains are suspect: those from Rekem, from gentiles, Jews and Samaritans (including the status of Samaritan converts), and the credibility of Samaritans on matters of impurity.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אי נמי דאשתכח בגומא אי אמרת חזקתו",
+      "en": "A further practical difference in the alleyway dilemma: a creeping animal found in a hole, which an examiner would check but sweeping would not clear.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכן הכתם וכו איבעיא להו עד שעת",
+      "en": "The same dilemma on the robe: is a washed robe presumed examined or just washed? It differs if the launderer says he washed but did not check, or if the stain is found on a side with seams.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מאי תא שמע דתניא אמר רבי מאיר",
+      "en": "A baraita of Rabbi Meir: the Sages count impurity from the last sweeping or washing because Jews are presumed to examine then, and if they did not, they lose the purity retroactively.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "רבי אחא אמר תחזור ותכבסנו אם נדחה",
+      "en": "Rabbi Acha proposes washing the robe again: if the stain's look changes it is new, and if not it was there before the earlier wash; Rabbi Yehuda HaNasi says new and old stains can be told apart, one seeping in and the other forming a crust.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "שמע מינה חזקתו בדוק שמע מינה",
+      "en": "The Gemara concludes from this that a swept alley or washed robe is presumed examined.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ומטמא בין לח וכו אמר רבי אלעזר",
+      "en": "Rabbi Elazar: Rabbi Shimon's leniency on moist items applies only to the creeping animal, since a moist stain may have been dry and then wet, and the Gemara answers that a moist carcass could not have dried and been wetted without falling apart.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הכתמין הבאין מרקם טהורין רבי יהודה",
+      "en": "Mishnah: stains from Rekem are pure (Rabbi Yehuda says impure, as they are converts), those from gentiles are pure, and for stains from Jews and Samaritans Rabbi Meir says impure while the Rabbis say pure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קפסיק ותני אפילו מתרמוד אמר רבי יוחנן",
+      "en": "Since the Mishnah makes gentile stains pure even from Tarmod, Rabbi Yochanan infers converts from Tarmod may be accepted; the Gemara objects that he elsewhere says they may not, and answers that this is a dispute among later Sages about his view.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ורבנן אי דישראל מטהרי דמאן מטמו",
+      "en": "If the Rabbis call Jewish stains pure, whose stains are impure? The Mishnah is incomplete: Jewish stains are impure; Samaritans are true converts for Rabbi Meir and lion-converts for the Rabbis.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אלא הכי קאמר מבין ישראל ומבין הכותים",
+      "en": "The Gemara's final reading: stains found in Jewish towns are pure since Jews put stains away; for stains in Samaritan towns Rabbi Meir says impure and the Rabbis say pure.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "כל הכתמים הנמצאים בכל מקום טהורין חוץ",
+      "en": "Mishnah: stains found anywhere are pure, except those in inner rooms or near the house of impurity; the Samaritans' house of impurity makes a tent of impurity if they buried stillborn children there, which Rabbi Yehuda denies.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נאמנים לומר קברנו שם את הנפלים או",
+      "en": "Samaritans are believed on where they buried stillborn children, whether an animal gave birth, and which graves are marked, but not on overhanging boughs, protrusions or a field of scattered graves, and not on anything they are suspected of; the principle is they are not trusted on matters they are suspected of breaking.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

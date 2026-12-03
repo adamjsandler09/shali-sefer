@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 54b",
+  "summary": "The amud settles the dilemma from 54a with a baraita on a woman with an uncertain miscarriage, which shows that childbirth days without blood count toward the seven clean days of ziva, then finishes the baraita on women with nine-day and ten-day patterns. It closes perek six and opens perek seven with a Mishnah on which impure substances transmit impurity when dry, and the Gemara derives that menstrual blood does, and why it does not make a bed or seat impure.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "ימי לידה שאינה רואה בהן מהו שיעלו",
+      "en": "The earlier dilemma: for a zava who gave birth, do the birth-impurity days on which she sees no blood count toward her seven clean days of ziva?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אמר רב כהנא תא שמע ראתה שנים",
+      "en": "Rav Kahana brings a baraita: a woman saw blood for two days, then miscarried something unknown; she is in doubt between ziva and birth, brings an offering that is not eaten, and her birth days without blood count toward her ziva count.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אמר רב פפא שאני התם כיון דאיכא",
+      "en": "Rav Pappa says it is different there because she may have borne a male, so the extra seven days are just a precaution; Rav Huna son of Rav Yehoshua replies that both male and female are possible and the days still count, so the days do count.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "תשעה ימים טמאין ותשעה ימים טהורין משמשת",
+      "en": "The baraita continues: with nine days impure and nine pure she may be with her husband eight days of every eighteen; with ten and ten, as many days as she was a zava, and likewise for a hundred or a thousand.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם הנדה ובשר המת מטמאין לחין ומטמאין",
+      "en": "Mishnah: menstrual blood and a corpse's flesh impure when moist and dry; ziva, mucus, saliva, a creeping animal, a carcass and semen impure only when moist, unless soaking can restore them; Rabbi Yosei calls dry corpse flesh that cannot be restored pure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי אמר חזקיה דאמר קרא",
+      "en": "How do we know menstrual blood transmits impurity at all? Chizkiyya derives it from the verse comparing the flow to the woman, so it spreads impurity by contact and carrying as she does.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אשכחן לח יבש מנלן אמר רבי יצחק",
+      "en": "How do we know dry blood is impure? Rabbi Yitzchak reads 'shall be' in the verse as meaning the blood stays impure even when dry, and the Gemara asks about blood that was dry from the start.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אי מה היא עושה משכב ומושב לטמא",
+      "en": "If blood is like the woman, it should make a bed and seat impure; the Gemara answers that lying and sitting impurity applies only to people.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ולטעמיך אבן מנוגעת בת משכב ומושב היא",
+      "en": "Then why did a verse need to exclude a leprous stone from lying and sitting impurity? The baraita argues that if a zav does it, a leprous stone should, but the verse says 'the zav' only.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "ומינה לאו מי אמרת הזב ולא אבן",
+      "en": "Likewise a verse excludes menstrual blood from lying and sitting impurity, since 'she' who sits on it transmits it, not her blood.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

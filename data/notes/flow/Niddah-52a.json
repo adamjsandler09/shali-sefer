@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 52a",
+  "summary": "After the last blessing question closes, the amud opens the Mishnah on the signs of adulthood: two pubic hairs make a girl or boy an adult for mitzvos, chalitza and the stubborn-and-rebellious-son law, and end a girl's right of refusal, except per Rabbi Yehuda, who requires more hair. The Gemara tells how Rabbi Yishmael's daughter led the Sages to settle the matter, then defines the hairs and follicles that count as the sign, and ends in a question about two hairs from one follicle that is answered on 52b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "תינוקת שהביאה שתי שערות או חולצת או",
+      "en": "Mishnah: a girl who grows two pubic hairs performs chalitza or enters yibbum and is obligated in all the Torah's mitzvos; a boy likewise, and he can be a stubborn and rebellious son from two hairs until a beard (euphemistically, lower hair) forms a circle.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכיון דתנן חייבת בכל מצות האמורות בתורה",
+      "en": "If she is already obligated in all mitzvos, why mention chalitza and yibbum? To exclude Rabbi Yosei, who held the Torah's 'man' in chalitza excludes no woman, young or old, from that rule; here two hairs are required.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "וכיון דתנא וכן התינוק שהביא שתי שערות",
+      "en": "Why also say the boy is obligated in all mitzvos, when the stubborn son law is already taught elsewhere? Because having spelled it out for the girl, the Mishnah does so for the boy.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תינוקת שהביאה כו אמר רבי אבהו אמר",
+      "en": "The Mishnah says two hairs end a girl's right of refusal, but Rabbi Yehuda says it lasts until black hair is dominant; Rabbi Abbahu in Rabbi Elazar's name rules like Rabbi Yehuda, who concedes that once she has relations after two hairs she can no longer refuse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חברוהי דרב כהנא סבור למעבד עובדא כרבי",
+      "en": "Rav Kahana's colleagues planned to allow refusal after two hairs even if she had relations; Rav Kahana recalls Rabbi Yishmael's daughter, who came to refuse with her son on her shoulders and wept when her father's view was cited.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ונמנו וגמרו עד מתי הבת ממאנת עד",
+      "en": "The Sages then counted and concluded a girl may refuse only until two hairs appear, and Rav Kahana's colleagues dropped their plan; yet Rabbi Yitzchak's circle still acted on Rabbi Yehuda's view until Rabbi Yehuda Nesia sent an officer to remove the girl from her second husband.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אמר רב חסדא אמר מר עוקבא לא",
+      "en": "What does Rabbi Yehuda's 'black hair dominant' mean? Mar Ukva: two lying hairs that look like black over white; Rava: two hairs circling the area from edge to edge.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי חלבו אמר רב הונא שתי",
+      "en": "The two hairs must have follicles at their roots, and Rav Malkiyyu says two follicles beside each other count even without hairs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חנינא בריה דרב איקא שפוד",
+      "en": "To avoid confusing Rav Malkiyyu with Rav Malkiyya, Rabbi Chanina lists which sayings belong to each; Rav Pappa gives another rule, that Rav Malkiyya taught on Mishnah and baraita and Rav Malkiyyu on independent statements, differing only about the maidservants ruling.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "אמר רב אשי אמר לי מר זוטרא",
+      "en": "Rabbi Chanina of Sura asks why the Mishnah did not just teach follicles; the answer is that doing so would imply two follicles are needed, and the Mishnah teaches that even two hairs in one follicle count.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ומי איכא כהאי גוונא והכתיב אשר בשערה",
+      "en": "Can two hairs share a follicle? Rava reads Job's tempest speech to say God created a separate follicle for every hair so that two do not draw from one; the Gemara's answer comes on 52b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

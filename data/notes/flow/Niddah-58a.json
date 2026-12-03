@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 58a",
+  "summary": "The amud finishes the discussion of Shmuel (it applies by Torah law only, or in Rav Ashi's view because the ground cannot take a stain at all), then goes through the Mishnah's body zones where a stain makes a woman impure: the heel, the big toe, the inner leg, and the extent of the inner side. It also records cases of a loom, a long stain, and a borrowed or ill-fitting robe.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רב אשי אמר שמואל הוא דאמר כרבי",
+      "en": "Rav Ashi gives another answer to the objections: Shmuel follows Rabbi Nechemya, that what cannot take impurity cannot take a stain, so the ground is pure and every other source in the Gemara concerns an item that can be impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בשלמא לרב אשי היינו דקאמר קרקע אלא",
+      "en": "Why does Shmuel say 'ground' on Rav Yirmeya's view? Because it is the stronger case: even a carefully checked ground is pure, and a cloak, hard to inspect, is all the more so.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "על עקבה ועל ראש גודלה טמאה וכו",
+      "en": "Why is the tip of the big toe impure? The heel touches the vaginal area when she kneels, but the Gemara asks whether impurity moves from place to place; the baraita on a neck and shoulder wound implies it does not, so the toe is different because it may be under her when she walks.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא מחזקינן טומאה ממקום למקום והתניא נמצאת",
+      "en": "A baraita makes blood on her knuckles impure; the Gemara answers that it is not moved from place to place but that the hand's whole surface may have touched.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מבפנים עד היכא אמרי דבי רבי ינאי",
+      "en": "How far does the 'inner' leg extend? The school of Rabbi Yannai: to the joint of thigh and shin, and the joint itself counts as inner, per Rav Ketina.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי רבי ירמיה כשיר מהו כשורה מהו",
+      "en": "Rabbi Yirmeya asks about stains shaped like a bracelet, a line, or drops, or along the width of the thigh; the baraita is answered as speaking of a long strip along the thigh, the usual shape.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ההיא איתתא דאשתכח לה דמא במשתיתא אתאי",
+      "en": "A woman found blood on her loom's warp, and Rabbi Yannai told her to weave again to see whether it reaches her; a baraita says one does not repeat actions to be lenient, but one does so to be stringent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היתה פושטתו וכו תניא אמר רבי אליעזר ברבי יוסי",
+      "en": "Rabbi Eliezer son of Rabbi Yosei ruled strictly in Rome on a robe worn to bed, and the Sages of the south told him he ruled well.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן ארוכה שלבשה חלוקה של קצרה",
+      "en": "A baraita: if a tall woman wore a short woman's robe or the reverse, and a stain is found, both are impure if the stain would reach the tall woman's place; if not, the tall woman is pure and the short one impure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תניא אידך בדקה חלוקה והשאילתו לחבירתה היא",
+      "en": "Another baraita: if a woman checked her robe and lent it, she is pure, and the borrower may blame the lender; Rav Sheshet says this is for who pays for washing, but for impurity the lender is pure and the borrower impure.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

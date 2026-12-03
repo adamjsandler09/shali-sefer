@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 55b",
+  "summary": "The amud completes the proof that ziva is impure, showing that it spreads impurity by contact and by carrying and that it makes both the person and his garments impure. It then derives the impurity of a zav's saliva and nasal fluid, sets out a baraita on the nine fluids of a zav and which kind of impurity each causes, and begins the source for his urine, which continues on 56a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "כי איצטריך קרא למשא ואימא במשא מטמא",
+      "en": "The verse was needed to teach that ziva transmits impurity by carrying; perhaps by contact it impures the person but not his garments, like a carcass.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא סלקא דעתך דתניא אחרים אומרים הזב",
+      "en": "Acherim's baraita answers that the verse likens the issue to the zav himself, who spreads impurity to person and garments alike by contact and by carrying, so his issue does too.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "והשתא דנפקא לן מ הזב את זובו",
+      "en": "If ziva's impurity is learned from this verse, why do we need 'his issue, it is impure'?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר רב יהודה מדסקרתא איצטריך סלקא דעתך",
+      "en": "Rav Yehuda of Diskarta: without 'it is impure' one might think the scapegoat shows ziva is pure, and the other verse would then only teach the number of emissions.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "והרוק רוק מנלן דתניא וכי ירוק יכול",
+      "en": "The Mishnah's saliva of a zav: a baraita derives from 'if he spits on the pure person' that it transmits impurity only on contact, and the extra 'and' includes his phlegm, mucus and nasal fluids.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "סלקא דעתך אמינא נילף רוק רוק מיבמה",
+      "en": "Why would one think contact is unneeded? A verbal analogy might have linked the saliva to the saliva in the chalitza ritual, which works even when it does not touch.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ואימר הני מילי במגע אבל במשא לא",
+      "en": "Perhaps saliva spreads impurity only by contact; the school of Rabbi Yishmael reads 'on the pure person' as meaning even saliva merely carried in the hand, and that it makes garments impure, unlike contact with a carcass.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ומי האף מאי מי האף אמר רב",
+      "en": "What are nasal fluids? Rav says only fluids that come out through the mouth, which carry traces of saliva; Rabbi Yochanan says even fluids from the nose, since they are a bodily flow the Torah included.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ורב נחשוב נמי דמעת עינו דאמר רב",
+      "en": "If Rav's reason is that fluids can leave by the mouth, tears should count too, since the Gemara says poison put in the eye can be drawn out through the mouth; Rav answers that the poison exits, not the tears themselves.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "תא שמע תשעה משקה הזב הן הזיעה",
+      "en": "A baraita lists nine fluids of a zav: sweat, foul wound fluid and excrement are pure; tears, wound blood and milk make food and liquids impure; ziva, saliva and urine cause severe impurity; nasal fluid is not listed, which Rav's view explains, and for Rabbi Yochanan it is included in saliva.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "דמעת עינו דכתיב ותשקמו בדמעות שליש ודם",
+      "en": "The Gemara derives from verses that tears, wound blood and milk are liquids, citing Psalms for tears, Numbers for blood, and Judges for milk.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "מימי רגליו מנלן דתניא זובו טמא וזאת",
+      "en": "How do we know his urine is impure? A baraita reads 'and this' in the verse as including it, and asks whether it follows a fortiori from saliva, an argument that continues on 56a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

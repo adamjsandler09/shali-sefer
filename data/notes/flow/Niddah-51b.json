@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 51b",
+  "summary": "The amud asks how the Mishnah that dill owes pe'ah can fit the rule that spices are not food-impure, resolved by saying dill is prepared to be ground into a dip. It then moves through a run of Mishnayos built on 'whatever has X also has Y': first shearing and priestly gifts, eradication and Sabbatical-year sanctity, scales and fins in kosher fish, and blessings after and before food, which carries into 52a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והא שבת דמיחייב בפאה ומיחייב במעשר דתנן",
+      "en": "Since dill owes pe'ah, it must owe tithes, and so be food-impure; but the Gemara sets this against Rabbi Akiva's Mishnah that spices may be bought with second-tithe money yet do not contract food impurity.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הקושט והחימום וראשי בשמים והתיאה והחלתית והפלפלים",
+      "en": "The Mishnah in Okatzin: spices such as costus and peppers may be bought with second-tithe money but are not food-impure, per Rabbi Akiva; Rabbi Yochanan ben Nuri objects that the two rules contradict and reports that the Sages ruled both ways against them.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אמר רב חסדא כי תניא ההיא בשבת",
+      "en": "Rav Chisda: the rule that dill is food-impure speaks of dill prepared to be ground into a spiced dip, not dill used to flavor a pot.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "אמר רב אשי אמריתה לשמעתיה קמיה דרב",
+      "en": "Rav Kahana, to whom Rav Ashi told it, adds that undesignated dill is also for a dip, proven by the Mishnah that teruma dill that has flavored a pot is no longer food-impure, implying it was impure before.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל שחייב בראשית הגז חייב במתנות ויש",
+      "en": "Mishnah: whatever animal owes the first shearing also owes the priestly gifts, but cattle and goats owe the gifts and not the shearing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שיש לו ביעור יש לו שביעית",
+      "en": "Mishnah: whatever Sabbatical-year produce must be cleared from the house has Sabbatical sanctity, but some produce has the sanctity without any clearing duty.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כגון עלה הלוף שוטה והדנדנה יש שיש",
+      "en": "The leaf of wild arum and ceterach is cleared out when it vanishes from the field, while their roots, which never run out for wild animals, have the sanctity but no clearing duty, as the verse about feeding animals teaches.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל שיש לו קשקשת יש לו סנפיר",
+      "en": "Mishnah: any fish with scales has fins, but some have fins without scales; and any animal with horns has hooves, but some have hooves without horns.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מכדי אנן אקשקשת סמכינן סנפיר דכתב רחמנא",
+      "en": "If scales alone prove a kosher fish, why does the Torah also list fins? Without fins I might read 'scales' as meaning fins and permit a finned fish with no scales.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "ולכתוב רחמנא קשקשת ולא בעי סנפיר אמר",
+      "en": "If Goliath's coat of mail proves 'scales' means scales, why also write fins? Rabbi Abbahu and the school of Rabbi Yishmael answer that the Torah is made great by stating all the signs.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "כל הטעון ברכה לאחריו טעון ברכה לפניו",
+      "en": "Mishnah: whatever needs a blessing after eating needs one before, but some things need one before and none after; the Gemara asks what this adds, answering vegetables, then water (per Rav Pappa's view), then mitzvos, and for the Western custom of a blessing after removing tefillin, fragrant spices, finishing at the start of 52a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

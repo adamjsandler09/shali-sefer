@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 60a",
+  "summary": "The amud explains which gentile or Jewish women a lender may blame a stain on, where Rav says the gentile must already be seeing blood and Rav Sheshet and Rava correct him to 'fit to see'. It then gives a baraita on blaming a woman keeping a day for a day or counting clean days, where Rabban Shimon ben Gamliel and Rabbi Yehuda HaNasi differ, compares it to two travellers on different paths, and asks whether one stain can be blamed on another stain.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ממאי דומיא דנדה מה נדה דקחזיא אף",
+      "en": "Rav: the lent-robe Mishnah means a gentile woman who is already seeing blood, since the Mishnah makes her like a menstruating woman.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר רב ששת כי ניים ושכיב רב",
+      "en": "Rav Sheshet says Rav said it half asleep, since a baraita has Rabbi Meir requiring only a gentile fit to see blood; Rava replies that Rabbi Meir is the lenient one, and the first view requires one who actually sees.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תנו רבנן תולה בשומרת יום כנגד יום",
+      "en": "A baraita: she may blame a woman keeping a day for a day on her second day, or one counting seven clean days who did not immerse, so the lender is fixed and the borrower ruined; Rabbi Yehuda HaNasi says no, so both are impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לפיכך דרבן שמעון בן גמליאל למה לי",
+      "en": "Why does the baraita say 'therefore' in both views? One is only for symmetry with the other, and the second makes clear that both women are impure.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חסדא טמא וטהור שהלכו בשני שבילין",
+      "en": "Rav Chisda: this dispute matches that of two travellers, one pure and one impure, who took two paths; Rav Adda objects that in a case where the impure person's status would not change they might not differ, and Rav Chisda answers that the day-for-day woman also still needs immersion.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "איתמר אמר רבי יוסי ברבי חנינא טמא",
+      "en": "Rabbi Yosei son of Rabbi Chanina: if one traveller is impure and the other pure or doubtful, everyone agrees to blame the impure path on the impure one, as in Rav Adda's objection.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי יוחנן מרבי יהודה בר ליואי",
+      "en": "Rabbi Yochanan asks Rabbi Yehuda bar Livai whether a stain may be blamed on a woman already impure from a stain; he says this is no question for Rabbi Yehuda HaNasi and means it according to Rabban Shimon ben Gamliel.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה אין תולין מה טעם לפי",
+      "en": "Rabbi Yehuda bar Livai says she may not blame it, since that woman's own stain may have come from outside.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "איתיביה אין תולין כתם בכתם השאילה חלוקה",
+      "en": "Rabbi Yochanan objects with a baraita that does not allow blaming a stain on a stain but then lets her blame a woman sitting on a stain; he resolves it as the first part following Rabbi Yehuda HaNasi and the second Rabban Shimon ben Gamliel.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "איכא דאמרי הא והא רבי הא בראשון",
+      "en": "Another answer: both follow Rabbi Yehuda HaNasi, the blaming being allowed only on the woman's first day, when she is impure in any case.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "רב אשי אמר הא והא רבן שמעון בן גמליאל",
+      "en": "Rav Ashi: both clauses follow Rabban Shimon ben Gamliel, and there is no difficulty.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

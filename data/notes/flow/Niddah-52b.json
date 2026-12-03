@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 52b",
+  "summary": "The amud finishes the follicle question (two hairs from one follicle are possible on the body, not on the head), then widens the hairs that count and records Tannaitic views on how long a girl can refuse. It then turns to a new Mishnah on a woman who finds a stain, where Rabbi Meir fears she may be a zava while the Rabbis do not, and the Gemara explains the view of Rabbi Chanina ben Antigonus and a baraita on how large a stain must be to cause concern.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא קשיא הא בגופא הא ברישא",
+      "en": "Answer to the Job difficulty: two hairs from one follicle are possible on the body, while the Job verse speaks of the hairs of the head.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר שמואל שתי שערות",
+      "en": "Shmuel: the two hairs need not be near each other, and one on the lower part and one on the testicles count; a baraita adds even a back hair and a stomach hair, or one on a finger joint and one on a toe joint, a view the Rabbis limit to two hairs in one place.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תנו רבנן עד מתי הבת ממאנת עד",
+      "en": "A baraita lists when a girl can stop refusing: Rabbi Meir says at two hairs, Rabbi Yehuda when black hair is dominant, Rabbi Yosei when hair circles the nipple, and Ben Shelakot when the area is filled.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כשבאתי אצל רבי עקיבא אמר לי כלכול",
+      "en": "Rabbi Akiva, when sent the testimony of Ben Shelakot, says he does not know that man or that term, and holds it is until two hairs.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שתי שערות האמורות בפרה ובנגעים והאמורות בכל",
+      "en": "Mishnah: the two hairs of the red heifer, leprous marks and puberty must be long enough to bend to the root (Rabbi Yishmael), to cut with a fingernail (Rabbi Eliezer), or to cut with scissors (Rabbi Akiva); Mar Ukva rules like all of them for stringency.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה כתם הרי זו מקולקלת",
+      "en": "Mishnah: a woman who sees a stain has a confused count; Rabbi Meir says she must fear she is a zava, while the Rabbis say stains never create zava status.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מאן חכמים רבי חנינא בן אנטיגנוס היא",
+      "en": "The Rabbis are Rabbi Chanina ben Antigonus, who says stains cause no zava concern except when she wore three checked robes and found stains on each, or saw two days of blood and then a stain on one robe.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "השתא שלשה חלוקות דלאו מגופה קחזיא חיישינן",
+      "en": "If three stained robes already count, why state the two days plus one robe case? Because there she brings a bird offering for uncertainty that is not eaten, and is not a definite zava.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "אמר רבא בהא זכנהו רבי חנינא בן",
+      "en": "Rava: here Rabbi Chanina bested the Rabbis, since a stain of three beans in one place could be two and a half beans of her blood plus louse blood; the Rabbis answer that it can be split into a bean for each day, so they will not attribute it to a louse.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ורבי חנינא בן אנטיגנוס שלשה גריסין במקום",
+      "en": "The Gemara asks whether this implies concern for three places on one robe; it answers that he spoke against the Rabbis' view, and for himself only three robes cause concern.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "תנו רבנן הרואה כתם אם יש בו",
+      "en": "A baraita: a stain large enough to split into three bean-sized parts requires concern, and a smaller one does not; Rabbi Yehuda ben Agra for Rabbi Yosei says to be concerned in both cases, as two days plus twilight might make three.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 59b",
+  "summary": "A new perek opens with a Mishnah on blood seen in a woman's urine, where Rabbi Meir distinguishes standing from sitting and Rabbi Yosei is lenient, and on a man and woman urinating into one basin, where Rabbi Shimon is strict. The Gemara explains why standing and sitting differ, rules like Rabbi Yosei, and works out how Rabbi Meir and Rabbi Shimon would rule in the compound-doubt cases. The amud then begins the next Mishnah on lending a robe and on three women sharing one robe or bench, with Rabbi Nechemya's exemption for things that cannot become impure.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "האשה שהיא עושה צרכיה וראתה דם רבי",
+      "en": "Mishnah: a woman who sees blood while urinating is impure if standing and pure if sitting per Rabbi Meir, but pure either way per Rabbi Yosei; for a man and woman urinating into one basin, Rabbi Yosei says pure and Rabbi Shimon impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא עומדת דאמרינן מי רגלים הדור",
+      "en": "Why would urine bring blood from the womb only when she stands? Shmuel says the sitting case is a steady stream; Rabbi Abba answers the worry that blood followed later by saying the blood is found only in the basin, not on the edge.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר שמואל ואמרי לה אמר רב יהודה",
+      "en": "Shmuel: the halakha follows Rabbi Yosei, and Rabbi Abba ruled so too.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איש ואשה וכו איבעיא להו איש ואשה",
+      "en": "If a man and woman stand and urinate into one basin, would Rabbi Meir rule impure, as with a single doubt, or pure, since the doubt is compound (man or woman, and womb or wound)?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ריש לקיש היא היא ממאי מדלא",
+      "en": "Reish Lakish: Rabbi Meir would still say impure, since the Mishnah names only Rabbi Yosei as ruling pure; the Mishnah chose the single-doubt case to show Rabbi Yosei's reach, preferring the lenient extreme.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "ורבי יוחנן אמר כי קאמר רבי מאיר",
+      "en": "Rabbi Yochanan: Rabbi Meir rules impure only in the single-doubt case, and the Mishnah just names Rabbi Yosei because it left off with him; a baraita agrees that Rabbi Meir and Rabbi Yosei both rule pure when both urinated, and Rabbi Shimon impure.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו אשה יושבת מה לי אמר",
+      "en": "What would Rabbi Shimon say about a woman sitting? The baraita shows he says impure whether she stands or sits.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו איש ואשה יושבין מה לי",
+      "en": "What would Rabbi Shimon say if a man and woman sit? The Mishnah's reason that blood is presumed to be the woman's shows he makes no difference between standing and sitting.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "השאילה חלוקה לנכרית או לנדה הרי זו",
+      "en": "Mishnah: a woman who lent her robe to a gentile or a menstruating woman and later finds a stain may blame the borrower.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלש נשים שלבשו חלוק אחד או שישבו",
+      "en": "Mishnah: three women who wore one robe or sat on one bench, and a stain is found, are all impure; if the bench is stone or part of a bathhouse floor, Rabbi Nechemya says pure, as what cannot become impure takes no stain.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גמ אמר רב בנכרית",
+      "en": "Rav begins to say the ruling about the lent robe applies to a gentile; this continues on 60a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

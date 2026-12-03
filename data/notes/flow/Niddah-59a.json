@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 59a",
+  "summary": "The amud completes the dispute over a stain 'the size of a split bean', tests it with a baraita, then asks how much of a stain can be blamed on a squashed louse or an item she handled, and whether stains of different colors can be blamed on one source. It closes perek eight by reconciling Rabbi Akiva's lenient ruling with a baraita that calls stains a stringency, and by deciding that Rabbi Eliezer son of Rabbi Tzadok is disputed by the Rabbis but the halakha follows him.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "היו עליה טיפי דמים למטה וטיפי דמים",
+      "en": "A baraita on small and large drops lets her blame the larger up to a bean's size, which seems to say a full bean counts as small, against Rav Huna; the Gemara answers that a drop exactly a bean counts as the larger one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איתמר נמצא עליה כגריס ועוד ואותו עוד",
+      "en": "If the stain is a bean and a bit and a squashed louse sits on the extra bit, Rabbi Chanina says she is impure; Rabbi Yannai says pure, since the louse explains the extra and the bean is blamed on another louse.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעי רבי ירמיה נתעסקה בכגריס ונמצא עליה",
+      "en": "Rabbi Yirmeya asks about a woman who handled something bean-sized and has a bean-and-a-bit stain; the Gemara asks whether even Rabbi Chanina or Rabbi Yannai would allow splitting it between two causes.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "תא שמע נתעסקה באדום אין תולה בה",
+      "en": "A baraita says she cannot blame a black stain on something red or a large stain on something small; this is reconciled as speaking of a stain two beans in size, where one might wrongly split it into two sub-bean parts.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא נמצא עליה מין אחד תולה",
+      "en": "Rava: if one type of stain was on her she can blame several types on it; the objection from the red-and-black baraita is answered by saying that case is different since she actually handled something, and another version says Rava speaks of a slaughtered chicken with many kinds of blood.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מעשה באשה וכו והתניא לא אמרו חכמים",
+      "en": "Rabbi Akiva said the stain law is meant to be lenient, but a baraita says it is stringent; Ravina answers that it was enacted as a stringency beyond Torah law, yet being rabbinic, the Sages are lenient where a cause exists.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עד שהוא נתון איבעיא להו מי פליגי",
+      "en": "Do the Rabbis dispute Rabbi Eliezer son of Rabbi Tzadok on the cloth under the pillow, where a long stain is impure and a round one pure?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תא שמע כתם ארוך מצטרף טפין טפין",
+      "en": "A baraita that long stains combine and drops do not could be only the Rabbis' view; the Gemara answers that Rabbi Eliezer son of Rabbi Tzadok may mean only a checking cloth, not a general stain.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "תא שמע דאמר רב יהודה אמר שמואל",
+      "en": "Shmuel's ruling 'the halakha follows Rabbi Eliezer son of Rabbi Tzadok' implies the Rabbis disagree, and the Gemara agrees.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

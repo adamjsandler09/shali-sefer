@@ -1,0 +1,61 @@
+{
+  "ref": "Niddah 55a",
+  "summary": "The amud finishes the derivations for menstrual blood, then asks how the Mishnah knows a corpse's flesh is impure even when dry. Reish Lakish and Rabbi Yochanan give different verses and differ about a corpse that crumbles, and the Gemara tests this against the rule that teeth, hair and nails of a corpse are pure, working out what is 'like a bone', including the status of skin. The amud ends opening the source for ziva being impure at all, which continues on 55b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אי מה היא מטמאה באבן מסמא אף",
+      "en": "If blood is like the woman, it should also impure what lies under a very heavy stone, as she does; Rav Ashi answers that the word 'them' in the verse limits this to bedding and seating, not blood.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ובשר המת מנלן אמר ריש לקיש אמר",
+      "en": "How do we know a corpse's flesh is impure even when dry? Reish Lakish learns it from the amplifying 'from any' in the verse on impurities from a dead person, while Rabbi Yochanan learns it from the bone, which is dry.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו איכא בינייהו דאפריך אפרוכי",
+      "en": "What is the practical difference? A corpse so dry it crumbles: impure for Reish Lakish, pure for Rabbi Yochanan; a baraita calling crumbled flesh pure is answered as meaning it became like flour or dust.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי כל שבמת מטמא חוץ מן השינים",
+      "en": "A Mishnah says everything in a corpse is impure except teeth, hair and nails when detached, which should trouble both opinions, since teeth are like bones.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אמר רב אדא בר אהבה דומיא דעצם",
+      "en": "Rav Adda bar Ahava first says it must be created with him, as bone is, but hair and nails were also created with him; so he says it must be created with him and its root must not renew itself, which excludes teeth, hair and nails.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והרי עור דגזעו מחליף ותנן הגלודה רבי",
+      "en": "But skin's root renews itself, yet a Mishnah makes a dead person's skin like flesh; Ulla answers that this is only a rabbinic decree, lest one make rugs for a donkey out of his parents' skin, and the Gemara gives a second version of the question.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "והרי בשר דגזעו מחליף וטמא אמר מר",
+      "en": "Flesh also regrows, but Mar bar Rav Ashi answers that what regrows in a wound is only a scar.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אבל הזוב זוב מנלן דתניא זובו טמא",
+      "en": "How do we know ziva is impure? A baraita derives it from 'his issue, it is impure' since an a fortiori argument fails, as the scapegoat makes its dispatcher impure while remaining pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואימא הני מילי במגע אבל במשא לא",
+      "en": "Perhaps ziva transmits impurity only by contact and not by carrying, like a creeping animal; Rav Beivai bar Abaye answers that ziva is no lighter than semen, which transmits impurity by contact, and the discussion continues on 55b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}
