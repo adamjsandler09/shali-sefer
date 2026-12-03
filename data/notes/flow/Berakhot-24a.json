@@ -1,0 +1,75 @@
+{
+  "ref": "Berakhot 24a",
+  "summary": "The amud finishes Rava's reason for keeping tefillin near one's bed and how to place them, then covers reciting Shema in bed with another person: Shmuel and Rav Yosef differ on whether a spouse or another person is the issue. It then sets the limits of nakedness for Shema (a handbreadth of a woman's body, hair, voice, leg), how a minor is defined, and hanging tefillin. It ends with Rabbi Yehuda HaNasi's body noises during prayer, continuing on 24b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כל לנטורינהו טפי עדיף והיכא מנח להו",
+      "en": "Rava's reason: guarding tefillin better is preferable even if it looks like disrespect, and Rabbi Yirmeya says one places them between pillow and mattress, not directly under his head.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בר קפרא צייר להו בכילתא",
+      "en": "Bar Kappara tied them in his bed curtain with the bulge outward, Rav Sheshet son of Rav Idi covered them with a cloth, and Rava kept his between pillow and mattress when his wife had immersed.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "שנים שישנים במטה אחת מהו שזה יחזיר פניו",
+      "en": "May two people in one bed each turn their faces away and recite Shema? Shmuel permits it even with his wife.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אשתו ולא מיבעיא אחר",
+      "en": "Rav Yosef objects that Shmuel should have said another person is certainly allowed, and he holds the opposite: a wife is like his own body but another is not.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "הישן במטה ובניו ובני ביתו בצדו",
+      "en": "One baraita lets two in a bed recite, another forbids it with family unless a garment separates them, and each Sage explains this differently; Shmuel says it is a Tannaitic dispute about one's wife.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "והא איכא עגבות מסייע ליה לרב הונא",
+      "en": "Is the exposed buttock a problem? Rav Huna says buttocks are not nakedness, supported by a woman separating challah naked, which Rav Nachman bar Yitzchak explains as with her face to the ground.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "תינוקת בת שלש שנים ויום אחד",
+      "en": "Rav Chisda sets minority at a girl of three years and a day and a boy of nine, or alternatively eleven and twelve, up to signs of puberty; Rava's rule that practice follows Shmuel is not extended here.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "טפח באשה ערוה",
+      "en": "Rabbi Yitzchak: an uncovered handbreadth of a woman is nakedness, meaning for his own wife when reciting Shema, since looking at even a finger is wrong; Rav Chisda adds a leg, Shmuel a voice, and Rav Sheshet hair.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אני ראיתי את רבי שתלה תפיליו",
+      "en": "Rabbi Chanina saw Rabbi hang his tefillin, which contradicts a baraita saying one who hangs them has his life hang in doubt; the answer is that Rabbi hung them in a pouch or the baraita refers to hanging by the strap.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אני ראיתי את רבי שגיהק ופיהק ונתעטש",
+      "en": "Rabbi Chanina also saw Rabbi belch, yawn, sneeze and spit during prayer, and the Gemara starts to explain this, continuing on 24b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Reciting Shema in bed with another person",
+    "cols": ["Shmuel", "Rav Yosef"],
+    "rows": [
+      { "label": "With his wife", "cells": ["Permitted, each turning away", "Permitted (wife is like his own body)"] },
+      { "label": "With another person", "cells": ["Permitted, each turning away", "Forbidden"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

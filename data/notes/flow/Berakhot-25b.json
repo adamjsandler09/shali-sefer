@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 25b",
+  "summary": "The amud finishes the dispute about urine, then returns to Mishnah 3:4 and its cases: someone who immersed and must recite Shema in water, what counts as a covering, a naked gentile, and how much clean water neutralizes urine (any amount versus a quarter-log). It then discusses a chamber pot near the bed and how far one must keep away, with the rulings of Rabban Shimon ben Gamliel and Rabbi Shimon ben Elazar, and ends with holy books in a room where a couple will be together, continuing on 26a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "והכא בטופח על מנת להטפיח איכא בינייהו",
+      "en": "The difference between the first Tanna and Rabbi Yosei on urine is whether it is wet enough to wet other things or is just wet.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואם לאו יתכסה במים ויקרא והרי לבו רואה את הערוה",
+      "en": "The Mishnah says one who cannot reach a garment covers himself in the water, but his heart sees his nakedness; the Gemara answers that this means cloudy water, which counts like solid ground.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מים צלולין ישב בהן עד צוארו וקורא",
+      "en": "A baraita: in clear water one may sit up to his neck and recite, or according to others stir the water with his foot; the first view holds that seeing nakedness with the heart or heel is permitted.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "עקבו רואה את הערוה מותר נוגע אביי אמר אסור",
+      "en": "If his heel touches his nakedness, Abaye forbids and Rava permits, and the halakha is that touching is forbidden and merely seeing is permitted.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "צואה בעששית מותר לקרות קריאת שמע כנגדה",
+      "en": "Rava: Shema is permitted facing excrement inside a glass lantern since it is covered, but forbidden facing nakedness in one since 'no indecent thing shall be seen'; Abaye adds that a little excrement is nullified by thick spittle.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גוי ערום אסור לקרות קריאת שמע כנגדו",
+      "en": "Rav Yehuda: one may not recite Shema facing a naked gentile, since Noach's nakedness is called nakedness despite the verse that their flesh is like donkeys' flesh.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא יתכסה לא במים הרעים ולא במי המשרה",
+      "en": "The Mishnah's 'until he pours water in' makes sense only for urine, since foul water cannot be neutralized by adding water; the Gemara then asks how much clean water is enough.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כמה יטיל לתוכן מים כל שהוא רבי זכאי אומר רביעית",
+      "en": "The first Tanna says any amount of water makes urine permitted, but Rabbi Zakkai requires a quarter-log; Rav Nachman limits the dispute to adding afterward, while Rav Yosef says it is about water already in the vessel.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "גרף של רעי ועביט של מי רגלים",
+      "en": "A baraita says no Shema facing a waste vessel or chamber pot even if empty, with Rabban Shimon ben Gamliel requiring four cubits when it is in front of the bed and Rabbi Shimon ben Elazar saying even a hundred-cubit house is not enough.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "מאן שמעת ליה דאמר כוליה בית כארבע אמות דמי",
+      "en": "The two versions of the baraita swap the names, and the Gemara explains Rabbi Shimon ben Elazar is the one who treats an entire house as four cubits; Rav follows him but Rava does not.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "בית שיש בו ספר תורה או תפילין אסור לשמש בו את המטה",
+      "en": "Rav Yosef asks about a bed lifted from the floor, and Rava concludes under three handbreadths counts as connected and ten is separate; Rav Achai's son's wedding failed over a Torah scroll in the room, and a baraita bars relations there unless the book is removed or covered in a second vessel, which continues on 26a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Water needed to nullify urine",
+    "cols": ["First Tanna", "Rabbi Zakkai"],
+    "rows": [
+      { "label": "Clean water to add to the urine", "cells": ["Any amount", "A quarter-log"] },
+      { "label": "Rav Nachman's explanation", "cells": ["Dispute applies if water added afterward", "Dispute applies if water added afterward"] }
+    ],
+    "ruling": ["Not decided on this amud", "Rav Yosef acted like Rabbi Zakkai"]
+  }
+}

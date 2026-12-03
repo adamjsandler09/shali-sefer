@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 24b",
+  "summary": "The amud finishes the account of Rabbi Yehuda HaNasi's involuntary body movements in prayer, reconciling them with a baraita that calls belching, sneezing and spitting improper. It then covers praying aloud, how to recite Shema when cold or unclothed, and the dispute whether one may recite Shema while walking through filthy alleyways (Rav Huna versus Rav Chisda). It ends with the rule that a garment tied around the waist suffices.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וכשהוא מפהק היה מניח ידו על סנטרו",
+      "en": "Rabbi Chanina's account of Rabbi Yehuda HaNasi continues: he would feel for a louse in his garment but not wrap himself in his cloak, and would place his hand on his chin when yawning.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "המשמיע קולו בתפלתו הרי זה מקטני אמנה",
+      "en": "A baraita says that belching and yawning in prayer is arrogant, sneezing is a bad sign and spitting is like spitting before a king; the Gemara answers that Rabbi's belching and yawning were involuntary.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כאן מלמעלה כאן מלמטה",
+      "en": "Sneezing from the nose is a good sign (Rav Zeira), while passing wind is bad; one who must spit absorbs it in his garment, as Rav Yehuda says, though Ravina spat behind him because he was delicate.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אמר רב הונא לא שנו אלא שיכול לכוון את לבו בלחש",
+      "en": "Rav Huna: the rule against praying aloud applies only to one who can concentrate silently, and only for an individual, since in a group he would disturb others.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "היה עומד בתפלה ונתעטש ממתין עד שיכלה הרוח",
+      "en": "Rabbi Abba hid from Rav Yehuda, who forbade moving from Bavel to Eretz Yisrael, and overheard a baraita: one who passes wind in prayer waits until the odor passes, says a short prayer on our many openings, and resumes where he stopped; he said it was worth the trip.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היה ישן בטליתו ואינו יכול להוציא את ראשו מפני הצנה",
+      "en": "One sleeping unclothed under a garment who cannot put his head out due to cold may put a partition at his neck and recite Shema; some say at his heart, since the first view allows the heart to see nakedness.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היה מהלך במבואות המטונפות מניח ידו על פיו",
+      "en": "Rav Huna in the name of Rabbi Yochanan says one walking in a filthy alley covers his mouth with his hand and recites Shema; Rav Chisda swears he would not follow that even from Rabbi Yochanan's own mouth.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תלמיד חכם אסור לו לעמוד במקום הטנופת",
+      "en": "Rav Huna himself bars a scholar from standing in a filthy place, and Rabbi Yochanan bars Torah thought in a bathroom, but the Gemara says Rav Huna is lenient only when walking, and Rabbi Yochanan's silence to Rabbi Abbahu is not a proof against him.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "תניא כותיה דרב הונא תניא כותיה דרב חסדא",
+      "en": "One baraita supports Rav Huna and says to cover the mouth and recite while walking, while another supports Rav Chisda, saying one may not recite, and must stop even in the middle.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "לא פסק מאי אמר רבי מיאשה",
+      "en": "One who did not stop is described by the verse about 'statutes that were not good' or as despising God's word, but one who did stop is promised long life.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "היתה טליתו חגורה לו על מתניו מותר לקרות",
+      "en": "Rav Huna: one whose garment is tied around his waist may recite Shema, even if bare above the waist, and a baraita agrees for cloth, leather or sackcloth.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Reciting Shema while walking through filthy alleys",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      { "label": "Walking through such an alley", "cells": ["Covers his mouth with his hand and recites", "May not recite; must stop mid-Shema"] },
+      { "label": "Supporting baraita", "cells": ["Yes, a baraita says to cover the mouth", "Yes, a baraita says not to recite"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

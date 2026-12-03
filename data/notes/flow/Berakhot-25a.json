@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 25a",
+  "summary": "The amud explains the Mishnah's rules about holy words near filth: covering the heart for prayer, entering a bathroom with tefillin, and disputes between Rav Huna and Rav Chisda about filth on one's body and about foul odors. It continues with how far to distance oneself from excrement, passing excrement (Abaye versus Rava), doubtful filth, and how dry urine and excrement must be before one may recite Shema, ending with an unresolved attempt to reconcile baraitos on urine, which continues on 25b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אבל לתפלה עד שיכסה את לבו",
+      "en": "For prayer, unlike Shema, one must cover his heart, because he addresses God directly.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שכח ונכנס בתפילין לבית הכסא מניח ידו עליהן",
+      "en": "Rav Huna: one who forgot and entered a bathroom with tefillin holds his hand on them until the first mass of waste ends, and does not stop immediately because Rabban Shimon ben Gamliel says holding back is dangerous.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "צואה על בשרו או ידו מונחת בבית הכסא",
+      "en": "If waste is on his skin or his hand is in the bathroom, Rav Huna permits Shema, reading 'every breath praises God', but Rav Chisda forbids, reading 'all my bones say, Who is like You'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ריח רע שיש לו עיקר רב הונא אמר מרחיק ארבע אמות",
+      "en": "For a foul smell with a source, Rav Huna says distance yourself four cubits from the source, while Rav Chisda says four cubits from where the smell ends; a baraita supports Rav Chisda but Rava rules differently.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ריח רע שאין לו עיקר מהו",
+      "en": "For a smell without a source, such as wind, Rav Sheshet allows Torah study since students study on the same mats, but not Shema, and not for one's own smell.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "צואה עוברת אביי אמר מותר",
+      "en": "Abaye permits Shema near moving excrement, comparing it to a leper passing under a tree who does not make impure; Rava forbids it, saying the camp must be holy and the leper's case depends on a fixed place.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ספק צואה אסורה ספק מי רגלים מותרים",
+      "en": "Rav Yehuda: doubtful excrement is forbidden but doubtful urine is allowed, since the Torah only forbids facing a stream of urine and the Rabbis decreed against it only when it is certainly there.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ובודאן עד כמה",
+      "en": "How long does urine stay forbidden? Shmuel, Rabbi Yochanan and Ulla say as long as it wets; Geniva in Rav's name says as long as its mark shows, which Rav Yosef rejects.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "צואה אפילו כחרס אסורה",
+      "en": "Excrement even as hard as pottery is forbidden, meaning as long as it can be thrown without crumbling; Ameimar forbids and Mar Zutra permits, and Rava rules it forbidden, while urine is forbidden as long as it wets.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "מי רגלים כל זמן שמטפיחין אסורין נבלעו או יבשו מותרים",
+      "en": "A baraita says urine is forbidden while wet but permitted once absorbed or dried, which seems to say that a visible mark still forbids it; the Gemara points out the inference runs both ways and the proof fails.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "כלי שנשפכו ממנו מי רגלים אסור לקרות קריאת שמע כנגדו",
+      "en": "A baraita on a vessel from which urine was poured gives the first Tanna's absorbed/not absorbed rule and Rabbi Yosei's 'as long as it wets'; the Gemara asks if these truly differ, and the discussion continues on 25b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Reciting Shema near filth",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      { "label": "Filth on his skin or hand in the bathroom", "cells": ["Permitted (neshama praises)", "Forbidden (all my bones)"] },
+      { "label": "Foul smell with a source", "cells": ["Four cubits from the source", "Four cubits from where the smell ends"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud (a baraita supports him)"]
+  }
+}
