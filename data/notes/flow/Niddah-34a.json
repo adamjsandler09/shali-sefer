@@ -1,0 +1,82 @@
+{
+  "ref": "Niddah 34a",
+  "summary": "The amud finishes the High Priest's story: it was a pilgrimage Festival, when everyone counts as a chaver. It then opens a Mishnah on blood of a gentile woman, the days of purity of a leper, and a mother who has not immersed, where Beit Shammai and Beit Hillel dispute whether it is pure or lightly impure. The Gemara explains Beit Shammai with a conspicuous marker and Rava applies the same logic to the ziva and semen of a gentile man, then begins to test it against sources, continuing on 34b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רגל הוה, וטומאת עם הארץ ברגל כטהרה שויוה רבנן",
+      "en": "The High Priest's story took place on a pilgrimage Festival, when the Sages treat the impurity of an am haaretz as pure, since everyone gathers as chaverim, and the only worry was about the Sadducee's wife.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם נכרית ודם טהרה של מצורעת, בית שמאי מטהרים",
+      "en": "Mishnah: blood of a gentile woman and blood of a leper in her days of purity is pure for Beit Shammai, while Beit Hillel say it is like her saliva and urine, impure only when moist.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דם היולדת שלא טבלה, בית שמאי אומרים: כרוקה וכמימי רגליה",
+      "en": "A mother whose days ended but who has not immersed: Beit Shammai say her blood is like saliva, impure only when moist; Beit Hillel say moist or dry; and all agree that a zava after birth is impure moist or dry.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ולית להו לבית שמאי ״דבר אל בני ישראל",
+      "en": "Do Beit Shammai not hold that the Sages decreed gentile zavim to be like Jewish zavim in all matters?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ליטמא לח ויבש — עשיתו כשל תורה",
+      "en": "Beit Shammai: that decree was said only for males; for female blood moist-and-dry would look like Torah impurity and moist-only would blur the line for Jewish blood.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, רוקה ומימי רגליה נמי",
+      "en": "Then her saliva and urine should be pure too; answered that once the blood is clearly different, everyone knows her saliva and urine are only rabbinic.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ולעביד היכרא ברוקה ומימי רגליה, ולטמויי לדמה",
+      "en": "Make the marker in saliva and urine and make the blood impure; answered that saliva and urine are common so the Sages decreed them, and blood is rare so they did not.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא: זובו טמא, אפילו לבית שמאי",
+      "en": "Rava: a gentile man's ziva is impure even for Beit Shammai, who can make a marker with his semen; and his semen is pure even for Beit Hillel, who made the marker so no one burns teruma for his ziva.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולעביד היכרא בזובו, ולטמויי לקריו",
+      "en": "Why not make the marker in his ziva and call his semen impure? Because his ziva comes without action and the Sages decreed it, while his semen depends on an act and they did not.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "נכרית שפלטה שכבת זרע מישראל — טמאה",
+      "en": "Might a Mishnah in Mikvaot support Rava? It says semen of a Jew from a gentile woman is impure but semen of a gentile from a Jewish woman is pure, which is refuted as meaning pure by Torah law only.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "תא שמע: נמצאת אומר, שכבת זרע של ישראל טמאה בכל מקום",
+      "en": "Another baraita is brought on the semen of a Jew being impure wherever found, which continues on 34b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Blood of a gentile woman and similar cases",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Gentile woman's blood", "cells": ["Pure", "Impure when moist"] },
+      { "label": "Leper's blood in days of purity", "cells": ["Pure", "Impure when moist"] },
+      { "label": "Mother who has not immersed", "cells": ["Impure when moist", "Impure moist or dry"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

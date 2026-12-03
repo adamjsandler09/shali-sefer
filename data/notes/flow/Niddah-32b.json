@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 32b",
+  "summary": "The amud explains why verses are needed for halakhot given to Moses: they exclude a man from impurity through red semen, and a girl as young as ten days is included in ziva. It repeats the same pattern for males, where a baby boy is included in ziva but impurity from seminal emission begins only at nine years and a day, and explains why both male and female verses are needed. It then takes up the Mishnah's statement that Samaritans impart impurity to lower bedding like upper bedding, and begins to trace the source for a zav's upper bedding, continuing on 33a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "למעוטי איש מאודם",
+      "en": "The verse is needed to exclude a man from impurity through red semen, even though the law is already a halakha given to Moses.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בת עשרה ימים לזיבה מנין",
+      "en": "A baraita includes a ten-day-old girl in ziva; why a verse, if a one-day-old girl is already included in niddah? Answered that without it one might say only niddah applies, since one day of blood makes her sit seven days, whereas ziva is more lenient.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "וליכתוב רחמנא בזבה, ולא בעי בנדה",
+      "en": "Let the Torah write only ziva, since no zava exists without being niddah; granted, so the niddah verse serves to exclude a man from red semen, one verse for semen and another for blood from the penis.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לרבות תינוק בן יום אחד שהוא מטמא בזיבה",
+      "en": "For males, Rabbi Yehuda says the double 'man' includes a one-day-old as a zav, while Rabbi Yishmael son of Rabbi Yochanan ben Beroka says 'male or female' already includes minors and the double language is ordinary speech.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בן תשע שנים ויום אחד מנין",
+      "en": "Another baraita includes a boy of nine years and a day for impurity through seminal emission, contrasting with a one-day-old for ziva.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "הלכתא נינהו, ואסמכינהו רבנן אקראי",
+      "en": "Rava: both are halakhot to Moses with verses as support; the Gemara decides the nine-year rule is the halakha and the one-day rule is from the verse.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "וכי מאחר דהלכתא היא, קרא למה לי",
+      "en": "If the nine-year rule is a halakha, why the verse? To exclude a woman from the impurity of a zava through a white discharge.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "למה לי למכתב בזכרים, ולמה לי למכתב בנקבות",
+      "en": "Why is the one-day rule written for both males and females?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אי כתב רחמנא בזכרים — משום דמטמו בראיות כבימים",
+      "en": "Males alone would not teach females, who are not made impure by three sightings in one day, and females alone would not teach males, who are not impure through sightings caused by accident; so both are needed.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "הכותים מטמאין משכב תחתון כעליון. מאי",
+      "en": "Back to the Mishnah: what does it mean that lower bedding is like upper? That a stack of ten mattresses is all impure is obvious, as he presses on all of them.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שיהא תחתונו של בועל נדה כעליונו של זב",
+      "en": "It means the lower bedding under one who has relations with a niddah is like the upper bedding of a zav, imparting impurity only to food and drink.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "עליונו של זב מנלן",
+      "en": "How do we know the upper bedding of a zav is that way? The Gemara quotes 'whoever touches anything under him' and begins to ask what 'under him' means, continuing on 33a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

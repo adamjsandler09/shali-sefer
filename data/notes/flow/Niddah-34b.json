@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 34b",
+  "summary": "The amud concludes that a baraita proves a gentile's semen is pure even by rabbinic law, and Rav Pappa's question on a Jew's semen in a gentile womb after three days is left unresolved. It then asks how Beit Hillel and Beit Shammai learn the blood of a leper's days of purity from the verse 'male or female', through an exchange of a fortiori reasoning and refutations. It ends with two questions of Rav Yosef about the first sighting of ziva of a minor and of a leper, continuing on 35a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ושל נכרי טהורה בכל מקום",
+      "en": "The baraita says a gentile's semen is pure anywhere, except for urine mixed in; since that urine is only rabbinically impure, the semen must be pure even rabbinically, supporting Rava.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שכבת זרע של ישראל במעי גויה מהו",
+      "en": "Rav Pappa asked about a Jew's semen in a gentile womb; the baraita resolves only the first three days, and for later the question stays unresolved, depending on whether the body turns it foul.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דבית הלל",
+      "en": "What is Beit Hillel's reason for a leper's blood of purity? Rabbi Yitzchak: 'male' includes a male leper's emissions and 'female' includes a female leper's, which can only mean her blood.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נקבה מזכר לא אתיא, דאיכא למיפרך",
+      "en": "Beit Shammai: a female cannot be learned from a male, since he has special requirements (unkempt hair, torn clothes, no relations).",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "לכתוב רחמנא בנקבה ולא בעי זכר",
+      "en": "Beit Hillel: the Torah could have written it only for the female, since if her emissions count, his would all the more; so 'male' is free to include her blood.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "זכר מנקבה לא אתיא, דאיכא למיפרך",
+      "en": "Beit Shammai: the a fortiori fails, since a female is impure even by accidental sightings.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "קיימי במצורע, ופרכי מילי דזב",
+      "en": "Beit Hillel say a refutation drawn from a zav is out of place; Beit Shammai accept a refutation through the shared nature of impurity.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "האי ״לזכר״ מיבעי ליה",
+      "en": "Alternatively, Beit Shammai use 'male' to include a minor boy in zav law, while Beit Hillel learn that from another verse, 'this is the law of the zav'.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ראייה ראשונה של זב קטן מהו שתטמא במגע",
+      "en": "Rav Yosef reports Reish Lakish's question: does a minor's first sighting of ziva impart impurity through contact, as an adult's does, or not since his semen is not impure?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "זאת תורת הזב״ — בין גדול בין קטן",
+      "en": "Rava answers from a baraita that 'the law of the zav' equates adult and minor, so a minor's first sighting also imparts impurity.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "ראייה ראשונה של מצורע מהו שתטמא במשא",
+      "en": "Rav Yosef asks whether a leper's first sighting of ziva imparts impurity through carrying, depending on whether the place of ziva is a source.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "זובו טמא הוא״ — לימד על הזוב שהוא טמא",
+      "en": "Rava brings a baraita on 'his issue is unclean' and begins to test whether it speaks of an ordinary zav or a leper, continuing on 35a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Blood in a leper's days of purity",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Blood in days of purity", "cells": ["Pure", "Impure when moist"] },
+      { "label": "Learning from 'male or female'", "cells": ["Cannot learn female from male", "A fortiori includes her blood"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

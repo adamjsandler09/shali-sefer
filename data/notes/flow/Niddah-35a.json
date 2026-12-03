@@ -1,0 +1,82 @@
+{
+  "ref": "Niddah 35a",
+  "summary": "The amud finishes Rava's proof that a leper's first sighting of ziva does not impart impurity through carrying, which Rav Yehuda of Diskarta and Abaye both dispute. It then turns to Rav Huna's ruling that a zav's first sighting imparts impurity even if it was caused by accident, testing it against the Mishnah in Zavim, where the examinations after each sighting are explained as being for the offering, and Rabbi Eliezer and the Rabbis dispute how many sightings the verse counts. It ends by introducing Rabbi Yitzchak's challenge from the leniency and stringency of a zav, continuing on 35b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא פשיטא בזב מצורע",
+      "en": "Rava finishes: the verse must speak of a zav who is also a leper, since ordinary ziva would not need teaching. And since it needed to teach the second sighting, a first sighting carries no impurity by carrying, so the place of ziva is not a source.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שעיר המשתלח יוכיח, שגורם טומאה לאחרים",
+      "en": "Rav Yehuda of Diskarta objects that the a fortiori fails, as the scapegoat makes others impure yet is itself pure.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מאי תבעי ליה, והא הוא דאמר ״זאת תורת הזב״",
+      "en": "Abaye asks why Rav Yosef doubted: he has already learned minors from 'law of the zav', which frees 'male or female' to include a leper's sources, and compares a leper to a full zav, so even his first sighting imparts impurity through carrying.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ראייה ראשונה של זב מטמאה באונס",
+      "en": "Rav Huna: a zav's first sighting is impure even when it was caused by accident, as the verse equates it with semen, which is impure even then.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ראה ראייה ראשונה — בודקין אותו",
+      "en": "A Mishnah in Zavim says a man with a first sighting is examined; answered that it is for the offering he would owe if he has two more sightings, not for impurity.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "בשניה בודקין אותו. למאי",
+      "en": "The same Mishnah examines him after the second sighting, which must be for impurity, since 'out of his flesh' excludes accidents; so the first examination may also be for impurity; answered that each case is on its own.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "רבי אליעזר אומר, אף בשלישי בודקין אותו מפני הקרבן",
+      "en": "Rabbi Eliezer says one examines even after the third sighting, because of the offering, implying the first Tanna examines for impurity.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "רבנן לא דרשי ״אתים״, ורבי אליעזר דריש ״אתים״",
+      "en": "Not so: all examine only for the offering, and they differ on whether the word 'et' in the verse is expounded.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "״הזב״ — חדא, ״זובו״ — תרתי",
+      "en": "The Rabbis count 'the zav' as one sighting and 'his issue' as two, and 'male' compares the third to a woman's, impure even by accident.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "״הזב״ — חדא, ״את״ — תרתי, ״זובו״ — תלת",
+      "en": "Rabbi Eliezer counts 'the zav', 'et' and 'his issue' as three sightings, so the fourth is the one counted even by accident, and he examines after the third.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והלא זב בכלל בעל קרי היה, ולמה יצא",
+      "en": "Rabbi Yitzchak challenges Rav Huna: a zav was already included with one who has a seminal emission; he was separated for both leniency and stringency, the leniency being that he is not impure by accident, and the stringency is cut off at the end of the amud.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "How many sightings the verse counts for a zav",
+    "cols": ["The Rabbis", "Rabbi Eliezer"],
+    "rows": [
+      { "label": "Words counted", "cells": ["'the zav' and 'his issue'", "'the zav', 'et', 'his issue'"] },
+      { "label": "Sightings needing examination", "cells": ["First and second", "First, second and third"] },
+      { "label": "Counts even by accident", "cells": ["Third sighting", "Fourth sighting"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

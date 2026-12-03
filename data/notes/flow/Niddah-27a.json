@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 27a",
+  "summary": "The amud finishes Rabbi Yosei ben Shaul's objection to Rabbi Yehuda HaNasi, then collects incidents in which a twin or an afterbirth came days or even months after the first birth. It returns to the Mishnah on an afterbirth in a house: Rabbi Meir holds the house impure, while Rabbi Yosei, Rabbi Yehuda and Rabbi Shimon hold it pure because the child dissolved. It ends with the reason for Rabbi Shimon, which continues on 27b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "חומר שני ולדות, שאני אומר שמא נמוח שפיר של שליא",
+      "en": "The baraita ends: I impose the stringency of two offspring, since a sac may have dissolved. This refutes Rabbi Yehuda HaNasi's claim that an afterbirth cannot be tied to an animal-shaped discharge.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשה ותלו את השליא בולד עד עשרה ימים",
+      "en": "Shmuel reports a case where the Sages attributed an afterbirth to a child born up to ten days earlier, but only an afterbirth that comes after the birth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשה ותלו את השליא בולד, עד עשרים ושלשה ימים",
+      "en": "Rabbi Yochanan gives twenty-three days (Rav Yosef recalls twenty-four), and Rabbi Yitzchak reports a twin who stayed in the womb thirty-three days (Rav Yosef recalls thirty-four).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הניחא למאן דאמר יולדת לתשעה יולדת למקוטעין",
+      "en": "This works if a woman who gives birth in the ninth month can give birth prematurely, so one twin's form is complete at seven months and the other's at nine; but how does it work for the view that she cannot?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "איפוך שמעתתא: שלשים ושלשה — לשליא",
+      "en": "Reverse the statements: thirty-three days refers to an afterbirth and twenty-three to a second child.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מעשה ונשתהה ולד אחד אחר חבירו שלשה חדשים",
+      "en": "Rav Menachem reports a case where one twin stayed three months after the other, namely Yehuda and Chizkiyya, the sons of Rabbi Chiyya, who sat in the study hall.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין אשה מתעברת וחוזרת ומתעברת",
+      "en": "But a woman cannot conceive again while already pregnant; Abaye answers that it was one drop that split in two, with one form complete at the start of seven months and the other at the end of nine.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "שליא בבית — הבית טמא, לא שהשליא ולד",
+      "en": "A baraita on the Mishnah: Rabbi Meir says an afterbirth makes the house impure because there is no afterbirth without a child; Rabbi Yosei, Rabbi Yehuda and Rabbi Shimon declare it pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אי אתה מודה שאם הוציאוהו בספל לבית החיצון",
+      "en": "The Sages ask Rabbi Meir if he agrees the outer room is pure when the afterbirth is carried there in a basin; he agrees, because the child dissolved, and they say it dissolved in the inner room too.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אינו דומה נמוק פעם אחת, לנמוק שתי פעמים",
+      "en": "Rabbi Meir: dissolving once is not like dissolving twice, so there is more reason to presume it dissolved after being moved twice.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי שמעון? קסבר כל טומאה שנתערב בה ממין אחר",
+      "en": "Rav Pappa says Rabbi Shimon holds impurity mixed with another kind is nullified, so the dissolved child is nullified by the birth blood; he adds that this is also the reason of Rabbi Yehuda and Rabbi Yosei, and Rav Beivai and Rav Hamnuna laugh at him (the verse in Proverbs teaches one should speak anyway).",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "מלא תרוד רקב שנפל לתוכו עפר כל שהו",
+      "en": "Rabbi Shimon is consistent: a baraita says a ladleful of corpse dust with any soil fallen in is impure, and he declares it pure; Rabba cites the Sages of Rav's study hall, who say there must be two grains of soil for every one of dust, and he begins to object.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Afterbirth in a house",
+    "cols": ["Rabbi Meir", "Rabbis Yosei, Yehuda, Shimon"],
+    "rows": [
+      { "label": "Is the house impure?", "cells": ["Impure", "Pure"] },
+      { "label": "Reason", "cells": ["No afterbirth without a child", "Child dissolved and nullified"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

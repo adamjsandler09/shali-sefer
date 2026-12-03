@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 36b",
+  "summary": "The amud opens a Mishnah on a woman in difficult labor, who counts as a niddah, and Rabbi Eliezer and Rabbi Yehoshua dispute when she becomes a zava after birth, together with how many days before birth pains count. The Gemara clarifies that blood from labor in the days of ziva is pure, as Rav, Shmuel and Rabbi Yitzchak dispute, and a baraita gives the rule of labor adjacent to birth. It derives this from the verses, and ends with the story of Sheila bar Avina and Rav Asi over Rav's ruling.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "המקשה — נדה. קשתה שלשה ימים בתוך אחד עשר יום",
+      "en": "Mishnah: a woman in hard labor who bleeds is a niddah; Rabbi Eliezer says if she had three days of bleeding in the eleven days and rested twenty-four hours before giving birth, she is a zava after birth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לילה ויום כלילי שבת ויומו, ששפתה מן הצער ולא מן הדם",
+      "en": "Rabbi Yehoshua requires a full night and day of rest from pain, even if the blood did not stop.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "רבי מאיר אומר: אפילו ארבעים וחמשים יום",
+      "en": "How far before birth do labor pains count? Rabbi Meir says even forty or fifty days, Rabbi Yehuda a month, and Rabbi Yosei and Rabbi Shimon no more than two weeks.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אטו כל המקשה נדה היא",
+      "en": "Is every woman in labor a niddah? Rav says a niddah for one day, Shmuel says we worry she may rest and so she keeps a clean day, and Rabbi Yitzchak says labor is nothing.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "בימי נדה — נדה, בימי זיבה — טהורה",
+      "en": "Rava: the Mishnah means labor in the days of niddah makes her a niddah, while labor in the days of ziva leaves her pure, as a baraita says.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "קשתה יום אחד, ושפתה שנים",
+      "en": "The baraita: pain one day and rest two (or the reverse, or rest, pain, rest) makes her a zava after birth, while rest then two days of pain does not; labor near the birth leaves her pure, rest near the birth makes her a zava.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל שחל קישויה בשלישי שלה",
+      "en": "Chananya, nephew of Rabbi Yehoshua: if labor falls on her third day, even all but one hour of rest, she is not a zava.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "דמה מחמת עצמה, ולא מחמת ולד",
+      "en": "Source in the verse: 'her blood' means blood coming from herself, not from the child; a baraita argues why blood from the child is pure and blood from accident is impure.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, נדה נמי נימא",
+      "en": "If so, the same reading would make labor blood during niddah pure; Reish Lakish answers from the word 'she shall observe', Shmuel's father from 'as in her niddah and not as in her ziva'.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "והשתא דכתיב ״וטמאה שבועים כנדתה״, ״דמה״ למה לי",
+      "en": "With the verse 'as in her menstruation' why is 'her blood' needed? To teach that the pure case is only when the blood comes from labor pains and not during rest.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "שילא בר אבינא עבד עובדא כוותיה דרב",
+      "en": "Sheila bar Avina ruled like Rav; on his deathbed Rav told Rav Asi to hide that ruling, and Rav Asi mistakenly heard that he should excommunicate him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אנא שילא בר אבינא — בוכנא דפרזלא",
+      "en": "Sheila refused to retract, Rav Asi excommunicated him, they traded boasts about their names, and Rav Asi fell ill and died.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Pain before birth and the zava after birth",
+    "cols": ["Rabbi Eliezer", "Rabbi Yehoshua"],
+    "rows": [
+      { "label": "What must have rested", "cells": ["Twenty-four hours of rest", "Full night and day of rest from pain"] },
+      { "label": "Blood while resting", "cells": ["Not addressed", "Counts even if blood continues"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

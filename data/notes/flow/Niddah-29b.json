@@ -1,0 +1,80 @@
+{
+  "ref": "Niddah 29b",
+  "summary": "The amud explains the baraita of the woman who left pregnant and returned empty: she is forbidden week by week because of the possible births she might have had, so she may be with her husband only at the end of five weeks. The Gemara shows that the baraita does not refute Rabbi Yehoshua ben Levi, since her birth might have been long before. It then explains Beit Shammai's ninety-five immersions, night by night and day by day, and continues on 30a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אשה שיצתה מלאה ובאה ריקנית",
+      "en": "A baraita: a woman left pregnant and came back empty, was pure for three weeks, then alternated impure and pure weeks for ten weeks; she may be with her husband only at the end of the fifth week.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומטבילין אותה תשעים וחמש טבילות, דברי בית שמאי",
+      "en": "Beit Shammai require ninety-five immersions, Beit Hillel thirty-five, and Rabbi Yosei son of Rabbi Yehuda says one immersion at the end is enough.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלא שבוע רביעי, אף על גב דקא חזיא דם — תשמש",
+      "en": "Weeks one to three she is forbidden because she may have given birth to a boy, a girl, or a girl as a zava; but in week four her blood should be pure, so forbidding her shows we do not follow the majority, against Rabbi Yehoshua ben Levi.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אימר: הרחיקה לידתה",
+      "en": "Not a refutation: perhaps she gave birth long before arriving, so her period of purity had already ended, which is why Ravin said he saw no objection.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הך שבוע חמישי דטהור הוא, תשמש",
+      "en": "In the fifth week she is pure, so why is she not permitted at once? Because each day of the fourth week may have been the start of niddah, and the twenty-eighth day too, so seven days must follow.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "בעשרים וחד תשמש",
+      "en": "If a possible zava finishes her seven days in the third week, why not permit her on day twenty-one?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רבי שמעון היא, דאמר: אסור לעשות כן",
+      "en": "The baraita follows Rabbi Shimon, who forbids relations on the seventh day after immersion lest bleeding make it doubtful; and the next night is also no help because the case is where she began bleeding in the evening.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שבוע קמא מטבילין אותה בלילותא, אימר יולדת זכר היא",
+      "en": "Beit Shammai's count: in week one she immerses each night, since she may have borne a boy and her seven days could end on any night.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שבוע שני, מטבילין אותה בלילותא, אימר: יולדת נקבה היא",
+      "en": "In week two she immerses nightly as a possible mother of a girl, and also each day, as a possible mother of a boy who was also a zava whose seven clean days end on any day.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "שבוע שלישי מטבילין לה",
+      "en": "In week three she immerses each day as a possible mother of a girl who was a zava.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי לטעמייהו, דאמרי: טבולת יום ארוך בעי טבילה",
+      "en": "She also immerses nightly in week three because Beit Shammai hold a woman at the end of her purity needs immersion, and she keeps immersing nightly until the eightieth day since her arrival.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Immersions for the woman who left pregnant",
+    "cols": ["Beit Shammai", "Beit Hillel", "Rabbi Yosei son of Rabbi Yehuda"],
+    "rows": [
+      { "label": "Number of immersions", "cells": ["Ninety-five", "Thirty-five", "One, at the end"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 32a",
+  "summary": "The amud identifies the Tanna who is concerned for a minority as Rabbi Meir, who bars minors from levirate marriage lest they prove sexually underdeveloped, and shows that young girls who menstruate are a common minority, citing babies immersed before their mothers. It asks why Jewish girls are not treated the same way, answering that Jews separate such girls when they see blood and Samaritans do not. It then explores the difference between 'a woman' and 'and a woman', which a baraita applies to a one-day-old girl, and ends asking why a verse is needed if the law is a halakha given to Moses, continuing on 32b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רבי מאיר היא, דתניא: קטן וקטנה לא חולצין ולא מיבמין",
+      "en": "The Mishnah follows Rabbi Meir, who says a minor boy or girl may neither perform chalitza nor enter levirate marriage.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומה טעם אין מיבמין",
+      "en": "The Rabbis agree they cannot do chalitza, since 'man' appears in that passage, and ask why not levirate marriage; Rabbi Meir fears the child will prove sexually underdeveloped and the union will be forbidden with no mitzva.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "זיל בתר רובא דקטנים, ורוב קטנים לאו סריסים נינהו",
+      "en": "The Rabbis follow the majority, so Rabbi Meir is one who worries about a minority.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מיעוטא דלא שכיח — מי שמעת ליה",
+      "en": "Perhaps he worries only for a common minority, not the uncommon minority of girls who menstruate; but a baraita shows babies immersed before their mothers in Ein Bul and Beit Shearim, so it is common.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מעשה בעין בול והטבילוה קודם לאמה",
+      "en": "Rabbi Yosei and Rabbi Yehuda HaNasi report such cases in Eretz Yisrael, and Rav Yosef in Pumbedita.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אין תרומת חוץ לארץ אסורה אלא במי שטומאה יוצאה מגופו",
+      "en": "Outside Eretz Yisrael teruma is forbidden only for eating by such a person, not touching, so why immerse the baby in Pumbedita? Mar Zutra: for smearing teruma oil, which is like eating, as shown by a baraita on 'they shall not desecrate' and a verse in Psalms.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אי הכי דידן נמי",
+      "en": "If Rabbi Meir worries about this minority, why are Jewish girls not presumed niddah from the cradle?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אנן, דדרשינן ״אשה״ ״ואשה״",
+      "en": "Jews interpret 'and a woman' to include even minors, so they separate those who see blood; Samaritans do not, so the Sages made them niddah from the cradle.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "אשה — אין לי אלא אשה, תינוקת בת יום אחד לנדה מנין",
+      "en": "A baraita: from the word 'and' in 'and if a woman' even a one-day-old girl is included in the laws of niddah.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "תינוקת בת שלש שנים ויום אחד לביאה מנין",
+      "en": "Another baraita on the same word includes only a girl of three years and a day for the impurity of relations, a contradiction.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "הלכתא נינהו, ואסמכינהו רבנן אקראי",
+      "en": "Rava: both are halakhot given to Moses at Sinai that the Sages only attached to the verses.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "ומאחר דהלכתא, קרא למה לי",
+      "en": "The Gemara tests which is the halakha and which is from the verse, concluding the three-year rule is the halakha and asks why a verse is needed for it, continuing on 32b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 37a",
+  "summary": "The amud ends the story of Rav Asi and Sheila bar Avina with their reconciliation, then asks whether blood from labor pains cancels a zava's seven clean days. Rava's question is tested against the Mishnah in Zavim and Rabbi Eliezer, and it is concluded that the Rabbis say it does not cancel, with Abaye giving the tradition. It then asks whether a birth during the seven days cancels or counts toward them, as Abaye and Rava dispute, each reading the verses on 'after' and 'from her ziva'.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נח נפשיה דשילא, חזו דפרחא אסא מהאי פוריא להאי פוריא",
+      "en": "Sheila arranged his own burial shrouds and died, and the myrtle on one bier flew to the other, showing that the two had made peace.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קושי מהו שתסתור בזיבה",
+      "en": "Rava asks whether blood from labor pains cancels a zava's seven clean days; does it cancel because it is impure like niddah blood, or only what causes zava status cancels?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אונס בזיבה יוכיח, שאינו גורם, וסותר",
+      "en": "Abaye: an accidental discharge does not make a man a zav yet cancels his count; Rava answers that it too causes zav status, from the Mishnah where the first two sightings are examined and the third is not.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ולרבי אליעזר, דאמר: אף בשלישית בודקין אותו",
+      "en": "Abaye asks about Rabbi Eliezer, who examines even the third; Rava says for him an accidental sighting does not cancel.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ברביעית אין בודקין אותו. מאי לאו לסתירה",
+      "en": "A baraita says no examination after the fourth, which suggests examinations are to prevent cancellation; rejected as being about carrying impurity, but another baraita says the examinations are only for the offering.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אלא לרבי אליעזר, תפשוט דדבר שאינו גורם סותר",
+      "en": "For Rabbi Eliezer the question is settled, since even a non-causing discharge cancels; what of the Rabbis?",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מה גרם לו זובו — שבעה, לפיכך סותר שבעה",
+      "en": "Rabbi Avin's father: ziva caused seven days so it cancels seven, while semen caused one day so it cancels one; this teaches that only something that causes cancels, so labor blood does not cancel for the Rabbis.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "נקטינן, אין קושי סותר בזיבה",
+      "en": "Abaye: our tradition is that labor blood does not cancel the count, and a Tanna who says it does follows Rabbi Eliezer.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "אין לידה סותרת בזיבה. איבעיא להו: מהו שתעלה",
+      "en": "Rabbi Marinus says a birth does not cancel a zava's count; does it count toward the seven days? Abaye says neither cancels nor counts, Rava says it does not cancel and it counts.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שלא תהא טומאה מפסקת ביניהם",
+      "en": "Rava learns from 'after' (after all the days, no impurity between) that the birth must count, as otherwise it would separate; Abaye says the verse excludes only a separation by ziva impurity.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "״מזובה״ ולא מנגעה, ״מזובה״ ולא מלידתה",
+      "en": "Rava also cites 'from her ziva' meaning not from her leprosy and not from her birth; Abaye would teach only the leprosy clause.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ורבא, האי מאי",
+      "en": "Rava replies that the leprosy teaching would already come from the zav verse, so the extra point is birth; Abaye says one verse speaks of a zav and the other of a zava, and he begins to explain why both are needed, continuing on 37b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Birth during the zava's seven clean days",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "Does the birth cancel her count?", "cells": ["No", "No"] },
+      { "label": "Does the birth count toward the seven days?", "cells": ["No", "Yes"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

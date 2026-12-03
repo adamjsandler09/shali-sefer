@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 27b",
+  "summary": "The amud settles Rabbi Shimon's reason for purity in the dust of a corpse: dust mixed with another substance is nullified, just as in the corpse's early decomposition. It then asks why he declares a house with an afterbirth pure, and Rabbi Yochanan answers nullification by the majority of blood, tying it to Rabbi Eliezer ben Yaakov's ruling on a mass of blood from an animal. It ends with Reish Lakish on a fetus mashed in its fluids, which Rabbi Yochanan begins to challenge, continuing on 28a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "היינו טעמא דרבי שמעון, סופו כתחלתו",
+      "en": "Rabba corrects himself: Rabbi Shimon holds that a corpse's final state of dust is like its early decomposition, where another substance mixed in nullifies the impurity.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "איזהו מת שיש לו רקב, ואיזהו מת שאין לו רקב",
+      "en": "A baraita supports this: a corpse buried naked in a marble coffin or on a stone floor has impure dust, but one buried in clothes, a wooden coffin or on a brick floor does not, since the dust is assumed to be mixed; it also applies only to a person who died naturally.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "מלא תרוד רקב שנתפזר בבית — הבית טמא",
+      "en": "The baraita gives two disputes with Rabbi Shimon: dust with soil fallen into it, and a ladleful of dust scattered in a house; the Rabbis call the house impure and Rabbi Shimon calls it pure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וצריכא, דאי אשמעינן קמייתא",
+      "en": "Both cases are needed, because from the first alone one might think the Rabbis rule impure only because the dust is gathered; from the second alone, Rabbi Shimon might concede in the mixed case.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מלא תרוד ועוד עפר בית הקברות — טמא",
+      "en": "Another baraita: a ladleful and a little more of cemetery soil makes the house impure, but Rabbi Shimon says pure; the Rabbis reason that so much soil must contain a ladleful of corpse dust.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גבי שליא מאי טעמא",
+      "en": "Since Rabbi Shimon's reason for dust is that its end is like its beginning, why does he declare a house with an afterbirth pure?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "משום בטול ברוב נגעו בה",
+      "en": "Rabbi Yochanan: the Sages declared it pure because the dissolved child is nullified by the majority of blood that came out with the miscarriage.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "רבי שמעון ורבי אליעזר בן יעקב אמרו דבר אחד",
+      "en": "Rabbi Yochanan says Rabbi Eliezer ben Yaakov teaches the same idea: a large animal that expels a mass of blood must bury it, treating it as a possible firstborn.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אינה מטמאה לא במגע ולא במשא, ומאחר שאינה מטמאה",
+      "en": "Rabbi Chiyya teaches that this mass does not impart impurity, and the Gemara asks why bury it then; answered that burial publicizes that the animal is exempt from the firstborn law.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "אלמא ולד מעליא הוא",
+      "en": "If it counts as a full offspring, why no impurity? Rabbi Yochanan again says it is nullified by the majority of the blood in the mass.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ומודה רבי שמעון שאמו טמאה לידה",
+      "en": "Rabbi Yochanan: even Rabbi Shimon agrees the mother is impure as a woman after childbirth; an elder derives it from 'bears seed', which includes even a discharge only resembling seed.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שפיר שטרפוהו במימיו — נעשה כמת שנתבלבלה צורתו",
+      "en": "Reish Lakish says a fetus mashed in its fluids is like a corpse whose form is destroyed; Rabbi Yochanan asks for the source that such a corpse is pure and rejects the burned corpse that retains its skeleton, which continues on 28a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

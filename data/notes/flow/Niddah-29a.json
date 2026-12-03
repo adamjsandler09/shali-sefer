@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 29a",
+  "summary": "The amud finishes the valuations point, then asks when a fetus that emerges in pieces or reversed counts as born, as Rabbi Elazar and Rabbi Yochanan dispute whether the head alone decides, and a baraita with Rabbi Yosei is read in two ways. It then opens the Mishnah on a discharge whose nature is unknown, and tests Rabbi Yehoshua ben Levi's rule that we follow the majority of women, answering that it applies only where she was known to be pregnant. It ends by introducing a baraita on a forgetful woman, continuing on 29b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יצא מחותך או מסורס וכו׳. אמר רבי אלעזר: אפילו הראש עמהן",
+      "en": "On the Mishnah about a fetus emerging in pieces, Rabbi Elazar says it is not born even if the head is among the limbs out, unless most of the limbs are out.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא שאין הראש עמהן, אבל הראש עמהן — הראש פוטר",
+      "en": "Rabbi Yochanan: the majority-of-limbs rule applies only when the head is not among them; if the head is out, it is born and exempts a later twin from firstborn status.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "לימא בדשמואל קמיפלגי",
+      "en": "Do they argue over Shmuel's ruling that the head does not exempt in a non-viable newborn? No, they agree for a whole one and dispute only a fetus that emerged in pieces; a second version says both reject Shmuel.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מדקאמר מסורס, מכלל דמחותך כתקנו",
+      "en": "The Mishnah's words 'in pieces or reversed' imply that the pieces were in the proper order, and it still requires most of the limbs, which is hard for Rabbi Yochanan.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "יצא מחותך ומסורס",
+      "en": "Rabbi Yochanan reads the Mishnah as 'in pieces and reversed' (or whole and reversed), so a head-first birth is not covered.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "רבי יוסי אומר: משיצא כתקנו",
+      "en": "Rav Pappa links the dispute to a baraita in which Rabbi Yosei adds that it must also emerge in the proper manner; Rav Zevid objects that this would deny that the majority counts as all, and says Rabbi Yosei requires a proper, living emergence.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ואיזהו רוב ראשו? רבי יוסי אומר: משיצאו צדעיו",
+      "en": "Most of the head: Rabbi Yosei says when its temples emerge, Abba Chanan in Rabbi Yehoshua's name says the forehead, and some say when the corners of the head show.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת ואין ידוע מהו — תשב לזכר ולנקבה",
+      "en": "Mishnah: if it is unknown what she discharged she keeps the rules for male and female; if unknown whether it was an offspring at all, she also keeps the rules of a niddah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עברה נהר והפילה — מביאה קרבן ונאכל",
+      "en": "Rabbi Yehoshua ben Levi: a woman who miscarried into a river brings the birth offering and it is eaten, since we follow most women, who bear full offspring.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמאי תשב לנדה? לימא: הלך אחר רוב נשים",
+      "en": "Why then does the Mishnah make her keep niddah rules? Answered that the Mishnah speaks of a woman not known to be pregnant, while Rabbi Yehoshua ben Levi speaks of one known to be pregnant.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "בהמה שיצאה מלאה, ובאה ריקנית — הבא אחריו בכור מספק",
+      "en": "A baraita says an animal that left pregnant and returned empty gives birth later to a firstborn of doubt, though we should follow the majority; Ravina answers that the majority is weakened because she did not discharge the turbid fluids that most animals do before birth.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי יוסי ברבי חנינא טועה, ולא ידענא מאי תיובתא",
+      "en": "Ravin reports that Rabbi Yosei son of Rabbi Chanina objects to Rabbi Yehoshua ben Levi from the case of a forgetful woman, and introduces a baraita that continues on 29b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "When a fetus is born",
+    "cols": ["Rabbi Elazar", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Head emerged, most limbs not yet", "cells": ["Not yet born", "Born, head exempts"] },
+      { "label": "Needs majority of limbs when", "cells": ["Even with head out", "Only if head not out"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

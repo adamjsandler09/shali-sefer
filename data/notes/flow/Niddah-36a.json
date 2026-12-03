@@ -1,0 +1,75 @@
+{
+  "ref": "Niddah 36a",
+  "summary": "The amud keeps testing Rav's and Levi's views on one or two sources of blood against baraitot: the seven clean days of a zava after birth, the three periods of a pregnant or nursing woman, a woman who sees blood in her days of purity, and a zava-after-birth who counted but did not immerse. For each, the side that seems hard is answered in its own way. It ends with the ruling: the halakha follows Rav, whether lenient or stringent, against Mar Zutra's split view.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אלא ללוי דאמר שני מעינות הן, למה לי שבעה",
+      "en": "Levi should need no full seven days for a zava after birth, since any blood after her days of impurity is pure; answered that she needs only some pause so the next seven count as clean.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ימי עיבורה עולים לה לימי מניקותה",
+      "en": "A baraita: for a woman to be believed that her blood starts only when seen, she needs three periods of thirty days without blood, and days of pregnancy and nursing combine toward the three.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא ללוי דאמר: שני מעינות הן, למה לי הפסק שלש עונות",
+      "en": "Why three periods if there are two sources and any pause would do? Answered: she needs only a pause at the end of her days of impurity so her days of purity count toward the three.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ושוין ברואה אחר דם טוהר, שדיה שעתה",
+      "en": "A baraita says both schools agree that a woman who sees blood after blood of her days of purity is impure only from the hour she sees it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא לרב דאמר: מעין אחד הוא, אמאי דיה שעתה",
+      "en": "This suits Levi but not Rav, who would make her impure retroactively for twenty-four hours; answered that the baraita speaks of no time in between, so neither a day nor examination-to-examination applies.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "יולדת בזוב שספרה ולא טבלה וראתה",
+      "en": "A baraita on a zava-after-birth who counted but did not immerse suits Rav, but Levi would call that blood pure, so why impure moist or dry?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אנא דאמרי — כתנא דשוין",
+      "en": "Levi says he follows the baraita that holds both schools agree she is impure only from the hour she sees blood.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ואיבעית אימא: בשופעת",
+      "en": "Or the baraita speaks of a continuous flow; the baraita says 'counted', so it is a woman who gave birth to a girl as a zava who paused in the first week, with the quiet days of birth counting toward her ziva count.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הילכתא כוותיה דרב לחומרא, והלכתא כוותיה דלוי לחומרא",
+      "en": "Mar Zutra taught that the halakha follows Rav and also Levi, in each case the stricter one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב אשי אמר: הלכתא כוותיה דרב, בין לקולא בין לחומרא",
+      "en": "Rav Ashi and Mareimar rule that the halakha follows Rav, whether lenient or stringent.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "One source or two for the blood after birth",
+    "cols": ["Rav", "Levi", "Mar Zutra"],
+    "rows": [
+      { "label": "Flow from impurity days into purity days", "cells": ["Pure", "Impure", "Impure"] },
+      { "label": "Flow from purity days past their end", "cells": ["Impure", "Pure", "Impure"] }
+    ],
+    "ruling": ["Halakha follows Rav (Rav Ashi, Mareimar)", "Not accepted", "Not accepted"]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 30a",
+  "summary": "The amud finishes the baraita of the woman who returned empty, accounting for Beit Shammai's ninety-five immersions and Beit Hillel's thirty-five, and listing what the baraita shows about Rabbi Akiva, Rabbi Shimon and timely immersion. It then opens a new Mishnah: a woman who discharges on day forty after intercourse need not worry it was a child, but on day forty-one she must, and Rabbi Yishmael and the Sages dispute when a male and a female are formed. The Gemara begins asking why a male is mentioned at all, continuing on 30b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מכדי ימי טהרה כמה הוו? שתין ושיתא",
+      "en": "Counting the sixty-six days of purity gives only ninety-four immersions on Beit Shammai's count; what is the ninety-fifth?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כגון שבאת לפנינו בין השמשות",
+      "en": "Rav Yirmeya of Difti: she arrived at twilight, so one more immersion is given.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ולבית הלל, דאמרי: טבולת יום ארוך לא בעי טבילה",
+      "en": "Beit Hillel hold no immersion is needed at the end of purity; what are their thirty-five for? Twenty-eight as before, plus nightly immersions in the fifth week in case it is the end of niddah.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עשרה שבועין למה לי? בתמניא ופלגא סגי",
+      "en": "Why does the baraita give ten weeks when eight and a half suffice? Because it rounds up half a week, and after an impure week adds a pure one.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והאיכא טבילת זבה",
+      "en": "Beit Hillel omit the immersions of a zava; answered that they count only those before she may be with her husband, while Beit Shammai count only birth-related immersions, including a birth as a zava.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ליטבלה ביומא, דילמא כל יומא ויומא שלימו לה ספורים דידה",
+      "en": "In week one she should immerse by day too, since a zava's count might end on any day; answered that this follows Rabbi Akiva, who requires the seven days to be counted in our presence.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "סוף שבוע קמא ליטבלה",
+      "en": "She should still immerse at the end of the first week; answered that the baraita does not count weekly immersions, nor a lesser zava, only a greater one.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שמע מינה תלת, שמע מינה: רבי עקיבא היא",
+      "en": "Three conclusions: the baraita follows Rabbi Akiva on counting in our presence, follows Rabbi Shimon in forbidding relations on the seventh day, and holds immersion at its proper time is a mitzva, against Rabbi Yosei son of Rabbi Yehuda.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלת ליום ארבעים — אינה חוששת לולד",
+      "en": "Mishnah: a woman who discharges on day forty after immersion need not worry it was a child; on day forty-one she keeps male, female and niddah rules.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי ישמעאל אומר: יום ארבעים ואחד תשב לזכר ולנדה",
+      "en": "Rabbi Yishmael: a male is formed on day forty-one and a female on day eighty-one, so day forty-one calls for male and niddah rules and day eighty-one for male, female and niddah; the Sages say both are formed by day forty-one.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "למה הוזכר זכר",
+      "en": "Why does the Mishnah mention the male rule at all, since the female rule already includes the days of impurity?",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ואי לימי טהרה",
+      "en": "If it is for the days of purity, the male's are fewer than the female's; the Gemara begins this point and continues on 30b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "When the fetus is formed",
+    "cols": ["Rabbi Yishmael", "The Sages"],
+    "rows": [
+      { "label": "Male formed", "cells": ["Day 41", "Day 41"] },
+      { "label": "Female formed", "cells": ["Day 81", "Day 41"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

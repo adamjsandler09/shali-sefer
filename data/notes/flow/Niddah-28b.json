@@ -1,0 +1,73 @@
+{
+  "ref": "Niddah 28b",
+  "summary": "The amud continues Rav's ruling that a tumtum or androginos who discharges is not liable for entering the Temple, since the verse sends out only a definite male or female. A baraita seems to support Rav, but Ulla says it follows Rabbi Eliezer, and the Gemara then defends Rav's derivation against alternative uses of the verse and against the parallel verse on valuations. It ends in the middle of that last answer, continuing on 29a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "זכר ודאי נקבה ודאית, ולא טומטום ואנדרוגינוס",
+      "en": "Rav derives from the verse 'male and female you shall send out' that only a definite male or female is liable for entering the Temple impure, not a tumtum or androginos.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לימא מסייע ליה: טומטום ואנדרוגינוס שראו לובן או אודם",
+      "en": "A baraita seems to support Rav: they are not liable for entering the Temple whether they saw white or red or both, though teruma they touch is burned only if they saw both.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "לא, הא מני? רבי אליעזר היא",
+      "en": "Ulla says the baraita follows Rabbi Eliezer, who requires knowing which impurity caused the lapse (creeping animal or carcass); here too one must know whether white or red made him impure, so there is no liability whatever the verse says.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "רבי עקיבא אומר: ונעלם ממנו והוא טמא",
+      "en": "Rabbi Akiva disagrees, requiring only awareness of impurity in general; Chizkiya says the difference is where the person knew he was impure but not by which carcass.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא ביאת מקדש דלא",
+      "en": "According to Rav, why is the tumtum exempt for entering the Temple but his touched teruma is burned? Because the Temple verse says male and female.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, תרומה נמי לא נשרוף",
+      "en": "Then teruma shouldn't be burned either, since the verse on zav and niddah also says male or female; answered that this verse is needed for Rabbi Yitzchak, to include a leper's and a leprous woman's emissions as primary sources.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "במי שיש לו טהרה במקוה — פרט לכלי חרס",
+      "en": "The Temple verse is itself needed for Rabbi Yosei, who limits removal to what can be purified in a mikveh, excluding earthenware vessels; the Gemara answers that the word 'person' would have sufficed for that.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ואימא, כוליה לכדרב הוא דאתא",
+      "en": "Perhaps the whole phrase is for Rav only; answered that the phrase 'both male and female' must also teach Rabbi Yosei's point about items purified by a mikveh, so it serves both.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "כי איטמי בשאר טומאות, לא לישלחו",
+      "en": "If they are excluded, they should also not be sent out for other impurities; answered that 'from the male' limits the exemption to impurity coming from the male organ.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "וכל היכא דכתיב מזכר עד נקבה",
+      "en": "The valuations passage also says male and female, and a baraita there excludes the tumtum and androginos from the valuations.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "טעמא דכתיב הזכר... ואם נקבה",
+      "en": "There the exclusion rests on the extra words 'the male' and 'if she is female', so plain 'male and female' would not exclude; the answer begins that those words are needed for another teaching and continues on 29a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

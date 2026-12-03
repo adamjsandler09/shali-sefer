@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 37b",
+  "summary": "The amud finishes Abaye's and Rava's dispute on a birth during the zava's seven days, with Abaye's proof from a baraita answered as Rabbi Eliezer's and the question of deriving the possible from the impossible. It then turns to the Mishnah on a woman who rested from both pain and blood, where Rav Chisda and Rabbi Chanina argue with the parable of the king's soldiers, and the Mishnah is tested against each. It ends with how early labor pains are attributable and a dispute of Rabbi Levi and Rav on the days when birth purifies the mother, continuing on 38a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אי כתב רחמנא בזבה — משום דלא מטמיא בראיות כבימים",
+      "en": "The two verses on counting from ziva and not from leprosy, for a zav and a zava, are both needed, since each has a leniency the other lacks.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דותה תטמא״ — לרבות את היולדת בזוב, שצריכה שתשב שבעה נקיים",
+      "en": "Abaye's proof: a baraita says a zava after birth must sit seven clean days, which he reads as clean of birth, and the Gemara answers that it means clean of blood.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ימי נדתה אין ראוין לזיבה ואין ספירת שבעה עולה מהן",
+      "en": "Abaye's second proof: just as days of niddah do not count toward seven days of ziva, neither do days of birth; Rava answers it follows Rabbi Eliezer, for whom a birth even cancels the count.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "וכי דנין אפשר משאי אפשר",
+      "en": "Can we learn the possible (birth as a zava) from the impossible (niddah while zava)? Rav Achadevoi says this is Rabbi Eliezer, who does; Rav Sheshet says the verse compares them anyway.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שפתה מזה ומזה, מהו",
+      "en": "On the Mishnah where she rested from pain: if she rested from both pain and blood, Rav Chisda says she is a zava and Rabbi Chanina says she is pure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "משל למלך שיצא, וחיילותיו לפניו",
+      "en": "Rabbi Chanina: like soldiers who go before a king, the blood is plainly from labor; Rav Chisda answers that if there are no soldiers before the king, then it is not the king's.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "טעמא דמן הצער ולא מן הדם, הא מזה ומזה — טהורה",
+      "en": "Rabbi Yehoshua's wording implies that if she rested from both she is pure, a refutation of Rav Chisda; he answers that the Mishnah teaches that even resting from pain alone suffices, since she may only be disoriented.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "היכי דמי? אילימא כדקתני, למה לי שלש",
+      "en": "If the Mishnah means she rested from pain but kept bleeding, why three days? So it must mean she rested from both, a refutation of Rabbi Chanina; he answers that it teaches that even a start of pain on the third day does not help if she then rests twenty-four hours.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "השתא חמשים מקשיא, ארבעים מיבעיא",
+      "en": "Rabbi Meir says labor pains may be fifty days before birth, so why also forty? Rav Chisda: fifty for a sick woman and forty for a healthy one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין הולד מטהר אלא ימים הראויין להיות בהן זבה",
+      "en": "Rabbi Levi says a birth purifies the blood only in the eleven days fit for being a zava, while Rav says even in the days of counting a zava.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב אדא בר אהבה: ולטעמיה דרב",
+      "en": "Rav Adda bar Ahava begins to say that Rav's view fits his reasoning on another point; the discussion continues on 38a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Woman who rested from both labor pains and blood",
+    "cols": ["Rav Chisda", "Rabbi Chanina"],
+    "rows": [
+      { "label": "Rested from both pain and blood", "cells": ["Zava after birth", "Pure, blood was from labor"] },
+      { "label": "Reasoning", "cells": ["No soldiers before the king means it is not the king's", "Soldiers before the king show it is his"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 26a",
+  "summary": "The amud finishes the discussion of the sandal fetus (a flattened fetus), asking why the Mishnayot in Bekhorot and Keritot mention it when its twin is born anyway, and answering with the order in which the two emerge. It then opens the Mishnah on an afterbirth in a house, which makes the house impure, and the Gemara describes the afterbirth and lists five things whose minimum size is a handbreadth, testing whether the list is complete. It ends mid-question, continuing on 26b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "גבי בכורות, למאי הלכתא",
+      "en": "The Mishnah in Bekhorot says the son born after a sandal fetus is a firstborn for inheritance but not for the Kohen; since the sandal's twin exempts him from redemption anyway, what is the point?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לבא אחריו — בכור לנחלה, ואין בכור לכהן",
+      "en": "It matters when the twin is born after the sandal fetus: the sandal came out first, so the twin counts as firstborn for inheritance only.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "סנדל דתנן גבי כריתות, למאי הלכתא",
+      "en": "Likewise the Mishnah in Keritot says a woman who discharged a sandal brings the birth offering; answered that it teaches the case where she bore a full child by caesarean section and the sandal in the normal way, so she brings an offering for the sandal alone.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולרבי שמעון, דאמר: יוצא דרך דופן ולד מעליא הוא",
+      "en": "But Rabbi Shimon holds a caesarean child is a full birth that obligates an offering, so that answer fails for him; Rabbi Yirmeya answers that she bore the child as a gentile and the sandal after converting.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אין יוצאין אלא כרוכין",
+      "en": "The Sages ask Rav Pappa how these answers work, since a baraita says a sandal and its twin always emerge wrapped around each other, not one clearly before the other.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מכרך כריך ליה ולד לסנדל אפלגיה",
+      "en": "Rav Pappa: the child's head presses into the middle of the sandal; if they emerge head first the sandal comes out first (Bekhorot), and if feet first the child comes first (Keritot).",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא מצומצמין, ואיפוך שמעתתא",
+      "en": "Rava, reversing it: feet first, the living child clings on and the lifeless sandal slips out first; head first, the child counts as born once its head emerges, while the sandal counts only when most of it emerges.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "שליא בבית — הבית טמא",
+      "en": "Mishnah: an afterbirth in a house makes the house impure with corpse impurity, not because the afterbirth is a child but because there is no afterbirth without a child; Rabbi Shimon says the child dissolved before emerging.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שליא — תחלתה דומה לחוט של ערב",
+      "en": "A baraita describes the afterbirth: thin as a thread at first, later like a lupine, hollow like a trumpet, never under a handbreadth; Rabbi Shimon ben Gamliel compares it to a rooster's craw.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חמשה שיעורן טפח, ואלו הן",
+      "en": "Rabbi Oshaya lists five things measured at a handbreadth: afterbirth, shofar, the lulav spine, a sukka wall, and hyssop, each with its source; the mnemonic of three baraitot and two amoraic rulings is refined by Abaye.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ותו ליכא? והאיכא טפח על טפח",
+      "en": "Are there no others? A tent space of a handbreadth cubed carries and blocks impurity; answered that the list concerns a length of a handbreadth, not a square space.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "והא איכא אבן היוצא מן התנור טפח",
+      "en": "What of a stone protruding a handbreadth from an oven? Answered that the list means cases where less is unfit, whereas a shorter protruding stone is still an oven handle; the next challenge begins at the end of the amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

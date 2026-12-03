@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 26b",
+  "summary": "The amud finishes testing Rabbi Oshaya's list of things that measure a handbreadth, excluding disputed, written, consecrated and rabbinic cases. It then turns to when an afterbirth is attributed to the child already born: Rav's three-day rule, its reconciliation with Rav's other statement, and the Shmuel story. It closes with Rabbi Yosei ben Shaul's questions to Rabbi Yehuda HaNasi about an afterbirth that comes with a non-human discharge, continuing on 27a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "תנורי בנות טפח",
+      "en": "What about the toy ovens girls play with, which are also a handbreadth? Rabbi Yannai explains that the Sages' rule of 'any size' for small ovens means a handbreadth.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בפלוגתא לא קמיירי",
+      "en": "Rabbi Oshaya does not list matters that are in dispute, and the oven handle stone is also disputed, since Rabbi Yehuda limits it to the side toward the wall.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והאיכא מסגרת טפח",
+      "en": "The Table's frame in the Temple is a handbreadth, and so is the Ark cover; answered that he excludes measures written in the Torah and consecrated items.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "דיה לקורה שהיא רחבה טפח",
+      "en": "The crossbeam for an alley is also a handbreadth wide; answered that he deals only with Torah law whose measure the Torah does not state, not rabbinic law.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תולין את השליא בולד, מכאן ואילך חוששין לולד אחר",
+      "en": "Rav Yitzchak bar Shmuel reports Rav's ruling: for the first three days after a birth, an afterbirth is attributed to the child; after that we worry it held another offspring.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין הולד מתעכב אחר חבירו כלום",
+      "en": "Rav Kahana objects that Rav also said a child never stays in the womb after its sibling is born; Rav Yitzchak is silent, and Rav Kahana suggests Rav's three-day rule applies to a non-viable first birth.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הפילה נפל ואחר כך הפילה שליא",
+      "en": "Rav Yitzchak replies that Rav said it explicitly: after a non-viable birth, three days; after a viable birth, even up to ten days we do not worry about another offspring.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אין תולין את השליא אלא בדבר של קיימא",
+      "en": "In the Shmuel story, Shmuel scorns the arriving Rav Yosef, yet Rav Yosef correctly reports that Rav attributes an afterbirth only to a viable offspring; Rav's students confirm, and Shmuel glares at Rav Yehuda for not telling him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "המפלת דמות עורב ושליא מהו",
+      "en": "Rabbi Yosei ben Shaul asks Rabbi Yehuda HaNasi about a woman who discharges a crow-shaped item with an afterbirth.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אין תולין אלא בדבר שיש במינו שליא",
+      "en": "Rabbi Yehuda HaNasi: an afterbirth is attributed only to something whose species has an afterbirth, and a crow has none.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "קשורה בו מהו",
+      "en": "If the afterbirth is tied to it? Rabbi Yehuda HaNasi says that is a question about something that does not exist.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "המפלת מין בהמה חיה ועוף ושליא עמהן",
+      "en": "Rabbi Yosei ben Shaul objects from a baraita: with an animal or bird, an attached afterbirth raises no worry about another offspring and an unattached one does; the baraita continues onto 27a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,88 @@
+{
+  "ref": "Niddah 30b",
+  "summary": "The amud answers why the Mishnah mentions the male rule: it lengthens the period she must wait if she sees blood on days 34 and 41. It then tests Rabbi Yishmael's view that a female is formed in eighty-one days, which he derives from the Torah's doubled mention of birth, while the Rabbis cite Cleopatra's experiment on her maidservants and each side explains away the other's evidence. It ends with Rabbi Samlai's teaching on the fetus in the womb, including the oath it takes before birth, which continues on 31a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "תהא מקולקלת עד ארבעים ושמונה",
+      "en": "The male rule matters if she sees blood on day 34 and again on day 41: she is forbidden until day 48; likewise for a female, bleeding on days 74 and 81 keeps her impure until day 88.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טימא וטיהר בזכר, וטימא וטיהר בנקבה",
+      "en": "Rabbi Yishmael reasons that since the Torah's impurity and purity for a male total forty days, matching a male's formation, the eighty days for a female match hers.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין למדין יצירה מטומאה",
+      "en": "The Rabbis reply that formation time cannot be learned from the length of impurity, and add Cleopatra's maidservants, found formed at forty-one days both male and female; Rabbi Yishmael calls this a proof from fools.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי ראיה מן התורה",
+      "en": "What is his Torah proof, since they already rejected the derivation? The verse repeats 'she gives birth' for a female, adding a second birth, so her formation takes twice as long.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "נקבה קדים, ואיעבור ארבעין יומין קמי זכר",
+      "en": "Rabbi Yishmael answers Cleopatra's case: the woman carrying the female may have conceived forty days earlier; the Rabbis answer that a medicine given beforehand would have ended any pregnancy, and he says some bodies do not respond to it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מעשה בקלפטרא מלכת יוונים",
+      "en": "A second baraita has Rabbi Yishmael bringing the Cleopatra story as his own proof, finding a male at forty-one days and a female at eighty-one; the Rabbis dismiss it as a proof from fools.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין אפוטרופוס לעריות",
+      "en": "The Rabbis say the female may have conceived forty days later; Rabbi Yishmael says a steward watched them, and they answer that no steward guards against immorality, perhaps the guard himself had relations with her.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "בסימניהון שוין",
+      "en": "Perhaps the female cut open at forty-one days would already look the same; Abaye says the signs (hair and nails) of both fetuses were identical, so she developed in eighty.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "חכמים היינו תנא קמא",
+      "en": "The Rabbis in the Mishnah repeat the first opinion; not to show the halakha follows the majority, which is obvious, but so we do not follow Rabbi Yishmael because the verses support him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרש רבי שמלאי: למה הולד דומה במעי אמו",
+      "en": "Rabbi Samlai: a fetus is like a folded notebook, mouth closed and navel open, eating what its mother eats; at birth the closed opens and the open closes, or it could not live an hour.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ונר דלוק לו על ראשו",
+      "en": "A lamp burns over its head and it sees from one end of the world to the other; its months in the womb are the happiest of a person's life.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "ומלמדין אותו כל התורה כולה",
+      "en": "It is taught the whole Torah, which an angel makes it forget at birth with a slap on the mouth, and it is sworn to be righteous and keep its soul pure, a teaching that continues on 31a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Formation of male and female embryos",
+    "cols": ["Rabbi Yishmael", "The Sages"],
+    "rows": [
+      { "label": "Male formed", "cells": ["41 days", "41 days"] },
+      { "label": "Female formed", "cells": ["81 days", "41 days"] },
+      { "label": "Source", "cells": ["Doubled 'she bears' for female", "Cleopatra's experiment"] }
+    ],
+    "ruling": ["Not decided on this amud", "Follows the Sages in the Mishnah's wording"]
+  }
+}

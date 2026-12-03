@@ -1,0 +1,88 @@
+{
+  "ref": "Niddah 35b",
+  "summary": "The amud explains Rabbi Yitzchak's leniency and stringency for a zav, then returns to the Mishnah: Beit Hillel and Beit Shammai dispute the blood of a mother who did not immerse, and a baraita reconciles it with the zava-after-birth case by whether she counted her seven days. It then sets out Rav's and Levi's disputed views whether pure and impure blood come from one source or two, and tests each against the Mishnah. It ends with a baraita on 'her menstrual sickness' that supports Rav and begins to be tested against Levi, continuing on 36a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "והלא זב בכלל בעל קרי היה בראייה ראשונה",
+      "en": "Rabbi Yitzchak is read as speaking of the second sighting: a zav is lenient (not impure by accident) and stringent (renders bedding and seat impure), which does not touch Rav Huna's ruling on the first sighting.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זוב דומה למי בצק של שעורים",
+      "en": "Rav Huna describes ziva as like barley dough water, runny and from limp flesh, unlike semen, which is thick and from erect flesh.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אי אתם מודים בנדה שלא טבלה וראתה דם",
+      "en": "In a baraita Beit Hillel compare a mother who did not immerse to a niddah and a zava-after-birth who did not immerse; Beit Shammai reply that a niddah is impure even after immersing, which a mother is not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומודים ביולדת בזוב שהיא מטמאה לח ויבש",
+      "en": "The baraita has Beit Shammai disagree about a zava-after-birth, yet the Mishnah has them agree with Beit Hillel; answered that the Mishnah speaks of one who has not counted seven days and the baraita of one who counted but did not immerse.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מעין אחד הוא — התורה טמאתו והתורה טהרתו",
+      "en": "Rav: pure and impure blood come from one source, and the Torah made one impure and the other pure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שני מעינות הם — נסתם הטמא נפתח הטהור",
+      "en": "Levi: there are two sources, and when one closes the other opens.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "שופעת מתוך שבעה לאחר שבעה",
+      "en": "The difference between them is a woman whose flow continues from her days of impurity into her days of purity, which is pure for Rav but impure for Levi, and the reverse for a flow from purity into the days after.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "קא סלקא דעתך דפסקה",
+      "en": "The Mishnah on a mother who did not immerse seems to contradict Levi if the bleeding stopped; answered that it speaks of a continuous flow, where Beit Shammai hold one source.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אלא לרב מאי בינייהו",
+      "en": "According to Rav, what is the dispute between the schools? Beit Shammai make purity depend on days alone, Beit Hillel on days and immersion.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ומודים ביולדת בזוב שהיא מטמאה לח ויבש",
+      "en": "The agreement about a zava-after-birth seems hard for Levi; answered that it too speaks of a continuous flow, and teaches Beit Shammai that days alone do not suffice for one who must count seven days.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "דותה תטמא״ — לרבות את בועלה",
+      "en": "A baraita on 'her menstrual sickness she shall be impure' includes the man who has relations with her, the nights, and a zava-after-birth who must sit seven clean days.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בשלמא לרב דאמר מעין אחד הוא",
+      "en": "The baraita is clear for Rav, since a single source means a zava-after-birth needs seven clean days; the question for Levi continues on 36a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Source of pure and impure blood after birth",
+    "cols": ["Rav", "Levi"],
+    "rows": [
+      { "label": "Number of sources", "cells": ["One", "Two"] },
+      { "label": "Flow from days of impurity into days of purity", "cells": ["Pure", "Impure"] },
+      { "label": "Flow from days of purity past the end", "cells": ["Impure", "Pure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

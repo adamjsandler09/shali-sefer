@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 33b",
+  "summary": "The amud finishes Rami bar Chama's question about a zava who discharges semen, which Rava calls baseless and the Gemara leaves open. It then discusses why the Mishnah's uncertain impurity from Samaritans does not require burning teruma, though a Mishnah in Teharot requires it for the garments of an am haaretz, using the story of Rav Pappa and Rav Shmuel. It then opens the Mishnah on Sadducee girls and ends with the story of the High Priest and the Sadducee's saliva, continuing on 34a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אמר רבא: לפום חורפא שבשתא",
+      "en": "Rava calls Rami bar Chama's question pointless: she could not cancel all seven days, since she is no worse than the man; nor one day, since the Torah says 'after', with no impurity between the days.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וליטעמיך, זב גופיה היכי סתר",
+      "en": "By that logic a zav himself would not lose a day to semen; answered that the verse excludes only an impurity of ziva in between, so the question stays open.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אי איכא צורבא מרבנן הכא, איזיל אקבל אפיה",
+      "en": "Rav Pappa visits a town and an old woman sends him to Rav Shmuel, who teaches Mishnayot and whom she blesses him to resemble.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מספיקא לא שרפינן תרומה",
+      "en": "Rav Shmuel raises a bull in his honor and a contradiction: our Mishnah does not burn teruma for doubtful impurity, but another Mishnah burns it for the doubtful garments of an am haaretz.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הכא במאי עסקינן? בכותי חבר",
+      "en": "Rav Pappa answers that our Mishnah speaks of a Samaritan who is careful about purity, which Rav Shmuel rejects, since the Mishnah concerns men presumed to have relations with niddot.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בכותי שטבל ועלה, ודרס על בגדי חבר",
+      "en": "Rav Shimi bar Ashi says he should have answered that the Samaritan immersed and then trod on a chaver's clothes, so it is doubtful whether he had relations recently, and further doubtful whether the green blood was counted, a double doubt for which teruma is not burned.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "בגדי עם הארץ מדרס לפרושין",
+      "en": "Rav Pappa asks why not call the clothes impure from the am haaretz's garments, which are like a zav's treading for the scrupulous; answered that the Samaritan was naked.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "בנות צדוקין, בזמן שנהגו ללכת בדרכי אבותיהן",
+      "en": "Mishnah: Sadducee girls who follow their ancestors are like Samaritans, those who leave to follow Israel's ways are like Jews, and Rabbi Yosei says they are always like Jews until they follow their ancestors.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: סתמא מאי",
+      "en": "What is the status of an unspecified Sadducee girl? The first clause and the second clause each seem to point opposite ways, so the Mishnah's wording gives no answer.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "מכלל דתנא קמא סבר: סתמא ככותיות",
+      "en": "From Rabbi Yosei's disagreement it follows that the first Tanna treats an unspecified Sadducee girl as a Samaritan.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "מעשה בצדוקי אחד שספר עם כהן גדול בשוק",
+      "en": "A Sadducee's spit landed on the High Priest, who turned pale and rushed to the man's wife; she says Sadducee wives fear the Pharisees and show their blood to the Sages, and Rabbi Yosei adds that all do except one neighbor who died.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותיפוק ליה משום צנורא דעם הארץ",
+      "en": "Why not simply call the spit impure as an am haaretz's? Abaye says he was a chaver; Rava objects that a chaver would not be a man with niddah relations, and begins a different answer continuing on 34a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}
