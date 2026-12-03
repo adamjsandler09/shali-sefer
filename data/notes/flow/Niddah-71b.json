@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 71b",
+  "summary": "The amud finishes the dispute over blood of a slain person, with Rabbi Yehuda explained by his rule that blood does not nullify blood and Rabbi Shimon's crucifixion case. It then turns to a new Mishnah on the status of a woman in her days of 'blood of purity' after childbirth, where the Sages' early and later rules and the Gemara's explanation through Abba Shaul clarify what she may touch. The amud ends with the concessions between Beit Shammai and Beit Hillel and a new Mishnah on a woman who sees blood on the eleventh day, which continues on 72a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "רבי יהודה לטעמיה דאמר אין דם מבטל דם",
+      "en": "The Sages argue the drops of death are nullified in the larger pool of living blood; Rabbi Yehuda answers from his own rule that blood does not nullify blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "צלוב על העץ שדמו שותת לארץ",
+      "en": "Rabbi Shimon: if a crucified man's blood runs down the wood and a quarter-log is found beneath him, it is impure; Rabbi Yehuda calls it pure, saying the drop of death remains on the wood.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נימא איהו לנפשיה שאני אומר טפה של מיתה עומדת על גב המטה",
+      "en": "Why not say the same about the bed? The Gemara answers that a bed lets the blood seep through, whereas wood may hold some on its surface.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בראשונה היו אומרים היושבת על דם טוהר",
+      "en": "Mishnah: formerly a woman in her days of blood of purity could pour water to rinse the Paschal offering but not touch it, being like one who immersed that day.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חזרו לומר הרי היא כמגע טמא מת לקדשים",
+      "en": "They later said she is like one who touched a corpse-impure person as regards sacred things; Beit Hillel say that is her status only for sacred things, Beit Shammai say even for ordinary things.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מערה אין נוגעת לא",
+      "en": "The first clause treats ordinary water made for the Paschal offering like sacrificial food, while the last clause seems not to; the Gemara says the last clause follows Abba Shaul, for whom one who immersed that day is like first-degree impurity for sacred things.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ומודים שהיא אוכלת במעשר וקוצה לה חלה",
+      "en": "Mishnah: all agree she eats second tithe, separates and designates challah, and the Gemara explains each as consistent with the law for one who immersed that day.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואם נפל מרוקה ומדם טהרה על ככר של תרומה",
+      "en": "Her saliva or blood of purity falling on a loaf of teruma leaves it pure, because liquids from one who immersed that day do not impart impurity, as the Mishnah in Tevul Yom teaches.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "צריכה טבילה באחרונה",
+      "en": "Beit Shammai: she needs another immersion at the end of her days of purity; Beit Hillel: she does not.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו אמר רב קטינא טבול יום ארוך איכא בינייהו",
+      "en": "Rav Ketina: they differ about one who immersed that day and a long time has passed; Beit Shammai say she cannot rely on the earlier immersion and Beit Hillel say she can.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "הרואה יום אחד עשר וטבלה לערב ושמשה",
+      "en": "New Mishnah: a woman saw blood on the eleventh day, immersed that evening without a clean day, and had relations.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומר מטמאין משכב ומושב וחייבין בקרבן",
+      "en": "Beit Shammai: she remains a zava, so she and her husband impart impurity through lying and sitting and are each liable to a sin offering; Beit Hillel's view continues on 72a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Woman in the days of blood of purity",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Her status for ordinary things", "cells": ["Like one impure by corpse contact", "Second-degree, only affects sacred things"] },
+      { "label": "Need another immersion at the end of her purity days", "cells": ["Yes", "No"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 68a",
+  "summary": "The amud finishes the discussion of washing hair near immersion, where Rava retracts his lenient ruling about washing before Shabbat, and reconciles two rulings by whether it is possible to wash close to immersion. A new Mishnah gives the status of a menstruant who immersed without the twilight examination of the seventh day and later checked, with Rabbi Yehuda and the Sages differing. The Gemara begins to explain Rav and Levi's dispute about whether such a woman is a definite or doubtful zava, and the discussion continues on 68b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "דודי חסרת טשטקי חסרת עבדי חסרת",
+      "en": "Ending the story: Rav Nachman bar Yitzchak understood she meant she had not washed her hair, and answered that she lacked neither kettles, buckets nor servants, so she could wash and immerse that same night.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרש רבא אשה חופפת בערב שבת וטובלת במוצאי שבת",
+      "en": "Rava taught that a woman may wash her hair on Friday and immerse after Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותמה על עצמך היאך חופפת ביום וטובלת בלילה",
+      "en": "Rav Pappa objects from Ravin's letter that she may not, since immersion must come right after washing, which is not met if she washed in the day.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "דברים שאמרתי לפניכם טעות הן בידי",
+      "en": "Rava has an interpreter announce that his statement was a mistake, and that Rabbi Yochanan taught she may not wash on Friday and immerse after Shabbat.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אשה חופפת ביום וטובלת בלילה",
+      "en": "The Gemara concludes that she may wash in the day and immerse at night, and also that she may wash only at night, which seems contradictory.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "הא דאפשר הא דלא אפשר",
+      "en": "Answer: the day rule is for when washing close to immersion is possible, a weeknight; the night rule is for when it is not possible, such as after Shabbat, so she must wash that night.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "נדה שבדקה עצמה יום שביעי שחרית ומצאה טהורה",
+      "en": "Mishnah: a menstruant who checked on the seventh morning and was clean, did not examine at twilight, and found blood days later is presumed pure until then.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בדקה עצמה ביום שביעי שחרית ומצאה טמאה",
+      "en": "If she found blood on the seventh morning, skipped the twilight check and later found herself clean, she is presumed impure in the interim and the pure items she handled are impure.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ומטמאה מעת לעת ומפקידה לפקידה",
+      "en": "In the first case she still makes things impure for twenty-four hours or back to her last examination, and if she has a fixed cycle her time suffices.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל שלא הפרישה בטהרה מן המנחה ולמעלה",
+      "en": "Rabbi Yehuda: if she did not separate in purity from minchah time on, she is presumed impure; the Sages say even if she checked on day two and later found blood, she is presumed pure.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "רב אמר זבה ודאי ולוי אמר זבה ספק",
+      "en": "Rav says such a woman is a definite zava, Levi says a doubtful one, after three days have passed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שמעתא באפי נפשה איתמר",
+      "en": "It cannot refer to either clause of the Mishnah, so it is an independent ruling about a woman found impure both on the seventh morning and later; Rav calls her definitely impure, Levi says she may have stopped in between.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Impure on seventh morning, impure again later",
+    "cols": ["Rav", "Levi"],
+    "rows": [
+      { "label": "Status of the woman", "cells": ["Definite zava", "Uncertain zava"] },
+      { "label": "Reason", "cells": ["Found impure at both ends", "Maybe the flow stopped in between"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

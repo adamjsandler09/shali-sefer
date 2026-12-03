@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 64a",
+  "summary": "The Gemara debates whether a woman who saw blood on the 15th, then the 16th, then the 17th of consecutive months has fixed a cycle of 'a month and a day', with Rav saying yes and Shmuel requiring three skips. It then returns to the Mishnah's rule that a cycle is fixed and displaced only by three occurrences, where Rav Pappa teaches that one must be concerned after a single occurrence and that a cycle set by only two occurrences is displaced by one. A baraita supports him, and its case continues into 64b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ראתה יום חמשה עשר לחדש זה ויום ששה עשר לחדש זה",
+      "en": "Rav: a woman who saw blood on the 15th, the 16th of the next month and the 17th of the one after has fixed a cycle of skipping a day; Shmuel: not until she skips three times.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "נימא רב ושמואל בפלוגתא דרבי ורבן שמעון בן גמליאל",
+      "en": "Do they argue like Rabbi Yehuda HaNasi and Rabban Shimon ben Gamliel, who differ over whether a woman who buried two husbands may marry a third? The Gemara says no: all follow Rabban Shimon ben Gamliel's three times.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רב סבר חמשה עשר ממנינא",
+      "en": "Their real dispute: Rav counts the first bleeding on the 15th as part of the pattern, while Shmuel says it did not follow a skip and so is not counted.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "איתיביה היתה למודה להיות רואה יום חמשה עשר",
+      "en": "Shmuel objects from a baraita: a woman used to the 15th who saw on the 16th has both days forbidden; after the 17th the 16th is permitted, and only after the 18th are the earlier days all permitted, so three are needed. Rav answers that a woman with an established day is different.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "קבעה לה וסת סירגה ליום עשרים וארבעה לא קבעה לה וסת",
+      "en": "A baraita says seeing on the 21st, 22nd and 23rd of successive months fixes a cycle, which seems to refute Shmuel; Shmuel answers that she was already used to the 20th, so the 21st began the pattern after an established day, as the baraita's choice of the 21st shows.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לא אמרן אלא למקבעה אבל למיחש לה בחדא זימנא חיישא",
+      "en": "Rav Pappa on the Mishnah's three times: three are needed to fix a cycle, but one must already be concerned after a single occurrence.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קא משמע לן תנינא היתה למודה להיות רואה יום חמשה עשר",
+      "en": "The Mishnah already forbids both days after one shift; the Gemara explains Rav Pappa adds that even outside the days when a woman is expected to menstruate, one must be concerned.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ואינה מטהרת מן הוסת וכו' אמר רב פפא",
+      "en": "Rav Pappa on the Mishnah's second clause: three displacements are needed only for a cycle fixed by three; a cycle set by two occurrences is displaced by one occurrence on a different day.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קא משמע לן תנינא אין האשה קובעת לה וסת",
+      "en": "The Mishnah appears to teach this already, but Rav Pappa rules out reading it as one occurrence displacing a cycle of one, two displacing two, and three displacing three.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "תניא כותיה דרב פפא היתה למודה",
+      "en": "A baraita supports Rav Pappa: a woman used to the 20th who shifted to the 30th is forbidden on both, but if the 20th passes without blood she may have relations until the 30th and need only worry on the 30th.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הגיע יום שלשים וראתה הגיע יום עשרים ולא ראתה",
+      "en": "The baraita continues: if the 30th came and she saw, the 20th came without blood, then the 30th came without blood, and the 20th came with blood, the 30th becomes permitted since the 30-day interval occurred only twice. The conclusion continues on 64b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Seeing blood a month and a day later",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "15th, then 16th, then 17th", "cells": ["Cycle of skipping is fixed", "Not yet fixed"] },
+      { "label": "How many skips needed", "cells": ["Two skips (the first 15th counts)", "Three skips"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

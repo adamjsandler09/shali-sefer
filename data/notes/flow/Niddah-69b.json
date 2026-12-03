@@ -1,0 +1,86 @@
+{
+  "ref": "Niddah 69b",
+  "summary": "The Gemara finishes counting the immersions of the forgetful woman and concludes that the baraita follows the Rabbis, though Rav Acha offers another reading. A new Mishnah teaches that the corpses of a zav, zava, menstruant, woman after childbirth and leper impart impurity by 'carrying' until the flesh decays, while a gentile's corpse is pure, with Beit Shammai and Beit Hillel disagreeing about women's garments. The amud ends by introducing the twelve questions put to Rabbi Yehoshua ben Chinana by the sages of Alexandria, and his answer to the second continues on 70a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אתאי קמן בלילותא יהבינן לה תמני לנדה ושב לזיבה",
+      "en": "Counting for the woman who is unsure when she saw blood: if she comes by night she needs eight immersions for menstruation and seven for ziva, though the baraita counts only the fixed number it can state for each.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בלילותא תמני לנדה בעי",
+      "en": "The baraita says fifteen, yet some cases need more; the answer is that ziva always gets the same number, while the menstruation number differs by day or night, so it states the minimum of seven.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "כל הני טבילות למה לי תספור שב והדר תטבול",
+      "en": "If seven days had to be counted before the court, there would be no need for all these immersions, so the baraita follows the Rabbis, who do not require it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ספרתי ואיני יודעת כמה ספרתי",
+      "en": "Rav Acha son of Rav Yosef: since the baraita needs reading anyway, say that she counted but does not know how many; the Gemara notes she certainly counted at least a day, so the text must be that she does not know whether she counted at all.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הזב והזבה והנדה והיולדת והמצורע שמתו מטמאין במשא",
+      "en": "Mishnah: the corpse of a zav, zava, menstruant, woman after childbirth or leper imparts impurity by carrying until the flesh decays; a gentile's corpse is pure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הנשים מתות נדות",
+      "en": "Beit Shammai: all women who die count as menstruants; Beit Hillel: only a woman who died while menstruating.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי במשא אילימא במשא ממש",
+      "en": "What does 'by carrying' mean, since all corpses impart impurity by carrying? It means by a heavy stone, a special law of a zav or menstruant, like the stone placed on Daniel's den in the verse.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "גזרה שמא יתעלפה",
+      "en": "Rav: the reason is a decree lest such a person only fainted on the stone and be mistaken for dead.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "תנא משום רבי אליעזר אמרו עד שיבקע כריסו",
+      "en": "A baraita in the name of Rabbi Eliezer: they impart impurity this way only until the belly bursts, when it is clear the person is dead.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לפי שאין טומאתו מחיים מדברי תורה אלא מדברי סופרים",
+      "en": "Rabbi Yehuda HaNasi: a gentile corpse is pure because even a living gentile's impurity is only rabbinic, and the Sages did not extend it to his corpse.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "שנים עשר דברים שאלו אנשי אלכסנדריא את רבי יהושע בן חיננא",
+      "en": "The people of Alexandria asked Rabbi Yehoshua ben Chinana twelve questions, three each of wisdom, aggada, ignorance and manners; the first asks how long the five types of corpses impart impurity by carrying, and he answers until the flesh decays.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בת משולחת מה היא לכהן",
+      "en": "Second question: may the daughter of a woman remarried to her first husband after a second marriage marry a priest, by a fortiori from a widow married to a High Priest or not? His answer begins on 70a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Women's garments at death",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Which women count as menstruants once dead", "cells": ["All women", "Only one who died menstruating"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

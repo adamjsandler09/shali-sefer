@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 68b",
+  "summary": "The amud supports Levi with a baraita and then tests the previous Mishnah against statements of Rava and Rav Huna bar Chiyya. It cites the baraita in which Rabbi Yehuda HaNasi asked Rabbi Yosei and Rabbi Shimon about which day's examination is enough. A new Mishnah on a zav or zava who checked only on the first and seventh days is then analyzed, with Rabbi Eliezer, Rabbi Yehoshua and Rabbi Akiva disagreeing, and a related question begins that continues on 69a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "וכן תני לוי במתניתא",
+      "en": "Levi taught a baraita supporting his view: if she found blood on the seventh morning and skipped the twilight check, then after days, whether she checked and found blood or clean, she is a doubtful zava.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לימא תהוי תיובתא דרבא",
+      "en": "The Mishnah says she makes things impure for twenty-four hours; does this refute Rava, who says she does not do so during the days of ziva? The Gemara says Rava would explain it refers to the bride who saw blood in her father's house, since the days of purity intervening might have made her seem like a new menstruant.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אם יש לה וסת נימא תהוי תיובתא",
+      "en": "The line that her time is enough if she has a fixed cycle seems to refute Rav Huna bar Chiyya, who said a woman cannot fix a cycle in the days of ziva; he answers his rule only means one occurrence uproots such a cycle.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלמלי ידיה מונחות בעיניה כל בין השמשות יפה אתה אומר",
+      "en": "Baraita: the Sages tell Rabbi Yehuda that his rule would be sound only if she kept her hand in place all through twilight; otherwise, if he doubts her after she removes her hand, an earlier check should not help either.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שאלתי את רבי יוסי ורבי שמעון כשהיו מהלכים בדרך",
+      "en": "Rabbi Yehuda HaNasi asked Rabbi Yosei and Rabbi Shimon about the woman who checked on the seventh morning and found blood later; they said she is presumed pure, and the same for the sixth through second days.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בראשון לא שאלתי וטעיתי שלא שאלתי",
+      "en": "Rabbi Yehuda HaNasi says he erred by not asking about the first day, since once she checked and the blood has stopped it is considered stopped even then; he had first thought the open spring made the first day different.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הזב והזבה שבדקו עצמן ביום ראשון",
+      "en": "Mishnah: a zav or zava who checked clean on the first and seventh days but not between; Rabbi Eliezer says they are presumed pure, Rabbi Yehoshua only those two days count, Rabbi Akiva only the seventh.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אתה מונה בסירוגין",
+      "en": "Rabbi Eliezer tells Rabbi Yehoshua he is counting at intervals, while the Torah says 'after' all the days, so no impurity may come between them.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "ואתה אי אתה מודה בזב שראה קרי",
+      "en": "Rabbi Yehoshua answers from a zav who had an emission and a nazirite who walked under overhanging boughs, who count at intervals; Rabbi Eliezer replies that the Torah limited those cases and one will not confuse them with a zava who definitely bled.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "נראין דברי רבי אליעזר מדברי רבי יהושע",
+      "en": "Rabbi Yosei and Rabbi Shimon: Rabbi Eliezer's view seems better than Rabbi Yehoshua's, and Rabbi Akiva's better than all, but the halakha follows Rabbi Eliezer.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו הזב והזבה שבדקו עצמן יום ראשון ויום שמיני",
+      "en": "A new dilemma: a zav or zava who checked on the first day and the eighth day, and not between; the question continues on 69a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Zav or zava who checked only on days one and seven",
+    "cols": ["Rabbi Eliezer", "Rabbi Yehoshua", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Status", "cells": ["Presumed pure", "Only days one and seven count", "Only day seven counts"] },
+      { "label": "Days still to count", "cells": ["None", "Five more", "Six more"] }
+    ],
+    "ruling": ["The halakha follows him, per Rabbi Yosei and Rabbi Shimon", "Not accepted", "Not accepted"]
+  }
+}

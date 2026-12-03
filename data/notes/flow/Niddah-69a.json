@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 69a",
+  "summary": "The Gemara asks how Rabbi Eliezer's rule works when the check was on the first and eighth days, where Rav and Rabbi Chanina differ, and then discusses a zava who is found clean on her third day, with Rav Sheshet objecting. It then looks at the forgetful woman who does not know her days, including the nine, eleven and fifteen immersions of the baraita and Rava's remark that its last ruling is illogical. The explanation of the fifteen immersions continues on 69b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "לרבי אליעזר מהו תחלתן וסופן בעינן",
+      "en": "For Rabbi Eliezer, if a zav or zava checked on days one and eight, do we need both the start and the end of the seven days, or is the start enough?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רב היא היא תחלתן אף על פי שאין סופן",
+      "en": "Rav: the start alone suffices, as with days one and seven; Rabbi Chanina: both the start and the end are needed, and here the end is missing.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ושוין בזב ובזבה שבדקו עצמן יום ראשון ויום שמיני",
+      "en": "A baraita says all agree that with checks on days one and eight only the eighth day counts; this seems to contradict Rav if the 'all' includes Rabbi Eliezer.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לא רבי יהושע ורבי עקיבא",
+      "en": "Answer: those who agree are Rabbi Yehoshua and Rabbi Akiva, while Rabbi Eliezer would count the first seven days.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "זבה שהפרישה בטהרה בשלישי שלה סופרתו למנין שבעה נקיים",
+      "en": "Rav: a zava who checked and was clean on her third day counts that day among her seven clean days; the Gemara corrects 'menstruant' to 'zava', since a menstruant has no clean-day count to make.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רב ככותאי אמרה לשמעתיה",
+      "en": "Rav Sheshet asks if this follows the Samaritans, who count the day she stops as one of the seven.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כי קאמר רב לבר משלישי",
+      "en": "Rav Yirmeya bar Abba: Rav meant apart from the third day, applying where she did not check again until the seventh; this teaches that a check at the end suffices even without one at the start.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי יוסי ברבי חנינא טועה",
+      "en": "Ravin reports an objection about a forgetful woman who comes before the court: since she immerses only at night in the first week and not during the day, it seems the seven days must be counted before the court. The Gemara answers that this follows Rabbi Akiva, who requires that, unlike Rav's view.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "טועה שאמרה יום אחד טמא ראיתי מטבילין אותה תשע טבילות",
+      "en": "Baraita: a forgetful woman who says she saw blood one day immerses nine times, seven for menstruation and two for ziva; if she says twilight, eleven times, which Rav Yirmeya of Difti explains as eight and three when she arrives at twilight.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "לא ראיתי כל עיקר מטבילין אותה חמש עשרה טבילות",
+      "en": "If she says she saw nothing at all, the baraita has her immerse fifteen times; Rava calls this illogical.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "אתרמי להו יתמא בר ארמלתא",
+      "en": "Rava likens it to the law of Galachei, where one with an ox shepherded one day and one without two days; an orphan there slaughtered the oxen and gave those without an ox two hides, applying the same reasoning.",
+      "refTo": 10
+    },
+    {
+      "type": "a",
+      "he": "ראיתי ואיני יודע כמה ראיתי",
+      "en": "Reinterpretation: the fifteen are for a woman who says she saw blood but does not know how long or whether in menstruation or ziva days; if she comes by day she gets seven immersions for menstruation, and the rest continue on 69b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

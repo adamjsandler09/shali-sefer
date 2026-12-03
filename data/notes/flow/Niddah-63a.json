@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 63a",
+  "summary": "After finishing the Reish Lakish and Rabbi Yochanan dispute, the Gemara explains the Mishnah's cleansers in detail: what tasteless saliva is, how beans and fermented urine are prepared, how many rubbings, and what happens if the substances were applied in the wrong order. It then begins a new Mishnah on a woman with a fixed cycle tied to physical sensations, and the question about the sensation of discharge continues into 63b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אם הקפיד עליו אין אי לא לא",
+      "en": "Conclusion of the dispute: for Rabbi Yochanan, absorbed liquid that could emerge renders the item impure only if the owner is particular about it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שלא טעם כלום מבערב",
+      "en": "Tasteless saliva is saliva of one who tasted nothing since the evening; Rava says this still allows eating after nightfall, but excludes someone who rose early and ate.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ישן כל היום אין זה רוק תפל",
+      "en": "Rabbi Yochanan requires passing midnight asleep, but a baraita says one who was awake all night qualifies and one who slept all day does not; the Gemara answers that the baraita means dozing, between sleep and waking.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "השכים ושנה פרקו אין זה רוק תפל",
+      "en": "One who rose early and recited his portion of study aloud has no tasteless saliva; Rabbi Elazar says this applies once he has spoken most of his normal three hours of speech.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רוק תפל צריך שיהא עם כל אחד ואחד",
+      "en": "Does the bean liquid support Reish Lakish, who says saliva must be mixed with each substance? The Gemara answers no: the heat of the mouth might be what helps the beans.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רבי יהודה אומר מי גריסין רותח",
+      "en": "Rabbi Yehuda says the bean liquid must be boiling, and the word 'over' means before salt is added, as 'over' means going ahead, proved from verses about Ahimaaz, Jacob and Micah.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כמה חימוצן שלשה ימים",
+      "en": "Urine ferments for three days; Rabbi Yochanan says each measure of the Sages about stains needs a further measure, since urine varies by age, sex, covering and season.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמטויי ואתויי חד או דלמא אמטויי ואתויי תרתי",
+      "en": "Rabbi Yirmeya asks whether the rubbing back and forth counts as one rubbing or two; this is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הקדים שניים לראשונים",
+      "en": "If the second set of substances was applied before the first, one baraita says the second set counts and another says the first set counts; Abaye reconciles them, since in both the substances applied second count.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל אשה שיש לה וסת דיה שעתה",
+      "en": "New Mishnah: a woman with a fixed cycle tied to sensations such as yawning, sneezing, abdominal pain, discharge or shivering is impure only from her moment; three times makes it a fixed cycle.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "תנינא חדא זימנא כל אשה שיש לה וסת",
+      "en": "This was already taught earlier; the answer is that the earlier Mishnah concerns a cycle of days, and this one a cycle of bodily sensations.",
+      "refTo": 10
+    },
+    {
+      "type": "q",
+      "he": "שופעת הא שפעה ואזלא",
+      "en": "How can discharge be a sign of onset if flow is itself the menstruation? Ulla, son of Rav Ilai, begins to answer, and the answer continues on 63b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

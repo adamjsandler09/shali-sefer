@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 62a",
+  "summary": "Finishing the Mishnah on testing an unknown stain with seven cleansing substances, the Gemara identifies several of the substances and then asks what happens if the stain only comes out with a different cleanser, or only on a second round of washing. Rabbi Zeira limits the second-round leniency to pure items handled before the repeat wash, and the explanation of his reason carries into 62b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הטבילו ועשה על גביו טהרות",
+      "en": "Mishnah: if a garment with an unknown stain was immersed, pure items were handled with it, and the seven substances failed to remove the stain, it is a dye and the items stay pure; if the stain disappeared or faded, it is blood and the items are impure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וצריך לכסכס שלש פעמים לכל אחד ואחד",
+      "en": "Mishnah: each substance must be rubbed three times, in the listed order, one at a time; applying them out of order or all together achieves nothing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נתר אלכסנדרית ולא נתר אנטפטרית",
+      "en": "Gemara begins identifying the seven: the natron must be the Alexandrian kind, not the inferior kind from Antipatris.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והתניא הבורית והאהל",
+      "en": "Rav Yehuda says borit is the ice plant, but a baraita lists borit and ice plant separately, so Rav Yehuda's identification is challenged and borit is then proposed to be sulfur.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מי אית ליה שביעית",
+      "en": "A baraita lists borit among plants subject to the laws of the Sabbatical Year, and sulfur has no root, so borit cannot be sulfur after all; it must be a second type of ice plant.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר שמואל שאלתינהו לנחותי ימא",
+      "en": "Cimolian earth is identified by Rav Yehuda with a plant-like earth called 'pull out, stick in', and Shmuel reports from sailors that potash is found inside pearl shells and removed with an iron skewer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולא עבר צפון ועבר טהרותיו טמאות",
+      "en": "A baraita: if the seven substances did not remove the stain but soap did, the pure items are impure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "צפון צבע נמי מעבר",
+      "en": "Soap removes dye too, so why assume blood? The Gemara explains that the baraita means he used only six of the seven first; had he used the seventh, the stain might have come out, so the items are doubtful and impure.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "שנאן ועבר טהרותיו טהורות",
+      "en": "Another baraita: if the seven substances failed and a second round of the seven removed the stain, the pure items stay pure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא שנו אלא הטהרות שנעשו בין תכבוסת ראשונה לשניה",
+      "en": "Rabbi Zeira: the items stay pure only if handled between the first and second washing; items handled after the second wash are impure, because by repeating the wash he showed he was particular about the stain and it then came out, proving it was blood.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

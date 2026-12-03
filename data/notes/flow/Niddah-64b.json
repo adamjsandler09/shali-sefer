@@ -1,0 +1,88 @@
+{
+  "ref": "Niddah 64b",
+  "summary": "The amud ends perek 9 with the Mishnah comparing women's blood to grapevines, then opens the tenth perek with the Mishnah on how long after first intercourse a bride's blood is attributed to the torn hymen, with Beit Shammai and Beit Hillel disagreeing for a girl, a young woman who has reached the age but not yet menstruated, and one who already saw blood. The Gemara defines when the wound is healed and debates the amora'im on whether daytime relations use up the permitted nights, and Rav's ruling on a grown woman begins an objection that continues on 65a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ונאסר יום עשרים מפני שאורח בזמנו בא",
+      "en": "End of the previous topic: a woman is forbidden on her usual twentieth day, because blood normally comes at its time.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נשים בבתוליהם כגפנים",
+      "en": "Mishnah: virgins' blood at first intercourse varies like vines, some red, some black, some plentiful, some scant; Rabbi Yehuda says every vine has wine, and one without is a dry vine.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דור קטוע",
+      "en": "Gemara: the dry vine means a cut-off generation; blood is good for a woman as leaven is for dough, and Rabbi Meir says plentiful blood means plentiful children.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים נותנין לה ארבע לילות",
+      "en": "Perek 10 Mishnah: for a girl too young to menstruate who marries, Beit Shammai give four nights to attribute blood to the torn hymen; Beit Hillel say until the wound heals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הגיע זמנה לראות וניסת",
+      "en": "For a girl old enough but not yet menstruating, Beit Shammai give the first night, Beit Hillel until Shabbat ends; if she already saw blood in her father's house, Beit Shammai allow only the intercourse that fulfills the mitzvah, Beit Hillel the whole night.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ואפילו ראתה",
+      "en": "Rav Nachman bar Yitzchak: the first clause covers a girl even if she saw blood before, as the later clause distinguishes seeing from not seeing; a baraita says the same.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "עד כמה אמר רב יהודה אמר רב כל זמן שנוחרת",
+      "en": "How long until the wound heals? Rav says as long as she is 'nochares'; Shmuel says he does not know that, but rather as long as saliva appears in her mouth from the intercourse.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "עומדת ורואה יושבת ואינה רואה",
+      "en": "Rav explained to Rav Shmuel bar Yitzchak: if she sees blood standing but not sitting, or on the ground but not on cushions, the wound has not healed; if she sees it and doesn't see it in the same circumstances, it has healed.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "שימשה בימים רב אמר לא הפסידה לילות",
+      "en": "If she had relations during the days too, Rav says she has not lost her nights, as the Mishnah says until the end of Shabbat; Levi says she has, since 'four nights' means four periods, and the Shabbat clause shows first intercourse is allowed even on Shabbat.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "בעל ולא מצא דם וחזר ובעל",
+      "en": "If a husband found no blood and then found blood on a later intercourse, Rabbi Chanina says she is impure; Rabbi Asi says pure, since Shmuel could have relations without drawing blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בוגרת נותנין לה לילה הראשון",
+      "en": "Rav: a grown woman, if she did not see blood, gets the whole first night; if she saw blood, only the mitzvah intercourse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מעשה ונתן לה רבי",
+      "en": "Objection from a baraita about Rabbi Yehuda HaNasi giving a bride four nights within twelve months; the Gemara starts to ask what case that could be, and the discussion continues on 65a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "How long blood is blamed on the torn hymen",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Girl too young to menstruate", "cells": ["Four nights", "Until the wound heals"] },
+      { "label": "Old enough, not yet menstruating", "cells": ["The first night", "Until end of Shabbat (four nights)"] },
+      { "label": "Already saw blood at her father's house", "cells": ["Only the mitzvah intercourse", "The whole night"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

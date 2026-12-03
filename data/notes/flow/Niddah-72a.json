@@ -1,0 +1,88 @@
+{
+  "ref": "Niddah 72a",
+  "summary": "Beit Hillel's side of the Mishnah is given: a woman who saw blood on the eleventh day and immersed that evening is exempt from a sin offering, while one who sees blood within the eleven days is liable. The Gemara cites a baraita with Beit Shammai and Beit Hillel debating the difference between the cases, and then Rav Huna's ruling about rabbinic impurity on the twelfth day is challenged by Rav Yosef, Rav Kahana and Abaye. A Mishnah from Zavim is begun and continues on 72b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ובית הלל אומרים פטורים מן הקרבן",
+      "en": "Beit Hillel: a woman who saw blood on the eleventh day, immersed that evening and had relations transmits lying-and-sitting impurity but is exempt from a sin offering, since the twelfth day cannot join her flow into ziva.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טבלה ביום שלאחריו ושמשה את ביתה ואחר כך ראתה",
+      "en": "If she immersed on the twelfth day, had relations and then saw blood, Beit Shammai make them impure by rabbinic decree but exempt from the offering; Beit Hillel call the husband a glutton but impose nothing.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הרי זה תרבות רעה ומגען ובעילתן תלויין",
+      "en": "Both agree that if she sees blood within the eleven days and immerses the next evening, the lying-and-sitting impurity and sin offering apply; if she waited part of the clean day, relations are wayward and their status hangs on whether she then bleeds.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ושוין בטבילת לילה לזבה שאינה טבילה",
+      "en": "Baraita: both agree a night immersion of a zava is invalid, and they differ only about the eleventh day itself.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא יום אחד עשר מיום תוך אחד עשר",
+      "en": "Beit Shammai: if you equate the eleventh day for impurity, equate it for the offering too; Beit Hillel: the day after a day within the eleven joins with it as ziva, but the day after the eleventh does not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "השוו מדותיכם",
+      "en": "Beit Shammai demand consistency; Beit Hillel reply that they were stringent for impurity but will not become lenient by allowing an unneeded animal into the Temple court.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ועוד מדבריכם אתם נושכין",
+      "en": "Beit Hillel add that Beit Shammai are inconsistent too, since in their own twelfth-day case they impose impurity but no offering, and conclude both sides apply a rule to be stringent only.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "משכבה ומושבה שבשני בית שמאי מטמאין",
+      "en": "Rav Huna: on the second day, Beit Shammai make her lying and sitting items impure even if she immersed and saw no blood, since had she seen blood they would be impure by Torah law.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי קא משמע לן תנינא טבלה יום שלאחריו",
+      "en": "Rav Yosef: the Mishnah already says this; Rav Kahana answers that the Mishnah's case was where she saw blood and so differs.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "וכי ראתה מאי הוי ראייה דנדה היא",
+      "en": "Rav Yosef replies that a sighting on the twelfth day is a menstrual sighting, so it is no different from not seeing.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "רב כהנא הכי קא קשיא ליה",
+      "en": "Abaye explains Rav Kahana: where she saw blood we can decree a menstrual sighting because of a zava's, but where she saw nothing there is nothing to decree.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "הרואה ראייה אחת של זוב",
+      "en": "Abaye also cites the Mishnah in Zavim on a man with one sighting, where Beit Shammai treat him like a woman keeping a clean day and Beit Hillel like a man with an emission; the discussion continues on 72b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Woman who bled on day eleven, immersed at night and had relations",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Lying and sitting impurity", "cells": ["Yes", "Yes"] },
+      { "label": "Liable to a sin offering", "cells": ["Yes", "No"] },
+      { "label": "Immersed on day twelve, then bled", "cells": ["Impure by rabbinic decree, no offering", "No decree (husband is a glutton)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

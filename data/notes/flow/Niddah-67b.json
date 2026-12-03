@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 67b",
+  "summary": "The amud finishes the law of a tied hair, then explains that by Torah law an interposition matters only when it covers most of the body and the woman is particular about it, with rabbinic decrees beyond that. It turns to when a menstruant must immerse, only at night by Rav's final view because of a daughter following her example, with local exceptions, and why immersing on the seventh day is forbidden. It ends with how far ahead of immersion she may wash her hair, and a story about washing and immersing on the same night continues on 68a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלש אינן חוצצות שתים איני יודע",
+      "en": "Continuing the tied-hair ruling: three knotted hairs do not interpose, two are uncertain, and Rabbi Yochanan holds only a single hair interposes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דבר תורה רובו המקפיד עליו חוצץ",
+      "en": "Rabbi Yitzchak: by Torah law an interposition counts only if it covers most of the body and she is particular about it; the Sages added a decree for most of the body without her being particular, and for a minority she is particular about.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולגזור נמי על מיעוטו שאינו מקפיד",
+      "en": "Why not also decree against a minority she is not particular about? Because that would be a decree to protect a decree.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "נדה בזמנה אינה טובלת אלא בלילה",
+      "en": "Rav: a menstruant immerses only at night when it is her proper time, and day or night otherwise; Rabbi Yochanan says always at night, so her daughter will not immerse in the daytime of the seventh day.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואף רב הדר ביה",
+      "en": "Rav also retracted: whether at her time or not, she immerses only at night because of the daughter's imitation.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אתקין רב אידי בנרש למטבל ביומא דתמניא משום אריותא",
+      "en": "Sages in particular places permitted daytime immersion on the eighth day for safety: Rav Idi against lions, Rav Acha bar Yaakov against thieves, Rav Yehuda for cold, and Rava against the gatekeepers.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ליטבלינהו ביממא דשביעאה",
+      "en": "Rav Pappa asks why women should not immerse on the daytime of the seventh day, since all are now treated as doubtful zavot.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אחר מעשה תטהר",
+      "en": "Rava and Abaye: Rabbi Shimon reads 'afterward she shall be pure' as allowing immersion after the counting, but the Sages forbade it lest she have relations and then bleed, causing karet.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אשה חופפת באחד בשבת וטובלת בשלישי בשבת",
+      "en": "Rav Huna: a woman may wash her hair on Sunday and immerse on Monday, Tuesday or Wednesday night, as happens when Shabbat or holidays intervene.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כולהו אמרינן שכן לא אמרינן",
+      "en": "Rav Chisda: those cases are allowed but cannot prove an ordinary week, since where possible she must wash close to immersing; Rav Yeimar accepts the proof except the Rosh Hashana case, and Mareimar rules like Rav Chisda and Rav Yeimar's explanation.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "אשה מהו שתחוף בלילה ותטבול בלילה",
+      "en": "May a woman wash her hair and immerse on the same night? Mar Zutra forbids it because she will be rushed, and Rav Chinana of Sura permits.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אבא מרי ריש גלותא",
+      "en": "Rav Adda cites a story of the Exilarch's wife who quarreled with her husband and did not want to immerse; Rav Nachman bar Yitzchak went to appease her, and the story continues on 68a.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

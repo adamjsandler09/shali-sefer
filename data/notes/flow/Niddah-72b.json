@@ -1,0 +1,81 @@
+{
+  "ref": "Niddah 72b",
+  "summary": "Abaye finishes explaining Rav Kahana's difficulty with Rav Huna using the baraita on a zav's single sighting, then the Gemara explains why the Mishnah's closing clause follows only Beit Hillel. It then turns to the tenth day of the eleven days of ziva, where Rabbi Yochanan and Reish Lakish differ on whether it needs a day of observation, linked to the tradition from Sinai about the eleven days. A baraita deriving the eleven days from a verse begins and continues on 73a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "המסיט את הראייה בית שמאי אומרים תולין ובית הלל מטהרין",
+      "en": "Baraita: for one who moves a zav's first sighting, and for lying and sitting items between the sightings, Beit Shammai leave the status in doubt and Beit Hillel call them pure.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלמא שומרת יום כנגד יום לבית שמאי תולין",
+      "en": "Since Beit Shammai compare the zav to a woman keeping a clean day and leave it in doubt, this seems to contradict Rav Huna, who says she is definitely impure by decree.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אלא אימא כבועל שומרת יום כנגד יום",
+      "en": "Answer: the comparison is to one who has relations with such a woman, and that person is impure only if she bleeds; unlike her, he does not often see blood, so the Sages made no decree on him.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ומאי שנא משכב ומושב דמטמיא ליה ומאי שנא בועל",
+      "en": "Why does she render lying and sitting items impure but not the man? Because she often sits and lies on them, whereas relations are rare.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מגען ובעילתן תלויין מאי לאו דברי הכל היא",
+      "en": "The Mishnah's last line says that their contact and relations are in doubt; if all agree to it, it contradicts Rav Huna's view of Beit Shammai.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "וכי לזו אתם קורין תרבות רעה",
+      "en": "Answer: that line is only Beit Hillel's, as Rabbi Yehuda's baraita addresses Beit Hillel, asking if they call this wayward conduct when the man only meant to have relations with a woman keeping a clean day.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "עשירי כתשיעי מה תשיעי בעי שימור",
+      "en": "Rabbi Yochanan: a woman who bled on the tenth day needs a day of observation, like the ninth, because the eleventh day is still within the days of ziva.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עשירי כאחד עשר מה אחד עשר לא בעי שימור",
+      "en": "Reish Lakish: the tenth is like the eleventh and needs no observation, since bleeding on the eleventh and twelfth cannot make three consecutive days of ziva.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אחד עשר יום שבין נדה לנדה הלכה למשה מסיני",
+      "en": "Some teach the dispute on Rabbi Elazar ben Azarya's statement to Rabbi Akiva that the half-log of oil, quarter-log of wine and the eleven days between menstruations are traditions from Sinai.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "מאי הלכה רבי יוחנן אמר הלכת אחד עשר",
+      "en": "What is the tradition? Rabbi Yochanan: one rule about the eleventh day, which alone needs no observation; Reish Lakish: two rules, that the eleventh needs none and also does not count as observation for the tenth.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "הני הלכות נינהו הני קראי נינהו",
+      "en": "Are these traditions? They come from verses, as a baraita asks whether one who sees blood three days at the start of menstruation becomes a zava; the baraita continues on 73a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Bleeding on the tenth day of the eleven",
+    "cols": ["Rabbi Yochanan", "Reish Lakish"],
+    "rows": [
+      { "label": "Needs a day of observation", "cells": ["Yes, like the ninth", "No, like the eleventh"] },
+      { "label": "What the Sinai tradition covers", "cells": ["One rule on the eleventh day", "Two rules about the eleventh"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

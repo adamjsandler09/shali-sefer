@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 63b",
+  "summary": "The Gemara finishes explaining the Mishnah's sensation-based cycle: how a flow of impure blood counts, what 'and the like' adds, and how many times a woman must see blood to fix a cycle, with Shmuel's statement tied to Rabban Gamliel. Then a new Mishnah gives the status of pure items handled during a cycle, where Rabbi Yosei and Rabbi Yehuda differ on cycles of specific days and hours. Rava rules like Rabbi Yehuda, and the Mishnah's rules about changing a fixed day begin and continue into 64a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בשופעת דם טמא מתוך דם טהור",
+      "en": "Answer about the discharge sensation: it is a flow of impure red blood that begins within a flow of pure, non-red blood.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכן כיוצא בהן לאתויי מאי",
+      "en": "What does 'and the like' add? Rabba bar Ulla: a woman whose head or limbs feel heavy, who trembles, or who belches constantly.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרי אמרו לימים שנים לוסתות אחת",
+      "en": "Shmuel: for a cycle of days two occurrences fix it, for the listed sensations one occurrence, and for unlisted sensations three occurrences.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אכלה שום וראתה ואכלה בצלים וראתה",
+      "en": "Rav Yosef says the unlisted ones are the heavy-head signs, but Abaye answers that the Mishnah already covers those; the unlisted ones are triggers such as eating garlic, onions or pepper, which fix a cycle only after three times.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אמר רב יוסף לא שמיע לי הא שמעתא",
+      "en": "Rav Yosef says he never heard Shmuel's rule, but Abaye reminds him that he taught it on the Mishnah about changing from the fifteenth to the twentieth day, saying it is the view of Rabban Gamliel, who follows Rabban Shimon ben Gamliel, while the Sages say once is enough.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "היתה למודה להיות רואה בתחלת הוסתות",
+      "en": "Mishnah: a woman accustomed to see blood at the start of her sensation makes pure items impure throughout it; if at the end, items handled during it are pure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אף ימים ושעות וסתות",
+      "en": "Rabbi Yosei: specific days and hours also fix a cycle, so a woman who always saw blood at sunrise is forbidden only then; Rabbi Yehuda says the entire day is hers.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אסורה לשמש כל שש שעות ראשונות",
+      "en": "Baraita: for a woman who sees blood in the sixth hour of the twentieth day, Rabbi Yehuda forbids all of the first six hours; Rabbi Yosei permits until then, and after the sixth hour permits from minchah time.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "רבי יהודה אומר כל הלילה שלה",
+      "en": "A baraita says Rabbi Yehuda lets her have the entire night, against the Mishnah that forbids the preceding night; the answer is that one case is for a woman who sees at the start of the day, the other at the end of the night.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אמר רבא הלכה כרבי יהודה",
+      "en": "Rava rules like Rabbi Yehuda, yet Rava also derives from a verse that one must separate near the cycle for one twelve-hour period; the Gemara concludes the two statements agree and are both needed, one for relations with her husband and one to fix the period at a single span.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "היתה למודה להיות רואה יום חמשה עשר",
+      "en": "Mishnah: a woman who always saw blood on the fifteenth and shifted to the twentieth is forbidden on both days, even after two shifts.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שינתה שלש פעמים ליום עשרים הותר חמשה עשר",
+      "en": "After three times on the twentieth, the fifteenth becomes permitted and the twentieth is her fixed day; a woman fixes a cycle by three times and loses it only after three times of displacement.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Cycle fixed to a day and hour",
+    "cols": ["Rabbi Yehuda", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Before her hour on the day", "cells": ["Forbidden", "Permitted until her hour"] },
+      { "label": "After her hour passes with no blood", "cells": ["Forbidden for the whole day", "Permitted from minchah time"] }
+    ],
+    "ruling": ["Rava: the halakha follows Rabbi Yehuda", "Not the accepted view per Rava"]
+  }
+}

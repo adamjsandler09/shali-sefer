@@ -1,0 +1,67 @@
+{
+  "ref": "Niddah 65a",
+  "summary": "The Gemara works to find a case in which Rabbi Yehuda HaNasi could have given a bride four nights within twelve months, dividing them between her minor, young-woman and grown-woman stages. It settles that he gave one night as a minor and three as a young woman, relates how Minyamin Saksana misapplied Rav's ruling, and then returns to the Mishnah's bride who already saw blood, where Rabban Shimon ben Gamliel defines the 'complete period' as a night and half a day. A contradiction about preparing a winepress in purity is begun and runs into 65b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "עד שתחיה המכה תנן",
+      "en": "If Rabbi Yehuda HaNasi gave all four nights while she was a minor, he should have given more, since the Mishnah says until the wound heals.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נערות שנים עשר חדש מי איכא",
+      "en": "Nor can all four nights be in her young-woman stage, because Shmuel says that stage lasts only six months, neither less nor more.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הגיע זמנה לראות תחת בעלה מהו",
+      "en": "Two and two fails too: Rav told Rav Chinana bar Shelamya that all relations while she is a minor count as one, so two nights as a minor cannot be given.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אחת בימי קטנות ושתים בימי נערות ואחת בימי בגרות",
+      "en": "One night each as minor, two as young woman and one as grown woman works only if a grown woman usually gets more than one night, and Rav says she gets only the mitzvah intercourse after seeing blood.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "לעולם דיהיב לה אחת בימי קטנות ושלש בימי נערות",
+      "en": "Resolution: one night as a minor and three as a young woman, since every two months of her husband's absence count as one period, giving three over the six months.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מנימין סקסנאה הוה שקיל ואזיל לאתריה דשמואל",
+      "en": "Minyamin Saksana set out to Shmuel's town, planning to permit a woman who had already seen blood a whole night, thinking Rav does not distinguish between her and one who has not seen blood.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קדים שכיב באורחא",
+      "en": "He died on the way, and Shmuel cited 'No mishap shall befall the righteous', meaning a wrong ruling should not come out of the words of the righteous.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כיון שנתקו שניו של אדם נתמעטו מזונותיו",
+      "en": "Rav Chinana in the name of Rav, as an aside: once a person's teeth are gone, his food is reduced, as the verse about 'cleanness of teeth' and lack of bread says.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ראתה ועודה בבית אביה בית הלל אומרים כל הלילה שלה",
+      "en": "Baraita on the bride who saw blood at her father's house: Beit Hillel give her a complete period, which Rabban Shimon ben Gamliel explains as a night and half a day.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומי בעינן כולי האי",
+      "en": "Do we really need such a long period? A baraita on making one's winepress and olive press pure is brought as a contradiction, and it continues on 65b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

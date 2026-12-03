@@ -1,0 +1,87 @@
+{
+  "ref": "Niddah 66a",
+  "summary": "The amud finishes the baraita on a woman who bleeds from intercourse, giving her self-examination, the cases where blood is blamed on a wound, and Rabbi Yehuda HaNasi's dispute with Rabban Shimon ben Gamliel about wound blood from the source. Several stories follow about curing such bleeding, and then Rabbi Yehuda HaNasi's ruling for women in the fields and Rabbi Zeira's custom of seven clean days for any drop. It ends with Rava's rulings about a miscarriage and a woman who accepted a marriage proposal, and a new Rava statement begins that continues on 66b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ניסת לאחר וראתה דם מחמת תשמיש",
+      "en": "Continuing the baraita: after marrying another man, she may have relations three times despite bleeding, and after a third bleeding with the second husband she must either divorce again or, in the second text, examine herself.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כיצד בודקת את עצמה מביאה שפופרת",
+      "en": "The examination uses a tube holding a brush with a cloth on its tip; blood on the cloth means it comes from the uterus and she is impure, none means it comes from the sides and she is pure.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ואם יש לה מכה באותו מקום תולה במכתה",
+      "en": "If she has a wound there, or a fixed cycle, she attributes the blood to it, unless the wound's blood looks different from what she sees; Rabbi Yehuda HaNasi says she is believed to claim she has a wound.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "רבן שמעון בן גמליאל אומר דם מכה הבא מן המקור טמא",
+      "en": "Rabban Shimon ben Gamliel says wound blood from the source is impure, but 'our Sages' testified that it is pure.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו אמר עולא מקור מקומו טמא איכא בינייהו",
+      "en": "What separates them? Ulla says whether the place of the uterus itself is impure, so that even wound blood passing through it becomes impure.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אפסודי מפסדא לה",
+      "en": "Won't a tube injure her? Shmuel says it is a lead tube with its mouth folded inward so it does not scratch.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ותבדוק עצמה בביאה שלישית של בעל הראשון",
+      "en": "Reish Lakish asks why she does not examine after the third time with her first husband; Rabbi Yochanan says not all are alike. He similarly explains why she examines only after three times with a later husband.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "זיל בעתה",
+      "en": "Rabbi Yehuda HaNasi had Abdon frighten a woman, and a clot of blood fell out and she was cured; Shmuel did the same with another woman, but nothing came out, so he ruled she is filled with blood and cannot be cured.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמא דימת עיריך עלתה ביך",
+      "en": "A woman who saw blood after each immersion came to Rabbi Yochanan, who suggested the gossip or evil eye of neighboring women and told her to immerse at the river; others say he told her to tell her friends so they would pray for her. She was healed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "התקין רבי בשדות ראתה יום אחד",
+      "en": "Rabbi Yehuda HaNasi decreed that women in the fields who see blood one day count six days after it, two days count six after, and three days count seven clean days.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בנות ישראל החמירו על עצמן שאפילו רואות טפת דם כחרדל",
+      "en": "Rabbi Zeira: Jewish women took on the stringency of sitting seven clean days even for a mustard-seed drop of blood; Rava applies seven clean days to a miscarriage after two days of labor, and Rava tells Rav Pappa that this is a law, not just a custom.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "תבעוה לינשא ונתפייסה צריכה שתשב שבעה נקיים",
+      "en": "Rava: a woman who accepted a marriage proposal must sit seven clean days, as excitement might cause bleeding; Ravina delayed his son's wedding a week for this, for a minor as well as an adult. A further Rava statement begins on 66b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Wound blood from the uterus",
+    "cols": ["Rabbi Yehuda HaNasi's Sages", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Blood of a wound that comes through the source", "cells": ["Pure", "Impure"] },
+      { "label": "Basis (Ulla)", "cells": ["Only blood that originates in the uterus is impure", "The place of the uterus makes blood impure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

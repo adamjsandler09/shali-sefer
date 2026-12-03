@@ -1,0 +1,68 @@
+{
+  "ref": "Niddah 70a",
+  "summary": "Rabbi Yehoshua ben Chinana answers the Alexandrians' second question, that the daughter of a remarried divorcee is not disqualified, and then their third, about two lepers whose offerings were mixed up and one of whom died. His solution of giving up his property and bringing a poor man's bird offering is challenged, and Shmuel's limiting of it is questioned by Rav Sheshet according to Rabbi Yehuda and Rabbi Shimon. A baraita of Rabbi Shimon on bringing an uncertain guilt offering begins and continues on 70b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "היא תועבה ואין בניה תועבין",
+      "en": "Answer to the second question: from the verse about remarrying a divorcee, she is an abomination but her children are not, so a daughter of such a marriage may marry a priest.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שני מצורעין שנתערבו קרבנותיהן זה בזה",
+      "en": "Third question: two lepers' offerings got mixed, one man's offering was sacrificed, and then one died; the survivor cannot bring the remaining animal for a dead man or bring a second sin offering that might duplicate the first.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כותב נכסיו לאחרים והוי עני",
+      "en": "Rabbi Yehoshua: he gives his property to others in writing to become poor, and brings the bird sin offering of a poor leper, which can be brought for a doubt.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והאיכא אשם אמר שמואל כשקרב אשמו",
+      "en": "But he also owes a guilt offering, which is an animal; Shmuel says Rabbi Yehoshua meant that his guilt offering was already sacrificed.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "גברא רבה כשמואל לימא כי האי מילתא",
+      "en": "Rav Sheshet doubts Shmuel said this: if it follows Rabbi Yehuda, who says the guilt offering fixes his status, a man who sacrificed an animal guilt offering while wealthy cannot later bring a poor man's bird sin offering.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מצורע שהביא קרבן עני והעשיר",
+      "en": "Mishnah in Nega'im: for a leper whose wealth changed, Rabbi Shimon follows the sin offering, Rabbi Yehuda the guilt offering, and Rabbi Eliezer ben Yaakov the birds.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ואי כרבי שמעון דאמר חטאת קבעה",
+      "en": "If it follows Rabbi Shimon, whom the sin offering fixes, Shmuel's limit is unnecessary, since even if the guilt offering was not yet sacrificed he could bring another animal with a stipulation.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "למחרת מביא אשמו ולוגו עמו",
+      "en": "Rabbi Shimon's baraita: on the eighth day he brings his guilt offering and log of oil, stands at the Gate of Nicanor, and stipulates that if he was a leper this is his guilt offering, and if not it is a voluntary peace offering.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ואותו אשם טעון",
+      "en": "The baraita continues about the requirements of that doubtful guilt offering, and continues on 70b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "A leper whose wealth changed",
+    "cols": ["Rabbi Shimon", "Rabbi Yehuda", "Rabbi Eliezer ben Yaakov"],
+    "rows": [
+      { "label": "Which offering fixes his status", "cells": ["The sin offering", "The guilt offering", "The bird offerings"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

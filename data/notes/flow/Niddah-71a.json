@@ -1,0 +1,79 @@
+{
+  "ref": "Niddah 71a",
+  "summary": "Rabbi Yehoshua's answer about having sons ends with marrying fittingly, sanctifying oneself in intimacy, and praying, and a verse about the reward of the womb is explained. The Gemara then asks why Beit Shammai treat all dead women as menstruants and all dead men as zavim, rejecting fear of the Angel of Death and settling on the honor of the living. A new Mishnah on the blood that comes out of a dead woman begins with Rabbi Yehuda's dispute and 'blood of submission', which continues on 71b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמרו הרבה עשו כן ולא הועילו",
+      "en": "To have sons, Rabbi Yehoshua says marry a fit woman and act modestly in intimacy; they reply it did not help, so he says pray to the One to whom sons belong, and the Gemara says prayer alone is not enough either.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שכר פרי הבטן",
+      "en": "Rabbi Chama son of Rabbi Chanina: the reward for men who hold back so that their wives emit seed first is the fruit of the womb, sons.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמייהו דבית שמאי",
+      "en": "Why do Beit Shammai say every dead woman is a menstruant? Perhaps like Esther's fright 'vatitchalchal', that the Angel of Death's terror causes bleeding.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והאנן תנן שחרדה מסלקת את הדמים",
+      "en": "But we learned that anxiety stops the flow; answer: slow worry stops it, sudden fear loosens it.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "בית שמאי אומרים כל האנשים מתים זבין",
+      "en": "If fear were the reason, Beit Shammai would also call every dead man a zav, yet a zav's discharge must come from his own body without outside cause, so this reason fails.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "בראשונה היו מטבילין כלים על גבי נדות מתות",
+      "en": "The true reason: formerly only the utensils of women who died menstruating were immersed and living menstruants were embarrassed, so the Sages instituted it for all women, and likewise for all men, out of respect for the living.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "האשה שמתה ויצאה ממנה רביעית דם",
+      "en": "New Mishnah: if a quarter-log of blood came from a woman after she died, it imparts impurity as a menstrual stain and, being a quarter-log, also imparts it in a tent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אינה מטמאה משום כתם מפני שנעקר משמתה",
+      "en": "Rabbi Yehuda: it does not impart stain impurity because it was displaced after death, but he agrees for a woman who died while on the birthstool; Rabbi Yosei says that case does not impart impurity in a tent.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מכלל דתנא קמא סבר אף על גב דנעקר דם משמתה",
+      "en": "Does the first Tanna hold even blood displaced after death imparts stain impurity? Rabbi Ze'eiri says the real difference is whether the uterus itself makes impure what passes through.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "דם תבוסה איכא בינייהו",
+      "en": "Rabbi Yehuda and Rabbi Yosei differ over blood of submission, a mixture of blood from before and after death, which Rabbi Yehuda says imparts impurity in a tent.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "איזהו דם תבוסה פירש רבי אלעזר ברבי יהודה",
+      "en": "Baraita definitions: Rabbi Elazar son of Rabbi Yehuda explains it as blood of a slain person that is uncertain; the Sages treat that as ordinary uncertain impurity, and instead define it as a quarter-log flowing over death where one cannot tell which part came when.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר הרוג שיצא ממנו רביעית דם",
+      "en": "Rabbi Yehuda: for a slain man lying on a bed whose blood drips into a hole, the blood is impure because a drop of death is mixed in; the Sages say pure, and their reason continues on 71b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": null
+}

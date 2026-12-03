@@ -1,0 +1,70 @@
+{
+  "ref": "Niddah 62b",
+  "summary": "Rabbi Abba questions whether purity can depend on the owner's being particular about a stain, and Rav Ashi proves it with Rabbi Hiyya's baraita. This leads to the dispute of Reish Lakish and Rabbi Yochanan about whether absorbed impure liquid that could be washed out already makes an item impure. Rav Pappa limits the dispute to liquid that can come out but the owner does not mind, and the discussion of that dispute continues on 63a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מידי בקפידא תליא מילתא",
+      "en": "Rabbi Abba asks Rav Ashi: does purity depend on whether the owner is particular? If items handled between the washings are pure, those handled after should be pure too.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דם הנדה ודאי מעביר עליו שבעה סמנין ומבטלו",
+      "en": "Rav Ashi proves it from Rabbi Hiyya: even blood that is surely a menstruant's can be treated with the seven substances and so nullified, which shows that purity depends on being particular about the stain.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חרסין שנשתמש בהן זב",
+      "en": "A Mishnah in Kelim: a pot used by a zav that absorbed liquids and fell into an oven that was then heated makes the oven impure, since the liquid will eventually come out.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא משקין קלים",
+      "en": "Reish Lakish: that rule applies only to lesser liquids; greater liquids, like a zav's urine, impart impurity even if the oven was not heated. Rabbi Yochanan: for all liquids the oven becomes impure only if heated.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רבי יוחנן לריש לקיש הטבילו ועשה",
+      "en": "Rabbi Yochanan objects from the stain Mishnah: blood absorbed so that it does not come out is no impurity. Reish Lakish replies that stains are impure only by rabbinic law, so they cannot be compared, and he dismisses Rabbi Hiyya's baraita because Rabbi Yehuda HaNasi's Mishnah did not teach it.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "רביעית דם שנבלע בבית הבית טמא",
+      "en": "Rabbi Yochanan objects from a Mishnah in Oholot: a quarter-log of corpse blood absorbed in a house makes it impure, but in a garment it counts only if washing would bring out a quarter-log. Rav Kahana answers that this blood is impure only rabbinically, so the case is a leniency.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "כל הבלוע שאינו יכול לצאת טהור",
+      "en": "Reish Lakish objects from the same Mishnah: absorbed liquid that cannot come out is pure, implying that if it can come out it is impure even if it has not.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כל היכא דאין יכול לצאת ולא הקפיד עליו",
+      "en": "Rav Pappa: if the liquid cannot come out and the owner does not mind, all agree it is pure; if it can come out and he does mind, all agree it is impure.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כי פליגי דיכול לצאת ולא הקפיד עליו",
+      "en": "They disagree only where it can come out but he is not particular: Reish Lakish holds it is impure since it can emerge, while Rabbi Yochanan holds it depends on his being particular, as the next amud states.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Absorbed impure liquid",
+    "cols": ["Reish Lakish", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Can come out, owner not particular", "cells": ["Impure", "Pure"] },
+      { "label": "Can come out, owner particular", "cells": ["Impure", "Impure"] },
+      { "label": "Cannot come out, owner not particular", "cells": ["Pure", "Pure"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}
