@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 8b",
+  "summary": "Rava defends his view that use under strain is not use against a baraita about an eiruv placed in a pit, and proves it with the Mishnah about a swamp that the public passes through. The Gemara then asks what kind of threshold the baraita on 6a describes, rejecting a public, private or karmelit threshold and settling on a place smaller than four by four handbreadths. It ends as it asks whether the baraita's ruling refutes Rava, which continues on 9a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "נתכוון לשבות ברשות הרבים, והניח עירובו בבור",
+      "en": "The baraita: one who made his Shabbat base in the public domain and placed his eiruv in a pit within ten of ground level has a valid eiruv, but one placed lower has none.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "היכי דמי? אילימא בבור דאית ביה עשרה",
+      "en": "If it means a ten-deep pit, it would not matter whether the eiruv was higher or lower, since it is private all the way up.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אלמא תשמיש על ידי הדחק שמיה תשמיש",
+      "en": "So it must mean a pit of under ten handbreadths, which shows that use under strain counts as use, against Rava.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הוא ועירובו בכרמלית",
+      "en": "Rava answers sometimes that both he and the eiruv are in a karmelit, and the baraita calls it 'public' only because it is not private.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "כל דבר שהוא משום שבות, לא גזרו עליו בין השמשות",
+      "en": "Or he is in the public domain and the eiruv in a karmelit, following Rabbi Yehuda HaNasi that a rabbinic prohibition is not applied at twilight, when the eiruv takes effect.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אם היה רקק מים ורשות הרבים מהלכת בו",
+      "en": "Rava insists his answers are genuine and proves it from a Mishnah saying a swamp under ten handbreadths deep that the public walks through is public domain for throwing.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הילוך על ידי הדחק שמיה הילוך",
+      "en": "The Mishnah's repeated 'swamp' covers summer and winter, and its repeated 'public passes through' shows that walking under strain is walking while use under strain is not use.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "האי זירזא דקני, רמא וזקפיה",
+      "en": "Rav Yehuda: one who stands a bundle of reeds up and throws it down repeatedly is not liable for carrying it until he lifts it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "האי אסקופה מאי",
+      "en": "The baraita allowed one on a threshold to take from the homeowner or from the poor person; the Gemara asks what kind of threshold this is.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אסקופת רשות היחיד — נוטל מן העני",
+      "en": "It cannot be a public threshold, since he takes from the homeowner, nor a private one, since he takes from the poor person, nor a karmelit, since that is forbidden by the Rabbis.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "אסקופה מקום פטור בעלמא הוא — כגון דלית ביה ארבעה על ארבעה",
+      "en": "It must be an exempt place smaller than four by four handbreadths, like Rabbi Yochanan's rule that people from both domains may rest their loads there as long as they do not exchange objects.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "לימא תיהוי תיובתא דרבא",
+      "en": "The Gemara asks whether the ruling that all three are exempt refutes Rava's statement about carrying across four cubits; Rava's reply begins as the amud ends.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

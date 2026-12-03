@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 10a",
+  "summary": "The Gemara finishes Abaye's question about the evening prayer, then turns to how to pray: dress for it, and do not hurry away from Torah study to do it. It discusses when a trial counts as begun and how long judges sit, quoting a baraita on the hours for eating. The amud ends with whether one may pray in a bathhouse, tested against a baraita on the rooms of a bathhouse and continuing on 10b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "התם לא שכיחא שכרות, הכא שכיחא שכרות",
+      "en": "Why the Rabbis made one stop eating for the evening prayer but not for minchah: drunkenness is common at night, and the evening prayer, with a time lasting all night, makes people careless. Rav Sheshet asks whether tying a belt is a burden, and the answer is that one must be dressed to greet God, as the verse says.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבא בר רב הונא רמי פוזמקי ומצלי",
+      "en": "Rava bar Rav Huna dressed well to pray, but Rava and Rav Kahana, in hard times, threw off their cloak and clasped their hands like a slave before his master.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבא חזייה לרב המנונא דקא מאריך בצלותיה",
+      "en": "Rava criticized Rav Hamnuna for a long prayer, forsaking eternal life for temporal life, while Rabbi Zeira applied a verse to Rabbi Yirmeya for hurrying away from study to pray.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאימתי התחלת דין",
+      "en": "When does a trial count as begun, from when the judges wrap themselves in their cloaks or from when the litigants begin to plead? The two views depend on whether the court was already sitting.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב אמי ורב אסי הוו יתבי וגרסי ביני עמודי",
+      "en": "Rav Ami and Rav Asi studied between the pillars and called out for anyone needing judgment, and a baraita taught Rav Chisda that a judge who judges truly even for an hour is like a partner in Creation.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עד מתי יושבין בדין",
+      "en": "How long do judges sit? Rav Sheshet says until mealtime, proved from a verse about ministers eating in strength and not drunkenness.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "שעה ראשונה — מאכל לודים. שניה — מאכל לסטים",
+      "en": "A baraita assigns the hours of the morning to those who eat then, the first to cannibals, the second to robbers, the third to heirs, the fourth to workers, and the fifth to everyone.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "איני?! והאמר רב פפא רביעית זמן סעודה לכל אדם",
+      "en": "Rav Pappa says the fourth hour is everyone's meal, so the baraita is corrected: fourth for all, fifth for workers, sixth for scholars, and after that it is like throwing a stone into a barrel unless he ate something earlier.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מתפלל אדם תפלתו בבית המרחץ",
+      "en": "Rav Adda bar Ahava says a person may pray in a bathhouse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מקום שבני אדם עומדין לבושין — יש שם מקרא ותפלה",
+      "en": "A baraita divides a bathhouse into rooms: where people stand dressed, one may pray and wear tefillin; where they stand dressed and undressed, one may greet but not pray; where they are naked, one may not greet, pray or wear tefillin.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "במרחץ שאין בו אדם",
+      "en": "Rav Adda spoke of a bathhouse with no people, but Rabbi Yosei bar Chanina says even an empty bathhouse and bathroom are forbidden.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "והא מבעא בעא ליה רבינא: הזמינו לבית הכסא מהו",
+      "en": "Rav Adda then says he meant a new bathhouse; the Gemara asks about Ravina's unresolved question whether merely designating a place as a bathroom matters, which continues on 10b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "When a trial begins",
+    "cols": ["Rabbi Yirmeya or Rabbi Yona (one view)", "The other view"],
+    "rows": [
+      { "label": "Starting point of the trial", "cells": ["When the judges wrap themselves", "When the litigants begin to plead"] },
+      { "label": "Case it applies to", "cells": ["Court not already sitting", "Court already sitting"] }
+    ],
+    "ruling": ["Both fit their own case", "Both fit their own case"]
+  }
+}

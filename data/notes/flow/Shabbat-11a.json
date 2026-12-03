@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 11a",
+  "summary": "The amud finishes Rav's teaching about Sodom and Zoar and gives further sayings of Rav (via Rava bar Mechasya) on synagogues, rulers, illness and fasting for a bad dream. It then returns to the Mishnah's rule on stopping for Shema and prayer, and finishes the Mishnah of the previous section. It opens a new Mishnah on rabbinic decrees to prevent carrying on Shabbat, such as the tailor with his needle, and begins a related Mishnah in Eiruvin about drinking, which continues on 11b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עשרים ושש, דכתיב: שתים עשרה שנה עבדו את כדרלעומר",
+      "en": "Zoar was settled twenty-six years before it was judged and Sodom longer, since the years of servitude and rebellion under Chedorlaomer were not years of calm.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל עיר שגגותיה גבוהין מבית הכנסת לסוף חרבה",
+      "en": "Rav: a city whose roofs are higher than its synagogue will end up destroyed, though poles and towers do not matter; Rav Ashi says Mata Mechasya was destroyed anyway, but for other sins.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תחת ישמעאל ולא תחת נכרי",
+      "en": "Rav: better under Ishmael than under another gentile, better a gentile than a Persian priest, better him than a Torah scholar, and better a Torah scholar than an orphan or a widow.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל חולי, ולא חולי מעים",
+      "en": "Rav: better any illness than a stomach illness, any pain than heart pain, any ache than a headache, and any evil than an evil wife.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מספיקים לכתוב חללה של רשות",
+      "en": "Rav: if the seas were ink and all people scribes, they could not write all the affairs of government, as the verse says the heart of kings is unsearchable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יפה תענית לחלום כאש לנעורת",
+      "en": "Rav: a fast is as good for a bad dream as fire is for flax, Rav Chisda says it must be on that same day, and Rav Yosef says even on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב יהושע בריה דרב אידי איקלע לבי רב אשי",
+      "en": "Rav Yehoshua son of Rav Idi refused food at Rav Ashi's house, saying he was fasting over a dream, which cannot be postponed.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "הא תנא ליה רישא אין מפסיקין",
+      "en": "Why does the Mishnah repeat that they do not stop for prayer? Because the second clause speaks of Torah study, where a baraita says they stop for Shema but not prayer, and Rabbi Yochanan says that is only for scholars like Rabbi Shimon bar Yochai whose Torah is their craft.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כשם שאין מפסיקין לתפלה, כך אין מפסיקין לקריאת שמע",
+      "en": "Another baraita says they do not stop even for Shema, but that was about those working on the intercalation of the year, which Rabbi Elazar son of Rabbi Tzadok said they did not stop for in Yavne.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לא יצא החייט במחטו סמוך לחשכה",
+      "en": "Mishnah: near nightfall on Friday the tailor may not go out with his needle, the scribe with his quill, nor may one check clothes for lice or read by lamplight; the attendant may see where the children read but not read himself, and a zav may not eat with a zava.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יעמוד אדם ברשות היחיד וישתה ברשות הרבים",
+      "en": "Gemara: the Mishnah in Eiruvin forbids standing in one domain and drinking from the other, lest he carry the cup across, unless he puts his head and most of his body in the place of the drink.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

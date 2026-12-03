@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 4b",
+  "summary": "The Gemara challenges Rabba's claim that the Mishnah follows Rabbi Akiva, since Rabba himself was unsure why Rabbi Akiva and the Rabbis disagree, and replies that he later resolved it. It then asks whether lifting also needs no minimum surface, and Rav Yosef says the Mishnah follows Rabbi Yehuda HaNasi. The Gemara tests two of his rulings and rejects the first, and the second is challenged by a statement of Rav and Shmuel continuing on 5a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ובתוך עשרה פליגי? והא מיבעיא בעי לה רבה",
+      "en": "Rabba had himself been unsure whether Rabbi Akiva and the Rabbis disagree about an object passing below ten handbreadths (over whether it is at rest) or above ten (over whether throwing is learned from passing).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בתר דאיבעיא הדר איפשיטא ליה",
+      "en": "After raising the question, Rabba later resolved that Rabbi Akiva holds a flying object is considered at rest.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ודילמא הנחה הוא דלא בעיא, הא עקירה בעיא",
+      "en": "That only shows placing needs no four by four surface; perhaps lifting still does.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רב יוסף: הא מני? — רבי היא",
+      "en": "Rav Yosef instead says that the Mishnah follows Rabbi Yehuda HaNasi.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "זרק ונח על גבי זיז כל שהוא",
+      "en": "The Gemara asks whether he means the baraita in which Rabbi Yehuda HaNasi makes one liable for a throw landing on a tiny projection, where the Rabbis exempt.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "שדי נופו בתר עיקרו",
+      "en": "Abaye: that baraita speaks of a tree in a private domain whose branches lean over the public one, and Rabbi Yehuda HaNasi says the branches follow the trunk; so it proves nothing about a small surface.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "זרק מרשות הרבים לרשות הרבים ורשות היחיד באמצע",
+      "en": "Rather he means the baraita in which Rabbi Yehuda HaNasi makes one liable for throwing from one public domain to another across a private one, where the Rabbis exempt.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מחייב היה רבי שתים: אחת משום הוצאה, ואחת משום הכנסה",
+      "en": "Shmuel says Rabbi Yehuda HaNasi makes him liable twice, once for carrying in and once for carrying out, without needing a four by four surface for either lifting or placing.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הא איתמר עלה, רב ושמואל דאמרי תרווייהו",
+      "en": "The Gemara objects that this ruling was already limited by something both Rav and Shmuel said, which continues on 5a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Throwing between two public domains across a private one",
+    "cols": ["Rabbi Yehuda HaNasi", "The Rabbis"],
+    "rows": [
+      { "label": "Liability", "cells": ["Liable, two sin-offerings (carrying in and out)", "Exempt"] },
+      { "label": "Need for a four by four surface (per Shmuel)", "cells": ["Not needed", "Not stated"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

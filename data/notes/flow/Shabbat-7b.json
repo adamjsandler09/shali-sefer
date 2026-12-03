@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 7b",
+  "summary": "The Gemara settles that Shmuel's point was that a karmelit does not extend above ten handbreadths, and that the Rabbis were lenient about it in two ways. It discusses Rav's ruling on a low house, then Abaye and Rava's dispute about the holes of a public domain, which Rava tests against Abaye with a Mishnah about throwing at a wall. It then asks whether Rav Chisda's rule about a tall stick follows Rabbi Yehuda HaNasi, which continues on 8a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא כרמלית, דאין כרמלית למעלה מעשרה",
+      "en": "Shmuel's remark could not mean private or public domains end at ten, because those are already established, so it means a karmelit does not extend above ten handbreadths.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואקילו בה רבנן מקולי רשות היחיד ומקולי רשות הרבים",
+      "en": "The Rabbis made a karmelit lenient in two ways: like a private domain it needs a four-handbreadth area, and like a public domain it stops at ten handbreadths.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "בית שאין תוכו עשרה וקרויו משלימו לעשרה",
+      "en": "Rav: in a house whose height reaches ten only with its roofing, one may carry on all of the roof, but inside only four cubits.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואם חקק בו ארבעה על ארבעה והשלימו לעשרה",
+      "en": "Abaye: if one digs out a four by four space in the floor so that it reaches ten high, the whole house becomes private, since holes of a private domain are like it.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "לדידך דאמרת חורי רשות הרבים כרשות הרבים דמו",
+      "en": "Rava asks Abaye why the karmelit corner next to the public domain is not then like the public holes; Abaye answers that the corner is inconvenient to use while holes are convenient.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מאי כזורק בארץ? והא לא נח",
+      "en": "A Mishnah says an object thrown onto a wall below ten handbreadths is like one thrown to the ground, and one asks how it counts if it did not rest on the wall.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בדבילה שמינה שנו",
+      "en": "Rabbi Yochanan says the Mishnah speaks of a sticky fig cake, but if public holes are like the public domain, why not say the object landed in a hole?",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "זימנין משני לה, בכותל דלית ביה חור",
+      "en": "Abaye answers sometimes that a stone would bounce out of a hole, and sometimes that the wall has no hole, since otherwise the above-ten case would not be 'like the air'.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "חוקקין להשלים. ורבנן סברי אין חוקקין להשלים",
+      "en": "Even a small hole might count if one 'carves out to complete' as Rabbi Meir holds, so the Gemara concludes that the Mishnah speaks of a wall with no hole at all.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "לימא רב חסדא דאמר כרבי",
+      "en": "Back to Rav Chisda, who says an object landing on a stick a hundred cubits high is liable because the private domain reaches the sky: is that like Rabbi Yehuda HaNasi, who requires no minimum surface?",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Holes in the public domain",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "Holes of a private domain", "cells": ["Like a private domain", "Like a private domain"] },
+      { "label": "Holes of the public domain", "cells": ["Like the public domain", "Not like the public domain"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

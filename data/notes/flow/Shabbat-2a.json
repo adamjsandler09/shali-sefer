@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 2a",
+  "summary": "The masechet opens with the Mishnah's eight cases of carrying between a public and a private domain, split by who does the act: a poor person outside and a homeowner inside. Where one person does the whole lifting and placing he is liable, and where the act is split between two people both are exempt. The Gemara begins by comparing this 'two that are four' wording with a similar phrase in tractate Shevuot, and the comparison continues on 2b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יציאות השבת, שתים שהן ארבע בפנים",
+      "en": "Mishnah: the acts of carrying on Shabbat are two basic acts that become four cases as seen from inside a private domain, and two that become four as seen from outside.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "העני עומד בחוץ, ובעל הבית בפנים",
+      "en": "If the poor person outside reaches into the house and places an object in the homeowner's hand, or takes one from his hand and brings it out, the poor person did the whole act and is liable while the homeowner is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פשט בעל הבית את ידו לחוץ ונתן לתוך ידו של עני",
+      "en": "If instead the homeowner reaches out and places an object in the poor person's hand, or takes one from his hand and brings it in, the homeowner is liable and the poor person is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פשט העני את ידו לפנים ונטל בעל הבית מתוכה",
+      "en": "If the poor person's hand is inside and the homeowner takes the object from it, or puts one in and the poor person carries it out, the act was shared by two people and both are exempt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פשט בעל הבית את ידו לחוץ ונטל העני מתוכה",
+      "en": "The mirror cases, where the homeowner's hand is outside and the poor person takes from it or places in it and the homeowner brings it in, are likewise shared acts and both are exempt.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "גמ׳ תנן התם: שבועות, שתים שהן ארבע",
+      "en": "Gemara: the Mishnah in Shevuot uses the same pattern for oaths, two (to do or not to do something in the future) that become four when the Torah adds oaths about the past.",
+      "refTo": 1
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 3a",
+  "summary": "Continuing Rav Mattana's challenge from 2b, the Gemara explains that the Mishnah counts only the cases that could lead to a sin-offering, and it asks why two people who together carry are exempt. Rabbi Yehuda HaNasi derives from a verse that one is liable only for doing the whole act. The amud ends with Rav's question to him about a person who carries a load on his own back, which is answered on 3b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בבא דרישא, פטור ומותר לא קתני",
+      "en": "Continuing the answer to Rav Mattana: in the first part of the Mishnah the people did nothing wrong at all, so those cases are left out, and the real difficulty is the second part, where they are exempt but it is forbidden by the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מי איכא בכולי שבת פטור ומותר",
+      "en": "The Gemara pauses: is there anything on Shabbat that is exempt and permitted? Shmuel said that all Shabbat exemptions are forbidden except three, trapping a deer, trapping a snake, and draining an abscess.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כי איצטריך ליה לשמואל, פטורי דקא עביד מעשה",
+      "en": "Shmuel needed to name those three because they involve a real act; there are many exemptions with no act performed, and these are fully permitted.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "פטורי דאתי בהו לידי חיוב חטאת קא חשיב",
+      "en": "Back to the twelve cases: the Mishnah counts only the exempt acts, such as lifting an object, that could lead to a sin-offering if he went on, and not those like merely putting it down.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שניהן פטורין, והא אתעבידא מלאכה מבינייהו",
+      "en": "Why are both exempt in the shared cases when a forbidden labor was completed between them?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מעם הארץ בעשותה",
+      "en": "Rabbi Yehuda HaNasi: the verse 'when he does it' means the one who does all of it, so an individual is liable but two who share the act are exempt; Rabbi Chiyya bar Gamda reports the same teaching.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רב מרבי: הטעינו חבירו אוכלין ומשקין",
+      "en": "Rav asks Rabbi Yehuda HaNasi: if someone is loaded by another with food on his back and walks out to the public domain, is moving his body like lifting the object?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "גופו נייח, ידו לא נייח",
+      "en": "He is liable, unlike the case of an object placed in a hand, because the body stays at rest in its place while a hand is not fixed in place.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

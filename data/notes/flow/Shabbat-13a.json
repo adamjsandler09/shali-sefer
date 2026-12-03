@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 13a",
+  "summary": "The Gemara finishes the Mishnah's rule about the attendant and children reading, then turns to the Mishnah's second decree, that a zav may not eat with a zava, to prevent habituation to sin. It uses this to ask whether a menstruating wife may sleep beside her husband while both are clothed, which it decides by a verse, though Rabbi Pedat and Ulla's conduct raise problems. The amud ends as a baraita begins a story about a scholar who died young, finishing on 13b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "התינוקות של בית רבן היו מסדרין פרשיות וקורין לאור הנר",
+      "en": "A Tosefta says Rabban Shimon ben Gamliel's pupils read by lamplight; the Gemara answers that this was only the heads of the sections, or that children are afraid of their teacher and will not touch the lamp.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יאכל הטהור עם הטמאה",
+      "en": "The Mishnah says a zav may not eat with a zava even though both are impure, and Rabbi Shimon ben Elazar says this shows how widespread purity was in Israel; so too a careful zav may not eat with a zav who is an am ha'aretz.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וכי מרגילו אצלו מאי הוי",
+      "en": "What is the harm in his becoming used to him? Abaye says he might feed him untithed food, while Rava says most am ha'aretz tithe, so the worry is that he will feed him impure food in his days of purity.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "נדה מהו שתישן עם בעלה היא בבגדה והוא בבגדו",
+      "en": "May a menstruating woman sleep next to her husband, each wearing clothes? Rav Yosef brings the fowl and cheese Mishnah, where Beit Hillel forbid even putting them together.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שאני התם דליכא דיעות",
+      "en": "The Gemara rejects that proof because one person at a table has only one mind to remember the prohibition, whereas a couple has two.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "שני אכסניים אוכלין על שלחן אחד, זה אוכל בשר וזה אוכל גבינה",
+      "en": "Rabban Shimon ben Gamliel lets two guests eat meat and cheese at one table, but the Gemara says this holds only for strangers; for a couple there are two minds and also an obvious change from the norm, so it is not comparable.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "לא יאכל הזב עם הזבה משום הרגל עבירה",
+      "en": "Another attempt, the zav and zava who may not eat together, fails because there is no noticeable change there.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מקיש אשה נדה לאשת רעהו",
+      "en": "A baraita on a verse in Ezekiel compares a niddah to a neighbor's wife: just as contact with the latter is forbidden even when both are clothed, so too with a wife in niddah, which answers the question.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "לא אסרה תורה אלא קורבה של גלוי עריות בלבד",
+      "en": "This disagrees with Rabbi Pedat, who says the Torah forbids only intimacy that is actual forbidden relations.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "עולא כי הוי אתי מבי רב הוה מנשק להו לאחוותיה",
+      "en": "Ulla used to kiss his sisters on their hands or chests when he came from the study hall, yet he also taught that any closeness is forbidden, like warning a nazirite not even to approach a vineyard.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מעשה בתלמיד אחד ששנה הרבה, וקרא הרבה",
+      "en": "A baraita from the school of Eliyahu begins a story of a diligent scholar who died at half his days, and his widow went to synagogues asking why the Torah's promise of long life failed him.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Why a pious zav may not eat with an am ha'aretz zav",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      { "label": "The Rabbis' concern", "cells": ["He will feed him untithed food", "He will grow close and feed him impure food when pure"] },
+      { "label": "Do most am ha'aretz tithe?", "cells": ["Not stated", "Yes, most do"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 6b",
+  "summary": "The Gemara finishes explaining why the baraita calls a private domain and a public domain 'full-fledged': each word rules out an opinion of Rabbi Yehuda about domains made by posts and about wells. It then deals with the baraita's penalties, including Rav's hidden scroll about the forty-less-one labors, and with whether a valley is a private domain or a karmelit. The amud closes as Rav Ashi begins an opinion on the valley, which continues on 7a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לחי מכאן, ולחי מכאן, או קורה מכאן וקורה מכאן",
+      "en": "Rabbi Yehuda says a man with two houses facing each other across the public domain may set up posts or beams at the ends and carry in between, but the Rabbis say a public domain cannot be made private that way.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואמאי קרו ליה גמורה",
+      "en": "Why does the baraita call the private domain full-fledged? So that we do not think the Rabbis agree with Rabbi Yehuda about throwing there, even though they reject carrying there.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר מר: זו היא רשות הרבים. למעוטי מאי",
+      "en": "'This is the public domain' excludes another ruling of Rabbi Yehuda: he says a public road passing through posts set around pilgrims' wells must be moved aside, while the Rabbis say it need not be.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "איידי דתנא רישא גמורה, תנא נמי סיפא גמורה",
+      "en": "The word 'full-fledged' for the public domain is just for matching the first clause.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ולחשוב נמי מדבר",
+      "en": "Another baraita lists the desert as a public domain, and Abaye answers that this was when Israel lived in the desert, but not now.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "בשוגג חייב חטאת, פשיטא",
+      "en": "Why does the baraita mention the sin-offering for the unwitting, since it is obvious? The point is mainly to teach the intentional case of karet and stoning.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מצאתי מגלת סתרים בי רבי חייא",
+      "en": "Even that is obvious, but it matches Rav's hidden scroll in which Isi ben Yehuda says the primary labors are forty-less-one and one is liable for only one.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "איני? והתנן: אבות מלאכות ארבעים חסר אחת",
+      "en": "That cannot mean one sin-offering for all, since Rabbi Yochanan said the number teaches liability for each labor done in one lapse of awareness.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "אלא אימא: אינו חייב על אחת מהן",
+      "en": "The scroll means he is not liable on one of them, an unspecified one, and carrying out is among the labors that are certainly liable to karet and stoning.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "ובקעה אינו לא כרשות היחיד ולא כרשות הרבים",
+      "en": "The baraita calls a valley a karmelit, but a Mishnah in Teharot calls a valley a private domain for Shabbat in summer and in the rainy season.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר עולא: לעולם כרמלית הויא",
+      "en": "Ulla: it is really a karmelit, and the Mishnah calls it private only to stress that it is not public.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "רב אשי אמר",
+      "en": "Rav Ashi gives a different answer, which continues on 7a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Making a private domain inside a public one",
+    "cols": ["Rabbi Yehuda", "The Rabbis"],
+    "rows": [
+      { "label": "Two houses facing each other, posts or beams at the ends", "cells": ["Carrying between them is permitted", "A public domain cannot be turned private this way"] },
+      { "label": "Public road through posts around pilgrims' wells", "cells": ["Must move the road aside", "Need not move it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

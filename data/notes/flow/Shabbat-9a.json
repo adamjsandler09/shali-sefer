@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 9a",
+  "summary": "Rava's reply to the apparent refutation is completed, and the Gemara returns to the Tosefta's words of Acherim that a threshold counts as inside when the door is open and outside when it is shut. It asks why no side-post is needed, and Rav and Rav Ashi describe special thresholds that avoid this problem. The amud ends with the Tosefta's rule that a threshold ten high and four wide is its own domain, which supports Rabbi Meir's decree about pillars.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "התם לא נח, הכא נח",
+      "en": "Completing Rava's answer: carrying over the airspace of an exempt place is still liable because the object never came to rest there, but on a threshold it did rest, splitting the act in two.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחרים אומרים: אסקופה משמשת שתי רשויות",
+      "en": "Acherim in the Tosefta say a threshold serves two domains, inside when the door is open and outside when it is locked.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואף על גב דלית ליה לחי",
+      "en": "Rav Chama bar Gurya in Rav's name holds a doorway needs a side-post to permit carrying, so why does the Tosefta not mention one?",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "וכי תימא דלית ביה ארבעה על ארבעה",
+      "en": "It cannot be a threshold under four by four, because Rav says even such a doorway needs a side-post.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הכא באיסקופת מבוי עסקינן, חציו מקורה",
+      "en": "Rav Yehuda in Rav's name: it is the threshold of an alley half roofed over, where an open door lets the roof count as a partition, so it counts as inside, and a locked door makes it outside.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "רב אשי אמר: לעולם באיסקופת בית עסקינן",
+      "en": "Rav Ashi: it is a house threshold covered by two narrow beams that join into one when the door is open, but not when it is locked.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "ואם היתה איסקופה גבוהה עשרה ורחבה ארבעה, הרי זו רשות לעצמה",
+      "en": "The baraita adds that a threshold ten high and four wide is its own domain, which supports Rabbi Meir that one may not rest a load on a pillar of that size even inside a private domain.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

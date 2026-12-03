@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 12b",
+  "summary": "The amud finishes the wording of visits to the sick on Shabbat, and teaches that the Divine Presence rests above a sick person. It then discusses how far the decree against reading by lamplight reaches, including two people reading and important people, and whether a servant may check dishes by lamplight. It closes with the Mishnah's exception for the synagogue attendant, continuing on 13a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר: המקום ירחם עליך ועל חולי ישראל",
+      "en": "Rabbi Yehuda says to a sick person on Shabbat: may God have mercy on you and on all the sick of Israel, while Rabbi Yosei says: among the sick of Israel; Rabbi Chanina's rule to pray for a sick person at home among the sick of Israel follows Rabbi Yosei.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בקושי התירו לנחם אבלים ולבקר חולים בשבת",
+      "en": "Rabbi Chanina: the Sages allowed comforting and visiting only with difficulty, and Rabbi Elazar greeted the sick in Aramaic as well as Hebrew, which is allowed because the Divine Presence is with the sick.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ה׳ יסעדנו על ערש דוי",
+      "en": "A verse teaches that God supports the sick, so a visitor sits below the sick person's bed, wrapped in his cloak, and God also feeds the sick.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ולא יקרא לאור הנר. אמר רבה: אפילו גבוה שתי קומות",
+      "en": "Rabba: the ban on reading by lamplight applies even if the lamp is very high, and a baraita forbids one or two to read unless both read the same thing, and Rav Huna says even ten around a bonfire may not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אמר רבא: אם אדם חשוב הוא — מותר",
+      "en": "Rava allows an important person to read, but a baraita tells how Rabbi Yishmael ben Elisha said he would read without adjusting the wick, and then nearly did or did, writing that he would bring a sin-offering; Rabbi Abba says he made himself like an ordinary person in Torah study.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "שמש בודק כוסות וקערות לאור הנר",
+      "en": "One baraita lets a servant examine cups by lamplight and another forbids it; the first is an unsteady servant who will not be strict, or a naphtha lamp, and the second is a steady servant or an oil lamp.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שמש שאינו קבוע בדמשחא מהו",
+      "en": "What of an unsteady servant with an oil lamp? Rav says it is permitted but we do not instruct it publicly, while Rabbi Yirmeya bar Abba says it is permitted and instructed, and he let his own servant do it in Rav Asi's house.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "באמת אמרו החזן כו׳. והאמרת רישא רואה",
+      "en": "The Mishnah lets the attendant see where the children read but not read himself, so the Gemara asks how he may see; Rabba bar Shmuel says he may arrange the beginnings of his readings, which continues on 13a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "An unsteady servant checking dishes by an oil lamp",
+    "cols": ["Rav", "Rabbi Yirmeya bar Abba"],
+    "rows": [
+      { "label": "Is it permitted?", "cells": ["Permitted", "Permitted"] },
+      { "label": "May it be taught publicly?", "cells": ["No", "Yes"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

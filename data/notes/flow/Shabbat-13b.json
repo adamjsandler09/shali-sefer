@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 13b",
+  "summary": "The amud completes the story of the young scholar who died for sleeping beside his wife in her niddah days, and then opens the Mishnah on the eighteen decrees of the upper room of Chananya ben Chizkiya. The Gemara asks about the Mishnah's wording, mentions Chananya's other great deeds (Megillat Taanit and saving the book of Ezekiel), and lists the eighteen items about teruma. It ends by asking who the tanna is who holds that someone who eats impure food disqualifies teruma, which continues on 14a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ולא היה אדם מחזירה דבר",
+      "en": "Eliyahu relates that the widow said her husband did not touch her at all in her niddah days but slept beside her in her clean days, and he answered that God took him because he was not strict with the Torah's ban.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ואלו מן ההלכות שאמרו בעליית חנניה בן חזקיה בן גרון",
+      "en": "Mishnah: these decrees were issued in the upper room of Chananya ben Chizkiya, where the students of Beit Shammai outnumbered those of Beit Hillel, and eighteen decrees were made that day.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלו תנן, או ואלו תנן",
+      "en": "Abaye asks Rav Yosef whether the Mishnah says 'and these' or 'these'; a baraita that ends with 'and these are among the halakhot of the upper room' shows it is 'and these', referring to the earlier decrees.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מי כתב מגילת תענית",
+      "en": "Megillat Taanit, the list of days of rescue, was written by Chananya ben Chizkiya and his group, who cherished the memory of troubles.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אף אנו מחבבין את הצרות, אבל מה נעשה שאם באנו לכתוב",
+      "en": "Rabban Shimon ben Gamliel says we also cherish them, but we could not finish writing them all, and gives other reasons such as that we no longer feel our troubles.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין שוטה נפגע",
+      "en": "Two further reasons are that a crazy person is not hurt and that dead flesh does not feel a knife, with the Gemara refining the latter to flesh that is dead inside a living body.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ברם זכור אותו האיש לטוב וחנניה בן חזקיה שמו",
+      "en": "Rav: without Chananya the book of Ezekiel would have been hidden away for contradicting the Torah; he sat in an upper room with three hundred jugs of oil until he resolved the contradictions.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ושמנה עשר דבר גזרו. מאי נינהו שמנה עשר דבר",
+      "en": "What were the eighteen decrees? A Mishnah lists teruma disqualified by one who eats first or second-degree impure food, drinks impure liquids, immerses in drawn water, a Torah scroll, unwashed hands, a tevul yom, and food or vessels made impure by liquids.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא האוכל אוכל ראשון והאוכל אוכל שני — מפסל פסלי",
+      "en": "Who is the tanna who says one who eats such food disqualifies teruma but does not make it impure? The question continues on 14a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

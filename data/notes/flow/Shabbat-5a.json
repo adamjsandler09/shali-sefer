@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 5a",
+  "summary": "The Gemara keeps looking for the source of the Mishnah's liability for a hand that is smaller than four by four handbreadths. It rejects several proposals (a covered house, Acherim, a basket, Rabbi Yosei's pole) and ends with Rabbi Yochanan's principle that a person's hand counts as a four by four place for himself. It then collects related statements of Rabbi Yochanan, ending with a case of rainwater caught in the hand that runs into 5b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לא מחייב רבי אלא ברשות היחיד מקורה",
+      "en": "Rav and Shmuel: Rabbi Yehuda HaNasi made one liable only in a roofed private domain, where the whole house is treated as full, so a flying object counts as landing on a proper surface.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ברשות הרבים מקורה מי חייב",
+      "en": "That cannot explain the Mishnah, which also covers a public domain, and a roofed public domain is exempt since it does not resemble the banners of the desert.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אחרים אומרים: עמד במקומו וקבל — חייב",
+      "en": "Rabbi Zeira: the Mishnah follows Acherim, who make the thrower liable if the catcher stood still and received the object, which shows no four by four place is needed.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ודילמא הנחה הוא דלא בעינן",
+      "en": "That proves nothing: perhaps only placing needs no such surface, and perhaps the catcher spread out his coat to catch it.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מתניתין, כגון שקבל בטרסקל",
+      "en": "Rabbi Abba: the Mishnah speaks of receiving it in a basket held in the hand, which provides a proper surface, and one must read 'the basket in his hand'.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "לימא דלא כרבי יוסי ברבי יהודה",
+      "en": "But a basket in the public domain would be a private domain, as Rabbi Yosei son of Rabbi Yehuda holds for a basket on a pole, which would make the homeowner's act carrying between two private domains.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "התם למעלה מעשרה, הכא למטה מעשרה",
+      "en": "Even by his view, a basket counts as a private domain only above ten handbreadths, while here it is below ten.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "כגון ששלשל ידו למטה משלשה וקבלה",
+      "en": "Rabbi Abbahu: the Mishnah's hand is lowered within three handbreadths of the ground and counts as part of it, whether the man is bending, standing in a pit, or a dwarf.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ידו של אדם חשובה לו כארבעה על ארבעה",
+      "en": "Rava finds that too strained and says plainly that a person's hand is as significant as four by four handbreadths for him, a principle Rabbi Yochanan also states.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "זרק חפץ ונח בתוך ידו של חבירו — חייב",
+      "en": "Rabbi Yochanan: one who throws an object that lands in another's hand is liable, even though the catcher did not mean to make his hand significant, and if the catcher stood still the thrower is liable but if he moved, exempt.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "זרק חפץ ונעקר הוא ממקומו וחזר וקיבלו",
+      "en": "Rabbi Yochanan asks about a man who throws an object, runs ahead and catches it himself: are two forces in one person like one person or two? This is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכניס ידו לתוך חצר חבירו וקיבל מי גשמים",
+      "en": "Rabbi Yochanan: one who reached into another's courtyard, caught rainwater and brought it out is liable, and the Gemara asks how that counts as lifting from a four by four place, a discussion that runs on into 5b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

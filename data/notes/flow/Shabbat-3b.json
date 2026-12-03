@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 3b",
+  "summary": "Rabbi Chiyya says Rav's question was out of place but Rabbi Yehuda HaNasi answered well, and a baraita confirms that a person laden before Shabbat is liable for carrying out on Shabbat. Abaye then establishes that a hand is neither a public nor a private domain and asks whether it counts as a karmelit, so that one may not pull it back. Two baraitot disagree about this, and a long series of ways to reconcile them runs on into 4a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא אמינא לך, כי קאי רבי בהא מסכתא",
+      "en": "Rabbi Chiyya tells Rav he should not question Rabbi Yehuda HaNasi on a different tractate from the one being studied, but still, the answer given was a good one.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "היה טעון אוכלין ומשקין מבעוד יום",
+      "en": "A baraita supports it: one loaded with food before Shabbat who carries it out after dark is liable, since a body is not like a hand.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ידו של אדם אינה לא כרשות הרבים ולא כרשות היחיד",
+      "en": "Abaye: a person's hand is neither a public nor a private domain, as the Mishnah shows when the poor person's hand and the homeowner's hand each are not counted as the domain of the one who holds it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ידו של אדם, מהו שתעשה ככרמלית",
+      "en": "Abaye asks whether a hand outside counts as a karmelit, so that the Rabbis forbid him to bring it back with the object.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "היתה ידו מלאה פירות והוציאה לחוץ",
+      "en": "Two baraitot disagree about a hand full of fruit extended outside: one forbids bringing it back and one permits it, which might hinge on whether the hand is a karmelit.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כאן, למטה מעשרה. כאן, למעלה מעשרה",
+      "en": "Reconciliation one: everyone treats it as a karmelit, but one baraita speaks of a hand below ten handbreadths and the other above ten.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "מבעוד יום לא קנסוה רבנן, משחשיכה קנסוה רבנן",
+      "en": "Reconciliation two: a hand put out before Shabbat is not penalized, but one put out after dark is.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אדרבה, איפכא מסתברא",
+      "en": "This seems backwards: the Rabbis should be harsher when no sin-offering is at stake, and not penalize one who might drop the object and sin.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "תפשוט דרב ביבי בר אביי",
+      "en": "Since we did not use that logic, Rav Beivai bar Abaye's question, whether one may break a rabbinic law to avoid a Torah sin by pulling bread from an oven, should be answered that he may not; the Gemara accepts this.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כאן בשוגג, כאן במזיד",
+      "en": "Reconciliation three: the baraita that permits speaks of one who put his hand out unwittingly, and the baraita that forbids speaks of one who did so intentionally.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "קנסו שוגג אטו מזיד",
+      "en": "Reconciliation four: both speak of an unwitting act, and they disagree whether the Rabbis penalized an unwitting offender because of an intentional one.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כאן לאותה חצר",
+      "en": "Reconciliation five begins: the permitting baraita speaks of bringing the hand back to the same courtyard, a distinction that continues on 4a.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Bringing a hand back after reaching out",
+    "cols": ["Baraita that forbids", "Baraita that permits"],
+    "rows": [
+      { "label": "Hand full of fruit, may he bring it back in?", "cells": ["No", "Yes"] },
+      { "label": "If they disagree on penalizing the unwitting", "cells": ["Penalized for intentional", "Not penalized"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

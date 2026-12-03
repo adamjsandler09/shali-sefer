@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 11b",
+  "summary": "The Gemara asks whether the drinking rule from Eiruvin also applies to a karmelit, and Abaye and Rava disagree, with Abaye bringing proof from the Mishnah's words 'and so in a wine press' and Rava saying that refers to tithes. Abaye then tries to prove his view from the needle in the tailor's clothing, which leads to a dispute between Rabbi Meir and Rabbi Yehuda about a craftsman carrying out in his usual way. This leads to two baraitot about the zav's pouch; the explanation continues on 12a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "איבעיא להו: כרמלית מאי",
+      "en": "Does the Eiruvin rule against standing in one domain and drinking from another also apply to a karmelit? Abaye says it is the same, while Rava says one does not make a decree on top of a decree.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מאי גת? אי רשות היחיד — תנינא",
+      "en": "Abaye's proof: the Mishnah's addition 'and so in a wine press' cannot mean a private or public domain, which are already taught, so it must be a karmelit.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר: וכן בגת, לענין מעשר",
+      "en": "Rava and Rav Sheshet: the wine press line is about tithes, where drinking from the press has different rules by Rabbi Meir, Rabbi Elazar son of Rabbi Tzadok and the Rabbis.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מאי לאו דתחובה לו בבגדו",
+      "en": "Abaye points to the Mishnah's tailor with his needle, which may mean a needle stuck in his clothing, a case exempt by Torah law, yet forbidden; the Gemara replies that it means a needle held in the hand.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "הא מני? — רבי יהודה היא, דאמר אומן דרך אומנתו, חייב",
+      "en": "A baraita also forbids a needle stuck in clothing, and the Gemara explains that it follows Rabbi Yehuda, who says a craftsman carrying in his craft's way is liable.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ולא נגר בקיסם שבאזנו",
+      "en": "The baraita lists the carpenter's chip, the comber's cord, the weaver's wool, the dyer's sample and the money changer's coin; Rabbi Meir says if they go out they are exempt but it is forbidden, and Rabbi Yehuda says the craftsman is liable and others exempt.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "תני חדא: לא יצא הזב בכיסו",
+      "en": "A baraita says a zav who goes out with his pouch is exempt but it is forbidden, while another says he is liable for a sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא קשיא: הא רבי מאיר, הא רבי יהודה",
+      "en": "Rav Yosef: the first follows Rabbi Meir and the second Rabbi Yehuda.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אימור דשמעת ליה לרבי מאיר במידי דלאו היינו אורחיה",
+      "en": "Abaye objects that Rabbi Meir exempts only an unusual way of carrying, whereas a pouch is carried in its usual way, otherwise he would also exempt a layman who works a piece of wood.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כאן בזב בעל שתי ראיות, כאן בזב בעל שלש ראיות",
+      "en": "Rav Hamnuna: the liable case is a zav with two sightings, who needs the pouch to check for a third, while the exempt case is one with three, who does not need it, except on the day of the third sighting.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והא מיבעי ליה כדי שלא יטנפו כליו",
+      "en": "Doesn't he need the pouch to protect his clothes? Rabbi Zeira says this tanna does not count the saving of filth as a purpose, as in the Mishnah of the bowl on a wall, which continues on 12a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "A craftsman carrying out his tool as usual",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Craftsman who goes out with his tool in his usual manner", "cells": ["Exempt but forbidden", "Liable"] },
+      { "label": "Anyone else who goes out that way", "cells": ["Exempt but forbidden", "Exempt but forbidden"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

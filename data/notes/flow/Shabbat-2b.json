@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 2b",
+  "summary": "The Gemara asks why Shevuot says only 'two that are four' about carrying, while our Mishnah says it for the inside and the outside and also lists exemptions. Rav Pappa answers that this tractate teaches both liabilities and exemptions, and Rav Ashi and Rava explain how 'carrying out' can include carrying in. The amud ends as Rav Mattana asks Abaye how the Mishnah can count only eight cases, which continues on 3a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ידיעות הטומאה, שתים שהן ארבע",
+      "en": "Shevuot uses the same phrase for awareness of impurity and for the signs of leprosy, and also for the acts of carrying on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא הכא דתני",
+      "en": "Why does our Mishnah say 'two that are four' for inside and again for outside, while Shevuot says it once and stops?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "הכא דעיקר שבת הוא, תני אבות ותני תולדות",
+      "en": "Because Shabbat is the main place for these laws, it teaches both the primary acts and their offshoots, while Shevuot teaches only the primary acts.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אבות מאי ניהו? — יציאות, ויציאות תרי הויין",
+      "en": "But the primary acts, the carrying out, are only two, so what are the other two in Shevuot? And it cannot be liabilities versus exemptions, since the leprosy example it parallels is all liabilities.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רב פפא: הכא דעיקר שבת הוא, תני חיובי ופטורי",
+      "en": "Rav Pappa: here, where Shabbat is the main place, the Mishnah teaches cases of liability and of exemption, whereas Shevuot teaches liabilities only.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "חיובי מאי ניהו? — יציאות, יציאות תרתי הויין",
+      "en": "Still, the liabilities are only two acts of carrying out; the answer is two carrying out and two carrying in.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והא יציאות קתני",
+      "en": "But the Mishnah says 'carrying out' and never mentions carrying in.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אמר רב אשי: תנא הכנסה נמי הוצאה קרי לה",
+      "en": "Rav Ashi: the tanna calls carrying in 'carrying out' too, as in the rule about one who carries from one domain to another; Ravina adds that our Mishnah itself shows this, since its first case is carrying in.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "רבא אמר, רשויות קתני",
+      "en": "Rava: the text really says 'the domains of Shabbat are two that are four', so there is no problem at all.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה רב מתנה לאביי: הא תמני הויין",
+      "en": "Rav Mattana asks Abaye: you say eight cases, but counting each person's separate act in the shared cases gives twelve.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "וליטעמיך שיתסרי הויין",
+      "en": "Abaye replies that by that reasoning, counting each giver and receiver in the first cases too, there would be sixteen; Rav Mattana's answer begins as the amud ends.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

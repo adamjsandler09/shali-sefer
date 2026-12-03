@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 12a",
+  "summary": "The Gemara concludes the zav's pouch discussion by settling the two baraitot as the dispute between Rabbi Yehuda and Rabbi Shimon, and then moves to the Mishnah's decrees: going out with tefillin at nightfall, shaking clothes for lice, and reading by lamplight. It decides that the lamp decree applies to both reading and shaking clothes at night, then records a Tosefta dispute between Beit Shammai and Beit Hillel on weekday-type activities and how to speak to a sick person on Shabbat. The latter continues on 12b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "הכא קא בעי ליה להאי כיס לקבולי ביה זיבה",
+      "en": "Continuing Rabbi Zeira's answer: the Gemara rejects his comparison to the bowl on a wall, since the zav does want the pouch to receive the emission, so the contradiction between the baraitot stays.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אביי ורבא דאמרי תרוייהו, לא קשיא: הא רבי יהודה, והא רבי שמעון",
+      "en": "Abaye and Rava: the liable baraita follows Rabbi Yehuda, who holds one is liable for a labor not wanted for itself, and the exempt one follows Rabbi Shimon, who exempts it.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "יוצא אדם בתפילין בערב שבת עם חשיכה",
+      "en": "The school of Rabbi Yishmael: one may go out wearing tefillin at nightfall on Friday, because a person must keep feeling his tefillin, learned from the High Priest's frontplate; and Chananya says one must feel his clothes for forgotten objects.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לא יפלה את כליו ביום שמא יהרוג",
+      "en": "Does the Mishnah forbid checking clothes for lice even by day, lest he kill one (as Rabbi Eliezer holds), or are both this and reading forbidden only at night, lest he adjust the wick?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין פולין לאור הנר ואין קורין לאור הנר",
+      "en": "A baraita from the upper room of Chananya ben Chizkiya says both are forbidden by lamplight, which proves that both decrees are for fear of adjusting the wick.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אפילו להבחין בין בגדו לבגדי אשתו",
+      "en": "Shmuel: even to tell his clothes from his wife's one may not use a lamp, but Rava limits it to the clothes of old women in Mechoza, where the difference is not clear.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפלה את כליו, מולל וזורק, ובלבד שלא יהרוג",
+      "en": "A baraita: one may not remove lice in the public domain out of dignity; one who does so on Shabbat may squeeze and throw but not kill, while Abba Shaul allows only taking and throwing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין הורגין את המאכולת בשבת, דברי בית שמאי",
+      "en": "Beit Shammai forbid killing a louse on Shabbat and Beit Hillel permit it.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אין משדכין את התינוקות לארס",
+      "en": "Beit Shammai also forbid arranging matches, hiring a teacher for a child, comforting mourners and visiting the sick on Shabbat, while Beit Hillel permit them.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "שבת היא מלזעוק, ורפואה קרובה לבא",
+      "en": "One who visits the sick on Shabbat says that it is Shabbat, a day not to cry out, and healing is near; Rabbi Meir adds that Shabbat can bring compassion.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Weekday-type activities on Shabbat",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Killing a louse", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Matchmaking, hiring a teacher for a child", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Comforting mourners, visiting the sick", "cells": ["Forbidden", "Permitted"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

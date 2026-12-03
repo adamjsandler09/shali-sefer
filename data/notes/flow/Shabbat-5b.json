@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 5b",
+  "summary": "The amud settles how rainwater caught in the hand can be 'lifted' from a surface, using Rava's rulings on water, a nut and a floating vessel, and notes a link to the dispute about oil floating on wine. It then gives Rabbi Yochanan's rule that someone who carries a load back and forth all day is not liable until he stops, with Abaye's detail that he must stop to rest. Finally it opens the baraita about carrying from a store through a colonnade, where ben Azzai and the Rabbis disagree, and this continues on 6a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אמאי הופכו על הכתב? הא לא נח",
+      "en": "The Mishnah on the scroll that rolls off a roof allows only turning it over; the Gemara had asked how bringing it back could be lifting if it had not yet rested, and Rava had answered with an inclined wall.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מים מי עבידי דנייחי",
+      "en": "A scroll rests on a slope, but water runs off it, so Rava's answer does not suit the rainwater case.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "כגון שקלט מעל גבי גומא",
+      "en": "Rava: he caught the water over a pit of water, and the point is that water resting on water counts as placed.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מים על גבי מים — היינו הנחתן",
+      "en": "Rava's view is consistent: water on water is at rest, a nut floating on water is not, and he leaves unresolved a nut in a vessel that floats on water.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שמן שצף על גבי יין, מחלוקת רבי יוחנן בן נורי ורבנן",
+      "en": "Oil floating on wine is a similar question, tied to a dispute about whether the two count as connected.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "היה טעון אוכלים ומשקין, ונכנס ויוצא כל היום כולו",
+      "en": "Rabbi Yochanan: one who carries a load in and out of domains all day is not liable until he stops.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "והוא שעמד לפוש",
+      "en": "Abaye: this holds only if he stopped to rest, as in the rule for carrying four cubits, where stopping to rest breaks the carrying but stopping to adjust the load does not.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאי קא משמע לן? — שלא היתה עקירה משעה ראשונה לכך",
+      "en": "The Gemara asks what is new, since Rabbi Yochanan already taught that one who lifted for another purpose is exempt, and answers that two amoraim reported his one principle in different words.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "המוציא מחנות לפלטיא דרך סטיו — חייב",
+      "en": "A baraita: carrying from a store to a plaza through a colonnade is liable, while ben Azzai exempts.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בשלמא בן עזאי, קסבר מהלך כעומד דמי",
+      "en": "Ben Azzai's view is clear, because he holds that walking is like standing and so the object came to rest in the colonnade, but the Gemara asks where we find liability for the Rabbis, who say walking is not like standing.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "אמר רב ספרא אמר רבי אמי אמר רבי יוחנן",
+      "en": "Rav Safra in the name of Rabbi Yochanan begins an answer that this is not an exceptional case, which is completed on 6a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Carrying from a store through a colonnade to a plaza",
+    "cols": ["The Rabbis", "Ben Azzai"],
+    "rows": [
+      { "label": "Liability", "cells": ["Liable", "Exempt"] },
+      { "label": "Is walking like standing?", "cells": ["No", "Yes, so it rests in the colonnade"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

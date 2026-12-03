@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 8a",
+  "summary": "Abaye reconciles Rav Chisda's rule with the baraita about a thrown object landing on a projection by speaking of a tree whose branches lean over the public domain. The amud then gives rulings about a reed barrel thrown into the public domain and about a pillar of nine handbreadths, and asks whether a pit in the public domain follows the same rules, where Rav Yosef and Rava disagree. Rava is challenged from two baraitot, and the second one, about an eiruv in a pit, continues on 8b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ברשות היחיד דכולי עלמא לא פליגי כדרב חסדא",
+      "en": "Abaye: everyone agrees with Rav Chisda inside a private domain, and the baraita's dispute is about a tree in a private domain whose branches lean into the public one; Rabbi Yehuda HaNasi says the branches follow the trunk and the Rabbis disagree.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זרק כוורת לרשות הרבים, גבוהה עשרה ואינה רחבה ששה — חייב",
+      "en": "Abaye: one who throws a reed barrel ten high into the public domain is liable if it is under six wide, since it can be treated as an object, and exempt if it is six wide, since it is its own domain.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אי אפשר לקרומיות של קנה שלא יעלו למעלה מעשרה",
+      "en": "Rava: even under six wide he is exempt, because the reed ends must stick out above ten handbreadths, so part of the barrel never entered the public domain.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "כפאה על פיה, שבעה ומשהו — חייב. שבעה ומחצה — פטור",
+      "en": "If it was thrown mouth down, it is liable at seven and a bit handbreadths high but exempt at seven and a half, because the last three handbreadths count as touching the ground.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מחיצות לתוכן עשויות",
+      "en": "Rav Ashi disagrees and says even seven and a half is liable, since partitions are made to hold what is inside and are not extended downward.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "עמוד תשעה ברשות הרבים ורבים מכתפין עליו",
+      "en": "Ulla: a pillar nine handbreadths high in the public domain, where people rest their loads on it, is public domain, because the crowds make use of it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גומא מאי? אמר ליה: וכן בגומא",
+      "en": "Abaye asks Rav Yosef about a pit in the public domain: Rav Yosef says the same, but Rava says no, because use under strain is not counted as use.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רב אדא בר מתנא לרבא: היתה קופתו מונחת ברשות הרבים",
+      "en": "Rav Adda bar Mattana cites a baraita on a basket and says that 'the same for a pit' proves it is public if under ten, but Rava says it refers only to the part about a ten-handbreadth basket.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "איתיביה",
+      "en": "He raises a second challenge to Rava, from a baraita on the joining of borders, which continues on 8b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A pit in the public domain",
+    "cols": ["Rav Yosef", "Rava"],
+    "rows": [
+      { "label": "Does Ulla's pillar rule also apply to a pit?", "cells": ["Yes", "No"] },
+      { "label": "Reason", "cells": ["Not stated", "Use under strain is not use"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

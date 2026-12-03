@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 7a",
+  "summary": "Rav Ashi's answer about the valley is explained through Ulla's rule on an enclosure, and the Gemara asks why Ulla himself did not use it. It then explains why the baraita lists 'karmelit' separately, and gives cases judged karmelit or public by how much people walk there, including a standing brick and low thorns. It closes with Rav Dimi's statement that a karmelit is at least four handbreadths and Rav Sheshet's that it extends up to ten, which runs on into 7b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כגון דאית לה מחיצות",
+      "en": "Rav Ashi: the valley in the Teharot Mishnah has partitions, like Ulla's rule that a large enclosure not built for dwelling is private by Torah law, so throwing into it is liable although the Rabbis forbade carrying there.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אי דאית לה מחיצות בקעה קרי לה",
+      "en": "Why did Ulla not use his own rule? He answers that a place with partitions would be called an enclosure, not a valley, while Rav Ashi points to the Mishnah's wording 'private domain'.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אטו כולהו נמי לאו כרמלית נינהו",
+      "en": "The baraita lists 'karmelit' after the sea, valley and colonnade; are they not all karmelit? Rav Dimi: it comes to include a corner next to the public domain that is inconvenient to use, even though crowds sometimes squeeze in.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בין העמודין נידון ככרמלית",
+      "en": "Rabbi Yochanan: the space between pillars along the public domain is a karmelit because people cannot walk through it directly; Rav Yehuda says the same of a bench in front of the pillars.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "למאן דאמר בין העמודים, כל שכן איצטבא",
+      "en": "The Gemara notes the two sayings are not equal: whoever calls the pillars a karmelit surely says the same of the bench, but not necessarily the reverse, and one version has the pillars public where crowds do tread.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לבינה זקופה ברשות הרבים וזרק וטח בפניה — חייב",
+      "en": "Rav Chisda: a brick standing in the public domain is part of it if one throws and the object sticks to its side, but not if the object lands on top, since crowds do not tread there.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והוא שגבוהה שלשה, דלא דרסי לה רבים",
+      "en": "Abaye and Rava: that is only if it is three handbreadths high, and thorns and shrubs are private-like even if lower; Chiya bar Rav says thorns still count as public but not filth, and Rav Ashi says even filth counts as public.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אין כרמלית פחותה מארבעה",
+      "en": "Rabbi Yochanan: there is no karmelit smaller than four handbreadths, and Rav Sheshet adds that it extends up to ten.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מאי ותופסת עד עשרה",
+      "en": "Rav Sheshet cannot mean it is a karmelit only if there is a ten-high partition, since Rav teaches that inside a low house it is a karmelit and only the roof is private.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "דעד עשרה הוא דהויא כרמלית, למעלה מעשרה טפחים לא הויא כרמלית",
+      "en": "He means that a karmelit exists only up to ten handbreadths, not above; this is Shmuel's advice to Rav Yehuda not to deal with Shabbat questions above ten, which the Gemara tests on 7b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "What counts as public domain: thorns and filth",
+    "cols": ["Abaye and Rava", "Chiya bar Rav", "Rav Ashi"],
+    "rows": [
+      { "label": "A standing brick", "cells": ["Not public if three high", "Not stated", "Not stated"] },
+      { "label": "Low thorns and shrubs", "cells": ["Not part of the public domain", "Still public domain", "Public domain"] },
+      { "label": "Filth in the public domain", "cells": ["Not stated", "Not public domain", "Still public domain"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

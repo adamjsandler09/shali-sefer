@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 4a",
+  "summary": "The amud completes the resolution of the two baraitot about a hand drawn back (same courtyard or a different one), then discusses Rav Beivai bar Abaye's question about removing bread stuck in an oven on Shabbat. It then returns to the Mishnah and asks why the poor person is liable when a hand is smaller than four by four handbreadths. Rabba says the Mishnah follows Rabbi Akiva, and the question of whether that is certain continues on 4b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כאן לחצר אחרת",
+      "en": "Completing the fifth reconciliation: Rav Nachman told Rava that one may bring the hand back to the same courtyard but not to a different one.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "התם, לא איתעבידא מחשבתו. הכא, איתעבידא מחשבתו",
+      "en": "The difference is that going back to the same courtyard leaves his plan unfulfilled, while a different courtyard would complete the act he intended.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "בעי רב ביבי בר אביי: הדביק פת בתנור",
+      "en": "Turning to Rav Beivai bar Abaye's question itself: if someone stuck bread in an oven on Shabbat, may he remove it to avoid a sin-offering?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "היכי דמי? אילימא בשוגג ולא אידכר ליה",
+      "en": "Rav Acha asks what case this is: if he forgot it is Shabbat, no one will tell him to remove it, and if he remembered, he is already exempt from a sin-offering by the rule that the end of the act must also be unwitting.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "קודם שיבא לידי איסור סקילה מיבעי ליה",
+      "en": "If it was intentional, the question should have spoken of avoiding a stoning offense, not a sin-offering.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "לעולם בשוגג, ולמאן התירו — לאחרים",
+      "en": "Rav Sheila: it was unwitting, and the question is about whether others may remove it for him.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "וכי אומרים לו לאדם חטא כדי שיזכה חבירך",
+      "en": "Rav Sheshet objects: one does not tell a person to sin so that another can be spared.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רב אשי: לעולם במזיד",
+      "en": "Rav Ashi: it was intentional, and the text should read 'before he comes to a stoning offense'; Rav Acha son of Rava taught it that way as a ruling, permitting him to remove the bread.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "פשט העני את ידו: אמאי חייב",
+      "en": "Back to the Mishnah: why is the poor person liable, given that lifting and placing require a surface of four by four handbreadths and a hand is smaller?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא מני? — רבי עקיבא, דאמר לא בעינן מקום ארבעה על ארבעה",
+      "en": "Rabba: this follows Rabbi Akiva, who holds one is liable for throwing between private domains across a public one because a flying object counts as at rest, while the Rabbis exempt.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "למימרא דפשיטא ליה לרבה",
+      "en": "The Gemara asks whether Rabba is really sure that Rabbi Akiva's reason is that a flying object counts as at rest, a question taken up on 4b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Throwing between two private domains across a public one",
+    "cols": ["Rabbi Akiva", "The Rabbis"],
+    "rows": [
+      { "label": "Liability for throwing over a public domain", "cells": ["Liable", "Exempt"] },
+      { "label": "Reason (as Rabba explains it)", "cells": ["A flying object is considered at rest", "A flying object is not considered at rest"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

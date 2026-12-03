@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 6a",
+  "summary": "The Gemara looks for a precedent for liability when an object crosses an exempt area (the colonnade) between two liable domains, and settles on the sides of the public domain. It records that ben Azzai agrees that a thrown object is liable, then brings a baraita defining the four Shabbat domains: private, public, karmelit and exempt place. The amud ends as the Gemara asks what the word 'this' in the definition of a private domain excludes, an answer that continues on 6b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מידי דהוה אמעביר חפץ ברשות הרבים",
+      "en": "Rabbi Yochanan's answer (continuing from 5b): this is like carrying an object across the public domain, where he is exempt while walking and liable once he sets it down; but the Gemara rejects this because everywhere in the public domain is a place of liability, whereas a colonnade is not.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מידי דהוה אמעביר חפץ מתחלת ארבע לסוף ארבע",
+      "en": "A second precedent is carrying an object exactly four cubits, exempt if set down earlier, but this fails too because that is exempt only for this person, while the colonnade is exempt for everyone.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מוציא מרשות היחיד לרשות הרבים דרך צדי רשות הרבים",
+      "en": "A better precedent is carrying out to the public domain through its sides, where setting it down on the side is exempt and setting it down in the public domain is liable.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב פפא",
+      "en": "Rav Pappa objects that this works for the Rabbis, who say the sides are not public domain, but not for Rabbi Eliezer ben Yaakov, who says they are.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "דאיכא חיפופי",
+      "en": "Rav Acha son of Rav Ika answers that Rabbi Eliezer ben Yaakov only says this where no stakes separate the sides from the houses; where stakes exist, even he would agree they are not the public domain.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי יוחנן: ומודה בן עזאי בזורק",
+      "en": "Rabbi Yochanan: ben Azzai agrees that one who throws through the colonnade is liable, and a baraita teaches that he exempts only one who walks out or in, but not one who extends his hand or throws.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבע רשויות לשבת: רשות היחיד, ורשות הרבים, וכרמלית, ומקום פטור",
+      "en": "A baraita: there are four domains for Shabbat, private, public, karmelit and exempt place.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חריץ שהוא עמוק עשרה ורחב ארבעה",
+      "en": "A private domain is a ditch or fence ten handbreadths deep or high and four wide, while a public domain is a main street, large plaza or open alley; carrying between them is a sin-offering if unwitting, karet if intentional, and stoning with warning.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אבל ים ובקעה ואיסטוונית והכרמלית",
+      "en": "A sea, valley, colonnade or karmelit is neither public nor private, so carrying within it or to and from other domains is exempt, though forbidden by the Rabbis.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "חצרות של רבים ומבואות שאינן מפולשין, עירבו — מותרין",
+      "en": "Shared courtyards and closed alleys may be used for carrying if the residents made an eiruv, and not otherwise.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אדם עומד על האיסקופה, נוטל מבעל הבית ונותן לו",
+      "en": "The fourth domain: a person standing on the threshold may take from or give to either the homeowner or the poor person, but not take from one and give to the other. Acherim say a threshold counts as inside when the door is open and outside when it is shut, unless it is ten high and four wide.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "אמר מר: זו היא רשות היחיד. למעוטי מאי",
+      "en": "The baraita says 'this is the private domain'; the Gemara asks what that excludes, and begins with a ruling of Rabbi Yehuda about someone with two houses on opposite sides of the public domain.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The sides of the public domain",
+    "cols": ["The Rabbis", "Rabbi Eliezer ben Yaakov"],
+    "rows": [
+      { "label": "Status of the sides of the public domain", "cells": ["Not like the public domain", "Like the public domain"] },
+      { "label": "Where stakes separate the sides (per Rav Acha)", "cells": ["Not public domain", "Even he would agree it is not"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

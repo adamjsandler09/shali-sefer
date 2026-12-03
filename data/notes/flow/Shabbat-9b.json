@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 9b",
+  "summary": "The amud begins a new section of the Mishnah that moves from carrying to the activities one may not start near the afternoon prayer, such as a haircut, bath, tannery visit, meal or trial. The Gemara asks which minchah is meant and gives two ways to explain how these activities are a problem even long before sunset, then fixes when each activity counts as having begun. It ends as Abaye applies this to the evening prayer, which continues on 10a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא ישב אדם לפני הספר סמוך למנחה עד שיתפלל",
+      "en": "Mishnah: near minchah, one may not sit before the barber, enter the bathhouse or tannery, begin a meal or sit in judgment until he prays; if he already began, he need not stop, and one stops for Shema but not for the Amida.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הי סמוך למנחה",
+      "en": "Which minchah is meant? Not the early one, since there is still much of the day left, so it must be the late one.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אם התחילו אין מפסיקין. נימא תיהוי תיובתא דרבי יהושע בן לוי",
+      "en": "But the Mishnah lets one who began continue, whereas Rabbi Yehoshua ben Levi says that once minchah time arrives, no one may taste anything before praying.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לעולם סמוך למנחה גדולה — ובתספורת בן אלעשה",
+      "en": "No: the Mishnah speaks of the earlier minchah, since each activity it names is a long one, such as the elaborate haircut of ben Elasa, a full bath, a big tannery, a big meal and the start of a trial.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "רב אחא בר יעקב אמר: לעולם בתספורת דידן",
+      "en": "Rav Acha bar Yaakov: even an ordinary haircut or short visit is covered, by rabbinic decree, lest the scissors break, he faint in the bath, he see losses in the tannery, the meal drag on, or a verdict be overturned.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאימתי התחלת תספורת",
+      "en": "When does each activity count as begun? Rav Avin says a haircut begins when the barber's wrap is on his knees, a bath when he takes off his cloak, and a tannery visit when he ties on his apron.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכילה? רב אמר: משיטול ידיו. ורבי חנינא אמר: משיתיר חגורו",
+      "en": "A meal begins, says Rav, when he washes his hands, and says Rabbi Chanina, when he loosens his belt.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ולא פליגי: הא לן, והא להו",
+      "en": "They do not disagree: Rabbi Chanina speaks for Babylonia, where belts are tight, and Rav for Eretz Yisrael, where they are not.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הני חברין בבלאי, למאן דאמר תפלת ערבית רשות",
+      "en": "Abaye applies the belt rule to Babylonian scholars and the evening prayer, but the Gemara objects that the Mishnah concerns minchah, which everyone holds is obligatory; this continues on 10a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "When a meal counts as begun",
+    "cols": ["Rav", "Rabbi Chanina"],
+    "rows": [
+      { "label": "Beginning of the meal", "cells": ["When he washes his hands", "When he loosens his belt"] },
+      { "label": "Place they speak for", "cells": ["Eretz Yisrael", "Babylonia"] }
+    ],
+    "ruling": ["Both are correct, each for its own place", "Both are correct, each for its own place"]
+  }
+}
