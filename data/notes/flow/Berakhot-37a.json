@@ -1,0 +1,62 @@
+{
+  "ref": "Berakhot 37a",
+  "summary": "The amud finishes Rav and Shmuel's rule that the blessing 'various kinds of nourishment' applies to the five grains and not to rice or millet, and then a baraita on rice appears to refute them, so the Gemara accepts that refutation. It then adds a dispute over the blessing on chewed wheat and over the after-blessing for the seven species, with Rabban Gamliel's incident in Jericho. It ends in the middle of a variant of that dispute, continuing on 37b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לאפוקי אורז ודוחן",
+      "en": "Rav and Shmuel's two statements are both needed: one for mixtures that contain the five grains, the other to exclude rice and millet even when eaten plain.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הביאו לפניו פת אורז ופת דוחן",
+      "en": "A baraita says rice or millet bread is blessed before and after like a cooked dish; answered that it is like one only in having both blessings, with 'all things' before and 'who creates many forms of life' after.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אורז מין דגן הוא",
+      "en": "Another baraita lists rice among cooked dishes; this is the view of Rabbi Yochanan ben Nuri, who holds rice is a grain, while the Rabbis do not.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הכוסס את האורז מברך עליו בורא פרי האדמה",
+      "en": "A Tosefta says that ground, baked and cooked rice gets 'various kinds of nourishment', which must be the Rabbis' view, so it contradicts Rav and Shmuel and the Gemara accepts it as a refutation.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הכוסס את החטה מברך עליה בורא פרי האדמה",
+      "en": "Chewed wheat gets 'fruit of the ground' in one baraita and 'various kinds of seeds' in another, reconciled as the Rabbis versus Rabbi Yehuda, who gives each plant its own blessing.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והתניא לבסוף ולא כלום",
+      "en": "The after-blessing is one abridged blessing in one source and 'many forms of life' in another; Rav Sheshet says Rabban Gamliel requires the three blessings for the seven species and the Rabbis one abridged blessing.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "ומעשה ברבן גמליאל והזקנים שהיו מסובין בעלייה ביריחו",
+      "en": "At a meal of dates in Jericho, Rabban Gamliel let Rabbi Akiva bless, and Akiva said the abridged blessing, answering that Rabban Gamliel himself taught that the majority decides against an individual.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר משמו",
+      "en": "Rabbi Yehuda reports a variant of this dispute in Rabbi Akiva's name, continuing on 37b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing after the seven species",
+    "cols": ["Rabban Gamliel", "The Rabbis"],
+    "rows": [
+      { "label": "After eating a food of the seven species", "cells": ["The three blessings of Grace", "One blessing abridged from three"] }
+    ],
+    "ruling": ["Not followed in Rabbi Akiva's practice", "Rabbi Akiva followed the majority in the incident"]
+  }
+}

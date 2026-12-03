@@ -1,0 +1,80 @@
+{
+  "ref": "Berakhot 33a",
+  "summary": "The amud finishes the pious man's answer to the officer, then lists dangers that do permit interrupting prayer (a scorpion, an ox) and tells of Rabbi Chanina ben Dosa and the viper. It then opens the Mishnah on the three additions to the Amidah, why each belongs in its blessing, and how havdala was placed in prayer or over the cup, with Rabbi Akiva and Rabbi Eliezer differing. It ends with the rule that one who says havdala in the Amidah must also say it over wine.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואם היית מחזיר לו מה היו עושים לך",
+      "en": "The pious man answers the officer with an a fortiori argument: if one would not greet a human king who will be buried tomorrow, certainly not while standing before the King of kings; the officer was appeased.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא נחש אבל עקרב פוסק",
+      "en": "The Mishnah's snake on the heel does not stop prayer, but Rav Sheshet says a scorpion does, since a snake bites only if disturbed; falling into a pit of snakes differs because he presses them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ראה שוורים פוסק",
+      "en": "Rabbi Yitzchak: one who sees oxen coming stops praying, since one must keep far from an ox, and Shmuel adds this holds especially for a black ox in Nisan.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין ערוד ממית אלא החטא ממית",
+      "en": "Rabbi Chanina ben Dosa put his heel over the hole of a venomous creature that was harming people; it bit him and died, and he taught that sin kills, not the creature.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מזכירין גבורות גשמים בתחיית המתים",
+      "en": "Mishnah: the might of the rains is said in the resurrection blessing, the rain request in the blessing of the years, and havdala in the blessing of knowledge; Rabbi Akiva says as a separate fourth blessing, Rabbi Eliezer in the thanksgiving blessing.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מתוך ששקולה כתחיית המתים",
+      "en": "Why those places? Rav Yosef: rain equals resurrection; rain is sustenance, so it goes in the blessing of the years; havdala requires wisdom, while the Rabbis say it belongs to the first blessing of the weekday.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "גדולה דעה שנתנה בין שתי אותיות",
+      "en": "Rav Ami and Rabbi Elazar: knowledge is great, set between two names of God; so is the Temple, and anyone with knowledge is as if the Temple were built in his days.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "גדולה נקמה שנתנה בין שתי אותיות",
+      "en": "Rav Acha objects that vengeance is also between two names; the answer is that vengeance is great in its place, one for good and one for evil.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "בתחילה קבעוה בתפלה",
+      "en": "Where did the Men of the Great Assembly place havdala? Rabbi Yochanan: first in the Amidah, then over the cup when the people grew wealthy, and back to the Amidah when they grew poor, with the rule that one who says it in the Amidah must also say it over the cup.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "קל וחומר מתפלה",
+      "en": "Must one who said it over the cup also say it in the Amidah? Rav Nachman bar Yitzchak says yes, from an a fortiori argument from the Amidah, the original place; a Tosefta saying he need not repeat the Amidah 'because he can say it over the cup' is reworded to 'because he does say it'.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "אם הבדיל בזו ולא הבדיל בזו",
+      "en": "A baraita says havdala in the Amidah is better, yet blesses one who did both, which would be an unnecessary blessing; it is reworded to bless one who did it in one, and if he erred in both he repeats from the beginning.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Where havdala goes in the Amidah",
+    "cols": ["First tanna", "Rabbi Akiva", "Rabbi Eliezer"],
+    "rows": [
+      { "label": "Place of havdala", "cells": ["In 'Who graciously grants knowledge'", "As its own fourth blessing", "In the thanksgiving blessing"] }
+    ],
+    "ruling": ["Followed in practice here", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

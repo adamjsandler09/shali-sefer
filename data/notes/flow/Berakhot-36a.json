@@ -1,0 +1,63 @@
+{
+  "ref": "Berakhot 36a",
+  "summary": "The amud finishes how one blesses olive oil (drunk with a boiled-vegetable broth for a sore throat), then asks what blessing goes on flour and on the heart of a palm. It takes up the caper-bush, which has a fruit with one blessing and leaves with another, and Rav's rule on its forbidden fruit outside Eretz Yisrael. It ends the amud on uncertain orla, with the discussion continuing on 36b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "החושש בגרונו",
+      "en": "The drunk-oil case is where one with a sore throat swallows a lot of oil in anigeron (boiled-vegetable water), so the oil is the main thing; since he enjoys it he blesses it 'tree fruit' even though it is also a remedy.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קמחא דחיטי רב יהודה אמר",
+      "en": "What blessing goes on wheat flour? Rav Yehuda says 'fruit of the ground' and Rav Nachman says 'by whose word all things came to be'; Rava urges Rav Nachman to accept Rav Yehuda's view from olive oil, but the Gemara notes flour can still become bread while oil cannot improve further.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אקרא חייא וקמחא דשערי",
+      "en": "Shmuel says over a raw gourd and barley flour one says 'all things came to be by His word', and one must bless even these, as the person enjoys them, just as one blesses over salt.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "קורא רב יהודה אמר",
+      "en": "What blessing goes on the heart of a palm? Rav Yehuda says it is fruit of the ground, and Shmuel says 'all things', since it will harden; Shmuel praises Rav Yehuda's reasoning from the radish, but the Gemara says people plant radishes for eating, not palms for their hearts.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אף על גב דקלסיה שמואל לרב יהודה הלכתא כוותיה דשמואל",
+      "en": "Rav Nachman bar Yitzchak distinguishes the caper-bush, planted for its leaves, and the halakha follows Shmuel even though he praised Rav Yehuda.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "צלף של ערלה בחוצה לארץ זורק את האביונות ואוכל את הקפריסין",
+      "en": "Rav: in the first three years outside Eretz Yisrael one throws away the caper berries but may eat the buds, following Rabbi Akiva against Rabbi Eliezer; he also teaches that where a view is lenient in Eretz Yisrael, we follow it outside Eretz Yisrael, so we do not simply say 'like Rabbi Akiva'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולעביד מר כבית שמאי דמקילי טפי",
+      "en": "Ravina found Mar bar Rav Ashi eating the buds and asked why he does not follow Beit Shammai, who are more lenient, but the Mishnah says Beit Shammai still agree that the caper is subject to orla.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "הא גופא קשיא",
+      "en": "The Mishnah seems inconsistent (diverse kinds for a vegetable, orla for a tree); answered that Beit Shammai are unsure and rule strictly for both, so it is uncertain orla, banned in Eretz Yisrael and allowed in Syria, and the discussion goes on in 36b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing over flour and heart of palm",
+    "cols": ["Rav Yehuda", "Rav Nachman", "Shmuel"],
+    "rows": [
+      { "label": "Wheat flour", "cells": ["Fruit of the ground", "All things by His word", "Not stated"] },
+      { "label": "Heart of palm", "cells": ["Fruit of the ground", "Not stated", "All things by His word"] }
+    ],
+    "ruling": ["Not decided for flour; heart of palm not followed", "Not decided", "Halakha follows Shmuel on heart of palm"]
+  }
+}

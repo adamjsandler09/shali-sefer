@@ -1,0 +1,69 @@
+{
+  "ref": "Berakhot 35b",
+  "summary": "The amud finishes the idea that the earth is God's until one blesses, and says benefiting without a blessing is like robbing God and Israel. It then debates whether one should only study Torah or also work (Rabbi Yishmael versus Rabbi Shimon bar Yochai), and comments on later generations. Returning to the Mishnah, it asks why wine has its own blessing but oil does not, and begins asking in what case one blesses over olive oil, continuing on 36a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כאן לאחר ברכה",
+      "en": "The two verses on who owns the earth are reconciled: it is God's before a blessing and given to people after one.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כאילו גוזל להקדוש ברוך הוא וכנסת ישראל",
+      "en": "Rabbi Chanina bar Pappa: one who enjoys the world without a blessing robs God and Israel, as 'whoever robs his father and mother' is read, making him a companion of Jeroboam who corrupted Israel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כאן בזמן שישראל עושין רצונו של מקום",
+      "en": "One verse says 'I will take back My grain' and another 'you shall gather your grain'; the first is when Israel does not do God's will and the second when they do.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנהג בהן מנהג דרך ארץ",
+      "en": "Rabbi Yishmael reads 'gather your grain' to mean combine Torah with ordinary work; Rabbi Shimon bar Yochai says one cannot plow, sow, harvest and also learn, so when Israel does God's will others do their work.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הרבה עשו כרבי ישמעאל ועלתה בידן",
+      "en": "Abaye: many followed Rabbi Yishmael and succeeded while many followed Rabbi Shimon and did not; Rava tells his students to stay away in Nisan and Tishrei so they can earn their living.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "דורות הראשונים עשו תורתן קבע ומלאכתן עראי",
+      "en": "Earlier generations made Torah fixed and work occasional and both lasted; later ones reversed it and neither lasted, and they avoid tithing by bringing produce into the house by a roof or courtyard.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא יין",
+      "en": "Why does wine have its own blessing? Not because it improved, since olive oil also improved and keeps 'tree fruit'; Mar Zutra suggests wine nourishes and oil does not, which is challenged from a Mishnah that oil nourishes.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "חמרא סעיד ומשחא לא סעיד",
+      "en": "Then wine satisfies and oil does not; a lot of wine whets the appetite and a little satisfies, and wine also gladdens, but it gets no full Grace because people do not base a meal on wine, a question deferred until Elijah comes.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "שמן זית מברכין עליו בורא פרי העץ",
+      "en": "In what case does one say 'tree fruit' over olive oil? Drinking it plain harms him, and with bread the oil is secondary and needs no blessing; the Gemara suggests drinking it through an anigeron, and the answer begins and continues on 36a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Torah study and earning a living",
+    "cols": ["Rabbi Yishmael", "Rabbi Shimon bar Yochai"],
+    "rows": [
+      { "label": "How to read 'gather your grain'", "cells": ["Combine Torah with ordinary work", "One cannot do all farm work and learn Torah"] },
+      { "label": "When Israel does God's will", "cells": ["Work and Torah together", "Others do their work for them"] }
+    ],
+    "ruling": ["Abaye: many followed this and succeeded", "Abaye: many followed this and failed"]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ref": "Berakhot 26b",
+  "summary": "The amud finishes the laws of making up a missed prayer, including havdala, and then asks who instituted prayer: Rabbi Yosei son of Rabbi Chanina says the Patriarchs, Rabbi Yehoshua ben Levi says the daily offerings. Baraitot support each side, and the Gemara explains Rabbi Yehuda's times as modeled on the offerings; it continues on 27a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "טעה ולא התפלל מנחה בערב שבת",
+      "en": "Baraita: one who missed Mincha on Friday prays two Amidot on Friday night; one who missed Mincha on Shabbat prays two weekday Amidot at its end, with havdala in the first only; if he says it only in the second, the second counts and the first does not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למימרא דכיון דלא אבדיל בקמייתא כמאן דלא צלי דמי",
+      "en": "Does this mean that one who omits havdala is treated as if he did not pray, and must repeat the prayer?",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מפני שיכול לאומרה על הכוס",
+      "en": "A baraita says he must repeat if he omitted the rain mention or request, but not for havdala, since he can say it over a cup; the contradiction stays unresolved.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "תפלות אבות תקנום",
+      "en": "Rabbi Yosei son of Rabbi Chanina: the Patriarchs instituted the prayers. Rabbi Yehoshua ben Levi: the prayers were instituted to match the daily offerings.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אברהם תקן תפלת שחרית",
+      "en": "A baraita supporting the first view reads the verses: Abraham rising early to the place where he stood is the morning prayer, Isaac going to converse in the field is Mincha, and Jacob encountering the place is the evening prayer, since standing, conversing and encountering all mean prayer.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מפני מה אמרו תפלת השחר עד חצות",
+      "en": "A baraita supporting the second view: morning prayer lasts until noon because the morning daily offering may be brought until then (Rabbi Yehuda: four hours), afternoon until evening (Rabbi Yehuda: its midpoint), the evening has no fixed time since limbs and fats burn all night, and Musaf lasts all day (Rabbi Yehuda: seven hours).",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ואיזו היא מנחה גדולה",
+      "en": "The baraita defines greater Mincha as from half an hour past noon and lesser Mincha as from nine and a half hours.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פלג מנחה קמא קאמר או פלג מנחה אחרונה קאמר",
+      "en": "Does Rabbi Yehuda's midpoint of the afternoon mean the midpoint of the greater or the lesser Mincha? A baraita says it is of the last Mincha, eleven hours less a quarter.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נימא תיהוי תיובתיה דרבי יוסי ברבי חנינא",
+      "en": "Is this a refutation of Rabbi Yosei son of Rabbi Chanina? No: the Patriarchs instituted the prayers and the Sages tied their times to the offerings, since otherwise nobody would have instituted Musaf.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "עד ועד בכלל או דילמא עד ולא עד בכלל",
+      "en": "When Rabbi Yehuda says until the fourth hour, does the fourth hour itself count? The Gemara starts to test this from the Mishnah's afternoon limit, and the discussion continues on 27a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Who instituted the prayers",
+    "cols": ["Rabbi Yosei son of Rabbi Chanina", "Rabbi Yehoshua ben Levi"],
+    "rows": [
+      { "label": "Source of the prayers", "cells": ["Instituted by the Patriarchs", "Instituted to match the daily offerings"] },
+      { "label": "Morning", "cells": ["Abraham", "Morning daily offering"] },
+      { "label": "Afternoon", "cells": ["Isaac", "Afternoon daily offering"] },
+      { "label": "Evening", "cells": ["Jacob", "Limbs and fats burned overnight"] }
+    ],
+    "ruling": ["Both supported by baraitot; Gemara says the Sages also tied the times to the offerings", "Not decided"]
+  }
+}

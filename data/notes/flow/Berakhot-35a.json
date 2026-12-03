@@ -1,0 +1,68 @@
+{
+  "ref": "Berakhot 35a",
+  "summary": "The amud opens the sixth perek with the Mishnah on the blessings over fruits, wine, bread and vegetables. The Gemara then tries to derive the obligation to bless before and after food from the verse about the fourth-year fruit and from other verses, rejects each derivation, and settles on reason: benefiting from the world without a blessing is a misuse of consecrated property. It begins resolving the contradiction between two verses on who owns the earth, continuing into 35b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כיצד מברכין על הפירות",
+      "en": "Mishnah: over tree fruit one says 'Who creates the fruit of the tree' (but over wine 'fruit of the vine'), over ground produce 'fruit of the ground' (but over bread 'brings forth bread'), and over vegetables 'fruit of the ground', though Rabbi Yehuda says 'who creates various kinds of herbs'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי",
+      "en": "Where is the duty to bless food from? The verse about fourth-year fruit, 'sanctified for praises', teaches blessing before and after eating, and Rabbi Akiva says one may not taste anything before blessing.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "והאי קדש הלולים להכי הוא דאתא",
+      "en": "But that verse is needed for other laws: redeeming the fourth-year fruit, and a song of praise being said only over wine; this depends on whether the mishnayot say 'fourth-year sapling' or 'fourth-year vineyard'.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "נאמר כאן להוסיף לכם תבואתו",
+      "en": "Rabbi derives by a verbal analogy that the fourth-year law applies to grapes only, leaving one 'praise' to teach blessings; the obligation after eating comes from the verse 'and you shall eat and be satisfied and bless', and before eating from an a fortiori argument (satisfied, he blesses; hungry, all the more).",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שאר מינין מנין",
+      "en": "How do other foods follow from grapes? A derivation from the vineyard is challenged because grapes have the extra obligation of the gleanings; grain has its own extra duty of challah; combining them, the shared feature is benefit plus blessing, which is again challenged as both can be offered on the altar.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מה לשבעת המינין שכן חייבין בבכורים",
+      "en": "Deriving it from the seven species fails because they alone bring first fruits, and these sources would not cover meat, eggs and fish.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "סברא הוא אסור לו לאדם שיהנה מן העולם הזה בלא ברכה",
+      "en": "The Gemara concludes the obligation rests on reason: one may not benefit from this world without a blessing.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "ילך אצל חכם",
+      "en": "A baraita says one who benefits without a blessing has misused consecrated property; the remedy, Rava says, is to go to a Sage early and learn the blessings.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כאילו נהנה מקדשי שמים",
+      "en": "Rav Yehuda in Shmuel's name: such a person benefits as if from consecrated items, based on 'the earth is the Lord's'; Rabbi Levi sets that against 'the earth He gave to mankind', resolved by before and after the blessing, a point that continues on 35b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "The blessing over vegetables",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Blessing over vegetables and herbs", "cells": ["Who creates fruit of the ground", "Who creates various kinds of herbs"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

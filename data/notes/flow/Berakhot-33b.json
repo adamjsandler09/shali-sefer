@@ -1,0 +1,68 @@
+{
+  "ref": "Berakhot 33b",
+  "summary": "The amud finishes the havdala discussion (it is repeated over the cup like kiddush; a festival after Shabbat uses a special combined text) and moves to the Mishnah's formulas for which a prayer leader is silenced: 'Your mercy reaches a bird's nest', 'may Your name be mentioned for the good', and repeating 'We give thanks'. It adds that one should not pile up praise of God, and that everything is in Heaven's hands except fear of Heaven. It ends with a question about repeating Shema, continuing on 34a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מה קידוש אף על גב דמקדש בצלותא מקדש אכסא",
+      "en": "Rava tells Ravina that havdala is like kiddush: even if one says it in the Amidah, he says it again over the cup.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לאו הלכה אתמר אלא מטין אתמר",
+      "en": "Rabbi Zeira checks whether Rabbi Yochanan ruled like Rabbi Eliezer for a festival after Shabbat; he answers it was only stated that one inclines to his view, a wording Rabbi Yochanan, Rabbi Chiyya bar Abba and Rav Yitzchak bar Avdimi state differently.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תקינו לן מרגניתא בבבל",
+      "en": "Rav Yosef says he knows only that Rav and Shmuel instituted a 'pearl' for Babylonia, a festival text that combines the blessing with havdala between the holiness of Shabbat and the festival.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "על קן ציפור יגיעו רחמיך",
+      "en": "Mishnah: one who says 'Your mercy reaches a bird's nest', 'may Your name be remembered for the good', or 'we give thanks, we give thanks' is silenced.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מפני שמטיל קנאה במעשה בראשית",
+      "en": "Why the bird's nest? One says it sparks jealousy among creatures; the other says it turns God's decrees into mercies, which they are not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "כמה ידע האי צורבא מרבנן לרצויי למריה",
+      "en": "Rabba praised a leader who said it, but Abaye cited the Mishnah; Rabba had only wanted to sharpen Abaye.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "סיימתינהו לכולהו שבחי דמרך",
+      "en": "Rabbi Chanina rebuked a leader who piled up praises of God, as only the three in the Torah and the Amidah are permitted; it is like praising a king of gold coins for his silver ones.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכל בידי שמים חוץ מיראת שמים",
+      "en": "Rabbi Chanina: everything is in Heaven's hands except fear of Heaven; the verse seems to make it small, but it is God's only treasure, and small only to Moses, who had it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל האומר שמע שמע כאומר מודים מודים דמי",
+      "en": "Rabbi Zeira says repeating 'Shema' is like repeating 'we give thanks'; a baraita calls it reprehensible but not silenced, reconciled by repeating a single word versus a whole verse, and Rav Pappa asks if he may have lacked concentration the first time; continuing on 34a.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "Why one who prays 'Your mercy reaches a bird's nest' is silenced",
+    "cols": ["Rabbi Yosei bar Avin", "Rabbi Yosei bar Zevida"],
+    "rows": [
+      { "label": "Reason", "cells": ["Stirs jealousy of creation", "Treats God's decrees as mercy"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

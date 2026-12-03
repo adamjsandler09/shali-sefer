@@ -1,0 +1,70 @@
+{
+  "ref": "Berakhot 34a",
+  "summary": "The amud opens by finishing the question about repeating Shema, then covers the prayer leader: he should refuse politely, a replacement takes over at once, and where he returns after an error depends on which blessing it was. Rav Huna and Rav Asi differ on the middle blessings. It teaches when one asks for personal needs, that long and short prayers are both fine, and in which blessings one bows.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "חברותא כלפי שמיא מי איכא",
+      "en": "Abaye answers Rav Pappa that one may not treat Heaven so casually: if he did not concentrate at first, we beat him until he does.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "העובר לפני התיבה וטעה יעבור אחר תחתיו",
+      "en": "Mishnah: if a prayer leader errs, another takes his place at once without refusing, starting from the blessing where the first erred; a leader does not answer amen after the priests, and if he is the only priest he does not bless unless sure he will not be confused.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "העובר לפני התיבה צריך לסרב",
+      "en": "A baraita: one asked to lead should refuse, like food needing salt, but not too much, like food ruined by too much salt, so refuse first, hesitate second, and go down the third time; yeast, salt and refusing are good only in small amounts.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טעה בשלש ראשונות חוזר לראש",
+      "en": "Rav Huna: an error in the first three blessings means returning to the start; in the middle ones, to 'You grace humanity'; in the last three, to the Temple service blessing.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אמצעיות אין להן סדר",
+      "en": "Rav Asi says the middle blessings have no fixed order; Rav Sheshet objects from the baraita that one returns to the start of the blessing he erred in, and Rav Huna answers that the middle blessings count as one.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "לעולם אל ישאל אדם צרכיו",
+      "en": "Rav Yehuda: one asks his needs only in the middle blessings; Rabbi Chanina compares the first three to a servant praising his master, the middle to asking for a gift, and the last to one who got his gift and leaves.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "כלום מאריך יותר ממשה רבינו",
+      "en": "Rabbi Eliezer did not mind a student who prayed too long (Moses prayed forty days) or too briefly (Moses' five-word prayer for Miriam).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המבקש רחמים על חבירו אין צריך להזכיר שמו",
+      "en": "Rav Chisda: one who prays for another need not say his name, as Moses did not name Miriam.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו ברכות שאדם שוחה בהן",
+      "en": "One bows at the beginning and end of the first blessing and of the thanksgiving blessing, and a person who tries to bow in others is taught not to; Rabbi Shimon ben Pazi says this is for an ordinary person.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Where to return after an error in the Amidah",
+    "cols": ["Rav Huna", "Rav Asi"],
+    "rows": [
+      { "label": "Error in first three blessings", "cells": ["Return to the start of the prayer", "Not stated"] },
+      { "label": "Error in a middle blessing", "cells": ["Return to 'You grace humanity'", "Middle blessings have no fixed order"] },
+      { "label": "Error in last three blessings", "cells": ["Return to the Temple service blessing", "Not stated"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

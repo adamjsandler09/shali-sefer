@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 31b",
+  "summary": "The amud finishes the many halakhot drawn from Hannah's prayer: one must reprimand improper behavior, one suspected unjustly must clear himself, a suspecter must appease, and a drunk may not pray. It then explains her words in detail, including the Sotah dispute between Rabbi Yishmael and Rabbi Akiva, what kind of child she asked for, why Samuel was threatened, and her blunt speech. It ends with Elijah speaking boldly to God, which continues on 32a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "דבר שאינו הגון צריך להוכיחו",
+      "en": "Eli's accusation of drunkenness teaches that one must reprimand improper behavior, and Hannah's reply that he was no 'master' in this matter was either a rebuke or a plea that he judge her favorably.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מכאן לנחשד בדבר שאין בו שצריך להודיעו",
+      "en": "Rabbi Elazar: one suspected of something he did not do must tell the suspecter; a drunk who prays is like an idol worshipper, learned from 'bat beliyaal'; and the suspecter must appease and bless the one suspected.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עד שבאתה חנה וקראתו צבאות",
+      "en": "Hannah was the first to call God 'Lord of Hosts', asking, with the parable of a poor man pushing into the king's banquet for a slice of bread, whether giving one son was hard among all His hosts.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלך ואסתתר בפני אלקנה בעלי",
+      "en": "Reading 'if You will look' as a threat: she would secretly seclude herself, be made to drink the sotah water, be cleared and then conceive.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אם כן ילכו כל העקרות כולן ויסתתרו",
+      "en": "Rabbi Yishmael says a cleared sotah who was barren is remembered with children; Rabbi Akiva objects that all barren women would then secude themselves, so the promise is only better childbirth or children.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "שלש אמתות הללו למה",
+      "en": "Rabbi Yosei son of Rabbi Chanina: Hannah's three mentions of 'Your maidservant' recall three mitzvot of women, niddah, challah and lighting the candle, none of which she had neglected.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי זרע אנשים",
+      "en": "What is 'seed of men'? Rav: a man among men; Shmuel: one who will anoint two kings; Rabbi Yochanan: one equal to Moses and Aaron; the Rabbis: one not conspicuous among others, as Rav Dimi explained.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אסור לישב בתוך ארבע אמות של תפלה",
+      "en": "Rabbi Yehoshua ben Levi: from 'who stood here with you', one may not sit within four cubits of a person praying.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המורה הלכה בפני רבו חייב מיתה",
+      "en": "Samuel, as a child, ruled before Eli that a non-priest may slaughter an offering; Eli told him he deserved death for ruling in his teacher's presence, and Hannah begged him not to punish her son.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דדים הללו שנתת על לבי",
+      "en": "Hannah argued that no organ made in a woman is pointless, so her breasts must be for nursing a son; separately, one who fasts on Shabbat has a seventy-year decree torn up but is still held to account for not enjoying Shabbat, so he fasts again on a weekday.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חנה הטיחה דברים כלפי מעלה",
+      "en": "Rabbi Elazar: Hannah spoke boldly toward Heaven, and so did Elijah in saying God turned the people's hearts backward; Rabbi Shmuel bar Rabbi Yitzchak asks how we know God later conceded, continuing on 32a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What the Sotah promise 'she will conceive' means",
+    "cols": ["Rabbi Yishmael", "Rabbi Akiva"],
+    "rows": [
+      { "label": "A barren woman cleared of suspicion", "cells": ["She will be remembered with children", "No: all barren women would then seclude themselves"] },
+      { "label": "What the verse promises", "cells": ["Conceiving, if barren", "Easier birth or better children"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

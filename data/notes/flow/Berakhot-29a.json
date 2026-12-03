@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 29a",
+  "summary": "The amud finishes the story of Shmuel HaKatan forgetting the blessing against heretics and why he was not removed as prayer leader. It then asks what the Shabbat, Rosh Hashana and fast-day Amidot correspond to, and explains what Rabbi Yehoshua's 'abridged' prayer is: Rav says a short version of each blessing, while Shmuel gives the prayer 'Havinenu'. It then examines when that short prayer may not be used, and begins asking whether a mistake in the rain request needs repeating the Amidah, continuing into 29b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אמאי לא העלוהו",
+      "en": "Why was Shmuel HaKatan not removed as leader, since Rav teaches that one who errs in the blessing against heretics is removed on suspicion of being a heretic?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שאני שמואל הקטן דאיהו תקנה",
+      "en": "He is different because he composed it, and Abaye says a righteous person does not turn wicked (Ezekiel's verse refers to one wicked at first); a mishnah that Yochanan the High Priest ended as a Sadducee is met by Abaye (he was a Sadducee from the start, same as Yannai) and by Rava (he was righteous at first, and even such a person can change).",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא שנו אלא שלא התחיל בה",
+      "en": "The final answer: the rule of removal applies only to one who never began the blessing; one who began it and became confused is given time to finish it.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הני שבע דשבתא כנגד מי",
+      "en": "The seven blessings of the Shabbat Amidah correspond to the seven times David says 'the voice of God' on the waters in Psalm 29; the nine of Rosh Hashana to nine mentions of God in Hannah's prayer; the twenty-four of fast days to Solomon's twenty-four expressions of prayer at the Temple dedication.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי מעין שמונה עשרה",
+      "en": "What is the abridged version of the eighteen blessings in the Mishnah?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מעין כל ברכה וברכה",
+      "en": "Rav says a short summary of each blessing; Shmuel says one prayer, Havinenu, that replaces the thirteen middle blessings.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לייט עלה אביי אמאן דמצלי הביננו",
+      "en": "Abaye cursed whoever prays Havinenu, and Shmuel says it may be prayed all year except on Saturday night and the end of festivals, when havdala must be said in the blessing of knowledge.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רבה בר שמואל",
+      "en": "Rabba bar Shmuel objects that havdala could be said as a separate fourth blessing, as Rabbi Akiva holds; answered that only eighteen (and seven on Shabbat) were instituted. Mar Zutra suggests folding havdala into Havinenu, which is left unanswered.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "חוץ מימות הגשמים",
+      "en": "Rav Beivai bar Abaye says Havinenu is not used in the rainy season because the rain request belongs in the blessing of the years; Mar Zutra objects that it can be added to Havinenu, answered that adding it mid-prayer would confuse him, unlike havdala at the start.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב אשי",
+      "en": "Rav Ashi suggests saying the rain request in 'Who hears prayer', since an error in the request does not require repeating; answered that this applies only after the fact.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "הא ביחיד הא בצבור",
+      "en": "A Tosefta says an omitted rain request does require repeating; the Gemara first distinguishes an individual from one praying with a congregation, then says both cases are an individual and the difference is whether he remembers before 'Who hears prayer', continuing on 29b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What is the abridged Amidah?",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Form", "cells": ["A short version of each blessing", "A single prayer, Havinenu"] },
+      { "label": "Replaces", "cells": ["All eighteen, shortened", "The thirteen middle blessings"] }
+    ],
+    "ruling": ["Not decided", "Abaye curses those who say it; Shmuel permits most of the year"]
+  }
+}

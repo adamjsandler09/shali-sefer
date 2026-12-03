@@ -1,0 +1,68 @@
+{
+  "ref": "Berakhot 28b",
+  "summary": "The amud covers whether one may eat before praying, then the Mishnah of Rabbi Nechunya's prayers on entering and leaving the study hall, with deathbed scenes of Rabbi Eliezer and Rabbi Yochanan ben Zakkai. It then opens the Mishnah on the Amidah itself, where Rabban Gamliel, Rabbi Yehoshua and Rabbi Akiva disagree about the full or abridged prayer, and explains the number of blessings and how to bow. It ends as the story of how the blessing against heretics was instituted continues on 29a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אסור לו לאדם שיטעום כלום קודם שיתפלל תפלת המוספין",
+      "en": "Rav Avya skipped Rav Yosef's lecture because Rav Huna forbade tasting food before Musaf; the Gemara concludes the halakha follows neither Rav Huna nor Rabbi Yehoshua ben Levi, who forbade eating once Mincha time arrives.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בכניסתי אני מתפלל שלא יארע דבר תקלה על ידי",
+      "en": "Mishnah: Rabbi Nechunya ben Hakana prayed briefly on entering the study hall that no error come through him, and on leaving thanked God for his lot among those who learn rather than idle on street corners.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזהרו בכבוד חבריכם",
+      "en": "Rabbi Eliezer, ill, told his students the paths of life: honor your peers, keep your children from heretical argument and near scholars, and know before Whom you stand when praying.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יהי רצון שתהא מורא שמים עליכם כמורא בשר ודם",
+      "en": "Rabbi Yochanan ben Zakkai wept because a human king's anger and sentence are temporary but God's are eternal; he blessed his students to fear Heaven as they fear flesh and blood, since one who sins hopes no person will see.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בכל יום ויום מתפלל אדם שמנה עשרה",
+      "en": "Mishnah: Rabban Gamliel says to pray the full eighteen blessings daily, Rabbi Yehoshua an abridged version, and Rabbi Akiva full if fluent and abridged if not; Rabbi Eliezer says fixed prayer is not supplication; in danger one prays briefly and one faces the Temple as far as possible.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הני שמונה עשרה כנגד מי",
+      "en": "What do the eighteen blessings correspond to? Rabbi Hillel: eighteen mentions of God in Psalm 29; Rav Yosef: eighteen mentions in the Shema; Rabbi Yehoshua ben Levi: the eighteen vertebrae of the spine.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עד שיתפקקו כל חוליות שבשדרה",
+      "en": "One must bow until every vertebra protrudes; Ulla says until he can see a coin opposite his heart, and Rabbi Chanina says once he moves his head forward he need not bow further, which Rava allows only if he strains and looks like one bowing.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "הני תמני סרי תשסרי הווין",
+      "en": "The blessings actually number nineteen; Rabbi Levi says the blessing against heretics was added later at Yavne, and each view finds a matching extra: 'the God of glory thunders', the word 'one', or the small bottom vertebra.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "שמעון הפקולי הסדיר שמונה עשרה ברכות",
+      "en": "Baraita: Shimon HaPakuli arranged the blessings before Rabban Gamliel at Yavne, who asked if anyone could compose the blessing against heretics; Shmuel HaKatan did, and the next year forgot it, continuing on 29a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How much of the Amidah to pray each day",
+    "cols": ["Rabban Gamliel", "Rabbi Yehoshua", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Daily Amidah", "cells": ["Full eighteen blessings", "An abridged version", "Full if fluent, otherwise abridged"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

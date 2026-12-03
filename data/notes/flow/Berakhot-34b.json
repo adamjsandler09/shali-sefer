@@ -1,0 +1,105 @@
+{
+  "ref": "Berakhot 34b",
+  "summary": "The amud finishes the rules of bowing (a High Priest and a king bow more), and the different kinds of bowing. The last Mishnah of the perek says an error in prayer is a bad omen and that Rabbi Chanina ben Dosa could tell from the fluency of his prayer whether a sick person would live. The Gemara then discusses the reward of the righteous and penitents, tells two stories about his prayers, and closes the perek with advice about where to pray.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כהן גדול בסוף כל ברכה וברכה",
+      "en": "A High Priest bows at the end of each blessing and a king at the beginning and end of each, though Rabbi Yehoshua ben Levi, as told by Rabbi Yitzchak bar Nachmani, says the High Priest bows at the beginning of each and a king, once he bows, does not rise until the end.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קידה על אפים",
+      "en": "A baraita defines three bows: kidda is on the face, keria on the knees, and hishtachava'a is spreading hands and legs.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הכורע בהודאה הרי זה משובח",
+      "en": "Two baraitot disagree on bowing at the thanksgiving blessing; answered that one speaks of bowing at its beginning and the other at its end, and Rava defended bowing at both by pointing to Rav Nachman and Rav Sheshet, with the objection resolved as referring to Hallel or Grace after Meals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המתפלל וטעה סימן רע לו",
+      "en": "Mishnah: one who errs in prayer has a bad sign, and for a leader it is a bad sign for those who sent him; Rabbi Chanina ben Dosa said of the sick 'this one will live, this one will die', by whether his prayer was fluent.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אהייא",
+      "en": "Which blessing is meant? The blessing of the Patriarchs, and a baraita says one who cannot focus on all blessings should focus on at least that one.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "בורא ניב שפתים שלום שלום לרחוק ולקרוב",
+      "en": "Rabbi Yehoshua ben Levi derives the sign of fluent speech from a verse in Isaiah saying God creates the speech of the lips and heals.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין בין העולם הזה לימות המשיח אלא שעבוד מלכויות בלבד",
+      "en": "Rabbi Yochanan: the prophets spoke of one who marries his daughter to a scholar, of messianic days, and of penitents, but not of what awaits scholars, the World to Come, and the fully righteous, of which 'no eye has seen'; Shmuel disagrees that messianic days differ only by freedom from foreign rule.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מקום שבעלי תשובה עומדין צדיקים גמורים אינם עומדין",
+      "en": "Rabbi Abbahu says the place of penitents is beyond even the fully righteous, because the verse greets the far before the near; Rabbi Yochanan reads 'far' as one who was far from sin from the start.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "זה יין המשומר בענביו",
+      "en": "'No eye has seen' refers, for Rabbi Yehoshua ben Levi, to wine kept in its grapes since creation, and for Rabbi Shmuel bar Nachmani to Eden itself, which differs from the Garden Adam lived in.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "לא נביא אנכי ולא בן נביא אנכי",
+      "en": "When Rabban Gamliel's son fell sick, Rabbi Chanina ben Dosa prayed and announced the fever had left him, knowing only by the fluency of his prayer, and the messengers' note of the time matched exactly.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הוא דומה כעבד לפני המלך",
+      "en": "Rabbi Yochanan ben Zakkai asked Rabbi Chanina to pray for his own son, and said he himself is like a minister before the king, while Rabbi Chanina is like a servant who may enter at any time.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אל יתפלל אדם אלא בבית שיש שם חלונות",
+      "en": "Rabbi Yochanan: pray in a room with windows, as in Daniel; Rav Kahana: one who prays in a field, or lists his specific sins, is brazen.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Penitents and the fully righteous",
+    "cols": [
+      "Rabbi Abbahu",
+      "Rabbi Yochanan"
+    ],
+    "rows": [
+      {
+        "label": "Meaning of 'far' in Isaiah's 'peace to the far and near'",
+        "cells": [
+          "The penitent, greeted first",
+          "One far from sin from the start"
+        ]
+      },
+      {
+        "label": "Where penitents stand",
+        "cells": [
+          "Above even the fully righteous",
+          "Not stated; 'far' is the fully righteous"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided",
+      "Not decided"
+    ]
+  }
+}

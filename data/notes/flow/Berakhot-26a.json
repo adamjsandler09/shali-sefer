@@ -4,7 +4,7 @@
   "steps": [
     {
       "type": "n",
-      "he": "סֵפֶר תּוֹרָה צָרִיךְ לַעֲשׂוֹת לוֹ מְחִיצָּה עֲשָׂרָה".replace("ֵ","").replace("ְ","").replace("ָ","").replace("ּ","").replace("ׂ","").replace("ַ","").replace("ִ","").replace("ֹ",""),
+      "he": "ספר תורה צריך לעשות לו מחיצה עשרה",
       "en": "Rabbi Yehoshua ben Levi: if a Torah scroll is in a room where one wishes to have marital relations, a ten-handbreadth partition must be set up; Mar Zutra tells Mar bar Rav Ashi this applies only when he has no other room, and the latter admits he had not thought of it.",
       "refTo": null
     },
@@ -40,7 +40,7 @@
     },
     {
       "type": "p",
-      "he": "תנו רבי חייא בהדיא",
+      "he": "תני רבי חייא בהדיא",
       "en": "Resolved from the Mishnah's last case, which is the same pattern of lesser impurity then greater, and from Rabbi Chiyya's explicit baraita: Rabbi Yehuda exempts him too.",
       "refTo": 6
     },

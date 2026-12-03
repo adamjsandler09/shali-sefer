@@ -1,0 +1,62 @@
+{
+  "ref": "Berakhot 29b",
+  "summary": "The amud finishes the rule about forgetting the rain request in the Amidah and then the rule for forgetting Rosh Chodesh's addition, depending on how far he has gone. It explains Rabbi Eliezer's 'fixed prayer' in several ways, and 'parashat ha'ibur', and gives several short prayers for dangerous places. It ends with Elijah's advice to pray the traveler's prayer, which continues into 30a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הא דאדכר בתר שומע תפלה",
+      "en": "The contradiction about forgetting the rain request is settled: he repeats the whole Amidah only if he remembers after 'Who hears prayer', when he can no longer insert it there.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "טעה ולא הזכיר של ראש חדש",
+      "en": "One who forgot the Rosh Chodesh addition returns to the Temple-service blessing if he remembers before finishing; if he has finished, he returns to the beginning, though Rav Pappa says only if he already moved his feet.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רגיל לומר תחנונים אחר תפלתו",
+      "en": "Rav Nachman bar Yitzchak adds that one accustomed to reciting supplications after his prayer is treated as still within it, in two versions of his statement.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי קבע",
+      "en": "What is the 'fixed' prayer that Rabbi Eliezer says is no supplication? Rabbi Oshaya: prayer that feels like a burden; the Rabbis: not said as supplication; Rabba and Rav Yosef: one cannot add something new; Abaye and Rabbi Chanina bar Avin: not prayed at the reddening of the sun.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אנא יכילנא לחדושי בה מילתא",
+      "en": "Rabbi Zeira says he could add something new but fears becoming confused; in the West they curse one who prays at the reddening of the sun at evening, lest he lose track of the time.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מאי פרשת העבור",
+      "en": "What is 'parashat ha'ibur' in Rabbi Yehoshua's prayer? Mar Ukva: even when You are filled with anger at them like a pregnant woman, or even when they transgress the Torah, may their needs be before You.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המהלך במקום גדודי חיה ולסטים מתפלל תפלה קצרה",
+      "en": "A baraita gives short prayers for dangerous places from Rabbi Eliezer, Rabbi Yehoshua, Rabbi Elazar son of Rabbi Tzadok, and Acherim, who pray that each person be given his needed livelihood; Rav Huna rules like Acherim.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המלך בקונך וצא",
+      "en": "Elijah told Rav Yehuda to consult his Creator before leaving on a journey; Rav Chisda says this means the traveler's prayer, which asks for peace on the way and grace in the eyes of those who see him, and the next lines say to pray in the plural.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What makes a prayer 'fixed'",
+    "cols": ["Rabbi Oshaya", "The Rabbis", "Rabba and Rav Yosef", "Abaye bar Avin and Rabbi Chanina bar Avin"],
+    "rows": [
+      { "label": "Fixed prayer is", "cells": ["A burden to him", "Not said as supplication", "Cannot add anything new", "Not prayed at the reddening of the sun"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Not decided"]
+  }
+}

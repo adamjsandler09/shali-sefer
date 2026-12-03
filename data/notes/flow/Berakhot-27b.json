@@ -1,0 +1,75 @@
+{
+  "ref": "Berakhot 27b",
+  "summary": "The amud explains why Rabbi Yirmeya could pray behind Rav, then treats praying the Shabbat prayer early on Friday and the havdala prayer early on Shabbat. It then asks what the Mishnah means by the evening prayer having no fixed time: that it is optional, as Rabbi Yehoshua held against Rabban Gamliel. The story of how Rabban Gamliel humiliated Rabbi Yehoshua and was removed as Nasi begins, and it carries on into 28a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "לא כנגד רבו ולא אחורי רבו",
+      "en": "Rav Yehuda's rule against praying beside or behind one's teacher, and a baraita of Rabbi Eliezer that doing so causes the Divine Presence to leave Israel, seem to contradict Rabbi Yirmeya praying behind Rav.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שאני רבי ירמיה בר אבא דתלמיד חבר הוה",
+      "en": "Rabbi Yirmeya was a disciple-colleague of Rav, not an ordinary student, as shown by his asking Rav plainly whether he had 'separated' for Shabbat.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ומי בדיל והאמר רבי אבין",
+      "en": "Did Rav really need to separate from work? Rabbi once prayed early on Friday and still went to the bathhouse and taught; Rava answers that this was before the decree against sweating there, and a case of Abaye permitting work after an early prayer was a mistake about nightfall.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שאני צבור דלא מטרחינן להו",
+      "en": "Against the objection that a mistake can't be undone, since a congregation that mistakenly prayed the havdala prayer on Shabbat did not repeat it, the Gemara says a community is different and we do not burden them.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מתפלל אדם של שבת בערב שבת ואומר קדושה על הכוס",
+      "en": "Shmuel, with the halakha following him: one who prays the Shabbat prayer early on Friday also says kiddush over the cup, and one who prays the evening prayer early on Shabbat says havdala over the cup.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בצד תמרה הוה",
+      "en": "Ulla gives a different version of the story Rav told of Rabbi Yishmael son of Rabbi Yosei praying early on Friday: it was by a palm tree, with Rabbi Elazar son of Rabbi Yosei, and about the end of Shabbat.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "תפלת הערב אין לה קבע",
+      "en": "What does the Mishnah mean that the evening prayer has no fixed time, rather than 'all night'? The answer: it follows the view that evening prayer is optional.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבן גמליאל אומר חובה",
+      "en": "Rabban Gamliel says the evening prayer is obligatory and Rabbi Yehoshua says it is optional; Abaye rules like the first and Rava like the second.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "המתן עד שיכנסו בעלי תריסין לבית המדרש",
+      "en": "A student heard 'optional' from Rabbi Yehoshua and 'obligatory' from Rabban Gamliel, who told him to wait for the scholars; when Rabban Gamliel asked in the study hall if anyone disagreed, Rabbi Yehoshua said no, and then admitted he had said it when told to stand.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "נוקמיה לרבי אלעזר בן עזריה",
+      "en": "Rabban Gamliel kept lecturing while Rabbi Yehoshua stood, until the people made the translator stop, and they decided to remove him; they chose Rabbi Elazar ben Azarya, who was wise, rich and a tenth-generation descendant of Ezra, and he went to consult his wife.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Is the evening prayer obligatory?",
+    "cols": ["Rabban Gamliel", "Rabbi Yehoshua"],
+    "rows": [
+      { "label": "Evening prayer", "cells": ["Obligatory", "Optional"] },
+      { "label": "Later Amoraim", "cells": ["Abaye rules like this", "Rava rules like this"] }
+    ],
+    "ruling": ["Abaye: halakha like this", "Rava: halakha like this"]
+  }
+}

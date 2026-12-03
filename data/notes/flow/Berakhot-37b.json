@@ -1,0 +1,57 @@
+{
+  "ref": "Berakhot 37b",
+  "summary": "The amud finishes Rabbi Yehuda's version of the dispute between Rabban Gamliel and the Rabbis on the after-blessing, and repairs the Tosefta on rice. It then gives Rava's and Rav Yosef's rules for porridge-like dishes and for bread crumbs, with proofs from meal-offerings, and ends with what counts as bread for challah (terokanin, terita, bread for kutach), which carries on into 38a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כל שאינו לא משבעת המינין ולא מין דגן",
+      "en": "In Rabbi Yehuda's version, for the seven species not made into bread Rabban Gamliel says three blessings and the Sages one; for something neither a species of the seven nor a grain, such as rice bread, Rabban Gamliel says one abridged blessing and the Sages none.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "במאי אוקימתא כרבן גמליאל",
+      "en": "The Tosefta on rice cannot follow Rabban Gamliel, who would require Grace even for dates, so it follows the Rabbis, with the text emended to say that after rice one recites no blessing at all.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "האי ריהטא דחקלאי דמפשי ביה קמחא",
+      "en": "Rava first said that a farmers' flour-and-honey porridge with extra flour is 'various kinds of nourishment' while Mechoza's, with less flour, is 'all things', then reversed himself, saying both get 'nourishment' by Rav and Shmuel's rule.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי חביצא דאית ביה פרורין כזית",
+      "en": "Rav Yosef: a cooked dish with bread pieces of an olive's size gets 'brings forth bread' and the three Graces, but without them it gets 'nourishment' and the abridged blessing.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "היה עומד ומקריב מנחות בירושלים",
+      "en": "He proves it from meal-offerings which the priest crumbled to olive-sized pieces and then blessed 'brings forth bread'; Abaye objects from the baraita that Rabbi Yishmael's school crushed them to flour, and the answer is that the pieces came from a large loaf.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "והוא דאיכא עליה תוריתא דנהמא",
+      "en": "The conclusion: Rav Sheshet says the blessing for bread applies even to smaller crumbs, while Rava requires that they still look like bread.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "טרוקנין חייבין בחלה",
+      "en": "Terokanin were said to be obligated in challah, but Rabbi Yochanan says they are exempt, and Abaye says terita is exempt too, as is bread made for kutach, where Rabbi Yehuda says the way it is made shows its purpose, a point that continues on 38a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "After-blessing for foods that are not bread (Rabbi Yehuda's version)",
+    "cols": ["Rabban Gamliel", "The Sages"],
+    "rows": [
+      { "label": "Seven species, not made into bread", "cells": ["Three blessings of Grace", "One blessing"] },
+      { "label": "Neither seven species nor grain (rice bread)", "cells": ["One abridged blessing", "No blessing but 'who creates many forms of life'"] }
+    ],
+    "ruling": ["Not decided on this amud", "Followed in the emended Tosefta"]
+  }
+}

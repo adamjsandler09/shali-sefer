@@ -1,0 +1,63 @@
+{
+  "ref": "Berakhot 36b",
+  "summary": "The amud finishes the caper-bush: its buds are not treated as protecting the fruit, so they are not subject to orla, and the halakha follows Mar bar Rav Ashi. It then discusses the blessing over peppers and ginger, and over a cooked mixture of flour and honey, where Rav Yehuda and Rav Kahana differ. It ends with Rav and Shmuel's rule for anything containing the five grains, continuing on 37a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ובלבד שלא יראנו לוקט",
+      "en": "If the buds were uncertain orla, outside Eretz Yisrael one could eat even the berries by buying from a gentile; the Gemara answers that leniency of Rabbi Akiva against Rabbi Eliezer is followed, but Beit Shammai against Beit Hillel is treated as if not in the Mishnah.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "היכא אמרינן דנעשה שומר לפרי",
+      "en": "Why are the buds not forbidden as protecting the fruit? Rava says they must exist when the fruit is picked, which Abaye challenges from the pomegranate flower, so Rava adds they must remain until the fruit is ripe.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "סמדר אסור מפני שהוא פרי",
+      "en": "Rav Nachman forbids date coverings that fall off early, following Rabbi Yosei, but Rav Shimi objects from the Mishnah on Shemitah trees, so Rava finally says a covering counts as protection only if removing it kills the fruit.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ושקלוה לנץ דרמונא ויבש רמונא",
+      "en": "Supporting this, they removed a pomegranate's flower and the fruit withered, but removed a caper's flower and the fruit survived, so the halakha follows Mar bar Rav Ashi, and the buds are blessed 'fruit of the ground'.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "פלפלי רב ששת אמר",
+      "en": "What blessing goes on peppers? Rav Sheshet says 'all things', and Rava says none, consistent with his saying that chewing pepper or ginger on Yom Kippur is not eating.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הא ברטיבתא הא ביבשתא",
+      "en": "Rabbi Meir's baraita that peppers are subject to orla, and Rava's blessing over Indian ginger, are reconciled by the difference between fresh and dry.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "חביץ קדרה וכן דייסא",
+      "en": "What blessing goes on a cooked flour and honey dish? Rav Yehuda says 'all things' because the honey is main, and Rav Kahana says 'various kinds of nourishment' because the flour is main; Rav Yosef sides with Rav Kahana.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שיש בו מחמשת המינין",
+      "en": "Rav and Shmuel say anything containing the five grains gets that blessing, and also anything that is of the five grains; both statements are needed, the second not covering mixtures, continuing on 37a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing over cooked flour and honey",
+    "cols": ["Rav Yehuda", "Rav Kahana"],
+    "rows": [
+      { "label": "Which ingredient is main", "cells": ["Honey", "Flour"] },
+      { "label": "Blessing", "cells": ["All things by His word", "Various kinds of nourishment"] }
+    ],
+    "ruling": ["Not followed", "Rav Yosef: reasonable like this"]
+  }
+}

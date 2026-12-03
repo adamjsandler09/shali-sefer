@@ -1,0 +1,73 @@
+{
+  "ref": "Berakhot 27a",
+  "summary": "The Gemara settles that Rabbi Yehuda's 'until' includes the stated hour, proving it from the order of Musaf and Mincha and from Rabbi Yehuda ben Bava's testimony, and rules in the morning case like Rabbi Yehuda. For the afternoon prayer no ruling is given, so each person may follow either view. It then draws lessons from Rav's conduct, such as not passing in front of someone praying, and begins a question about how Rabbi Yirmeya prayed behind Rav, continuing on 27b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אלא מאי עד ולא עד בכלל אימא סיפא",
+      "en": "If 'until' did not include the hour, the Mishnah's Musaf clause is a problem: a baraita has Rabbi Yehuda say to pray Musaf before Mincha because Musaf's time is about to pass, which assumes both times overlap past the seventh hour, so 'until' must include the hour.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "פלג ראשונה קאמר",
+      "en": "Then what separates Rabbi Yehuda from the Rabbis on Mincha? Answer: his 'midpoint' means the end of the first half of the afternoon, eleven hours less a quarter, and 'until' includes it.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "ועל תמיד של שחר שקרב בארבע שעות",
+      "en": "Rav Nachman brings support from Rabbi Yehuda ben Bava's testimony in a Mishnah that the morning daily offering was brought at four hours, so the fourth hour still counts.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה הואיל ותנן בבחירתא כוותיה",
+      "en": "Rav Kahana: the halakha follows Rabbi Yehuda because Eduyyot, the chosen tractate, teaches it his way.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא להא דתנן וחם השמש ונמס",
+      "en": "Whose view is a baraita that says the manna melted at four hours? It matches neither Rabbi Yehuda nor the Rabbis, since morning lasts until four hours or noon, and the Gemara answers from the doubled word 'morning by morning'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר ליה רב חסדא לרב יצחק",
+      "en": "On the afternoon prayer, Rav Chisda asks Rav Yitzchak whether the halakha also follows Rabbi Yehuda; he has no answer.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מדרב מצלי של שבת בערב שבת מבעוד יום",
+      "en": "Rav Chisda tries to prove it from Rav praying the Shabbat prayer early on Friday, but this is turned back by Rav Huna and the Sages not praying until night.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "דעבד כמר עבד ודעבד כמר עבד",
+      "en": "Since no ruling was given, whoever acts like either view has acted properly.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "שמע מינה תלת",
+      "en": "When Rav finished praying without stepping back and disturbing Rabbi Yirmeya praying behind him, three rules follow: Shabbat prayer may be said Friday afternoon, a student may pray behind his teacher, and one may not pass in front of people praying.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא רבי אמי ורבי אסי חלפי",
+      "en": "Rabbi Ami and Rabbi Asi did pass people praying, but beyond four cubits.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "ורבי ירמיה היכי עביד הכי",
+      "en": "How could Rabbi Yirmeya pray behind Rav, since Rav Yehuda in Rav's name says one should never pray beside or behind one's teacher; the answer comes at the start of 27b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

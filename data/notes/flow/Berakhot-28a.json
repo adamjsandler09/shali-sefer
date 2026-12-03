@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 28a",
+  "summary": "The amud completes the story of Rabban Gamliel's removal: Rabbi Elazar ben Azarya becomes Nasi, the study hall opens to all students, Rabban Gamliel is reconciled with Rabbi Yehoshua, and the two share the leadership. It then returns to the Mishnah's Musaf and teaches that Mincha is prayed before Musaf, and that praying past the deadline of Rabbi Yehuda is blamed.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לית לך חיורתא",
+      "en": "Rabbi Elazar ben Azarya's wife warns he might be removed, he says one should use an expensive cup for a day even if it breaks tomorrow, and she says he has no white hair; that day, aged eighteen, a miracle turned his hair white.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סלקוהו לשומר הפתח ונתנה להם רשות לתלמידים ליכנס",
+      "en": "That day the doorkeeper was removed and all students were allowed in, since Rabban Gamliel had barred anyone whose inside was not like his outside; benches were added, four hundred or seven hundred according to the two views.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחזו ליה בחלמיה חצבי חיורי דמליין קטמא",
+      "en": "Rabban Gamliel feared he had withheld Torah from Israel and was shown white jugs full of ashes in a dream, but the Gemara says this was only to ease his mind.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "עדיות בו ביום נשנית",
+      "en": "On that day tractate Eduyyot was taught, every pending halakha was settled, and Rabban Gamliel still attended the study hall.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "בא יהודה גר עמוני לפניהם בבית המדרש",
+      "en": "Example from that day: Yehuda the Ammonite convert asked if he may marry into Israel; Rabban Gamliel forbade it, but Rabbi Yehoshua permitted it because Sennacherib mixed the nations and one who leaves a group is assumed to come from the majority, and they allowed him.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מכותלי ביתך אתה ניכר שפחמי אתה",
+      "en": "Rabban Gamliel went to appease Rabbi Yehoshua and saw the soot-black walls of his home; Rabbi Yehoshua said that woe to a generation led by one unaware of scholars' hardship; he forgave only when asked for the sake of Gamliel's father.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מוטב דאיקום ואיזיל אנא לגבייהו",
+      "en": "When the Sages ignored a launderer's message, Rabbi Yehoshua went himself, saying one who is neither a sprinkler nor the son of a sprinkler should not criticize one who is; Rabbi Akiva agreed to restore Rabban Gamliel.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "תלתא שבתי ורבי אלעזר בן עזריה חדא שבתא",
+      "en": "Because one cannot lower someone from holiness, and alternating weeks would breed jealousy, Rabban Gamliel taught three weeks and Rabbi Elazar ben Azarya one; the questioning student was Rabbi Shimon bar Yochai.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ושל מוספין כל היום",
+      "en": "Back to the Mishnah's Musaf: Rabbi Yochanan says one who delays it all day is still called negligent.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מתפלל של מנחה ואחר כך מתפלל של מוסף",
+      "en": "A baraita says to pray Mincha before Musaf since it is more frequent, while Rabbi Yehuda says Musaf first since its time passes sooner; Rabbi Yochanan rules like the Rabbis, a ruling Rabbi Zeira confirms from Rabbi Natan bar Tovi.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "נוגי ממועד אספתי ממך היו",
+      "en": "Rabbi Yehoshua ben Levi reads a verse in Zephaniah as warning that praying Musaf after seven hours (like Rabbi Yehuda) brings destruction, and Rabbi Elazar reads it likewise about morning prayer after four hours.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Order of Mincha and Musaf",
+    "cols": ["Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Which first", "cells": ["Mincha, then Musaf", "Musaf, then Mincha"] },
+      { "label": "Reason", "cells": ["Mincha is more frequent", "Musaf's time passes sooner"] }
+    ],
+    "ruling": ["Rabbi Yochanan rules like this", "Rabbi Yochanan: not the halakha"]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ref": "Berakhot 30a",
+  "summary": "The amud finishes the traveler's prayer (said in the plural, from the start of the journey, standing) and compares Havinenu with the short prayer for danger. It covers praying on a donkey, facing the Temple (or heaven if one cannot), and praying and reading Shema before leaving on a trip. It ends with the Mishnah that opens the question of Musaf with or without a city quorum, continuing into 30b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לישתף אינש נפשיה בהדי צבורא",
+      "en": "Abaye concludes the traveler's prayer: one should join himself to the community and say it in the plural.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מהיות טוב אל תקרא רע",
+      "en": "One prays it from the time he starts walking, for a journey of at least a parasang; Rav Chisda says standing, Rav Sheshet even walking, yet Rav Sheshet had himself stood up to pray beside Rav Chisda.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי איכא בין הביננו לתפלה קצרה",
+      "en": "What differs between Havinenu and the short prayer of danger? The first counts as a real Amidah (with the first and last three blessings, standing, no repeat at home); the second is only a stand-in, so it may be said walking and must be repeated on arriving home.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היה רוכב על החמור והגיע זמן תפלה",
+      "en": "A baraita: if someone can hold his donkey, the rider dismounts to pray, otherwise he stays seated; Rabbi says he stays seated either way, since his mind would not be at ease, and Rava or Rabbi Yehoshua ben Levi rules like Rabbi.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סומא ומי שאינו יכול לכוין את הרוחות",
+      "en": "One who is blind or cannot tell the directions directs his heart to his Father in Heaven, as the verse says to pray to God.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "היה עומד בחוץ לארץ יכוין את לבו כנגד ארץ ישראל",
+      "en": "Otherwise one faces Eretz Yisrael from outside it, Jerusalem from within it, the Temple from Jerusalem, and the Holy of Holies from the Temple, so all Israel face one place; a verse about a neck like a tower hints at this, reading it as a hill all mouths turn to.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבוה דשמואל ולוי",
+      "en": "Shmuel's father and Levi would pray early before setting out and read Shema on the road, like a baraita saying a person who leaves early hears shofar, takes lulav or reads the megillah as needed, prays, and reads Shema when its time comes.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כדי שיסמוך גאולה לתפלה",
+      "en": "Rabbi Shimon ben Elazar says to read Shema and then pray in the wagon to join redemption to prayer; the dispute is whether praying standing or joining redemption to prayer is preferable.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "רב אשי מצלי בהדי צבורא ביחיד",
+      "en": "Mareimar and Mar Zutra gathered ten to pray before a festival lecture, while Rav Ashi prayed seated with the congregation and again standing at home, finding earlier solutions too burdensome or unsupported by older Sages.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין תפלת המוספין אלא בחבר עיר",
+      "en": "Mishnah: Rabbi Elazar ben Azarya says Musaf only with a city quorum, the Sages say with or without one, and Rabbi Yehuda says in his name that where a quorum exists an individual is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היינו תנא קמא",
+      "en": "Rabbi Yehuda's report seems identical to the first, but differs for an individual in a place with no quorum: the first holds he is exempt, Rabbi Yehuda holds he is obligated.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה שאמר משום רבי אלעזר בן עזריה",
+      "en": "Rav Huna bar Chinnana in Rav Chiyya's name rules like Rabbi Yehuda, supported by Shmuel's saying he never prayed Musaf as an individual, a thought that continues on 30b.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Musaf with or without a city quorum",
+    "cols": ["Rabbi Elazar ben Azarya (first report)", "The Sages", "Rabbi Yehuda in his name"],
+    "rows": [
+      { "label": "Where there is a city quorum", "cells": ["Musaf is prayed there", "Musaf is prayed", "Individual is exempt"] },
+      { "label": "Individual with no quorum", "cells": ["Exempt", "Obligated", "Obligated"] }
+    ],
+    "ruling": ["Not followed", "Not followed", "Rav Huna bar Chinnana: halakha like this"]
+  }
+}
