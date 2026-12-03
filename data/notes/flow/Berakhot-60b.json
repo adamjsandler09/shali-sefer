@@ -1,0 +1,74 @@
+{
+  "ref": "Berakhot 60b",
+  "summary": "The amud gives the prayers for entering and leaving the bathroom, going to sleep, waking up, and each step of dressing in the morning. It then returns to the Mishnah's duty to bless bad events like good ones, with several verses as proof, and tells how Rabbi Akiva said 'everything God does is for the best' and was spared; the story ends on 61a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הנכנס לבית הכסא, אומר",
+      "en": "Entering the bathroom one asks the accompanying angels to give way; Abaye says to ask them to guard and wait instead, and on leaving one blesses God who formed man with many openings, which must not be blocked.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי חתים? אמר רב",
+      "en": "How should the blessing end? Rav says 'Healer of the sick', Shmuel objects that this makes everyone sick, so 'Healer of all flesh', and Rav Sheshet 'who does wonders'; Rav Pappa says say both.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הנכנס לישן על מטתו, אומר מ״שמע ישראל״",
+      "en": "Before sleep one recites Shema through its first paragraphs, blesses God who brings sleep, and prays for peace, Torah, a good inclination and no bad dreams.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כי מתער אומר: ״אלהי, נשמה שנתת בי טהורה",
+      "en": "On waking one thanks God for the pure soul He restored.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כי שמע קול תרנגולא, לימא",
+      "en": "A blessing for each morning act: hearing the rooster, opening the eyes, sitting up, dressing, standing, stepping on the ground, walking, putting on shoes, belt and head cover.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כי מעטף בציצית, לימא",
+      "en": "Blessings for wrapping in tzitzit, putting on tefillin (arm and head), washing the hands, and washing the face, with a prayer to cling to Torah and good company and to find favor.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי חייב לברך על הרעה כשם שמברך על הטובה",
+      "en": "The Mishnah does not mean 'good and does good' for bad tidings, since that was already ruled 'the true Judge'; Rava says it means accepting bad news with joy.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חסד ומשפט אשירה לך ה׳ אזמרה",
+      "en": "Proofs that one praises God for the bad as well: Rabbi Levi cites 'loving-kindness and justice, I will sing'; Rabbi Shmuel bar Nachmani 'in God I will praise His word'; Rabbi Tanchum the cup of salvation and trouble; the Rabbis 'the Lord has given and the Lord has taken'.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כל דעביד רחמנא לטב עביד",
+      "en": "Rav Huna, Rav, Rabbi Meir and Rabbi Akiva: one should always say 'all that God does is for the best'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מטא לההיא מתא, בעא אושפיזא לא יהבי ליה",
+      "en": "Rabbi Akiva was refused lodging in a town, slept in a field, lost his candle to the wind, his rooster to a cat and his donkey to a lion, and each time said it was for the best; that night an army took the town captive.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Source for blessing the bad like the good",
+    "cols": ["Rabbi Levi", "Rabbi Shmuel bar Nachmani", "Rabbi Tanchum", "The Rabbis"],
+    "rows": [
+      { "label": "Verse", "cells": ["'Loving-kindness and justice I will sing' (Ps. 101)", "'In God I will praise His word' (Ps. 56)", "'Cup of salvation' and 'trouble and sorrow' (Ps. 116)", "'The Lord has given and taken away' (Job 1)"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Not decided"]
+  }
+}

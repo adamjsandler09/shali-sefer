@@ -1,0 +1,80 @@
+{
+  "ref": "Berakhot 61b",
+  "summary": "The amud finishes the organs of the body and then the two inclinations (the righteous, the wicked and the middling). It explains 'with all your soul' through Rabbi Eliezer and Rabbi Akiva, and tells how Rabbi Akiva taught Torah publicly despite the decree, was tortured and died saying Shema. It then returns to the Mishnah's Temple rules, limiting where irreverence applies and disputing which direction one may face while relieving oneself.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ריאה שואבת כל מיני משקין, כבד כועס",
+      "en": "Each organ has a role: the lungs draw liquid, the liver is angry, the gall calms it, the spleen laughs, the stomach brings sleep and the nose wakes; if the roles reverse a person wastes away, and if both sleep or both wake he dies.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "צדיקים יצר טוב שופטן",
+      "en": "Rabbi Yosei HaGelili: the good inclination rules the righteous, the evil inclination the wicked, and both rule the average; Rabba says he is average, Abaye says that leaves no room for the rest, and Rav says the world was made for Ahab and Rabbi Chanina ben Dosa.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אם נאמר בכל נפשך, למה נאמר בכל מאדך",
+      "en": "Why say both 'soul' and 'might'? Rabbi Eliezer says one's body may be dearer than his money or the reverse, so the verse covers both; Rabbi Akiva says 'soul' means even if God takes it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גזרה מלכות הרשעה שלא יעסקו ישראל בתורה",
+      "en": "When Rome banned Torah study, Pappos ben Yehuda asked Rabbi Akiva if he was not afraid; Rabbi Akiva told the fable of a fox who asked fish to come onto dry land.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ומה במקום חיותנו, אנו מתיראין",
+      "en": "The fish answer that if they fear in their habitat, they will fear more on land; likewise Torah is Israel's life and abandoning it would be worse.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אשריך רבי עקיבא שנתפסת על דברי תורה",
+      "en": "Both were imprisoned and Pappos said Rabbi Akiva is lucky to be held for Torah while he was held for idle matters.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והיה מקבל עליו עול מלכות שמים",
+      "en": "As Rabbi Akiva's flesh was raked with iron combs he recited Shema, saying he had long wished to fulfill 'with all your soul'; he drew out the word 'echad' until he died, and a heavenly voice called him happy.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "זו תורה וזו שכרה",
+      "en": "The angels asked if this was the reward for Torah; God answered with the second half of the verse, 'whose portion is in life', and a heavenly voice said Rabbi Akiva is destined for the World-to-Come.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "לא אמרו אלא מן הצופים ולפנים, וברואה",
+      "en": "The Mishnah's ban on flippancy toward the eastern gate applies only from Mount Scopus inward, where one can see the Temple, with no fence, and when the Divine Presence rests.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנפנה ביהודה, לא יפנה מזרח ומערב",
+      "en": "A baraita says in Judea one relieves oneself facing north or south and in the Galilee east or west; Rabbi Yosei permits it when the Temple cannot be seen, and the Rabbis forbid.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר: בזמן שבית המקדש קיים — אסור",
+      "en": "Another baraita adds Rabbi Yehuda forbids it only while the Temple stands, and Rabbi Akiva forbids it everywhere, including outside Eretz Yisrael; Rabba kept to Rabbi Akiva by placing bricks east and west.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Facing east or west to relieve oneself",
+    "cols": ["Tanna Kamma", "Rabbi Yosei", "Rabbi Yehuda", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Rule", "cells": ["Forbidden to face east or west (Judea), north or south (Galilee)", "Forbidden only where the Temple can be seen, with no fence, and the Divine Presence present", "Forbidden only while the Temple stands", "Forbidden everywhere, even outside Eretz Yisrael"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud", "Followed by Rabba in practice"]
+  }
+}

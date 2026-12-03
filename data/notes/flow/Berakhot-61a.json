@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 61a",
+  "summary": "The amud ends the story of Rabbi Akiva and says that one's words before God should be few. It then reads the double yod in 'vayyitzer' as two inclinations and builds a long discussion on whether Eve was created as a second face or as a rib-like tail of Adam, ending with how one should walk behind a woman or toward a synagogue, and with teachings about the evil inclination and the organs of the body, continuing on 61b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לעולם יהיו דבריו של אדם מועטין לפני הקדוש ברוך הוא",
+      "en": "Rabbi Akiva's story ends with 'all is for the best', and Rabbi Meir adds that one's words before God should be few, from 'let your words be few'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מאי דכתיב וייצר ה׳ אלהים את האדם בשני יודין",
+      "en": "Rav Nachman bar Rav Chisda reads the double yod in 'vayyitzer' as God creating two inclinations; Rav Nachman bar Yitzchak objects that animals also have an inclination, so it means 'woe from my Creator and woe from my inclination', or that Adam had two faces.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רב ושמואל: חד אמר פרצוף. וחד אמר זנב",
+      "en": "Rav and Shmuel dispute the 'tzela' taken from Adam: one says a face (side), the other a tail (a rib-like appendage).",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אחור וקדם צרתני",
+      "en": "Each verse is made to fit both views: 'behind and before' is two faces, or for the tail view, Adam was last in creation and first in punishment, which the Gemara places in the flood.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "זכר ונקבה בראם",
+      "en": "'Male and female He created them' fits the face view; for the tail view it means God first planned two and then created one; 'closed the flesh' only covers the incision.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ויבן ה׳ אלהים את הצלע",
+      "en": "'And He built' fits the tail view; the face view reads it as God braiding Eve's hair, or building her like a storehouse narrow on top and wide below, and God acted as Adam's best man.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ולמאן דאמר פרצוף, הי מינייהו סגי ברישא",
+      "en": "If they were face to face, which walked in front? The man, since a man should not walk behind a woman, even his wife, nor in a river behind her.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המרצה מעות לאשה מידו לידה כדי להסתכל בה",
+      "en": "One who counts money from his hand to a woman's in order to look at her is not cleared from Gehenna, even with Moses' merit.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנוח עם הארץ היה, דכתיב",
+      "en": "Rav Nachman says Manoah was an ignoramus since he walked after his wife; Rav Nachman bar Yitzchak says 'after' means following her advice, as with Elkana and Elisha.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחורי ארי ולא אחורי אשה",
+      "en": "Rabbi Yochanan: better behind a lion than a woman, a woman than idolatry, idolatry than a synagogue during prayer, unless one carries something, has another entrance, rides a donkey, or wears tefillin.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יצר הרע דומה לזבוב ויושב בין שני מפתחי הלב",
+      "en": "Rav: the evil inclination is like a fly sitting between the heart's two openings; Shmuel: it is like a grain of wheat; and a baraita says the right kidney advises good and the left evil.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What was Eve's origin?",
+    "cols": ["Rav or Shmuel: face", "The other: tail"],
+    "rows": [
+      { "label": "Adam's tzela", "cells": ["A face or side of Adam", "An appendage, like a rib"] },
+      { "label": "'Behind and before'", "cells": ["Two faces", "Last in creation, first in punishment"] },
+      { "label": "'And He built'", "cells": ["God braided her hair, or built her like a storehouse", "A new building"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

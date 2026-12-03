@@ -1,0 +1,82 @@
+{
+  "ref": "Berakhot 53b",
+  "summary": "The amud closes the Mishnah on havdalah (how close one must be to benefit from the light), then the dispute on one who forgot to say Grace after Meals, how long Grace may be said, answering amen, and the oil for the hands. It ends perek eight, with a baraita deriving the order of washing, oil and Grace from 'you shall be holy'.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואין מברכין על הנר עד שיאותו",
+      "en": "Rav says the Mishnah's 'until he benefits from the light' means only that he could use it if standing close, even if he is far away.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אינו מברך עד שיראה שלהבת וישתמש לאורה",
+      "en": "A Tosefta says one must both see the flame and use its light; the Gemara's case of seeing but not using the light is a dimming flame, and Rava says the Mishnah really requires actual benefit, as close as to tell one coin from another.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "גחלים לוחשות — מברכין עליהן",
+      "en": "One may bless over glowing coals that ignite a wood chip on their own, but not over dimming coals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מחזרין על האור כדרך שמחזרים על המצות",
+      "en": "Rav: one does not chase after a flame as one chases mitzvot, and Rabbi Zeira would bless a flame only if it came to him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת בשכח, אבל במזיד, דברי הכל יחזור למקומו ויברך",
+      "en": "The dispute over one who ate and forgot to say Grace (Beit Shammai: return to the place; Beit Hillel: bless where he remembered) applies to forgetting; if done on purpose, all agree he must return.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מי ששכח ארנקי בראש הבירה לא יעלה ויטלנה",
+      "en": "Beit Hillel mock the need to go back up to the Temple Mount, and Beit Shammai answer that one climbs for a purse, so surely for Heaven; two students show this, one who returned finding a gold purse, one who didn't being eaten by a lion.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אנשאי יונה דדהבא",
+      "en": "Rabba bar bar Chana, on a caravan, said he forgot a golden dove so they would wait while he blessed, and found one; Israel is compared to a dove which is saved only by its wings, the mitzvot.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כמה שיעור עכול",
+      "en": "How long is digestion? Rabbi Yochanan says as long as he is not hungry, Reish Lakish says as long as he is thirsty from eating (or the time to walk four mil, depending on the size of the meal).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למימרא דישראל אף על גב דלא שמע כולה ברכה עונה",
+      "en": "Can one answer amen without hearing the whole blessing, and does he fulfil his duty? Chiyya bar Rav says this is one who did not eat with them, and Rav tells his son to hurry and bless himself.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "גדול העונה אמן יותר מן המברך",
+      "en": "Rabbi Yosei says answering amen is greater than blessing, as supported by Rabbi Nehorai; this is a dispute of Tannaim, and one answers amen after schoolchildren only when they are fulfilling their obligation.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "שמן מעכב את הברכה, דברי רבי זילאי",
+      "en": "Rabbi Zilai says lack of oil prevents Grace, Rabbi Zivai says it does not, and Rav Zuhamai says dirty hands are unfit for Grace; Rav Nachman bar Yitzchak instead cites a baraita on 'you shall be holy' for first water, last water, oil and Grace.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "One who forgot Grace after Meals",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Where to bless", "cells": ["Return to where he ate", "Where he remembered"] },
+      { "label": "Intentional omission", "cells": ["Return to the place", "Return to the place (all agree)"] },
+      { "label": "Time limit", "cells": ["Until digestion", "Until digestion"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

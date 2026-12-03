@@ -1,0 +1,109 @@
+{
+  "ref": "Berakhot 50a",
+  "summary": "Continuing the discussion of how the leader opens the zimmun, the amud concludes that 'let us bless' is better than 'bless', then lists wording that marks a Torah scholar from an ignoramus. It then clarifies the Mishnah's zimmun for large groups (Rabbi Akiva's single formula is the halakha) and opens the next Mishnah on when a group may or may not split for zimmun, with the discussion continuing into 50b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ששה נחלקין עד עשרה",
+      "en": "Although 'bless' is permitted, 'let us bless' is preferable, since six diners may divide into two groups, which makes sense only if the leader includes himself; if 'bless' were better, splitting would be pointless.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומברכותיו של אדם ניכר אם תלמיד חכם הוא אם לאו",
+      "en": "A baraita adds that neither wording is reprimanded, and that a person's blessings reveal whether he is a scholar: Rabbi says 'by His goodness we live' marks a scholar, while 'from His goodness' marks an ignoramus, since it implies only some of God's goodness.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והכתיב ומברכתך יברך את בית עבדך לעולם",
+      "en": "Abaye objects that David himself said 'from Your blessing'; the answer is that in a request it is different, and even then 'open your mouth wide' applies only to Torah matters. Rabbi also calls \"we live\" (not \"they live\") the scholar's wording; the Sages of Neharbela taught the reverse, but the halakha does not follow them.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "נברך שאכלנו משלו הרי זה תלמיד חכם",
+      "en": "Rabbi Yochanan: 'let us bless the One whose food we ate' is a scholar's wording, while 'to the One from whose food we ate' or 'for the food we ate' is an ignoramus's, since it could sound like blessing the host; Rav Ashi explains the miracles blessing differs because only God makes miracles.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא אמרן אלא בשלשה, דליכא שם שמים",
+      "en": "Rav Huna son of Rav Yehoshua limits this to a zimmun of three, which lacks God's name; in a zimmun of ten the Name makes the object of the blessing clear.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אחד עשרה ואחד עשרה רבוא. הא גופא קשיא",
+      "en": "The Mishnah says the formula is the same for ten and for ten thousand, yet then gives different wording for a hundred, a thousand and ten thousand.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא קשיא, הא רבי יוסי הגלילי, הא רבי עקיבא",
+      "en": "Rav Yosef: these are two different Tannaim; Rabbi Yosei HaGelili varies the wording by crowd size (from a verse), while Rabbi Akiva uses one formula for any group of ten or more.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רבא: הלכה כרבי עקיבא",
+      "en": "Rava rules like Rabbi Akiva, so Ravina told Rav Hama bar Buzi he need not gather a hundred; Rava's own group at the Exilarch's house ate in threes so as not to offend him or fail to hear his blessing.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אין זמון למפרע",
+      "en": "Rabba Tosefa'a: if one of three began Grace alone, the other two may count him in their zimmun, but he cannot join theirs, because zimmun cannot work retroactively.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בהדי פלוגתא למה לך? ועוד, הא נהוג עלמא כרבי ישמעאל",
+      "en": "On Rabbi Akiva's 'Bless the Lord' versus Rabbi Yishmael's 'the blessed One': when Rafram read only 'Bless the Lord' the congregation added 'the blessed One', and Rava told him not to enter the dispute, since practice follows Rabbi Yishmael.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ששה נחלקין, עד עשרה. ועשרה אין נחלקין, עד עשרים",
+      "en": "Mishnah: three to five must not split, six to nine may split, ten may split only at twenty; two groups in one house who can see one another join their zimmun, otherwise each zimmuns alone.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קא משמע לן? תנינא חדא זימנא",
+      "en": "The Gemara asks what this Mishnah adds, since three already must zimmun; answers include Shmuel's case of three who sat to eat but had not yet eaten, three who ate from separate loaves, and three who came from three groups (Rav Huna, qualified by Rav Hisda to groups of three).",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Zimmun formula by size of group",
+    "cols": [
+      "Rabbi Yosei HaGelili",
+      "Rabbi Akiva",
+      "Rabbi Yishmael"
+    ],
+    "rows": [
+      {
+        "label": "Wording",
+        "cells": [
+          "Varies with the size of the crowd",
+          "Same for any group of ten or more",
+          "Same for any group; 'Bless the Lord, the blessed One'"
+        ]
+      },
+      {
+        "label": "Source",
+        "cells": [
+          "'In assemblies bless God' (Psalms 68)",
+          "Synagogue practice: 'Bless the Lord'",
+          "Synagogue: adds 'the blessed One'"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not followed",
+      "Halakha (Rava)",
+      "Practice in synagogue (Rava)"
+    ]
+  }
+}

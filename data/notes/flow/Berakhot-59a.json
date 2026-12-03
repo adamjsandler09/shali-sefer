@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 59a",
+  "summary": "The amud finishes the stars of Job, then explains each natural event in the Mishnah (earthquakes, thunder, gale winds, lightning) and the blessing said on each. It adds the blessing on a rainbow, whether mountains and hills need two blessings, and the clear firmament.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שני כוכבים מכימה והביא מבול לעולם",
+      "en": "Ursa Major seems to follow the Pleiades asking for its children back: God took two stars from the Pleiades for the flood and two from Ursa Major to fill the gap; they are not returned because a pit is not filled from its own earth, and in the future God will restore them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ועל הזועות. מאי זועות",
+      "en": "Rav Ketina says zeva'ot means an earthquake; a necromancer claimed God sheds two tears into the sea, and Rav Ketina called him a liar, though the earthquake itself is real.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סופק כפיו, שנאמר",
+      "en": "Rav Ketina says God claps His hands, Rabbi Natan that He sighs, the Rabbis that He kicks the firmament, and Rav Acha bar Yaakov that He presses His feet under the throne.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ועל הרעמים. מאי רעמים",
+      "en": "Shmuel says thunder is clouds hitting the firmament, the Rabbis that it is clouds pouring water into one another, Rav Acha that lightning shatters hailstones, and Rav Ashi that wind blows across hollow clouds; the Gemara prefers Rav Acha.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ועל הרוחות. מאי רוחות",
+      "en": "Abaye: winds means gale winds, which do not begin at night and do not last two hours without a break.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ברקא יחידאה, וברקא חיורא, וברקא ירוקתא",
+      "en": "Rava: lightning of a single bolt, white or green, and certain cloud patterns are signs of trouble, to prompt prayer, but only at night; morning clouds have no weight unless they are thick.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא נבראו רעמים אלא לפשוט עקמומית שבלב",
+      "en": "Rabbi Yehoshua ben Levi: thunder was made to straighten the heart's crookedness; on seeing a rainbow one falls on his face, though in Eretz Yisrael they cursed this as seeming to worship it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ברוך … זוכר הברית",
+      "en": "The rainbow blessing is 'who remembers the covenant' or, in a baraita, 'faithful to His covenant'; Rav Pappa says to say both.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "אטו כל הני דאמרן עד השתא, לאו מעשה בראשית נינהו",
+      "en": "Since lightning and thunder are also creation, why a separate blessing for mountains? Abaye says combine them; Rava says there one says two blessings and over mountains only 'Author of creation'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה רקיע בטהרתה, אומר",
+      "en": "On seeing the sky clear one blesses 'Author of creation', when a morning north wind clears away a night of rain.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מיום שחרב בית המקדש לא נראית רקיע בטהרתה",
+      "en": "Rafram bar Pappa in Rav Chisda's name says the sky has never been seen pure since the Temple fell, as 'I clothe the heavens in blackness'.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "What is thunder?",
+    "cols": ["Shmuel", "The Rabbis", "Rav Acha bar Yaakov", "Rav Ashi"],
+    "rows": [
+      { "label": "Cause", "cells": ["Clouds strike the firmament", "Clouds pour water into each other", "Lightning shatters hailstones", "Wind blows over hollow clouds"] },
+      { "label": "Proof", "cells": ["'Voice of thunder in the whirlwind'", "'At the sound of waters in the heavens'", "Not stated", "Not stated"] }
+    ],
+    "ruling": ["Not followed", "Not followed", "Preferred by the Gemara", "Not followed"]
+  }
+}

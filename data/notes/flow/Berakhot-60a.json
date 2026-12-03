@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 60a",
+  "summary": "The amud finishes the dispute on blessing for new vessels (tying it to Rabbi Meir and Rabbi Yehuda), then explains the Mishnah's blessing over bad and good events, why a prayer about a pregnancy or a cry in the city is vain, and the prayers on entering a city. It adds prayers for entering a bathhouse and bloodletting, with Abaye's caution not to open one's mouth to Satan.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "בנה בית חדש ואין לו כיוצא בו, קנה כלים חדשים",
+      "en": "A baraita has Rabbi Meir require the blessing only if one has no similar item and Rabbi Yehuda always; the Gemara fits Rav Huna and Rabbi Yochanan to these Tannaim in both versions of their dispute.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מברך על הרעה כו׳",
+      "en": "One blesses a bad event even if it will turn good, such as a breached dam that will leave fertile silt, and a good event even if it will turn bad, such as finding an object the king would seize.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא מהני רחמי? מתיב רב יוסף",
+      "en": "Isn't prayer effective for a child's sex, since Leah's fetus became Dinah? The Gemara says one does not rely on miracles, and that her prayer was within forty days, when one may still pray for a male.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איש מזריע תחלה — יולדת נקבה",
+      "en": "But the sex is decided by who emits seed first; the answer is that the case is when both emit together.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מובטח אני שאין זה בתוך ביתי",
+      "en": "Hillel heard a cry in the city and said he was sure it was not from his home, as in 'his heart is steadfast, trusting in the Lord'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אשרי אדם מפחד תמיד",
+      "en": "Against 'happy is one who fears always' the answer is that this refers to words of Torah.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "בכניסתו מהו אומר",
+      "en": "Entering a city: a prayer to enter in peace and thanks afterward, then a prayer to leave in peace and thanks, with Ben Azzai's four prayers; Rav Mattana says this is only where one is executed without trial.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנכנס לבית המרחץ, אומר",
+      "en": "Entering a bathhouse one asks to be saved from harm and that his death atone for his sins if mishap occurs.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לעולם אל יפתח אדם פיו לשטן",
+      "en": "Abaye objects that one must never open his mouth to Satan, as 'we were almost like Sodom' led to being called rulers of Sodom.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מודה אני לפניך ה׳ שהצלתני מן האור",
+      "en": "Leaving the bathhouse one thanks God for being saved from the fire, as Rabbi Abbahu was when the floor collapsed and he saved a hundred and one men.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הנכנס להקיז דם, אומר",
+      "en": "Entering to let blood one prays that it heal him, since people do not truly heal; Abaye objects, citing 'surely heal him' as permission for doctors, and on leaving one blesses 'who heals without payment'.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing on a new house or vessels",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Has no similar item", "cells": ["Blesses", "Blesses"] },
+      { "label": "Already has a similar item", "cells": ["Does not bless", "Blesses"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

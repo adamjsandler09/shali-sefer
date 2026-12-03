@@ -1,0 +1,84 @@
+{
+  "ref": "Berakhot 58a",
+  "summary": "The amud continues the blessings on seeing sights: Babylon's curse, multitudes of Israel (with Ben Zoma's gratitude for the world's work), Sages and kings of Israel and the nations, and the blind Rav Sheshet greeting a king. A story of Rabbi Sheila before the Persian king leads to his reading of 'Yours, O Lord, is the greatness', with Rabbi Akiva's reading given as another opinion.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נתקללה בבל — נתקללו שכניה",
+      "en": "Rabbi Yirmeya ben Elazar: when Babylon was cursed its neighbors were cursed too, as it will be a marsh, but when Samaria was cursed its neighbors were blessed, since it will be a vineyard.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה אוכלוסי ישראל, אומר",
+      "en": "Seeing multitudes of Israel one blesses 'who knows secrets', since no two people think alike or look alike; Ben Zoma on the Temple Mount added that God made all these to serve him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כמה יגיעות יגע אדם הראשון עד שמצא פת לאכול",
+      "en": "Ben Zoma explained that Adam had to plow, sow, reap, thresh, grind and bake for bread, and spin and weave for clothes, while he wakes up to find it all ready; a good guest sees how much the host did for him, a bad guest sees nothing.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אין אוכלוסא פחותה מששים רבוא",
+      "en": "Yishai, David's father, went out and came in with multitudes; a multitude is at least six hundred thousand, so Ulla says there is none in Babylonia.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הרואה חכמי ישראל, אומר",
+      "en": "Seeing Israel's Sages or kings one blesses God who gave of His wisdom or glory to those who revere Him, and for the nations' Sages or kings, God who gave to flesh and blood; Rabbi Yochanan says to run to greet kings so as to tell the difference.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ששת סגי נהור הוה",
+      "en": "The blind Rav Sheshet went to greet the king and knew from the silence, not the noise, that he had arrived, as earthly kingship resembles God's still small voice to Elijah; a heretic who mocked him was blinded or turned into bones.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי שילא נגדיה לההוא גברא דבעל גויה",
+      "en": "Rabbi Sheila lashed a man who slept with a gentile woman; the man informed on him, and Rabbi Sheila, summoned to the king, said the man had mated with a donkey and cited Elijah as witness.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "פתח רבי שילא ואמר: לך ה׳ הגדלה והגבורה",
+      "en": "While the court considered the case Rabbi Sheila praised God for giving earthly kingship like heaven's, and they gave him a staff to judge.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אמר ליה: רשע, לאו חמרי איקרו",
+      "en": "The informer asked whether miracles are done for liars; Rabbi Sheila said gentiles are called donkeys, and when the man went to tell the authorities, struck him dead as a pursuer.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הואיל ואתעביד לי ניסא בהאי קרא, דרישנא ליה",
+      "en": "Rabbi Sheila read each phrase of the verse as an event: greatness is creation, power the Exodus, glory the sun and moon for Joshua, triumph Rome's fall, majesty the Arnon, and so on up to Gog and Magog.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לך ה׳ הגדלה — זו קריעת ים סוף",
+      "en": "A baraita in Rabbi Akiva's name explains the same verse differently: greatness is the splitting of the sea, power the plague of the firstborn, glory the giving of the Torah, triumph Jerusalem, majesty the Temple.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Meaning of 'Yours, O Lord, is the greatness...'",
+    "cols": ["Rabbi Sheila", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Greatness", "cells": ["Creation", "Splitting of the Red Sea"] },
+      { "label": "Power", "cells": ["The Exodus", "Plague of the firstborn"] },
+      { "label": "Glory", "cells": ["Sun and moon stood for Joshua", "Giving of the Torah"] },
+      { "label": "Triumph", "cells": ["Fall of Rome", "Jerusalem"] },
+      { "label": "Majesty", "cells": ["War at the Arnon", "The Temple"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

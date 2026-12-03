@@ -1,0 +1,88 @@
+{
+  "ref": "Berakhot 54a",
+  "summary": "The amud opens the ninth perek with the Mishnah's blessings said on seeing miracle sites, natural wonders, and on hearing good or bad news, plus rules on vain prayers, entering a city, the Temple Mount, and greeting in God's name. The Gemara then derives the blessing for a miracle from Jethro, asks whether it covers a private miracle, and starts a baraita listing places of miracles, which continues into 54b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הרואה מקום שנעשו בו נסים לישראל, אומר",
+      "en": "Mishnah: one who sees a place of miracles for Israel blesses God who did miracles for our fathers there; one who sees where idolatry was uprooted blesses God for removing it from our land.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "על הזיקין, ועל הזועות, ועל הרעמים",
+      "en": "For meteors, quakes, thunder, winds and lightning one says 'whose strength fills the world'; for mountains, hills, seas, rivers and deserts, 'Author of creation'; Rabbi Yehuda adds a blessing for the great sea if seen only occasionally.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "על הגשמים, ועל בשורות טובות אומר",
+      "en": "For rain and good news one says 'who is good and does good', for bad news 'the true Judge', and for a new house or new vessels 'who has kept us alive'; one blesses the bad like the good.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והצועק לשעבר — הרי זו תפלת שוא",
+      "en": "A prayer about what has already happened, such as hoping a pregnant wife has a boy or that a cry heard in the city is not from his house, is a vain prayer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הנכנס לכרך מתפלל שתים",
+      "en": "Entering a city one prays twice, once on entering and once on leaving; Ben Azzai says four, adding thanks for the past and a plea for the future.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ואהבת את ה׳ אלהיך בכל לבבך וגו׳",
+      "en": "One must bless the bad as the good, from 'with all your heart' (both inclinations), 'soul' (even if He takes it), 'might' (money, or every measure He measures out).",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "לא יקל אדם את ראשו כנגד שער המזרח",
+      "en": "No light-headed behavior opposite the Temple's eastern gate, and no entering the Temple Mount with a staff, shoes, a money belt or dusty feet, no using it as a shortcut, and no spitting there.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "משקלקלו המינין ואמרו אין עולם אלא אחד",
+      "en": "In the Temple blessings ended 'until forever', but once the sectarians denied a World-to-Come, the Sages had them say 'from world to world'; and they instituted greeting another with God's name, from Boaz's greeting.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מנא הני מילי? אמר רבי יוחנן",
+      "en": "From where is the blessing over a miracle learned? Rabbi Yochanan: from Jethro's 'Blessed be the Lord who delivered you'.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אניסא דרבים מברכינן, אניסא דיחיד לא מברכינן",
+      "en": "Jethro's blessing was for the many, but the Gemara shows that a person saved from a lion (by Rava's ruling) or Mar son of Ravina, who was saved at the willows and from a camel, blesses for his own miracle; the public blesses a public miracle, the individual his own.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "הרואה מעברות הים, ומעברות הירדן",
+      "en": "A baraita lists sites where one gives thanks: the crossing of the sea, of the Jordan and of the Arnon streams, the hailstones of Beit Choron, Og's rock, Moses' rock, Lot's wife and Jericho's wall.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אלא מעברות נחלי ארנון מנלן",
+      "en": "The sea and Jordan are written openly; the Arnon miracle is learned from 'Vahev in Sufa', which a baraita explains using two lepers walking behind the camp, a story that continues on the next amud.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Prayers on entering a city",
+    "cols": ["Tanna Kamma", "Ben Azzai"],
+    "rows": [
+      { "label": "Number of prayers", "cells": ["Two", "Four"] },
+      { "label": "On entering", "cells": ["One, to enter in peace", "Two: thanks for the past, plea for the future"] },
+      { "label": "On leaving", "cells": ["One, to leave in peace", "Two: thanks for the past, plea for the future"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

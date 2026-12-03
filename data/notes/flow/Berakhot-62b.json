@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 62b",
+  "summary": "The amud ends the bathroom and health rules (Ben Azzai, Bar Kappara, Abaye, Rabbi Elazar's Roman), then reads David and Saul in the cave as a lesson in modesty, which leads to David's census and the plague. It ends with the Mishnah's rules for the Temple Mount: no shortcuts, no spitting, and whether the same applies to a synagogue, with the discussion continuing on 63a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "על כל משכב שכב, חוץ מן הקרקע",
+      "en": "Ben Azzai: lie on any bed but the ground and sit on any seat but a beam; Shmuel says dawn sleep and dawn relief are valuable; Bar Kappara's sayings urge one to eat when hungry and relieve oneself at once.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כי עייליתו בשבילי דמחוזא",
+      "en": "Abaye tells the Sages not to look at women sitting along the paths of Mechoza, and Rabbi Abba rebukes Rav Safra for speaking in a bathroom, while Rav Safra says waiting is dangerous, as held-back urine or stool causes sickness.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אלעזר על לבית הכסא",
+      "en": "A Roman pushed Rabbi Elazar out of a bathroom, then a serpent tore out his insides, which Rabbi Elazar applied to 'I give Edom in your place'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואמר להרגך ותחס עליך",
+      "en": "Why 'he said to kill you, and you spared' and not 'I said, I spared'? David told Saul that Torah law condemned him as a pursuer, but his modesty in the cave (covering himself like a sukkah) spared him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המבזה את הבגדים, סוף אינו נהנה מהם",
+      "en": "David cut Saul's robe, and so in old age clothes could not warm him.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אם ה׳ הסיתך בי ירח מנחה",
+      "en": "Because David said God had incited Saul, God incited him to count Israel without taking the ransom, and a plague struck from morning until an appointed time.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ויאמר למלאך המשחית בעם רב",
+      "en": "God told the angel to take a great one, and Avishai ben Tzeruya, equal to most of the Sanhedrin, died, atoning for the nation.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ובהשחית ראה ה׳ וינחם, מאי ראה",
+      "en": "What did God see when He relented? Rav says Jacob, Shmuel Isaac's ashes, Rabbi Yitzchak Nappacha the atonement money, and Rabbi Yochanan the Temple, which the Gemara finds most reasonable.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי קפנדריא? אמר רבא",
+      "en": "'Kappandarya' is a shortcut through the Temple Mount, and the same applies to a synagogue unless one entered with no such plan, if it was originally a path, or one enters to pray.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ורקיקה מקל וחומר",
+      "en": "Spitting on the Temple Mount today is like spitting in God's eye; Rava says spitting is allowed in a synagogue like shoes.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אדיליף ממנעל, נילף מקפנדריא",
+      "en": "Rav Pappa asked why derive it from shoes, not from the shortcut, which is forbidden in a synagogue; Rava said the Tanna derives spitting from shoes, and Rabbi Yosei bar Yehuda from sackcloth at the king's gate; the exchange continues on 63a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "What God saw when He ended the plague",
+    "cols": ["Rav", "Shmuel", "Rabbi Yitzchak Nappacha", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "He saw", "cells": ["Jacob", "Isaac's ashes", "The atonement money", "The Temple"] },
+      { "label": "Proof", "cells": ["'When he saw them' (Gen. 32)", "'God will see for Himself the lamb'", "'The atonement money' (Ex. 30)", "'On the mount where the Lord is seen'"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Gemara finds this most reasonable"]
+  }
+}

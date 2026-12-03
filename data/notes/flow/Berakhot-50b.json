@@ -1,0 +1,83 @@
+{
+  "ref": "Berakhot 50b",
+  "summary": "The amud finishes the rule about three people who came from different groups, adds that a waiter joins two groups into one zimmun, and then turns to the Mishnah's dispute over blessing on undiluted wine. It continues with respectful treatment of bread and food (not throwing it), and ends with what to do if one put food in his mouth before saying a blessing.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "פרח זימון מינייהו",
+      "en": "Rava limits the rule of three from three groups: it applies only if their original groups did not already include them in a zimmun; if they did, their obligation has left them.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מטה שנגנבה חציה, או שאבדה חציה",
+      "en": "Rava proves it from a Mishnah on a bed that became pure after being divided and, once rejoined, is impure only from then on, not retroactively; likewise a zimmun that already left them does not return.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אם יש שמש ביניהם — שמש מצרפן",
+      "en": "A baraita adds to the Mishnah on two groups in one house: a shared waiter joins them into a single zimmun even if they cannot see each other.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מברכין על היין. תנו רבנן",
+      "en": "A baraita on the Mishnah's dispute: before water is added, Rabbi Eliezer says the blessing is 'fruit of the tree' and one may wash hands with it; after water, 'fruit of the vine' and no hand-washing; the Sages say 'fruit of the vine' always, and no hand-washing.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עושה אדם כל צרכיו בפת, כמאן? כרבי אליעזר",
+      "en": "Shmuel's rule that one may use bread for all one's needs follows Rabbi Eliezer, who allows hand-washing with undiluted wine.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מודים חכמים לרבי אליעזר בכוס של ברכה",
+      "en": "Rabbi Yosei bar Chanina: even the Sages agree that the cup for Grace after Meals needs water first, because a mitzvah should be done in the best way; the Sages say undiluted wine is fit for koraiti, a medicinal drink.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ארבעה דברים נאמרו בפת",
+      "en": "A baraita lists four rules of respect for bread: no raw meat on it, no passing a full cup over it, no throwing it, and no propping a dish with it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ההיא בפת תניא. והתניא: כשם שאין זורקין את הפת",
+      "en": "Mar Zutra threw fruit to Rav Ashi and defended it as a rule only for bread, but a baraita extends the ban to other food; another baraita permits throwing other food; the Gemara reconciles them by whether the food becomes disgusting when thrown.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ממשיכין יין בצנורות לפני חתן ולפני כלה",
+      "en": "A baraita permits drawing wine through pipes before a bride and groom, and throwing roasted grain and nuts in summer but not the rainy season, and never cakes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שכח והכניס אוכלין לתוך פיו בלא ברכה",
+      "en": "Rav Yehuda: if one put food in his mouth without a blessing, he moves it to one side and then blesses.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בולען, ותניא אידך: פולטן",
+      "en": "Baraitot say he swallows it, spits it out, or moves it aside; they are reconciled by case: liquids are swallowed, food that does not become disgusting is spat out, and food that does is moved to the side.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing on undiluted wine",
+    "cols": ["Rabbi Eliezer", "The Sages"],
+    "rows": [
+      { "label": "Blessing before adding water", "cells": ["Fruit of the tree", "Fruit of the vine"] },
+      { "label": "Blessing after adding water", "cells": ["Fruit of the vine", "Fruit of the vine"] },
+      { "label": "Washing hands with it", "cells": ["Allowed only if undiluted", "Not allowed either way"] },
+      { "label": "Cup for Grace after Meals", "cells": ["Needs water first", "Also needs water first (R. Yosei bar Chanina)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

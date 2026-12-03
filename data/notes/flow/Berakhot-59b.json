@@ -1,0 +1,69 @@
+{
+  "ref": "Berakhot 59b",
+  "summary": "The amud adds blessings for the sun, moon and stars, the sea and the great rivers, and then asks what blessing to say on rain, reconciling the Mishnah's 'good and does good' with a baraita's thanks formula by when and for whom the rain falls. It closes with the Mishnah's shehecheyanu on a new house or vessels, where Rav Huna and Rabbi Yochanan differ.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הרואה חמה בתקופתה, לבנה בגבורתה",
+      "en": "One who sees the sun at its cycle's start, the moon in its might, the stars or the constellations blesses the Author of creation; Abaye says the sun's cycle returns every twenty-eight years, in the spring equinox on Tuesday night.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבי יהודה אומר הרואה הים וכו׳ לפרקים. עד כמה",
+      "en": "'Intermittently' for the great sea means up to thirty days.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה פרת אגשרא דבבל, אומר",
+      "en": "One blesses the Author of creation on seeing the Euphrates near Babylon's bridge, though the Persians rerouted it so only upstream of a certain point counts, and the Tigris at the Shabistana bridge; Rav Ashi explains the rivers' names.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ועל הגשמים ״הטוב והמטיב״ מברך",
+      "en": "Is 'good and does good' really the blessing on rain? A baraita says one blesses once puddles form, and the blessing is 'we thank You for every drop', with Rav Yochanan lengthening it and Rav Pappa saying both endings.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא דשמע משמע, הא דחזא מחזי",
+      "en": "First answer: hearing of rain gets 'good and does good', seeing it the thanks; but hearing is already good tidings, so the Gemara tries another approach.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "הא דאית ליה ארעא, הא דלית ליה ארעא",
+      "en": "Other answers: a little rain versus a lot, or one who owns land versus one who does not.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "אית ליה ארעא ״הטוב והמטיב״ מברך",
+      "en": "One who owns land would say 'who has kept us alive', so the Gemara finally says: for his alone 'who has kept us alive', for a shared field 'good and does good'.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "וכל היכא דלית לאחרינא בהדיה לא מברך",
+      "en": "Cases that seem to say 'good and does good' for something that is his alone, such as a son born, an inheritance, or a change of wine, are resolved because another person also benefits.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אין לו כיוצא בהן, אבל יש לו כיוצא בהן",
+      "en": "On the Mishnah's blessing for new vessels, Rav Huna says it applies only if one has nothing similar, while Rabbi Yochanan says even with a similar item.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Shehecheyanu on new vessels",
+    "cols": ["Rav Huna", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Has no similar vessel", "cells": ["Blesses", "Blesses"] },
+      { "label": "Already has a similar vessel (inherited)", "cells": ["Does not bless", "Blesses"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

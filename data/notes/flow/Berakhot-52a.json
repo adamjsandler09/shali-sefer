@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 52a",
+  "summary": "The amud first finishes the question why the Tosefta states the halakha follows Beit Hillel, then tests Beit Shammai's order of blessings against a baraita on havdalah, and asks whether they require a cup of wine for Grace after Meals. It then turns to the Mishnah's dispute about washing hands versus mixing the cup, which rests on rabbinic purity decrees, and the explanation continues on 52b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ורבי יהושע היא, דאמר: אין משגיחין בבת קול",
+      "en": "The Tosefta may have been taught after the heavenly voice, in line with Rabbi Yehoshua, who held that a heavenly voice is disregarded in halakha.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וסברי בית שמאי דברכת היום עדיפא",
+      "en": "Do Beit Shammai really put the day's blessing first? A baraita has one entering his house after Shabbat bless the wine, then the light and spices, and then recite havdalah, with one cup left for after the meal.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא נחלקו בית שמאי ובית הלל על המזון שבתחלה",
+      "en": "That baraita puts light before spices, which is Beit Shammai's view per Rabbi Yehuda, and it follows Beit Shammai on Rabbi Yehuda's reading since it also differs from the Mishnah (Rabbi Meir) in leaving all blessings after the meal.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שאני עיולי יומא מאפוקי יומא",
+      "en": "Beit Shammai distinguish the day's entrance from its departure: bring the arrival of Shabbat as early as possible, but delay its departure so that it does not feel like a burden.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "וסברי בית שמאי ברכת המזון טעונה כוס",
+      "en": "Do Beit Shammai hold that Grace after Meals needs a cup? The Mishnah has them bless the wine before the food, which seems to mean drinking first, but the Gemara says he blesses and leaves the wine to drink after Grace.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "והאמר מר המברך צריך שיטעום",
+      "en": "Objections that the blesser must taste, that tasting disqualifies the cup, and that the cup needs a minimum measure are answered by tasting with a hand or another cup and by a cup holding more than the minimum.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והא תני רבי חייא: בית שמאי אומרים מברך על היין ושותהו",
+      "en": "Rabbi Chiyya taught that Beit Shammai have him drink the wine and then say Grace, so the Gemara concludes there are two tannaim who differ on Beit Shammai's view.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: נוטלין לידים ואחר כך מוזגין את הכוס",
+      "en": "Beit Shammai fear that if the cup is mixed first, drips on the outside of the cup would become impure from the unwashed hands, and those liquids would then make the cup impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליטמו ידים לכוס",
+      "en": "Why not let the hands directly make the cup impure? Because unwashed hands are only of second degree, and a second degree item makes ordinary food impure only through liquids.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מוזגין את הכוס ואחר כך נוטלין לידים",
+      "en": "Beit Hillel fear that if hands are washed first, liquid on the outside of the cup that is impure would make the liquid on one's hands impure and thereby the hands.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "וניטמי כוס לידים! — אין כלי מטמא אדם",
+      "en": "Why not let the cup make the hands impure directly? A vessel does not impart impurity to a person; and the cup's own contents are not made impure because only the outside of the cup is impure, so the Mishnah's case is a cup whose back is impure while its inside is pure.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Hands first or the cup first",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Order", "cells": ["Wash hands, then mix the cup", "Mix the cup, then wash hands"] },
+      { "label": "Concern", "cells": ["Impure hands make liquid on the cup's outside impure, then the cup", "Impure cup makes liquid on the hands impure, then the hands"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

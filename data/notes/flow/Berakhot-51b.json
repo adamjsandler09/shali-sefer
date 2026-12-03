@@ -1,0 +1,93 @@
+{
+  "ref": "Berakhot 51b",
+  "summary": "The amud finishes the laws of the cup of blessing (the story of Ulla and Yalta, the second cup, sitting for Grace), closes the seventh perek, and opens the eighth perek with the Mishnah's long list of disputes between Beit Shammai and Beit Hillel about meals and the order of blessings. The Gemara begins with the first dispute, kiddush wine versus the day, and the discussion continues into 52a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אנן נעבד לחומרא",
+      "en": "Since the question whether the left hand may help the right was never resolved, Rav Ashi says to act stringently and not use it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ומגביהו מן הקרקע טפח",
+      "en": "The remaining rules of the cup get sources or reasons: lifting a handbreadth from 'I will lift the cup of salvation', eyes on it so the mind does not wander, and sending it to one's wife so that she is blessed.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין פרי בטנה של אשה מתברך אלא מפרי בטנו של איש",
+      "en": "When Rav Nachman asked Ulla to send the cup to his wife Yalta, Ulla refused, citing Rabbi Yochanan and a baraita of Rabbi Natan that a woman's children are blessed through the man's blessing ('the fruit of your body').",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "קמה בזיהרא, ועלת לבי חמרא, ותברא ארבע מאה דני דחמרא",
+      "en": "Yalta heard and in anger broke four hundred barrels of wine; Ulla then sent her a cup from the same barrel, and she answered him contemptuously.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אין מסיחין על כוס של ברכה",
+      "en": "Rav Asi: one does not talk over a cup of blessing, nor bless over a 'cup of punishment', which is a second cup, since the verse 'prepare to meet your God' requires readiness.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והלכתא בכולהו יושב ומברך",
+      "en": "Whether one was walking, standing or reclining while eating, the halakha is that he sits and then recites Grace after Meals.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו דברים שבין בית שמאי ובין בית הלל בסעודה",
+      "en": "New perek, Mishnah: Beit Shammai and Beit Hillel disagree on the order of blessings for the day and wine, washing hands and mixing the cup, where to put the napkin, sweeping before washing, the order of the havdalah blessings, and the wording of the blessing over fire.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מברכין לא על הנר ולא על הבשמים של גוים",
+      "en": "The Mishnah also says no blessing is said over a gentile's, dead person's or idolatrous candle or spices, nor over a candle until one benefits from its light.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מי שאכל, ושכח ולא בירך",
+      "en": "One who forgot Grace after Meals: Beit Shammai say he returns to where he ate, Beit Hillel say he blesses where he remembers; both allow it until the food is digested. With wine after the meal, Beit Shammai put the wine blessing first, Beit Hillel the food blessing.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ועונין אמן אחר ישראל המברך",
+      "en": "One answers amen after a Jew's blessing even if one did not hear all of it, but after a Samaritan only if one heard it all.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "שהיום גורם ליין שיבא, וכבר קדש היום ועדיין יין לא בא",
+      "en": "A Tosefta explains Beit Shammai's order: the day brings the wine, and the day is already sanctified before the wine arrives.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "שהיין גורם לקדושה שתאמר",
+      "en": "Beit Hillel reply that wine causes the kiddush to be said, and its blessing is more frequent than the day's, and the frequent comes first; the Tosefta rules like Beit Hillel, which the Gemara asks about since a heavenly voice already settled this.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Beit Shammai and Beit Hillel on meals",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Kiddush order", "cells": ["Bless the day, then the wine", "Bless the wine, then the day"] },
+      { "label": "Hands and cup", "cells": ["Wash hands, then mix the cup", "Mix the cup, then wash hands"] },
+      { "label": "Napkin after washing", "cells": ["On the table", "On the cushion"] },
+      { "label": "Sweeping", "cells": ["Sweep, then wash hands", "Wash hands, then sweep"] },
+      { "label": "Havdalah order", "cells": ["Candle, food, spices, havdalah", "Candle, spices, food, havdalah"] },
+      { "label": "Blessing on fire", "cells": ["Who created the light of fire", "Who creates the lights of fire"] },
+      { "label": "Forgot Grace", "cells": ["Return to the place and bless", "Bless where he remembered"] },
+      { "label": "Wine after the meal", "cells": ["Wine blessing, then food", "Food blessing, then wine"] }
+    ],
+    "ruling": ["Not followed (Tosefta rules like Beit Hillel)", "Halakha follows Beit Hillel"]
+  }
+}

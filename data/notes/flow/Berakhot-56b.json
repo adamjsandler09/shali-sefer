@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 56b",
+  "summary": "The amud closes Bar Haddaya's story with his gruesome end, then lists dream symbols and interpretations: Rabbi Yishmael and Bar Kappara reading dreams, a well, a river, a bird and a pot as peace, and a series of items where one should quickly recite a good verse before a bad one takes hold. It ends with animals in dreams and a question about the elephant that continues on 57a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כפיתו תרין ארזי בחבלא",
+      "en": "Bar Haddaya's silence cost the Roman king's silks, and he was executed by being tied between two cedars that were released and tore him in two.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ראיתי שני לחיי שנשרו",
+      "en": "Rabbi Yishmael tells his nephew Ben Dama that his two fallen cheeks mean two Roman battalions spoke ill of him and died; Rabbi tells Bar Kappara that a fallen nose means anger has left him, severed hands mean he will not need to work, and severed legs mean he will ride a horse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ראיתי שאני משקה שמן לזיתים",
+      "en": "Rabbi Yishmael read a heretic's dreams as sins he had committed: oil on olives means relations with his mother, plucking a star means kidnapping an Israelite, kissing the moon means adultery, and so on; when the heretic denied only the last, a woman arrived accusing him of stripping a dead man's cloak.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שבק לך אבוך נכסי בקפודקיא",
+      "en": "The heretic's dream of an inheritance in Cappadocia was read by wordplay (kappa is beam, deka ten) as a tenth beam of his house full of coins, and he found them.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הרואה באר בחלום — רואה שלום",
+      "en": "A well in a dream means peace (Rabbi Chanina), Torah (Rabbi Natan) or actual life (Rava); a river, bird or pot also mean peace, but a pot with meat means calamity.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה נהר בחלום, ישכים ויאמר",
+      "en": "Rabbi Yehoshua ben Levi: on seeing an ambiguous thing in a dream, such as a river, bird, pot, grapes, a mountain, shofar, dog, lion, or well, one should rise and recite the good verse first, before a bad verse takes hold.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הרואה קנה בחלום — יצפה לחכמה",
+      "en": "A reed in a dream points to wisdom and several reeds to understanding, through wordplay on 'acquire'; Rabbi Zeira calls a pumpkin, heart of palm, wax and a reed good, and a pumpkin is shown only to one who fears Heaven fully.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חמשה דברים נאמרו בשור",
+      "en": "Five meanings of an ox: eating its flesh brings wealth, goring means Torah-scholar sons, biting means suffering, kicking means a long journey, and riding it means greatness; a baraita that riding means death refers to the ox riding him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה חמור בחלום — יצפה לישועה",
+      "en": "A donkey means salvation, a cat means a pleasant song or a bad change depending on the local word, white grapes and white horses are good, and red horses or out-of-season black grapes are bad.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה ישמעאל בחלום — תפלתו נשמעת",
+      "en": "Seeing Ishmael means one's prayer will be heard, a camel means a death decree was lifted, and Pinehas or an elephant means miracles.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כל מיני חיות יפין לחלום, חוץ מן הפיל ומן הקוף",
+      "en": "A baraita calls all animals good omens except the elephant and the monkey, and the Gemara begins to reconcile this with the elephant's good meaning, an answer that continues on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "What a well in a dream means",
+    "cols": ["Rabbi Chanina", "Rabbi Natan", "Rava"],
+    "rows": [
+      { "label": "Meaning", "cells": ["Peace", "Finding Torah", "Actual life"] },
+      { "label": "Proof", "cells": ["Isaac's servants dug a well and found peace", "A well of 'living water' is like 'finds life'", "'Living water' means life itself"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided"]
+  }
+}

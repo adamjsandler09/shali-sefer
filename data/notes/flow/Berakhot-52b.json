@@ -1,0 +1,84 @@
+{
+  "ref": "Berakhot 52b",
+  "summary": "The amud explains what lies behind each dispute between Beit Shammai and Beit Hillel in the Mishnah: washing and the cup, the cloth and the table, sweeping before washing, the order of the havdalah blessings, and the wording of the blessing over fire. It then asks why one may not bless gentiles' spices, and begins the baraita about fire that 'rested' on Shabbat.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "במאי קא מיפלגי?",
+      "en": "Beit Shammai forbid using a cup whose outside is impure because of drips, so they have no worry for the hands; Beit Hillel permit it since drips are rare, and add that a meal should follow handwashing immediately.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: מקנח ידיו במפה ומניחה על השלחן",
+      "en": "Beit Shammai put the wiping cloth on the table (the cushion could make liquid on it impure, then the hands), while Beit Hillel put it on the cushion (the table could make liquid impure, then the food).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי קמיפלגי? בית שמאי סברי אסור להשתמש בשלחן שני",
+      "en": "Beit Shammai forbid using a table of second-degree impurity, lest it affect those eating teruma; Beit Hillel permit it since priests are careful, and add that hands' impurity is only rabbinic while food's has a Torah basis.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים מכבדין את הבית ואחר כך נוטלין לידים",
+      "en": "Beit Shammai say sweep first, since water would spoil crumbs; Beit Hillel say a scholar attendant removes crumbs of an olive's size and leaves smaller ones, as Rabbi Yochanan allows destroying smaller crumbs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית הלל סברי אסור להשתמש בשמש עם הארץ",
+      "en": "The dispute is whether one may use an ignorant attendant: Beit Hillel forbid it, so only a scholar clears the table, while Beit Shammai permit it.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בכוליה פרקין הלכה כבית הלל",
+      "en": "Rav Huna: in this perek the halakha follows Beit Hillel, except one case which follows Beit Shammai; Rabbi Oshaya taught the reverse, and in that case too the halakha follows Beit Hillel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מכדי בית שמאי ובית הלל אמאור לא פליגי",
+      "en": "Rav Huna bar Yehuda objected that Rava blessed the spices first, though the Mishnah has both Houses put the light first; Rava answered with Rabbi Yehuda's version that they dispute only the order of light and spices.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נהגו העם כבית הלל אליבא דרבי יהודה",
+      "en": "Rabbi Yochanan says the people follow Beit Hillel as understood by Rabbi Yehuda, saying the spices before the light.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "בית שמאי סברי בורא דעתיד למברא",
+      "en": "Rava says Beit Shammai read 'boreh' as a future creation; Rav Yosef objects from verses and instead says they differ on 'light' versus 'lights', since Beit Hillel say fire contains many lights.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בשלמא נר משום דלא שבת, אלא בשמים מה טעם לא",
+      "en": "A gentile's candle did not rest on Shabbat, but why not bless his spices? Rav says the case is a gentile feast, which is presumed idolatrous, and Rabbi Chanina explains the Mishnah as giving that reason.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אור ששבת — מברכין עליו, ושלא שבת — אין מברכין עליו",
+      "en": "A baraita says one may bless over fire that rested but not over fire that did not rest, and the Gemara asks what each means; the answer is on the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Beit Shammai and Beit Hillel: reasons",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Cup with impure outside", "cells": ["Forbidden to use (drips)", "Permitted (drips are rare)"] },
+      { "label": "Table of second-degree impurity", "cells": ["Forbidden (priests eating teruma)", "Permitted (priests are careful)"] },
+      { "label": "Ignorant attendant", "cells": ["May be used", "May not be used"] },
+      { "label": "Havdalah, according to Rabbi Yehuda", "cells": ["Light, then spices", "Spices, then light"] },
+      { "label": "Fire blessing", "cells": ["One light in a fire", "Many lights in a fire"] }
+    ],
+    "ruling": ["Halakha follows Beit Hillel, except one case (Rav Huna)", "Halakha follows Beit Hillel (Rav Huna)"]
+  }
+}

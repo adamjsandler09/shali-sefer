@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 53a",
+  "summary": "The amud defines which fire may be blessed at havdalah: fire that did not rest on Shabbat because of a forbidden act, a gentile's lamp lit from a Jew's, a fire seen outside the city, and the fire of a furnace, oven or synagogue. It then brings the dispute over whether each person in the study hall blesses the lamp or one blesses for all, and finishes the Mishnah's ban on blessing the candle or spices of the dead, and the rules about blessing on smells.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אי נימא לא שבת מחמת מלאכה אפילו ממלאכה דהתירא",
+      "en": "If a flame that 'did not rest' means one burning through any labor, even permitted labor, that would contradict the baraita that allows the blessing over a fire lit for a woman in childbirth or a sick person; Rav Nachman bar Yitzchak says it means a fire that did not rest from a forbidden labor.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גוי שהדליק מישראל, וישראל שהדליק מגוי מברכין עליו",
+      "en": "A baraita allows blessing a flame a gentile lit from a Jew's or a Jew lit from a gentile's, but not one a gentile lit from a gentile's.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא גוי מגוי דלא משום דלא שבת",
+      "en": "If it is because the fire did not rest, the Jew who lit from a gentile should also be barred; a new flame answer fails (the Gemara cites carrying a flame out on Shabbat), so the blessing is over the permitted addition, and the ban on a gentile from a gentile is only a decree because of the first gentile's flame.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "היה מהלך חוץ לכרך וראה אור, אם רוב גוים — אינו מברך",
+      "en": "Outside the city, a fire may be blessed if the city's majority is Jewish, not if it is gentile; the Gemara explains the apparent inference about a half-and-half city as a matter of wording.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וראה תינוק ואבוקה בידו, בודק אחריו",
+      "en": "If one sees a child with a torch, one checks whether he is Jewish; Rav says this is just after sunset, when an adult would clearly be a gentile but a child might be a Jew.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אור של כבשן מברכין עליו, ותניא אידך: אין מברכין עליו",
+      "en": "Contradictory baraitot on the fire of a furnace, oven or stove are reconciled by whether it is lit at the start (for heating) or at the end (also for light); a synagogue light by whether an important person is present, whether there is a caretaker, and moonlight.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בית שמאי אומרים: כל אחד ואחד מברך לעצמו",
+      "en": "In the study hall Beit Shammai say each person blesses for himself, fearing waste of study time; Beit Hillel say one blesses for all, as 'in the multitude of people is the King's splendor'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מברכין לא על הנר ולא על הבשמים של מתים",
+      "en": "No blessing over a candle or spices for the dead, because they honor the dead and do not provide light or fragrance; Rav says it depends on whether a candle is carried before the deceased by day as well as night.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הנכנס לחנותו של בשם והריח ריח",
+      "en": "Rav Huna bars blessing over bathroom spices; a perfumer's shop seems to contradict this, but there the spices are meant to attract buyers.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אפילו רוב ישראל — נמי אינו מברך, מפני שבנות ישראל מקטרות לכשפים",
+      "en": "Outside a city one blesses a scent if the majority is Jewish, but Rabbi Yosei says no because of witchcraft incense, which the Gemara restates as a majority using spices not for scent; in Tiberias and Tzippori one doesn't bless either.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היה מהלך בשוק של עבודה זרה נתרצה להריח",
+      "en": "One who walks in an idolatrous market and willingly smells its incense is a sinner.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Blessing over a lamp in the study hall",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      { "label": "Who blesses", "cells": ["Each person for himself", "One for everyone, the others answer amen"] },
+      { "label": "Reason", "cells": ["Avoid disrupting study", "'In a multitude of people is the King's glory'"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

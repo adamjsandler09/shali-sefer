@@ -1,0 +1,81 @@
+{
+  "ref": "Berakhot 57b",
+  "summary": "The amud finishes the dream teachings with the figures and books whose appearance means piety, wisdom or calamity, then collects lists of three, five, six and ten things about food, health and the world to come. It returns to the Mishnah's blessing for a place where idolatry was uprooted, with the blessings for Babylon, and Rav Ashi's remark on them.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלשה מלכים הם: הרואה דוד בחלום",
+      "en": "In dreams, David means piety, Solomon wisdom and Ahab calamity; the same pattern holds for books of the Prophets, the larger and smaller Writings, Sages (Rabbi, Rabbi Elazar ben Azarya, Rabbi Yishmael) and scholars (Ben Azzai, Ben Zoma, Acher).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מיני חיות יפות לחלום, חוץ מן הפיל והקוף והקפוד",
+      "en": "All animals, metals, fruits, vegetables, colors and birds are good omens except a few (like the elephant, and hoe, chisel and axe), and Rav's turnip heads were good because he saw them on their stalks; the elephant is good if saddled.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה נכנסין לגוף, ואין הגוף נהנה מהן",
+      "en": "Three foods that do not benefit the body (cherries and two unripe date types) and three that benefit without entering it (washing, anointing, relief of the bowels); three are a taste of the World-to-Come: Shabbat, the sun and relieving oneself.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלשה משיבין דעתו של אדם, אלו הן: קול, ומראה, וריח",
+      "en": "Voice, sight and smell settle the mind, and a beautiful home, wife and vessels expand it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חמשה אחד מששים, אלו הן: אש, דבש, ושבת",
+      "en": "Five things are one-sixtieth of something greater: fire (of Gehenna), honey (of manna), Shabbat (of the World-to-Come), sleep (of death) and a dream (of prophecy).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ששה דברים סימן יפה לחולה",
+      "en": "Six signs that are good for a sick person are sneezing, sweating, loose bowels, an emission, sleep and a dream, each with a verse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ששה דברים מרפאין את החולה מחליו",
+      "en": "Six foods cure the sick, including cabbage, beets and the stomach, and ten foods and acts, such as meat, cheese, bathing and shaving, bring a relapse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למה נקרא שמן קשואים — מפני שהן קשין לגוף כחרבות",
+      "en": "Cucumbers are harmful like swords, yet they were always on the tables of Rabbi and Antoninus; resolved by large (harmful) versus small cucumbers.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מת בבית — שלום בבית",
+      "en": "A corpse in a dream means peace, eating and drinking is good, taking vessels is bad; Rav Pappa limits it to a shoe and a sandal, and a corpse giving dust or mustard is bad.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה מרקוליס, אומר",
+      "en": "On seeing Mercury, one says the Lord is patient with those who defy Him; where idolatry was uprooted one adds 'restore the hearts of their worshippers', which Rabbi Shimon ben Elazar says is said outside Eretz Yisrael too, since the nations will convert.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הרואה בבל הרשעה צריך לברך חמש ברכות",
+      "en": "Rav Hamnuna: seeing Babylon calls for five blessings (Babylon, Nebuchadnezzar's house, the lions' den or furnace, Mercury and a place where earth is taken), and Rav Ashi says he never heard this but said them all on his own.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "'Restore the hearts of their worshippers' outside Eretz Yisrael",
+    "cols": ["Tanna Kamma", "Rabbi Shimon ben Elazar"],
+    "rows": [
+      { "label": "Said outside Eretz Yisrael", "cells": ["No, since most there are gentiles", "Yes, since the nations will convert"] },
+      { "label": "Proof", "cells": ["Not stated", "'I will turn to the peoples a pure language' (Zephaniah)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

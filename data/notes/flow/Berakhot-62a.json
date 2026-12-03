@@ -1,0 +1,74 @@
+{
+  "ref": "Berakhot 62a",
+  "summary": "The amud teaches that even bathroom conduct is Torah (Rabbi Akiva, Ben Azzai and Rav Kahana learned it by watching), including facing north or south, sitting, and wiping with the left hand. It then gives rules for modesty, protection from demons, how far to go from others, and the definition of a modest person, closing with Ben Azzai's advice and a charm against sorcery.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "פעם אחת נכנסתי אחר רבי יהושע לבית הכסא",
+      "en": "Rabbi Akiva followed Rabbi Yehoshua into the bathroom and learned three things: face north or south, uncover oneself seated, and wipe with the left hand; Ben Azzai learned the same from Rabbi Akiva, each saying 'it is Torah and I must learn'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב כהנא על, גנא תותיה פורייה דרב",
+      "en": "Rav Kahana hid under Rav's bed and overheard him speaking and laughing with his wife; Rav told him to leave as it was improper, and he gave the same answer.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מפני מה אין מקנחין בימין אלא בשמאל",
+      "en": "Why the left hand? Rava says the Torah was given with the right, Rabba bar bar Chana that the right is near the mouth, Reish Lakish that tefillin are tied by it, and Rav Nachman bar Yitzchak that it points to the cantillation.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר אומר: מפני שאוכל בה",
+      "en": "The same dispute is found among Tannaim: Rabbi Eliezer says because one eats with it, Rabbi Yehoshua because one writes with it, and Rabbi Akiva because it points to the Torah's cantillation.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל הצנוע בבית הכסא נצול משלשה דברים",
+      "en": "Rabbi Tanchum: one who is modest in the bathroom is saved from snakes, scorpions and demons; a Tiberias bathroom harmed two who entered together but not Rabbi Ami and Rabbi Asi, who went in alone with modesty and silence.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אביי מרביא ליה אמיה אמרא",
+      "en": "Abaye's mother raised a lamb (not a goat, which could be confused with a demon) to accompany him, and Rava's wife rattled a nut in a copper vessel and later placed her hand on his head.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחורי הגדר — נפנה מיד",
+      "en": "Ulla says behind a fence one may relieve oneself at once, but in a field must be out of hearing; Isi bar Natan says the reverse; the Gemara answers objections from laws of purity with leniency.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ההוא ספדנא דנחית קמיה דרב נחמן",
+      "en": "A eulogizer called a man modest and Rav Nachman asked if he had gone with him to the bathroom, since eulogizers and those who answer are punished for false praise; a modest person relieves himself at night as at day.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איני?! והאמר רב יהודה אמר רב",
+      "en": "That seems to conflict with Rav's saying that one should accustom oneself to go morning and evening, and with Rava going far by day but near by night; so 'in the manner' of day, or only for a corner.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "השכם וצא, הערב וצא, כדי שלא תתרחק",
+      "en": "Ben Azzai: go at dawn and at evening so as not to go far, and touch first then sit, otherwise sorcery may reach him; if he forgot, he recites a short charm on standing.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Why not wipe with the right hand",
+    "cols": ["Rabbi Eliezer", "Rabbi Yehoshua", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Reason", "cells": ["Because one eats with it", "Because one writes with it", "Because it points to the Torah's cantillation"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided"]
+  }
+}
