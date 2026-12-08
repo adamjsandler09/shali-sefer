@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 116b",
+  "summary": "The amud finishes the story of Imma Shalom and the philosopher who took a bribe, then returns to why the Writings are not read on Shabbat, with Rav and Shmuel limiting the rule in different ways. A new Mishnah allows rescuing the casing of a scroll with the scroll, which leads to a baraita about flaying the Pesach lamb when Erev Pesach falls on Shabbat, the Rabbis against Rabbi Yishmael son of Rabbi Yochanan ben Beroka. It ends on the Rabbis' challenge to him, continuing on 117a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בעינא דניפלגו לי בנכסי דבי נשי",
+      "en": "Imma Shalom gave a philosopher who boasted he took no bribes a golden lamp, then asked him to share her father's estate with her brother; he ruled for her, citing the 'Gospel' that a son and daughter inherit alike.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אתא חמרא ובטש לשרגא",
+      "en": "Rabban Gamliel next brought a Libyan donkey, and the philosopher reversed, citing the book as saying it did not come to take from the Torah of Moses, and that a daughter does not inherit where there is a son; Rabban Gamliel's quip is that the donkey kicked over the lamp.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ומפני מה אין קורין כו׳",
+      "en": "The Mishnah's reason for not reading the Writings is that it would disturb the study hall; Rav says it applies only when the study hall is in session, Shmuel says even when it is not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ובנהרדעא פסקי סידרא בכתובים במנחתא דשבתא",
+      "en": "In Shmuel's own town of Neharde'a they read from the Writings on Shabbat afternoon, so the tradition is reversed: Rav limits the ban to places near a study hall, while Shmuel bans only the study hall's hours.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ושמואל כרבי נחמיה",
+      "en": "Rav Ashi keeps the first version and says Shmuel follows Rabbi Nechemya, who bans reading the holy writings on Shabbat so that people will not read ordinary documents.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מצילין תיק הספר עם הספר",
+      "en": "Mishnah: the case of a scroll and of tefillin may be saved along with the contents even with money inside, into a closed alley; Ben Beteira allows an open alley.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבעה עשר שחל להיות בשבת, מפשיטין את הפסח עד החזה",
+      "en": "A baraita: when the fourteenth of Nissan falls on Shabbat, Rabbi Yishmael son of Rabbi Yochanan ben Beroka says the Pesach lamb is flayed up to the breast, but the Rabbis say all of it, reading 'all that God made is for His sake' to avoid decay or disgrace.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו? איכא בינייהו דמנח אפתורא דדהבא",
+      "en": "The difference between Rav Yosef (to prevent rotting) and Rava (to avoid disgrace) arises when the lamb is on a golden table or on a cold day; Rabbi Yishmael uses the same verse to permit flaying part, as otherwise the fats could be removed through a hole in the hide.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אם מצילין תיק הספר עם הספר, לא נפשיט את הפסח מעורו",
+      "en": "The Rabbis challenge Rabbi Yishmael: if the case is saved with the scroll, why not skin the whole Pesach? The Gemara asks how they compare, since flaying is a Torah labor while moving is only rabbinic.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "בתרתי פליגי, פליגי בטלטול ופליגי במלאכה",
+      "en": "Rav Ashi says they differ on both points, and the Rabbis mean they may at least move the hide with the flesh; the discussion continues on 117a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Flaying the Pesach lamb on Shabbat (14 Nissan)",
+    "cols": ["Rabbi Yishmael son of Rabbi Yochanan ben Beroka", "The Rabbis"],
+    "rows": [
+      { "label": "How much may be flayed", "cells": ["Up to the breast", "All of it"] },
+      { "label": "Use of 'for His sake'", "cells": ["Permits the fats to be reached", "Prevents rot or disgrace"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

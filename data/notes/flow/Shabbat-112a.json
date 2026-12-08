@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 112a",
+  "summary": "The amud resolves the Mishnah's apparent contradiction (some knots carry no sin-offering but are still forbidden, others are fully permitted) and explains why it mentions a woman's robe and hairnet. It then reconciles three baraitot on untying shoe and sandal straps, tells stories about torn sandal straps, and traces Rabbi Yochanan's ruling on a torn sandal to Rabbi Yehuda's view on impurity. It ends in the middle of the discussion of how this applies to chalitza, continuing on 112b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "חיובא הוא דליכא, הא איסורא — איכא",
+      "en": "The Mishnah means that tying the knots for a camel's nose ring or a ship's ring carries no sin-offering but is still forbidden, while other knots, such as a woman's robe, are permitted to begin with.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מפתח חלוקה. פשיטא",
+      "en": "Why state the robe's knot at all? It is needed for a robe with two laces, since one might say one lace is permanent; and the hairnet is needed for a loose one, since a woman is careful of her hair and unties it.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "התיר רצועות מנעל וסנדל, תני חדא: חייב חטאת",
+      "en": "Three baraitot on untying shoe or sandal straps say liable to a sin-offering, exempt but forbidden, and allowed from the start.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בדאושכפי. פטור אבל אסור — בדרבנן",
+      "en": "For shoes they depend on the knot: a cobbler's permanent knot is a sin-offering, the Sages' loose tie is forbidden, and in Mechoza, where people retie daily, it is allowed.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "בסנדל דנפקי ביה בי תרי",
+      "en": "For sandals: Arab cobbler-tied ones are liable, ordinary ties forbidden, and a sandal shared by two people, who loosen it each time, is allowed.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "משום דבחול נמי זימנין נפיקנא ביה אנא",
+      "en": "Abaye first tells Rav Yehuda, who shares a pair of sandals with his child, that he is liable; once Rav Yehuda says he does so on weekdays too, Abaye rules it is permitted from the start.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "רבי ירמיה הוה קאזיל בתריה דרבי אבהו בכרמלית",
+      "en": "When Rabbi Yirmeya's strap tore in a karmelit, Rabbi Abbahu told him to wrap it with a moist reed fit for animal food; but Rav Yosef told Abaye to leave a torn strap, since here the sandal is no longer protected and wearing it switched is no help, citing Rabbi Yochanan.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי היא? דתניא: סנדל שנפסקו שתי אזניו",
+      "en": "What is Rabbi Yehuda's view? A baraita says a sandal that loses both ears, both straps or its sole is ritually pure, but if only one is broken it remains impure, while Rabbi Yehuda says the break of the outer strap makes it pure; Rabbi Yochanan applies the dispute to Shabbat too, but not to chalitza.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "אליבא דמאן? אילימא אליבא דרבנן",
+      "en": "Whose view is Rabbi Yochanan? Not the Rabbis, since a left shoe on the right foot is valid for chalitza; so he follows Rabbi Yehuda, for whom it is not a utensil for impurity or Shabbat, but is for chalitza.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "היכא דלמילתיה מנא הוא, הכא למילתיה לאו מנא הוא",
+      "en": "That is difficult as well, since if Rabbi Yehuda says it is not a utensil, it should not be valid for chalitza either; the Gemara first answers that Rabbi Yochanan's statement should be amended to include chalitza, continuing on 112b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "A sandal with a broken strap",
+    "cols": ["Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Inner strap broken", "cells": ["Impure (a utensil)", "Impure (a utensil)"] },
+      { "label": "Outer strap broken", "cells": ["Impure (a utensil)", "Pure (not a utensil)"] },
+      { "label": "Shabbat (per Rabbi Yochanan)", "cells": ["Same as impurity", "Same as impurity"] }
+    ],
+    "ruling": ["Not decided here", "Rav Yosef says the halacha follows him"]
+  }
+}

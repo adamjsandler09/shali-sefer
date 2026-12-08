@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 117b",
+  "summary": "The amud finishes the definition of an open and closed alley and starts the Mishnah on rescuing food for three meals from a fire on Shabbat. It asks why only three meals, with a baraita about a barrel broken on a roof, and lists related rules on which breads may be rescued. It then teaches about preparing for Shabbat early, breaking bread on two loaves, and the number of Shabbat meals (three or four), and ends by returning to the Mishnah, continuing on 118a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ואפילו לרבי אליעזר דאמר בעינן לחיים",
+      "en": "Rav Ashi settles the alley question: a closed alley has three walls and one post, an open alley has three walls and no post; even Rabbi Eliezer, who needs two posts for food, accepts one for a Torah scroll.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מצילין מזון שלש סעודות",
+      "en": "Mishnah: one may rescue food for three meals; if the fire comes on Friday night, three meals; in the morning, two; in the afternoon, one; and Rabbi Yosei says always three.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מכדי בהיתרא קטרח, נציל טפי",
+      "en": "Why not allow rescuing more? Rava says a worried owner would come to put out the fire; Abaye objects from a barrel broken on a roof where only one vessel may be put beneath, and Rava answers that a second vessel might be brought through the public domain.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "נזדמנו לו אורחין — מביא כלי אחר וקולט",
+      "en": "If guests arrive, one may catch the wine in more vessels, but only after inviting them; Rabbi Yosei bar Yehuda adds that one may even use artifice to do so, and the Gemara suggests this repeats the dispute of Rabbi Eliezer and Rabbi Yehoshua about an animal and its young in a pit.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "עד כאן לא קאמר רבי אליעזר התם, דאפשר בפרנסה",
+      "en": "That parallel is rejected because Rabbi Eliezer there forbids it only when feeding the second animal in the pit is possible, and Rabbi Yehoshua allows it only because of the animal's suffering.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הציל פת נקיה — אין מציל פת הדראה",
+      "en": "Once one has rescued fine bread, he may not rescue coarse bread, though the reverse is fine; one may rescue for Shabbat from Yom Kippur but not for Yom Kippur or the next Shabbat from Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שכח פת בתנור וקידש עליו היום",
+      "en": "If bread was forgotten in an oven, one may take food for three meals, say 'come save for yourselves', and remove it with a knife, not the usual paddle.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לעולם ישכים אדם להוצאת שבת",
+      "en": "Rav Chisda says to rise early on Friday to prepare Shabbat, as the Israelites did with manna, and Rabbi Abba says one breaks bread over two loaves because of the double portion of manna; Rav Kahana held two but broke only one.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כמה סעודות חייב אדם לאכול בשבת — שלש",
+      "en": "How many meals must one eat on Shabbat? The Rabbis say three, and Rabbi Chidka four, both reading the three times 'today' in Exodus 16:25, either counting the evening meal or not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נפלה דליקה בלילי שבת",
+      "en": "The Gemara returns to the Mishnah on a fire starting on Friday night, continuing on 118a.",
+      "refTo": 2
+    }
+  ],
+  "machlokes": {
+    "title": "How many meals on Shabbat?",
+    "cols": ["The Rabbis", "Rabbi Chidka"],
+    "rows": [
+      { "label": "Number of meals", "cells": ["Three", "Four"] },
+      { "label": "Reading of 'today' (three times)", "cells": ["Includes the evening meal", "Beyond the evening meal"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

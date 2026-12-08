@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 120b",
+  "summary": "The amud works out the question of putting out a fire indirectly (gerama), which Rabbi Shimon ben Nannas and the Rabbis allow and Rabbi Yosei forbids. It also cites cases of a candle on a board or behind a door, and then matches the Rabbis' and Rabbi Yosei's views to a baraita on a divine name written on a person's skin, which seems to reverse their positions. It ends in the middle of the explanation of the Rabbis' reed, continuing on 121a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הוא דאמר כרבי שמעון בן ננס",
+      "en": "Rav's ruling that one may pour water on the other side of a burning garment follows Rabbi Shimon ben Nannas.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גרם כיבוי מי אמר",
+      "en": "Did Rabbi Shimon ben Nannas permit causing extinguishing as well? Yes, since Rabbi Yosei forbids earthen vessels full of water because they burst and put out the fire, which shows the first tanna allows it.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "נר שעל גבי טבלא — מנער את הטבלא",
+      "en": "A baraita permits shaking a board off a candle left on it, and the school of Rabbi Yannai limits this to a forgotten one; a candle behind a door one may open and close as usual, which Rav cursed, because the inevitable result is forbidden even by Rabbi Shimon.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פותח אדם דלת כנגד מדורה בשבת",
+      "en": "Rav Yehuda permits opening a door facing a fire on Shabbat, and Abaye cursed this, as one forbids it by decree even with an ordinary wind and the other does not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למימרא דרבנן סברי גרם כבוי מותר",
+      "en": "The Mishnah suggests the Rabbis allow indirect extinguishing and Rabbi Yosei forbids it, but a baraita seems to show Rabbi Yosei more lenient on vessels from certain villages; reversing the Mishnah is ruled out by Rav, so the baraita is all Rabbi Yosei and is read as incomplete.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הרי שהיה שם כתוב לו על בשרו",
+      "en": "A baraita on one with a divine name written on his skin has the Rabbis stricter (a reed wrapped over it to immerse) and Rabbi Yosei lenient (immerse as usual without rubbing), the reverse of their views on extinguishing fire.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "עשייה הוא דאסור, גרמא שרי",
+      "en": "The Gemara answers that with the divine name, Deuteronomy 12:4 forbids only direct erasing, so indirect erasure is permitted by Rabbi Yosei.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "לא תעשה [כל] מלאכה",
+      "en": "The same reasoning should permit indirect extinguishing on Shabbat; the answer is that Rabbi Yosei forbids it as a precaution, since a worried owner would put the fire out directly.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "קשיא דרבנן אדרבנן",
+      "en": "That leaves the Rabbis contradicting themselves: if they permit indirect extinguishing despite a person's worry, indirect erasing of a name should surely be allowed too.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אסור לעמוד בפני השם ערום",
+      "en": "Rava bar Rav Sheila says the Rabbis require the reed because one may not stand naked before God's name, while Rabbi Yosei says covering with his hand suffices; the Gemara asks why the Rabbis do not accept that, and the discussion continues on 121a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Causing a fire to go out indirectly (gerama)",
+    "cols": ["Rabbi Shimon ben Nannas and the Rabbis", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Barrier of vessels full of water", "cells": ["Allowed", "Forbidden if they burst"] },
+      { "label": "Indirect extinguishing of fire", "cells": ["Allowed", "Forbidden as a precaution"] },
+      { "label": "Immersing with a divine name on skin", "cells": ["Wrap a reed over it", "Immerse as usual without rubbing"] }
+    ],
+    "ruling": ["Rav follows this view on a burning garment", "Rav says this is the view that forbids"]
+  }
+}

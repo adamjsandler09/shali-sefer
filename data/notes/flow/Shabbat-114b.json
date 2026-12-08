@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 114b",
+  "summary": "The amud begins with Rabbi Zeira's account of a baraita about Yom Kippur falling next to Shabbat (no shofar blast or havdala) and why the shofar was not sounded to announce that Shabbat fats may be offered. It then asks why a shofar was not sounded to permit trimming vegetables, and turns to a dispute between Rav Huna and Rabbi Yochanan about trimming vegetables when Yom Kippur falls on Shabbat. It breaks off with a baraita supporting Rabbi Yochanan, continuing on 115a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יום הכיפורים שחל להיות ערב שבת — לא היו תוקעין",
+      "en": "Rabbi Zeira says that in Babylonia he thought the baraita (no shofar blast when Yom Kippur is on Friday, no havdala when it is Saturday night) was agreed by all, but in Eretz Yisrael he heard it explained as following Rabbi Akiva: Rabbi Yishmael would have sounded the shofar to let the priests know the Shabbat fats are offered.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כהנים זריזין הן",
+      "en": "Rabbi Zeira answered that priests are diligent and need no blast; Mar Kashisha objects that the Mishnah has blasts to mark Shabbat's start and end, which the Gemara answers were for the rest of the people of Jerusalem.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "וליתקע, כי היכי דלידעו דשרי בקניבת ירק",
+      "en": "Still, why not sound a blast so people know trimming vegetables is permitted in the late afternoon of Yom Kippur?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לפי שאין דוחין שבות להתיר",
+      "en": "Rav Yosef says a rabbinic prohibition (blowing the shofar) is not overridden to permit another act.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "שבות קרובה — התירו, שבות רחוקה — לא התירו",
+      "en": "Rav Sheisha says a close rabbinic prohibition may be overridden but not a remote one, but a Mishnah, where a festival on Saturday night has no blast to announce permitted slaughter, refutes him and Rav Yosef's view stands.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "יום הכיפורים שחל להיות בשבת — אסור בקניבת ירק",
+      "en": "Rav Huna rules that when Yom Kippur falls on Shabbat, trimming vegetables is forbidden, a baraita reading 'shabbaton' as a rabbinic restriction.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יום הכיפורים שחל להיות בשבת — מותר בקניבת ירק",
+      "en": "Rabbi Yochanan holds trimming vegetables is permitted in that case.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: מנין ליום הכיפורים שחל להיות בשבת",
+      "en": "The baraita seems to contradict Rabbi Yochanan, but the Gemara answers that 'shabbaton' refers to actual labor, adding a positive commandment on top of the prohibition.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "תניא כוותיה דרבי יוחנן",
+      "en": "A baraita is cited in support of Rabbi Yochanan, continuing on 115a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Trimming vegetables on Yom Kippur that falls on Shabbat",
+    "cols": ["Rav Huna", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Trimming vegetables", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Source", "cells": ["Baraita: 'shabbaton'", "'Shabbaton' means actual labor"] }
+    ],
+    "ruling": ["Not decided on this amud", "Supported by a baraita"]
+  }
+}

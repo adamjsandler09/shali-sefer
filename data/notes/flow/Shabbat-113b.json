@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 113b",
+  "summary": "The amud finishes honoring Shabbat through speech and walking, then moves to eating earth and the dust of Babylonia. It then turns to Rabbi Elazar's readings of Ruth's meeting with Boaz, and ends with three views on the burning of the Assyrian army ('under his honor'), going into a statement of Rabbi Yochanan that continues on 114a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שלא יהא דבורך של שבת כדבורך של חול",
+      "en": "Isaiah's 'speaking idle words' means one's talk on Shabbat should not be like weekday talk; speaking of weekday affairs is forbidden, but merely thinking about them is permitted.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי היא? כי הא דאמר רב הונא",
+      "en": "What is the walking that must differ? Rav Huna says that if one can cross a narrow stream by placing a foot down before lifting the other, he may, but not if he must leap.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רבא: היכי ליעביד",
+      "en": "Rava objects that such a person has no alternative; so the verse means long strides, which Rabbi Yishmael son of Rabbi Yosei forbids even on weekdays, since they take away a five-hundredth of a person's eyesight, which Kiddush restores.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מהו לאכול אדמה בשבת",
+      "en": "Rabbi Yishmael forbids eating earth even on weekdays because it is harmful; Rabbi Ami says eating the dust of Babylonia is like eating the flesh of one's ancestors, or abominations from the Flood.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא ודאי איתמחויי איתמחו",
+      "en": "Since the Flood's dead long ago decomposed, the real reason is that earth is harmful; a man who ate soil and cress had the cress take root in him and pierce his heart.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ורחצת וסכת ושמת שמלתיך",
+      "en": "Rabbi Elazar says Naomi's 'robes' for Ruth were her Shabbat clothes, and that Ruth and Samuel were the 'wise' of Proverbs 9:9 who improved on the advice given them: Ruth went down to the threshing floor before dressing, and Samuel did not say 'Speak, Lord'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דבר חכמה ראה בה. שתי שבלין — לוקטת",
+      "en": "Boaz asked about Ruth because he saw her wisdom (she gathered two stalks but not three), or her modesty (standing for upright ones, sitting for fallen ones), and told her to stay close because he saw how she clung to Naomi.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "רמז רמז לה: עתידה מלכות בית דוד לצאת ממך",
+      "en": "Boaz's 'come here' hinted that David's kingdom would descend from her; Rabbi Shmuel bar Nachmani reads the 'vinegar' as hinting at the sharp deeds of Manasseh, and Rabbi Elazar reads 'beside the harvesters' as a hint at the kingdom's coming split.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ותאכל — בימי דוד, ותשבע — בימי שלמה",
+      "en": "Ruth's 'ate, was satisfied and left over' hints at her descendants' times in the days of David, Solomon and Hezekiah, or of Rabbi Yehuda HaNasi, or this world, the days of the Messiah and the world to come.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "ותחת כבודו יקד יקוד כיקוד אש",
+      "en": "On Isaiah 10:16, Rabbi Yochanan reads 'under his honor' as 'not his honor itself', following his habit of calling his clothes 'my honor': the Assyrian soldiers' bodies burned but their clothes did not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תחת כבודו ממש",
+      "en": "Rabbi Elazar says the bodies themselves burned, while Rabbi Shmuel bar Nachmani says their souls burned while the bodies stayed whole, like the sons of Aaron; the amud ends with a statement of Rabbi Yochanan that continues on 114a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "How the Assyrian army burned (Isaiah 10:16)",
+    "cols": ["Rabbi Yochanan", "Rabbi Elazar", "Rabbi Shmuel bar Nachmani"],
+    "rows": [
+      { "label": "Meaning of 'under his honor'", "cells": ["Not the honor itself", "In place of his actual honor", "Beneath the flesh"] },
+      { "label": "What burned", "cells": ["The bodies, not the clothes", "The bodies", "The souls only"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided"]
+  }
+}

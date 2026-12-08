@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 118a",
+  "summary": "The amud tests the Mishnah's rescue of food against the dispute over three or four Shabbat meals and concludes the Mishnah follows the three-meal view. It checks other Mishnayot on food for the poor against both views, then teaches a rule on rinsing dishes and the rewards of keeping the three meals and delighting in Shabbat, ending mid-verse and continuing on 118b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מצילין מזון שלש סעודות, מאי לאו — דלא אכל",
+      "en": "Can the Mishnah, which rescues food for three, two or one meals, agree with Rabbi Chidka's four meals if it speaks of one who has already eaten a meal; but the Mishnah's final clause (Rabbi Yosei, 'always three') shows all agree on three.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מתניתין דלא כרבי חידקא",
+      "en": "So the Mishnah is not like Rabbi Chidka, and its tannaim hold that three Shabbat meals are required.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מי שיש לו מזון שתי סעודות — לא יטול מן התמחוי",
+      "en": "The Mishnah barring one with food for two meals from the charity plate (and fourteen from the fund) fits neither view, since the week has fifteen meals by the Rabbis or sixteen by Rabbi Chidka; this is explained by saying one eats the Saturday-night meal as the third Shabbat meal.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "עשה שבתך חול ואל תצטרך לבריות",
+      "en": "Since one cannot have a person fast all Friday, the Gemara says the Mishnah follows Rabbi Akiva: make your Shabbat like a weekday and do not rely on others.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אין פוחתין לעני העובר ממקום למקום",
+      "en": "The Mishnah giving a poor traveler food for three Shabbat meals also seems to follow the Rabbis; the Gemara says it fits Rabbi Chidka as well, as one meal was brought with him and another is provided for the road.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "קערות שאכל בהן ערבית — מדיחן לאכול בהן שחרית",
+      "en": "A baraita says dishes may be rinsed on Shabbat to eat from again at the next meal, but not after the afternoon meal, since that prepares for a weekday; cups and flasks may be rinsed all day, since there is no fixed time for drinking.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המקיים שלש סעודות בשבת ניצול משלש פורעניות",
+      "en": "Bar Kappara says that one who keeps three Shabbat meals is saved from the pangs of the Messiah, the judgment of Gehenna and the war of Gog and Magog, each learned from the word 'day' in Exodus 16:25 and other verses.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל המענג את השבת נותנין לו נחלה בלי מצרים",
+      "en": "Rabbi Yochanan says that one who delights in Shabbat is given a boundless inheritance, learned from Isaiah 58:13-14, which continues on 118b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Weekly meals and the Shabbat count",
+    "cols": ["The Rabbis", "Rabbi Chidka"],
+    "rows": [
+      { "label": "Meals on Shabbat", "cells": ["Three", "Four"] },
+      { "label": "Meals in a week (per the Gemara's count)", "cells": ["Fifteen", "Sixteen"] }
+    ],
+    "ruling": ["The Mishnah on rescue follows this view", "Not the view of the Mishnah"]
+  }
+}

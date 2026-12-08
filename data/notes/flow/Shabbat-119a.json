@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 119a",
+  "summary": "The amud is aggadic, collecting what the Sages did to honor and prepare for Shabbat: welcoming it as a queen and bride, personally preparing food and lamps, and the story of Yosef who cherishes Shabbat and the pearl. It adds who deserves wealth in different lands and Rabbi Yehoshua's answer to the emperor, then reaches the dispute between Rav and Shmuel on whether to eat the Shabbat meal early or late, ending in the middle of an account of Rabbi Zeira, continuing on 119b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "תיתי לי, דכי אתא צורבא מרבנן לקמאי לדינא",
+      "en": "The previous list ends: Rava seeks a young scholar's merits before deciding his case, and Mar bar Rav Ashi disqualifies himself from judging one, since he loves scholars as himself.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בואו ונצא לקראת שבת המלכה",
+      "en": "Rabbi Chanina would wrap himself and go out to greet Shabbat the queen, and Rabbi Yannai dressed up and said 'come, bride'; Rabba bar Rav Huna was served three se'ah of cakes, which were prepared for Shabbat, not for him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי אבא זבן בתליסר אסתירי פשיטי בישרא",
+      "en": "Rabbi Abba bought meat from thirteen butchers, Rabbi Abbahu fanned the fire while seated on an ivory chair, and Rav Anan wore plain clothes for the work, as the school of Rabbi Yishmael taught about the clothes worn to cook for a master.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ספרא מחריך רישא",
+      "en": "Many Sages did their own Shabbat tasks: roasting a head, salting fish, lighting lamps, twisting wicks, cutting beets and wood, and carrying loads, as they would for a distinguished guest.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יוסף מוקר שבי",
+      "en": "Yosef who cherishes Shabbat is destined to inherit a wealthy gentile's property; the gentile bought a pearl, it fell into the water, a fish swallowed it and was sold to Yosef on Friday evening, and he sold the pearl for thirteen vessels of gold; the elder says one who lends to Shabbat is repaid.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עשירים שבארץ ישראל במה הן זוכין",
+      "en": "Rabbi Yehuda HaNasi asks Rabbi Yishmael son of Rabbi Yosei by what merit the wealthy prosper: in Eretz Yisrael by tithing, in Babylonia by honoring the Torah, and elsewhere by honoring Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "פעם אחת נתארחתי אצל בעל הבית בלודקיא",
+      "en": "Rabbi Chiyya bar Abba stayed with a Laodicean host who had a gold table needing sixteen men to carry, and who earned it as a butcher by setting aside the best of each animal for Shabbat.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תבלין אחד יש לנו ושבת שמו",
+      "en": "Rabbi Yehoshua ben Chananya tells the emperor that the fragrance of Shabbat food comes from a spice called Shabbat, which works only for one who keeps it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולקדוש ה׳ מכובד",
+      "en": "'The holy one of God honored' means Yom Kippur, honored with clean clothes; for Shabbat, 'you shall honor it' means Rav says eating earlier and Shmuel later, and Rav Pappa says to change from your usual time.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב ששת בקיטא מותיב להו לרבנן היכא דמטיא שימשא",
+      "en": "Rav Sheshet seated his students where the sun or shade would drive them up quickly after the lecture, so that they would not delay their Shabbat enjoyment; a story of Rabbi Zeira begins, continuing on 119b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "When to eat the Shabbat meal ('you shall honor it')",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Timing of the meal", "cells": ["Earlier than usual", "Later than usual"] },
+      { "label": "Reason", "cells": ["Shows delight in the meal", "A greater appetite"] }
+    ],
+    "ruling": ["Not decided; Rav Pappa says change from your usual time", "Not decided; Rav Pappa says change from your usual time"]
+  }
+}

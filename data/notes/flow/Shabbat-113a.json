@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 113a",
+  "summary": "The amud finishes the permitted knots (Rav Yosef's ruling like Rabbi Eliezer ben Yaakov), then the Mishnah on tying a bucket with a belt but not a rope, with the Gemara reconciling it with a baraita on a severed rope. It covers a weaver's tools, then a Mishnah on folding garments and making beds, with Rabbi Yishmael and Rabbi Akiva disagreeing about offerings on Shabbat and Yom Kippur. The Gemara limits the folding and begins to derive honoring Shabbat from Isaiah 58:13, continuing on 113b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הלכה כרבי אליעזר בן יעקב",
+      "en": "Rav Yosef rules like Rabbi Eliezer ben Yaakov on tying a rope before an animal; Abaye asks if this implies the Rabbis disagree, and insists on understanding the matter rather than just reciting the ruling.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קושרין דלי בפסקיא, אבל לא בחבל",
+      "en": "Mishnah: one may tie a bucket with a belt but not a rope; Rabbi Yehuda permits it, stating the principle that one is not liable for any knot that is not permanent.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חבל דמאי",
+      "en": "The rope must mean a weaver's rope, since Rabbi Yehuda would not permit a permanent knot, so the Rabbis would forbid it as a precaution against ordinary rope while Rabbi Yehuda would not.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "חבל דלי שנפסק לא יהא קושרו אלא עונבו",
+      "en": "A baraita says a severed bucket rope may be tied with a bow, and Rabbi Yehuda says wrap it with a belt but make no bow, so each side now contradicts itself.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "חבל בחבל — מיחלף. עניבה בקשירה — לא מיחלפא",
+      "en": "The Rabbis forbid a weaver's rope because it can be confused with another rope, but a bow is not confused with a knot, while Rabbi Yehuda forbids a bow because he considers a bow itself a knot.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מביא אדם חבל מתוך ביתו, וקושרו בפרה ובאיבוס",
+      "en": "Rav says one may bring a rope from the house to tie a cow to a trough; a baraita forbids bringing one from home, and the Gemara answers that Rav means a weaver's rope.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כלי קיואי מותר לטלטלן בשבת",
+      "en": "Shmuel allows moving a weaver's tools on Shabbat; Rav Nachman adds that the upper and lower beams are included but the posts are not, since removing them makes holes, and Rabbi Yehuda bar Liva'ei forbids the beams because they are always left in place.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מקפלין את הכלים אפילו ארבעה וחמשה פעמים",
+      "en": "Mishnah: one may fold garments up to four or five times and make beds from Friday night for Shabbat day but not for after Shabbat; Rabbi Yishmael extends this from Yom Kippur to Shabbat, and allows fats of Shabbat offerings on Yom Kippur but not the reverse, while Rabbi Akiva says neither.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא באדם אחד",
+      "en": "The school of Rabbi Yanai limits folding on Shabbat to one person, new garments, white garments, and only one who has no other clothes to change into, so Rabban Gamliel's household did not fold theirs.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והא מיתחזי כרמות רוחא",
+      "en": "Rav Huna says one without spare clothes should let his garments hang loosely for Shabbat; Rav Safra objects it looks arrogant, and the Gemara answers it does not, since he does not do so on other days.",
+      "refTo": 9
+    },
+    {
+      "type": "p",
+      "he": "וכבדתו מעשות דרכיך",
+      "en": "Isaiah 58:13 shows Shabbat dress, walking and speech should differ from weekdays, continuing on 113b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Offerings' fats and Yom Kippur or Shabbat",
+    "cols": ["Rabbi Yishmael", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Fats of Shabbat offerings, on Yom Kippur", "cells": ["Offered", "Not offered"] },
+      { "label": "Fats of Yom Kippur offerings, on Shabbat", "cells": ["Not offered", "Not offered"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

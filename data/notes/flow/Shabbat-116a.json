@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 116a",
+  "summary": "The amud finishes the explanation of the markers around 'And when the Ark traveled' (Rabbi Yehuda HaNasi against Rabban Shimon ben Gamliel), then asks whether the blank margins of a Torah scroll are rescued from fire, and tests the question against several sources without settling it. It then turns to the books of heretics, which may not be rescued, with the teachings of Rabbi Yosei, Rabbi Tarfon and Rabbi Yishmael. It ends with stories about houses of heresy, continuing into the story of Imma Shalom on 116b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא מן השם הוא זה, אלא מפני שספר חשוב הוא בפני עצמו",
+      "en": "Rabbi Yehuda HaNasi says the markers around 'And when the Ark traveled' show that this passage is a book of its own, so the Torah has seven books, as Proverbs 9:1 says 'seven pillars'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "עתידה פרשה זו שתיעקר מכאן ותכתב במקומה",
+      "en": "Rabban Shimon ben Gamliel says the passage will one day be moved to its proper place (Rav Ashi: with the flags), and it is here only to separate two punishments, the people's flight from Sinai and their complaints.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "הגליונין של ספר תורה, מצילין אותן מפני הדליקה",
+      "en": "Are the blank margins of a Torah scroll rescued from fire? The baraita on a worn scroll with fewer than eighty-five letters suggests not, but the Gemara answers that once worn the margins have lost their holiness.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ספר תורה שנמחק",
+      "en": "A scroll that was erased is likewise not rescued without eighty-five letters; the Gemara replies the erased writing's place has lost holiness, but the question concerns the margins between sections and pages, and in that case they were cut off.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מטמאין את הידים",
+      "en": "The Mishnah says these margins make hands impure, as if holy, but this may be only because they are part of a scroll, so no proof.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "הגיליונין וספרי מינין אין מצילין אותן מפני הדליקה",
+      "en": "A baraita says the margins and books of heretics are not rescued but burned with their names of God; the Gemara reads this as saying heretics' books are like margins, so it settles nothing.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "בחול קודר את האזכרות שבהן וגונזן",
+      "en": "Rabbi Yosei says on a weekday one cuts out the names of God from heretics' books and buries them, while Rabbi Tarfon swears he would burn them and the names, since heretics know God and deny Him.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ומה לעשות שלום בין איש לאשתו",
+      "en": "Rabbi Yishmael argues from a sota's waters that if God's name may be erased for peace between spouses, all the more for those who sow hatred between Israel and God; so they are not rescued from collapse or water either.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "הני ספרי דבי אבידן",
+      "en": "Are books of the house of Abidan rescued? Rabbi Abbahu is unsure; the Gemara tells how Rav avoided such places, Shmuel visited one, and Rabbi Meir and Rabbi Yochanan called the Gospels a 'wicked' or 'sinful' page.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אימא שלום, דביתהו דרבי אליעזר",
+      "en": "Another story about heretics starts, with Imma Shalom, wife of Rabbi Eliezer and sister of Rabban Gamliel, and a philosopher living nearby, continuing on 116b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Why 'And when the Ark traveled' is set apart",
+    "cols": ["Rabbi Yehuda HaNasi", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Status of the passage", "cells": ["A book on its own", "Out of place; will be moved"] },
+      { "label": "Purpose of the markers", "cells": ["Mark a separate book", "Separate two punishments"] },
+      { "label": "Books of the Torah", "cells": ["Seven", "Five (implied)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 120a",
+  "summary": "The amud finishes the discussion of trustworthy people in Jerusalem, then gives the Mishnah that permits rescuing a whole basket of bread, a cake of figs or a barrel of wine from a fire, and wearing garments to save them (Rabbi Meir and Rabbi Yosei differ on how many). It reconciles this with the earlier limit of three meals, and opens the Mishnah on ways to stop a fire (goat's hide, vessels as barriers) with Rabbi Shimon ben Nannas and Rabbi Yosei, ending in the first discussion of whether one may extinguish a garment, continuing on 120b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כאן בדברי תורה, כאן במשא ומתן",
+      "en": "Trustworthy people remained in Jerusalem in admitting they had not learned Torah, but were gone in business.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מצילין סל מלא ככרות, אף על פי שיש בו מאה סעודות",
+      "en": "Mishnah: one may rescue a basket of loaves with a hundred meals, a cake of figs and a barrel of wine, tell others to rescue for themselves, and, if they are clever, they settle accounts after Shabbat; one rescues into a courtyard with an eiruv (Ben Beteira, even without one).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולובש כל מה שיכול ללבוש, ועוטף כל מה שיכול לעטוף",
+      "en": "One may take out all utensils and wear or wrap all the clothing he can, and Rabbi Yosei limits this to eighteen garments, which he may put on again and again.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "והא תנא ליה רישא שלש סעודות ותו לא",
+      "en": "The earlier Mishnah limited rescue to three meals; Rav Huna says that was one who comes to take out food, here one who comes to rescue, while Rav says both are about taking out, one into the same courtyard, the other into a different one.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "אטעיה רב שיזבי לרב חסדא",
+      "en": "Rava calls Rav Chisda's limit of a vessel to three meals a mistake, since the baraita forbids only another vessel, not a larger one; this suggests that carrying all into one vessel is like rescuing.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "חשבון מאי עבידתיה",
+      "en": "Why settle accounts when the rescued goods are ownerless? Rav Chisda says this is a pious practice, while Rava says the Mishnah means a God-fearing person who does not want to benefit from others' work for nothing.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא הכא דקתני ״לכם״, ומאי שנא הכא דקתני ״עמי״",
+      "en": "Why 'for yourselves' for food and 'with me' for clothes? Because one needs only three meals but can wear other clothing all day.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לובש מוציא ופושט, וחוזר ולובש",
+      "en": "Rabbi Meir says one may wear garments and carry them out repeatedly all day, while Rabbi Yosei says eighteen garments, listed in the baraita.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "פורסין עור של גדי על גבי שידה תיבה ומגדל",
+      "en": "Mishnah: Rabbi Shimon ben Nannas says one may spread a wet goat's hide over a burning chest, since it only singes, and may put vessels full or empty as a barrier; Rabbi Yosei forbids new pottery full of water, which cracks and extinguishes the fire.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "טלית שאחז בה האור מצד אחד — נותנין עליה מים",
+      "en": "Rav allows pouring water on a garment burning on one side, and a Tosefta challenges that it permits only spreading it to cover oneself, where the fire goes out incidentally; the discussion continues on 120b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "How many garments may be worn out of a fire",
+    "cols": ["Rabbi Meir", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Garments at a time", "cells": ["As many as he can", "Eighteen"] },
+      { "label": "Repeating the trips", "cells": ["All day", "Yes, again with the same number"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

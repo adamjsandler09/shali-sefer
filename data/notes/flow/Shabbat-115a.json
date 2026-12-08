@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 115a",
+  "summary": "The amud finishes the baraita supporting Rabbi Yochanan on Yom Kippur preparations, ends the perek, and opens the perek on rescuing sacred writings from a fire on Shabbat. It focuses on the dispute between Rav Huna and Rav Chisda about holy writings in Aramaic or other languages, and on a story about a Targum of Job that was buried, and asks which tannaim hold that such writings are rescued, continuing on 115b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מפצעין באגוזים ומפרכסין ברימונים",
+      "en": "Rabbi Yochanan says that when Yom Kippur falls on a weekday, one may crack nuts and take apart pomegranates from late afternoon, and Rabba, having seen his household trim vegetables earlier in the day, warns them that a letter from Eretz Yisrael forbids it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל כתבי הקדש מצילין אותן מפני הדליקה",
+      "en": "The new perek's Mishnah says all holy writings, even those not read publicly or written in other languages, are rescued from a fire on Shabbat and need burial; the Writings are not read on Shabbat so as not to disturb Torah study.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היו כתובים תרגום או בכל לשון",
+      "en": "Rav Huna says writings in Aramaic or other languages are not rescued, while Rav Chisda says they are; they differ only if such writings may not be read, as Rav Huna says there is no reason to rescue them while Rav Chisda cites the shame to holy writings.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ותיובתא דרב הונא",
+      "en": "The Mishnah appears to refute Rav Huna, since it includes writings in any language among those rescued.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אצולי מצילינן, גניזה מיבעי",
+      "en": "Rav Huna replies that if the Mishnah meant rescue, burial would be needless; so the Mishnah reads that books in Hebrew are rescued, while other languages are not rescued yet still need burial, whereas Rav Chisda reads that even those are rescued and decayed parchment needs burial.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "היו כתובים תרגום וכל לשון — מצילין אותן",
+      "en": "Two baraitot say writings in Aramaic, Coptic, Median, Elamite and Greek are rescued; Rav Huna answers that the first follows the view that they may be read, and the second is a dispute among tannaim, with Rabbi Yosei saying they are not rescued.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מעשה באבא חלפתא שהלך אצל רבן גמליאל",
+      "en": "Rabbi Yosei supports himself with a story: Rabban Gamliel the Elder had a Targum of Job buried under the building course on the Temple Mount, and his grandson Rabban Gamliel did the same when it was found with him.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "שתי תשובות בדבר: חדא, וכי טיט בהר הבית מנין",
+      "en": "Rabbi Yehuda HaNasi doubts the story, since mortar was not used on the Temple Mount and actively destroying holy writings is forbidden; one leaves them in a place where they rot by themselves.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאן תנאי",
+      "en": "The Gemara asks which tannaim are in dispute on this point, according to Rav Huna; the answer continues on 115b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Holy writings in Aramaic or other languages",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      { "label": "Rescued from fire on Shabbat", "cells": ["No", "Yes"] },
+      { "label": "Reason", "cells": ["They may not be read", "Disgrace to holy writings"] },
+      { "label": "Need burial", "cells": ["Yes", "Yes"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

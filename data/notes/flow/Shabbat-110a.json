@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 110a",
+  "summary": "The amud finishes a story about a snake bite that Abaye explains as the penalty for breaching a rabbinic fence, then gives practical advice for dealing with snakes. It returns to the Mishnah on medicinal foods and drinks on Shabbat, explaining what the Mishnah's wording adds and what the banned 'palm water' and 'cup of roots' are, and breaks off in the middle of the cup of roots remedy, continuing on 110b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "דילמא חיויא דרבנן טרקיה, דלית ליה אסותא",
+      "en": "After a Jewish official in Pumbedita and many animals died in strange ways, Abaye suggests the man was bitten by a 'snake of the Rabbis', which has no cure (Ecclesiastes 10:8, 'one who breaches a fence will be bitten by a snake').",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "גזר רב יצחק בר ביסנא דליכא דלימטי אסא וגידמי לבי הילולא",
+      "en": "They confirm it: Rav Yitzchak bar Bisna had banned bringing myrtle and palm branches to a wedding hall, the man defied the ban, a snake bit him and he died.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "האי מאן דכרכיה חיויא",
+      "en": "Advice against snakes: if one is coiled by a snake, lower himself into water with a basket on his head and let the snake slide into it; if one is chased, he should be carried, jump a ditch, cross a river, sleep on barrels with cats tied to the bed, or run in sand.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי איתתא דחזיא חיויא",
+      "en": "A woman unsure whether a snake has fixed on her throws her garment before it, and if it wraps itself in it, it has; the remedy is to throw her hair and nail clippings at it, saying she is a menstruating woman, since the view that she should have relations before it is rejected as only strengthening its desire.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי איתתא דעייל בה חיויא",
+      "en": "If a snake has entered a woman, she is placed on two barrels with fatty meat on coals, spiced wine and cress nearby and tongs in her hand, and when the snake comes out for the smell it is taken and burned so that it cannot return.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כל האוכלין לאיתויי מאי",
+      "en": "On the Mishnah's 'all foods' and 'all drinks' the Gemara asks what each adds: foods include spleen for the teeth and vetch for the intestines, and drinks include caper water mixed with vinegar.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ומי רגלים לא שתו אינשי",
+      "en": "Asked by Ravina if one may drink urine on Shabbat, Rava answers that the Mishnah permits only drinks, and people do not drink urine, so it is forbidden.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "חוץ ממי דקלים",
+      "en": "On the Mishnah's exception, 'palm water', one version reads 'water that stabs' because it pierces the gall bladder; the other describes a spring between two palms whose first cup loosens the bowels, whose second purges, and whose third passes through unchanged.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זיתום המצרי תילתא שערי",
+      "en": "Rav Yosef and Rav Pappa differ on the Egyptian zitom (barley or wheat, with saffron and salt) that is drunk between Pesach and Shavuot to cure both constipation and loose bowels.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "וכוס עקרין. מאי כוס עקרין",
+      "en": "Asked what the Mishnah's cup of roots is, Rabbi Yochanan describes a ground mixture of gum, alum and saffron, drunk in wine as a cure for a zava without making her barren, or in beer for jaundice, which does sterilize; the discussion breaks off here, continuing on 110b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What is the Egyptian zitom?",
+    "cols": ["Rav Yosef", "Rav Pappa"],
+    "rows": [
+      { "label": "Grain", "cells": ["Barley", "Wheat"] },
+      { "label": "Other ingredients", "cells": ["Saffron and salt", "Saffron, salt and cumin"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

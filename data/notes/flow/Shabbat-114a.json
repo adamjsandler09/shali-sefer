@@ -1,0 +1,83 @@
+{
+  "ref": "Shabbat 114a",
+  "summary": "The amud continues the theme of dress, teaching a series of statements about how a Torah scholar should dress and carry himself. It then asks about the fat stains that stop immersion from working, which leads to who the 'builders' are, and returns to the Mishnah's dispute between Rabbi Yishmael and Rabbi Akiva about Shabbat offerings on Yom Kippur. It ends with a statement of Rabbi Zeira, continuing on 114b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ופשט את בגדיו ולבש בגדים אחרים",
+      "en": "Changing clothes in honor is learned from the priest who takes out the ashes in other garments, and the school of Rabbi Yishmael says the Torah teaches etiquette: do not serve your master wine in the clothes in which you cooked for him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גנאי הוא לתלמיד חכם שיצא במנעלים המטולאים",
+      "en": "Rabbi Yochanan says it is a disgrace for a Torah scholar to go out in patched shoes (but a patch on a patch is the only forbidden kind), and that a scholar found with a stain on his clothes deserves death, as he causes the Torah to be hated.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ערום — בבגדים בלואים, ויחף — במנעלים המטולאים",
+      "en": "Isaiah's going 'naked and barefoot' means worn clothes and patched shoes, not literal nakedness.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבב על המרדעת חוצץ",
+      "en": "The Mishnah in Mikvaot says a fat stain on a donkey's saddle blocks immersion, while a garment's stain blocks only if on both sides, though Rabbi Yehuda in the name of Rabbi Yishmael says even on one side.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעא מיניה רבי שמעון בן לקיש מרבי חנינא",
+      "en": "Reish Lakish asks whether a saddle needs a stain on both sides; Rabbi Chanina cites Rabbi Yosei that builders' garments are affected by one side only, and a saddle should not rank above an ignoramus's garment.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אלו תלמידי חכמים שעוסקין בבנינו של עולם",
+      "en": "The 'builders' are Torah scholars, who build the world; Rabbi Yochanan adds that a scholar's lost article is returned on sight if he keeps his garment turned neatly, and that a scholar fit to lead the community can answer any halachic question.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "איזהו תלמיד חכם שבני עירו מצווין לעשות לו מלאכתו",
+      "en": "Rabbi Yochanan says a town must do the work of a scholar who sets aside his own affairs for heavenly matters, to supply his bread, and a master of one tractate may lead locally, one of all learning the yeshiva.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו כלים האוליירין הבאין ממדינת הים",
+      "en": "Reish Lakish says the builders' clothes are bath attendants' garments from overseas; Rabbi Yannai's burial request for such garments seems to mean red, so the Gemara says white undergarments and red overgarments.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "עולת שבת בשבתו",
+      "en": "Rabbi Yishmael learns from Numbers 28:10 that fats of Shabbat offerings are offered on Yom Kippur (also called Shabbat), but 'on its Shabbat' excludes Yom Kippur's fats on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לימד על חלבי שבת שקרבים ביום טוב",
+      "en": "Rabbi Akiva reads the same verse to allow Shabbat fats to be offered on a festival, but 'on its Shabbat' excludes Yom Kippur.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "לדברי רבי ישמעאל נדרים ונדבות קריבין ביום טוב",
+      "en": "The Gemara explains the difference: Rabbi Yishmael allows vow and free-will offerings on a festival, so his verse is needed only for Yom Kippur, whereas Rabbi Akiva forbids them, so his verse is needed to permit a festival; Rabbi Zeira then speaks, continuing on 114b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Fats of Shabbat offerings on a later day",
+    "cols": ["Rabbi Yishmael", "Rabbi Akiva"],
+    "rows": [
+      { "label": "Shabbat fats on Yom Kippur", "cells": ["Offered", "Not offered"] },
+      { "label": "Shabbat fats on a festival", "cells": ["Offered", "Offered"] },
+      { "label": "Yom Kippur fats on Shabbat", "cells": ["Not offered", "Not offered"] },
+      { "label": "Vow offerings on a festival", "cells": ["Offered", "Not offered"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

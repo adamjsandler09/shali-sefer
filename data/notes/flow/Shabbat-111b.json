@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 111b",
+  "summary": "The amud finishes the challenge to Rav's ruling on rose oil, explaining that he agrees with Rabbi Shimon's result but not his reasoning, and ends the perek. It then opens the perek of the knots, listing the permanent knots that carry liability, and the Mishnah of knots that are only forbidden or are permitted. It ends in the middle of the Gemara's question about the wording of that Mishnah, continuing on 112a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+      "en": "Rav forbids stuffing a cloth tightly into a barrel's spout on a festival because wine will inevitably be squeezed out; this is no contradiction to Rabbi Shimon, since everyone agrees an inevitable result is forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והאמר רב חייא בר אשי אמר רב: הלכה כרבי יהודה",
+      "en": "Another tradition has Rav ruling like Rabbi Yehuda and Shmuel like Rabbi Shimon. Rava answers with Rabbi Chiyya bar Avin that Rav rules like Rabbi Shimon but not for his reasoning.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אף על גב דלא שכיח, שרי",
+      "en": "Rabbi Shimon allows rose oil even where it is rare, but Rav allows it only where it is common, as it was in his own place; elsewhere he agrees with the Rabbis. The Gemara rejects the alternative that Rav thinks rose oil does not heal, since the Mishnah's princes use it on wounds.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ואלו קשרים שחייבין עליהן: קשר הגמלין וקשר הספנין",
+      "en": "A new perek opens with the Mishnah: one is liable for tying or untying a camel driver's knot or a sailor's knot, but Rabbi Meir says there is no liability for any knot one can untie with one hand.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קשר הגמלין וקשר הספנין",
+      "en": "The Gemara says these cannot be the knots that tie a strap to a camel's nose ring or a rope to a ship's ring, since those are untied often; they are the knots that fix the rings in place permanently.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "עניבה לרבי מאיר מהו",
+      "en": "Rav Achadvoy asks whether a tight bow is covered by Rabbi Meir's exemption, depending on whether his reason is that one hand can untie it or that such knots are not tight; this stays unresolved.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "יש לך קשרין שאין חייבין עליהן",
+      "en": "Mishnah: there are knots that carry no liability, such as a woman's robe opening, hairnet strings, shoe straps and wine or oil skins; Rabbi Eliezer ben Yaakov says one may tie a rope before an animal to stop it leaving.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הא גופה קשיא",
+      "en": "The Mishnah seems to contradict itself: 'no liability' implies only a rabbinic prohibition, yet it then permits a woman to tie the robe outright; the Gemara begins to resolve this by splitting the Mishnah's wording, continuing on 112a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Rose oil: Rabbi Shimon's reason and Rav's",
+    "cols": ["Rabbi Shimon", "Rav"],
+    "rows": [
+      { "label": "Where rose oil is common", "cells": ["Allowed", "Allowed"] },
+      { "label": "Where rose oil is rare", "cells": ["Allowed", "Forbidden"] }
+    ],
+    "ruling": ["Rav accepts his result only where oil is common", "Follows Rabbi Shimon as Rav understood it"]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 121a",
+  "summary": "The amud finishes the dispute on a divine name on one's skin (whether immersing on time is itself a mitzva), then opens the Mishnah on a gentile or a Jewish child who comes to put out a fire on Shabbat, with Rabbi Ami's rule and the story of Yosef ben Simai. It ends with the Mishnah of covering a lamp or a scorpion with a bowl and a Gemara story beginning at the home of Avin, continuing on 121b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "טבילה בזמנה לאו מצוה ומהדרינן",
+      "en": "The Rabbis hold that immersion at its time is not a mitzva, so one looks for a reed even if immersion is postponed; Rabbi Yosei holds that it is a mitzva, so one does not look for one.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וסבר רבי יוסי טבילה בזמנה מצוה",
+      "en": "But a baraita has Rabbi Yosei saying one who has had an emission need not immerse after Minchah on Yom Kippur; the Gemara says that is Rabbi Yosei son of Rabbi Yehuda, who holds a final immersion is enough.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "גוי שבא לכבות — אין אומרים לו ״כבה״",
+      "en": "Mishnah: if a gentile comes to put out a fire, one need not say 'put out' or 'do not', since the Jew is not responsible for his rest, but a Jewish child is not listened to, as the Jew is responsible for his rest.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בדליקה התירו לומר ״כל המכבה אינו מפסיד״",
+      "en": "Rabbi Ami says that during a fire one may say 'whoever puts it out will not lose'; the Mishnah is offered as support, but its last clause ('do not extinguish') shows nothing can be learned from it.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "נפלה דליקה בחצירו של יוסף בן סימאי בשיחין",
+      "en": "When a fire broke out at Yosef ben Simai's home and soldiers from Tzippori came, he would not let them help; rain fell, and he later paid each of them, but the Sages said this was unnecessary as the Mishnah allows a gentile to act as he pleases.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שמעת מינה קטן אוכל נבלות, בית דין מצווין עליו להפרישו",
+      "en": "The Mishnah suggests the court must stop a Jewish child from sinning, but Rabbi Yochanan limits it to one acting for his father, and the gentile is paid and so acts on his own account.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כופין קערה על גבי הנר בשביל שלא תאחוז בקורה",
+      "en": "Mishnah: one may overturn a bowl on a lamp so that fire does not catch the beam, on a child's feces, or on a scorpion; Rabbi Yehuda says Rabban Yochanan ben Zakkai was concerned that one who covered a scorpion owed a sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב יהודה ורב ירמיה בר אבא ורב חנן בר רבא איקלעו",
+      "en": "A story begins of Rav Yehuda, Rav Yirmeya bar Abba and Rav Chanan bar Rava visiting the house of Avin, continuing on 121b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Immersing with a divine name on one's skin: is immersion on time a mitzva?",
+    "cols": ["The Rabbis", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Immersion at its set time", "cells": ["Not a mitzva", "A mitzva"] },
+      { "label": "Seek a reed to cover the name", "cells": ["Yes, even if immersion is delayed", "No, immerse as usual"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

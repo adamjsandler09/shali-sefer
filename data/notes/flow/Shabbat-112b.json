@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 112b",
+  "summary": "The amud tests whether Rabbi Yochanan really follows Rabbi Yehuda on the torn sandal, then moves to a related question about a pierced vessel patched in stages, and finishes explaining the Mishnah's remaining permitted knots (jugs, a pot of meat, a rope before an animal). It ends mid-explanation of the last case, continuing on 113a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דלמילתיה מנא הוא, אבל הכא",
+      "en": "The Gemara finishes its answer: a left shoe on the right foot is valid for chalitza only when it is a usable utensil, which a sandal torn at the outer strap is not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הלכה כסתם משנה",
+      "en": "Rabbi Yochanan also holds that the halacha follows an unattributed Mishnah, and the Mishnah on a repaired sandal treats the breaking of a second ear the same whether inner or outer, against Rabbi Yehuda.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "תהא משנתנו בסנדל שיש לו ארבע אזנים",
+      "en": "The Gemara first limits the Mishnah to the inner strap, then asks why it does not distinguish; Rav Yitzchak ben Yosef says it speaks of a sandal with four ears and four straps, so it fits Rabbi Yochanan.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אין הלכה כרבי יהודה",
+      "en": "Ravin says Rav ruled like Rabbi Yehuda but Rabbi Yochanan said the halacha is not like him; since he explained Rabbi Yehuda's view, the Gemara answers that these are different Amoraim, each in his own tradition.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ניקב כמוציא זית וסתמו, וחזר וניקב",
+      "en": "Rabbi Chizkiya asks about a wooden vessel pierced with an olive-sized hole that is plugged, then pierced and plugged again, until the total holes equal a pomegranate's size: is it pure?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "פנים חדשות באו לכאן",
+      "en": "Rabbi Yochanan, his student, answers from his teacher's own ruling on the sandal that 'a new face has come here', so the repaired vessel is a new object and is pure; Rabbi Chizkiya is amazed and calls him an angel.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אם ראשונים בני מלאכים — אנו בני אנשים",
+      "en": "Rabbi Zeira in the name of Rava bar Zimuna says that if earlier generations were like angels, we are like men; and if they were men, we are like donkeys, though not like the wise donkeys of Rabbi Chanina ben Dosa and Rabbi Pinchas ben Yair.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ונודות יין ושמן. פשיטא",
+      "en": "Why does the Mishnah state that one may tie wine and oil skins? It teaches this even for a skin with two openings, where one might think one knot is permanent.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "קדירה של בשר. פשיטא",
+      "en": "The same is said of tying a cover over a pot of meat, even where the pot has a string for opening a flap.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "רבי אליעזר בן יעקב אומר קושרה",
+      "en": "Rabbi Eliezer ben Yaakov's rope before an animal is also obvious; it is needed where the entrance has two ropes, and the answer continues on 113a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

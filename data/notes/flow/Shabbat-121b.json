@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 121b",
+  "summary": "The amud finishes the story at the house of Avin and the Mishnah's bowl over a child's feces, then asks about covering a scorpion and whether harmful creatures may be killed on Shabbat. Rabbi Yehoshua ben Levi says all harmful creatures may be killed, and Rav Yosef objects from a baraita listing five creatures. It also covers the opinion of the pious on killing snakes, a snake in the study hall, trampling spittle innocently, and ends with a question to Rabbi Chanina about moving the candlesticks of Rabbi Yehuda HaNasi's house, continuing on 122a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ועל צואה של קטן מפני קטן",
+      "en": "Rav Chanan bar Rava, who was insulted to find no bed for him, tells Avin the Mishnah on covering a child's feces is foolish, since the feces are food for dogs and may be moved; the answer to the stated case is chicken feces, which cannot be moved.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותיפוק ליה דהוי גרף של רעי",
+      "en": "Why not remove them as a 'chamber pot of feces'? The Gemara places the case in a garbage heap in the courtyard, where the feces have no more disgust than their surroundings.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "כל המזיקין נהרגין בשבת",
+      "en": "On the Mishnah's scorpion, Rabbi Yehoshua ben Levi says all harmful creatures may be killed on Shabbat; Rav Yosef objects from a baraita listing only five (the Egyptian fly, the Nineveh hornet, the Chadyav scorpion, the snake in Eretz Yisrael and a mad dog), which seems like Rabbi Shimon.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ברצין אחריו, ודברי הכל",
+      "en": "Rabbi Yirmeya doubts the baraita, but Rav Yosef answers that Rabbi Yehoshua ben Levi's rule is when they run after him, which all agree allows killing.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ההורג נחשים ועקרבים בשבת — אין רוח חסידים נוחה הימנו",
+      "en": "A baraita says the pious are displeased with one who kills snakes and scorpions on Shabbat, and Rava bar Rav Huna answers that the Sages are displeased with those pious; Rav Huna himself rebuked a man killing hornets.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נזדמנו לו נחשים ועקרבים, הרגן",
+      "en": "Another baraita says if snakes came to one and he killed them, it shows they came to be killed, and if he did not, he was saved by a miracle, which Rabbi Yochanan applies to cases of contact.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פגע בו כיוצא בו",
+      "en": "When a snake fell in the study hall on Shabbat and a Nabatean killed it, Rabbi Yehuda HaNasi said 'one of its kind met it'; was that praise or not? The Gemara cites Rabbi Yannai, who would kill a hornet, but suggests this may be allowed only by innocently trampling.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "רוק דורסו לפי תומו",
+      "en": "Rav Yehuda, Rav Sheshet and Rav Ketina allow one to trample spittle, a snake and a scorpion innocently; Abba bar Marta used this to the Exilarch when covering the spittle.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "פמוטות של בית רבי מותר לטלטלן בשבת",
+      "en": "Rabbi Abba bar Kahana says in Rabbi Chanina's name that the candlesticks of Rabbi Yehuda HaNasi's house may be moved on Shabbat, and Rabbi Zeira asks whether this means light or heavy ones, continuing on 122a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Which harmful creatures may be killed on Shabbat",
+    "cols": ["Rabbi Yehoshua ben Levi", "Baraita (five creatures)"],
+    "rows": [
+      { "label": "Which creatures", "cells": ["All harmful ones", "Only five named kinds"] },
+      { "label": "Resolution offered", "cells": ["When they chase him, all agree", "Cautiously read as Rabbi Shimon's view"] }
+    ],
+    "ruling": ["Not decided; Rav Yosef limits it to when they pursue", "Not decided on this amud"]
+  }
+}

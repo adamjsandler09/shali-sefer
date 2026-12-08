@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 115b",
+  "summary": "The amud first identifies the tannaim who dispute rescuing writings in other languages, then rules that blessings and amulets are not rescued from fire. It asks about scrolls written in unusual ink and about a Torah scroll with fewer than eighty-five letters, with a dispute between Rav Huna and Rav Chisda over whether those letters must be together. It ends with the start of a baraita on the verses 'And when the Ark traveled', continuing on 116a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא רבי יוסי ותנא דגיפטית",
+      "en": "The dispute is not with the first tanna of the earlier baraita (who may only hold that such books may be read), but between Rabbi Yosei and the baraita on Coptic writings, who would rescue even unreadable books.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הברכות והקמיעין",
+      "en": "A baraita says written blessings and amulets, even with God's names, are not rescued from fire but burn where they are, since those who write blessings are like those who burn the Torah; Rabbi Yishmael once told a scribe that his act of destroying them was worse than writing them.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היו כתובין בסם ובסיקרא בקומוס ובקנקנתום",
+      "en": "The Exilarch asks whether holy writings in Hebrew but in the wrong kind of ink are rescued; Rabba bar Rav Huna says no, but yields to a baraita (the Megilla's rules differ from other books) showing that other books need not be in ink.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ספר תורה שאין בו ללקט שמונים וחמש אותיות",
+      "en": "Rav Huna bar Chaluv asks Rav Nachman about a Torah scroll lacking eighty-five letters in a row (the length of 'And when the Ark traveled'); Rav Nachman says it is not rescued, though a damaged 'Ark' passage with God's names is.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תרגום שבתורה מאי ניהו",
+      "en": "A baraita that rescues the Aramaic verse in the Torah ('Yegar Sahaduta') despite having fewer than eighty-five letters seems to contradict Rav Nachman, who answers that it counts only toward completing the total.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "הני שמונים וחמש אותיות, מכונסות או מפוזרות",
+      "en": "Must the eighty-five letters be together? Rav Huna says yes, but Rav Chisda says even scattered; a baraita says 'if there is enough to compile' which seems against Rav Huna, but Rav Chisda reads it as scattered letters forming words.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פרשה זו עשה לה הקדוש ברוך הוא סימניות מלמעלה ולמטה",
+      "en": "A baraita begins to explain that God set markers before and after the passage 'And when the Ark traveled', continuing on 116a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "The eighty-five letters of a worn Torah scroll",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      { "label": "Letters scattered individually", "cells": ["Does not count", "Counts"] },
+      { "label": "Letters scattered but forming words", "cells": ["Counts", "Counts"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

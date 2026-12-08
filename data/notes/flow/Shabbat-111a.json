@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 111a",
+  "summary": "The amud finishes the question of whether the jaundice cure that causes sterility is allowed, limiting it to an old man or to an old or barren woman. It then opens a new Mishnah on treating teeth and loins on Shabbat, with the debate over rose oil, and begins to test Rav's ruling like Rabbi Shimon, breaking off mid-challenge, continuing on 111b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "במסרס אחר מסרס שהוא חייב",
+      "en": "Answering Rabbi Chiyya's point: everyone agrees one who castrates after another has castrated is still liable, so the cure can be allowed only for an old man who can no longer father children.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הן הן החזירוני לנערותי",
+      "en": "But Rabbi Yochanan said that remedies restored his youth, showing that even an old man can father children, so the leniency must be about a woman.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ויברך אותם אלהים ויאמר להם פרו ורבו",
+      "en": "Rabbi Yochanan ben Beroka holds that women are also commanded to have children, so how can a woman take it?",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "בזקינה, אי נמי בעקרה",
+      "en": "Even he allows it for an old woman or one who is barren and cannot conceive anyway.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "החושש בשיניו — לא יגמע בהן את החומץ",
+      "en": "Mishnah: one with toothache may not sip vinegar through the teeth, but may dip food in it as usual; one with a sore loin may rub on oil but not wine, vinegar or rose oil, though princes may use rose oil, and Rabbi Shimon says all Jews are princes.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למימרא דחומץ מעלי לשינים",
+      "en": "Rav Acha Arikha asks Rabbi Abbahu: if the Mishnah worries about vinegar healing teeth, how does Proverbs 10:26 compare vinegar to something unpleasant for teeth? Answer: the verse means fruit vinegar, or teeth with no wound, while the Mishnah means wine vinegar on a wounded tooth.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "לא יגמע ופולט, אבל מגמע ובולע",
+      "en": "A baraita permits sipping and swallowing, but forbids sipping and spitting; Abaye says the Mishnah too means spitting, while Rava says the baraita means before dipping and the Mishnah after dipping.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "דשמעינן ליה לרבא דאית ליה",
+      "en": "By Rava's own principle that what is allowed on Shabbat is allowed on Yom Kippur, since before dipping is allowed, after dipping should be allowed too.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "הדר ביה רבא מהך",
+      "en": "Rava retracted this principle for the vinegar case, and a baraita shows he did not retract regarding immersion, which everyone may do as usual even on Yom Kippur.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי אבא בר זבדא אמר רב: הלכה כרבי שמעון",
+      "en": "Rav rules like Rabbi Shimon on rose oil, but the Gemara doubts this because of a statement of Rav about a cloth stopper in a barrel's spout, which continues on 111b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Rose oil on a wound on Shabbat",
+    "cols": ["Tanna Kamma", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Ordinary person", "cells": ["Forbidden", "Allowed"] },
+      { "label": "Princes", "cells": ["Allowed", "Allowed"] },
+      { "label": "Reason", "cells": ["Princes use it as usual", "All Israel are princes"] }
+    ],
+    "ruling": ["Rav says the halacha follows Rabbi Shimon, but this is questioned", "Rav says the halacha follows him, but this is questioned"]
+  }
+}

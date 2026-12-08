@@ -1,0 +1,58 @@
+{
+  "ref": "Shabbat 117a",
+  "summary": "The amud continues the Rabbis' challenge about the Pesach lamb's hide and settles on the case where one does not want the hide. It then asks what an open and a closed alley are, where a rescued scroll may be carried according to the Mishnah. Rav Chisda and Rabba define them differently, Abaye challenges Rabba on food, and the discussion ends mid-answer, continuing on 117b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "התם נעשה בסיס לדבר המותר, הכא נעשה בסיס לדבר האסור",
+      "en": "The comparison of the Torah casing to the lamb's hide is rejected in several forms, since the casing holds a permitted scroll while the hide holds the flesh that cannot yet be moved; the Rabbis are finally said to argue from bringing in a casing with money from outside.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והיא גופה מנלן",
+      "en": "How do we know one may bring such a casing from outside? That is rejected by saying that for the scroll one cannot stop to empty it, so Mar bar Rav Ashi instead says the Rabbis speak of a case where the hide is not needed, so flaying it is not a Torah violation.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+      "en": "But flaying inevitably uses the hide, so the Gemara says it is done in strips, which does not benefit from the hide.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "היכי דמי מפולש, היכי דמי שאינו מפולש",
+      "en": "The Mishnah allows rescued writings into a closed alley (and Ben Beteira into an open one); Rav Chisda says closed has three walls and two posts, open three walls and one post, both following Rabbi Eliezer's requirement of two posts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שלש מחיצות ולחי אחד מפולש קרית ליה",
+      "en": "Rabba objects that an alley with three walls and one post is not open, and the Rabbis would otherwise allow food and drink to be carried there as well; he holds a closed alley has two walls and two posts, an open one two walls and one post.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "מי שיש לו שני בתים בשני צדי רשות הרבים",
+      "en": "Both follow Rabbi Yehuda, who lets a person with houses on opposite sides of a public way place a post or beam at each end to carry between them, though the Rabbis reject this.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "לדידך נמי, לרבנן נציל לתוכו אוכלין ומשקין",
+      "en": "Abaye challenges Rabba with his own objection: if the Rabbis permit carrying in a closed alley, food and drink should also be rescued into it; the answer continues on 117b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "What is an open alley (the Mishnah)?",
+    "cols": ["Rav Chisda", "Rabba"],
+    "rows": [
+      { "label": "Closed alley (not open)", "cells": ["Three walls, two posts", "Two walls, two posts"] },
+      { "label": "Open alley", "cells": ["Three walls, one post", "Two walls, one post"] },
+      { "label": "Whose view", "cells": ["Both follow Rabbi Eliezer", "Both follow Rabbi Yehuda"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
