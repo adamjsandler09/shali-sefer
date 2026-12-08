@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 53a",
+  "summary": "The amud takes up the donkey's saddlecloth: it must be tied on from Friday, a saddle is stricter, and the Gemara asks whether one may even place a saddlecloth on a donkey on Shabbat. Rav and Shmuel disagree about hanging a fodder basket on an animal, and a Tosefta that lists things animals may not wear is brought as a challenge, continuing into 53b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "והוא שקשורה לו מערב שבת",
+      "en": "Shmuel says the Mishnah's donkey may go out with a saddlecloth only if it was tied on from Shabbat eve, and Rav Nachman proves this from the Mishnah's later wording about a cloth that is not tied on.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חמור יוצא במרדעת בזמן שקשורה לו מערב שבת",
+      "en": "A baraita agrees and adds that a saddle is not allowed, though Rabban Shimon ben Gamliel permits even a saddle tied on from Friday, so long as there is no girth strap tied around the belly and no strap under the tail.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מהו ליתן מרדעת על גבי חמור בשבת",
+      "en": "Rav Asi bar Natan asks whether one may place a saddlecloth on a donkey on Shabbat, and Rabbi Chiya bar Ashi permits it, but falls silent when asked how that differs from a saddle.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אוכף שעל גבי חמור — לא יטלטלנו בידו",
+      "en": "Rav Asi bar Natan objects from a baraita that forbids even removing a saddle by hand, so placing one should be even more forbidden; Rabbi Zeira says to leave him be, since he follows his teacher Rav.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "תולין טרסקל לבהמה בשבת",
+      "en": "Rav says one may hang a fodder basket on an animal on Shabbat, and so all the more a saddlecloth, since the cloth prevents suffering; Shmuel permits the saddlecloth but forbids the basket, and said Rav knew nothing of Shabbat if he said otherwise.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "יישר, וכן תרגמה אריוך בבבל",
+      "en": "In Eretz Yisrael Rabbi Zeira heard Rabbi Binyamin bar Yefet say in Rabbi Yochanan's name that a saddlecloth may be placed on a donkey, and approved, adding that Aryokh (Shmuel) said the same in Babylonia; he must have also heard the part forbidding the basket.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא מאוכף",
+      "en": "All agree a saddlecloth is allowed, so why not a saddle, which is forbidden even to remove by hand; the Gemara says a saddle falls off by itself if the animal is walked, and Rav Pappa says the cloth warms the donkey, which is needed, while removing the saddle would only cool it.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "לא יצא הסוס בזנב שועל",
+      "en": "A Tosefta lists things an animal may not wear into the public domain, such as a fox's tail, a pouch, a muzzle, shoes, an amulet and fodder baskets on foals, while allowing a bandage on a wound and splints.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "לרשות הרבים הוא דלא, הא בחצר — שפיר דמי",
+      "en": "The Tosefta forbids foals' fodder baskets only in the public domain, which suggests that they are allowed in a courtyard even for pleasure; the Gemara answers that it means small foals, for whom the basket prevents discomfort, a point that continues on 53b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Hanging things on a donkey",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Saddlecloth for warmth", "cells": ["Permitted", "Permitted"] },
+      { "label": "Fodder basket (tarsekal)", "cells": ["Permitted", "Forbidden"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

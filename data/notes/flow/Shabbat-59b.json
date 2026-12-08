@@ -1,0 +1,64 @@
+{
+  "ref": "Shabbat 59b",
+  "summary": "The amud finishes defining the city of gold ornament and brings a three-way dispute about whether a woman may go out with it, then a dispute between Rav and Shmuel over a kelila tiara. It also covers other items from the Mishnah, a gilded belt, a katla, nose rings and a ring with a seal, ending with Rabbi Zeira's resolution that the ring distinction follows Rabbi Nechemya.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כדעבד ליה רבי עקיבא לדביתהו",
+      "en": "The city of gold is like the one Rabbi Akiva made for his wife.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא תצא אשה בעיר של זהב, ואם יצתה חייבת חטאת",
+      "en": "Tosefta: Rabbi Meir says she may not go out with it and is liable if she does, the Rabbis say she is exempt, and Rabbi Eliezer says she may go out with it from the start; the Gemara explains it as a burden, an ornament one might show another, or an ornament of an important woman who would not.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "כלילא, רב אסר ושמואל שרי",
+      "en": "Rav forbids and Shmuel permits a kelila tiara; both agree a metal one is forbidden, and they differ for a woven one inlaid with metal, though Rav Ashi's version is that all permit a woven one and they differ on a metal one, like the city of gold.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בפרוש אמרת לן משמיה דרב — כלילא שרי",
+      "en": "Rav Shmuel bar bar Chana reminds Rav Yosef that he once said in Rav's name that a kelila is permitted, and a story about Levi, who taught it in Neharde'a, shows that Rav himself came to agree, after which many women went out with kelilot.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "קמרא שרי",
+      "en": "Rav Yehuda says in Shmuel's name that a gilded belt is permitted, and Rav Safra compares it to a gilded cloak or a king's gold belt; Rav Ashi says a second belt over a belt is a burden, and a short cloak is permitted only if it has straps.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מאי קטלא — מנקטא פארי",
+      "en": "A katla is a small bib hung on the neck, and the nezamim of the Mishnah are nose rings.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא בטבעת שאין עליה חותם",
+      "en": "By implication a ring with a seal is a burden and makes her liable, yet a Mishnah in Kelim lists rings both with and without a seal as women's ornaments.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא רבי נחמיה, הא רבנן",
+      "en": "Rabbi Zeira answers that our Mishnah follows Rabbi Nechemya, who follows the seal to decide a ring's status, while the Kelim Mishnah follows the Rabbis.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A woman going out with a city of gold",
+    "cols": ["Rabbi Meir", "The Rabbis", "Rabbi Eliezer"],
+    "rows": [
+      { "label": "Going out from the start", "cells": ["Forbidden", "Forbidden", "Permitted"] },
+      { "label": "If she went out", "cells": ["Liable to a sin-offering", "Exempt", "Not applicable"] },
+      { "label": "Reason", "cells": ["It is a burden", "An ornament, but she might show it", "Only important women wear it, who do not show"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

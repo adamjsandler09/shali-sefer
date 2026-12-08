@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 51b",
+  "summary": "The amud finishes the Tosefta on insulating food and ends the chapter on that topic, then opens a new Mishnah on what an animal may wear when it goes out into the public domain on Shabbat. The Gemara identifies the animals and equipment, asks whether excessive security counts as a burden, and brings a dispute about a collar on a wild animal, ruling like Chananya. It ends with a story about Levi and Rabba bar Rav Huna that continues on 52a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הרי היא כזבל",
+      "en": "Tosefta (continued): if the pot was not partly exposed, he may not take it and return it; Rabbi Yehuda says the chaff of fine flax is like manure, so food may not be insulated in it even on Friday.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מניחין מיחם על גבי מיחם וקדרה על גבי קדרה",
+      "en": "One may stack a copper urn on a copper urn or a clay pot on a clay pot, but not mixed kinds, since one might heat the other; one may seal a pot with dough, but only to keep the heat in, and snow or hail may not be crushed to make it melt, though it may be left to melt in a cup.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "במה בהמה יוצאה ובמה אינה יוצאה",
+      "en": "Mishnah (a new chapter): a camel may go out in a bit, a naka with a nose ring, a luvdekim with a halter, and a horse with a chain; all animals normally led by chain may be pulled by it, and if the chains become impure they may be sprinkled and immersed on the animal.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מאי נאקה בחטם",
+      "en": "The Gemara explains the terms: a naka is a white female camel with an iron nose ring, and a luvdekim is a Libyan donkey with an iron halter, and Levi's story shows that good feed can make an ordinary donkey perform like a Libyan one.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מחליפין לפני רבי, של זו בזו מהו",
+      "en": "Students asked Rabbi about switching the equipment: a naka with a bit is clearly a burden since it is not secure, but is a camel with a nose ring a burden, because a bit suffices, or is extra security not called a burden?",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ארבע בהמות יוצאות באפסר",
+      "en": "Rabbi Yishmael cites his father Rabbi Yosei that four animals go out with a bit, apparently excluding a camel with a nose ring, but the Gemara rejects this and says the list excludes a naka in a bit.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "אין חיה יוצאה בסוגר, חנניה אומר",
+      "en": "Another baraita says a wild animal may not go out with a collar, while Chananya says it may go out with a collar or anything that secures it.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "במאי עסקינן? אילימא בחיה גדולה",
+      "en": "The Gemara asks what animal this can mean, since a collar does not secure a large one and secures a small one well, and concludes that they differ about a cat, a small animal for which a rope suffices.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "הלכה כחנניה",
+      "en": "The first tanna calls the collar a burden since a rope would do, while Chananya holds excessive security is not a burden; Rav Huna bar Chiya says in Shmuel's name that the halakha follows Chananya.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לוי בריה דרב הונא בר חייא ורבה בר רב הונא",
+      "en": "A story begins: Levi's donkey went ahead of Rabba bar Rav Huna's donkey, and Rabba bar Rav Huna was offended; Levi decided to say something to him, a story that continues on 52a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Collar on a wild animal",
+    "cols": ["First tanna", "Chananya"],
+    "rows": [
+      { "label": "Wild animal going out with a collar", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Reason", "cells": ["A rope suffices, so a collar is a burden", "Extra security is not a burden"] },
+      { "label": "Case that shows the difference", "cells": ["A cat", "A cat"] }
+    ],
+    "ruling": ["Not accepted (halakha follows Chananya)", "Halakha follows Chananya, per Shmuel"]
+  }
+}

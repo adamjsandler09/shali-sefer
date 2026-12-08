@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 53b",
+  "summary": "The amud finishes the Tosefta list of what animals may not wear, discussing amulets, the cooling of a sick animal and whether the Sages forbade healing animals, and the pouches on goats' udders. It then recounts two stories about a man who nursed his son and a one-armed wife, and begins explaining the Mishnah's terms for what rams and ewes wear, which carries over into 54a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דומיא דקמיע. שמע מינה",
+      "en": "The Tosefta's foals with fodder baskets are shown to mean small foals, for whom the basket relieves distress, like an amulet worn for healing.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא בקמיע אף על פי שהוא מומחה",
+      "en": "The Tosefta forbids a proven amulet on an animal, though a Mishnah allows a proven amulet to go out; the Gemara answers that the amulet was proven for a person only, since a person has a guardian star while an animal does not, and the stricter rule for animals refers to the shoe.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "בהמה שאחזה דם, אין מעמידין אותה במים",
+      "en": "A baraita does not let one stand a feverish animal in water to cool it though a person may be so cooled; Ulla says the Sages decreed against this lest one crush herbs for medicine, and Ravina answers an objection from calling an animal back from beyond the Shabbat limit.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שחיקת סממנין גופה תנאי היא",
+      "en": "Rav Nachman bar Yitzchak says the decree about crushing herbs is itself a tannaitic dispute, for a baraita forbids running an animal that ate vetch around the yard to loosen its bowels while Rabbi Oshaya permits it, and Rava rules like Rabbi Oshaya.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ולא עזים בכיס שבדדיהן. והתניא: יוצאות עזים בכיס שבדדיהן",
+      "en": "One baraita forbids goats to go out with a pouch on their udders and another permits it; Rav Yehuda says the permitting one is a tight pouch and the forbidding one a loose pouch, while Rav Yosef says it is a dispute of tanna'im, and another answer is that both follow Rabbi Yehuda and differ on drying versus saving milk.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מעשה באחד שמתה אשתו והניחה בן לינק",
+      "en": "A man whose wife died and who could not pay a wet-nurse was miraculously given breasts and nursed his son; Rav Yosef calls him great, Abaye says it is a disgrace to have creation changed for him, and Rav Yehuda adds that this shows how hard it is to earn a living.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשה באדם אחד שנשא אשה גידמת",
+      "en": "A man married a one-armed woman and never noticed until her death; Rav praised her modesty, but Rabbi Chiya said that is how women behave and the praise belongs to the man.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "זכרים יוצאין לבובין. מאי לבובין",
+      "en": "Back to the Mishnah's levuvin: Rav Huna says rams tied in pairs, Ulla says a hide over their hearts to deter wolves, and Rav Nachman bar Yitzchak says a hide under their loins so they do not mount the ewes.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "והרחלים יוצאות שחוזות",
+      "en": "Rav Nachman bar Yitzchak proves his reading from the next clause, where the ewes' tails are fastened up so that the rams can mount them, and the Gemara starts to ask where the term shechuzot comes from.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "What are levuvin on rams?",
+    "cols": ["Rav Huna", "Ulla", "Rav Nachman bar Yitzchak"],
+    "rows": [
+      { "label": "Meaning of levuvin", "cells": ["Rams tied in pairs", "Hide over their hearts", "Hide under their loins"] },
+      { "label": "Purpose", "cells": ["Not stated here", "Guard against wolves", "Stop them mounting ewes"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

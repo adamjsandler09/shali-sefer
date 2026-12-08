@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 51a",
+  "summary": "The amud opens with the refutation of Rav Huna and Shmuel about pulling items out of the ground, then turns to a Mishnah on covering a pot after dark and on insulating cold water. It discusses whether cold food may be insulated, the story of Rabbi Yehuda HaNasi deferring to Rabbi Yosei, and Rav Nachman and Rabbi Ami, and closes with Rabban Shimon ben Gamliel's Tosefta leniencies on adding to or replacing insulation, which continue into 51b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "לא משום כלאים, ולא משום שביעית, ולא משום מעשר",
+      "en": "The Mishnah on turnips under a vine says they may be taken out on Shabbat with no worry about mixed kinds, the Sabbatical year or tithes, which refutes the worry of Rav Huna and Shmuel about shifting earth.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא כסהו מבעוד יום — לא יכסנו משתחשך",
+      "en": "Mishnah: a pot not covered before Shabbat may not be covered after dark, but if it was covered and became uncovered, he may cover it again; and one may fill a jug with cold water and place it under a pillow.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מותר להטמין את הצונן",
+      "en": "Shmuel says one may insulate cold food on Shabbat, and Rav Yosef asks why this is news since the Mishnah already allows cold water under a pillow; Abaye replies that it extends even to things usually insulated when hot.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אסור להטמין את הצונן",
+      "en": "Another statement forbids insulating cold food, yet a baraita says Rabbi permitted it; the Gemara answers that Rabbi first forbade it, then retracted when Rabbi Yishmael son of Rabbi Yosei told him that his father had permitted it.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "בא וראה כמה מחבבין זה את זה",
+      "en": "Rav Pappa notes how much they loved each other: Rabbi Yishmael sat as a student before Rabbi, yet Rabbi still deferred to the earlier ruling of the Elder, Rabbi Yosei.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אטמין לי צונן, ואייתי לי מיא דאחים קפילא ארמאה",
+      "en": "Rav Nachman told his servant to insulate cold food and bring him water heated by a gentile cook, and Rabbi Ami was angry.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כרבוותיה עביד — חדא כרב, וחדא כשמואל",
+      "en": "Rav Yosef says Rav Nachman followed his teachers, Shmuel on insulating cold food and Rav on food that is eaten raw not being forbidden as gentile cooking; Rabbi Ami was angry only because an important person should be stricter.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אף על פי שאמרו אין טומנין אפילו בדבר שאינו מוסיף הבל",
+      "en": "Tosefta: although one may not insulate hot food after dark, someone who insulated beforehand may add to the insulation, and Rabban Shimon ben Gamliel says one may swap sheets for heavy blankets, or the reverse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא אסרו אלא אותו מיחם, אבל פינה ממיחם למיחם — מותר",
+      "en": "Rabban Shimon ben Gamliel adds that the ban applies to the same urn, but after pouring hot water into another urn one may insulate it, since pouring has already cooled it and there is little worry he will reheat it.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "טמן וכיסה בדבר הניטל בשבת",
+      "en": "If the pot was insulated or covered with something that may be moved, he may take the pot and put it back; but if both were of something that may not be moved, he may do so only if the pot was partly exposed, and the clause about the case where it was not exposed continues on 51b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

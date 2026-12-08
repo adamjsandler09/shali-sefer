@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 54b",
+  "summary": "The amud settles the rope-length ruling from 54a and then works through the next Mishnah's list of things an animal may not wear on Shabbat, explaining the reason for each. It ends with the story of Rabbi Elazar ben Azarya's cow, from which the Gemara teaches that one who can protest wrongdoing and does not is held responsible for it, a teaching that continues into 55a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כי תניא ההיא בחבלא דביני ביני",
+      "en": "A baraita requires the rope to be raised a handbreadth from the ground; the Gemara says that refers to the rope between the camel and the holder, not the part below his hand.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין חמור יוצא במרדעת בזמן שאינה קשורה לו",
+      "en": "Mishnah: a donkey may not go out with an untied saddlecloth, a bell even if plugged, a ladder at its neck, or a strap on its leg; roosters may not wear strings or leg straps, rams a small wagon under the tail, ewes chanunot, a calf a gimon, or a cow a hedgehog skin or a strap between its horns, and Rabbi Elazar ben Azarya's cow went out with one against the Sages' wishes.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ולא בזוג אף על פי שהוא פקוק",
+      "en": "The reasons given: an untied cloth might fall, a bell makes it look like he is going to market, a neck device is for a sore, a leg strap protects its stride, a string marks a rooster and a leg strap stops it breaking dishes, and the wagon protects the ram's tail.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ואין הרחלים יוצאות חנונות",
+      "en": "What are chanunot? Rav Acha bar Ulla's oiled wool on the forehead and Rav Pappa bar Shmuel's wool on the forehead and womb are mocked as treatment fit for the Exilarch's family, so Rav Huna says it is a chip of the chanun tree put in the nose to make the sheep sneeze, and Shimon the Nazirite says a broom-tree chip.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לרבנן מאי חנונות",
+      "en": "Those other Sages can still explain the name chanunot by the mercy shown to the animal.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ואין העגל יוצא בגימון",
+      "en": "A gimon is a small yoke placed on a calf to train it, from the root for bending, and the hedgehog skin keeps creeping animals from suckling from a cow.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ולא ברצועה שבין קרניה",
+      "en": "The strap between the horns is forbidden whether for beauty or guarding according to Rav, but according to Shmuel only if for beauty.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "פרתו של רבי אלעזר בן עזריה: וחדא פרה הויא ליה",
+      "en": "Did Rabbi Elazar ben Azarya have only one cow, when he tithed twelve thousand calves a year? The Tosefta answers that it was his neighbor's cow, called by his name because he did not protest.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "כל מי שאפשר למחות לאנשי ביתו ולא מיחה — נתפס על אנשי ביתו",
+      "en": "Whoever can protest wrongdoing and does not is held responsible: for his household if he could protest to them, for his town if to them, and for the whole world if to it.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "והני דבי ריש גלותא מיתפסו אכולי עלמא",
+      "en": "Rav Pappa says the Exilarch's house is held responsible for the whole world, and Rabbi Chanina brings the verse about God judging the elders and princes of His people, a discussion that continues on 55a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

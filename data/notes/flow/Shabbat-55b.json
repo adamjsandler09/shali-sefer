@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 55b",
+  "summary": "The amud refutes Rav Ami's rule that there is no death without sin, from the angels' question about Adam and from four people who died only through the serpent's decree. It then turns to sages who say that figures like Reuben, the sons of Eli and Pinechas did not truly sin, with a tannaitic dispute over what the word pachaz says about Reuben, and continues on 56a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "מפני מה קנסת מיתה על אדם הראשון",
+      "en": "A baraita has the angels ask why Adam was sentenced to death, and God answers that he broke a mitzvah, yet Moses and Aaron kept the whole Torah and still died, suggesting that death is not tied to sin.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אף משה ואהרן בחטאם מתו",
+      "en": "Rav Ami follows Rabbi Shimon ben Elazar, who says Moses and Aaron also died through their own sin, for they did not believe in the rock.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ארבעה מתו בעטיו של נחש",
+      "en": "A baraita says four people died only through the serpent's decree, Binyamin, Amram, Yishai and Kilav, with Yishai learned from the verse calling his daughter Abigail the daughter of Nachash.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "תיובתא דרב אמי — תיובתא",
+      "en": "That baraita must follow Rabbi Shimon ben Elazar, since the angels' tanna has Moses and Aaron, and so it shows death without sin, a conclusive refutation of Rav Ami.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל האומר ראובן חטא אינו אלא טועה",
+      "en": "Rabbi Yonatan: whoever says Reuben sinned is mistaken, since all twelve sons are counted equal; he only rearranged his father's bed, and Rabbi Shimon ben Elazar adds that his descendants would not curse their own ancestor at Mount Eival.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מצעות בלבל, אחת של שכינה ואחת של אביו",
+      "en": "Acherim say he disturbed two beds, his father's and the Divine Presence's, reading the plural 'my beds' in the verse.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "פחז כמים אל תותר",
+      "en": "The tanna'im read the word pachaz as an acronym; Rabbi Eliezer and Rabbi Yehoshua read criticism, while Rabban Gamliel and Rabbi Elazar HaModai read repentance, and Rava or Rabbi Yirmeya gives another reading of repentance.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל האומר בני עלי חטאו אינו אלא טועה",
+      "en": "Rabbi Yonatan also says the sons of Eli did not sin, and the verse about lying with the women means only that they delayed the women's offerings and so delayed their return to their husbands.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אפשר חטא בא לידו והכתוב מייחסו",
+      "en": "Rav says Pinechas did not sin, since his grandson Achiya is traced to him and a sinner's descendants are cursed; the plural wording in other verses is read as written without the vav or yod, and Pinechas is blamed only for failing to protest.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל האומר",
+      "en": "Rabbi Yonatan begins another statement, which continues on 56a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Did Reuben sin? Reading the word pachaz",
+    "cols": ["Rabbi Eliezer", "Rabbi Yehoshua", "Rabban Gamliel", "Rabbi Elazar HaModai"],
+    "rows": [
+      { "label": "Did Reuben sin?", "cells": ["Yes", "Yes", "No", "No"] },
+      { "label": "What pachaz says", "cells": ["Impulsive, liable, contemptuous", "Trampled the law, sinned, promiscuous", "You prayed, trembled, your prayer shone", "Reversed: you recoiled, sin flew from you"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 58b",
+  "summary": "The amud continues the contradiction about whether a bell can become ritually impure, resolving it by whether the bell has a clapper, and then tests that answer against a Tosefta on bells with and without clappers. It then discusses why impurity stays after a clapper is removed, with Abaye, Rava and Rabba disagreeing about what counts as a connection between parts, ending as Rava gives a different explanation that continues into 59a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "של דלת ועשאו לבהמה — טמא",
+      "en": "A baraita says an animal's bell can become impure, since vessels become impure by intent and leave impurity only by an actual change, while the earlier baraita says an animal's bell cannot become impure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא דאית ליה עינבל, הא דלית ליה עינבל",
+      "en": "The two baraitot differ on a bell that has a clapper, which can become impure, versus one that does not, which cannot.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אי מנא הוא, אף על פי דלית ליה עינבל",
+      "en": "Either the bell is a vessel with or without a clapper, or it is not; Rabbi Yonatan answers that a metal object that makes a sound is a vessel, learned from the verse 'every thing that passes through fire', even a sounding thing.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי דלית ליה עינבל מי מקבלי טומאה",
+      "en": "The middle clause says a bell on a slave's clothes becomes impure, which seems wrong if it lacks a clapper; and a Tosefta says that bells made for a mortar, cradle or children's wrappings are impure only if they have a clapper.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "הני מילי בתינוק, דלקלא עבדי ליה",
+      "en": "That holds for a child, for whom the bell is for sound, but for an adult the bell is an ornament and can become impure even without a clapper.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "ניטלו עינבליהן עדין טומאתן עליהן",
+      "en": "The Tosefta says impurity stays on a bell after the clapper is removed; Abaye explains that is because an ordinary person can put the clapper back.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "הזוג והעינבל חבור",
+      "en": "Rava objects that the clapper and bell are a connection, which suggests they count as joined only while attached, and the baraita on scissors and a plane blade that count as connected for impurity but not for sprinkling seems self-contradictory.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "דבר תורה, בשעת מלאכה — חבור בין לטומאה בין להזאה",
+      "en": "Rabba explains that by Torah law they are connected, for both impurity and sprinkling, only while in use, and the Sages decreed they count as connected for impurity even when not in use and not connected for sprinkling even when in use.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "ואמרינן: מה נפשך",
+      "en": "Rabba's explanation applies only while the parts are actually joined, so when the parts are separate the vessel is broken, which contradicts Abaye's reason that a common person can reassemble it.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רבא",
+      "en": "Rava starts a different explanation, which continues on 59a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 61b",
+  "summary": "The amud finishes the rule on amulets: tying one as a bracelet or ring is forbidden because it looks like an ornament, and an expert amulet is defined by Rav Pappa's cases. It then asks whether amulets carry holiness, trying several practical questions without a clear answer, and concludes that an effective amulet may be held in the hand just as it may be worn.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "משום מראית העין",
+      "en": "An amulet may not be tied to a bracelet or ring and taken out into the public domain, because it would look like wearing jewelry.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איזהו קמיע מומחה — כל שריפא שלשה בני אדם כאחד",
+      "en": "Another baraita calls an expert amulet one that cured three people, unlike the Tosefta's three cures of one person; the Gemara says three people prove the writer is an expert while three cures prove the amulet works.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "תלתא קמיעי לתלתא גברי תלתא תלתא זימני",
+      "en": "Rav Pappa lays out the cases: three amulets for three people, each cured three times, proves both writer and amulet; three amulets cured once each proves only the writer; one amulet that cured three people proves only the amulet.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "תלתא קמיעי לחד גברא מאי",
+      "en": "Three amulets for one man proves the writer only if it was not that man's own good fortune; this is left unresolved (teiku).",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "קמיעין יש בהן משום קדושה",
+      "en": "Do amulets have holiness? Rescuing them from a fire is out, since a baraita says they burn in place, and burying them is out, since even names on bed legs must be buried, so it must be about entering a bathroom with them.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא בקמיע בזמן שאינו מן המומחה: הא מן המומחה",
+      "en": "The Mishnah allows an expert amulet, which suggests they have no holiness, since otherwise one might remove it in a bathroom and carry it; the Gemara answers that it means a root amulet, or a dangerously ill person, but each is refuted by the baraita that treats written and root amulets, and ill people, alike.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "כיון דמסי, אף על גב דנקיט ליה בידיה",
+      "en": "Instead, since the amulet heals, a man may hold it in his hand just as he may wear it.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

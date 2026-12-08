@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 60b",
+  "summary": "The amud explains why the spiked sandal is banned on festivals too but not on fast days, then asks how many nails are allowed when they are only for decoration, with Rabbi Yochanan and Rabbi Chanina disagreeing. It goes through ways of making the sandal permitted, and ends by opening the Mishnah's single sandal, which continues into 61a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "משלחין כלים ביום טוב",
+      "en": "On a festival one may not send a spiked sandal as a gift, which shows it is forbidden then too; the decree is extended from Shabbat to festivals since the same assembly occurs, but not to a communal fast, when work is permitted, and even Rabbi Chanina ben Akiva, who limits decrees to the original event, would agree that Shabbat and festivals are alike.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא לחזק, אבל לנוי — מותר",
+      "en": "Shmuel says the ban applies only to nails put in to strengthen the sandal, not for decoration; Rabbi Yochanan allows five on each sandal and Rabbi Chanina seven, with Rabbi Yochanan explaining where the nails go.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "סנדל הנוטה עושה לו שבע",
+      "en": "A baraita says an uneven sandal may have seven nails by Rabbi Natan, or thirteen by Rabbi; Rabbi Chanina follows Rabbi Natan, and Rabbi Yochanan follows Rabbi Nehorai, who permits five and forbids seven.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אתון תלמידי רבי יוחנן עבידו כרבי יוחנן",
+      "en": "Ifa tells Rabba bar bar Chana's group to follow Rabbi Yochanan while his own follow Rabbi Chanina; Rav Ashi permits seven nails and forbids even eight, and Rabbi Ami permits a sole sewn on from within, which becomes a shoe, not a sandal.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "עשאו כמין כלבוס, מהו",
+      "en": "A nail bent like tongs is permitted, and Rav Sheshet adds that if the whole sole is covered in nails so the ground will not wear it away it is also permitted, which a Tosefta supports with other permitted ways of making the sandal.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "הא גופה קשיא. אמרת נשרו רוב מסמרותיו",
+      "en": "The Tosefta seems to contradict itself between 'most nails fell out' and 'four or five remain'; Rav Sheshet says one case is nails broken off, the other nails removed, and Rav Chisda says four for a small sandal and five for a large one.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ורבי מתיר עד שבע. והתניא: רבי מתיר עד שלש עשרה",
+      "en": "Rabbi's seven here versus thirteen in the other baraita is resolved by saying an uneven sole needs more nails, and this also resolves Rabbi Yochanan's five.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אין הלכה כרבי אלעזר ברבי שמעון",
+      "en": "Rav Mattana rules against Rabbi Elazar son of Rabbi Shimon, who forbade moving the spiked sandal for any use, though that is already clear from the majority, and Rabbi Chiya says he would have permitted many nails, with Pumbedita and Sura giving different numbers.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולא ביחיד בזמן שאין ברגלו מכה",
+      "en": "The Mishnah's next clause, a man may not go out with a single sandal when he has no wound, is introduced and continues on 61a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "How many nails may a decorated sandal have?",
+    "cols": ["Rabbi Yochanan", "Rabbi Chanina", "Rabbi Natan", "Rabbi"],
+    "rows": [
+      { "label": "Nails allowed", "cells": ["Five in each sandal", "Seven in each sandal", "Seven (uneven sole)", "Thirteen (uneven sole)"] },
+      { "label": "Follows", "cells": ["Rabbi Nehorai", "Rabbi Natan", "His own view", "His own view"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

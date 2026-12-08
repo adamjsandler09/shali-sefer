@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 55a",
+  "summary": "Continuing from 54b on the duty to protest wrongdoing, the amud shows that even the righteous were punished in Ezekiel's vision because they failed to protest, and explains the mark (tav) placed on foreheads. It then asks when the merit of the Patriarchs ran out and closes with Rav Ami's teaching that there is no death without sin and no suffering without iniquity, which carries on into 55b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא אימא: על זקנים, שלא מיחו בשרים",
+      "en": "Completing the verse in Isaiah: the Elders are judged because they did not protest the sins of the princes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית דוד כה אמר ה׳ דינו לבקר משפט",
+      "en": "When a woman cried out to Shmuel and he ignored her, he told Rav Yehuda that Mar Ukva, the head of the court, was responsible; the Exilarch's house has this duty from the verse addressed to the house of David, and Rabbi Zeira says Rabbi Simon should reprimand them even if they do not accept it.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מעולם לא יצתה מדה טובה מפי הקדוש ברוך הוא וחזר בה לרעה",
+      "en": "Rabbi Acha explains with Ezekiel's vision: God had Gabriel mark the righteous with a tav of ink and the wicked with a tav of blood, and the attribute of justice objected that the righteous could have protested; God said they would not have been heeded, but justice replied that they did not know that.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ועל כל איש אשר עליו התו אל תגשו וממקדשי תחלו",
+      "en": "So the destroyers were told to begin with the sanctified, those who kept the whole Torah from alef to tav, and, for the bronze altar, with the Levites who sing; Rav Chisda names the six men as six angels of destruction.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ומאי שנא תיו",
+      "en": "Why was the mark a tav? Rav says it begins tichye and tamut, Shmuel says tama, Rabbi Yochanan says tachon, Reish Lakish says it ends God's seal emet, and Rabbi Shmuel bar Nachmani says it hints at keeping the Torah from alef to tav.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מאימתי תמה זכות אבות",
+      "en": "From when did the merit of the Patriarchs cease? Rav says from Hosea's days, Shmuel from Hazael's, Rabbi Yehoshua ben Levi from Elijah's, and Rabbi Yochanan from Hezekiah's, each citing a verse.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אין מיתה בלא חטא, ואין יסורין בלא עון",
+      "en": "Rav Ami teaches that there is no death without sin and no suffering without iniquity, bringing proof from Ezekiel and from Psalms.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "When did the merit of the Patriarchs end?",
+    "cols": ["Rav", "Shmuel", "Rabbi Yehoshua ben Levi", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "Time it ceased", "cells": ["Days of Hosea", "Days of Hazael", "Days of Elijah", "Days of Hezekiah"] },
+      { "label": "Verse cited", "cells": ["Hosea 2:12, none shall deliver her", "II Kings 13", "I Kings 18, God of Abraham, Isaac", "Isaiah 9:6, zeal of the Lord"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

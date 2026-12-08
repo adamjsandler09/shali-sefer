@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 50b",
+  "summary": "The amud finishes the challenge about natron and sand, which ends with both baraitot following Rabbi Yehuda, and then lists which cleansing agents may be used on Shabbat and why beautifying oneself is allowed. It then returns to the Mishnah's dispute over a pot in a basket of fleece, and gathers rulings on removing objects from places where they could shift the surroundings, ending with a challenge from a Mishnah about hiding turnips under a vine that continues into 51a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "נזיר חופף ומפספס, אבל לא סורק",
+      "en": "A Mishnah lets a nazirite wash his hair with sand and natron, so Rabbi Shimon permits washing even where hair might fall out; the Gemara therefore concludes that both baraitot follow Rabbi Yehuda, and the two tanna'im disagree about whether sand and natron scrape the utensil.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אבל פניו ידיו ורגליו מותר",
+      "en": "Against Rabbi Yehuda, the baraita permits washing the face, hands and feet with sand, which might remove hair; the Gemara says it refers to a child, a woman or a eunuch, who have no facial hair.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עפר לבינתא שרי",
+      "en": "Several Amoraim list cleansing powders that are permitted even for a man with a beard: frankincense dust, the residue of jasmine, ground pepper, and berada, a mixture of aloe, myrtle and violets, which Rav Nechemya bar Yosef says is fine so long as aloe is not the majority.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו לפצוע זיתים בשבת",
+      "en": "May one split olives on Shabbat to wash with their oil? Rav Sheshet says it is forbidden even on a weekday because it ruins food, and the Gemara explains this does not clash with Shmuel's allowing use of bread, since bread is not ruined but these olives become inedible.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואינהו כמאן סברוה",
+      "en": "Ameimar and Rav Ashi washed with berada while Mar Zutra refused; Mar Zutra follows the baraita that forbids scraping off dirt for beauty, whereas the others follow the baraita that one washes face, hands and feet daily for the sake of the Creator.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רבי אלעזר בן עזריה אומר: קופה, מטה על צדה ונוטל",
+      "en": "Back in the Mishnah, Rabbi Elazar ben Azarya has one tilt the basket to take out a pot, while the Rabbis allow lifting it and putting it back; Rav says all agree that if the hollow in the fleece collapsed, the pot may not be returned.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "תנן, וחכמים אומרים: נוטל ומחזיר",
+      "en": "The Gemara asks whether the Rabbis permit putting the pot back even when the hollow collapsed, which would contradict Rav, and answers that no, everyone agrees on that, and they differ only on whether to worry that the hollow will collapse.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "האי סליקוסתא — דצה, שלפה, והדר דצה",
+      "en": "Rav Huna: a daffodil branch kept in a pot of earth may be pulled out on Shabbat only if on Friday it was already stuck in, pulled out and stuck in again, which has widened its hole; if not, it is forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי סכינא דביני אורבי",
+      "en": "Shmuel says the same of a knife stored between bricks, while Mar Zutra or Rav Ashi permits a knife placed between the stalks of a reed hedge.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב קטינא תיובתא",
+      "en": "Rav Ketina brings a conclusive refutation of Rav Huna and Shmuel from a Mishnah about someone who hides a turnip or radish under a vine and need not worry if some leaves show, which continues on 51a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Pot in a basket of fleece",
+    "cols": ["Rabbi Elazar ben Azarya", "The Rabbis"],
+    "rows": [
+      { "label": "How to remove the pot", "cells": ["Tilt the basket on its side", "Lift it out directly"] },
+      { "label": "Returning the pot", "cells": ["Not allowed (hollow may collapse)", "Allowed, no such worry"] },
+      { "label": "Collapsed hollow", "cells": ["Return forbidden", "Return forbidden (all agree)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

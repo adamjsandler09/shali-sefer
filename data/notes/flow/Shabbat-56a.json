@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 56a",
+  "summary": "Continuing Rabbi Yonatan's teaching that great figures did not really sin, the amud covers Samuel's sons and David and Bathsheba, explaining each verse as lesser wrongdoing than it seems. It ends with the Amoraim's dispute over whether David wrongly believed Ziba's slander about Mephibosheth, a discussion that continues on 56b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בני שמואל חטאו אינו אלא טועה",
+      "en": "Rabbi Yonatan: whoever says Samuel's sons sinned is mistaken, since they only did not walk in his ways, and 'sought unjust gain' means they stayed in their own towns to increase the fees of their attendants rather than travel as he did.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ויטו אחרי הבצע",
+      "en": "A baraita gives four readings of what they took, from Rabbi Meir's demanding their portion aloud to Rabbi Yosei's taking the gifts by force.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל האומר דוד חטא אינו אלא טועה",
+      "en": "Rabbi Yonatan: whoever says David sinned is mistaken, since the Divine Presence was with him; the verse 'to do evil' means he sought to but did not.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "משונה רעה זו מכל רעות שבתורה",
+      "en": "Rav says Rabbi, a descendant of David, reads the verse in David's favor, noting that this is the only evil phrased as 'to do' rather than 'he did'.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "את אוריה החתי הכית בחרב",
+      "en": "The rest of the rebuke is explained: David should have tried Uriah before the Sanhedrin, but he could marry Bathsheba because soldiers of David's wars gave their wives a conditional divorce, and Uriah was a rebel for calling Joab his lord in the king's presence.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כי מעיינת ביה בדוד לא משכחת ביה בר מדאוריה",
+      "en": "Rav says David's only sin was the matter of Uriah, since a verse in Kings says so.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אביי קשישא רמי דרב אדרב",
+      "en": "Abaye the Elder raises a contradiction, because Rav also said that David accepted lashon hara; the contradiction is left unresolved.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "קיבל דוד לשון הרע",
+      "en": "Rav says David accepted slander, since after Ziba falsely described Mephibosheth as lacking Torah, David still believed Ziba's later report and gave him Mephibosheth's property.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "לא קיבל דוד לשון הרע, דברים הניכרים חזא ביה",
+      "en": "Shmuel says David did not accept slander, because he saw clear signs in Mephibosheth, who came with unwashed clothes and an unkempt beard, and his explanation to David continues on 56b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Did David accept lashon hara?",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Did David accept slander?", "cells": ["Yes", "No"] },
+      { "label": "Why", "cells": ["He believed Ziba again after seeing him lie", "He saw visible signs on Mephibosheth"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

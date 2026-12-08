@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 59a",
+  "summary": "The amud completes Rava's answer on why a bell without a clapper is still a vessel, then examines whether Rabbi Yochanan requires a new use similar to the vessel's original one, using the metal shoe of an animal as a test case. It ends by starting to define the Mishnah's 'city of gold', and continues on 59b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הואיל וראוי להקישו על גבי חרס",
+      "en": "Rava says a bell without a clapper is still a vessel, since one can strike it against earthenware to sound it; Rabbi Yosei son of Rabbi Chanina says the same, while Rabbi Yochanan is quoted as saying it is fit for giving a child water to drink.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורבי יוחנן לא בעי מעין מלאכה ראשונה",
+      "en": "Doesn't Rabbi Yochanan require a new use of the same type as the original, as in the baraita saying a vessel meant for other work does not become impure when a zav sits on it?",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "רבי אלעזר אומר: במדרסות אומרים עמוד ונעשה מלאכתנו",
+      "en": "Rabbi Elazar says 'stand and we will do our work' applies to impurity from treading but not from a corpse, whereas Rabbi Yochanan says it applies also to corpse impurity.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "איפוך קמייתא",
+      "en": "The Gemara reverses the first dispute so that Rabbi Yosei son of Rabbi Chanina, not Rabbi Yochanan, gave the drinking-water reason, rather than reversing the second.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "סנדל של בהמה של מתכת טמא",
+      "en": "Rabbi Yochanan is shown to require a similar use by the baraita that a metal shoe of an animal can become impure, since Rav says one could drink from it in war, Rabbi Chanina says one could smear oil from it, and Rabbi Yochanan says one could wear it to flee over thorns.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי בין רב לרבי חנינא",
+      "en": "Rav and Rabbi Chanina differ over a dirty shoe, which one would not drink from but could still use for oil, and Rabbi Chanina and Rabbi Yochanan differ over a heavy shoe, fit for oil but not for wearing.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ולא בעיר של זהב. מאי בעיר של זהב",
+      "en": "What is the Mishnah's 'city of gold'? Rabba bar bar Chana says in Rabbi Yochanan's name it is a gold tiara engraved with Jerusalem, with the explanation continuing on 59b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Use of a metal animal shoe by people",
+    "cols": ["Rav", "Rabbi Chanina", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "What a person could do with it", "cells": ["Drink water from it in war", "Smear oil from it in war", "Wear it to flee over thorns"] },
+      { "label": "Where it would fail", "cells": ["A repulsive, dirty shoe", "Not stated here", "A heavy shoe"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 57b",
+  "summary": "The amud answers Abaye's challenge about neck straps, then clarifies Rabbi Yehuda's dispute with the Rabbis over strings of wool and strands of hair in immersion. It then identifies the ornaments in the Mishnah, a totefet, sarvitin and a kavul, using a baraita and Rabbi Shimon ben Elazar's principle about what is worn beneath the hairnet, and ends on the istema, continuing into 58a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הכא בקטלא עסקינן, דאשה חונקת את עצמה",
+      "en": "Ravina answers Abaye that the baraita means a broad katla strap, which a woman does tighten, because it pleases her to look fleshy.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי יהודה אומר של צמר ושל שער אין חוצצין",
+      "en": "Rabbi Yehuda says strings of wool and strands of hair do not interpose, and Shmuel rules like him for hair strands only.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר ליה אביי: הלכה, מכלל דפליגי",
+      "en": "Abaye notes that saying the halakha follows him implies a dispute about hair, but the Gemara suggests Rabbi Yehuda may merely have said 'just as you agree about hair, agree about wool'.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מודים חכמים לרבי יהודה בחוטי שער",
+      "en": "Rav Nachman citing Shmuel says the Rabbis agree with Rabbi Yehuda on hair strands, and a baraita agrees that wool interposes while hair does not; the Mishnah that lets a woman go out with strands of hair is also proof.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי טוטפת? אמר רב יוסף",
+      "en": "Rav Yosef calls a totefet a packet of spices, and Abaye objects that it would then be like a proven amulet, so Abaye explains it as a forehead ornament; Rabbi Abbahu says it goes from ear to ear and sarvitin reach the cheeks, and the poor make them of colored materials, the rich of silver or gold.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כבול זה איני יודע מהו",
+      "en": "Rabbi Yannai does not know whether kavul is a slave's seal, which would still leave a woolen cap permitted, or a woolen cap, which would make the slave's seal forbidden too.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כל שהוא למטה מן השבכה — יוצאין בו",
+      "en": "Rabbi Abbahu says it is a woolen cap, supported by a baraita permitting a kavul and istema in the courtyard, where Rabbi Shimon ben Elazar permits a kavul even in the public domain, and gives the rule that anything beneath the hairnet is permitted and anything above it is forbidden.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאי איסטמא",
+      "en": "An istema is explained as a small hat or ribbon that gathers stray hair from the headdress.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "שלשה דברים נאמרו באיסטמא",
+      "en": "Tosefta: an istema has no diverse-kinds prohibition, does not contract impurity from leprosy, and a woman may not go out with it in the public domain; and in Rabbi Shimon's name there is more, which continues on 58a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Does a string interpose in immersion?",
+    "cols": ["The Rabbis", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Strings of wool", "cells": ["Interpose", "Do not interpose"] },
+      { "label": "Strands of hair", "cells": ["Do not interpose", "Do not interpose"] }
+    ],
+    "ruling": ["Followed for wool (Shmuel rules like Rabbi Yehuda for hair only)", "Followed for hair only"]
+  }
+}

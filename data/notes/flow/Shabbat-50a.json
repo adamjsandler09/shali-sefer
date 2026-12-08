@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 50a",
+  "summary": "Continuing from 49b, the amud asks when an item that is normally set aside (muktzeh) becomes usable on Shabbat: wool fleece used to insulate food, palm branches cut for firewood, a pile of earth. The main thread is what act of designation is needed before Shabbat, and it ends with a challenge about natron and sand that carries over into 50b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר רבא לא שנו אלא שלא יחדן להטמנה",
+      "en": "Rava's rule is restated: wool fleece may not be moved only when it was not designated for insulating food; if he did designate it, it may be moved.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בשל הפתק שנו",
+      "en": "Ravina reads the Mishnah as speaking of fleece taken from a merchant's shelf, which is meant for sale and so stays set aside; a baraita agrees, adding that fleece the homeowner prepared for his own use may be moved.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חריות של דקל שגדרן לעצים",
+      "en": "Baraita taught by Rabba bar bar Hana: palm branches cut for firewood and then reconsidered for sitting must be tied together before Shabbat; Rabban Shimon ben Gamliel says no tying is needed, and the halakha follows him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב אמר: קושר, ושמואל אמר: חושב",
+      "en": "Rav requires tying, Shmuel requires only having it in mind, and Rav Asi says that merely sitting on the branches briefly before Shabbat is enough.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אלא רב אסי דאמר כמאן",
+      "en": "Rav sides with the first tanna and Shmuel with Rabban Shimon ben Gamliel, but whose view is Rav Asi following?",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "יוצאין בפקורין ובציפא",
+      "en": "He follows a Tosefta tanna who allows going out with combed flax on a wound if it was worn for a short time while it was still day, and Rav Ashi adds a Mishnah about straw on a bed where earlier use before Shabbat likewise permits moving it.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "ומאן תנא דפליג עליה דרבן שמעון בן גמליאל",
+      "en": "The tanna who disagrees with Rabban Shimon ben Gamliel is Rabbi Chanina ben Akiva, who told his disciples to go out and have the branches in mind so they could sit on them; the Gemara infers that this only worked for a house of mourning or feasting, where people are too busy to tie them.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מכניס אדם מלא קופתו עפר",
+      "en": "Rav Yehuda: a person may bring in a basket of earth before Shabbat and use it for all his needs, and Mar Zutra adds that this holds only if he set aside a specific corner for it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמרו רבנן קמיה דרב פפא",
+      "en": "The Sages ask Rav Pappa whether this follows Rabban Shimon ben Gamliel, since the Rabbis require an action; he replies that even the Rabbis require an action only for something one can act upon, and earth cannot be prepared.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "נימא כתנאי: בכל חפין את הכלים",
+      "en": "Is this a tannaitic dispute? One baraita permits cleaning utensils with natron and sand while another forbids it; the Gemara says no, since all agree no action is required and the two follow Rabbi Yehuda, who forbids an unintended act, and Rabbi Shimon, who permits it.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "אבל לא יחוף בהם שערו",
+      "en": "The challenge: if the permitting baraita follows Rabbi Shimon, its last clause forbidding washing hair with natron and sand should be allowed too, as a Mishnah is about to show.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Making palm branches usable for sitting",
+    "cols": ["Rav", "Shmuel", "Rav Asi"],
+    "rows": [
+      { "label": "What is needed before Shabbat", "cells": ["Tie the branches together", "Have in mind to sit on them", "Sit on them briefly while still day"] },
+      { "label": "Matching baraita view", "cells": ["First tanna", "Rabban Shimon ben Gamliel", "Tosefta on combed flax"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

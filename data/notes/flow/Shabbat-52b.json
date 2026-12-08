@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 52b",
+  "summary": "The amud finishes the question of how animal chains can become impure and be immersed, then spends most of its length defending Rabbi Eliezer's statement about rings and needles against a string of Mishnah and baraita objections. It ends by opening a new Mishnah on what a donkey, rams, ewes and goats may wear when going out on Shabbat, with Rabbi Yosei and Rabbi Yehuda disagreeing.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בבאין מנוי אדם לנוי בהמה",
+      "en": "Animal chains can contract impurity, says Rabbi Yitzchak Nappacha, when the ornaments originally belonged to a person; Rav Yosef instead says it is because a person pulls his animal by them, like a metal animal prod.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וטובלן במקומן: והאיכא חציצה",
+      "en": "Immersing chains in place on the animal seems blocked by an obstruction between the rings; Rabbi Ami says the rings were beaten with a hammer to loosen them, and another baraita says the rings hang loosely.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "כל הכלים יורדין לידי טומאתן במחשבה",
+      "en": "If Rabbi Ami agrees with Rabbi Yitzchak Nappacha, hammering would be a change of action that frees the chain from impurity; the Gemara answers that he follows Rabbi Yehuda, who says an action done to improve a vessel does not purify it.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שאל תלמיד אחד מגליל העליון את רבי אליעזר",
+      "en": "A student from the Upper Galilee asked Rabbi Eliezer about different kinds of rings, and Rabbi Eliezer replied that the distinction is only about Shabbat, because for impurity all rings are the same.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "טבעת אדם טמאה, וטבעת בהמה וכלים ושאר כל הטבעות טהורות",
+      "en": "A Mishnah distinguishes a person's ring from an animal's ring for impurity, and further objections cite belt buckles and rings with a coral seal; each time the Gemara narrows Rabbi Eliezer's words to a finger ring made entirely of metal.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ועוד שאל: שמעתי שחולקין בין מחט למחט",
+      "en": "The student then asked about needles, and Rabbi Eliezer again said that the distinction is only for Shabbat, since for impurity every needle is the same.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מחט שניטל חורה או עוקצה — טהורה",
+      "en": "A Mishnah makes a needle with a missing eye or point pure, and another makes a rusted needle pure if the rust hinders sewing, so the Gemara narrows Rabbi Eliezer's words to whole, smooth needles.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "מחט בין נקובה בין אינה נקובה מותר לטלטלה בשבת",
+      "en": "A baraita says a needle may be moved on Shabbat whether or not it has an eye and distinguishes them only for impurity; the Gemara answers, as Abaye did for Rava, that this refers to unfinished needles.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "חמור יוצא במרדעת בזמן שהיא קשורה בו",
+      "en": "Mishnah: a donkey may go out wearing a tied saddlecloth, rams with levuvin, ewes with shehuzot, kevulot or kevunot, and goats with their udders bound, but Rabbi Yosei forbids all of these except the ewes that are kevunot.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עזים יוצאות צרורות ליבש, אבל לא לחלב",
+      "en": "Rabbi Yehuda permits goats to go out with their udders bound only to dry up their milk, with a tight lasting knot, and not to conserve milk, which is tied loosely.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "What animals may wear",
+    "cols": ["Tanna Kamma", "Rabbi Yosei", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Donkey with tied saddlecloth; rams, ewes with the listed gear", "cells": ["Permitted", "Forbidden (except kevunot ewes)", "Not stated here"] },
+      { "label": "Goats with udders bound", "cells": ["Permitted", "Forbidden", "Only to dry the milk, not to save it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

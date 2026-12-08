@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 52a",
+  "summary": "The amud settles the story begun on 51b, then explores how far an animal may be secured when it goes out on Shabbat: a goat's bit, a cow's strap between the horns, a red heifer's reins, and whether chains may be worn wrapped or only used to pull. It ends by asking whether chains on an animal can become ritually impure, a question that continues into 52b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "חמור שעסקיו רעים כגון זה",
+      "en": "Levi asked Rabba bar Rav Huna whether his unruly donkey could go out with a halter, and Rabba answered that his father taught in Shmuel's name that the halakha follows Chananya, so extra security is not a burden.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "תחב לה בזקנה מהו",
+      "en": "A baraita says a goat with a hole carved between its horns may go out with a bit, and Rav Yosef asks about a bit threaded through its beard, since it may stay in place or may loosen and fall; this is left undecided (teiku).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא ברצועה שבין קרניה",
+      "en": "A Mishnah forbids a cow to go out with a strap between its horns, and Rav and Shmuel disagree whether this applies to a strap placed to guard the cow, or only to a strap placed for beauty.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "תסתיים דשמואל הוא דאמר לנוי אסור, לשמר מותר",
+      "en": "Rav Yosef infers that Shmuel permits a guarding strap, since Shmuel taught the halakha is like Chananya, but Abaye argues from Shmuel's statement about the four animals that Shmuel forbids both.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ומאי חזית דמסמית הא מקמי הא",
+      "en": "Rav Yosef answers that a tradition explicitly attributes to Shmuel that a strap for beauty is forbidden and one for guarding is permitted, while Rav forbids both, so Abaye's inference is set aside.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "קשרה בעליה במוסרה — כשרה",
+      "en": "A baraita says a red heifer remains fit if its owner tied it with reins, though the Torah disqualifies one that bore a yoke; Abaye says this is when leading it from city to city, Rava says a valuable heifer is secured more carefully, and Ravina says it was a rebellious heifer.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאי יוצאין ומאי נמשכין",
+      "en": "Back to the Mishnah, what do 'go out' and 'be pulled' mean for chains on animals: Rav Huna says either wrapped around the neck or pulled, while Shmuel says only pulled, though a baraita says wrapped loosely so as to be pulled if needed.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חזינא להו לעיגלי דבי רב הונא",
+      "en": "Rav Yosef saw the calves of Rav Huna's household going out in their halters wrapped around them, and Rav Dimi reported in Rabbi Chanina's name that Rabbi's mules went out with bits; the Gemara asks whether they were wrapped or pulled.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "יוצאות באפסריהן כרוכים בשבת",
+      "en": "Rav Shmuel bar Yehuda reports that they went out with the reins wrapped around, and Rav Asi explains that each report is needed, one showing Rabbi accepted Rabbi Yishmael's statement and the other showing wrapped reins are allowed.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "למימרא דבני קבולי טומאה נינהו",
+      "en": "On the Mishnah's clause about sprinkling and immersing chains, the Gemara asks whether these chains can become impure at all, since a Mishnah says a person's ring is impure while rings of animals and utensils are not, a question that continues on 52b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Strap between a cow's horns",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Strap placed for beauty", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Strap placed to guard the cow", "cells": ["Forbidden", "Permitted"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

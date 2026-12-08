@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 61a",
+  "summary": "The amud finishes the Mishnah's single sandal, asking on which foot a man with a wound wears it, which leads into the order of putting on shoes. It then explains why phylacteries and an amulet from a non-expert may not be worn out on Shabbat, defining an expert amulet, and the Tosefta continues about tying amulets, a topic that carries into 61b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בהי מינייהו נפיק? אמר רב הונא",
+      "en": "When a man with a wound may go out in one sandal, on which foot? Rav Huna says on the wounded foot, since sandals are worn to avoid pain, and Chiya bar Rav says on the healthy foot, because sandals are for comfort and the wound shows the other shoe is not worn.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הב לי מסנאי. יהב ליה דימין",
+      "en": "Rabbi Yochanan told his attendant to bring his sandal and was given the right one, saying he made him like a man with a wound; the Gemara says this might fit either view, and Rabbi Yochanan holds one puts on shoes like phylacteries, left first.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "כשהוא נועל — נועל של ימין ואחר כך נועל של שמאל",
+      "en": "A baraita says one puts on the right shoe first, which contradicts Rabbi Yochanan; Rav Yosef says each custom is fine, and Abaye suggests Rabbi Yochanan did not know the baraita or holds it is not the halakha.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ירא שמים יוצא ידי שתיהן",
+      "en": "Rav Nachman bar Yitzchak says one who fears Heaven satisfies both, as Mar son of Ravana does by putting on the right shoe without tying, then putting on and tying the left, then tying the right.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כשהוא חולץ — חולץ של שמאל ואחר כך חולץ של ימין",
+      "en": "The baraita gives the full order of right and left: when removing shoes, left first; washing and oiling the feet, right first; and when oiling the whole body, the head first as it is the king of the limbs.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא בתפילין. אמר רב ספרא",
+      "en": "Rav Safra says one may not go out with phylacteries on Shabbat even if Shabbat is a time for phylacteries, for fear he will carry them; and a second version says one is not liable to a sin-offering since wearing them is the manner of wearing a garment.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא בקמיע בזמן שאינו מן המומחה",
+      "en": "Rav Pappa says the Mishnah's amulet is forbidden only when the writer is not an expert, not when the amulet itself has not yet proved itself, proven by the Mishnah's wording.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "איזהו קמיע מומחה — כל שריפא, ושנה, ושלש",
+      "en": "Tosefta: an expert amulet is one that healed three times, whether written or of herbs, and whether the sick person is in danger or not; it may be worn to prevent illness too, and tied and untied even in the public domain, which continues on 61b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Which foot wears the single sandal?",
+    "cols": ["Rav Huna", "Chiya bar Rav"],
+    "rows": [
+      { "label": "Foot with the sandal", "cells": ["The wounded foot", "The healthy foot"] },
+      { "label": "Reason", "cells": ["Sandals are for avoiding pain", "Sandals are for comfort"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

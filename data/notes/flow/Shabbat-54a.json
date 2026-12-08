@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 54a",
+  "summary": "The amud finishes explaining the Mishnah's terms for what ewes wear, and brings the Amoraim's rulings on goats going out with bound udders. It then opens the next Mishnah, on what an animal may not wear: a camel with a saddlecloth, bound legs, or camels tied together, with the Gemara explaining each term and reason, and carries on into 54b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שית זונה ונצורת לב",
+      "en": "The Gemara derives shechuzot from a verse about a wily woman dressed like a harlot (shit zona), exchanging the similar letters tav and chet.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הרחלים יוצאות כבולות",
+      "en": "Kevulot means ewes whose tails are bound down so the rams cannot mount them; the word is linked to barren land, the Land of Kavul that Solomon gave Hiram, which Rav Huna says was full of people weighed down with wealth and Rav Nachman bar Yitzchak says was sandy land.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כבונות. מאי כבונות",
+      "en": "Kevunot means ewes that are covered from birth so that their wool stays clean and fine, like the newborn lamb wool in the Mishnah on the color of a leprous sore.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רב אמר: הלכה כרבי יהודה, ושמואל אמר: הלכה כרבי יוסי",
+      "en": "On goats going out with bound udders, Rav rules like Rabbi Yehuda and Shmuel like Rabbi Yosei; another version has Shmuel forbidding both reasons, and Rabbi Yochanan, quoted by Ravin, rules like the first tanna, who permits.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ובמה אינה יוצאה",
+      "en": "Mishnah: a camel may not go out with a saddlecloth, nor akud or ragul, and likewise other animals; one may not tie camels to each other and pull, but may take the ropes in his hand so long as he does not twist them together.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יצא הגמל במטולטלת הקשורה לו בזנבו",
+      "en": "A Tosefta says a camel may not go out with a saddlecloth tied only to its tail but may if it is tied to tail and hump; Rabba bar Rav Huna adds that a female camel may go out with it tied to its afterbirth.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "לא עקוד ולא רגול",
+      "en": "Rav Yehuda says akud is binding a foreleg and hind leg, like Isaac, and ragul is folding the foreleg and tying it; a baraita also counts all four legs as akud, but the Gemara concludes Rav Yehuda follows the tanna who limits akud to a foreleg and hind leg.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ולא יקשור גמלים. מאי טעמא",
+      "en": "Why may camels not be tied together? Rav Ashi says it looks as if he is going to market with a caravan.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אבל מכניס. אמר רב אשי: לא שנו אלא לענין כלאים",
+      "en": "Rav Ashi says the ban on twisting ropes concerns diverse kinds, not Shabbat; the Gemara rejects man and animal, and a single knot between wool and linen, and concludes it means twisting and tying the ropes together.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "ובלבד שלא יצא [חבל] מתחת ידו טפח",
+      "en": "Shmuel adds that no handbreadth of rope may hang below his hand, while a baraita of Shmuel's school says two handbreadths; Abaye says Shmuel gives the practical ruling.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Goats with udders bound",
+    "cols": ["Rav", "Shmuel", "Rabbi Yochanan"],
+    "rows": [
+      { "label": "To dry the milk", "cells": ["Permitted", "Forbidden", "Permitted"] },
+      { "label": "To save the milk", "cells": ["Forbidden", "Forbidden", "Permitted"] },
+      { "label": "Follows", "cells": ["Rabbi Yehuda", "Rabbi Yosei (or Rabbi Yehuda ben Beteira)", "First tanna"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

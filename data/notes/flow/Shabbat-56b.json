@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 56b",
+  "summary": "The amud finishes the discussion of David and Mephibosheth, saying that believing Ziba led to the kingdom's split, and goes on with Rabbi Yonatan's teaching that Solomon and Josiah did not really sin, reading the verses against them as lesser failings. It ends by contrasting Rabbi Yonatan with Rav, who says Josiah was a great penitent, and continues into 57a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אני אמרתי מתי תבא בשלום",
+      "en": "Mephibosheth's reply to David showed bitterness toward God for bringing David back in peace, which seemed to confirm Ziba, and he was called Meriv-Baal for quarreling with his Master and a quarrelsome one the son of a quarrelsome one, like his father Saul.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אילמלי לא קיבל דוד לשון הרע",
+      "en": "Rav says that when David told them to divide the estate a heavenly voice said Rehoboam and Jeroboam would divide the kingdom, and had David not accepted slander, the kingdom would not have split and Israel would not have been exiled.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל האומר שלמה חטא אינו אלא טועה",
+      "en": "Rabbi Yonatan: whoever says Solomon sinned is mistaken, since his heart was only not as perfect as David's; his wives tried to turn him to idols, but he did not go, as Rabbi Natan reads the verse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אז יבנה שלמה במה לכמוש שקץ מואב",
+      "en": "The verse says Solomon built an altar for Kemosh, which the Gemara first reads as 'sought to build', then rejects by comparing Joshua's altar, finally learning from Josiah that the verse blames Solomon for not stopping others from building.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "מעלה עליו הכתוב כאלו חטא",
+      "en": "'Solomon did evil' is read as meaning he failed to protest his wives' conduct, so the verse counts it as if he sinned.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "בשעה שנשא שלמה את בת פרעה",
+      "en": "Shmuel says that when Solomon married Pharaoh's daughter she brought a thousand instruments and described idol worship, and he did not protest; on that day Gabriel stuck a reed in the sea which became a sandbar on which Rome was built.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אותו היום שהכניס ירבעם שני עגלי זהב",
+      "en": "A baraita says that on the day Jeroboam set up the two golden calves, a first hut was built in what became Italy of Greece.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל האומר יאשיהו חטא — אינו אלא טועה",
+      "en": "Rabbi Yonatan: whoever says Josiah sinned is mistaken; 'returned to the Lord' means that he repaid from his own money everyone he had judged between ages eight and eighteen, in case he had erred.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ופליגא דרב, דאמר רב: אין לך גדול בבעלי תשובה יותר מיאשיהו",
+      "en": "Rav disagrees, saying Josiah was the greatest penitent of his generation, with Abba (or Acha) the greatest in Rav's own; Rav Yosef adds Okvan son of Nechemya the Exilarch, whose repentance was accepted in a dream.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "King Josiah",
+    "cols": ["Rabbi Yonatan", "Rav"],
+    "rows": [
+      { "label": "Did Josiah sin?", "cells": ["No, whoever says so is mistaken", "He is called the greatest penitent of his generation"] },
+      { "label": "Meaning of 'he returned'", "cells": ["Repaid from his own money those he judged as a youth", "Real repentance"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

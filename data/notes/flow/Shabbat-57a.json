@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 57a",
+  "summary": "A new chapter opens with a Mishnah listing what a woman may not go out with on Shabbat: strings in her hair, various ornaments, an unperforated needle and more. The Gemara explains why the Mishnah brings up ritual immersion, asks about woven chains, and discusses whether strings tied around the neck interpose in immersion, ending with Abaye's challenge that continues on 57b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לא תצא אשה לא בחוטי צמר ולא בחוטי פשתן",
+      "en": "Mishnah: a woman may not go out with strings of wool or flax or straps in her hair, nor immerse with them until she loosens them; nor with a totefet, unsewn sarvitin, a kavul, a gold city, a katla, nose rings, an unsealed ring or an unperforated needle, though if she did she brings no sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "טבילה מאן דכר שמה",
+      "en": "Why does a Mishnah on Shabbat mention immersion at all? Rabba bar Avuh says it gives the reason: because on weekdays she must loosen them to immerse, on Shabbat she might undo them for a mitzvah immersion and then carry them four cubits.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "תיכי חלילתא מאי",
+      "en": "Rav Kahana asks about hollow woven chains, and Rav answers that the Sages made no decree about anything woven; Rav Huna son of Rav Yehoshua says the same, or in another version says he saw his sisters bathe with them.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "איכא בינייהו דטניפן",
+      "en": "The two versions differ for dirty chains: by the first they are still woven and permitted, by the second a woman is particular about dirty ones and would remove them, so they are forbidden.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ואלו חוצצין באדם: חוטי צמר וחוטי פשתן",
+      "en": "A Mishnah on immersion says strings of wool and flax and straps on girls' heads interpose, and Rabbi Yehuda says wool and hair do not since water gets through; Rav Huna says all these refer to girls' heads.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב יוסף: למעוטי מאי",
+      "en": "Rav Yosef challenges what Rav Huna's limit would exclude, since soft or hard strings around the neck would interpose even more easily, and then explains that Rav Huna means a woman does not tie a neck string so tight as to choke herself.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הבנות יוצאות בחוטין שבאזניהן",
+      "en": "Abaye objects from a baraita allowing girls to go out with strings in their ears but not with neck straps; if a woman does not choke herself, why are neck straps forbidden? Ravina's answer opens 57b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

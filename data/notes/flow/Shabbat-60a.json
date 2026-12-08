@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 60a",
+  "summary": "The amud finishes the discussion of rings, resolving the contradiction between the two Mishnayot in more ways, and then explains why a woman may not go out with an unperforated needle. It then opens a Mishnah on what a man may not go out with, starting with the spiked sandal, where three Sages give different accounts of the disaster that led to the decree, and the challenge about festivals continues into 60b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בקולב הלך אחר מסמרותיו",
+      "en": "Rabbi Nechemya follows the main component for a ring, a hanging board, a ladder and a scale, while the Rabbis follow the structural support; so in our Mishnah a ring with a seal is a burden by Rabbi Nechemya, while the Rabbis hold the ring itself is what matters.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לצדדים קתני",
+      "en": "Rava resolves the contradiction by saying the Kelim Mishnah means two cases, a sealed ring being a man's ornament and an unsealed ring a woman's.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "טומאה אשבת קרמית",
+      "en": "Rav Nachman bar Yitzchak says impurity and Shabbat have different rules, since impurity depends on being a vessel while Shabbat depends on being a burden.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ולא במחט שאינה נקובה. למאי חזיא",
+      "en": "Rav Yosef says an unperforated needle is for pinning hair, Abaye asks why not treat it like a garter, and Rav Adda says a woman parts her hair with it, while on Shabbat the gold plate at its end serves as a forehead ornament.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יצא האיש בסנדל המסומר",
+      "en": "Mishnah: a man may not go out with a spiked sandal, a single sandal without a wound, phylacteries, an amulet not from an expert, a shiryon, kasda or maggafayim, though he brings no sin-offering if he does.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "סנדל המסומר מאי טעמא",
+      "en": "Shmuel says Jews hiding in a cave from persecution mistook a reversed sandal's tracks for a sign that someone had left, panicked and killed each other, so the spiked sandal was banned in memory.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "רבי אילעאי בן אלעזר אומר: במערה היו יושבין",
+      "en": "Rabbi Ilai ben Elazar says they heard a sandal sound on top of their cave, and Rami bar Yechezkel says they heard it behind a synagogue; in each account they thought enemies had come and trampled one another.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "אי הכי, בחול נמי ליתסר",
+      "en": "If so, why is it not forbidden on weekdays? The disaster happened on Shabbat so the decree matched; but then the Gemara asks why a festival is not permitted, a challenge that continues on 60b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Why was the spiked sandal banned?",
+    "cols": ["Shmuel", "Rabbi Ilai ben Elazar", "Rami bar Yechezkel"],
+    "rows": [
+      { "label": "Where were they?", "cells": ["In a cave, hiding", "In a cave", "In a synagogue"] },
+      { "label": "What frightened them?", "cells": ["A reversed sandal's tracks", "Sound of a sandal above the cave", "Sound of a sandal behind the synagogue"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

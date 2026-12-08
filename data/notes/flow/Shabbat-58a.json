@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 58a",
+  "summary": "The amud finishes the Tosefta on the istema, then takes up Shmuel's view that a kavul is a slave's seal, and why a slave may go out with a seal around the neck in some baraitot but not in others. It distinguishes seals made by the master from those made by the slave himself, and metal from clay, and moves on to bells on slaves and animals, with the discussion on ritual impurity continuing into 58b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אין בה משום עטרות כלות",
+      "en": "The istema, the Tosefta adds in Rabbi Shimon's name, is also not covered by the decree against bridal crowns that commemorates the Temple's destruction.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ושמואל אמר: כבלא דעבדא תנן",
+      "en": "Shmuel says the Mishnah's kavul is a slave's seal, but Shmuel also says a slave may go out with a seal around his neck; the Gemara answers that one is a seal the master made for him, the other one the slave made for himself.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בחותם שבכסותו אמאי לא",
+      "en": "Why then may he not go out with a seal on his clothes if his master made it? Because it might tear off, and in fear he might fold his cloak onto his shoulders, and Rav Yitzchak bar Yosef says that is carrying and brings a sin-offering.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "כולהו רבנן דבי ריש גלותא לא ליפקו בסרבלי חתימי",
+      "en": "Shmuel told Rav Chinnana bar Sheila that the Sages of the Exilarch's house may not go out with sealed cloaks, except for him, since the Exilarch's house was not strict with him.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "לא יצא העבד בחותם שבצוארו ולא בחותם שבכסותו",
+      "en": "Another baraita forbids a slave a seal either on the neck or the clothes, and an animal neither seal nor bell; the Gemara first says that is a seal he made for himself, then that the difference is metal versus clay.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "דבר המקפיד עליו רבו — אין יוצאין בו",
+      "en": "Rav Nachman citing Rabba bar Avuh states the principle that one may not go out with something the master is particular about; the baraita must mean metal, since it says neither type of seal can become impure and clay vessels cannot become impure at all.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "זוג שבצוארו אמאי לא",
+      "en": "That same baraita forbids a bell on the neck but permits one on the clothes, though it too might tear off; the Gemara says the bell is woven into the clothes, and nothing woven was decreed on.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "וזוג דבהמה אין מקבלין טומאה",
+      "en": "The baraita says an animal's bell cannot become impure, so the Gemara raises a contradiction with another baraita that says it can, a question that continues on 58b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "What is the kavul in the Mishnah?",
+    "cols": ["Rabbi Abbahu", "Shmuel"],
+    "rows": [
+      { "label": "Meaning of kavul", "cells": ["A woolen cap", "A slave's seal"] },
+      { "label": "Support", "cells": ["Baraita on kavul and istema", "Shmuel's own ruling on a slave's seal"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
