@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 91a",
+  "summary": "The Gemara continues the Mishnah on one who stored an item, explaining that the original intention holds when he later carries it out, and tests several cases where his intention changes mid-way. Rava's questions about carrying with a changed purpose and about a thrown olive-bulk of teruma are partly left unresolved, and the last discussion carries into 91b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כל העושה, על דעת ראשונה הוא עושה",
+      "en": "The Mishnah teaches that someone who carries out an item he once stored acts on his original intention, so that intention is not erased when he forgot it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מחייב היה רבי מאיר אף במוציא חטה אחת לזריעה",
+      "en": "Shmuel says Rabbi Meir holds one liable even for carrying out one wheat seed for sowing; the Gemara calls it obvious from 'any amount', but answers that you might have thought a full olive's bulk is needed. Rav Yitzchak objects that by this logic a person who planned to carry out his whole house would be liable only for all of it, and is answered that the intention is cancelled by other people's view.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מתניתין דלא כרבי שמעון בן אלעזר",
+      "en": "The line that anyone else is liable only for the full measure is not like Rabbi Shimon ben Elazar, who says that something not normally kept, but kept by one person, makes another who carries it out liable by that person's thought.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הוציא כגרוגרת לאכילה, ונמלך עליה לזריעה",
+      "en": "Rav Nachman: one who carried out a fig-bulk for eating and decided in the middle to use it for sowing, or the reverse, is liable; this teaches that the lifting and placing need not be on one single intention.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הוציא חצי גרוגרת לזריעה ותפחה, ונמלך עליה לאכילה",
+      "en": "Rava asks about half a fig-bulk carried for sowing that swelled to a full measure and then was meant for eating, whether he is liable, since at the moment of carrying out there was no eating measure.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "הוציא כגרוגרת לאכילה וצמקה ונמלך עליה לזריעה",
+      "en": "Rava follows with more cases, such as seeds that shrivel and then regain their size, asking whether there is a disqualification for Shabbat once the measure is lost; the questions are left unresolved.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "זרק כזית תרומה לבית טמא מהו",
+      "en": "Rava asks Rav Nachman, for Shabbat, whether one who throws an olive-bulk of teruma into a house, where it completes the food measure for impurity, is liable even though Shabbat needs a fig-bulk; Rav Nachman answers from Abba Shaul on the two loaves and the showbread, where the Gemara begins to say that the measure should then be an olive-bulk, continuing on 91b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

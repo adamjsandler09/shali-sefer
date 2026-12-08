@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 95a",
+  "summary": "The Gemara finishes the beauty practices, assigning them to dyeing and building. A baraita lists acts such as milking, curdling, sweeping and sprinkling that Rabbi Eliezer treats as Torah-level, with the Sages seeing only a decree, and it explains the labors involved. A new Mishnah on picking from a perforated or unperforated pot begins, and Rabbi Shimon's view is questioned, continuing on 95b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כוחלת — משום צובעת, גודלת ופוקסת — משום בונה",
+      "en": "Rabbi Abbahu's version is that eye shadow is dyeing, and braiding and applying blush are building, which fits the verse that God 'built' Eve by braiding her hair; for another woman a woman is liable, for herself exempt, and rouge is forbidden because it dyes.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "החולב והמחבץ והמגבן — כגרוגרת",
+      "en": "A baraita says milking, curdling and making cheese in a fig's measure, sweeping, sprinkling and removing honeycombs are liable on Shabbat and lashes on a Festival according to Rabbi Eliezer, while the Rabbis say these are only a decree.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חולב, משום מאי מיחייב",
+      "en": "Rav Nachman bar Gurya names each act as its own labor and is mocked as one who learned from a reed cutter; in the study hall the labors are given: milking is extracting, curdling is selecting, and making cheese is building.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי אליעזר",
+      "en": "Rabbi Eliezer's source for removing honeycomb is the verse 'in the forest of honey', which compares honey to a forest, from which picking on Shabbat is liable.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "דילמא אתי לאשויי גומות, הכא ליכא גומות",
+      "en": "Ameimar permitted sprinkling water in Mechoza, since the Rabbis' worry that one might smooth floor holes does not apply to stone floors; another way is to wash face, hands and feet in different corners so the floor is sprinkled by itself.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "התולש מעציץ נקוב — חייב, ושאינו נקוב — פטור",
+      "en": "Mishnah: picking from a perforated pot is liable, from an unperforated pot exempt, and Rabbi Shimon exempts both.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רמי ליה אביי לרבא",
+      "en": "Abaye challenges that Rabbi Shimon treats a perforated pot as an unperforated one on Shabbat, yet says elsewhere the only difference is for seeds susceptible to impurity; the answer is on 95b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Picking from a flowerpot",
+    "cols": ["Tanna Kamma", "Rabbi Shimon"],
+    "rows": [
+      {
+        "label": "Perforated pot",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "Unperforated pot",
+        "cells": ["Exempt", "Exempt"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

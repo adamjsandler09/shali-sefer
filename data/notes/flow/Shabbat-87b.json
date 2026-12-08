@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 87b",
+  "summary": "The Gemara completes Rava's answer on what 'the sixth' is counted from, then tests the dispute between Rabbi Yosei and the Sages against many sources about the calendar of Nisan, Iyyar and the Mishkan, answering each by saying it follows one side or that Iyyar was lengthened that year. The amud ends in the middle of a baraita about the number of lacking months, continuing on 88a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לחנייתן, רב אחא בר יעקב אמר: למסען",
+      "en": "Rava says the Sages' 'sixth' counts from the encampment; Rav Acha bar Yaakov says it counts from the start of the journey, and the two differ on whether the Shabbat boundaries were commanded at Marah.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ובחמשה עשר יצאו, ולערב לקו בכורות",
+      "en": "A baraita on the day of the Exodus implies the fifteenth of Nisan was Thursday, which puts Rosh Chodesh Sivan on Sunday, a problem for the Sages; they answer that Iyyar was lengthened that year.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "השלים ניסן ואירע אייר להיות בשבת",
+      "en": "The Gemara objects that another baraita says Iyyar was lacking, so Rosh Chodesh Sivan was a Sunday, again against the Sages; it answers that this baraita follows Rabbi Yosei.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "בחמשה עשר יום לחדש השני",
+      "en": "Rav Pappa brings the verse that the people came to the Wilderness of Sin on the fifteenth of Iyyar, a Shabbat, which also points to Rosh Chodesh Sivan on Sunday; the Sages again answer that Iyyar was lengthened.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אותו יום נטל עשר עטרות",
+      "en": "Rav Chavivi cites the day the Mishkan was erected, which took ten crowns and was a Sunday, so the previous year's first of Nisan fell on Wednesday, setting up the next challenge.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין בין עצרת לעצרת ואין בין ראש השנה לראש השנה",
+      "en": "Acherim say a year shifts the weekday by four days (five in a leap year); starting from Wednesday, Rosh Chodesh Sivan would be Shabbat, contradicting both sides, and Rabbi Yosei answers that he and the Sages both disagree with Acherim, since by his reckoning seven months were lacking.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

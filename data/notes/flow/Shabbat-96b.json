@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 96b",
+  "summary": "The Gemara asks where carrying out is a labor, learns it from Moses' announcement in the camp, and distinguishes primary labors from derivatives. It then searches for the Tabernacle source for throwing four cubits and for the wood gatherer's exact labor. The amud ends with Rabbi Akiva saying he was Zelophehad and Rabbi Yehuda ben Beteira's rebuke, continuing on 97a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "הוצאה גופה היכא כתיבא",
+      "en": "Throwing is a derivative of carrying out, so where is carrying out itself written? Rabbi Yochanan: from 'they passed a proclamation through the camp', where Moses stopped the people from bringing things from private domains into the public camp of the Levites.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ויעבירו קול במחנה",
+      "en": "That this was on Shabbat is shown by a verbal analogy to 'passing' of the shofar on Yom Kippur; carrying in is derived by logic, as a derivative of carrying out.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אמאי קרי לה האי אב, ואמאי קרי לה האי תולדה",
+      "en": "Why distinguish primary labors from derivatives? Because one who does two primaries, or two derivatives of different primaries, is liable twice, while one who does a primary with its own derivative is liable once; for Rabbi Eliezer the distinction is whether the labor was in the Tabernacle or written.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "זרק ארבע אמות ברשות הרבים, מנלן דמיחייב",
+      "en": "Where is throwing four cubits in the public domain derived? Rabbi Yoshiya says from tapestry makers throwing their needles to each other, which is challenged, and Rav Chisda says they threw the shuttle, which is also challenged.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מי שאילי מהדדי",
+      "en": "The challenges include that the workers sat close together and that each worked only with his own tools, so the Gemara concludes the carrying of four cubits in the public domain is a received tradition rather than derived.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מקושש, מעביר ארבע אמות ברשות הרבים הוה",
+      "en": "Rav Yehuda quoting Shmuel says the wood gatherer was one who carried four cubits; a baraita says he detached branches; Rav Acha bar Yaakov says he gathered sticks into a pile.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למאי נפקא מינה",
+      "en": "The practical difference is Rav's hidden scroll that one who did all the labors in one lapse is liable only once, which cannot be right and is emended to say he is exempt for one labor, which carries no death penalty, and each opinion assumes its own labor is not that one.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מקושש זה צלפחד",
+      "en": "Rabbi Akiva says the wood gatherer was Zelophehad, by analogy to 'in the desert', and Rabbi Yehuda ben Beteira rebukes him: if true the Torah concealed it, and if not he slanders a righteous man.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

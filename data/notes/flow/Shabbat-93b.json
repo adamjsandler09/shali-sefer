@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 93b",
+  "summary": "The Gemara finishes collecting proofs that a helper counts for nothing, then asks whether two co-carriers each need the full measure, and brings several Mishnayot to show that one measure covers all. A new Mishnah teaches that one who carries a small amount of food in a vessel, or a live person on a bed, is exempt even for the vessel, but one who carries a corpse on a bed is liable, and the discussion of a baraita on the vessel carries into 94a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "הסוס מטמא על ידיו, החמור — על רגליו",
+      "en": "More proofs that a helper counts for nothing: a horse makes a garment impure through its forelegs and a donkey through its hind legs, though the other legs help; a Kohen standing with one foot on a vessel or stone, and one on the floor, is valid; and receiving blood with the right hand while the left helps is valid.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "בעינן שיעור לזה ושיעור לזה, או דילמא שיעור אחד לכולם",
+      "en": "When two people could each carry alone and Rabbi Meir makes them liable, does each need a full measure, or is one measure enough for both? Rav Chisda and Rav Hamnuna disagree on which, and the question is not decided by them.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ואמאי? ליבעי שיעור זיבה לזה ושיעור זיבה לזה",
+      "en": "Rava's proof that one measure serves for all is from a bed with four garments under its legs, all impure with one zav, without needing a zav's measure for each garment.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "צבי שנכנס לבית, ונעל אחד בפניו — חייב",
+      "en": "Rav Nachman bar Yitzchak and Ravina add the deer in a house locked by two people, and partners who stole and slaughtered an animal, who are liable without each needing a full measure.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "שנים שהוציאו קנה של גרדי — חייבין",
+      "en": "Rav Ashi adds two who carried a weaver's reed, but Rav Acha son of Rava objects that perhaps the reed holds two measures; Rav Ashi replies that if so the baraita need not specify a weaver's reed, so the proof is left open.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אלא אימא: חייבין, ורבי שמעון פוטר",
+      "en": "A teacher recites before Rav Nachman that two carrying a weaver's reed are exempt and Rabbi Shimon says liable; Rav Nachman says it must be reversed, since Rabbi Shimon is the one who exempts.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המוציא אוכלין פחות מכשיעור בכלי — פטור אף על הכלי",
+      "en": "Mishnah: carrying food below the measure in a vessel is exempt even for the vessel, and a live person on a bed is exempt even for the bed, but a corpse on a bed is liable, as is an olive-bulk of a corpse or carcass or a lentil-bulk of a creeping animal, though Rabbi Shimon exempts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שמע מינה, אוכל שני זיתי חלב בהעלם אחד חייב שתים",
+      "en": "A baraita says one liable for carrying food in a vessel is exempt for the vessel unless he needs the vessel, which seems to make one liable twice for a single act; Rav Sheshet begins to explain that this is where he acted unwittingly on one and willfully on the other, continuing on 94a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

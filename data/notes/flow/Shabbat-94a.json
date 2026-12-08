@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 94a",
+  "summary": "The Gemara finishes the question of liability for a vessel, then asks why the Mishnah exempts carrying a live person, brings Rabbi Natan's view that a live animal carries itself, and links it to ben Beteira's selling a horse. It then begins on Rabbi Shimon's exemption for carrying out a corpse, which continues on 94b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "ששגג על האוכלין והזיד על הכלי",
+      "en": "Rav Ashi rejects Rav Sheshet's answer, since the baraita says 'even on the vessel', and says instead the case is one who acted unwittingly on both and learned of each separately, according to the dispute of Rabbi Yochanan and Reish Lakish.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "את החי במטה פטור אף על המטה",
+      "en": "Is the Mishnah's exemption for carrying a live person like Rabbi Natan, who exempts carrying a live animal because it carries itself? Rava says even the Rabbis agree for a person, who carries himself, and differ only for animals that deaden their weight.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בן בתירא מתיר בסוס",
+      "en": "Rav Adda bar Ahava objects that Rabbi Yochanan said ben Beteira and Rabbi Natan say the same thing about selling a horse to a gentile, so Rabbi Yochanan must mean a horse used to carry birds, such as a hunter's falcon.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ומודה רבי נתן בכפות",
+      "en": "Rabbi Yochanan says Rabbi Natan agrees about one who is bound; Rav Adda bar Mattana asks about Persians, who seem bound to their horses, and Abaye answers it is pride, not inability, as shown by an officer who ran three parasangs.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "את המת במטה חייב וכן כזית מן המת",
+      "en": "On the Mishnah's corpse and Rabbi Shimon's exemption, Rabba bar bar Chana, Rabbi Yochanan and Reish Lakish report that Rabbi Shimon exempts even one who carries a corpse to bury it, continuing on 94b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Carrying out a live animal or person",
+    "cols": ["The Rabbis", "Rabbi Natan"],
+    "rows": [
+      {
+        "label": "Slaughtered animal or bird",
+        "cells": ["Liable", "Liable"]
+      },
+      {
+        "label": "Live animal or bird",
+        "cells": ["Liable", "Exempt, it carries itself"]
+      },
+      {
+        "label": "Live person",
+        "cells": ["Exempt (Rava)", "Exempt"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

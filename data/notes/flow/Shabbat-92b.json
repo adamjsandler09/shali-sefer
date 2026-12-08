@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 92b",
+  "summary": "The Gemara finishes carrying on the head, then discusses a Mishnah on intending to carry in front and carrying behind instead, and a woman's apron. A baraita shows Rabbi Yehuda and the Sages differing about a money belt turned downward. A new Mishnah on two people carrying an object together leads to a three-way dispute, with a verse as its source, continuing on 93a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "המתכוין להוציא לפניו, ובא לו לאחריו — פטור",
+      "en": "Mishnah: one who meant to carry an object in front but carried it behind is exempt, and one who meant to carry it behind but carried it in front is liable; a woman wearing an apron is liable either way, and Rabbi Yehuda adds royal couriers who carry notes in their belts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לאחריו ובא לו לפניו נמי, הא לא אתעבידא מחשבתו",
+      "en": "The Gemara asks why the second case is liable if his intention was not carried out; Rabbi Elazar says the Mishnah is disjointed, and Rava answers that the first intended better protection and got less, while the second intended less and got more.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "הא לאחריו ובא לו לאחריו — חייב",
+      "en": "Another difficulty is the inferences from the two clauses, since the first implies behind-behind is liable while the second implies it is exempt; Rav Ashi answers that the second clause is saying that 'not only' the plain case is liable, but even when it came to the front.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "המוציא מעות בפונדתו ופיה למעלה — חייב",
+      "en": "A baraita on a money belt turned downward shows Rabbi Yehuda and the Sages differing: he says it is like carrying behind and is liable, and they say it is like carrying backhanded and is exempt.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "תנא כל באמת — הלכה היא",
+      "en": "The phrase 'in truth' in a Mishnah marks the accepted halakha; for Rabbi Yehuda's royal couriers, a Tosefta gives the reason that the royal scribes put notes on all sides.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוציא ככר לרשות הרבים — חייב. הוציאוהו שנים — פטורין",
+      "en": "Mishnah: one who carries out a loaf is liable; two who carry it together are exempt, unless one could not carry it alone, in which case both are liable, while Rabbi Shimon exempts even then.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זה יכול וזה יכול — רבי מאיר מחייב",
+      "en": "The Gemara gives a three-way dispute: if each could carry it alone Rabbi Meir makes both liable, and if neither could, Rabbi Yehuda and Rabbi Meir make both liable, but Rabbi Shimon exempts; when only one could, all agree he is liable.",
+      "refTo": 6
+    },
+    {
+      "type": "p",
+      "he": "בעשתה — העושה את כולה ולא העושה את מקצתה",
+      "en": "The source is the verse 'by performing it', which teaches that only one who does the whole act is liable, as in two people holding a pitchfork, shuttle, quill or reed.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Two people carrying out an object together",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda", "Rabbi Shimon"],
+    "rows": [
+      {
+        "label": "Each could carry it alone",
+        "cells": ["Both liable", "Exempt", "Exempt"]
+      },
+      {
+        "label": "Neither could carry it alone",
+        "cells": ["Both liable", "Both liable", "Exempt"]
+      },
+      {
+        "label": "One could, one could not",
+        "cells": ["Liable", "Liable", "Liable"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

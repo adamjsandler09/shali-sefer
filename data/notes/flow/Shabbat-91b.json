@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 91b",
+  "summary": "The Gemara completes the teruma question and the Mishnah's last clause, then opens a new Mishnah: one who carries food out and sets it on the threshold is exempt, as is one who carries out a full basket only partly into the public domain. It explains what kind of threshold this is, and then debates whether a basket makes its contents one unit, with Chizkiya and Rabbi Yochanan differing; the amud ends in the middle of a challenge about theft, continuing on 92a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שבת וטומאה בהדי הדדי קאתיין",
+      "en": "Abba Shaul's measure for the two loaves and showbread does not decide it, since there they were disqualified the moment they left the Temple courtyard, while here Shabbat and impurity apply at the same moment.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חזר והכניסו אינו חייב אלא כשיעורו. פשיטא",
+      "en": "Why teach that one who stores an item, carries it out and brings it back is only liable for the full measure? Abaye says it is where he threw it into a storeroom whose place is known, and the Mishnah teaches that throwing it in cancels its status.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוציא אוכלין ונתנן על האסקופה",
+      "en": "Mishnah: one who carries food out and sets it on the threshold, whether he or another carries it onward, is exempt since the labor was not done at once; a full basket placed on the outer threshold is exempt until the whole basket is carried out, even if most of the fruit is outside.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "האי אסקופה, מאי",
+      "en": "What kind of threshold is this? If public domain, he would be liable; if private domain, he is also liable for carrying from it, so the Gemara concludes it is a karmelit, and the Mishnah is not like ben Azzai, who would exempt carrying across a karmelit.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אגד כלי — לא שמיה אגד",
+      "en": "Chizkiya says the Mishnah's basket exemption is for long cucumbers and gourds, but if the basket holds mustard seed he is liable, so a vessel does not make its contents one unit; Rabbi Yochanan says he is exempt even then, so a vessel does make its contents one unit.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מתניתין דלא כחזקיה דיקא, ודלא כרבי יוחנן דיקא",
+      "en": "Rabbi Zeira says the Mishnah's wording goes against both: 'until he carries out the whole basket' favors Rabbi Yochanan, and 'even though most of the fruit is outside' favors Chizkiya; each Sage explains his own way.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "המוציא קופת הרוכלין ונתנה על אסקופה החיצונה",
+      "en": "A baraita on a merchant's basket seems against Chizkiya, but he answers it speaks of long stalks that fill the length of the basket.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הגונב כיס בשבת — חייב",
+      "en": "Rav Beivai bar Abaye brings a baraita on one who steals a purse, arguing that if a vessel counts as one unit the theft would come before the Shabbat violation; the Gemara answers that he carried it out by its bottom, and objects that the seam area could give access, continuing on 92a.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Does a vessel join its contents into one unit?",
+    "cols": ["Chizkiya", "Rabbi Yochanan"],
+    "rows": [
+      {
+        "label": "Basket of long cucumbers or gourds, partly outside",
+        "cells": ["Exempt", "Exempt"]
+      },
+      {
+        "label": "Basket of mustard seeds, most outside",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "View on a vessel",
+        "cells": ["Vessel does not make it one unit", "Vessel makes it one unit"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

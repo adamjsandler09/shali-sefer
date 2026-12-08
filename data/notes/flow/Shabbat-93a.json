@@ -1,0 +1,71 @@
+{
+  "ref": "Shabbat 93a",
+  "summary": "The Gemara explains that Rabbi Shimon, Rabbi Yehuda and Rabbi Meir differ over how many exclusions the verse 'by performing it' contains. It then asks which of two carriers is liable when one is capable and one is not, and uses Mishnayot on a zav's bed and animal to show that a helper's contribution counts for nothing. The discussion continues on 93b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בעיגול של דבילה והוציאוהו לרשות הרבים",
+      "en": "For a heavy object such as a cake of figs or a beam, Rabbi Yehuda says two who carried it are liable if one alone could not, and Rabbi Shimon says even then they are exempt, since 'by performing it' means one person.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי קמיפלגי",
+      "en": "Rabbi Shimon reads three exclusions in the verse (a person, one, performing it): excluding one who lifts with another who places, two who could each do it alone, and two who could not.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "וחד למעוטי יחיד שעשאה בהוראת בית דין",
+      "en": "Rabbi Yehuda uses the third exclusion for an individual who acted on a court's ruling, which Rabbi Shimon holds is liable; Rabbi Meir reads only two exclusions, a divided act and an act following a court, since 'one who sins' is a single phrase.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "הי מנייהו מיחייב",
+      "en": "If one is able and one is not, which is liable? Rav Chisda says the able one, since the other contributes nothing; Rav Hamnuna objects that he assists, and the answer is that one who assists counts for nothing.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "היה יושב על גבי המטה, וארבע טליות תחת רגלי המטה",
+      "en": "Rav Zevid cites Rava's proof from a zav on a bed or animal: the garments under a bed's legs are impure, but under an animal's legs they are pure since it can stand on three, which shows a helping leg counts for nothing.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "לעולם אימא לך מסייע יש בו ממש",
+      "en": "Rav Yehuda of Diskarta says the animal case is different since the animal lifts a leg fully, but the Gemara objects that this would be like a zav who turns over, which makes all the garments impure.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אמר רב פפי משמיה דרבא: אף אנן נמי תנינא",
+      "en": "Rav Pappi, citing Rava, offers another proof from a Mishnah that is cited on 93b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "What the verse 'by performing it' excludes",
+    "cols": ["Rabbi Shimon", "Rabbi Yehuda", "Rabbi Meir"],
+    "rows": [
+      {
+        "label": "One lifts, another places",
+        "cells": ["Excluded", "Excluded", "Excluded"]
+      },
+      {
+        "label": "Each could do it alone",
+        "cells": ["Excluded", "Excluded", "Not excluded (liable)"]
+      },
+      {
+        "label": "Neither could alone",
+        "cells": ["Excluded", "Liable", "Liable"]
+      },
+      {
+        "label": "Individual acting on a court ruling",
+        "cells": ["Liable", "Excluded", "Excluded"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

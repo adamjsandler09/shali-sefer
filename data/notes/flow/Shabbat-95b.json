@@ -1,0 +1,37 @@
+{
+  "ref": "Shabbat 95b",
+  "summary": "Rava answers Abaye: Rabbi Shimon treats a perforated pot as detached for most laws, and the exception is for seeds, whose purity the Torah widened. A teaching about a root opposite a hole leads to Rava's five stages of holes in an earthenware vessel and how each stage affects what impurity or use it keeps. The amud ends with a contradiction between two sizes of hole, continuing on 96a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לכל מילי רבי שמעון כתלוש משוי ליה",
+      "en": "Rava answers Abaye that Rabbi Shimon treats a perforated pot as detached for all matters, and impurity of seeds is different since the Torah widened the purity of seeds, shown by the repeated words 'sowing seed that is sown'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שורש כנגד נקב מה לי אמר רבי שמעון",
+      "en": "An elder asks Rabbi Zeira about a root opposite a hole; he is silent at first and later says Rabbi Shimon agrees that a hole big enough to purify the pot also counts as attached, which the elder says makes the first question pointless.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ומודה רבי שמעון שאם ניקב למטה מרביעית",
+      "en": "Abaye reads Rabbi Zeira as saying Rabbi Shimon agrees that a pot pierced below a quarter-log level is no longer a vessel, so its plants are attached.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "חמש מדות בכלי חרס",
+      "en": "Rava gives five hole sizes in earthenware: a seeping hole removes shard impurity, a hole letting liquid in removes use for red heifer water, a small root's hole removes use for seeds, an olive's size removes use for olives, and a pomegranate's size ends all impurity.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שמעתי כלי חרס שיעורו כמוציא רימון",
+      "en": "Rav Asi says earthenware's measure is a pomegranate, and Rava says that is only for a vessel with a sealed cover, then notes Rava himself said such a vessel stays impure until most is broken, and begins to reconcile the two, continuing on 96a.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": null
+}

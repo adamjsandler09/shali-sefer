@@ -1,0 +1,47 @@
+{
+  "ref": "Shabbat 96a",
+  "summary": "The Gemara finishes the dispute on how big a hole removes an earthenware vessel's impurity, then ends the perek on carrying and begins a new one on throwing. The new Mishnah says one who throws between a private and public domain is liable, and Rabbi Akiva also holds liable one who throws between two private domains across a public one, and it explains passing versus throwing from balconies and wagons based on the Tabernacle's Levites.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הא ברברבי, והא בזוטרי",
+      "en": "The two statements about a pomegranate and about most being broken refer to large and small vessels; Rav Asi says earthenware is measured by a hole through which liquid enters, and the smaller seeping measure matters only for shards.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פליגי בה תרי אמוראי במערבא",
+      "en": "Ulla says two Sages in the West differ, one saying a pomegranate-sized hole and one a small root's size; Rabbi Eliezer's tradition places the measure at an olive, after which a vessel is like dung vessels, which cannot become impure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזורק מרשות היחיד לרשות הרבים, מרשות הרבים לרשות היחיד — חייב",
+      "en": "New perek, Mishnah: one who throws from private to public domain or public to private is liable; if throwing from one private domain to another across the public domain, Rabbi Akiva holds liable and the Rabbis exempt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שתי גזוזטראות זו כנגד זו ברשות הרבים",
+      "en": "Two balconies opposite each other across the public domain: passing or throwing between them is exempt; on the same side, passing is liable but throwing is exempt, since passing was the Levites' practice.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שתי עגלות זו אחר זו ברשות הרבים, מושיטין הקרשים",
+      "en": "In the Tabernacle the Levites passed the beams between two wagons in the public domain but did not throw them, so passing is forbidden and throwing is not.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "Throwing between two private domains across a public one",
+    "cols": ["Rabbi Akiva", "The Rabbis"],
+    "rows": [
+      {
+        "label": "Throw from private to private across a public domain",
+        "cells": ["Liable", "Exempt"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

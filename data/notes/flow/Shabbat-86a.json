@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 86a",
+  "summary": "The amud finishes a point about planting mixed species in a square bed, then a Mishnah gives four laws hinted at in verses: a woman who discharges semen on the third day, washing a circumcision on the third day, the scarlet thread on the scapegoat, and oil on Yom Kippur. The Gemara spends the rest of the amud on the semen law, tied to the three days of separation before Sinai, and continues into 86b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "לאקולי בה קולא אחרינא, להתיר ראש תור היוצא הימנה",
+      "en": "Rav Ashi explains that the baraita's phrase 'a square board' is not the only way to mark off different species; it comes to teach a different leniency, that a triangular plot sticking out of the bed into another field is allowed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנין לפולטת שכבת זרע ביום השלישי שתהא טמאה",
+      "en": "Mishnah: a woman who discharges semen on the third day after relations is still impure, from 'be ready for three days'. A circumcision may be washed on Shabbat on the third day, from 'on the third day, when they were in pain'. A scarlet thread is tied on the scapegoat, from 'if your sins be like scarlet'. Oil is like drinking on Yom Kippur, from 'like oil into his bones'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רישא דלא כרבי אלעזר בן עזריה, סיפא כרבי אלעזר בן עזריה",
+      "en": "The Gemara asks whether the Mishnah's first clause goes against Rabbi Elazar ben Azarya while its later clause follows him, since he holds the woman pure; it answers that either the first clause is read 'pure' and all follows him, or the Mishnah reflects two different Tannaim.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "פולטת שכבת זרע ביום השלישי טהורה, דברי רבי אלעזר בן עזריה",
+      "en": "A baraita gives the dispute: Rabbi Elazar ben Azarya says the woman is pure on the third day; Rabbi Yishmael counts by twelve-hour periods (four, five or six); Rabbi Akiva says it is always five periods, and if the first is partly gone, part of a sixth is added.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אלא רבי עקיבא כמאן",
+      "en": "Rav Pappa notes that Rabbi Elazar ben Azarya fits the Rabbis (Moses ordered separation on the fifth day of the week) and Rabbi Yishmael fits Rabbi Yosei (the fourth day); whom does Rabbi Akiva follow?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "לעולם כרבי יוסי, כדאמר רב אדא בר אהבה",
+      "en": "Rabbi Akiva follows Rabbi Yosei, on the basis of Rav Adda bar Ahava: Moses went up early in the morning and came down early in the morning, so the separation lasted five full periods.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "מקיש ירידה לעלייה",
+      "en": "The proof: 'Moses rose early in the morning and went up' shows the ascent, and the verse 'go down and come up' compares descent to ascent, so he came down early as well.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "למה ליה למימרא להו, והא אמר רב הונא",
+      "en": "The Gemara asks why Moses had to tell them in the morning, since Rav Huna says Jews are holy and do not have relations by day.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אם היה בית אפל — מותר",
+      "en": "Rava answers that in a dark house relations are permitted by day, and a Torah scholar may darken the room with his cloak, so the warning was needed even in daytime.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "How long until semen discharged by a woman is not impure",
+    "cols": ["Rabbi Elazar ben Azarya", "Rabbi Yishmael", "Rabbi Akiva"],
+    "rows": [
+      {
+        "label": "Third day after relations",
+        "cells": ["Pure", "Impure, counted by days", "Counted by periods"]
+      },
+      {
+        "label": "Count",
+        "cells": ["Days only", "Four, five or six periods", "Always five periods"]
+      },
+      {
+        "label": "Matching view on Moses' separation order",
+        "cells": ["The Rabbis (fifth day)", "Rabbi Yosei (fourth day)", "Rabbi Yosei (via Moses' early descent)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

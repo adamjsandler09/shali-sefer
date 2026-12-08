@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 86b",
+  "summary": "Continuing the discussion of the three days of separation before Sinai, the Gemara asks about people who were still waiting for sunset after immersion, why the Torah wasn't given at twilight or earlier, and how long semen stays impure. It then turns to the date of the Ten Commandments, where Rabbi Yosei and the Sages agree on Rosh Chodesh and Shabbat and differ on which day of the week the month began; the discussion continues into 87a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והא טבולי יום נינהו",
+      "en": "The Gemara objects that some of the people had immersed that day and so were still impure until sunset; Abaye bar Ravin and Rav Chanina bar Avin say the Torah was given to such people, but Mareimar clarifies to Ravina that he meant it was only fit to be given so, since in fact the people were pure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליטבלו ביני שימשי, וליקבלו תורה ביני שימשי",
+      "en": "Why not immerse at twilight and receive the Torah at twilight? Rabbi Yitzchak answers from 'I did not speak in secret', meaning the Torah was given by day, not under cover of night.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליטבלו בצפרא דשבתא, וליקבלו תורה בצפרא דשבתא",
+      "en": "Why not immerse on Shabbat morning and receive the Torah then? Rabbi Yitzchak replies that it should not happen that some go to receive the Torah while others go to immerse.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "זו דברי רבי ישמעאל ורבי עקיבא, אבל חכמים אומרים",
+      "en": "Rabbi Yochanan says the earlier counts are those of Rabbi Yishmael and Rabbi Akiva, while the Sages require six full twelve-hour periods. Rav Chisda adds that this dispute is about semen that left a woman; semen that left a man stays impure as long as it is moist.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב ששת",
+      "en": "Rav Sheshet objects from a baraita that 'semen' excludes foul semen, which seems to say moist semen from a man goes foul too; the Gemara replies that the baraita speaks of semen that left a woman.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "שכבת זרע של ישראל במעי גויה מהו",
+      "en": "Rav Pappa asks whether a Jew's semen goes foul quickly inside a gentile woman, and then inside an animal; the questions are left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בששי בחדש ניתנו עשרת הדברות לישראל",
+      "en": "A baraita says the Ten Commandments were given on the sixth of Sivan, while Rabbi Yosei says the seventh.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דכולי עלמא בראש חדש אתו למדבר סיני",
+      "en": "Rava says all agree Israel reached Sinai on Rosh Chodesh (from the word 'this day' as in 'this month') and that the Torah was given on Shabbat (from 'remember', as in 'remember this day'); the dispute is only which weekday the month began.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "רבי יוסי סבר — בחד בשבא איקבע ירחא",
+      "en": "Rabbi Yosei holds Rosh Chodesh fell on Sunday and God said nothing that day because of the people's weariness; on Monday He said 'you shall be to Me a kingdom of priests'.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Date of the giving of the Ten Commandments",
+    "cols": ["Tanna Kamma (the Sages)", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "Date of the giving",
+        "cells": ["Sixth of Sivan", "Seventh of Sivan"]
+      },
+      {
+        "label": "Rosh Chodesh Sivan fell on",
+        "cells": ["Not stated yet on this amud", "Sunday"]
+      },
+      {
+        "label": "Agreed by both",
+        "cells": ["Israel reached Sinai on Rosh Chodesh; Torah given on Shabbat", "Same"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

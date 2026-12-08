@@ -1,0 +1,83 @@
+{
+  "ref": "Shabbat 94b",
+  "summary": "The amud finishes Rabbi Shimon's view on carrying out a corpse, with a story about moving a corpse to a karmelit. It also discusses a related dispute about plucking leprosy hairs and half-olive measures. A new Mishnah on cutting nails, hair and beauty practices follows, with Rabbi Eliezer liable and the Sages forbidding by decree; it ends with the reasons for the beauty cases, continuing on 95a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ומודה רבי שמעון במר לחפור בו וספר תורה לקרות בו",
+      "en": "Rava says Rabbi Shimon agrees that carrying a hoe to dig or a Torah scroll to read is liable, since in his view labor needed for its own sake is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גדול כבוד הבריות שדוחה את לא תעשה שבתורה",
+      "en": "Rav Nachman bar Yitzchak permitted moving a corpse to a karmelit, saying that only a rabbinic prohibition applies and human dignity overrides a Torah prohibition.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אחת משלש — רב נחמן אמר חייב, רב ששת אמר פטור",
+      "en": "One who plucks a white hair from a leprous sign, with two hairs enough to render it impure: if one of three, Rav Nachman holds him liable because his act helps, and Rav Sheshet exempt because the impurity remains.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הא חצי זית — פטור, והתניא",
+      "en": "Rav Sheshet supports his view from half an olive-bulk of a corpse, where the Mishnah exempts but a baraita makes liable; he distinguishes carrying half from an olive-bulk and from one and a half, while Rav Nachman says both are liable except half taken from a large corpse.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הנוטל צפרניו זו בזו, או בשיניו",
+      "en": "Mishnah: one who removes nails with each other or teeth, or his hair, mustache or beard, or a woman who braids, applies eye shadow or blush, is liable according to Rabbi Eliezer, while the Sages only prohibit as a decree.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת ביד, אבל בכלי — חייב",
+      "en": "Rabbi Elazar says the dispute is when done by hand and for oneself; with a tool all agree he is liable, and for another person all agree he is exempt.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הנוטל מלא פי הזוג — חייב",
+      "en": "A baraita says plucking enough hair to fill the scissors' opening is liable, which means two hairs; Rabbi Eliezer says one, and all agree one is liable for plucking white hairs from black, which is forbidden to men even on weekdays.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "צפורן שפירש רובה, וציצין שפרשו רובן, ביד — מותר",
+      "en": "Rabbi Shimon ben Elazar: when most of a nail or skin shred is already detached, removing it by hand is permitted and with a tool exempt but forbidden; Rav Yehuda says the halakha follows him, and Rabbi Yochanan adds it is when it pains him.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "גודלת, כוחלת ופוקסת משום מאי מחייבא",
+      "en": "Rabbi Yosei bar Chanina says braiding is weaving, eye shadow is writing and blush is spinning; the Rabbis ask how those are the usual manner of those labors, and Rabbi Abbahu begins to give the explanation he heard from Rabbi Yosei, continuing on 95a.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Personal grooming on Shabbat",
+    "cols": ["Rabbi Eliezer", "The Sages"],
+    "rows": [
+      {
+        "label": "Removing nails with each other or teeth",
+        "cells": ["Liable (Torah law)", "Forbidden by rabbinic decree"]
+      },
+      {
+        "label": "Hair, mustache or beard",
+        "cells": ["Liable", "Forbidden by decree"]
+      },
+      {
+        "label": "Braiding, eye shadow, blush",
+        "cells": ["Liable", "Forbidden by decree"]
+      },
+      {
+        "label": "Done with a tool",
+        "cells": ["Liable", "Liable (Rabbi Elazar)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

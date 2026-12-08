@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 97a",
+  "summary": "The Gemara finishes Rabbi Akiva's reveals about Zelophehad and Aaron and Rabbi Yehuda ben Beteira's rebuke, with teachings on Moses' leprosy. It then asks what Rabbi Akiva and the Rabbis dispute about throwing through a public domain between two private ones, tying it to whether an object in the air is treated as at rest. It ends with the three-handbreadth rule and a related case of a private domain between two public ones, continuing on 97b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "גזירה שוה לא גמר",
+      "en": "Rabbi Yehuda ben Beteira did not learn Rabbi Akiva's verbal analogy, and on his view Zelophehad was among those who presumed to climb the mountain; Rabbi Akiva also taught that Aaron was struck with leprosy, and Rabbi Yehuda ben Beteira gives the same rebuke, answered with a baraita that Aaron 'turned' from his own leprosy.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "החושד בכשרים — לוקה בגופו",
+      "en": "Reish Lakish: one who suspects the innocent is afflicted in his body, as Moses doubted that Israel would believe and was struck with leprosy on his hand; Rava adds that God's good attribute works faster than punishment, as the leprosy left the hand before it was taken out.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ויבלע מטה אהרן את מטתם",
+      "en": "Rabbi Elazar says Aaron's staff swallowing the others was a miracle within a miracle.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למטה מעשרה פליגי, ובהא פליגי",
+      "en": "Rabba asks whether Rabbi Akiva and the Rabbis differ about an object below ten handbreadths, where Akiva treats it as at rest in the air, or above ten, where Akiva learns throwing from passing; Rav Chisda's question is settled by Rav Hamnuna from the phrase 'the public domain itself'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ופליגא דרבי אלעזר. דאמר רבי אלעזר",
+      "en": "This conclusion goes against Rabbi Elazar, who says Rabbi Akiva holds liable even above ten, and against Rav Chilkiya bar Tovi, who holds that within three all agree liable, above ten all agree exempt, and the dispute is between three and ten.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "בתוך שלשה — דברי הכל חייב, למעלה מעשרה",
+      "en": "A baraita supports Rav Chilkiya: within three all are liable, above ten it is only a decree and permitted if both domains are his, and between three and ten Rabbi Akiva makes liable and the Sages exempt.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מנא הא מילתא דאמור רבנן: כל פחות משלשה — כלבוד דמי",
+      "en": "Where does the rule that less than three handbreadths is as joined come from? The reason of uneven ground is rejected, since three should then also count, and the sukka wall reason fails above, so it is a halakha received from Moses at Sinai.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מרשות הרבים לרשות הרבים ורשות היחיד באמצע — רבי מחייב",
+      "en": "A baraita on throwing from one public domain to another across a private one: Rabbi holds liable and the Rabbis exempt; Rav and Shmuel say Rabbi only means a roofed private domain, and Shmuel says Rabbi holds liable twice, for carrying in and out; Rav Chana is troubled, continuing on 97b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Throwing across a public domain between two private domains",
+    "cols": ["Rabbi Akiva", "The Rabbis"],
+    "rows": [
+      {
+        "label": "Within three handbreadths of the ground",
+        "cells": ["Liable", "Liable"]
+      },
+      {
+        "label": "Between three and ten handbreadths",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "Above ten handbreadths",
+        "cells": ["Exempt by Torah law (Rav Chilkiya)", "Exempt"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 97b",
+  "summary": "Rav Chana questions Shmuel's view that Rabbi held one liable for two acts, since Rabbi seems to say only primary labors count. Rav Yosef says that view is really Rabbi Yehuda's, and the Gemara asks whether Rabbi Yehuda held one liable for a derivative together with its primary and what the dispute with the Rabbis depends on. It closes with questions on a thrower whose intended and actual distance differ, and a new baraita on throwing between two public domains, continuing on 98a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "למימרא דמחייב רבי אתולדה במקום אב",
+      "en": "Rav Chana is troubled that Rabbi would hold one liable for a derivative (carrying in) done with a primary (carrying out), when Rabbi himself teaches that the Torah fixes thirty-nine primary labors.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אנן אדרבי יהודה מתנינן — ולא קשיא לן",
+      "en": "Rav Yosef says Shmuel's statement was about Rabbi Yehuda, not Rabbi Yehuda HaNasi, so there is no difficulty.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "מרשות היחיד לרשות הרבים ועבר ארבע אמות ברשות הרבים",
+      "en": "A baraita says that one who throws from a private domain into the public domain and the object travels four cubits there is liable according to Rabbi Yehuda and exempt according to the Rabbis; Shmuel says Rabbi Yehuda holds him liable twice, once for carrying out and once for carrying four cubits.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ממאי? דילמא לעולם אימא לך רבי יהודה חדא הוא דמחייב",
+      "en": "The Gemara asks whether it could be that Rabbi Yehuda holds him liable once and the Rabbis exempt entirely, in a case where he intended the object to rest as soon as it left; they would differ over whether an object in the air counts as at rest.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "רבי יהודה מוסיף אף השובט והמדקדק",
+      "en": "A baraita says Rabbi Yehuda adds lining up the warp and beating the weft to the primary labors, which the Rabbis count as derivatives of stretching and weaving; this might show he holds liable for both together.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "דילמא לעולם דעבדה להא לחודה והא לחודה",
+      "en": "Rejected: they could be done separately, with Rabbi Yehuda counting them as primaries and the Rabbis as derivatives; the word 'adds' supports this, and Rabba and Rav Yosef both say Rabbi Yehuda held only one liability.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "אי להכא קבעי לה — להכא לא קבעי לה",
+      "en": "Ravina asks how one could be liable for both if he wanted the object to land only in one place; Rav Ashi answers it is a case where he says it may come to rest wherever it will.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "נתכוון לזרוק ארבע וזרק שמנה — מהו",
+      "en": "If one intended eight cubits and threw four, he is liable, like writing the letters shem of Shimon; if he meant four and threw eight, the question whether he is liable is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזורק מרשות הרבים לרשות הרבים ורשות היחיד באמצע",
+      "en": "A baraita begins on one who throws between two public domains across a private one, liable if four cubits in total, continuing on 98a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Throwing from a private domain into the public domain, four cubits",
+    "cols": ["Rabbi Yehuda", "The Rabbis"],
+    "rows": [
+      {
+        "label": "Throw out of a private domain, travels four cubits",
+        "cells": ["Liable", "Exempt"]
+      },
+      {
+        "label": "Number of liabilities (Shmuel's reading)",
+        "cells": ["Two: carrying out and four cubits", "Exempt for the four cubits"]
+      },
+      {
+        "label": "Lining up and beating the weave",
+        "cells": ["Additional primary labors", "Derivatives of existing labors"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

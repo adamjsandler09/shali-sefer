@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 90b",
+  "summary": "The amud completes the Mishnah on measures for seeds and locusts, then explains the unusual locust used as a talisman and why a child may or may not be given a non-kosher locust. It ends the perek and begins the tenth perek: one who stores an item for a purpose is liable for carrying out even a small amount, and the Gemara asks why the Mishnah says 'stores'.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "זרע קישואין — שנים. זרע דילועין — שנים",
+      "en": "The Mishnah continues: cucumber, squash and Egyptian bean seeds need two; a live kosher locust any amount, a dead one a fig's bulk; the tzipporet keramim any amount, for medicine; Rabbi Yehuda adds a live non-kosher locust, which one keeps for a child to play with.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "זבל וחול הדק — כדי לזבל קלח של כרוב",
+      "en": "A Mishnah that sets a smaller measure for compost, enough for one plant, seems to contradict the larger seed measure; Rav Pappa says the smaller measure is for a seed already planted, while a loose seed is not worth carrying.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "המוציא גרעינין, אם לנטיעה — שתים",
+      "en": "A baraita sets measures for date pits by purpose: two for planting, one for animal feed, an egg's worth for fuel, and two or five for counting, and for horse and cow hairs used in traps, a pig's bristle, and palm fibers.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי ציפורת כרמים",
+      "en": "What is the tzipporet keramim? Rav says it is a particular locust, and Abaye says it is found in a palm with one vine and used as a talisman: one eats its right half, hangs the left in a sealed copper tube, and then eats the second half or forgets his learning.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ותנא קמא סבר לא. מאי טעמא",
+      "en": "Why does the first Tanna disagree with Rabbi Yehuda about the non-kosher locust? He fears the child might eat it, but the Gemara notes the same would apply to kosher locusts, so the real concern is that it may die and be eaten, which Rabbi Yehuda dismisses.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "המצניע לזרע ולדוגמא ולרפואה והוציאו בשבת",
+      "en": "New perek, Mishnah: one who stores seed, a sample, or medicine and carries it out on Shabbat is liable for any amount, while anyone else is liable only for the full measure, and one who stored it, carried it out and brought it back is liable only for the full measure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למה ליה למיתני המצניע",
+      "en": "Why does the Mishnah say 'one who stores'; Abaye answers it is a case where he stored it and forgot why, and now carries it out with no specific purpose.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Carrying out a live non-kosher locust",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      {
+        "label": "Liable for carrying out any amount",
+        "cells": ["No", "Yes, people keep it for a child"]
+      },
+      {
+        "label": "Reason",
+        "cells": ["Child may eat it once it dies", "A child would mourn it, not eat it"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

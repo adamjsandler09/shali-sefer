@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 89b",
+  "summary": "The amud ends the names of the desert of Sinai, then turns to the Mishnah's verse about the scarlet thread ('your sins like scarlet') and teaches how God will tell Israel to go to the Patriarchs, who fail to defend them until Isaac does. It then returns to the laws of Shabbat with a new Mishnah on the measures for carrying out wood, spices, dyes and detergents, and a contradiction about spices that Chizkiya begins to resolve, continuing on 90a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מדבר סיני — שירדה שנאה לאומות העולם עליו",
+      "en": "The list of the desert's names ends with Sinai, where hatred came down on the nations, and Rabbi Abbahu holds that Sinai is the true name and Horeb comes from the destruction that fell on the nations.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כשנים? כשני מיבעי ליה",
+      "en": "On the Mishnah's verse 'like scarlet', the Gemara asks why the word is plural; Rabbi Yitzchak says it means even if the sins are as many as the years since Creation.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לכו נא אצל אבותיכם ויוכיחו אתכם",
+      "en": "Rava reads 'let us reason together' as God telling Israel in the future to go to the Patriarchs, and they reply that none of them asked mercy for them, so they depend on God, who answers that their sins will turn white.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לעתיד לבא יאמר לו הקדוש ברוך הוא לאברהם",
+      "en": "Rabbi Yonatan: God will tell Abraham and Jacob that their children sinned and each says let them be erased, but Isaac replies that they are God's children too, since God called them 'My firstborn' when they said 'we will do'.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "דל עשרין דלא ענשת עלייהו",
+      "en": "Isaac argues that a person lives seventy years, less the first twenty, half for nights and part for prayer, eating and the bathroom, leaving twelve and a half; he offers to share the burden, and when Israel praises him he tells them to praise God.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ראוי היה יעקב אבינו לירד למצרים בשלשלאות של ברזל",
+      "en": "Rabbi Yochanan: Jacob deserved to go down to Egypt in iron chains, but his merit brought him down with bonds of love.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוציא עצים — כדי לבשל ביצה קלה",
+      "en": "Mishnah: carrying out wood is measured by enough to cook an easily cooked egg; spices by enough to season such an egg (and they combine); dyes and detergents by enough for a small garment, while Rabbi Yehuda says enough to remove a stain.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "תנינא חדא זימנא",
+      "en": "The Gemara asks why the wood measure is repeated, since a similar measure for reeds was already taught; it answers that the earlier case was wood fit only for fuel, but wood could otherwise be fit for a key's tooth with a smaller measure.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "תבלין, שנים ושלשה שמות ממין אחד",
+      "en": "A Mishnah elsewhere says various spices combine to make a measure, which seems to contradict the idea that spice measures are tied to an egg; Chizkiya begins to answer.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

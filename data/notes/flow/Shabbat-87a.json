@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 87a",
+  "summary": "The Gemara finishes laying out how Rabbi Yosei and the Sages date the days before Sinai, then objects from the verse 'today and tomorrow' and answers that Moses added a day on his own, one of three things he did that God agreed with. A string of verses and baraitot is tested against each side, and the amud ends by asking what 'the sixth day' counts from, continuing into 87b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ורבנן סברי — בתרי בשבא איקבע ירחא",
+      "en": "The Sages hold Rosh Chodesh was on Monday, so everything falls one day later than in Rabbi Yosei's order: God speaks of the kingdom of priests on Tuesday, the boundaries on Wednesday, and the separation of husbands and wives begins on Thursday.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וקדשתם היום ומחר",
+      "en": "The verse 'sanctify them today and tomorrow' implies only two days of separation, which contradicts Rabbi Yosei's three days.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "שלשה דברים עשה משה מדעתו, והסכים הקדוש ברוך הוא עמו",
+      "en": "Rabbi Yosei answers that Moses added a day on his own, one of three things he did on his own with God's agreement; the other two are separating from his wife and breaking the tablets.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "היום כמחר. מה למחר לילו עמו, אף היום לילו עמו",
+      "en": "Moses reasoned that 'today' is like 'tomorrow', so the night before each needs separation too; since the night of that day had passed, he added a day, and God agreed by not resting the Presence until Shabbat morning.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ומה ישראל שלא דברה שכינה עמהן אלא שעה אחת",
+      "en": "Moses separated from his wife by a kal vachomer: if Israel, with whom the Presence spoke once at a set time, had to separate, how much more he, who is spoken to constantly; God agreed by telling Israel 'return to your tents' but telling him 'stand here with Me'.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "ומה פסח שהוא אחד מתרי״ג מצות",
+      "en": "Moses broke the tablets by a kal vachomer from the Pesach offering, where the Torah bars an apostate from eating; God agreed, shown by 'which you broke', which Reish Lakish read as 'yasher kochacha', well done.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והיו נכנים ליום השלישי",
+      "en": "The verse 'be ready for the third day' is a challenge to Rabbi Yosei, but it is answered with the added day; a baraita that 'third' means the third of the month and of the week is a challenge to the Sages, answered by saying it follows Rabbi Yosei.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מה אמר לו הקדוש ברוך הוא למשה, ומה אמר להם משה לישראל",
+      "en": "The verses about Moses reporting the people's words to God do not say what was said; Rabbi Yosei bar Yehuda says it was the command to set boundaries, while Rabbi says Moses explained first the punishment then the reward, or the reverse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ששי בחודש, ששי בשבת, קשיא לרבנן",
+      "en": "A baraita says the sixth was the sixth of the month and of the week, which fits Rabbi Yosei, so the Gemara asks what the Sages count the sixth from; Rava begins to answer, 'from their encampment', continuing on 87b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Weekday of Rosh Chodesh Sivan and the days before Sinai",
+    "cols": ["Rabbi Yosei", "The Sages"],
+    "rows": [
+      {
+        "label": "Rosh Chodesh Sivan",
+        "cells": ["Sunday", "Monday"]
+      },
+      {
+        "label": "God speaks of the kingdom of priests",
+        "cells": ["Monday", "Tuesday"]
+      },
+      {
+        "label": "Boundaries around the mountain",
+        "cells": ["Tuesday", "Wednesday"]
+      },
+      {
+        "label": "Husbands and wives separate",
+        "cells": ["Wednesday (three days)", "Thursday (two days)"]
+      },
+      {
+        "label": "Torah given",
+        "cells": ["Seventh of Sivan", "Sixth of Sivan"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

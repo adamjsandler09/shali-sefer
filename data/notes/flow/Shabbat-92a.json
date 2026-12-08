@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 92a",
+  "summary": "The Gemara finishes the objection about the stolen purse, then notes that Abaye and Rava disagree on a vessel as a unit, as Chizkiya and Rabbi Yochanan did, though their statements seem to swap. A new Mishnah lists ways of carrying out that are liable (hand, lap, shoulders) and ways that are exempt (backhanded, foot, mouth), and the Gemara traces carrying above ten handbreadths to the Levites' loads and discusses carrying on the head, continuing on 92b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בנסכא. וכיון דאיכא שנצין",
+      "en": "The Gemara answers the seam objection by saying the case is of metal bars, and the lace objection by saying the purse has no laces, or that they are wound around it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וכן אמר רבא: לא שנו אלא בקופה מלאה קישואין ודלועין",
+      "en": "Rava holds like Chizkiya (mustard seed in a basket is liable, so a vessel does not make a unit) and Abaye like Rabbi Yochanan, though each seems to contradict his own statement elsewhere.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "המוציא פירות לרשות הרבים, אביי אמר: ביד — חייב, בכלי — פטור",
+      "en": "Abaye and Rava also differ on carrying fruit out in the hand or in a vessel, with Abaye saying hand liable, vessel exempt, and Rava the opposite, which contradicts their positions above; the Gemara says to reverse the two.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "פשט בעל הבית את ידו לחוץ, ונטל העני מתוכה",
+      "en": "A Mishnah where a poor person takes from a homeowner's outstretched hand, with both exempt, seems against saying that carrying in the hand is liable; the Gemara answers that there the hand was above three handbreadths, here below.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המוציא, בין בימינו בין בשמאלו, בתוך חיקו או על כתיפיו — חייב",
+      "en": "Mishnah: carrying out in the right or left hand, lap or shoulders makes one liable, as the sons of Kehat carried; carrying backhanded, with the foot, mouth, elbow, hair, a belt turned downward and similar ways is exempt, as it is not the way people carry.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומשא בני קהת מנלן",
+      "en": "Rabbi Elazar says one who carries above ten handbreadths is liable, since the sons of Kehat carried that way; the Gemara asks how we know, and derives from the altar being compared to the Tabernacle, whose boards were ten cubits, and from Moses spreading the covering, that the Levites were very tall, or alternatively from the Ark.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ותיבטל דעתו אצל כל אדם",
+      "en": "Rav says in Rabbi Chiya's name that one who carries on his head is liable because the people of Hotzal do so; the Gemara objects that this is not the majority, and finally reads the statement as exempt, since the people of Hotzal are canceled by all others.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}
