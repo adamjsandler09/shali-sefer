@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 105b",
+  "summary": "The amud finishes the tearing case and learns the Mishnah's rule that one who tears or destroys on Shabbat is exempt, then reconciles it with a baraita through the cases of one's own dead, a scholar, an upright person, and the dispute of Rabbi Yehuda and Rabbi Shimon on labor not needed for its own sake. It adds the warning against tearing in anger and teachings on mourning scholars, ending as Rabbi Chiyya bar Abba cites Rabbi Yochanan about brothers, continuing into 106a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דעבדה כי כיסתא",
+      "en": "Tearing in order to sew occurs when a pocket-like bulge blocks the sewing, so one tears it and tucks it under the seam.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הקורע בחמתו ועל מתו, וכל המקלקלין — פטורין",
+      "en": "Mishnah: one who tears in anger or over his dead, and anyone who destroys, is exempt, though one who destroys in order to repair is liable by the same measure; a double sit measures whitening, combing, dyeing or spinning, and one sit measures weaving.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הקורע בחמתו ובאבלו ועל מתו — חייב",
+      "en": "A baraita says one who tears over his dead is liable yet has fulfilled the obligation of tearing, answered by saying the baraita speaks of his own dead and the Mishnah of someone else's.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ואי חכם הוא — חיובי מיחייב",
+      "en": "For a Torah scholar, an upright person, or one present at death, everyone must tear; the answer is that the Mishnah speaks of a person who is none of these.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "חמתו אחמתו קשיא",
+      "en": "The two rulings on tearing in anger remain: Rabbi Yehuda, who makes one liable for labor not needed for its own sake, versus Rabbi Shimon, who exempts.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אימר דשמעת ליה לרבי יהודה במתקן",
+      "en": "Rabbi Yehuda is liable only for constructive acts; Rabbi Avin says tearing in anger is constructive since it calms him, but the Gemara asks whether it is even permitted, citing the warning that one who tears or breaks in anger is like an idol worshipper.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "דקא עביד למירמא אימתא אאינשי ביתיה",
+      "en": "The Mishnah's case is one who tears to frighten his household while in control, as Rav Yehuda, Rav Acha bar Yaakov, Rav Sheshet and Rabbi Abba did with small damage.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל המוריד דמעות על אדם כשר",
+      "en": "Bar Kappara: God counts the tears shed for an upright person and stores them; one lazy in eulogizing a Sage deserves to be buried alive, and does not live long.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איתיביה רבי חייא בר אבא לרבי יוחנן",
+      "en": "Rabbi Chiyya bar Abba objects with the Elders who lived many days after Joshua; Rabbi Yochanan says days but not years, and a blessing is read generously.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אחד מן האחין שמת",
+      "en": "Rabbi Chiyya bar Abba cites Rabbi Yochanan on one brother dying, and the saying continues into 106a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Labor not needed for its own sake",
+    "cols": ["Rabbi Yehuda", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Prohibited labor not needed for itself", "cells": ["Liable", "Exempt"] },
+      { "label": "Tearing in anger (as the Gemara reads it)", "cells": ["Liable (baraita)", "Exempt (Mishnah)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

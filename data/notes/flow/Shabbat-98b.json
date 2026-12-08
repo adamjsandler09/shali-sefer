@@ -1,0 +1,84 @@
+{
+  "ref": "Shabbat 98b",
+  "summary": "Shmuel completes the wagon discussion by saying the beams stood on narrow stakes. A baraita then records the dispute between Rabbi Yehuda and Rabbi Nechemya over whether the Tabernacle beams narrowed toward the top, and the Gemara tests each view against verses about the corner beams, the middle bar and the measurements of the curtains. It continues into 99a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר שמואל: ביתדות",
+      "en": "Shmuel: Rav spoke of the Tabernacle stakes placed before the beams were loaded; they were narrow, so the gaps exceeded three handbreadths and the area below stayed uncovered.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קרשים מלמטן עוביין אמה, ומלמעלן כלין והולכין עד כאצבע",
+      "en": "Baraita: Rabbi Yehuda says the beams were a cubit thick at the bottom and tapered to a fingerbreadth, learning from the word tamim linked to tamu; Rabbi Nechemya says they stayed a cubit thick, from the word yachdav.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והכתיב ״תמים״",
+      "en": "Each is challenged with the other's word: Rabbi Nechemya reads tamim as whole beams, not planks joined together, and Rabbi Yehuda reads yachdav as beams aligned and not set askew.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ולירכתי המשכן ימה תעשה ששה קרשים",
+      "en": "The corner beams fit well if the beams stayed a cubit thick, since each corner beam's width covers the thickness of its neighbor; for tapering beams one would stick out, answered by saying their width was also pared down like sloping hills.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "תנא: בנס היה עומד",
+      "en": "The middle bar of the Tabernacle ran through the beams on all sides and stood by a miracle.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "ארך היריעה האחת שמנה ועשרים באמה",
+      "en": "The linen curtains were twenty-eight cubits long over a ten-cubit roof, leaving nine on each side; by Rabbi Yehuda this exposes the cubit of the sockets, by Rabbi Nechemya it exposes a cubit of the beams as well.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "שדי פותייהו לאורכה דמשכן",
+      "en": "Across the length of the Tabernacle the forty-cubit curtain width over a thirty-cubit roof leaves ten, which covers the sockets for Rabbi Yehuda but leaves the socket cubit exposed for Rabbi Nechemya.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ועשית יריעת עזים לאהל",
+      "en": "The thirty-cubit goat-hair curtains leave ten on each side of the roof; Rabbi Yehuda says this covers the socket cubit, Rabbi Nechemya says it leaves it exposed.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "והאמה מזה והאמה מזה בעדף",
+      "en": "A baraita on the extra cubit: it covers the cubit of the sockets (Rabbi Yehuda) or the cubit of the beams (Rabbi Nechemya); the width of forty-four cubits leaves twelve after the roof and the doubled sixth curtain.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "אלא לרבי נחמיה, מאי ״תסרח״",
+      "en": "The word 'shall hang' suits Rabbi Yehuda; the Gemara asks what it means for Rabbi Nechemya, and answers that it hangs longer than the others, as the school of Rabbi Yishmael compared the Tabernacle to a woman whose skirts trail behind her.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "חרוצים היו קרשים וחלולים היו אדנים",
+      "en": "The bottoms of the beams were grooved and the sockets hollow so that the beams could be set into them.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Shape of the Tabernacle beams",
+    "cols": ["Rabbi Yehuda", "Rabbi Nechemya"],
+    "rows": [
+      { "label": "Thickness at the top", "cells": ["Narrowed to a fingerbreadth", "Still a cubit thick"] },
+      { "label": "Source word", "cells": ["Tamim linked to tamu", "Yachdav"] },
+      { "label": "Meaning of the other word", "cells": ["Yachdav: aligned, not askew", "Tamim: whole beams, no planks"] },
+      { "label": "Goat-hair curtains and the socket cubit", "cells": ["Cover it", "Leave it exposed"] },
+      { "label": "Extra cubit of curtain", "cells": ["Covers the sockets", "Covers the beams"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

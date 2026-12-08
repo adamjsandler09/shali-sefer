@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 100b",
+  "summary": "Mareimar defends Rava's rule that an object near the ground must actually rest to create liability. A Mishnah on throwing into the sea or a shallow swamp that a public path crosses gets three explanations of why swamp is mentioned twice. A second Mishnah on throwing between sea, land and boats prompts a dispute over how one may draw seawater onto a boat on Shabbat, continuing into 101a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "לאו היינו מתניתין",
+      "en": "Ravina asks whether Rava's rule is not already the Mishnah, as Rabbi Yochanan said; Mareimar replies that a rolling object never settles, but one near the ground will, so Rava teaches it still needs to actually rest.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזורק בים ארבע אמות — פטור",
+      "en": "Mishnah: throwing four cubits into the sea is exempt, but in a swamp under ten handbreadths deep that a public path crosses it is liable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רקק רקק תרי זימני למה לי",
+      "en": "A Sage asks Rava why the word swamp appears twice, granting that the repeated word for passing teaches that passage under duress still counts as passage.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "חד בימות החמה וחד בימות הגשמים",
+      "en": "Rava: one is for summer, when people wade in to cool off, and one for winter, when they are muddy anyway.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אביי אמר: איצטריך",
+      "en": "Abaye: it covers both a swamp narrower and one at least four cubits wide, which people might circle; Rav Ashi: it covers one at least four handbreadths wide versus a narrower one people could step over, in line with his view on bridge beams.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הזורק מן הים ליבשה, ומן היבשה לים",
+      "en": "Mishnah: throwing between the sea and land or boats is exempt; tied boats allow carrying between them, untied ones do not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רב הונא אמר: מוציאין הימנה זיז כל שהוא וממלא",
+      "en": "Rav Huna says one draws seawater onto a boat by extending a projection of any size, while Rav Chisda and Rabba bar Rav Huna say one makes a four-by-four area first.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ואוירא מקום פטור הוא",
+      "en": "Rav Huna measures the karmelit from the sea floor, so the boat floats in exempt air and the projection is only a reminder; the others measure from the water's surface, which counts as solid, so a four-by-four area is needed.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "זימנין דליכא עשרה",
+      "en": "Rav Nachman asks that the water may be under ten deep; the answer is that a boat does not travel in such shallow water, as men with poles sound the depth ahead.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "שופכין דידיה היכי שדי להו",
+      "en": "Rav Nachman bar Yitzchak asks Rav Chiyya bar Avin where the one drawing water pours his waste water, who answers onto the side of the boat so it runs off, an act done indirectly that the Sages did not forbid in a karmelit.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Drawing seawater onto a boat on Shabbat",
+    "cols": ["Rav Huna", "Rav Chisda and Rabba bar Rav Huna"],
+    "rows": [
+      { "label": "What one must do", "cells": ["Extend a projection of any size", "Make a four-by-four area"] },
+      { "label": "Where the karmelit is measured from", "cells": ["The sea floor", "The surface of the water"] },
+      { "label": "Status of the boat", "cells": ["In exempt air", "Over a karmelit"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

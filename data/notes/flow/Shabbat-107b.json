@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 107b",
+  "summary": "The amud finishes the discussion of skin on the eight creeping animals, in which Rabbi Yochanan ben Nuri and the Rabbis are shown to agree for Shabbat, and learns a wound is something irreversible. It then asks who holds that killing other creatures is liable, setting Rabbi Eliezer against the Rabbis on lice, and assigns the exemption for trapping without need to Rabbi Shimon. It ends with cases of a fish drying out and a fetus pulled out, continuing into 108a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אדרבה, למה שמנו חכמים אין להם עור",
+      "en": "The baraita on skin that equates it with flesh is puzzling, and Abaye and Rava offer readings until Rav Adda bar Mattana says that for impurity the Rabbis hold the enumerated animals have no separate skin, so the dispute is only about impurity.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ואכתי, לענין שבת לא פליגי",
+      "en": "A baraita on wounding creeping animals with skins seems to dispute Rabbi Yochanan ben Nuri even for Shabbat; Rav Ashi says the first Tanna is Rabbi Yehuda, going by the texture of skin, and the Rabbis agree with Rabbi Yochanan for Shabbat.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מנין לחבורה שאינה חוזרת",
+      "en": "Levi asks Rabbi Yehuda HaNasi where it comes from that a wound is irreversible; the verse 'a leopard its spots' shows a wound, like a Cushite's skin, does not change back.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "ושאר שקצים כו׳. הא הורגן — חייב. מאן תנא",
+      "en": "Who holds that killing other creatures is liable? Rabbi Yirmeya: Rabbi Eliezer, who says killing a louse is like killing a camel; Rav Yosef objects that the Rabbis disagree only for lice, which do not procreate.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ושניהם לא למדוה אלא מאילים",
+      "en": "Both learn it from the Tabernacle's rams: Rabbi Eliezer says any creature whose life is taken, and the Rabbis any that procreates; Abaye objects that lice lay eggs, but Rav Yosef says lice eggs are a different species.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והרי פרעוש דפרה ורבה",
+      "en": "A flea does procreate, yet Rabbi Yehoshua exempts trapping one; Rav Ashi says that dispute is about trapping, while all agree killing is liable.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "הצדן לצורך חייב וכו׳. מאן תנא",
+      "en": "Who holds liability only for trapping with a need? Rav Yehuda in Rav's name: Rabbi Shimon, who exempts a labor not needed for its own sake.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המפיס מורסא בשבת, אם לעשות לה פה — חייב",
+      "en": "Some attach Rav's statement to the abscess and the snake rulings, where the purpose again decides liability and Rabbi Shimon is the Tanna.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "השולה דג מן הים, כיון שיבש בו כסלע — חייב",
+      "en": "Shmuel: one who takes a fish from the sea is liable once a sela-sized area has dried, between the fins per Rabbi Yose bar Avin, and Rav Ashi says forming mucus is enough.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הושיט ידו למעי בהמה ודלדל עובר שבמעיה — חייב",
+      "en": "Shmuel: pulling a fetus from an animal's womb is liable, which Rava explains as uprooting something from its place of growth, as with hops; Abaye then begins another case.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Killing creatures on Shabbat",
+    "cols": ["Rabbi Eliezer", "The Rabbis"],
+    "rows": [
+      { "label": "Killing a louse", "cells": ["Liable, like a camel", "Exempt, since lice do not procreate"] },
+      { "label": "Test learned from the Tabernacle's rams", "cells": ["Any creature whose life is taken", "Any creature that procreates"] },
+      { "label": "Other crawling things that procreate", "cells": ["Liable", "Liable (Rav Yosef)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

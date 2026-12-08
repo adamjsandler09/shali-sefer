@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 102a",
+  "summary": "A Mishnah on a thrower who realizes his error after the object leaves his hand, and the rule that a sin-offering requires a start and finish both unwitting, is puzzled over by Rav Kahana, Rava and Rav Ashi. Rabba and Rava then differ on a carry done two cubits unwittingly, two wittingly and two unwittingly, and the Gemara shows they speak of different cases. The amud ends with Rabba's ruling on throwing into a dog's mouth, ending this perek, and the next perek opens on 102b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הזורק, ונזכר מאחר שיצתה מידו, קלטה אחר",
+      "en": "Mishnah: one who throws, and remembers after the object leaves his hand, is exempt if another or a dog catches it or it burns; likewise for a throw meant to wound; all sin-offerings require a start and finish both unwitting.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הא נחה — חייב? והלא נזכר",
+      "en": "If the object landing makes him liable, why, since he remembered before it landed? Rav Kahana says the final clause deals with a bolt tied to a cord in his hand, which he could still pull back.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "לכתא ומתנא אוגדו בידו הוא",
+      "en": "The cord would mean no throw took place at all, and the wounding case is already in the Mishnah, so Rava says the rule speaks of carrying, where he holds it and can stop.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "והא ״זה הכלל״ דקתני, אזריקה קתני",
+      "en": "But the principle in the Mishnah appears to refer to the throw itself; Rava answers that the Mishnah teaches two cases, one of remembering after release and one of not remembering but the object being caught or burned.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "חסורי מחסרא, והכי קתני",
+      "en": "Rav Ashi: the Mishnah is missing text; if the object landed he is liable, provided he forgot again, while if he did not forget again he is exempt.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "שתי אמות בשוגג, שתי אמות במזיד, שתי אמות בשוגג",
+      "en": "If someone carries two cubits unwittingly, two wittingly, and two more unwittingly, Rabba says he is exempt and Rava says liable.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפילו לרבן גמליאל דאמר אין ידיעה לחצי שיעור",
+      "en": "Rabba: even Rabban Gamliel, who ignores awareness between half-measures, would exempt here, since the four cubits were completed intentionally, so he means carrying; Rava: even the Rabbis, who count awareness, agree where the outcome is out of his hands, so he means throwing.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "זרק ונחה בפי הכלב או בפי הכבשן — חייב",
+      "en": "Rabba: one who throws and the object lands in a dog's mouth or a furnace is liable, which the Mishnah's exemption does not contradict, since there he did not aim at that spot.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "יש אוכל אכילה אחת וחייב עליה ארבע חטאות",
+      "en": "Rav Beivai bar Abaye supports this from the single act of eating that brings four sin-offerings and a guilt-offering, with Rabbi Meir adding a fifth for carrying it out in the mouth on Shabbat.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "כיון דקא מיכוין — מחשבתו משויא ליה מקום",
+      "en": "Since he intended to carry it that way, his intention makes the mouth a valid place, and so too the dog's mouth when he aims at it.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Two cubits unwittingly, two wittingly, two unwittingly",
+    "cols": ["Rabba", "Rava"],
+    "rows": [
+      { "label": "Ruling on the carrier", "cells": ["Exempt", "Liable"] },
+      { "label": "Reason", "cells": ["Four cubits completed knowingly", "Outcome not in his hands"] },
+      { "label": "Case the Gemara assigns", "cells": ["Carrying in hand", "Throwing"] }
+    ],
+    "ruling": ["Gemara: no real dispute, different cases", "Gemara: no real dispute, different cases"]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ref": "Shabbat 101a",
+  "summary": "Rabbi Yehuda's baraita on carrying out of a boat into the sea is used to show that an indirect act in a karmelit is not forbidden. Rav Huna then limits carrying in narrow-bottomed Meishan boats, and Rav Nachman, Rav Yosef and Abaye argue over whether one may say gud achit, lower the partition, to treat an upper width as reaching the bottom. The amud ends as Rav Ashi explains why fish swimming through do not break a partition, continuing into 101b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עמוקה עשרה, ואין גבוהה עשרה",
+      "en": "Rabbi Yehuda in the baraita: for a boat ten deep but not ten above the water, one may carry from it into the sea but not from the sea into it.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ושמע מינה כחו בכרמלית לא גזרו",
+      "en": "Both directions involve a private domain and a karmelit, so the leniency must be that the object slides off the boat's edge by itself; this shows the Sages did not forbid an act done by one's force in a karmelit.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "הני ביציאתא דמישן אין מטלטלין בהן אלא בארבע",
+      "en": "Rav Huna: in Meishan boats that narrow at the bottom, one may carry only within four cubits, unless four handbreadths of width exist higher than the bottom three, or reeds fill the bottom.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולימא גוד אחית מחיצתא",
+      "en": "Rav Nachman objects: why not say gud achit, lowering the wide upper walls to the bottom, as Rabbi Yose bar Rabbi Yehuda does for a basket atop a stick?",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ולא שמיעא להו להא דאמר רב יהודה אמר רב",
+      "en": "Rav Yosef answers that Rabbi Yose's view is an individual one, since the Rabbis exempt that case.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "עמוד ברשות הרבים גבוה עשרה ורחב ארבעה, ואין בעיקרו ארבעה",
+      "en": "Abaye replies with another baraita: a column ten high with a narrow base but a wide top makes a thrower liable, so we do lower the partition.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "התם הויא לה מחיצה שהגדיים בוקעין בה",
+      "en": "The cases differ: the basket's lowered partition is one goats could pass through, so it is no partition, while the boat's is not.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "גבי ספינה נמי, הא איכא בקיעת דגים",
+      "en": "Rav Acha son of Rav Acha objects that fish pass through a boat's lowered partitions, and Rav Ashi says the passage of fish does not count as passage.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מחיצה תלויה מהו שתתיר בחורבה",
+      "en": "Rav Ashi supports this from Rabbi Tavla's question to Ravin, whether a hanging partition permits carrying in a ruin, and Ravin's answer, which begins here and finishes on 101b, that it permits only in water.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

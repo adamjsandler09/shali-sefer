@@ -1,0 +1,82 @@
+{
+  "ref": "Shabbat 108b",
+  "summary": "The Mishnah on brine closes with Rabbi Yosei's view, and the Gemara asks what he intended and learns from a baraita that he forbids all salt water except one prepared in an unusual order. It then covers strong brine, salting radishes and eggs, and Dead Sea water on Shabbat, leading to the rule on wine or saliva for the eyes and Shmuel's advice on eye care. It ends with sayings about touching one's body, continuing into 109a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אבל עושה הוא את מי המלח, וטובל בהן פתו",
+      "en": "Mishnah: one may not make brine, but may make salt water to dip bread in and add to cooked food; Rabbi Yosei says it is still brine, and the permitted kind is one where oil is put in first.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קאמר? אמר רב יהודה אמר שמואל",
+      "en": "Shmuel explains the Mishnah to mean that a large quantity of salt water is forbidden while a small quantity is permitted.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "רבי יוסי לאסור או להתיר",
+      "en": "Did Rabbi Yosei mean to permit or to forbid? Rav Yehuda says permit, but Rabba points to the Mishnah's closing 'the permitted kind', so Rabba and Rabbi Yochanan hold he forbids.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "וכי מפני שהללו מרובין והללו מועטין הללו אסורין והללו מותרין",
+      "en": "A baraita proves it: Rabbi Yosei says people would conclude that a large amount of work is forbidden and a small one permitted, so both are forbidden and only salt water with oil put in first is permitted.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אין עושין מי מלח עזין",
+      "en": "Rabbi Yehuda bar Chaviva: strong brine, in which an egg floats, may not be made; Abaye says this is two-thirds salt, and Rabbi Abbahu says it is for fish brine.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מולחין צנון וביצה בשבת",
+      "en": "Salting a radish or egg is forbidden, though Rav Chizkiya in Abaye's name permits the egg; Rav Nachman, after hearing that in the West they salt radishes during the week, stops salting but still dips in salt.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אתרוג צנון וביצה, אילמלא קליפתן החיצונה",
+      "en": "A citron, radish and egg are hard to digest, and only their outer layer lets them leave the body.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מעולם לא טבע גברא בימא דסדום",
+      "en": "Rav Dimi: no one has ever drowned in the Dead Sea; Rabbi Yirmeya's ruling to Ravin is that one may wash in its water on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מהו למימץ ולמיפתח",
+      "en": "Ravin asks about opening and shutting the eyes in the water; Rabbi Yirmeya cites wine in the eye forbidden and on the eye permitted, and fasting saliva forbidden even on the eye.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "שורה אדם קילורין מערב שבת ונותן על גב עיניו בשבת",
+      "en": "Mar Ukva for Shmuel: eye salves soaked before Shabbat may be placed on the eye; but when Mar Ukva opened and closed his eyes, Bar Liva'ei said Shmuel did not allow that, and Shmuel's own advice was a drop of cold water by morning and hot water for hands and feet at night.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יד לעין — תיקצץ",
+      "en": "Rabbi Mona adds that a hand touching the eye, nose, mouth, ear and other body parts should be cut off, a warning continuing into 109a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Preparing salt water on Shabbat",
+    "cols": ["Tanna Kamma", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Large quantity", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Small quantity", "cells": ["Permitted", "Forbidden"] },
+      { "label": "Permitted way", "cells": ["A small amount in the normal way", "Only if oil is put in first"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

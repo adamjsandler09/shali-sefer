@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 103a",
+  "summary": "The amud finishes the labor of building (drilling, hammering the anvil), then covers plowing, weeding, pruning and gathering, and the Mishnah on writing two letters, where the Gemara asks about writing with the left hand and about Rabbi Yose's and Rabbi Yehuda's reasons. It ends in the middle of a baraita that says one is liable for part of a labor, continuing into 103b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בשלמא לרב — מיחזי כמאן דחר חורתא לבניינא",
+      "en": "Rav can explain that drilling a hole is building, but for Shmuel drilling is not a finished act; the answer is a hole drilled with an iron nail left in it, which is finished.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לאתויי דחק קפיזא בקבא",
+      "en": "The principle that enduring work is liable includes carving a half-kav vessel from a block that could have held a whole kav.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "המכה בקורנס על הסדן כו׳. מאי קעביד",
+      "en": "What has one who strikes the anvil done that makes him liable?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שכן מרדדי טסי משכן עושין כן",
+      "en": "Rabba and Rav Yosef say he trains his hand, but the sons of Rachava object that learning a craft by watching would then be liable; Abaye and Rava say it matches those flattening metal plates for the Tabernacle, who struck the anvil to straighten the hammer handle.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "החורש כל שהוא, המנכש והמקרסם והמזרד כל שהוא — חייב",
+      "en": "Mishnah: plowing, weeding or pruning any amount is liable; gathering wood is liable at any amount if to improve it, but at the amount to cook a light egg if for fuel, and grass for an animal at a goat's mouthful.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "חזי לביזרא דקרא",
+      "en": "A tiny plot suits one gourd seed, matched in the Tabernacle by one stalk of dye herbs.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "התולש עולשין והמזרד זרדים",
+      "en": "A baraita sets amounts by purpose: a dried fig for human food, a goat's mouthful for animals, an easy egg's cooking for fuel, any amount to improve the land.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אטו כולהו לא ליפות את הקרקע נינהו",
+      "en": "Doesn't every pulling improve the land? Rabba and Rav Yosef say the baraita speaks of swampland; Abaye says one who did not intend it, and the Gemara limits that to another's land since an inevitable result is otherwise counted.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הכותב שתי אותיות, בין בימינו בין בשמאלו",
+      "en": "Mishnah: writing two letters, with either hand, in any ink or language, is liable; Rabbi Yose says it is only because of marking the Tabernacle beams, and Rabbi Yehuda says even the short name like Shem or Gad counts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא אשמאל אמאי? הא אין דרך כתיבה בכך",
+      "en": "Why liable for writing with the left hand, which is unusual? Rabbi Yirmeya says it speaks of a left-hander, but then the right hand would be the unusual one, so Abaye says it speaks of an ambidextrous person.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "כולה רבי יוסי היא",
+      "en": "Rav Yaakov: the whole Mishnah follows Rabbi Yose, for whom the liability is about marking, which suits even a sloppy left-handed mark.",
+      "refTo": 10
+    },
+    {
+      "type": "c",
+      "he": "שתי אותיות והן שם אחד — לא מחייב",
+      "en": "Does Rabbi Yehuda exempt two letters that are one letter repeated? A baraita on 'and he did one of' teaches that part of a labor is enough, but not a single letter, and the discussion goes on into 103b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

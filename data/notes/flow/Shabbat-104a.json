@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 104a",
+  "summary": "The amud finishes the closed-versus-open letter question, showing that making a closed letter open lowers its status, and then moves to an aggadic section on the shapes of the Hebrew letters, beginning with Rav Chisda on the tablets and the lesson the children gave in the study hall. The letters are read as moral teachings: giving charity discreetly, the open and closed forms, truth versus falsehood, the repentant wicked, and the alphabet read in code about Gehenna. It continues into 104b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עלויי קא מעלי ליה, דאמר רב חסדא",
+      "en": "Making an open letter closed raises its status, since the closed mem and samekh on the tablets stood by a miracle, while making a closed letter open lowers it, as the prophets instituted the open forms.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותיסברא? והכתיב ״אלה המצות״",
+      "en": "How could the prophets innovate when 'these are the commandments' says no prophet may add anything? The answer: the forms already existed, people forgot which belong where, and the prophets restored them.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כתב שבלוחות נקרא מבפנים ונקרא מבחוץ",
+      "en": "Rav Chisda adds that the writing on the tablets could be read from both sides.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אתו דרדקי האידנא לבי מדרשא",
+      "en": "Young children taught the Sages meanings in the letters: alef beit is 'learn wisdom', and gimmel dalet is 'give to the poor', the gimmel's leg reaching toward the dalet, which faces away so the giving is discreet.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מ״ם פתוחה, מ״ם סתומה — מאמר פתוח, מאמר סתום",
+      "en": "Open and closed mem are an open and a hidden teaching; bent and straight nun, peh and tzadi describe the humble becoming known, and the bent forms show the Torah was given with awe.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "ס״ע — סמוך עניים",
+      "en": "Samekh ayin: support the poor, or make signs to remember the Torah; the Gemara notes the bent tzadi repeats the bent nun, adding that the Torah was given with bowed head.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "קו״ף — קדוש. רי״ש — רשע",
+      "en": "Kuf is holy and reish is wicked: the reish turns away from the kuf, whose crown leans toward it, and whose leg hangs open so the wicked can enter if he repents.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וליעול בהך",
+      "en": "Why not enter through that opening? Reish Lakish: one who comes to become impure is given an opening, and one who comes to purify is helped.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "שי״ן — שקר. תי״ו — אמת",
+      "en": "Shin is falsehood and tav truth; the letters of sheker are adjacent and each stands on one foot, while emet's letters are far apart and stand on wide bases, because falsehood is common and does not last.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "א״ת ב״ש: — אותי תעב אתאוה לו",
+      "en": "Reading the alphabet in the atbash code first describes the wicked, where each pair of letters spells out why God will not show mercy.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבל מדת צדיקים: א״ת ב״ש — אם אתה בוש",
+      "en": "Then the code describes the righteous, ending with the minister of Gehenna asking for more and God replying that these are descendants of Isaac and offering him groups of the other nations instead.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": null
+}

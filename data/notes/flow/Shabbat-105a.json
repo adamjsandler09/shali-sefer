@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 105a",
+  "summary": "The amud finishes the chapter on building and writing: the Gemara resolves the question of two letters that needed crowns, gives scriptural examples of the abbreviation (notarikon) in the Mishnah, and explains that Rabban Gamliel and the Rabbis differ on whether awareness divides a half-measure. A new perek on weaving then begins, giving the thread-measure dispute between Rabbi Eliezer and the Rabbis and discussing the terms in its Mishnah. It continues into 105b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הא דבעי זיוני, הא דלא בעי זיוני",
+      "en": "Finishing the baraita on one who intended one letter but wrote two: the Mishnah exempts letters still needing their crowns, while the baraita makes one liable for letters that already had them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנין ללשון נוטריקון מן התורה",
+      "en": "On the abbreviation case, Rabbi Yochanan in Rabbi Yose ben Zimra's name finds the form in Torah, from the name Abraham, read as a father, chosen, beloved, king, distinguished and trusted among the nations.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אנכי, נוטריקון",
+      "en": "Anochi is read as an abbreviation too: Rabbi Yochanan reads 'I myself wrote and gave', and the Rabbis a pleasant statement written and given.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "דבי רבי נתן אמרי: ״כי ירט הדרך לנגדי״",
+      "en": "More examples: yarat is 'it feared, saw and turned aside', karmel is 'a full kernel', and nimretzet is 'adulterer, Moabite, murderer, oppressor, abomination'.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מה נדבר ומה נצטדק",
+      "en": "Rav Nachman bar Yitzchak: 'nitztadak' from Yehuda's words stands for 'honest, righteous, pure, innocent, holy'.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הכותב שתי אותיות בשתי העלמות",
+      "en": "Mishnah: writing two letters in two lapses, one in the morning and one in the afternoon, makes one liable according to Rabban Gamliel but exempt according to the Rabbis.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבן גמליאל סבר אין ידיעה לחצי שיעור",
+      "en": "They differ on whether awareness separates half-measures: Rabban Gamliel says no, so the two combine; the Rabbis say yes, so each stands alone.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "האורג שלשה חוטין בתחילה ואחת על האריג — חייב",
+      "en": "New perek, Mishnah: Rabbi Eliezer says three threads at the start or one on existing cloth, while the Rabbis say two at either; two meshes in a sieve or basket, two stitches, and tearing in order to sew two stitches also make one liable.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כי אתא רבי יצחק תני: ״שתים״",
+      "en": "Rabbi Yitzchak taught two threads in Rabbi Eliezer's name rather than three; the Gemara says it depends on thick or thin thread, whether it will unravel or be noticed.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "האורג שלשה חוטין בתחילה ואחד על האריג — חייב",
+      "en": "An unattributed baraita matching Rabbi Eliezer is cited, and another with two threads on a large fabric or border, matching the Rabbis, and both make a hem or belt liable at two threads over three meshes.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "מאי בנירים? אמר אביי",
+      "en": "Terms of the Mishnah: Abaye explains nirin as two ties to the warp mesh and one to the crosspiece; Rav says keiros are the slips of a stationary loom.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "והתופר שתי תפירות. הא תנינא באבות מלאכות",
+      "en": "Sewing was already listed with the primary labors, answered by saying the Mishnah repeats sewing and tearing because the later clause adds that one who tears in anger or for the dead is liable; the Gemara then asks when one tears in order to sew.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Weaving: measure of liability",
+    "cols": ["Rabbi Eliezer", "The Rabbis"],
+    "rows": [
+      { "label": "Beginning a new weave", "cells": ["Three threads", "Two threads"] },
+      { "label": "Adding to existing cloth", "cells": ["One thread", "Two threads"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

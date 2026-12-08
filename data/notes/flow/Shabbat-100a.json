@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 100a",
+  "summary": "The amud settles the nut-on-water question as unresolved and then applies Abaye's rules on whether water or fruit cancels a pit's partition. A Mishnah on a throw that hits a wall above or below ten handbreadths leads to the dispute of Rabbi Meir and the Rabbis over completing a small hole, then to an inclined mound, and finally a new Mishnah about an object that rolls in or out of four cubits. It ends as Ravina questions Mareimar, continuing into 100b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אגוז בכלי וכלי צף על גבי מים",
+      "en": "A nut placed on water is not considered at rest, but Rava asks about a nut in a floating vessel: do we follow the nut, which is resting, or the vessel, which is not? Left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמן על גבי יין, מחלוקת רבי יוחנן בן נורי ורבנן",
+      "en": "Oil floating on wine is a dispute: the Rabbis say touching the oil makes only the oil unfit, Rabbi Yochanan ben Nuri says the two are joined.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "בור ברשות הרבים עמוקה עשרה ורחבה שמנה, וזרק לתוכה מחצלת",
+      "en": "Abaye: a pit ten deep and eight wide still makes the thrower liable, but if a mat divides it into two narrow halves he is exempt, showing a mat cancels the partition and settling Rabbi Yochanan's question about earth.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מלאה מים, וזרק לתוכה — חייב",
+      "en": "Abaye: a pit filled with water stays private, but one filled with fruit does not; a baraita agrees that a throw into the sea is exempt, while Rabbi Shimon makes it liable if the spot is ten deep and four wide.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הזורק ארבע אמות בכותל, למעלה מעשרה טפחים — כזורק באויר",
+      "en": "Mishnah: a throw hitting a wall above ten handbreadths is like throwing in the air and exempt; hitting below ten is like landing on the ground and liable.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר רבי יוחנן: בדבילה שמינה שנינו",
+      "en": "The object does not rest on the wall, so Rabbi Yochanan says the Mishnah speaks of a sticky fig-cake that clings to it.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "והלכה ונחה בחור כל שהוא",
+      "en": "A thrower who lands an object, above ten, in a small hole: Rabbi Meir holds he is liable since one imagines the hole carved out to four, while the Rabbis exempt him since it is not four now.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תל המתלקט עשרה מתוך ארבע, וזרק ונח על גביו",
+      "en": "A mound that rises ten handbreadths within four cubits counts as a partition, so one who throws onto it is liable; Rabbi Chanina ben Gamliel's baraita says this too.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זרק לתוך ארבע אמות ונתגלגל חוץ לארבע אמות — פטור",
+      "en": "Mishnah: an object thrown to land within four cubits that rolls beyond is exempt, but one thrown beyond four that rolls back within is liable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והא לא נח? אמר רבי יוחנן: והוא שנח על גבי משהו",
+      "en": "The object did not come to rest beyond four, so Rabbi Yochanan says it must have rested briefly on something; a baraita agrees that a gust of wind blowing it straight in is exempt, while one that briefly set it down is liable.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "תוך שלשה לרבנן צריך הנחה על גבי משהו",
+      "en": "Rava: even within three handbreadths of the ground, according to the Rabbis the object must come to rest on something; Ravina then challenges Mareimar, and the discussion goes into 100b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Object landing in a small hole above ten handbreadths",
+    "cols": ["Rabbi Meir", "The Rabbis"],
+    "rows": [
+      { "label": "Can one imagine the hole carved wider?", "cells": ["Yes, carve it to complete four", "No, one does not carve to complete"] },
+      { "label": "Thrower of an object into a small hole", "cells": ["Liable", "Exempt"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ref": "Shabbat 106a",
+  "summary": "Rabbi Yochanan's teaching that when a brother or group member dies the rest should worry closes. The Gemara then examines the Mishnah's exemption for destructive labor against a baraita that makes one liable for wounding and kindling, resolving it as the dispute of Rabbi Yehuda and Rabbi Shimon, and settles the width of the measure called a sit. A new Mishnah opens on trapping a bird or deer, and continues on 106b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ידאגו כל האחין כולן",
+      "en": "When a brother or member of a group dies, all the rest should worry that their own time is near, some say most when the eldest dies and others when the youngest does.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חוץ מחובל ומבעיר",
+      "en": "Rabbi Abbahu taught that all destructive labors are exempt except wounding and kindling, but Rabbi Yochanan told him to teach it outside, adding that it might apply only if the blood or ashes were needed.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מתניתין רבי יהודה, ברייתא רבי שמעון",
+      "en": "The Mishnah follows Rabbi Yehuda; the baraita follows Rabbi Shimon, who infers liability from the verse permitting circumcision on Shabbat.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ומדאסר רחמנא הבערה גבי בת כהן",
+      "en": "Likewise the Torah's mention of burning for a priest's daughter shows kindling is otherwise liable.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ורבי יהודה? התם — מתקן הוא",
+      "en": "Rabbi Yehuda replies through Rav Ashi: circumcision, cooking the lead wick and cooking dye herbs are all constructive, so no proof comes from them for destructive labor.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רב יוסף מחוי כפול, רב חייא בר אמי מחוי פשוט",
+      "en": "On the sit, Rav Yosef doubles the gap between two fingers and Rabbi Chiyya bar Ami shows it simply as the span from thumb to forefinger.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הצד צפור למגדל, וצבי לבית — חייב",
+      "en": "Mishnah: Rabbi Yehuda says trapping a bird into a closet or a deer into a house makes one liable; the Rabbis' position runs into 106b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Destructive acts: wounding and kindling",
+    "cols": ["Rabbi Yehuda (Mishnah)", "Rabbi Shimon (baraita)"],
+    "rows": [
+      { "label": "Wounding or kindling with no need for the result", "cells": ["Exempt", "Liable"] },
+      { "label": "Source or reason", "cells": ["Circumcision and the wick are constructive acts", "The verse permitting circumcision and the priest's daughter's burning"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 99b",
+  "summary": "The amud finishes the baraita on a ten-deep pit, then collects a series of unresolved questions about throwing an object onto a raised spot: a column, a narrow wall, a pit whose depth changes as the act happens, and a board thrown onto stakes. It ends as Rava begins to clarify what counts as placing an object on water, continuing into 100a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ובור וחוליתה מצטרפין לעשרה",
+      "en": "The baraita finishes: one may draw from such a pit only if a ten-handbreadth partition surrounds it, and drink only by putting in head and most of the body, and the pit and its bank combine to ten.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עמוד ברשות הרבים גבוה עשרה ורחב ארבעה, וזרק ונח על גביו",
+      "en": "Rav Mordekhai asks Rava about throwing an object onto a ten-high, four-wide column: is it liable because lifting and landing were both in forbidden domains, or exempt because the object passed through the exempt air above ten?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אמר ליה: מתניתין היא",
+      "en": "Rava, then Rav Yosef and Abaye, each answer that the Mishnah already covers it, and Rav Mordekhai dismisses them for all repeating the same thing.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "דילמא מתניתין במחט",
+      "en": "Rav Mordekhai replies that the Mishnah might speak of a needle, which need not rise above ten; they object that it too must rise a little, and he answers that there may be a protrusion or a groove below ten into which it goes.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "כותל ברשות הרבים גבוה עשרה ואינו רחב ארבע ומוקף לכרמלית",
+      "en": "Rabbi Yochanan asks: if a narrow ten-high wall in the public domain encloses a karmelit and makes it private, is an object thrown onto the wall's top exempt because it is under four wide, or liable because the wall counts as filled in?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לאחרים עושה מחיצה, לעצמו לא כל שכן",
+      "en": "Ulla reasons that if the wall makes others private, it surely makes itself private, and Rav and Rabbi Yochanan likewise rule the thrower liable.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "בור תשעה ועקר ממנה חוליא והשלימה לעשרה",
+      "en": "Rabbi Yochanan asks: if one digs a nine-deep pit to ten and removes the earth, or fills a ten-deep pit so it drops below ten, is he liable when the act and the change of partition happen together?",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תיפשוט ליה מדידיה",
+      "en": "The Gemara suggests solving it from his own view of a throw below ten at a wall, where he says liability applies to a sticky fig-cake, implying an act and a change of partition together make one liable.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "התם לא מבטל לה",
+      "en": "The cases differ: the fig-cake keeps its own identity, while earth in a pit becomes part of the pit and cancels the partition.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "זרק דף ונח על גבי יתידות",
+      "en": "Rava asks about a board thrown onto stakes; the Gemara says that is just Rabbi Yochanan's question, so Rava must mean a board with an object already lying on it, which may count as together or as the object rising slightly and then settling.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תיקו",
+      "en": "These questions are left unresolved.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "מים על גבי מים — היינו הנחתן",
+      "en": "Rava prefaces another question by stating that pouring water onto water counts as placing it, and begins to ask about a nut set on water.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 109a",
+  "summary": "The amud finishes Rabbi Mona's list of what the hand may harm and turns to what counts as healing on Shabbat: leaves, coriander, hops, melon juice and washing a wound in wine or vinegar. It then reconciles two baraitot about bathing in the Great Sea through the dispute of Rabbi Meir, Rabbi Yehuda and Rabbi Yose on whether all seas purify like a mikveh, and ends as Rav Nachman bar Yitzchak objects to Rabbi Yose's account. It continues into 109b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "יד מסמא, יד מחרשת, יד מעלה פוליפוס",
+      "en": "A hand that touches the eye blinds, the ear deafens, and the nose or mouth causes polyps; Rabbi Natan says an evil spirit rests on unwashed hands until washed three times, and Rabbi Yochanan and Rabbi Yose praise eye shadow.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עלין אין בהם משום רפואה",
+      "en": "Mar Ukva for Shmuel: leaves are not medicine, so one may put them on the eye; Rav Yosef says this of coriander and Rav Sheshet of hops, though each says the food is bad for himself, and hops are permitted except the medicinal teruza.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שירקא טויא — שרי, פיעפועי ביעי — אסור",
+      "en": "Rav Chisda permits strained melon juice and forbids the other drink; Ze'iri's wife made it for Chiyya bar Ashi, and Ze'iri permitted it by his rule that clear wine and water may be poured through a strainer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מי שנגפה ידו או רגלו, צומתה ביין",
+      "en": "Mar Ukva: one with a wounded hand or foot may soak it in wine on Shabbat; asked about vinegar, Rav Hillel says no, and Rava says wine itself heals delicate people.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "גב היד וגב הרגל שאני",
+      "en": "Rav Ashi soaked his foot in vinegar or wine after a donkey stepped on it, saying a wound on the back of the hand or foot is like a fatal wound, for which Shabbat is desecrated.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "רוחצים במי גרר, במי חמתן, במי עסיא ובמי טבריא",
+      "en": "Baraita: one may bathe on Shabbat in the hot springs of Gerar, Chamatan, Asya and Tiberias, but not in the Great Sea, flax water or the Dead Sea.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רוחצים במי טבריא ובים הגדול",
+      "en": "Another baraita permits bathing in the Great Sea, a contradiction that Rabbi Yochanan resolves by assigning one baraita to Rabbi Meir and the other to Rabbi Yehuda.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל הימים כמקוה, שנאמר",
+      "en": "Rabbi Meir: all seas are like a mikveh; Rabbi Yehuda: only the Great Sea, with 'seas' meaning its many parts; Rabbi Yose: all seas purify even when flowing but are invalid for zavim, lepers and the red heifer's water.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב נחמן בר יצחק",
+      "en": "Rav Nachman bar Yitzchak objects to this explanation, and his challenge runs into 109b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Which seas purify like a mikveh",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda", "Rabbi Yose"],
+    "rows": [
+      { "label": "Which seas", "cells": ["All seas", "Only the Great Sea", "All seas"] },
+      { "label": "Flowing water", "cells": ["Not stated here", "Not stated here", "Purifies even when flowing"] },
+      { "label": "For zavim, lepers, red heifer water", "cells": ["Not stated here", "Not stated here", "Sea water is invalid"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

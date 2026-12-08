@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 98a",
+  "summary": "The amud closes the case of a throw of less than four cubits across two public domains, noting it teaches two principles. It then turns to Rav's rule that carrying in a covered public domain is exempt, and tests it against the covered wagons that carried the Tabernacle beams, ending in a debate over how those wagons were loaded. It continues into 98b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "פחות מארבע אמות — פטור",
+      "en": "Throwing less than four cubits across the intervening private domain is exempt, since it is neither carrying from one domain to another nor a full four-cubit carry in the public domain.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי קא משמע לן",
+      "en": "What does this ruling teach us?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רשויות מצטרפות",
+      "en": "Two things: separate public domains join together into one domain, and we do not say that an object in the air is treated as already at rest in the private domain below.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "המעביר ארבע אמות ברשות הרבים מקורה — פטור",
+      "en": "Rav: one who carries four cubits in a covered public domain is exempt, because it does not resemble the uncovered flag-camps of Israel in the desert.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא עגלות דמקורות הויין",
+      "en": "But the Tabernacle wagons were covered by the beams, and Rav himself said that the space under, between and beside them was public domain.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "כי קאמר רב בדראתא",
+      "en": "Rav spoke of beams loaded in separate stacks, so the covering was not continuous.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "כמה מותיב — תלתא",
+      "en": "Count the stacks: a five-cubit wagon holds three stacks of one and a half cubits, leaving half a cubit that, spread between them, is under three handbreadths and counts as joined.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אחודן מנח להו",
+      "en": "The beams were laid on their one-cubit depth, giving four stacks and a full cubit of gaps, so the spaces exceed three handbreadths and the wagon is not fully covered.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "הניחא למאן דאמר קרשים מלמטן עוביין אמה",
+      "en": "That works only if the beams narrowed at the top; if they stayed a cubit thick, the gaps are under three handbreadths and the question returns.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אמר רב כהנא: באטבעי",
+      "en": "Rav Kahana: Rav meant the empty wagon with just its frames; the Gemara asks where the frames sat and notes they were on a wagon already covered by beams.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

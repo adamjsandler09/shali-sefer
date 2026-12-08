@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 106b",
+  "summary": "The Mishnah on trapping continues: the Rabbis make one liable for a deer in a garden, courtyard or enclosure, and Rabban Shimon ben Gamliel sets the test of whether further chasing is needed. The Gemara reconciles this with the Beitza Mishnah on enclosures, sets Shmuel's ruling like Rabban Shimon ben Gamliel, and covers which animals count as trapped and insects. It ends with Mishnayot on two people closing a door on a deer, continuing into 107a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וצבי לגינה ולחצר ולביברין",
+      "en": "Mishnah: the Rabbis make one liable for trapping a deer in a garden, courtyard or enclosure; Rabban Shimon ben Gamliel says not all enclosures are alike, and the test is whether more pursuit is still needed.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אין צדין דגים מן הביברין ביום טוב",
+      "en": "The Mishnah in Beitza permits trapping animals and birds from enclosures on a Festival, while a baraita forbids it for animals, birds and fish; this clashes for animals and for birds.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "הא רבי יהודה, הא רבנן",
+      "en": "For animals it is a dispute: the baraita follows Rabbi Yehuda and the Beitza Mishnah follows the Rabbis.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "הכא בצפור דרור עסקינן",
+      "en": "For birds, a roofed versus unroofed enclosure fails, so Rabba bar Rav Huna says it speaks of a free bird, which stays free in a house; then animals too are explained as a large enclosure versus a small one.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "היכי דמי ביבר גדול, היכי דמי ביבר קטן",
+      "en": "Rav Ashi gives signs for a small enclosure: reaching the animal in one lunge, walls whose shadows touch, or no corners in which to evade.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבן שמעון בן גמליאל",
+      "en": "Shmuel rules like Rabban Shimon ben Gamliel; Abaye asks if this implies a dispute and insists on understanding the issue, not merely repeating it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הצד צבי סומא וישן — חייב",
+      "en": "A baraita: trapping a blind or sleeping deer is liable since it may flee, but a lame, old or sick one is exempt, with the sick one liable only if its illness is a fever and not fatigue.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הצד חגבין, גזין, צרעין ויתושין בשבת — חייב",
+      "en": "Insects: Rabbi Meir makes trapping any liable, the Rabbis only those typically trapped; trapping locusts in the dew is exempt, and Elazar ben Mehavai exempts swarming locusts even in the heat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "צבי שנכנס לבית ונעל אחד בפניו — חייב",
+      "en": "Mishnah: one who locks a deer in a house is liable, two who lock it are exempt, but if one could not lock it alone, two are liable; Rabbi Shimon exempts them.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הצד ארי בשבת — אינו חייב עד שיכניסנו לגורזקי שלו",
+      "en": "Shmuel: one who traps a lion is liable only once it is in its cage.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "ישב האחד על הפתח ולא מילאהו",
+      "en": "Mishnah: if the first sits in the doorway without filling it, the second who fills it is liable; if the first fills it and the second sits beside him, the first is liable and the second exempt, like locking a house in which a deer was already caught.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Trapping a deer in an enclosure",
+    "cols": ["Rabbi Yehuda", "The Rabbis", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Deer in a house", "cells": ["Liable", "Not stated here", "Not stated here"] },
+      { "label": "Deer in a garden, courtyard or enclosure", "cells": ["Not trapped if pursuit is still needed", "Liable", "Liable only if no further pursuit is needed"] }
+    ],
+    "ruling": ["Not accepted", "Not accepted", "Halakha follows this view (Shmuel)"]
+  }
+}

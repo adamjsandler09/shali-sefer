@@ -1,0 +1,76 @@
+{
+  "ref": "Shabbat 102b",
+  "summary": "A new perek opens with the labor of building: the Mishnah says any amount of building, chiseling, hammering or drilling makes one liable, with the principle that the work must endure. The Gemara asks what a tiny act of building is good for, discusses when setting a stone counts as building, and records Rav and Shmuel's dispute over whether chiseling is building or striking with a hammer. It continues into 103a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הבונה, כמה יבנה ויהא חייב",
+      "en": "Mishnah: one who builds any amount, chisels, hammers, or drills a hole of any size is liable, because the principle is that work that endures on Shabbat makes one liable; Rabban Shimon ben Gamliel adds one who strikes an anvil during his work.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כל שהוא למאי חזיא",
+      "en": "What use is a tiny amount of building that it should carry liability?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "שכן עני חופר גומא להצניע בה פרוטותיו",
+      "en": "Rabbi Yirmeya: a poor man digs a pit to hide his coins; Abaye rejects the Tabernacle parallel of hiding needles, since needles rust, and offers legs for a small stove to heat a tiny pot, matched by dye-cooking for the curtains.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אין עניות במקום עשירות",
+      "en": "Rav Acha bar Yaakov: the Tabernacle had no small-scale poverty, so the example is a homeowner sealing a hole, as lead was poured into a beam eaten by a worm.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "המצדד את האבן — חייב",
+      "en": "Shmuel: one who sets a stone in place is liable for building.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אחד נותן את האבן ואחד נותן את הטיט",
+      "en": "A baraita holds only the one who puts the mortar liable, answered by pointing to Rabbi Yose's ruling that even laying a stone on a top row makes one liable, so there are three kinds of building: bottom, middle and upper, each needing different steps.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מסתת משום מאי מיחייב",
+      "en": "Under which category is a chiseler liable?",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "רב אמר: משום בונה, ושמואל אמר: משום מכה בפטיש",
+      "en": "Rav says building, Shmuel says striking with a hammer; they disagree the same way about making a hole in a chicken coop and about inserting a pin in a hoe handle.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "וצריכא, דאי אשמעינן קמייתא",
+      "en": "All three cases are needed, since each could otherwise be thought to be where Rav or Shmuel concedes to the other.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "בעא מיניה רב נתן בר אושעיא מרבי יוחנן",
+      "en": "Rabbi Yochanan told Rav Natan bar Oshaya by gesture that a chiseler is liable for striking with a hammer; the Mishnah's separate listing is read as one phrase, and a further proof is introduced.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Category of labor for chiseling",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "One who chisels", "cells": ["Building", "Striking with a hammer"] },
+      { "label": "Hole in a chicken coop", "cells": ["Building", "Striking with a hammer"] },
+      { "label": "Pin in a hoe handle", "cells": ["Building", "Striking with a hammer"] }
+    ],
+    "ruling": ["Not decided on this amud", "Rabbi Yochanan sides with this view"]
+  }
+}

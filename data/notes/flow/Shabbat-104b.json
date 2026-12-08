@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 104b",
+  "summary": "A Mishnah lists what counts as writing on Shabbat: two letters in one lapse, with durable inks and on joined surfaces, and what is exempt, such as a single letter, a non-enduring substance, or an unusual way of writing. The Gemara identifies the inks, includes the tale of ben Stada, and examines which Tanna holds that a single letter next to existing writing, or over it, is exempt. It ends with a ruling on correcting a letter and the start of a baraita on intending one letter, continuing into 105a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הכותב שתי אותיות בהעלם אחד — חייב",
+      "en": "Mishnah: writing two letters in one lapse, with lasting inks, or on two walls or tablet pages read together, or on one's flesh, is liable; Rabbi Eliezer makes one who scratches his flesh liable but the Sages exempt him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כתב במשקין במי פירות",
+      "en": "Writing with liquids, fruit juice, dust or any non-lasting substance, with a backhand or foot, one letter, one on top of another, or an abbreviation (Rabbi Yehoshua ben Beteira dissents), is exempt.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דיו — דיותא. סם — סמא",
+      "en": "The Gemara defines the inks: deyo is soot ink, sam is arsenic yellow, sikra a red paint, komos gum ink, and kankantom a cobbler's black.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "ובכל דבר שהוא רושם. לאתויי מאי",
+      "en": "The phrase 'any substance that makes a mark' adds substances valid for a get, such as fruit juice, gallnut, lead and soot.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "והלא בן סטדא הוציא כשפים ממצרים",
+      "en": "Rabbi Eliezer cites ben Stada, who brought magic out of Egypt in cuts on his flesh; the Sages call him a fool, and the Gemara explains the name Stada as a nickname, 'she strayed from her husband'.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "כתב אות אחת סמוך לכתב. מאן תנא",
+      "en": "Whose view exempts a single letter beside existing writing? Rava bar Rav Huna: not Rabbi Eliezer, who makes one liable for adding a single thread to cloth.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "כתב על גבי כתב. מאן תנא",
+      "en": "Whose view exempts writing over writing? Rav Chisda: not Rabbi Yehuda, who lets one go over a mistakenly written name with a quill to sanctify it, as the Rabbis disagree.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "כתב אות אחת והשלימה לספר, ארג חוט אחד והשלימו לבגד — חייב",
+      "en": "A baraita makes one liable for a letter that completes a book or a thread completing a garment, which Rava bar Rav Huna assigns to Rabbi Eliezer and Rav Ashi extends even to the Rabbis, as completing the item is striking with a hammer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כתב אות אחת בטבריא ואחת בציפורי — חייב",
+      "en": "Rabbi Ami: a letter written in Tiberias and another in Tzippori is liable, since only proximity is lacking; this does not contradict the exemption for two unjoined tablets, which lack an act of cutting.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הגיה אות אחת — חייב",
+      "en": "How can correcting a single letter make one liable when writing one does not? Rav Sheshet: removing the top of a chet to make two zayins; Rava: even removing the leg of a dalet to make a reish.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "תנא: נתכוין לכתוב אות אחת",
+      "en": "A further baraita begins on a person who intended to write one letter and the case continues on 105a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

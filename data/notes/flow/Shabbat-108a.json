@@ -1,0 +1,87 @@
+{
+  "ref": "Shabbat 108a",
+  "summary": "The amud finishes Abaye's mushroom case and the Mishnah's exemption for trapping animals, then turns to whether a bird's or a fish's skin counts as skin, and whether tefillin may be written on it. It tells of Rav's test by Karna and Shmuel and the sources for tefillin and for the place of circumcision, where Rabbi Yoshiya and Rabbi Natan differ. It ends with Rabbi Yehoshua HaGarsi's answer to a Boethusian and the opening of a Mishnah on brine, continuing into 108b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "פיטרא מאונא דחצבא — מיחייב משום עוקר דבר מגידולו",
+      "en": "Abaye: one who detaches a mushroom from a pitcher's handle is liable; Rav Oshaya objects from an unperforated pot, answered by saying a plant in such a pot is not growing in its normal way.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כותבין תפילין על גבי עור של עוף טהור",
+      "en": "Rav Huna: tefillin may be written on the skin of a kosher bird; Rav Yosef says the Mishnah already shows birds have skin, but Abaye says it teaches that a hole the ink passes over does not count as a hole.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מיתיב רבי זירא: ״בכנפיו״, להכשיר את העור",
+      "en": "Rabbi Zeira objects from the verse about the bird offering, which includes the skin; Abaye says it is skin that the Torah includes by decree, or that it is not skin and might have been rejected as repulsive.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מהו לכתוב תפילין על גבי עור של דג טהור",
+      "en": "Mar son of Ravina asks about writing tefillin on a kosher fish's skin; Rav Nachman answers 'if Elijah comes and says', meaning the question is whether its foul smell has ceased, since the fish plainly has skin.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "שמואל וקרנא הוו יתבי אגודא דנהר מלכא",
+      "en": "Shmuel saw the river rise and sent Karna to test the great man arriving from the West, who proved to be Rav.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מניין שאין כותבין תפילין אלא על גבי עור בהמה טהורה",
+      "en": "Karna asked Rav the source that tefillin are written only on a kosher animal's hide, and Rav answered 'in your mouth', meaning from what may be eaten, and also showed blood is red from a verse.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מניין למילה שבאותו מקום",
+      "en": "Where is circumcision located? Rav answers by analogy between 'orlato' for a tree and for a person, rejecting the heart and ear because the incomplete form orlat differs.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "יהא רעוא דתיפוק ליה קרנא בעיניה",
+      "en": "Rav cursed Karna's name, and later Shmuel, a doctor, fed him foods to cure his stomach without telling him; Rav cursed him over the discomfort and Shmuel's children did not survive.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "רבי נתן אומר: אינו צריך",
+      "en": "Rabbi Yoshiya learns the place of circumcision from the analogy to the tree, while Rabbi Natan needs no analogy and learns it from the place that distinguishes male from female.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "כותבין תפילין על גבי עור בהמה טהורה",
+      "en": "Baraita: tefillin may be written on kosher domesticated and wild animals, even a carcass or a tereifa, and wrapped in their hair and sewn with their sinews, but not on a non-kosher animal.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מניין שאין כותבין תפילין על עור בהמה טמאה",
+      "en": "A Boethusian asks Rabbi Yehoshua HaGarsi why not on a carcass if tefillin need edible hide; he answers with a king's execution of the condemned, and the ban on eating a carcass is only a decree, and the Boethusian says well put.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "אין עושין הילמי בשבת",
+      "en": "A new Mishnah begins: one may not make brine on Shabbat, continuing in 108b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Source for the place of circumcision",
+    "cols": ["Rabbi Yoshiya", "Rabbi Natan"],
+    "rows": [
+      { "label": "How he learns it", "cells": ["Analogy of 'orlato' to the fruit tree", "The verse on an uncircumcised male, no analogy needed"] },
+      { "label": "Place concluded", "cells": ["The part that bears fruit", "The place that distinguishes male from female"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

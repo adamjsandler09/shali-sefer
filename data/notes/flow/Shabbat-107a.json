@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 107a",
+  "summary": "The amud finishes the laws of trapping: sitting to secure a bird that flew under one's clothing is permitted, and Shmuel names three cases where an act is exempt and also permitted. A new perek opens on the eight creeping animals, trapping them or wounding them, and the Gemara asks which Tanna holds that these animals have skin, setting the view of Rabbi Yochanan ben Nuri against the Rabbis. It continues into 107b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נכנסה לו צפור תחת כנפיו — יושב ומשמרה עד שתחשך",
+      "en": "Rav: a bird that flew under one's clothing on Shabbat may be secured by sitting there until dark.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב נחמן בר יצחק",
+      "en": "Rav Nachman bar Yitzchak objects from the Mishnah's exemption of the second sitter, but the Gemara says exempt there means permitted, as shown by the example of locking one's house over a deer.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "איכא דאמרי, אמר רב נחמן בר יצחק",
+      "en": "Another version has Rav Nachman bar Yitzchak bringing the same Mishnah as support for Rav, reaching the same conclusion of exempt and permitted.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל פטורי דשבת פטור אבל אסור, לבר מהני תלת",
+      "en": "Shmuel: every Shabbat exemption is still forbidden except three: securing the deer, draining an abscess to let out fluid, and trapping a snake to avoid being bitten.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "שמנה שרצים האמורים בתורה, הצדן והחובל בהן חייב",
+      "en": "New perek, Mishnah: trapping or wounding the eight creeping animals of the Torah is liable; for other creatures wounding is exempt and trapping is liable only with a need; trapping a domesticated animal is exempt but wounding it is liable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מדקתני ״החובל בהן חייב״ מכלל דאית להו עור",
+      "en": "Since the Mishnah makes wounding liable, these animals must have skin; who holds this? Shmuel: Rabbi Yochanan ben Nuri, who says the eight creeping animals have skins.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבנן, עד כאן לא פליגי",
+      "en": "Rabba bar Rav Huna: even the Rabbis agree for Shabbat, since they disagree with Rabbi Yochanan ben Nuri only about impurity, where the skin carries impurity like the flesh.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ולענין שבת לא פליגי",
+      "en": "A baraita makes Rabbi Yochanan ben Nuri liable for wounding these animals while the Rabbis say 'skin' applies only to others, and the baraita breaks off here, continuing in 107b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Skin of the eight creeping animals",
+    "cols": ["Rabbi Yochanan ben Nuri", "The Rabbis"],
+    "rows": [
+      { "label": "Do they have skins?", "cells": ["Yes", "Per Rabba bar Rav Huna, agree for Shabbat"] },
+      { "label": "Impurity of the skin", "cells": ["Skin does not transmit it", "Skin transmits it like the flesh"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

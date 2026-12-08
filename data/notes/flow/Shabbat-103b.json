@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 103b",
+  "summary": "The baraitot on 'one' and 'from one' set how much writing makes one liable, giving the views of the first Tanna, Rabbi Yehuda, Rabbi Yose and Rabbi Shimon, and the Gemara reconciles Rabbi Yehuda's statement as his teacher Rabban Gamliel's view. After Rabbi Yose's reading of 'one of these', the Gemara asks about writing Shem from Shimon given the closed and open mem, and sets Rav Chisda's leniency against a baraita on perfect writing. It continues into 104a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אינו חייב עד שיכתוב שם קטן משם גדול",
+      "en": "The baraita resolves 'one' and 'from one': one is liable only for a short name taken from a longer one, while Rabbi Yehuda says even two identical letters like shesh make one liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "וכי משום כותב הוא חייב",
+      "en": "Rabbi Yose: the liability is for marking, as on the Tabernacle beams, so even one scratch on two boards or two on one is liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אינו חייב עד שיעשה מלאכה שכיוצא בה מתקיימת",
+      "en": "Rabbi Shimon: 'one' and 'from one' together mean liability for work of the kind that endures.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהא: רבי יהודה אומר אפילו לא כתב אלא שתי אותיות",
+      "en": "This seems to clash with Rabbi Yehuda's statement in the Mishnah, resolved by saying that identical letters are his teacher Rabban Gamliel's view, and he himself requires two different ones.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "רבי שמעון היינו תנא קמא",
+      "en": "Rabbi Shimon seems the same as the first Tanna, and the possible difference over a doubled alef is rejected because another baraita shows Rabbi Shimon as the lenient side, requiring the whole drilling or tanning.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "תריץ ואימא הכי: יכול עד שיכתוב את הפסוק כולו",
+      "en": "So Rabbi Shimon requires a whole word, and the baraita is corrected to say 'the entire verse' rather than 'name', so a word is the minimum.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "פעמים שחייב אחת על כולן, ופעמים שחייב על כל אחת ואחת",
+      "en": "Rabbi Yose: 'one' and 'these' mean sometimes one offering for all, sometimes one for each; he learns it from the restriction and extra-wide wording, from which come cases of 'one that is these' and 'these that are one'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מ״ם ד״שם״ סתום, מ״ם ד״שמעון״ פתוח",
+      "en": "The mem of Shem is closed but that of Shimon is open, so how is Shem part of Shimon? Rav Chisda says a closed letter made open is valid, even in a Torah scroll.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וכתבתם — שתהא כתיבה תמה",
+      "en": "A baraita on 'and you shall write them' says one may not write a closed letter open or an open one closed, and such scrolls must be buried.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "הוא דאמר כי האי תנא",
+      "en": "Rav Chisda follows Rabbi Yehuda ben Beteira, who reads the extra letters mem, yod and mem as hinting at the water libation, treating the closed mem as an open one.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "מי דמי? פתוח ועשאו סתום",
+      "en": "The Gemara answers that an open letter closed and a closed letter opened are not alike, and goes on into 104a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "How much writing makes one liable",
+    "cols": ["Rabbi Yehuda", "Rabbi Yose", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Basis of the liability", "cells": ["Writing a small name", "Marking, as on Tabernacle beams", "A lasting, complete labor"] },
+      { "label": "Smallest amount", "cells": ["Two different letters (his teacher: also two identical)", "Even a single scratch on two boards", "At least a whole word"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

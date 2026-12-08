@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 101b",
+  "summary": "The amud finishes Ravin's ruling that a hanging partition is a leniency only for water, and so fish passing through do not count. It then explains the Mishnah on boats tied together: why it is needed, how an eiruv works between them, what happens when the tie is cut and renewed, and how strong the tie must be, with Shmuel's rule linked to the impurity law of an iron chain. It continues into 102a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא במים, קל הוא שהקילו חכמים במים",
+      "en": "Ravin: a hanging partition permits only over water, a leniency of the Sages; since fish pass through it, we learn that the passage of fish does not count.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ספינות קשורות כו׳. פשיטא",
+      "en": "Why is the Mishnah on tied boats needed, when tied boats are obviously one domain?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא נצרכה אלא להתיר ביצית שביניהן",
+      "en": "Rava: it permits carrying via a small boat between them.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "משה, שפיר קאמרת",
+      "en": "Rav Safra objects that the Mishnah says only from one to the other, and instead says it teaches that an eiruv is needed, citing a baraita where severed ties forbid carrying and retied ones, even if retied by accident or intention, restore the permission.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "וכן מחצלות הפרוסות לרשות הרבים",
+      "en": "The same baraita says mats spread out as a partition work likewise, because any partition made on Shabbat, even by mistake or intention, counts as a partition.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והאמר רב נחמן: לא שנו אלא לזרוק",
+      "en": "Rav Nachman said a partition made on Shabbat counts only for throwing, not carrying inside it, and the Gemara limits that to one who made it deliberately.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר שמואל: ואפילו קשורות בחוט הסרבל",
+      "en": "Shmuel: even boats tied with a cloak's neck-string count as tied.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אי דאין יכול להעמידן — אמאי",
+      "en": "If the string could hold the boats it is obvious, and if it could not, why is it enough?",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "ושמואל לאפוקי מדנפשיה קאתי",
+      "en": "Shmuel's own ruling on impurity requires an iron chain for a tie to carry impurity to the boat, and he wants to exclude that standard here.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "בחלל חרב",
+      "en": "For impurity, the verse about one slain by sword makes iron like a corpse; for Shabbat the tie is only a sign, so even the cloak string suffices.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}
