@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 40a",
+  "summary": "The amud settles that Rabbi Yochanan's ruling like Rabbi Yehuda was stated explicitly, then turns to the dispute between Rav and Shmuel over washing the whole body, limb by limb, in water heated before Shabbat. Rav's view is refuted by baraitas. It then discusses bathhouses and sweating, ending with the stages of the Sages' decrees against bath attendants who cheated, and Rava's remark that one who breaks a rabbinic decree may be called a transgressor.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אנא בפירוש שמיע לי",
+      "en": "Rabba bar bar Chana replies to Rav Yosef's question that he heard the ruling like Rabbi Yehuda explicitly, so the objection that a baraita may not follow the compromise rule does not arise.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב אמר: למחר רוחץ בהן כל גופו, אבר אבר",
+      "en": "Rav permits washing the whole body limb by limb on Shabbat with water heated on Friday, while Shmuel permits only face, hands and feet.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: חמין שהוחמו מערב שבת",
+      "en": "A baraita permits only face, hands and feet but not the whole body, seemingly refuting Rav; Rav says it means not all at once, and 'face, hands and feet' are examples of washing limb by limb.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "לא התירו לרחוץ בחמין שהוחמו מערב שבת אלא פניו ידיו ורגליו",
+      "en": "A second baraita says they permitted only face, hands and feet; Rav again explains it as washing in a manner similar to those.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "תניא כוותיה דשמואל",
+      "en": "A third baraita supports Shmuel with the words 'not the entire body, even limb by limb', and Rabba's version of Rav, leaving out just one limb, is also refuted; the Gemara concludes that Rav's view is conclusively refuted.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "רבה מי קא עביד כשמעתיה דרב",
+      "en": "Rav Yosef asks Abaye whether Rabba acted like Rav; Abaye says Rabba usually followed Rav except in three cases, but only on his stringencies, so it is unclear what he did here.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מרחץ שפקקו נקביו מערב שבת",
+      "en": "A Tosefta teaches that a bathhouse sealed before Shabbat may be used right after Shabbat, and one sealed before a Festival lets a person sweat inside and rinse in the outer room.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מעשה במרחץ של בני ברק",
+      "en": "Rabbi Yehuda tells of Rabbi Elazar ben Azarya and Rabbi Akiva sweating in a sealed bathhouse in Benei Berak on a Festival, where the hot water was covered with boards; when the Sages heard, they permitted it even without boards, until transgressors increased and they began to forbid.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי עוברי עבירה",
+      "en": "Who were the transgressors? Bar Kappara: attendants who heated water on Shabbat and claimed it was heated before, so the Sages barred bathing but allowed sweating, then barred sweating and allowed Tiberias springs, then barred those too, and when the public ignored them, restored Tiberias and left only sweating barred.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "האי מאן דעבר אדרבנן, שרי למיקרי ליה עבריינא",
+      "en": "Rava says that one who violates a rabbinic decree may be called a transgressor, and the Gemara asks whose view this follows, continuing on 40b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Washing in water heated before Shabbat",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Face, hands and feet", "cells": ["Permitted", "Permitted"] },
+      { "label": "Whole body, one limb at a time", "cells": ["Permitted", "Forbidden"] }
+    ],
+    "ruling": ["Conclusively refuted by baraitas", "Supported by a baraita"]
+  }
+}

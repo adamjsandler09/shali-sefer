@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 47b",
+  "summary": "The amud finishes the discussion on reassembling loose parts on Shabbat, then discusses a vessel under a lamp to catch sparks. It closes the third chapter and opens the fourth, 'In what may one insulate,' with the Mishnah's list of materials in which a hot pot may not be wrapped to keep it warm. The Gemara begins to ask whether the residue of sesame is forbidden like that of olives, continuing on 48a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "רבן שמעון בן גמליאל אומר: אם היה רפוי — מותר",
+      "en": "The Tosefta finishes: one may not fasten the parts tightly, and if he does, he is liable for a sin-offering, but Rabban Shimon ben Gamliel permits parts that fit loosely, which Rabbi Abba and Rav Huna bar Chiyya relied on.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אנא כרבן שמעון בן גמליאל סבירא לי",
+      "en": "In Rav Chama's house a collapsible bed was reassembled on a Festival, and Rava answers a challenge that it is at most a rabbinic prohibition by saying he follows Rabban Shimon ben Gamliel for loose parts.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "נותנין כלי תחת הנר לקבל ניצוצות, ולא יתן לתוכו מים",
+      "en": "Mishnah: one may place a vessel under a lamp to catch sparks but not put water in it, since that extinguishes them.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא קמבטל כלי מהיכנו",
+      "en": "Doesn't the vessel become unusable once it receives the sparks? Rav Huna son of Rav Yehoshua says sparks have no substance and leave nothing in it.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "לימא תנן סתמא כרבי יוסי",
+      "en": "Is the ban on adding water an unattributed Mishnah like Rabbi Yosei, who forbids even indirectly causing a fire to go out?",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אפילו תימא רבנן, שאני הכא — מפני שמקרב את כיבויו",
+      "en": "A baraita bans it even before Shabbat, so it isn't Rabbi Yosei's ruling; Rav Ashi says even the Rabbis forbid it because adding water hastens the extinguishing.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אין טומנין לא בגפת ולא בזבל, לא במלח ולא בסיד ולא בחול",
+      "en": "Mishnah, opening chapter four: one may not insulate a pot in olive residue, manure, salt, lime or sand, whether moist or dry, since these generate heat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולא בתבן ולא בזגין ולא במוכין ולא בעשבין",
+      "en": "Straw, grape skins, soft rags and grass are forbidden while moist but allowed when dry.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "גפת של זיתים תנן, אבל דשומשמין שפיר דמי",
+      "en": "Does the Mishnah mean only olive residue, with sesame residue permitted, or sesame residue, with olive residue forbidden all the more?",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "קופה שטמן בה — אסור להניחה על גפת של זיתים",
+      "en": "Rabbi Zeira cites a Sage of Rabbi Yannai's school that a basket with insulated food may not be set on olive residue, suggesting the Mishnah means olive residue and sesame is allowed.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "לעולם אימא לך לענין הטמנה — דשומשמין נמי אסור",
+      "en": "The Gemara rejects this proof: for insulating, sesame residue is also forbidden, and the difference lies elsewhere; the rest continues on 48a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Reassembling a loose-fitting object on Shabbat",
+    "cols": ["Tanna Kamma", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Parts that fit loosely", "cells": ["Forbidden; exempt if done", "Permitted"] },
+      { "label": "Fastening them tightly", "cells": ["Liable for a sin-offering", "Not permitted (implied)"] }
+    ],
+    "ruling": ["Not decided", "Rava and Rabbi Abba relied on him"]
+  }
+}

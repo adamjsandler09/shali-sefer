@@ -1,0 +1,51 @@
+{
+  "ref": "Shabbat 41b",
+  "summary": "The amud asks whether pouring cold water into a hot urn is a forbidden act of hardening metal, as in a blacksmith's work. Abaye rereads the Mishnah as a ruling like Rabbi Yehuda, and Rav and Shmuel then dispute how much water one may add. The discussion of Shmuel's position continues on 42a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והלא מצרף",
+      "en": "Doesn't putting cold water into a hot metal urn harden it, like a blacksmith's quenching, which is a forbidden labor?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי שמעון היא, דאמר: דבר שאין מתכוין — מותר",
+      "en": "The Mishnah follows Rabbi Shimon, who permits an act whose forbidden result is not intended, since the person only wants to warm the water.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מידי מיחם שפינה ממנו מים קתני",
+      "en": "Abaye objects that the Mishnah says the urn was emptied, which suggests the person wants to fill it with other water, so it must mean 'removed from the fire' and the answer fails.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ורבי יהודה היא, דאמר דבר שאין מתכוין אסור",
+      "en": "Abaye reads the Mishnah in two parts: if hot water remains, one may add much cold water to warm it but not a little, and if the urn was emptied of its water one may add none at all because of hardening, which fits Rabbi Yehuda, who forbids an unintended result.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אמר רב: לא שנו אלא להפשיר, אבל לצרף — אסור",
+      "en": "Rav says the Mishnah permits adding water only to warm it, not to harden the urn, while Shmuel permits even that; the Gemara asks how hardening could be permitted ab initio, and restates the dispute as one of amount.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלא אי איתמר הכי איתמר",
+      "en": "Rav allows only an amount enough to warm the water and forbids an amount enough to harden the vessel, while Shmuel permits even that larger amount, since the hardening is unintended; his reasoning continues on 42a.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "How much cold water may go into the hot urn",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Amount that only warms the water", "cells": ["Permitted", "Permitted"] },
+      { "label": "Amount enough to harden the vessel", "cells": ["Forbidden", "Permitted"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

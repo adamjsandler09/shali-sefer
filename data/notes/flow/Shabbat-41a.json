@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 41a",
+  "summary": "The amud finishes the stories of Rabbi Zeira in the bath, including why he could bathe modestly yet not seem to deny the covenant of Abraham, then tells how he went to hear Rav Yehuda and learned practical health advice from how Rav Yehuda bathed. It then opens two Mishnayos on warming water in vessels on Shabbat: the mulyar and antikhi, and an urn emptied of hot water. The Gemara defines the vessels and what the second Mishnah means, continuing on 41b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דלית ליה גידודי, הא דאית ליה גידודי",
+      "en": "The baraita barring swimming in a pool is about one with no embankments, which looks like a sea or river; Rabbi Abbahu bathed in a pool with embankments, which looks like a vessel.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אנא חזיתיה לרבי אבהו שהניח ידיו כנגד פניו של מטה",
+      "en": "Rabbi Zeira did not know whether Rabbi Abbahu touched himself while covering himself; the Gemara says obviously not, because Rabbi Eliezer compares holding oneself to urinating to bringing a flood, and Abaye answers that the fear of the river keeps one from improper thoughts.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "כל המניח ידיו כנגד פניו של מטה",
+      "en": "Rav says covering oneself looks like denying the covenant of Abraham; the Gemara reconciles it by saying covering is wrong when entering the water with no one facing him, but allowed on coming out, when people are on the bank.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "רבי זירא הוה קא משתמיט מדרב יהודה",
+      "en": "Rabbi Zeira avoided Rav Yehuda, who held that going from Babylonia to Eretz Yisrael breaks a commandment, but went to hear one teaching, and found him in the bathhouse telling his servants to bring natron and a comb, breathe out steam, and drink the bath water, which satisfied Rabbi Zeira.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אשתו מיא דבי באני מאי מעליותא",
+      "en": "Why drink the bath water? A baraita lists health habits: one who eats without drinking, or without walking four cubits, harms himself, and one who bathes in hot water without drinking some is like an oven lit only outside, or without cold rinse like iron not cooled, or without oil like water poured on a barrel's outside.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מוליאר הגרוף שותין הימנו בשבת",
+      "en": "Mishnah: from a swept mulyar, a bronze vessel with water inside and coals outside, one may drink on Shabbat; from an antikhi, even if swept, one may not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אנטיכי: רבה אמר בי כירי",
+      "en": "What is an antikhi? Rabba says water in a stove's wall, Rav Nachman bar Yitzchak says two stacked cauldrons with coals below; a baraita agrees with Rav Nachman that its copper heats it even when swept.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "המיחם שפינהו לא יתן לתוכו צונן בשביל שיחמו",
+      "en": "Mishnah: after an urn is emptied of hot water, one may not put cold water in to heat it, but one may add some to the urn or a cup merely to warm it.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "לא יתן לתוכן מים מועטים כדי שיחמו",
+      "en": "Rav Adda bar Mattana resolves the apparent contradiction: a small amount of cold water, which would get hot, is forbidden, but a large amount, which will only warm, is permitted.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "What is an antikhi",
+    "cols": ["Rabba", "Rav Nachman bar Yitzchak"],
+    "rows": [
+      { "label": "The vessel", "cells": ["A stove with a water space in its wall", "Two stacked cauldrons, coals below"] },
+      { "label": "Related case", "cells": ["Forbidding a cauldron is not implied", "If a cauldron is forbidden, a stove is all the more so"] }
+    ],
+    "ruling": ["Not decided", "Supported by a baraita"]
+  }
+}

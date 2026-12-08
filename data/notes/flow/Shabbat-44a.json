@@ -1,0 +1,71 @@
+{
+  "ref": "Shabbat 44a",
+  "summary": "The amud settles that one may rescue a corpse from a fire, then moves to the Mishnah on moving oil lamps on Shabbat, where Rabbi Yehuda forbids old lamps and Rabbi Shimon forbids only a lamp burning that Shabbat. A baraita gives Rabbi Meir's and Rabbi Eliezer son of Rabbi Shimon's views as well, and the Gemara works out why Rabbi Shimon forbids a cup, bowl and lantern. It ends by testing Rav's rule about a bed set aside for money, continuing on 44b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה בן לקיש במת",
+      "en": "Rabbi Yehuda ben Lakish permits rescuing a corpse from a fire so that the person does not extinguish it; Rabbi Yochanan rules like him.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מותר השמן שבנר ושבקערה אסור. ורבי שמעון מתיר",
+      "en": "A baraita: the oil left in a lamp or bowl is forbidden, while Rabbi Shimon permits it, as he does not forbid set-aside items.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מטלטלין נר חדש אבל לא ישן",
+      "en": "Mishnah: a new lamp may be moved but not an old one; Rabbi Shimon says all lamps may be moved except one burning on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי מאיר אומר: כל הנרות מטלטלין, חוץ מן הנר שהדליקו בו בשבת",
+      "en": "The baraita adds Rabbi Meir, who forbids only a lamp lit that Shabbat, Rabbi Shimon, who permits it once extinguished but not a cup, bowl or lantern, and Rabbi Eliezer son of Rabbi Shimon, who allows using the dripping oil even while it burns.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "רבי אליעזר ברבי שמעון סבר לה כאבוה בחדא",
+      "en": "Abaye says Rabbi Eliezer agrees with his father that set-aside items are not barred, but disagrees by permitting use even while the flame still burns.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא הני? אמר עולא: סיפא אתאן לרבי יהודה",
+      "en": "Why does even Rabbi Shimon forbid a cup, bowl and lantern? Ulla says the last clause returns to Rabbi Yehuda; Mar Zutra objects that 'however' would then make no sense and explains that Rabbi Shimon permits a small lamp expected to go out, not a large vessel with much oil.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מותר השמן שבנר ושבקערה — אסור, ורבי שמעון מתיר",
+      "en": "But the earlier baraita has Rabbi Shimon permit oil in a bowl; the answer is that there it is a small bowl like a lamp, here a large one like a cup.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "פמוט שהדליקו בו בשבת, לדברי המתיר — אסור",
+      "en": "Rabbi Zeira says a candlestick lit on Shabbat is forbidden for the permitting view and permitted for the forbidding view, but a baraita shows Rabbi Yehuda also forbids it, so the corrected statement is that all forbid one lit on Shabbat and all permit one that was not.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מטה שיחדה למעות אסור לטלטלה",
+      "en": "Rav: a bed set aside for money may not be moved; Rav Nachman bar Yitzchak objects from the Mishnah that one may move a new lamp but not an old one, continuing on 44b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Moving oil lamps on Shabbat",
+    "cols": ["Rabbi Yehuda", "Rabbi Meir", "Rabbi Shimon", "Rabbi Eliezer son of Rabbi Shimon"],
+    "rows": [
+      { "label": "New lamp", "cells": ["Permitted", "Permitted", "Permitted", "Not stated"] },
+      { "label": "Old lamp", "cells": ["Forbidden", "Permitted", "Permitted", "Not stated"] },
+      { "label": "Lamp lit this Shabbat, now out", "cells": ["Not stated", "Forbidden", "Permitted", "Oil may be used"] },
+      { "label": "Lamp still burning", "cells": ["Not stated", "Forbidden", "Forbidden", "Oil may be used"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Not decided"]
+  }
+}

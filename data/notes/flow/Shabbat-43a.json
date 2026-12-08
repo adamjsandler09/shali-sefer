@@ -1,0 +1,88 @@
+{
+  "ref": "Shabbat 43a",
+  "summary": "Abaye keeps testing Rabba's rule that one may protect property on Shabbat only in common cases, and Rabba answers each case. Rav Yosef then gives a different reason for Rav Chisda's rule, that a vessel becomes unusable once it holds a forbidden item. Rabbi Yitzchak forbids even covering the egg, and the Gemara tests him with cases of mats on stones, bricks and a beehive, continuing on 43b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "כופין קערה על הנר שלא יאחז בקורה",
+      "en": "Abaye objects that one may overturn a bowl over a lamp so it does not ignite a beam; Rabba says this is in low-ceilinged houses, where fires are common.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וכן קורה שנשברה, סומכין אותה בספסל ובארוכות המטה",
+      "en": "A broken roof beam may be propped with a bench or bed frame, which Rabba says is about new beams, which often crack.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "נותנין כלי תחת הדלף בשבת",
+      "en": "A vessel may be placed under a ceiling leak, which Rabba says is about new houses, which commonly leak.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "היינו טעמא דרב חסדא: משום דקא מבטל כלי מהיכנו",
+      "en": "Rav Yosef gives a different reason for Rav Chisda: a vessel that catches an egg is made unusable on Shabbat, since it now holds something that may not be moved.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חבית של טבל שנשברה — מביא כלי אחר ומניח תחתיה",
+      "en": "Abaye objects from the broken barrel of untithed produce; Rav Yosef answers that untithed produce is considered available for use on Shabbat, as tithing it would make it permitted.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "נותנין כלי תחת הנר לקבל ניצוצות",
+      "en": "A vessel may be placed under a lamp to catch sparks; Rav Huna son of Rav Yehoshua says sparks have no substance and do not make the vessel unusable.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "סומכין אותה בספסל או בארוכות המטה",
+      "en": "Propping a broken beam with a bench seems to make the bench unusable; the answer is that the bench only loosely supports it and can be taken away.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "בדלף הראוי",
+      "en": "A vessel under a leak must be catching water fit to drink, which is permitted to move, so the vessel does not become unusable.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "כופין את הסל לפני האפרוחין שיעלו וירדו",
+      "en": "Overturning a basket for chicks to climb is permitted if the basket may be moved after they leave; Rabbi Abbahu limits the baraita barring it to a basket the chicks stood on all of twilight, since status is fixed at twilight.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כשם שאין נותנין כלי תחת תרנגולת לקבל ביצתה",
+      "en": "Rabbi Yitzchak holds that just as a vessel may not catch the egg, a vessel may not cover it either, since a vessel may be moved only for something that may itself be moved; the earlier objections are answered by saying the vessel's location was needed.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אין מטלטלין אותה לכסות בה את הכלי",
+      "en": "A baraita allows covering an egg laid on Shabbat or a Festival with a vessel so it won't break, which seems to contradict Rabbi Yitzchak; the answer is again that one needed the vessel's place.",
+      "refTo": 10
+    },
+    {
+      "type": "p",
+      "he": "פורסין מחצלות על גבי אבנים בשבת",
+      "en": "Spreading mats on stones, bricks or a beehive on Shabbat is also raised against Rabbi Yitzchak, and answered case by case: the stones suit the bathroom, the bricks serve as seats, and the hive holds honey; the rest continues on 43b.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Protecting a laid egg with a vessel",
+    "cols": ["Rav Chisda", "Rabbi Yitzchak"],
+    "rows": [
+      { "label": "Vessel under hen to catch the egg", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Overturning a vessel on a laid egg", "cells": ["Permitted", "Forbidden"] },
+      { "label": "Reason given", "cells": ["Common cases of protection, or vessel not made unusable", "A vessel may be moved only for a movable item"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

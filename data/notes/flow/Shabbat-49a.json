@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 49a",
+  "summary": "The amud finishes the rule on connected parts, then returns to chapter four's Mishnah on materials for insulating a pot, asking what 'moist' means. A new Mishnah lists clothing, produce, doves' wings and shavings as allowed, which leads to the story of Elisha, Man of Wings, and his tefillin. It ends with a Mishnah on hides and fleece, where Rabbi Elazar ben Azarya and the Sages differ on removing a pot from a basket of fleece, and a question whether a craftsman's hides may be moved, continuing on 49b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וגזרו רבנן על טומאה שלא בשעת מלאכה משום טומאה שבשעת מלאכה",
+      "en": "The Sages decreed that such parts count as connected for impurity even when not in use, and as not connected for sprinkling even when in use, out of concern for the other case.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: לחין מחמת עצמן, או דילמא לחין מחמת דבר אחר",
+      "en": "When the Mishnah forbids insulating in moist straw or soft material, does it mean naturally moist material or material wet from something else?",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אי אמרת בשלמא לחין מחמת דבר אחר — שפיר",
+      "en": "The question is whether soft material can be naturally moist, which the Gemara answers is possible with wool plucked from an animal's thighs, and the same is said about the dry clothing in Rabbi Oshaya's baraita, so the dilemma stays open.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "טומנין בכסות ובפירות, בכנפי יונה ובנסורת של חרשים",
+      "en": "Mishnah: one may insulate in clothing, produce, doves' wings, wood shavings and fine flax chaff, while Rabbi Yehuda forbids fine material and permits coarse.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תפילין צריכין גוף נקי כאלישע בעל כנפים",
+      "en": "Rabbi Yannai says tefillin need a clean body like Elisha, Man of Wings; Abaye says one may not pass gas in them and Rava says one may not sleep in them.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "והיה אלישע מניחם ויוצא לשוק",
+      "en": "Elisha wore tefillin in public despite a Roman decree, and when a soldier chased him he said it was dove's wings in his hand, which became true; Israel is compared to a dove whose wings protect it as mitzvos protect Israel.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "רבי יהודה אנסורת של חרשין קאי, או אנעורת של פשתן קאי",
+      "en": "Does Rabbi Yehuda's distinction apply to wood shavings or to flax chaff? A baraita that fine flax chaff is like manure shows he means flax chaff.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "טומנין בשלחין ומטלטלין אותן, בגיזי צמר ואין מטלטלין אותן",
+      "en": "Mishnah: one may insulate in animal hides and move them, but fleece may not be moved, so one lifts the cover and lets the fleece fall.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קופה, מטה על צדה ונוטל, שמא יטול ואינו יכול להחזיר",
+      "en": "Rabbi Elazar ben Azarya says to lean the basket on its side to remove the pot, since the fleece could collapse and prevent returning it; the Sages say he may take the pot and put it back.",
+      "refTo": 8
+    },
+    {
+      "type": "q",
+      "he": "שלחין של בעל הבית תנן, אבל של אומן",
+      "en": "Do the hides of the Mishnah mean a homeowner's hides only, with a craftsman's hides barred because he is particular about them? Rabbi Yonatan ben Elazar thinks so, and Rabbi Chanina bar Chama begins a different report, continuing on 49b.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Removing a pot from a basket of fleece",
+    "cols": ["Rabbi Elazar ben Azarya", "The Sages"],
+    "rows": [
+      { "label": "How to take the pot out", "cells": ["Lean the basket on its side", "Lift the pot out directly"] },
+      { "label": "Putting the pot back", "cells": ["Fear it cannot be returned", "May replace it"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

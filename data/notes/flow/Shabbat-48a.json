@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 48a",
+  "summary": "The amud finishes the question of sesame residue and tells two stories of Rabba correcting servants of the Exilarch's household over heating water and squeezing cloth. It then asks whether soft material used to insulate a pot may later be moved, and whether stuffing may be put back in a pillow on Shabbat. It ends as Rav Kahana objects to Rav's ruling that opening a shirt collar on Shabbat carries a sin-offering, continuing on 48b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "דזיתים מסקי הבלא, דשומשמין לא מסקי הבלא",
+      "en": "The difference between the two residues is raising heat: olive residue sends up heat even when food only rests on it, so that is forbidden, but sesame residue does not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חזיוה לההוא עבדא דאנח כוזא דמיא אפומא דקומקומא",
+      "en": "Rabba rebukes a servant of the Exilarch for setting a jug of cold water on a hot kettle's mouth, since that heats the water, unlike setting one urn on another, which only preserves heat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פרס דסתודר אפומיה דכובא ואנח נטלא עילויה",
+      "en": "Rabba rebukes him again for a cup on a kerchief over a vat, because the servant, who cares about the kerchief, will wring it out, unlike a cloth he does not care about.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מוכין שטמן בהן, מהו לטלטלן בשבת",
+      "en": "Rav Adda bar Mattana asks Abaye whether soft material used to insulate a pot may be moved on Shabbat, as it now seems to have a use.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "וכי מפני שאין לו קופה של תבן, עומד ומפקיר קופה של מוכין",
+      "en": "Abaye answers that a person does not give up his soft material just because he had no straw, so it stays set aside.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "טומנין בגיזי צמר ובציפי צמר",
+      "en": "A baraita permits insulating in wool and soft material but says one may not move them, which seems to support Abaye; the Gemara answers that it refers to material not used for insulating, and teaches that it cannot be used to sit on.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "רב חסדא שרא לאהדורי אודרא לבי סדיא בשבתא",
+      "en": "Rav Chisda permitted putting stuffing back in a pillow on Shabbat, but Rav Chanan son of Rav Chisda objects from a baraita that forbids placing soft material in a pillow on a Festival or Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הא בחדתי הא בעתיקי",
+      "en": "The baraita forbids stuffing a new pillow, which makes a new vessel, while Rav Chisda permits refilling an old one, and a baraita adds that stuffing that fell out may be replaced even on Shabbat.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הפותח בית הצואר בשבת — חייב חטאת",
+      "en": "Rav says one who opens a new neck opening in a shirt on Shabbat is liable for a sin-offering, since he makes the shirt wearable.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב כהנא",
+      "en": "Rav Kahana objects to Rav's ruling, with the details continuing on 48b.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,45 @@
+{
+  "ref": "Shabbat 44b",
+  "summary": "The amud finishes the challenge to Rav's rule about a bed set aside for money, which Rav restates in a more careful form: a bed becomes forbidden for the whole Shabbat if money was on it at twilight. Rabbi Eliezer's objection from a Mishnah about a wagon's undercarriage is answered by saying that Mishnah follows Rabbi Shimon and Rav follows Rabbi Yehuda. The amud is short and the discussion of set-aside items continues on 45a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ומה נר דלהכי עבידא, כי לא אדליק בה שרי לטלטולה",
+      "en": "Rav Nachman bar Yitzchak argues that if an unlit lamp, made for lighting, may be moved, then a bed, which is not made for money, certainly may be moved.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אלא אי איתמר, הכי איתמר",
+      "en": "Rav's rule is restated: a bed designated for money is forbidden if money was left on it and permitted if not, while an undesignated bed is forbidden if money is on it, but only when money was on it at twilight.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי אליעזר: מוכני שלה בזמן שהיא נשמטת",
+      "en": "Rabbi Eliezer objects from the Mishnah on a wagon's detachable undercarriage, which says one may not pull the wagon on Shabbat when money is on it.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "הא אין עליה מעות — שריא, אף על גב דהוו עליה בין השמשות",
+      "en": "By inference, if no money is on the wagon it may be pulled even if money was on it at twilight, which contradicts Rav's rule about twilight.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "ההיא רבי שמעון היא דלית ליה מוקצה, ורב כרבי יהודה סבירא ליה",
+      "en": "That Mishnah follows Rabbi Shimon, who does not accept set-aside items, while Rav follows Rabbi Yehuda, for whom an item set aside at twilight stays forbidden all Shabbat.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "A wagon or bed that had money on it at twilight",
+    "cols": ["Rabbi Shimon (the Mishnah)", "Rabbi Yehuda (Rav)"],
+    "rows": [
+      { "label": "Prohibition of set-aside items", "cells": ["Does not apply", "Applies"] },
+      { "label": "Money on it at twilight, gone now", "cells": ["Permitted to move", "Forbidden all Shabbat"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

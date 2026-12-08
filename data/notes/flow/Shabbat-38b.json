@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 38b",
+  "summary": "The amud finishes the question of returning a pot to the stove on Shabbat, including whether it matters if the pot was set down on the ground, and leaves several doubts open. It then explains the Mishnah's rules for an oven and a kupach, a small stove, which sits between a stove and an oven in heat. Finally a new Mishnah forbids helping an egg roast by warming it near hot water or in heated cloths or sand, and the Gemara starts asking whether doing so is a sin-offering offence, continuing on 39a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ואף רבי אושעיא סבר אף מחזירין אפילו בשבת",
+      "en": "Rav Sheshet explains that 'one may even return' applies on Shabbat itself, and Rav Oshaya agrees: he saw Rabbi Chiyya the Great have a kettle carried up, poured from, and set back on the stove without comment.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא שעודן בידו, אבל הניחן על גבי קרקע אסור",
+      "en": "Rabbi Tadai says the permission applies only while the pot is still in his hand; Rabbi Ami dismisses this as Rabbi Tadai's own practice and reports that Rabbi Yochanan permits returning it even after it was set on the ground.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "פליגי בה רב דימי ורב שמואל בר יהודה",
+      "en": "Rav Dimi and Rav Shmuel bar Yehuda disagree in the name of Rabbi Elazar on exactly this, and Chizkiya reports two versions of Abaye's view about whether the person originally meant to return the pot.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "בעי רבי ירמיה: תלאן במקל מהו",
+      "en": "Rabbi Yirmeya asks about hanging the pot on a stick or setting it on a bed, and Rav Ashi asks about moving food from one urn to another; these stay unresolved.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "תנור שהסיקוהו בקש ובגבבא לא יתן בין מתוכו בין מעל גביו",
+      "en": "Mishnah: one may not put a pot inside or on top of an oven even if it was fired with straw; a kupach fired with straw is like a stove, but if fired with pomace or wood it is like an oven.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "איתיביה אביי: כופח שהסיקוהו בקש ובגבבא",
+      "en": "Rav Yosef thought the Mishnah forbids only putting a pot actually in or on an oven and permits leaning it against one; Abaye objects that the kupach clause, 'like an oven', must then be about leaning, since placing a pot on even an unswept stove is forbidden.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "הכא בכופח גרוף וקטום, ותנור גרופה וקטומה עסקינן",
+      "en": "Rav Adda bar Ahava says the Mishnah means a swept, ash-covered kupach, so its meaning is that unlike a stove, one still may not place a pot on top; a baraita supports Abaye that leaning against an oven is forbidden but leaning against a kupach fired with straw is permitted.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "האי כופח היכי דמי",
+      "en": "Rav Acha son of Rava asks why a kupach has its own rules, and Rav Ashi answers that its heat is greater than a stove's and less than an oven's; Rabbi Yosei bar Chanina adds that a kupach fits one pot and a stove two.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין נותנין ביצה בצד המיחם בשביל שתתגלגל",
+      "en": "Mishnah: one may not place an egg beside a hot urn so it roasts slightly, wrap it in sun-heated cloths, or bury it in sun-heated sand; Rabbi Yosei permits the cloths. It also tells how the people of Tiberias ran cold water through a hot canal, and the Rabbis ruled such water forbidden for bathing and drinking on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: גלגל מאי",
+      "en": "If someone did slightly roast the egg, what is his status? Rav Yosef says he is liable for a sin-offering, and Mar son of Ravina begins to bring a Mishnah in support, continuing on 39a.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Returning a pot to the stove after setting it down",
+    "cols": ["Rabbi Tadai (and one version of Rabbi Elazar)", "Rabbi Yochanan (and the other version)"],
+    "rows": [
+      { "label": "Pot still in his hand", "cells": ["Permitted", "Permitted"] },
+      { "label": "Pot set on the ground", "cells": ["Forbidden", "Permitted"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

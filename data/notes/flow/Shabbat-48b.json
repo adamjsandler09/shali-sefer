@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 48b",
+  "summary": "The amud finishes the objection to Rav's ruling on a shirt collar by distinguishing an organic connection from a stopper, which leads into a discussion of when joined items count as connected for ritual impurity. It examines a Mishnah of Rabbi Meir and Rabbi Shimon on the receptacles of a stove, and ends with Rava's rule that parts count as connected only while in use.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "זה חיבור, וזה אינו חיבור",
+      "en": "Rava answers Rav Kahana's comparison of the shirt collar to piercing a barrel stopper: a collar is part of the weave, while a stopper is a separate piece, so piercing it makes no new vessel.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "שלל של כובסין, ושלשלת של מפתחות",
+      "en": "Rabbi Yirmeya notes that launderers' basting and a ring of keys count as connected for impurity even when not in use, then raises a contradiction.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מקל שעשאו יד לקורדום — חיבור לטומאה בשעת מלאכה",
+      "en": "A stick made into an axe handle counts as connected only while in use, so it seems that being out of use means no connection.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "התם שלא בשעת מלאכה אדם עשוי לזורקו לבין העצים",
+      "en": "Rabbi Zeira: an unused axe handle is tossed among the wood, but a person prefers keeping basting and keys attached so he can wash them again.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא הא מלתא דאמור רבנן כל המחובר לו הרי הוא כמוהו",
+      "en": "Who is the Tanna behind the rule that whatever is connected to an object is like it?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי מאיר היא. דתנן: בית הפך ובית התבלין ובית הנר שבכירה",
+      "en": "Rav says it is Rabbi Meir, who makes a stove's oil, spice and lamp receptacles impure by touch but not by air space, while Rabbi Shimon declares them pure.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אי ככירה דמו — אפילו באויר נמי ליטמו",
+      "en": "Rabbi Meir's view seems inconsistent: if the receptacles are like the stove, air space should make them impure, and if not, even touch should not.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "לעולם לאו ככירה דמו ורבנן הוא דגזרו בהו",
+      "en": "The receptacles are not like the stove by Torah law; the Sages decreed impurity for them but asked why the decree does not include air space.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "עבדו בהו רבנן היכרא",
+      "en": "The Sages made a visible difference so that no one would burn teruma or consecrated items that were only rabbinically impure.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "מספורת של פרקים ואיזמל של רהיטני חיבור לטומאה",
+      "en": "A baraita says scissors made of parts and a carpenter's plane blade are connected for impurity but not for sprinkling the purification water; the Gemara asks why it is one or the other.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "דבר תורה בשעת מלאכה חיבור",
+      "en": "Rava: by Torah law, parts are connected while in use, for both impurity and sprinkling, and not connected when not in use.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Receptacles inside a stove",
+    "cols": ["Rabbi Meir", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Stove touched by a creeping animal", "cells": ["Receptacles become impure", "Receptacles stay pure"] },
+      { "label": "Creeping animal only in the stove's air space", "cells": ["Receptacles stay pure", "Receptacles stay pure"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

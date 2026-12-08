@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 40b",
+  "summary": "The amud finishes the bathhouse topic and moves to warming things by a fire on Shabbat: water to take off the chill, a towel for a pained stomach, and oil, where the first Tanna, Rabbi Yehuda and Rabban Shimon ben Gamliel are explained in two ways. Rabbi Yehuda HaNasi's instruction in the bath shows that oil can cook and a second vessel does not, and the Gemara asks how he could speak Torah in a bathhouse. It ends as Rabbi Zeira recalls Rabbi Abbahu floating in a bath, continuing on 41a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמבטיאות של כרכים מטייל בהן ואינו חושש",
+      "en": "Rabba's remark about calling one who breaks a rabbinic decree a transgressor follows the baraita that used that word; a Tosefta lets one stroll in city bathhouses, and Rava limits this to cities, since small village bathhouses are hot enough to cause sweating.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מתחמם אדם כנגד המדורה ויוצא ומשתטף בצונן",
+      "en": "One may warm himself by a fire and then rinse in cold water, but not the reverse, which would warm the water on his body; a person with a stomach ache may warm a towel and place it on himself, but not a kettle of hot water.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מביא אדם קיתון מים ומניחו כנגד המדורה",
+      "en": "A jug of water may be set by a fire only to take off the chill, and the baraita adds Rabbi Yehuda's permission for a woman to warm oil only to lukewarm, and Rabban Shimon ben Gamliel's permission to oil her hand and warm it for her young son.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שמן מה הוא לתנא קמא",
+      "en": "What is oil's status for the first Tanna? Rabba and Rav Yosef say he permits it, since oil is not subject to cooking even if the hand recoils from it; Rav Nachman bar Yitzchak says he forbids it, and the three views then separate differently in each explanation.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "אחד שמן ואחד מים, יד סולדת בו — אסור",
+      "en": "Shmuel: for both oil and water, a heat at which the hand recoils is forbidden and less is permitted; Rachava defines it as heat that would scald a baby's stomach.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "פעם אחת נכנסתי אחר רבי לבית המרחץ",
+      "en": "Rabbi Yehuda HaNasi told Rav Yitzchak bar Avdimi to take bath water in a second vessel to warm oil, from which the Gemara learns three things: oil is subject to cooking, a second vessel does not cook, and warming oil counts as cooking it.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "היכי עביד הכי, והאמר רבה בר בר חנה",
+      "en": "How could Rabbi speak Torah in a bathhouse, where Torah thoughts are barred even in a secular language? The Gemara answers that preventing someone from sinning is different, as when Rabbi Meir told his student not to rinse or oil the bathhouse floor.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רבינא: שמע מינה המבשל בחמי טבריא בשבת — חייב",
+      "en": "Ravina learns from this story that cooking in the Tiberias springs makes one liable; when Rav Chisda is cited as exempting, the Gemara says 'liable' means only rabbinic lashes for rebellion.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "אנא חזיתיה לרבי אבהו דשט באמבטי",
+      "en": "Rabbi Zeira says he saw Rabbi Abbahu float in a bath and does not know whether his feet lifted off the bottom; the Gemara notes that a baraita bars swimming in a full pool and begins to resolve it, continuing on 41a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Warming oil by the fire on Shabbat",
+    "cols": ["First Tanna (Rabba, Rav Yosef)", "First Tanna (Rav Nachman bar Yitzchak)", "Rabbi Yehuda", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      { "label": "Is oil subject to cooking?", "cells": ["No", "Yes", "Yes", "Yes"] },
+      { "label": "Is mere warming cooking?", "cells": ["Not relevant", "Yes", "No", "Yes"] },
+      { "label": "Oil near the fire", "cells": ["Permitted", "Forbidden", "Permitted if only lukewarm", "Only hand-and-child case"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Not decided", "Not decided"]
+  }
+}

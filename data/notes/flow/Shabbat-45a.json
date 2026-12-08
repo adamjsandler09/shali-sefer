@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 45a",
+  "summary": "The amud continues the question of whether Rav follows Rabbi Yehuda on set-aside items, with a proof from a palm tree and an emergency exception for Hanukkah lights. It then asks how far Rabbi Shimon accepts the idea, as Rabbi Yochanan limits it to oil in a burning lamp, and the Gemara tests this with the sukka and with drying fruit. It ends as Rabbi Shimon bar Rabbi asks his father a question, continuing on 45b.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "מניחין נר על גבי דקל בשבת",
+      "en": "Rav allows putting a lamp on a palm tree before Shabbat but not before a Festival, which makes sense only if he follows Rabbi Yehuda: on Shabbat the lamp is set aside and won't be carried, while on a Festival one may carry it and might climb the tree.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורב כרבי יהודה סבירא ליה? והא בעו מיניה דרב",
+      "en": "But Rav permitted moving a Hanukkah lamp from before the Persian fire priests on Shabbat; the answer is that this was an emergency, and Rav said Rabbi Shimon may be relied on in such a case.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "חטים שזרען בקרקע, וביצים שתחת תרנגולת — מהו",
+      "en": "Reish Lakish asks whether Rabbi Shimon forbids sown wheat or eggs under a hen, items one set aside by his own hand; Rabbi Yochanan answers that Rabbi Shimon recognizes set-aside only for oil in a burning lamp, set aside for its mitzva and its prohibition.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולית ליה הוקצה למצותו",
+      "en": "Doesn't Rabbi Shimon also forbid what is set aside only for a mitzva? A baraita forbids using the decorations hung in a sukka until the Festival ends unless one stipulated otherwise.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אין נוטלין עצים מן הסוכה ביום טוב אלא מן הסמוך לה",
+      "en": "That baraita follows Rabbi Shimon, as shown by Rabbi Chiyya bar Yosef's baraita, where Rabbi Shimon permits taking wood from an ordinary sukka but both agree the Sukkot sukka is forbidden; so Rabbi Yochanan's rule is revised to cover anything similar to oil in a lamp.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אין מוקצה לרבי שמעון אלא גרוגרות וצימוקים בלבד",
+      "en": "Shmuel says Rabbi Shimon recognizes set-aside only for dried figs and raisins, but a baraita extends the rule for fruit left on the roof to peaches, quinces and all fruits.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מני? אילימא רבי יהודה",
+      "en": "Whose view is that baraita? If Rabbi Yehuda, it would be unnecessary, since if he forbids what one did not reject by hand, he surely forbids what one did.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "לעולם רבי יהודה, ואוכל אצטריכא ליה",
+      "en": "It is Rabbi Yehuda, and it teaches that someone eating figs who leaves some on the roof has turned his mind from them and needs to designate them again.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "בעא מיניה רבי שמעון בר רבי מרבי",
+      "en": "Rabbi Shimon bar Rabbi raises a question to his father, Rabbi Yehuda HaNasi, which continues on 45b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Taking wood from the sukka on a Festival",
+    "cols": ["Rabbi Yehuda (first Tanna)", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Wood from an ordinary sukka for shade", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Wood from the Sukkot sukka itself", "cells": ["Forbidden", "Forbidden"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

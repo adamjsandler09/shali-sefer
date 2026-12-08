@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 49b",
+  "summary": "The amud finishes whether a craftsman's hides may be moved on Shabbat, then asks what the thirty-nine primary labors correspond to. Rabbi Chanina bar Chama says the labors of the Tabernacle and Rabbi Shimon ben Yosei ben Lakunya says the count of the word 'labor' in the Torah, and a baraita supports the Tabernacle. It ends with Rava's rule on moving fleece after insulating food in it, and a Sage's objection, continuing on 50a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אבא — שלחא הוה, ואמר הביאו שלחין ונשב עליהן",
+      "en": "Rabbi Chanina bar Chama reports Rabbi Yishmael son of Rabbi Yosei saying his father was a tanner and told people to bring hides to sit on, so even a craftsman's hides may be moved.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נסרין של בעל הבית מטלטלין אותן, ושל אומן אין מטלטלין אותן",
+      "en": "A baraita forbids moving a craftsman's boards, but boards are different because he is particular that they not be damaged, whereas hides are not damaged by sitting.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "עורות, בין עבודין ובין שאין עבודין, מותר לטלטלן בשבת",
+      "en": "A baraita permits moving hides, tanned or not, which the Gemara first reads as covering a craftsman's hides too, then limits to a homeowner's, since the whole baraita speaks about a homeowner.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עורות של בעל הבית מטלטלין אותן, ושל אומן אין מטלטלין אותן",
+      "en": "This parallels a Tannaitic dispute: the first Tanna forbids a craftsman's hides, while Rabbi Yosei permits both.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הא דתנן אבות מלאכות ארבעים חסר אחת, כנגד מי",
+      "en": "The same Sages ask what the thirty-nine primary labors correspond to.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כנגד עבודות המשכן",
+      "en": "Rabbi Chanina bar Chama says they correspond to the labors of the Tabernacle, while Rabbi Shimon ben Yosei ben Lakunya says to the thirty-nine times the Torah says 'labor', 'his labor' and 'the labor of'.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ויבא הביתה לעשות מלאכתו, ממנינא הוא, או לא",
+      "en": "Rav Yosef asks whether the verse about Joseph entering to do his work is counted; Abaye says count them in a Torah scroll.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "והמלאכה היתה דים ממנינא הוא",
+      "en": "Rav Yosef's doubt is that the Tabernacle verse 'the labor was sufficient' may also be counted, and whether either verse counts depends on the other; it stays unresolved.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "אין חייבין אלא על מלאכה שכיוצא בה היתה במשכן",
+      "en": "A baraita supports the Tabernacle view: one is liable only for a labor like one done in the Tabernacle, such as sowing and reaping.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הם העלו את הקרשים מקרקע לעגלה",
+      "en": "The baraita derives the carrying labors from moving boards between ground and wagon, and the Gemara explains that moving from one private domain to another means going through a public domain between wagons.",
+      "refTo": 9
+    },
+    {
+      "type": "c",
+      "he": "לא שנו אלא שלא טמן בהן, אבל טמן בהן — מטלטלין אותן",
+      "en": "Rava says fleece may not be moved unless food was insulated in it, but a Sage new to the study hall objects from the Mishnah, which forbids moving it after insulating; the discussion continues on 50a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What the 39 primary labors correspond to",
+    "cols": ["Rabbi Chanina bar Chama", "Rabbi Shimon ben Yosei ben Lakunya"],
+    "rows": [
+      { "label": "Source of the number 39", "cells": ["Labors of the Tabernacle", "Times 'labor' appears in the Torah"] },
+      { "label": "Support", "cells": ["A baraita on Tabernacle labors", "Open question about which verses are counted"] }
+    ],
+    "ruling": ["Supported by a baraita", "Not decided"]
+  }
+}

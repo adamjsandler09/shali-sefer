@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 42a",
+  "summary": "The amud closes the Rav and Shmuel dispute by showing that Shmuel permits an unintended forbidden result but not a labor done without need. It then brings a baraita where Beit Shammai, Beit Hillel and Rabbi Shimon ben Menasya differ over mixing hot and cold water, and the Gemara asks how to read Rav Nachman's ruling and whether a basin is like a bath. It ends by turning to a new Mishnah on adding spices to a pot removed from the fire, continuing on 42b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מותר",
+      "en": "Shmuel permits even an amount large enough to harden the vessel, since the person does not intend that forbidden result.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "למימרא דשמואל כרבי שמעון סבירא ליה",
+      "en": "Does Shmuel then agree with Rabbi Shimon? Shmuel himself allows putting out a hot metal coal in a public place to prevent injury but not a wood coal, whereas Rabbi Shimon would allow both.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "בדבר שאין מתכוין סבר לה כרבי שמעון",
+      "en": "Shmuel agrees with Rabbi Shimon on an unintended result but with Rabbi Yehuda on a labor done without need; Ravina draws from this that a thorn in the public domain may be moved less than four cubits at a time, or any distance in a karmelit.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "נותן אדם חמין לתוך הצונן, ולא הצונן לתוך החמין",
+      "en": "A baraita: Beit Shammai allow hot into cold but not cold into hot, Beit Hillel allow both in a cup but in a bath only hot into cold, and Rabbi Shimon ben Menasya forbids even hot into cold; Rav Nachman rules like Rabbi Shimon ben Menasya.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "סבר רב יוסף למימר ספל הרי הוא כאמבטי",
+      "en": "Rav Yosef thought a basin is like a bath; Abaye cites Rabbi Chiyya that it is not, and asks whether Rav Nachman's ruling would otherwise make washing with hot water impossible on Shabbat.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מי סברת רבי שמעון אסיפא קאי? ארישא קאי",
+      "en": "Rabbi Shimon ben Menasya actually refers to the Mishnah's first clause, forbidding cold into hot, and does not follow Beit Shammai but holds that they and Beit Hillel did not dispute this.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "חזינא ליה לרבא דלא קפיד אמנא",
+      "en": "Rav Huna the son of Rav Yehoshua saw Rava not strict, based on Rabbi Chiyya's baraita allowing a jug into a basin; Rav Ashi answers that the baraita speaks of pouring, so there is no partition.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "האילפס והקדרה שהעבירן מרותחין לא יתן לתוכן תבלין",
+      "en": "Mishnah: a stew pot or pot taken off the fire while still boiling may not have spices put into it on Shabbat, since it is still a vessel where cooking can occur.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Mixing hot and cold water on Shabbat",
+    "cols": ["Beit Shammai", "Beit Hillel", "Rabbi Shimon ben Menasya"],
+    "rows": [
+      { "label": "In a cup", "cells": ["Hot into cold only", "Both permitted", "Not stated in the baraita"] },
+      { "label": "In a bath", "cells": ["Not stated", "Hot into cold only", "Forbids even hot into cold"] }
+    ],
+    "ruling": ["Not decided", "Not decided", "Rav Nachman: halacha follows him"]
+  }
+}

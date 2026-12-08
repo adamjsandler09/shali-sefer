@@ -1,0 +1,65 @@
+{
+  "ref": "Shabbat 39a",
+  "summary": "The amud continues from the Mishnah about helping an egg roast: it first confirms that a partly cooked egg counts as cooking, then asks how far Rabbi Yosei's leniency about sun-heated cloths goes. Rav Nachman explains that the Rabbis and Rabbi Yosei dispute only objects heated by the sun, and the Gemara asks why sand and the Tiberias canal are still forbidden. It ends as Rav Hisda begins a new statement on the same topic.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "כל שבא בחמין מלפני השבת שורין אותו בחמין בשבת",
+      "en": "Mar son of Ravina's proof: a baraita allows soaking in hot water on Shabbat only things already cooked, and forbids soaking old salted fish where a rinse itself completes it; so an egg warmed to edibility has been cooked and the sin-offering liability stands.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לימא רבי יוסי היא ולא רבנן",
+      "en": "Another Mishnah permits putting cold water out in the sun to warm it; the Gemara asks whether that follows only Rabbi Yosei, who permits sun-heated cloths, against the Rabbis who forbid them.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בחמה דכולי עלמא לא פליגי דשרי",
+      "en": "Rav Nachman: all agree the sun's own heat is allowed and that objects heated by fire are forbidden; the Rabbis and Rabbi Yosei dispute only objects heated by the sun, which the Rabbis forbid lest people confuse them with objects heated by fire.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "וליפלוג נמי רבי יוסי בהא",
+      "en": "Why doesn't Rabbi Yosei also permit insulating an egg in sun-heated sand? Rabba says it is a decree lest one insulate in hot ashes, and Rav Yosef says digging moves earth; they differ over loose earth.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "רבן שמעון בן גמליאל אומר: מגלגלין ביצה על גבי גג רותח",
+      "en": "A baraita lets one roast an egg on a sun-heated roof but not on hot limestone; this fits Rabba's reason, and Rav Yosef's reason is met by saying a roof normally has no earth on it.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "מעשה שעשו אנשי טבריא והביאו סילון של צונן לתוך אמה של חמין",
+      "en": "The Tiberias incident fits Rabba's reason, since the pipe is surrounded by hot water like insulation, but no earth is moved there, so what is Rav Yosef's explanation?",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "מי סברת מעשה טבריא אסיפא קאי? ארישא קאי",
+      "en": "The Tiberias story belongs to the first clause on cloths: the Rabbis cite it against Rabbi Yosei as a sun-type case, and he answers that those springs are heated by the fire at Gehinom's entrance, so it was a fire-derived case.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חסדא",
+      "en": "Rav Hisda begins a statement on the same topic, which continues on 39b.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Heating food with the sun's heat",
+    "cols": ["The Rabbis (first Tanna)", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Food placed in the sun itself", "cells": ["Permitted", "Permitted"] },
+      { "label": "Objects heated by fire", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Objects heated by the sun, e.g. cloths", "cells": ["Forbidden, as a decree", "Permitted"] },
+      { "label": "Sun-heated sand", "cells": ["Forbidden", "Forbidden, for other reasons"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

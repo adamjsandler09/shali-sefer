@@ -1,0 +1,56 @@
+{
+  "ref": "Shabbat 47a",
+  "summary": "The amud first completes Rava's reason that a burning lamp is forbidden because it serves as a base for a forbidden flame. It then asks why a coal pan with ashes may be moved, with Rabbi Asi, Abaye and Rava each offering reasons. It ends with a dispute over reassembling a weaver's loom on Shabbat and a Tosefta that seems to forbid assembling at all, continuing on 47b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הנח לנר שמן ופתילה, הואיל דנעשה בסיס לדבר האסור",
+      "en": "Rava finishes his explanation: the burning lamp, oil and wick are forbidden because they became a base for a forbidden flame, which even Rabbi Shimon agrees is set aside.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לי התיר רבי לטלטל מחתה באפרה",
+      "en": "Rabbi Zeira relays that Rabbi Yehuda HaNasi permitted moving a coal pan with its ashes, but asks how this fits Rabbi Yochanan's ruling that a basket with a stone is allowed only if it contains fruit.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "ואמר הכא נמי דאית בה קרטין",
+      "en": "After being stunned, Rabbi Asi says the pan held unburned bits of frankincense, but Abaye notes such bits in Rabbi Yehuda HaNasi's house were of no value, and the idea that they suit the poor is also rejected.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר אביי: מידי דהוה אגרף של ריעי",
+      "en": "Abaye offers instead that it is like a chamber pot of filth, which may be removed since it is disgusting.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אמר רבא, שתי תשובות בדבר",
+      "en": "Rava rejects that analogy since the pan is neither disgusting nor uncovered, and says instead that the ashes make the pan usable and nullify the sticks on it; when a baraita on lamp wick fragments seems to contradict, Abaye says it was taught in the Galilee, where oil is cheap.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מהו להחזיר מטה של טרסיים בשבת",
+      "en": "Levi bar Shmuel asks whether reassembling a weaver's loom is allowed on Shabbat; Rabbi Abba and Rav Huna bar Chiyya permit it, but Rav Yehuda says Rav and Shmuel hold one is liable for a sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "המחזיר קנה מנורה בשבת — חייב חטאת",
+      "en": "A Tosefta makes one liable for reassembling a candelabrum branch, which seems to contradict the permission; the answer is that those who permitted follow a baraita holding bed frames and archer's tablets exempt, continuing on 47b.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Reassembling a weaver's loom on Shabbat",
+    "cols": ["Rabbi Abba and Rav Huna bar Chiyya", "Rav and Shmuel"],
+    "rows": [
+      { "label": "Putting the loom back together", "cells": ["Permitted", "Liable for a sin-offering"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

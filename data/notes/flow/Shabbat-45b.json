@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 45b",
+  "summary": "The amud continues the question of whether Rabbi Yehuda HaNasi and later Sages accept the prohibition of set-aside, working through apparent contradictions in what Rabbi Yochanan and Rabbi Yehuda HaNasi held. It reports that Rabbi Yochanan said the law follows Rabbi Yehuda while Rabbi Yehoshua ben Levi said it follows Rabbi Shimon, and Abaye proves Rabbi Yochanan's view from a candelabrum story. It ends with the reason a candelabrum is special, continuing on 46a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "פצעילי תמרה, לרבי שמעון מהו",
+      "en": "Rabbi Shimon bar Rabbi asks about unripe dates set to ripen, and his father Rabbi Yehuda HaNasi replies that Rabbi Shimon recognizes set-aside only for dried figs and raisins.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורבי לית ליה מוקצה? והתנן אין משקין ושוחטין את המדבריות",
+      "en": "But a Mishnah forbids slaughtering desert animals on a Festival and Rabbi Yehuda HaNasi adds a baraita on which animals count, which seems to show he accepts set-aside.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "הני נמי כגרוגרות וצימוקין דמיין",
+      "en": "Answers: those animals are like dried figs and raisins, or he spoke to his son according to Rabbi Shimon but not his own view.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "לדידי לית לי מוקצה כלל",
+      "en": "Another answer: he told the Rabbis that he himself holds no set-aside rule at all, but by their view animals that go out at Passover are domesticated; the Rabbis reject this.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אמרו הלכה כרבי שמעון. ומי אמר רבי יוחנן הכי",
+      "en": "Rabba bar bar Chana says Rabbi Yochanan said the law is like Rabbi Shimon, but Rabbi Yochanan also barred moving a hen's roost; the Gemara answers that a dead chick was in it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חלוק היה רבי שמעון אפילו בבעלי חיים שמתו",
+      "en": "That answer fails if Rabbi Shimon permits dead animals, so the case is changed to one where an egg was laid on Shabbat.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מאן דאית ליה מוקצה — אית ליה נולד",
+      "en": "Rav Nachman says one who rejects set-aside also rejects the ban on newly born objects, so the case must be an egg with a chick forming, which even Rabbi Shimon forbids.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבי יהודה. ורבי יהושע בן לוי אמר: הלכה כרבי שמעון",
+      "en": "Rav Yitzchak son of Rabbi Yosef reports Rabbi Yochanan ruling like Rabbi Yehuda, while Rabbi Yehoshua ben Levi rules like Rabbi Shimon; Rav Yosef reads 'they said' as meaning Rabbi Yochanan himself did not hold so.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "ונפל מנרתא על גלימיה דרבי אסי ולא טלטלה",
+      "en": "Abaye cites a candelabrum that fell on Rabbi Asi's cloak and was not moved by him, as a sign that his teacher Rabbi Yochanan holds like Rabbi Yehuda.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "מנרתא שאני",
+      "en": "Rav Yosef answers that a candelabrum is different: Reish Lakish permitted one carried in one hand, while Rabbi Yochanan permits only a lamp, like Rabbi Shimon, and forbids any candelabrum.",
+      "refTo": 9
+    },
+    {
+      "type": "q",
+      "he": "וטעמא מאי? רבה ורב יוסף דאמרי תרווייהו",
+      "en": "Rabba and Rav Yosef say a candelabrum is forbidden because a person fixes a place for it, and Abaye asks about a groom's canopy, which also has a set place; the discussion continues on 46a.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Does the prohibition of set-aside apply",
+    "cols": ["Rabbi Yochanan (as reported by Rav Yitzchak)", "Rabbi Yehoshua ben Levi"],
+    "rows": [
+      { "label": "Which Tanna the law follows", "cells": ["Rabbi Yehuda", "Rabbi Shimon"] },
+      { "label": "Is set-aside a prohibition", "cells": ["Yes", "No"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ref": "Shabbat 46a",
+  "summary": "The amud finishes why a candelabrum is special: Rabbi Yochanan and Reish Lakish differ only over a small candelabrum with decorative grooves. It then reconciles Rabbi Yochanan's rule of following an unattributed Mishnah, lists cases of Sages who did or did not move lamps, and discusses whether a naphtha lamp may be moved. It ends with Rava testing Rav Avya on why a naphtha lamp may be moved, continuing on 46b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא אמר אביי: בשל חוליות",
+      "en": "Abaye says the candelabrum forbidden to move is one made of joints, which could fall apart and be reassembled, and the groom's canopy comparison is dropped since a fixed place alone does not decide it.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי פליגי בקטנה דאית בה חידקי",
+      "en": "Since Reish Lakish permits a candelabrum, 'joints' means grooves resembling joints: a large candelabrum with grooves is barred by decree, and Rabbi Yochanan and Reish Lakish disagree only about a small one.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבי יוחנן הכי? והאמר רבי יוחנן: הלכה כסתם משנה",
+      "en": "Did Rabbi Yochanan really rule like Rabbi Yehuda, when he said the law follows an unattributed Mishnah, and the undercarriage Mishnah permits pulling a wagon if no money is on it now?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "תהא משנתינו שלא היו עליה מעות כל בין השמשות",
+      "en": "Rabbi Zeira reads that Mishnah as speaking where no money was on the wagon through all of twilight, so as not to contradict Rabbi Yochanan.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "הורה במנורה כרבי שמעון בנר",
+      "en": "Rabbi Yehuda HaNasi once ruled on a candelabrum 'like Rabbi Shimon for a lamp', which could mean he permitted it or that he forbade a candelabrum while permitting a lamp; this stays unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רב מלכיא איקלע לבי רבי שמלאי וטילטל שרגא",
+      "en": "Rabbi Simlai and Rabbi Yosei son of Rabbi Chanina were angry when guests moved a lamp, and Rabbi Abbahu moved a lamp in Rabbi Yehoshua ben Levi's place but not in Rabbi Yochanan's, out of respect for Rabbi Yochanan though he held like Rabbi Shimon.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שרגא דמשחא שרי לטלטולה, דנפטא אסיר לטלטולה",
+      "en": "Rav Yehuda permits moving an oil lamp but not a naphtha lamp, which is used only for lighting, while Rabba and Rav Yosef permit a naphtha lamp too, since it can serve to cover a vessel.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא רבה ורב יוסף דאמרי תרווייהו שרגא דנפטא נמי שרי לטלטולה",
+      "en": "Rava, annoyed at a guest, asks Rav Avya why a naphtha lamp may be moved; he answers that it can cover a vessel, and when Rava asks about pebbles, Rav Avya says the lamp has the status of a vessel while pebbles do not, which Rava begins to test with a baraita, continuing on 46b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Moving a candelabrum on Shabbat",
+    "cols": ["Rabbi Yochanan", "Reish Lakish"],
+    "rows": [
+      { "label": "Candelabrum made of real joints", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Large candelabrum with grooves", "cells": ["Forbidden by decree", "Forbidden by decree"] },
+      { "label": "Small candelabrum with grooves", "cells": ["Forbidden by decree", "Permitted, no decree"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "ref": "Shabbat 39b",
+  "summary": "The Tiberias incident is used to show that insulating food in something that adds heat is barred, though Ulla's backing of the Tiberias practice is rejected. The Gemara then asks what kind of 'bathing' the Mishnah forbids with Shabbat-heated water, concluding it refers to rinsing the whole body, which Rabbi Meir, Rabbi Shimon and Rabbi Yehuda dispute. It ends with Rabba bar bar Chana's ruling like Rabbi Yehuda, and Rav Yosef questioning where it comes from, continuing on 40a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר עולא: הלכה כאנשי טבריא",
+      "en": "From the Tiberias incident the Gemara learns that insulating food in something that adds heat is barred, even before Shabbat; Ulla ruled like the people of Tiberias, but Rav Nachman answers that they themselves broke their pipes.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי רחיצה? אילימא רחיצת כל גופו",
+      "en": "What bathing does the Mishnah forbid with Shabbat-heated water? It cannot be the whole body, since a baraita bars that even for water heated before Shabbat; it must be washing face, hands and feet.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "לימא תנן סתמא כבית שמאי",
+      "en": "But the Festival clause then forbids even washing face, hands and feet in such water, which would make the unattributed Mishnah follow Beit Shammai, whose view is rejected.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "להשתטף בהן כל גופו עסקינן",
+      "en": "Rav Ika bar Chananya: the Mishnah means rinsing the whole body, and it follows Rabbi Shimon, who allows rinsing with water heated before Shabbat, against Rabbi Meir who forbids all rinsing and Rabbi Yehuda who forbids only hot.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מחלוקת בכלי, אבל בקרקע דברי הכל מותר",
+      "en": "Rav Chisda says the dispute is about water in a vessel and all permit water in the ground; but Tiberias was ground water and was forbidden, so his statement is corrected to say the dispute is about ground water, while in a vessel all agree it is forbidden.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "אמר רבה בר בר חנה אמר רבי יוחנן: הלכה כרבי יהודה",
+      "en": "Rabba bar bar Chana reports the halacha like Rabbi Yehuda; Rav Yosef asks whether it was said explicitly or inferred from the rule that the law follows a Sage who compromises between two disputants, which has exceptions, and the discussion continues on 40a.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "Rinsing the whole body on Shabbat",
+    "cols": ["Rabbi Meir", "Rabbi Shimon", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Hot water, heated before Shabbat", "cells": ["Forbidden", "Permitted", "Forbidden"] },
+      { "label": "Cold water", "cells": ["Forbidden", "Permitted", "Permitted"] }
+    ],
+    "ruling": ["Not followed", "Not followed", "Halacha follows him, per Rabba bar bar Chana citing Rabbi Yochanan"]
+  }
+}

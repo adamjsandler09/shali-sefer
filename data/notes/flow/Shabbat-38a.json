@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 38a",
+  "summary": "Continuing the topic of leaving food on a fire before Shabbat, the amud asks about a pot someone forgot on the stove that cooked on Shabbat, and what the phrase 'no different' in the ruling means. It brings a baraita of Rabbi Meir and Rabbi Yehuda, the Rabbis' decree against eating food left there even by mistake, and a doubt about one who did it anyway. It ends by turning to the Mishnah's statement that Beit Hillel permit even returning a pot to the stove.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "שכח קדירה על גבי כירה ובשלה בשבת, מהו",
+      "en": "Someone asked what the law is if a person forgot a pot on a stove before Shabbat and it cooked on Shabbat; the teacher stayed silent, then taught next day that one who cooks by mistake may eat it, one who does so intentionally may not, 'and it is no different'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי ולא שנא",
+      "en": "What does 'no different' mean: that the forgetter is treated like the one who cooks, and in which direction?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "רבה ורב יוסף דאמרי תרווייהו להיתירא",
+      "en": "Rabba and Rav Yosef read it leniently: only one who actively cooks is barred if intentional, so a forgetter, who does no act, may eat even if he left it on purpose; Rav Nachman bar Yitzchak reads it strictly: a forgetter may be suspected of deceit, so he may not eat even if truly unwitting.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מיתיבי: שכח קדירה על גבי כירה ובישלה בשבת",
+      "en": "A baraita of Rabbi Meir permits both complete hot water and fully cooked food whether it was forgotten or left on purpose, while Rabbi Yehuda permits hot water that shrivels and spoils but forbids food that shrivels and improves, like cabbage, beans or chopped meat.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהא תבשיל שלא בישל כל צורכו",
+      "en": "Even so the baraita permits an unwitting forgetter with food not yet fully cooked; Rav Nachman bar Yitzchak can say it predates the Rabbis' decree, but Rabba and Rav Yosef have no answer either way, and it stays difficult.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "משרבו משהין במזיד ואומרים שכחים אנו",
+      "en": "The decree: at first the same rule applied to a forgetter as to a cook, but when many left pots on purpose and claimed they forgot, the Sages penalized even the true forgetter.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "קשיא דרבי מאיר אדרבי מאיר, קשיא דרבי יהודה אדרבי יהודה",
+      "en": "Each of the two men seems to contradict himself against the opening Tosefta on Beit Hillel; the Gemara answers that Rabbi Meir's strict ruling is for ab initio and his lenient one after the fact, and Rabbi Yehuda's leniency is for a swept and ash-covered stove, his strictness for one not swept.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "איבעיא להו: עבר ושהה מאי",
+      "en": "If someone transgressed and left the pot on the fire, did the Sages penalize him by forbidding the food? Rabbi Yosei in Tzippori allowed hot water but forbade shriveled eggs, which the Gemara takes as an ab initio ban for the next Shabbat, since overcooked eggs improve.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בית הלל אומרים: אף מחזירין",
+      "en": "Mishnah: Beit Hillel permit even returning a pot to the stove; Rav Sheshet's comment on this opens the Gemara's discussion of how far this goes, continuing on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "What 'and it is no different' means",
+    "cols": ["Rabba and Rav Yosef", "Rav Nachman bar Yitzchak"],
+    "rows": [
+      { "label": "Meaning of 'no different'", "cells": ["Lenient reading", "Strict reading"] },
+      { "label": "One who actually cooks", "cells": ["Intentional: may not eat", "Unwitting: may eat"] },
+      { "label": "One who forgot a pot there", "cells": ["May eat even if on purpose", "May not eat even if unwitting"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

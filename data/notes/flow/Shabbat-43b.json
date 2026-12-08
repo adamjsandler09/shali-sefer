@@ -1,0 +1,64 @@
+{
+  "ref": "Shabbat 43b",
+  "summary": "The amud finishes the beehive baraita, explaining how covering a hive can be allowed if its honey was thought of before Shabbat. Rav Sheshet shows that Rabbi Yitzchak's rule matches Rav Huna's, that one may not move things for the sake of a corpse. The Gemara then tells how a corpse in the sun may be moved, and Rav and Shmuel dispute whether moving something in an unusual way counts as moving.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "בימות הגשמים דליכא דבש, מאי איכא למימר",
+      "en": "In the rainy season there is no honey in the hive, so why may it be covered? The answer is that two honeycombs remain for the bees, which one set aside for himself by thinking of them before Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ובלבד שלא יתכוין לצוד",
+      "en": "If so, why doesn't the baraita itself state that this applies only when he thought of the honey? The answer is that it teaches the permission is even then valid only if he does not intend to trap the bees.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מני? אי רבי שמעון — לית ליה מוקצה",
+      "en": "Whose view is the baraita? Rabbi Shimon rejects set-aside items and Rabbi Yehuda forbids unintended results, so the Gemara says it is Rabbi Yehuda, and the mat must leave a gap so the bees are not trapped on their own.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מי קתני בימות החמה ובימות הגשמים",
+      "en": "Rav Ashi answers differently: the baraita means Nisan and Tishrei, when there is sun, cold, rain and honey all together.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "עושין מחיצה למת בשביל חי, ואין עושין מחיצה למת בשביל מת",
+      "en": "Rav Sheshet says Rav Huna already taught Rabbi Yitzchak's rule in Babylonia: one may make a partition for the dead for the sake of the living but not for the dead.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מת המוטל בחמה, באים שני בני אדם ויושבין בצדו",
+      "en": "A baraita shows this: for a corpse in the sun, two people sit beside it, bring beds and a mat for their own comfort, then stand the beds and slip away, leaving a partition created as if by itself.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מת המוטל בחמה. רב יהודה אמר שמואל: הופכו ממטה למטה",
+      "en": "Shmuel says one turns the corpse from bed to bed to bring it to shade, while Rav says one places a loaf or infant on it and moves it; all agree about the loaf or infant, and they differ on whether moving in an unusual manner is moving.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "לימא כתנאי: אין מצילין את המת מפני הדליקה",
+      "en": "Is this like the Tannaim, where the Rabbis forbid rescuing a corpse from a fire and Rabbi Yehuda ben Lakish permits it? The Gemara rejects the parallel: all agree unusual moving counts, and he permits it because a person is anxious about his dead and might otherwise put out the fire.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Moving a corpse out of the sun",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Placing a loaf or infant on it, then moving", "cells": ["Permitted", "Permitted"] },
+      { "label": "Passing it from bed to bed", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Unusual moving counts as moving?", "cells": ["Yes", "No"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

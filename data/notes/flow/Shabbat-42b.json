@@ -1,0 +1,64 @@
+{
+  "ref": "Shabbat 42b",
+  "summary": "The amud finishes the Mishnah about spices in a pot taken off the fire, settling that Rabbi Yehuda is lenient, and asks whether salt counts as a spice. It then opens a Mishnah forbidding placing a vessel under a lamp to catch oil on Shabbat, and Rav Chisda's rule about protecting a hen's egg leads to Abaye's objections, which Rabba answers by saying the cases are common. The discussion continues on 43a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אבל נותן הוא לתוך הקערה או לתוך התמחוי",
+      "en": "Mishnah: spices may be put into a bowl or tureen, which are second vessels, and Rabbi Yehuda says one may put them into anything except a vessel that holds vinegar or fish brine.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "רבי יהודה ארישא קאי — ולקולא",
+      "en": "Does Rabbi Yehuda refer to the first clause and permit boiling pots, or to the second clause and add that a bowl with vinegar or brine is forbidden?",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לכל הקדירות רותחות הוא נותן, חוץ מדבר שיש בו חומץ וציר",
+      "en": "A baraita answers that Rabbi Yehuda permits spices even into boiling pots, except one holding vinegar or brine, so he is lenient.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "סבר רב יוסף למימר מלח הרי הוא כתבלין",
+      "en": "Rav Yosef thought salt is like a spice, cooked in a first vessel but not a second; Abaye cites Rabbi Chiyya that salt is not like a spice, which in one version means it cooks even in a second vessel and in another that it does not cook even in a first, in line with Rav Nachman that salt needs cooking as long as ox meat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין נותנין כלי תחת הנר לקבל בו את השמן",
+      "en": "Mishnah: one may not place a vessel under a lamp on Shabbat to catch the oil; if placed before Shabbat it is allowed, but the oil may not be used because it was not set aside for Shabbat use.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין נותנין כלי תחת תרנגולת לקבל ביצתה, אבל כופה עליה כלי",
+      "en": "Rav Chisda: one may not put a vessel under a hen to catch its egg, but may cover an egg already laid so it is not crushed; Rabba explains that hens lay in rubbish heaps, a common risk, but rarely on a slope.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והצלה שאינה מצויה לא התירו",
+      "en": "Abaye objects from a baraita that allows placing a vessel under a broken barrel of untithed produce; Rabba answers that new barrels commonly break, so it is a common case.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "נותנין כלי תחת הנר לקבל ניצוצות",
+      "en": "Abaye further objects that a Mishnah lets one put a vessel under a lamp to catch sparks; Rabba answers that sparks are also common.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Spices in a pot taken off the fire",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Boiling pot (first vessel)", "cells": ["Forbidden", "Permitted"] },
+      { "label": "Pot holding vinegar or brine", "cells": ["Forbidden", "Forbidden"] },
+      { "label": "Bowl or tureen (second vessel)", "cells": ["Permitted", "Permitted"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}
