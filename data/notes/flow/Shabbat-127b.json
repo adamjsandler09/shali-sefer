@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 127b",
+  "summary": "The amud answers the question about the six deeds and then illustrates judging others favorably with three stories: a worker in the South, a pious man who redeemed a captive, and Rabbi Yehoshua at a Roman matron's house. It then returns to the Mishnah on which kinds of produce may be moved, explaining why each seemingly obvious case needed to be taught, including a dispute between Beit Shammai and Beit Hillel on feeding the poor doubtfully tithed produce. It ends with dry lupine, which may be moved only when dry; the next Mishnah's items continue on 128a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הני נמי בגמילות חסדים שייכי",
+      "en": "The Mishnah's shorter list does not exclude hospitality and visiting the sick, since they fall under acts of loving-kindness.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "הדן חבירו לכף זכות — דנין אותו לזכות",
+      "en": "A baraita says one who judges another favorably is himself judged favorably, and tells of a Galilean worker who asked his Southern employer for wages before Yom Kippur and was told there was no money, produce, land, animals or bedding.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אחר שאכלו ושתו נתן לו שכרו",
+      "en": "After the festival the employer came with his wages and three donkeys loaded with food, drink and sweets, and he asked what the worker had suspected when refused; the worker said he assumed each excuse was true, even that the man had consecrated all his property to Heaven.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הדרתי כל נכסי בשביל הורקנוס בני",
+      "en": "The employer swore this was exactly so, because he had vowed away his property over his son Hyrcanus who did not learn Torah, and the Sages in the South had since annulled his vows, so he prayed God would judge the worker favorably too.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "חסיד אחד שפדה ריבה אחת בת ישראל",
+      "en": "A pious man who redeemed a Jewish captive made her sleep at his feet and immersed the next morning; his students, asked what they suspected, said they thought he feared an unreliable student or that travel had caused an emission, and he confirmed it and blessed them.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "הוצרך דבר אחד לתלמידי חכמים אצל מטרוניתא אחת",
+      "en": "Rabbi Yehoshua went to a Roman matron on the Sages' behalf, removed his tefillin four cubits from her door, locked the door and immersed afterward; his students judged him favorably, assuming respect for holiness, a state secret, and spit that sprayed on his clothes.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מפנין תרומה טהורה וכו׳. פשיטא",
+      "en": "Moving pure teruma seems obvious; the Gemara says it teaches that it is allowed even in an Israelite's hands because a Kohen could eat it, and demai is allowed because the owner could make himself poor and eat it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומעשר ראשון שניטלה תרומתו וכו׳. פשיטא",
+      "en": "First tithe whose teruma was taken seems obvious; it teaches about a Levite who took it before threshing, when only the tithe's teruma was taken, and Abaye shows grain in a pile still owes teruma gedola.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומעשר שני וכו׳. פשיטא",
+      "en": "Redeemed second tithe teaches that skipping the added fifth does not stop the redemption from working.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דווקא יבש, אבל לח — לא",
+      "en": "Lupine may be moved only when dry, since wet lupine is too bitter for even goats.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Feeding the poor and soldiers doubtfully tithed produce",
+    "cols": ["Beit Shammai", "Beit Hillel"],
+    "rows": [
+      {
+        "label": "Feeding the poor demai",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Feeding soldiers demai",
+        "cells": ["Forbidden", "Permitted"]
+      }
+    ],
+    "ruling": ["Not accepted; the halakha follows Beit Hillel", "Accepted as halakha"]
+  }
+}

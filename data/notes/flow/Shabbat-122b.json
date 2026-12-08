@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 122b",
+  "summary": "The amud ends the earlier perek with the banquet lamp and Shmuel's care about a gentile's lamp, then begins perek 17 (Kol HaKelim): all vessels, with their doors, may be moved on Shabbat, and tools normally used for forbidden work may be taken for a permitted use. The Gemara asks why a baraita lets one remove a chest's door but not put it back, with Abaye and Rava giving different answers, and then starts to define which hammers the Mishnah means; the discussion carries into 123a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אדעתא דרובא מדלקי",
+      "en": "The banquet lamp is permitted when most of the guests are gentiles because the host lit it with the majority in mind.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שמואל איקלע לבי אבי תורן",
+      "en": "Shmuel turned away from a gentile's lamp, but once the gentile brought a document and read it, he saw it was lit for himself and turned back to the light.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הכלים ניטלין בשבת, ודלתותיהן עמהן",
+      "en": "Mishnah: all vessels and their doors may be moved on Shabbat even if taken apart that day, unlike house doors; one may take a mallet to crack nuts, an axe for a fig cake, a saw for cheese, and similar tools for a permitted use.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא מיבעיא בחול",
+      "en": "The Mishnah says 'even if dismantled on Shabbat', as if weekday dismantling were the easy case; the Gemara objects the reverse, since parts taken off on Shabbat were ready before Shabbat while those taken off in the week were not.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אף על פי שנתפרקו בחול",
+      "en": "Abaye says the Mishnah means that even if the parts came apart during the week they may be moved on Shabbat.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "דלת של שידה ושל תיבה ושל מגדל — נוטלין אבל לא מחזירין",
+      "en": "A baraita: one may remove the door of a chest, box or closet but not put it back, and may neither remove nor replace the door of a chicken coop.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אי קסבר יש בנין בכלים",
+      "en": "The coop is understandable because it is attached to the ground, where building and dismantling apply, but for a chest the tanna seems inconsistent, since building and dismantling in vessels go together.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ושניטלו קאמר",
+      "en": "Abaye says he holds there is both building and dismantling in vessels, and the baraita refers to doors that were already removed, which one may not put back.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "מאי אבל לא מחזירין",
+      "en": "Rava replies that the baraita says 'one may remove', and that Abaye's reading makes 'but' meaningless; he says the tanna holds neither building nor dismantling applies to vessels, and the ban on replacing is a decree lest one fix it firmly.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "קורנס של אגוזין לפצע בו את האגוזין, אבל של נפחין — לא",
+      "en": "Rav Yehuda says the mallet is a nut-cracking one, not a blacksmith's hammer, because the tanna holds a tool made for forbidden work may not be used even for its own permitted use.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "רחת ומלגז מי מייחדי ליה לקטן",
+      "en": "Rabba objects from the Mishnah's winnowing shovel and pitchfork, which are not made for a child either, and says even a blacksmith's hammer may be used to crack nuts; the reason he gives starts at the end of the amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Door of a chest, box or closet: remove yes, replace no",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      {
+        "label": "Building and dismantling in vessels",
+        "cells": ["Both apply", "Neither applies"]
+      },
+      {
+        "label": "How he reads the baraita",
+        "cells": ["Refers to doors already removed", "Reads it as written: remove yes, replace no"]
+      },
+      {
+        "label": "Reason for not replacing",
+        "cells": ["It would be building", "Decree lest he fix it firmly"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

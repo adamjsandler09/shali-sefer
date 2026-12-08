@@ -1,0 +1,95 @@
+{
+  "ref": "Shabbat 124a",
+  "summary": "The amud finishes Rabbi Elazar's list of early mishnayot (the Pesach poles and the door-bolt end), then reaches the Mishnah's broad rule that vessels may be moved 'for a purpose or not', which Rabbi Nechemya limits to need. Rabba and Rava explain what counts as a purpose and Abaye challenges Rava from the mortar, the festival pestle and a wooden prop. The question of whether the Sages forbid on a festival what is forbidden on Shabbat then starts, and Rav Pappa's answer through Beit Shammai and Beit Hillel carries into 124b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "גלוסטרא — דתנן: נגר שיש בראשו גלוסטרא",
+      "en": "Rabbi Yehoshua lets one drag the thick end of a bolt from one door to another but not carry it, while Rabbi Tarfon treats it as any vessel; this ties to Rabbi Elazar's claim that such mishnayot predate the permission of vessels.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "דילמא לעולם אימא לך לאחר התרת כלים נשנו",
+      "en": "Rabba objects that these cases do not prove Rabbi Elazar: the showbread rods were for fear of decay, the poles were set aside because one can flay without them, and the bolt case is explained by Rabbi Yanai as a courtyard without an eiruv.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "כל הכלים ניטלין לצורך ושלא לצורך",
+      "en": "Mishnah: all vessels may be moved whether for a purpose or not for a purpose, but Rabbi Nechemya says only for a purpose.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי לצורך ומאי שלא לצורך",
+      "en": "What do 'for a purpose' and 'not for a purpose' mean? Rabba says a purpose is using the object itself and not for a purpose is using its place, so Rava objects that using its place is also a purpose.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "אלא אמר רבא: לצורך — דבר שמלאכתו להיתר",
+      "en": "Rava says a purpose covers using the object or its place, while not for a purpose means moving it even from sun to shade; Rabbi Nechemya forbids even a permitted-use vessel moved from sun to shade.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "הני קערות היכי מטלטלינן",
+      "en": "Rav Safra, Rav Acha and Rav Huna bar Chanina ask how, on Rabba's reading of Rabbi Nechemya, empty bowls may be moved; Rav Safra says it is like a chamber pot, which may be moved because it is repulsive.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "איתיביה אביי: מדוכה, אם יש בה שום",
+      "en": "Abaye again raises the mortar and the pestle against Rava, who answers that those cases involve moving from sun to shade.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "אין סומכין את הקדירה בבקעת",
+      "en": "Abaye cites the ban on propping a pot or door with a wooden piece on a festival, though the piece is permitted-use; Rava says it is forbidden by decree because on Shabbat the piece is set aside, and that this decree applies only where the piece lacks vessel status.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "משילין פירות דרך ארובה ביום טוב",
+      "en": "The Gemara asks whether the Sages do decree festival because of Shabbat, since one may drop fruit through a skylight on a festival but not Shabbat, yet another Mishnah says the two differ only in food preparation.",
+      "refTo": 8
+    },
+    {
+      "type": "a",
+      "he": "אותו ואת בנו שנפלו לבור",
+      "en": "Rav Yosef answers that the two Mishnayot follow Rabbi Eliezer and Rabbi Yehoshua on an animal and its young fallen in a pit, but the Gemara notes each could fit either view.",
+      "refTo": 9
+    },
+    {
+      "type": "a",
+      "he": "לא קשיא, הא — בית שמאי, הא — בית הלל",
+      "en": "Rav Pappa instead says the two Mishnayot follow Beit Shammai and Beit Hillel, and he begins to cite Beit Shammai's ruling, which finishes on the next amud.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "What 'for a purpose' means in the Mishnah",
+    "cols": ["Rabba", "Rava"],
+    "rows": [
+      {
+        "label": "Permitted-use vessel, for itself",
+        "cells": ["A purpose", "A purpose"]
+      },
+      {
+        "label": "Permitted-use vessel, for its place",
+        "cells": ["Not for a purpose", "A purpose"]
+      },
+      {
+        "label": "Moving from sun to shade",
+        "cells": ["Not for a purpose", "Not for a purpose"]
+      },
+      {
+        "label": "Rabbi Nechemya forbids",
+        "cells": ["Use of its place", "Moving from sun to shade"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

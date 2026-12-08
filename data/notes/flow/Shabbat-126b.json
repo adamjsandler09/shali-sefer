@@ -1,0 +1,85 @@
+{
+  "ref": "Shabbat 126b",
+  "summary": "The amud first resolves Rabbi Yochanan's ruling about covers (he agrees with Rabban Shimon ben Gamliel in one point and not another), then moves to the Mishnah on covers of vessels, where Rabbi Yosei disagrees with the first tanna, and ends perek 17. A new perek, Mefanin, begins: baskets of straw or produce may be cleared away for guests or to keep the study hall open, but not to empty a storeroom, with lists of tithed and untithed produce that may or may not be moved. The Gemara opens its questions about the numbers four and five, which continue on 127a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "והוא שיש תורת כלי עליהן",
+      "en": "Rabbi Yochanan requires that a cover have the status of a vessel, but Rabban Shimon ben Gamliel does not, as his palm-branch ruling shows; the Gemara says Rabbi Yochanan follows him in one point (preparation, not tying) and differs in another.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דרש רבי יצחק נפחא אפתחא דריש גלותא: הלכה כרבי אליעזר",
+      "en": "Rabbi Yitzchak Nappacha rules like Rabbi Eliezer on the window shutter, but Rav Amram objects from a Mishnah saying one may seal a window on Shabbat; Abaye answers that the bolt Mishnah is also anonymous, and the Mishnah describing an actual practice carries more weight.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל כיסויי הכלים שיש להם בית אחיזה — ניטלין בשבת",
+      "en": "Mishnah: covers that have a handle may be moved on Shabbat, and Rabbi Yosei says this is for ground covers, while covers of vessels may be moved either way.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כי פליגי בכלים דחברינהו בארעא",
+      "en": "Rabbi Yochanan adds that a cover must be a real vessel, and the Gemara says the tannaim differ only on vessels fixed to the ground, where the first tanna fears one may then move a ground cover; another version says they differ on an oven cover.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מפנין אפילו ארבע וחמש קופות של תבן ושל תבואה",
+      "en": "Mishnah of perek 18: on Shabbat one may clear four or five baskets of straw or grain for guests or to keep the study hall open, but not to empty the storeroom.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מפנין תרומה טהורה, ודמאי",
+      "en": "One may also move pure teruma, demai, tithes and consecrated items that have been redeemed, and dry lupine as goat food, but not untithed produce, unredeemed second tithe, raw arum or mustard; Rabban Shimon ben Gamliel permits arum as raven food.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "חבילי קש וחבילי עצים וחבילי זרדים",
+      "en": "Bundles of straw, wood or twigs may be moved only if prepared before Shabbat for animal food.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "השתא חמש מפנין, ארבע מיבעיא",
+      "en": "If five baskets may be moved, why also mention four? Rav Chisda says it means four of five baskets, or four from a small storeroom and five from a large one.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ומאי אבל לא את האוצר",
+      "en": "The Gemara asks what 'not the storeroom' means, and answers that one may not start using a storeroom, as this follows Rabbi Yehuda, who forbids what is set aside.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "ושמואל אמר: ארבע וחמש",
+      "en": "Shmuel takes 'four and five' as a figure of speech; his full explanation continues on 127a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Covers of vessels",
+    "cols": ["First Tanna", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "Cover of a vessel",
+        "cells": ["Movable only if it has a handle", "Movable even without a handle"]
+      },
+      {
+        "label": "Cover of the ground",
+        "cells": ["Movable only if it has a handle", "Movable only if it has a handle"]
+      },
+      {
+        "label": "Gemara's explanation",
+        "cells": ["Decrees for vessels fixed to the ground", "No decree there"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

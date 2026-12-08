@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 133b",
+  "summary": "The amud explains what the Mishnah's 'all the needs of circumcision' adds: the circumcisor may go back for remaining shreds of skin only while still engaged in the act. The Gemara searches for the Tanna who holds that one who has withdrawn may not return, and rejects Rabbi Yishmael ben Yochanan ben Beroka and Rabbi Yosei before settling on the Rabbis who disagree with Rabbi Yosei. It ends with liability for an incomplete circumcision, the need to suck the blood, and a bandage for a wound, with Rava's remark on remedies continuing on 134a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "כל צורכי מילה לאתויי מאי",
+      "en": "Since the Mishnah lists every item, what does 'all the needs of circumcision' add?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "המל, כל זמן שהוא עוסק במילה — חוזר",
+      "en": "A baraita says that while the circumcisor is still engaged he may go back for any remaining shreds of skin, but once he has withdrawn he may return only for shreds that make the circumcision invalid.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא פירש אינו חוזר",
+      "en": "Who holds that after withdrawing one may not return? Rabbi Yochanan says Rabbi Yishmael son of Rabbi Yochanan ben Beroka, who permits flaying the Pesach lamb only to the breast on Shabbat; but he may say that only because beautifying a mitzva ('this is my God and I will glorify Him') does not apply there.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "התנאה לפניו במצות",
+      "en": "A baraita derives beautifying a mitzva from 'and I will glorify Him', with examples such as a fine sukka, lulav and Torah scroll, and Abba Shaul reads it as being compassionate like God; so no proof from the Pesach lamb.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "רבי יוסי היא",
+      "en": "Rav Ashi suggests Rabbi Yosei, who says distant moon witnesses may not break Shabbat once the moon is clearly seen, but the Gemara rejects this since that case had no allowance to override Shabbat.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "רבנן דפליגי עליה דרבי יוסי היא",
+      "en": "The Sages of Neharde'a say the baraita follows the Rabbis against Rabbi Yosei in the showbread case; they hold that even a moment's gap interrupts the 'continuously' command, so a circumcisor who withdraws has finished.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "מהלקטין את המילה, ואם לא הילקט — ענוש כרת",
+      "en": "A baraita says one who did not complete a circumcision is liable to karet; Rav Kahana says the craftsman, but Rav Pappa objects that he was doing a mitzva, and says it means an adult, which Rav Ashi rejects since the verse already says it.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אתא בין השמשות דשבת, ואמרו ליה: לא מספקת",
+      "en": "Rav Ashi says it means a circumcisor who came at twilight, was warned that he could not finish before Shabbat ended, and went ahead; he is liable for karet because he wounded without fulfilling the mitzva.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "האי אומנא דלא מייץ — סכנה הוא ומעברינן ליה",
+      "en": "Rav Pappa says a circumcisor who does not suck the blood endangers the child and is removed; the Mishnah teaches this because the blood is not merely pooled, and failing to apply a bandage and cumin is a danger too.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ונותנין עליה איספלנית. אמר אביי",
+      "en": "Abaye's nurse said a bandage for wounds is seven parts fat to one of wax, and Rava said wax and tree sap; when Rava taught this in Mechoza the local doctors were upset, and his reply starts at the end of the amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Flaying the Pesach lamb on Shabbat",
+    "cols": ["Rabbi Yishmael son of Rabbi Yochanan ben Beroka", "The Rabbis"],
+    "rows": [
+      {
+        "label": "How far to flay when the 14th of Nisan is Shabbat",
+        "cells": ["Only to the breast", "The whole hide"]
+      },
+      {
+        "label": "Why the Gemara cites it",
+        "cells": ["Possible source for 'withdrawn, may not return'", "Opposed, but the Gemara notes the case may differ"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

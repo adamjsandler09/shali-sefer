@@ -1,0 +1,97 @@
+{
+  "ref": "Shabbat 130a",
+  "summary": "The amud opens perek 19 (Rabbi Eliezer d'Milah) with the laws of circumcision on Shabbat: Rabbi Eliezer allows bringing the scalpel uncovered and even cutting trees to make iron tools, while Rabbi Akiva limits Shabbat to what could not be done earlier. The Gemara asks whether Rabbi Eliezer's rule comes from affection for the mitzva or avoiding suspicion, and then tells related stories on devotion to circumcision and tefillin, including Elisha Man of Wings. It ends by opening a story of a scalpel carried on Shabbat after being forgotten, which carries into 130b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אם לא הביא כלי מערב שבת — מביאו בשבת מגולה",
+      "en": "Mishnah: Rabbi Eliezer says that if the circumcision tool was not brought before Shabbat one brings it uncovered on Shabbat, covered only in a time of danger with witnesses, and one may even cut trees for charcoal to make iron tools.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מלאכה שאפשר לעשותה מערב שבת — אינה דוחה את השבת",
+      "en": "Rabbi Akiva's principle is that labor that could have been done before Shabbat does not override it, but circumcision itself, which cannot be done earlier, does.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "טעמא דרבי אליעזר משום חבובי מצוה, או דילמא משום חשדא",
+      "en": "Is Rabbi Eliezer's uncovered scalpel due to affection for the mitzva, or to avoid suspicion; the difference is whether one may carry it covered when witnesses know its purpose.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "לא אמרה רבי אליעזר אלא לחבובי מצוה",
+      "en": "Rabbi Levi says it is only affection for the mitzva, supported by a baraita and by Rav Ashi's reading of the Mishnah's mention of covering only in danger, which implies that without danger one does not cover.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "נוהגין היו בשעת הסכנה שהיו מביאין מכוסה על פי עדים",
+      "en": "Another baraita adds Rabbi Yehuda's report in Rabbi Eliezer's name that in times of danger they carried the scalpel covered before witnesses.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "עדים דקאמר: איהו וחד, או דילמא: הוא ותרי",
+      "en": "Do 'witnesses' mean the carrier plus one other, or the carrier plus two; the plural in the Mishnah seems to favor two, but the Gemara answers that the two together are fit to testify elsewhere.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "במקומו של רבי יוסי הגלילי היו אוכלין בשר עוף בחלב",
+      "en": "A baraita says in Rabbi Eliezer's town they cut trees for charcoal on Shabbat and in Rabbi Yosei HaGelili's town they ate poultry in milk; Levi refused such food in a town of Rabbi Yehuda ben Beteira and would not excommunicate them, since they may follow Rabbi Yosei HaGelili, who reads 'its mother's milk' as excluding birds.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עיר אחת היתה בארץ ישראל שהיו עושין כרבי אליעזר",
+      "en": "Rabbi Yitzchak says a city that followed Rabbi Eliezer died only at its appointed times, and Rome's decree against circumcision skipped it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מצוה שקיבלו עליהם בשמחה, כגון מילה",
+      "en": "Rabban Shimon ben Gamliel says a mitzva Israel accepted with joy, like circumcision, is still done with joy, while one accepted with weeping, like the forbidden relations, is still kept amid quarrels.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל מצוה שמסרו ישראל עצמן עליהם למיתה",
+      "en": "Rabbi Shimon ben Elazar says mitzvot for which Jews gave their lives, such as against idolatry and circumcision, are still firmly kept, while tefillin, which they did not die for, are kept casually.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "אלישע בעל כנפים",
+      "en": "Elisha wore tefillin in Rome's decree, and when caught said they were a dove's wings, which they then became; the dove symbolizes Israel, whose mitzvot protect it.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "פעם אחת שכחו ולא הביאו איזמל מערב שבת",
+      "en": "Rabbi Yitzchak reports that once they forgot to bring the circumcision scalpel before Shabbat and brought it over roofs and courtyards; the story continues on the next amud.",
+      "refTo": 1
+    }
+  ],
+  "machlokes": {
+    "title": "Preparing for circumcision on Shabbat",
+    "cols": ["Rabbi Eliezer", "Rabbi Akiva"],
+    "rows": [
+      {
+        "label": "Bringing the scalpel on Shabbat",
+        "cells": ["Allowed, uncovered", "Not allowed if it could have been done before"]
+      },
+      {
+        "label": "Cutting trees for charcoal and iron tools",
+        "cells": ["Allowed", "Not allowed if it could have been done before"]
+      },
+      {
+        "label": "Circumcision itself",
+        "cells": ["Overrides Shabbat", "Overrides Shabbat"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

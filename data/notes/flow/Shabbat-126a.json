@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 126a",
+  "summary": "The amud is a short one that explains the Mishnah's window shutter dispute, comparing it with a dragged door bolt in the Temple. Rabbi Abba reads the Sages as permitting a shutter whether tied or not so long as it was prepared, and the Gemara brings Rabban Shimon ben Gamliel's similar view of a reed bolt. It ends by questioning Rabbi Yochanan's ruling like Rabban Shimon ben Gamliel from a Mishnah on vessel covers, which continues on 126b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "בין קשור בין שאינו קשור, והוא שמתוקן",
+      "en": "Rav Kahana says, through Rabbi Abba, that the Sages' 'either way' means the shutter is permitted whether tied or not, as long as it was prepared for that purpose.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בין תלוי ובין שאינו תלוי, והוא שקשור",
+      "en": "Rabbi Yirmeya suggests the 'either way' means hanging or not hanging, provided it is tied, because Rabbi Yochanan says the shutter dispute matches the dispute about a dragged door bolt.",
+      "refTo": 1
+    },
+    {
+      "type": "p",
+      "he": "נגר הנגרר, נועלין בו במקדש, אבל לא במדינה",
+      "en": "A Mishnah and baraita say a bolt tied to the door and hanging may be used in the Temple but not elsewhere, while Rabbi Yehuda permits it everywhere and forbids only a loose bolt put in a corner.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מאן תנא נגר הנגרר — רבי אליעזר היא",
+      "en": "Ulla says the dragged bolt Mishnah follows Rabbi Eliezer, who would permit only a bolt that is attached.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "קנה שהתקינו בעל הבית להיות פותח ונועל בו",
+      "en": "Rabbi Abba says he follows the Tosefta view that a reed lock may be used only when tied and hanging, while Rabban Shimon ben Gamliel permits a prepared one even if untied.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הלכה כרבן שמעון בן גמליאל",
+      "en": "Rabbi Yochanan rules like Rabban Shimon ben Gamliel, that a prepared item is permitted even without being tied.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ומי אמר רבי יוחנן הכי? והתנן: כל כסויי הכלים",
+      "en": "The Gemara doubts that Rabbi Yochanan ruled this way, citing a Mishnah on all vessel covers whose answer is on the next amud.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "A window shutter and a loose bolt",
+    "cols": ["Rabbi Eliezer", "The Sages", "Rabban Shimon ben Gamliel"],
+    "rows": [
+      {
+        "label": "Item tied and hanging",
+        "cells": ["Permitted", "Permitted", "Permitted"]
+      },
+      {
+        "label": "Item not tied, but prepared for the purpose",
+        "cells": ["Forbidden", "Permitted (Rabbi Abba's reading)", "Permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Rabbi Yochanan rules like him, but this is questioned"]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ref": "Shabbat 124b",
+  "summary": "The amud completes the festival-versus-Shabbat discussion, then shows that Rav agrees with Rava that only moving 'for no purpose' (such as to avoid theft or sun damage) is forbidden. A new Mishnah allows the shards of usable vessels to be moved if they serve a purpose similar to the vessel's, and Rabbi Yehuda and the Sages dispute how similar. The discussion of when the vessel broke and of kindling with shards of vessels ends with Rava's ruling on a small earthenware shard, and a ruling about a broken jug seal runs into 125a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אין מוציאין את הקטן ואת הלולב",
+      "en": "Beit Shammai forbid carrying a child, a lulav or a Torah scroll into the public domain on a festival while Beit Hillel permit it, so the two Mishnayot differ by Beit Shammai and Beit Hillel; the Gemara replies that carrying out and merely moving are different, and that the ban on moving rests on the ban on carrying out.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מר שלא יגנב — זהו טלטול שלא לצורך",
+      "en": "Rav holds like Rava: moving a hoe so it will not be stolen is moving for no purpose and forbidden, while moving for the object itself or its place is permitted.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אייתו ליה שותא לכהנא ליתיב עלה",
+      "en": "Rav told his household to bring a net for Rav Kahana to sit on, which implies using a prohibited-use object for itself but not its place; the Gemara answers that Rav said to remove the net from before Kahana, or that it was moved from sun to shade. Likewise Rava told Rav Mari bar Rachel, who asked about cushions lying in the sun, that for him moving them is forbidden because he follows Rabba.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "מכבדות של מילת — מותר לטלטלן בשבת",
+      "en": "Rav says brooms of fine wool may be moved but those of date-palm fronds may not; Rabbi Elazar says even the date-palm ones, and the Gemara has him agree with Rav that it is forbidden when the move is from sun to shade.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שבריהן ניטלין עמהן, ובלבד שיהו עושין מעין מלאכה",
+      "en": "Mishnah: shards of movable vessels may be moved if they serve a similar purpose, such as shards of a bowl covering a barrel; Rabbi Yehuda requires a purpose like the vessel's own, such as pouring soup into a bowl shard.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מחלוקת שנשברו מערב שבת",
+      "en": "Shmuel first says the dispute concerns vessels that broke before Shabbat, with Rabbi Yehuda requiring a similar use and the Sages allowing any use, while all permit shards of vessels that broke on Shabbat.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מסיקין בכלים, ואין מסיקין בשברי כלים",
+      "en": "Rav Zutra objects from a baraita that forbids kindling with shards even if they broke before the festival, and he argues that those broken on the festival itself would be more stringent still.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "מחלוקת שנשברו בשבת, דמר סבר מוכן הוא",
+      "en": "The statement is reversed: the dispute is about shards that broke on Shabbat, where the Sages call them prepared and Rabbi Yehuda calls them newly formed, while all permit those that broke before Shabbat.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "הא — רבי יהודה. הא — רבי שמעון. הא — רבי נחמיה",
+      "en": "Three baraitot give different answers on kindling with vessels and shards, and they fit Rabbi Yehuda (vessels but not shards), Rabbi Shimon (both) and Rabbi Nechemya (neither).",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "הני ליבני דאישתיור מבניינא — שרי לטלטולינהו",
+      "en": "Rav Nachman permits moving leftover building bricks, which can be sat on, but not ones piled up, which are set aside; and he and Shmuel differ on whether a small earthenware shard may be moved only in a courtyard, with Rava allowing it even in the public domain.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אילו בחצר הואי מי לא הוה חזיא לכסויי ביה מנא",
+      "en": "Rava acted on his view when his servant wiped his muddy shoe with a street shard, answering the Sages' rebuke by saying it would have been fit to cover a vessel in a courtyard and so it was fit for him too.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "מגופת חבית שנכתתה — מותר לטלטל בשבת",
+      "en": "Shmuel says a broken clay jug seal may be moved, a baraita adds that one may not break off a shard to cover a vessel and that a seal thrown on the trash is forbidden, and Rav Pappa objects, giving his own answer on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Shards of a usable vessel",
+    "cols": [
+      "Rabbi Yehuda",
+      "The Sages"
+    ],
+    "rows": [
+      {
+        "label": "Shard used like the original vessel",
+        "cells": [
+          "Permitted",
+          "Permitted"
+        ]
+      },
+      {
+        "label": "Shard used for another purpose",
+        "cells": [
+          "Forbidden",
+          "Permitted"
+        ]
+      },
+      {
+        "label": "Shmuel's final view of the dispute",
+        "cells": [
+          "Shards broke on Shabbat: they are new",
+          "Shards broke on Shabbat: they were prepared"
+        ]
+      }
+    ],
+    "ruling": [
+      "Not decided on this amud",
+      "Not decided on this amud"
+    ]
+  }
+}

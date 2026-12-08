@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 133a",
+  "summary": "The amud finishes the question of circumcising a foreskin with a leprous spot, which Rabbi Yoshiya learns from the word 'flesh' and Rabbi Yonatan from an a fortiori argument, and asks why a verse is needed at all if removing leprosy is unintended. It then gives several sources for why circumcision after its proper day does not override a festival, rules like Rabbi Akiva's principle, and starts the Mishnah listing what may be done for circumcision on Shabbat, which continues on 133b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "תנאי היא, דתניא: בשר ואף על פי שיש שם בהרת",
+      "en": "The earlier disagreement between Rava and Rav Safra reflects a dispute between Tannaim: Rabbi Yoshiya learns from 'flesh' that one circumcises despite a leprous spot, and Rabbi Yonatan says no verse is needed since the point follows from Shabbat being more stringent.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הא למה לי קרא, דבר שאין מתכוין הוא",
+      "en": "Why is a verse needed, since cutting off leprosy while circumcising is unintended and so permitted? Abaye says it is needed only for Rabbi Yehuda, who forbids unintended acts, but Rava says even Rabbi Shimon agrees where the result is inevitable, and Abaye later accepted Rava's view.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "באומר לקוץ בהרתו הוא מתכוין",
+      "en": "According to Rabbi Shimon, Rav Amram says the verse covers an adult who states he intends to cut off the spot, and Rav Mesharshiya says a father who says so; if another person could do the circumcision the verse still applies only where no one else is available.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "יום טוב אינה דוחה אלא בזמנה בלבד. מנא הני מילי",
+      "en": "From where do we learn that circumcision overrides a festival only at its proper time? Chizkiya learns it from the extra 'until morning' for the Pesach remains, Abaye from the weekday burnt-offering on a festival, and Rava from 'that alone may be done'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שבתון — עשה הוא",
+      "en": "Rav Ashi says a festival involves both a command of rest and a prohibition of labor, and a positive command does not override a prohibition together with another command.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אמר רב יהודה אמר רב: הלכה כרבי עקיבא",
+      "en": "Rav rules like Rabbi Akiva's principle, both for circumcision and for the Pesach slaughter, which cannot be done before Shabbat; both rulings were needed since karet applies to Pesach and thirteen covenants apply to circumcision.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "עושין כל צרכי מילה",
+      "en": "Mishnah: all circumcision needs may be done on Shabbat, including circumcising, uncovering, sucking the blood and applying a bandage and cumin; if cumin was not ground before, it is chewed, and unmixed wine and oil are applied separately.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם לא התקין מערב שבת — כורך על אצבעו ומביא",
+      "en": "One may not make a pouch for the circumcision on Shabbat but may wrap a rag; if the bandage was not prepared, he winds it on his finger and brings it even from another courtyard; the rest continues on 133b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Circumcising a foreskin with a leprous spot",
+    "cols": ["Rabbi Yoshiya", "Rabbi Yonatan"],
+    "rows": [
+      {
+        "label": "Circumcision overrides the ban on cutting leprosy",
+        "cells": ["Yes", "Yes"]
+      },
+      {
+        "label": "Source",
+        "cells": ["The word 'flesh' in the verse", "An a fortiori argument from Shabbat being stricter"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

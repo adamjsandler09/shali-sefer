@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 129a",
+  "summary": "The amud finishes the law of a woman who has given birth, with Rav Ashi and Mar Zutra teaching Shmuel's rule differently and the halakha following the lenient version. It sets out the three, seven and thirty day stages, and then moves to a long run of medical advice about building a fire and about bloodletting, including meals, wine and precautions afterward. It ends with Rav and Shmuel's advice to taste something before going out, which continues on 129b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מר זוטרא מתני הכי",
+      "en": "Once the womb has closed, Rav Ashi teaches Shmuel's rule that Shabbat is not broken for her whatever she says, while Mar Zutra teaches that it is broken if she says she needs it; the halakha follows Mar Zutra since doubt about a life is resolved leniently.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאימתי פתיחת הקבר",
+      "en": "The womb is called open from when she sits on the birthing stool, or from when blood flows, or when her friends have to carry her by the arms; it lasts three days according to Abaye, or seven or thirty according to others.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "חיה שלשה שבעה ושלשים",
+      "en": "The Sages of Neharde'a say that for three days Shabbat is broken for her regardless of what she says, until seven days only if she says she needs it, and until thirty days not even then, though others do the work through a gentile.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לחיה שלשים יום. למאי הלכתא",
+      "en": "Shmuel's thirty days is for immersion, which a new mother avoids lest she catch cold, and Rava says this is only when her husband is absent, since he can warm her.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "עושין מדורה לחיה בשבת בימות הגשמים",
+      "en": "Shmuel says one lights a fire for a woman in childbirth on Shabbat in the rainy season, and the Gemara says this holds equally for the sick and in summer, as shown by his ruling that one who let blood and caught a chill gets a fire even in Tammuz.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "צלחו ליה תכתקא דשאגא",
+      "en": "For Shmuel, Rav Yehuda and Rabba after bloodletting, furniture was broken for firewood, and Rabba told Abaye that avoiding damage to his own body outweighs the ban on destruction.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "לעולם ימכור אדם קורות ביתו ויקח מנעלים לרגליו",
+      "en": "Rav says one should sell his house beams to buy shoes, and even his shoes to afford a meal after bloodletting; Rav says the meal means meat, and Shmuel says wine, since red replaces red.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ביומא דהקזה אמרו לביתייכו: נחמן אקלע לגבן",
+      "en": "The Sages each had a habit of food or wine after bloodletting, and Rav Nachman bar Yitzchak advises telling one's household that a guest has come, or, if there is no money, tasting wine at stores with a worn coin and then eating black dates and lying in the sun.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ולא היא, אלא איכא יומא דמעלי בה שמשא",
+      "en": "Shmuel told the gentile scholar Ablat that sun helps on a bloodletting day, though the Gemara says the best sun day of the year is the Tammuz solstice, which Shmuel kept to himself.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "כל המקיל בסעודת הקזת דם",
+      "en": "Rav and Shmuel say that one who is careless about the meal after bloodletting is treated carelessly from Heaven, and one should avoid sitting in a wind or a thin-walled room, as Shmuel learned when a half-brick was missing.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "ליטעום מידי והדר ליפוק",
+      "en": "Rav and Shmuel add that one who has let blood should taste something before going out, lest meeting a corpse or killer harm him; the rest of the list runs into the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Shmuel's rule once the womb has closed",
+    "cols": ["Rav Ashi's version", "Mar Zutra's version"],
+    "rows": [
+      {
+        "label": "She says she needs it",
+        "cells": ["Shabbat is not broken", "Shabbat is broken"]
+      },
+      {
+        "label": "She does not say it",
+        "cells": ["Shabbat is not broken", "Shabbat is not broken"]
+      },
+      {
+        "label": "Womb still open",
+        "cells": ["Shabbat is broken either way", "Shabbat is broken either way"]
+      }
+    ],
+    "ruling": ["Not followed", "Halakha follows Mar Zutra (uncertainty about a life: be lenient)"]
+  }
+}

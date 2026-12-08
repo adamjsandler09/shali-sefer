@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 125b",
+  "summary": "The amud continues the Mishnah on the stone in the water gourd and adds a vine branch tied to a pitcher and a window shutter, where Rabbi Eliezer and the Sages dispute. The Gemara compares the gourd stone with a stone left on a barrel, where Rabba and Rav Yosef split on whether a stone intentionally placed there needs an action to become a vessel. It ends by opening the shutter dispute, whose explanation carries into 126a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "זמורה שהיא קשורה בטפיח — ממלאין בה בשבת",
+      "en": "Mishnah: a vine branch tied to a pitcher may be used to draw water, and Rabbi Eliezer allows a window shutter only if it is tied and hanging, while the Sages allow it either way.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אבן שעל פי החבית — מטה על צידה, והיא נופלת",
+      "en": "A different Mishnah lets one tip a barrel so a stone resting on it falls off; Rabba in Rabbi Yochanan's name says this is only for a forgotten stone, since a stone put there on purpose makes the barrel a base for a forbidden item, while Rav Yosef says an intentional stone becomes the barrel's cover.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "האבן שבקירויה אם ממלאין בה ואינה נופלת",
+      "en": "Rabba tests his view on the Mishnah's gourd stone, then rejects the proof because a stone wedged into a gourd becomes part of it; Rav Yosef tests his from the clause that a stone that falls out is forbidden, and rejects it because an unwedged stone stays set aside.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מר סבר בעינן מעשה, ומר סבר לא בעינן מעשה",
+      "en": "The Gemara says they differ on whether an action is needed to turn a set-aside object into a vessel, with Rabba requiring one and Rav Yosef not.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "צאו וחשבו כדי שנשב עליהן למחר",
+      "en": "Rabbi Chanina reports that Rabbi Yehuda HaNasi told students to decide to use building stones for sitting without any action, which suits Rav Yosef, but Rabbi Yochanan says Rabbi demanded an action.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "צאו ולמדום",
+      "en": "Rabbi Ami says the action was to arrange the stones, and Rabbi Asi says it was to rub the mortar off them.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "סואר של קורות הוה",
+      "en": "Two Tannaim disagree on what Rabbi found: Rabbi Yosei ben Shaul says a stack of beams, Rabbi Yochanan ben Shaul says a ship's sounding pole, which its owner would guard from damage.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "קשורה — אין, לא קשורה — לא",
+      "en": "The Mishnah implies the branch must be tied, which seems to conflict with Rabban Shimon ben Gamliel, who says tied palm branches are not required for sitting once designated.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "במחוברת באביה",
+      "en": "Rav Sheshet says the Mishnah means a branch still attached to the vine and below three handbreadths from the ground, while Rav Ashi says even a detached branch is forbidden lest one trim it.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "הכל מודים שאין עושין אהל עראי בתחלה ביום טוב",
+      "en": "Rabbi Yochanan says everyone agrees one may not make a temporary tent from scratch, and the shutter dispute concerns only adding to an existing one.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "מאי בין כך ובין כך",
+      "en": "The Gemara asks what the Sages mean by 'either way', and Rav Kahana's answer through Rabbi Abba begins at the end of the amud.",
+      "refTo": 1
+    }
+  ],
+  "machlokes": {
+    "title": "A stone placed on a barrel or into a gourd",
+    "cols": ["Rabba", "Rav Yosef"],
+    "rows": [
+      {
+        "label": "Stone intentionally set on a barrel",
+        "cells": ["Barrel becomes a base for a forbidden item", "Stone becomes the barrel's cover"]
+      },
+      {
+        "label": "Is an action needed to make a set-aside object a vessel",
+        "cells": ["Yes", "No"]
+      },
+      {
+        "label": "Source from Rabbi Yehuda HaNasi's stones",
+        "cells": ["An action was required (Rabbi Yochanan)", "Thought alone sufficed (Rabbi Chanina)"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

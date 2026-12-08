@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 130b",
+  "summary": "The amud finishes the story of the scalpel brought on Shabbat by roofs and courtyards, asking whose opinion the Sages followed, and Rav Ashi says it was Rabbi Shimon's. This leads to the status of an alleyway whose residents did not merge, where Rabbi Zeira asks and Rabbi Asi answers that one may carry in all of it. It ends with Rav's ruling, as explained by Rabba bar Avuh, on when such an alleyway allows only four cubits, and the discussion of that explanation continues into 131a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שלא ברצון רבי אליעזר",
+      "en": "The scalpel in the story was carried over roofs and courtyards against Rabbi Eliezer's wishes, even though those areas were not joined by an eiruv.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אדרבה, רבי אליעזר הוא דשרי",
+      "en": "Rav Yosef objects that Rabbi Eliezer was the lenient one and that the Rabbis forbid carrying the scalpel even by roofs or courtyards.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "אלא ברצון רבי שמעון",
+      "en": "Rav Ashi says it was against Rabbi Eliezer and his opponents but in line with Rabbi Shimon, who treats roofs, enclosures and courtyards as one domain for vessels that rested in them.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מבוי שלא נשתתפו בו, מהו לטלטל בכולו",
+      "en": "Rabbi Zeira asks Rabbi Asi whether an alleyway whose residents did not merge is like a courtyard, where one may carry throughout, or unlike it because it lacks four walls or residents; Rabbi Asi stays silent.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "היאך מניחין דברי חכמים ועושין כרבי אליעזר",
+      "en": "Rabbi Asi later reports that after the scalpel was brought on Shabbat the Sages were troubled, since Rabbi Eliezer followed Beit Shammai and an individual's view should yield to the many.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מבוי שלא נשתתפו בו הוה, ואייתוהו מהאי רישא להאי רישא",
+      "en": "Rabbi Oshaya learned from Rabbi Yehuda the Cutter that it happened in an unmerged alleyway, carrying the scalpel from one end to the other, so Rabbi Asi rules that one may carry throughout such an alleyway.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מבוי שלא נשתתפו בו — אין מטלטלין בו אלא בארבע אמות",
+      "en": "Rabbi Zeira in Rav's name says that in an unmerged alleyway one may carry only four cubits.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "עירבו חצירות עם בתים — אין מטלטלין בו אלא בארבע אמות",
+      "en": "Abaye says Rabba bar Avuh explained Rav: if the courtyards were joined with their houses one may carry only four cubits in the alleyway, but if they were not joined, it is permitted throughout.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "מאי שנא כי עירבו חצירות עם בתים",
+      "en": "Rav Chanina Choza'a asks Rabba why joined courtyards matter, and the reasoning, which cites Rav's rule about a sidepole and beam for an alleyway, continues on 131a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Carrying between roofs, courtyards and enclosures",
+    "cols": ["The Rabbis (baraita)", "Rabbi Shimon"],
+    "rows": [
+      {
+        "label": "Bringing the scalpel by roofs, courtyards or enclosures",
+        "cells": ["Forbidden", "Permitted for vessels that rested there"]
+      },
+      {
+        "label": "Vessels that rested inside a house",
+        "cells": ["Forbidden", "Forbidden to carry out to the courtyard"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

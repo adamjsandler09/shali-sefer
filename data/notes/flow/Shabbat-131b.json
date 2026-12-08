@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 131b",
+  "summary": "The amud gives the reason that tzitzit and mezuza are excluded (one can make the garment or house ownerless) and then asks how Rabbi Eliezer derives that preparations for lulav, sukka, matza and shofar override Shabbat. Each is learned from a different verse or verbal analogy, and each source is shown to be too special to teach the others. It ends by asking how he derives the same for circumcision, which continues on 132a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הואיל ובידו להפקירן",
+      "en": "Rav Nachman says tzitzit and mezuza preparations do not override Shabbat because one can make the garment or house ownerless and so avoid the obligation, answering Abaye's point that having no fixed time means each moment could be the time.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לולב וכל מכשיריו דוחין את השבת",
+      "en": "How does Rabbi Eliezer learn that lulav preparations override Shabbat? Not from the omer and loaves, which are Temple needs, so he derives it from the verse 'on the first day', which must allow the preparations, since permitting only moving the lulav needs no verse.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ורבנן? ההוא מיבעי ליה ביום ולא בלילה",
+      "en": "The Rabbis use 'on the first day' to teach that lulav is by day, not night; Rabbi Eliezer gets that from 'seven days', and the Rabbis need 'on the first day' so that seven days is not compared to sukka, which applies at night.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "וליכתוב רחמנא בלולב, וניתו הנך ונילפו מיניה",
+      "en": "Why not write the rule only for lulav and learn others from it? Because lulav can be refuted as unique, since it needs four species.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "סוכה וכל מכשיריה דוחין את השבת",
+      "en": "Rabbi Eliezer learns sukka preparations from lulav by the phrase 'seven days', and the rule cannot be taught from sukka itself because sukka applies at night as well as by day.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מצה וכל מכשיריה דוחין את השבת",
+      "en": "He derives matza from sukka through the shared 'fifteenth', and matza cannot be the source because it applies to women as well as men.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "שופר וכל מכשיריו דוחין את השבת",
+      "en": "Shofar preparations come from the verse 'a day of sounding', which the Rabbis use for by day and not by night, while Rabbi Eliezer learns day versus night from Yom Kippur of the Jubilee; shofar cannot teach others because Rosh Hashana brings Israel's remembrance and the Jubilee blast frees slaves and returns fields.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מילה וכל מכשיריה דוחין את השבת",
+      "en": "How does Rabbi Eliezer learn that circumcision preparations override Shabbat? Not from the earlier cases, each special in its own way; his source starts to be examined here and continues on 132a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Do preparations for a mitzva override Shabbat",
+    "cols": ["Rabbi Eliezer", "The Rabbis"],
+    "rows": [
+      {
+        "label": "Lulav and its preparations",
+        "cells": ["Override Shabbat ('on the first day')", "Not stated here; they read the verse as 'by day'"]
+      },
+      {
+        "label": "Sukka, matza and shofar preparations",
+        "cells": ["Override Shabbat (each by its own source)", "Not stated here"]
+      },
+      {
+        "label": "Tzitzit and mezuza preparations",
+        "cells": ["Do not override Shabbat", "Do not override Shabbat"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

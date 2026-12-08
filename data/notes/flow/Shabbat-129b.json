@@ -1,0 +1,79 @@
+{
+  "ref": "Shabbat 129b",
+  "summary": "The amud completes Rav and Shmuel's health advice on bloodletting: wait a little before rising, spacing, days of the week and month to avoid, and what to eat and drink afterward. It then returns to the Mishnah on a newborn, where Rabbi Yosei permits cutting the umbilical cord and the halakha follows him. Rav derives from Ezekiel's rebuke chapter that delivering, cutting, washing, salting and swaddling a newborn are all done on Shabbat; the remaining details continue on 130a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "האי מאן דעביד מילתא — לישהי פורתא והדר ליקום",
+      "en": "Rav and Shmuel say one who has let blood should wait a bit before rising, since five things bring one close to death if one stands right after them: eating, drinking, sleeping, bloodletting and marital relations.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פורסא דדמא — כל תלתין יומין",
+      "en": "Shmuel sets bloodletting every thirty days, less often in middle age and again later, and says the days to do it are Sunday, Wednesday and Friday, while Monday and Thursday are risky because the courts above and below meet then.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ארבע דהוא ארבע, ארבע דהוא ארביסר",
+      "en": "Shmuel also lists Wednesdays and other days of the month that are dangerous for bloodletting, because of Mars, the start of the month, the eve of a festival, and the spirit of Shavuot that would have slaughtered Israel had they not accepted the Torah.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אכל חטה והקיז דם — לא הקיז אלא לאותה חטה",
+      "en": "If one ate wheat and let blood for healing, the wheat cancels the bloodletting, but it still helps if the aim is only to relieve discomfort.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שתייה לאלתר מעלי, אבל בתר הכי קשי",
+      "en": "After bloodletting one should drink immediately but wait half a mil before eating, and the Gemara cannot decide whether drinking later or eating at other times is harmful or merely neutral, leaving both questions unresolved.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מאה קרי בזוזא, מאה רישי בזוזא",
+      "en": "Rav would announce that a hundred bloodlettings cost a zuz and a hundred moustaches cost nothing, and Rav Yosef says his teachers' phrase 'the day of the moustaches' meant a day of no gain.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קושרין הטבור. רבי יוסי אומר: אף חותכין",
+      "en": "A baraita permits tying the cord and Rabbi Yosei even cutting it, plus covering the afterbirth to keep the baby warm; Rabban Shimon ben Gamliel says princesses use oil mugs, the wealthy wool and the poor rags.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הלכה כרבי יוסי",
+      "en": "Rav rules like Rabbi Yosei, and says the Sages agree with him when twins are joined by a cord, since they might tear each other.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "ומולדותיך ביום הולדת אותך לא כרת שרך",
+      "en": "Rav says everything in Ezekiel's rebuke may be done on Shabbat, so delivery, cutting the cord, washing, salting and swaddling of a newborn are all allowed.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Cutting a newborn's umbilical cord on Shabbat",
+    "cols": ["Tanna Kamma", "Rabbi Yosei"],
+    "rows": [
+      {
+        "label": "Tying the cord",
+        "cells": ["Permitted", "Permitted"]
+      },
+      {
+        "label": "Cutting the cord",
+        "cells": ["Not permitted", "Permitted"]
+      },
+      {
+        "label": "Joined twins",
+        "cells": ["Cutting permitted (Rav)", "Cutting permitted"]
+      }
+    ],
+    "ruling": ["Not followed; the Sages concede only for twins", "Halakha follows Rabbi Yosei (Rav)"]
+  }
+}

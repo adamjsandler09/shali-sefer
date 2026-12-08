@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 128a",
+  "summary": "The amud finishes explaining why each item in the Mishnah on moving produce needed to be taught, then discusses what may be moved as animal food, including Rabban Shimon ben Gamliel's view that glass shards qualify. Abaye ties several Tannaim together on the idea that all Jews are like princes, and the Gemara goes through the law of bundles of herbs and wood. It ends with a dispute between Rav Huna and Rav Chisda about moving unsalted meat, and a baraita about bones, which continues on 128b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "אבל לא את הטבל וכו׳. פשיטא",
+      "en": "Untithed produce seems obviously forbidden, so the Mishnah must mean produce that is untithed only by rabbinic law, such as that grown in an unperforated pot.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא מעשר ראשון וכו׳. פשיטא",
+      "en": "First tithe without teruma gedola, taught for a Levite who took it from a pile of grain, which Abaye had shown does owe teruma gedola.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא את מעשר שני וכו׳. פשיטא",
+      "en": "Second tithe and consecrated items not redeemed properly stay forbidden, for example second tithe redeemed with an uncoined silver lump or consecrated property exchanged for land instead of money.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מטלטלין את החצב מפני שהוא מאכל לצביים",
+      "en": "A Tosefta lets one move squill because it feeds deer and mustard because it feeds doves, and Rabban Shimon ben Gamliel adds glass shards as ostrich food.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חבילי זמורות יטלטלו מפני שהוא מאכל לפילין",
+      "en": "Rabbi Natan objects that then bundles of vine twigs would be allowed as elephant food, and Rabban Shimon ben Gamliel answers that ostriches are common and elephants are not; Ameimar adds that one must own ostriches, but Rav Ashi says suitability alone is enough.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "כולהו סבירא להו כל ישראל בני מלכים הם",
+      "en": "Abaye says Rabban Shimon ben Gamliel, Rabbi Shimon, Rabbi Yishmael and Rabbi Akiva all hold that every Jew is like a prince, and proves it from the arum and raven rule, rose oil for wounds, and the baraita that a debtor keeps a fine cloak.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אם התקינן למאכל בהמה — מטלטלין אותן",
+      "en": "A Tosefta repeats that bundles may be moved only if prepared as animal food, and Rabban Shimon ben Gamliel says one-handed bundles may be moved, but two-handed ones may not.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חבילי סיאה אזוב וקורנית, הכניסן לעצים",
+      "en": "Bundles of savory, hyssop and thyme brought in for firewood may not be eaten from, but if brought for animal food one may eat them, picking by hand and crushing with fingertips, in an unusual way; Rabbi Yehuda is stricter about using a vessel.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בשר תפל, רב הונא אמר: מותר לטלטלו, רב חסדא אמר: אסור",
+      "en": "Rav Huna permits moving unsalted meat and Rav Chisda forbids it; the Gemara says Rav Huna held like Rabbi Yehuda on eating but Rabbi Shimon on moving, and Rav Chisda's care for a duck is explained as duck being edible raw.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דג מליח — מותר לטלטלו, דג תפל — אסור לטלטלו",
+      "en": "An anonymous baraita permits salted fish but not unsalted fish and permits both kinds of meat, which follows Rabbi Shimon.",
+      "refTo": 9
+    },
+    {
+      "type": "n",
+      "he": "מטלטלין את העצמות מפני שהוא מאכל לכלבים",
+      "en": "A baraita permits moving bones on Shabbat because they are dog food; the continuation is on the next amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Moving unsalted meat on Shabbat",
+    "cols": ["Rav Huna", "Rav Chisda"],
+    "rows": [
+      {
+        "label": "Salted meat",
+        "cells": ["Permitted", "Permitted"]
+      },
+      {
+        "label": "Unsalted meat",
+        "cells": ["Permitted", "Forbidden"]
+      },
+      {
+        "label": "Why",
+        "cells": ["Like Rabbi Shimon on moving", "Not edible as is; duck is fit raw"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

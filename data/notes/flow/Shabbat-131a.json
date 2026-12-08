@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 131a",
+  "summary": "The amud finishes the explanation of Rav's ruling about an alleyway whose courtyards were joined with their houses, ending with Rav Ashi's reason. It then moves to Rabbi Yochanan's statement that Rabbi Eliezer does not hold that preparations override Shabbat for every mitzva: the two Shavuot loaves are learned from a verbal analogy to the omer, and Rav Adda bar Ahava says that tzitzit and mezuza are the excluded cases. It ends with a question about why they have no such rule, which continues on 131b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "ליחזינהו להני בתים כמאן דסתימי דמו",
+      "en": "For an alleyway to count as closed it needs courtyards each with houses; where the courtyards were joined with their houses there are houses but no courtyards, but where they were not joined one could say there are courtyards but no houses.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אפשר דמבטלי ליה רשותא דכולהו לגבי חד",
+      "en": "The Gemara tries having all residents give up their rights to one person, or to one in the morning and another in the afternoon, but both fail because that gives only one house at a time.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מי גרם לחצרות שיאסרו — בתים, וליכא",
+      "en": "Rav Ashi says that houses are what make the courtyards forbidden, so with no usable houses the courtyards become permitted and one may carry throughout the alleyway.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "לא לכל אמר רבי אליעזר מכשירי מצוה דוחין את השבת",
+      "en": "Rabbi Yochanan says Rabbi Eliezer does not allow preparations to override Shabbat for every mitzva; for the Shavuot loaves he derives it from a baraita comparing the term 'bringing' to the omer, whose reaping overrides Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מופני. דאי לא מופני, איכא למיפרך",
+      "en": "The analogy works only if the word is free, otherwise one could refute it since the omer must be reaped even if cut grain is found, unlike the loaves; the Gemara shows the omer's word is free, and the loaves' word is free too, since 'you shall bring' is extra.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "למעוטי מאי, אילימא למעוטי לולב",
+      "en": "Which mitzva does Rabbi Yochanan exclude? Baraitot give Rabbi Eliezer's rule that preparations override Shabbat for lulav, sukka, matza and shofar, so those are not it.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "למעוטי ציצית לטליתו ומזוזה לפתחו",
+      "en": "Rav Adda bar Ahava says it excludes attaching tzitzit to a garment and a mezuza to a doorway, and a baraita says even Rabbi Eliezer agrees one is liable for doing so on Shabbat.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא? אמר רב יוסף: לפי שאין קבוע להם זמן",
+      "en": "Rav Yosef says they have no fixed time, so there is no pressure to do them on Shabbat; Abaye's reply to this reason begins at the end of the amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

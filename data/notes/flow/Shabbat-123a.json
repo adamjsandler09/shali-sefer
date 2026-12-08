@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 123a",
+  "summary": "The amud settles the principle behind the Mishnah's mallet: Rabba holds that an object made for forbidden work may be used for a permitted need, and Abaye's two objections from a mortar and a pestle are answered. It then asks which hammer the Mishnah means, covers burying food in straw or coals, and discusses whether a damaged needle is still a vessel. It ends by opening a dispute over straightening an infant's limbs, which carries into 123b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "דבר שמלאכתו לאיסור לצורך גופו — מותר",
+      "en": "Rabba says an object whose main use is forbidden work may be moved to use it for a permitted purpose.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מדוכה, אם יש בה שום — מטלטלין אותה",
+      "en": "Abaye objects from a Tosefta that a mortar may be moved only if it still has garlic in it; Rabba replies that this follows Rabbi Nechemya, who allows moving a vessel only for its own use.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "אין נוטלין את העלי לקצב עליו בשר",
+      "en": "Abaye also cites the dispute over using a pestle to cut meat on a festival; Rabba first wanted to follow Rabbi Nechemya again, but after Rav's statement about launderers' tools he explained that one sets aside a place for such particular items and so may not move them.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "קורנס של זהבים שנינו",
+      "en": "Rabbi Yochanan says the Mishnah's hammer is a goldsmith's, and Rav Shemen says it is a spice merchant's; the first holds that even this is allowed, the second that a spice merchant is too particular about his hammer to let others use it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "פגה שטמנה בתבן וחררה שטמנה בגחלים",
+      "en": "A baraita: a fig buried in straw or a cake buried in coals may be moved if part of it is uncovered, but not if fully covered; Rabbi Elazar ben Tadai says to poke it with a reed or shuttle so the straw falls off by itself, and Rav Nachman rules like him.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "טלטול מן הצד לא שמיה טלטול",
+      "en": "This seems to mean Rav Nachman allows indirect moving, yet he forbade removing a radish buried the wrong way up; the Gemara answers that he retracted from that ruling.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מחט שניטל חררה או עוקצה, מהו",
+      "en": "Rava son of Rabba asks Rav Yosef about a needle missing its eye or point, and Rav Yosef answers from the Mishnah that a thorn does not care whether the needle has an eye.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מחט שניטל חררה או עוקצה — טהורה",
+      "en": "Rava son of Rabba objects that such a needle is ritually pure and so no longer a vessel; Abaye says impurity needs a working vessel while Shabbat only needs something fit for use, but Rava says if it is not a vessel for impurity it is not one for Shabbat either.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "מחט, בין נקובה בין שאינה נקובה — מותר לטלטלה בשבת",
+      "en": "A baraita says any needle, with or without an eye, may be moved on Shabbat; Abaye explains for Rava that it means unfinished needles, whereas a finished needle with its eye or point gone is thrown among scrap.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "אסובי ינוקא — רב נחמן אסר, ורב ששת שרי",
+      "en": "Rav Nachman forbids aligning an infant's limbs on Shabbat, fearing it resembles finishing a vessel, while Rav Sheshet permits it; Rav Nachman's proof begins at the end of the amud.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Using a tool made for forbidden work for a permitted need",
+    "cols": ["Rav Yehuda", "Rabba"],
+    "rows": [
+      {
+        "label": "Tool made only for forbidden work",
+        "cells": ["Forbidden even for its own permitted use", "Permitted for its own permitted use"]
+      },
+      {
+        "label": "Blacksmith's hammer to crack nuts",
+        "cells": ["Not allowed; only a nut hammer", "Allowed"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 132a",
+  "summary": "The amud finishes Rabbi Eliezer's source for circumcision's preparations and then asks where circumcision itself, which all agree overrides Shabbat, is derived from. Ulla and Rabbi Yitzchak say it is a tradition from Sinai, Rabbi Elazar uses verbal analogies, Rabbi Yochanan uses 'on the day' and Rav Acha bar Yaakov uses 'the eighth', and the Gemara tests each. It ends with a baraita supporting Rabbi Yochanan whose a fortiori argument via leprosy continues on 132b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "וביום השמיני ימול בשר ערלתו",
+      "en": "Rabbi Eliezer learns that circumcision preparations override Shabbat from 'on the eighth day', since unlike the others, circumcision can be done later if its day passes; the other mitzvot cannot be learned from circumcision because thirteen covenants were made over it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מילה גופה דברי הכל דוחה שבת, מנלן",
+      "en": "Everyone agrees circumcision itself overrides Shabbat, and Ulla and Rabbi Yitzchak say it is a tradition from Sinai.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ואין דנין קל וחומר מהלכה",
+      "en": "Rabbi Elazar ben Azarya learns saving a life from circumcision by a fortiori reasoning, which cannot work if circumcision is only a Sinai tradition, so it must have a source in the Torah.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אתיא אות אות",
+      "en": "Rabbi Elazar derives it from the word 'sign' linking circumcision and Shabbat, but tefillin are also a sign, so he turns to 'covenant', which would let adult circumcision override Shabbat, then to 'generations', which would include tzitzit.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "לאפוקי הנך, דחד חד הוא דכתיב בהן",
+      "en": "Rav Nachman bar Yitzchak says all three words together are needed, which excludes tzitzit and tefillin that each have only one.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אמר קרא ביום. ביום, אפילו בשבת",
+      "en": "Rabbi Yochanan learns it from 'on the day', meaning even on Shabbat.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "מחוסרי כפרה, דכתיב בהו ביום",
+      "en": "Reish Lakish objects that the offerings of a leper or zav also say 'on the day' yet do not override Shabbat; Rabbi Yochanan says those words teach that these offerings are by day, and the Gemara explains they might otherwise have been allowed at night out of mercy.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "שמיני, אפילו בשבת",
+      "en": "Rav Acha bar Yaakov derives it from 'eighth', but that word is needed to exclude the seventh and ninth days, so the Gemara concludes that Rabbi Yochanan's derivation is the clear one.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "ומה אני מקיים מחלליה מות יומת",
+      "en": "A baraita supports Rabbi Yochanan: 'on the eighth day' implies circumcision even on Shabbat, 'on the day' settles the doubt, and the ban on labor refers to other work; Rava explains the reasoning, starting an a fortiori argument from leprosy that continues on the next amud.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Source that circumcision overrides Shabbat",
+    "cols": ["Ulla and Rabbi Yitzchak", "Rabbi Elazar", "Rabbi Yochanan", "Rav Acha bar Yaakov"],
+    "rows": [
+      {
+        "label": "Source",
+        "cells": ["A tradition from Sinai", "Sign, covenant and generations together", "'On the day'", "'The eighth'"]
+      },
+      {
+        "label": "Challenge",
+        "cells": ["A fortiori cannot be derived from a tradition", "Tefillin and tzitzit each share one word (Rav Nachman bar Yitzchak answers)", "Leper offerings also say 'on the day' (answered)", "'Eighth' is needed to exclude the seventh day"]
+      }
+    ],
+    "ruling": ["Not followed here", "Not decided on this amud", "Concluded as the clear derivation", "Not followed here"]
+  }
+}

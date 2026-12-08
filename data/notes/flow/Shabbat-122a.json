@@ -1,0 +1,81 @@
+{
+  "ref": "Shabbat 122a",
+  "summary": "The amud finishes the previous perek's loose ends (Rabbi Chanina's rulings on sedan chairs and on wine in gentile wagons), then opens a new Mishnah about benefiting on Shabbat from work a gentile did for himself. The Gemara tests why Rabban Gamliel could use a ramp made by a gentile who knew him, and the debate between Abaye and Rava over whether it must have been done out of his sight continues into 122b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "קרונות של בית רבי מותר לטלטלן בשבת",
+      "en": "Rabbi Chanina permitted the household of Rabbi Yehuda HaNasi to move its sedan chairs on Shabbat, meaning ones as large as those in Rabbi Zeira's father's house.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "התיר להם רבי חנינא לבית רבי לשתות יין בקרונות של גוי",
+      "en": "Rabbi Chanina also let that household drink wine carried in a gentile's wagon sealed with only one seal; Rabbi Abba bar Kahana is unsure if he held like Rabbi Eliezer or if the gentile simply feared the Nasi's house.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גוי שהדליק את הנר — משתמש לאורו ישראל",
+      "en": "Mishnah: if a gentile lit a lamp, drew water for his animal, or made a ship's ramp for himself, a Jew may use it afterward, but if he did it for a Jew it is forbidden; Rabban Gamliel and the Elders used a gentile's ramp.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וצריכא, דאי אשמעינן נר",
+      "en": "Why does the Mishnah list lamp, water and ramp? Because a lamp for one is a lamp for a hundred, water might be decreed against lest he draw extra, and the ramp teaches the practice of Rabban Gamliel.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "גוי שליקט עשבים — מאכיל אחריו ישראל",
+      "en": "A baraita applies the same rule to grass and water, and adds that if the gentile knows the Jew, it is forbidden, since he surely meant to help him too.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "איני?! והאמר רב הונא אמר רבי חנינא",
+      "en": "Rav Huna in Rabbi Chanina's name says one may not stand an animal over muktzeh, and picked grass is muktzeh; answer: the Jew may not stand the animal over it, only place it at a distance so the animal walks over and eats by itself.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "הא רבן גמליאל מכירו הוה",
+      "en": "But the gentile on the ship knew Rabban Gamliel, so why was the ramp allowed? Abaye says it was made out of his sight; Rava says even in his presence, since a lamp for one is a lamp for a hundred.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "הואיל ושלא בפנינו עשאו — נרד בו",
+      "en": "A Tosefta has Rabban Gamliel say he used the ramp since it was made not in their presence, which seems to refute Rava; the Gemara says to read it simply as 'since he made it, we may use it'.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "עיר שישראל וגוים דרין בתוכה",
+      "en": "A baraita on a bathhouse says that in a city of mostly gentiles one may bathe at once after Shabbat, but in a mostly Jewish city one must wait; the Gemara answers that the owner heats according to the majority.",
+      "refTo": 7
+    },
+    {
+      "type": "p",
+      "he": "נר הדלוק במסיבה, אם רוב גוים",
+      "en": "A baraita on a lamp lit at a banquet permits it if most guests are gentiles and forbids it if most are Jews or if they are half and half; the answer, which finishes on the next amud, is that the lamp is lit with the majority in mind.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Why Rabban Gamliel could use the gentile's ramp",
+    "cols": ["Abaye", "Rava"],
+    "rows": [
+      {
+        "label": "Gentile who knows the Jew",
+        "cells": ["Forbidden if made in the Jew's presence", "Permitted even in his presence"]
+      },
+      {
+        "label": "Reason given",
+        "cells": ["Made out of Rabban Gamliel's sight, so for himself", "A lamp for one is a lamp for a hundred"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

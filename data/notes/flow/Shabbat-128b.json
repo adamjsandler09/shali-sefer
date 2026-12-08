@@ -1,0 +1,93 @@
+{
+  "ref": "Shabbat 128b",
+  "summary": "The amud finishes the list of foods that may be moved as animal food, then starts a Mishnah on helping animals and children on Shabbat, including pushing a hen back, helping calves and children to walk, and rescuing an animal from a water channel. It then moves to the Mishnah on childbirth, where the Gemara explains how to assist an animal's birth and what may be done for a woman in labor, including oil in her hair. It ends with Shmuel's rule on when Shabbat may be broken for a woman who has given birth, which continues on 129a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "בשר תפוח — מפני שהוא מאכל לחיה",
+      "en": "A baraita permits moving swollen meat as animal food and exposed water as cat food, while Rabban Shimon ben Gamliel says such water may not even be kept because of the danger of drinking it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כופין את הסל לפני האפרוחים",
+      "en": "Mishnah: one may tip a basket for chicks to climb, push a runaway hen back inside, and help calves, foals and a child to walk, and Rabbi Yehuda limits the child case to one who lifts one foot and sets down the other.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בהמה שנפלה לאמת המים — מביא כרים וכסתות",
+      "en": "Rav says that for an animal fallen into a water channel one may put cushions and blankets under it so it can climb out; a Tosefta says to feed it where it is, and the Gemara says that is when feeding is possible.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "והא קא מבטל כלי מהיכנו",
+      "en": "Rav's cushions are spoiled for their normal use, but he holds that doing so is a rabbinic ban, and saving a creature from suffering is a Torah rule that overrides it.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "מדדין בהמה חיה ועוף בחצר, אבל לא את התרנגולת",
+      "en": "A baraita permits helping animals and birds to walk in a courtyard but not a hen, which Abaye explains is because a hen lifts itself and so one effectively carries it; two baraitot differ on this, and the Gemara says the second refers to a hen.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "האי מאן דשחיט תרנגולתא — לכבשינהו לכרעיה בארעא",
+      "en": "Abaye says one slaughtering a hen should press its legs into the ground or lift it off the ground, lest it stick its claws in and dislocate the windpipe and gullet.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אין מילדין את הבהמה ביום טוב, אבל מסעדין",
+      "en": "Mishnah: one may not deliver an animal on a festival but may assist; one may deliver a woman on Shabbat, call a midwife, tie the cord, and Rabbi Yosei adds cutting it, and may do all that is needed for circumcision.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "כיצד מסעדין",
+      "en": "Rav Yehuda says assisting means holding the newborn so it does not fall, while Rav Nachman says it means pressing the flesh so it comes out; a baraita supports Rav Yehuda and adds blowing into its nostrils and placing the teat in its mouth.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "מביא בול של מלח ומניח לה בתוך הרחם",
+      "en": "Rabban Shimon ben Gamliel says one may show mercy to a kosher animal on a festival; Abaye explains that one puts a lump of salt in its womb or sprinkles afterbirth fluid on the young so the mother will accept it, but not for a non-kosher animal.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "ומחללין עליה את השבת לאתויי מאי",
+      "en": "The clause 'desecrate Shabbat for her' adds a baraita: a friend lights a lamp, even for a blind woman to put her mind at ease, and brings oil by hand, then in her hair, then in a vessel if needed.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "תיפוק ליה משום סחיטה",
+      "en": "Bringing oil in hair seems to involve wringing; Rabba and Rav Yosef say wringing does not apply to hair, and Rav Ashi says the oil is brought in a vessel tied in her hair, since one changes the manner when possible.",
+      "refTo": 10
+    },
+    {
+      "type": "n",
+      "he": "חיה כל זמן שהקבר פתוח",
+      "en": "Shmuel says that as long as the womb is open, Shabbat may be broken for a woman in labor whether or not she says she needs it; the rule after the womb closes continues on the next amud.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "How to assist an animal giving birth",
+    "cols": ["Rav Yehuda", "Rav Nachman"],
+    "rows": [
+      {
+        "label": "What assisting means",
+        "cells": ["Holding the newborn so it does not fall", "Pressing the flesh so the newborn comes out"]
+      },
+      {
+        "label": "Support",
+        "cells": ["A baraita (also nostril blowing, teat)", "Not given on this amud"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 132b",
+  "summary": "The amud completes the baraita's argument that circumcision overrides Shabbat and leprosy, and Rava explains why the tanna first accepted and then questioned his own argument. It then asks how a boy who is no longer a baby but not yet an adult overrides leprosy, and how circumcision at its time overrides Shabbat more stringent than leprosy. It ends with Rav Ashi's reason that a positive command overrides a prohibition only when both are done in the same act, which carries on into 133a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שבת שנדחית מפני העבודה, אינו דין שתהא מילה דוחה אותה",
+      "en": "The baraita reasons that leprosy overrides Temple service, Temple service overrides Shabbat, and circumcision overrides leprosy, so circumcision should override Shabbat; the tanna then asks whether Shabbat is more stringent or the Temple service rejects leprosy because the leper is unfit, and the verse 'on the day' settles it.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מילה דוחה את הצרעת, בין בזמנה בין שלא בזמנה",
+      "en": "A baraita says circumcision overrides leprosy whether on the eighth day or later, but a festival only at its proper time, and the source is the word 'flesh' in the verse, which includes a leprous spot on the foreskin.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רבא: האי תנא מעיקרא מאי ניחא ליה",
+      "en": "Rava explains the tanna's two stages: first circumcision overrides leprosy because it overrides the more severe Shabbat, then he doubts that Shabbat is more severe, since leprosy overrides Temple service; another version relies on a positive command overriding a prohibition, doubting this when the act has both a command and prohibition.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "בינוני מנלן",
+      "en": "'Flesh' covers an adult and an eight-day-old infant, but where does a boy between them get the rule; Abaye says the common point of the two cases shows that anyone who is circumcised overrides leprosy.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מילה בזמנה דוחה לא צריכא קרא",
+      "en": "Rava says no verse is needed for circumcision at its proper time, since it overrides Shabbat, which is more stringent than leprosy.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ממאי דשבת חמירא? דילמא צרעת חמירא",
+      "en": "Rav Safra objects that leprosy overrides Temple service, which overrides Shabbat; Rava answers that the leper is unfit and needs immersion, but Rav Safra says that fails for pure leprosy marks that could be cut off and the priest serve at once.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "היכא אמרינן דאתי עשה ודחי לא תעשה",
+      "en": "Rav Ashi says a positive command overrides a prohibition only when it is fulfilled in the very act that breaks the prohibition, as in circumcision on leprosy or tzitzit with mixed wool and linen, unlike cutting off leprosy to be fit to serve.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "והא, דרבא ורב ספרא",
+      "en": "The Gemara notes that this disagreement between Rava and Rav Safra continues, and the point is completed on the next amud.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 125a",
+  "summary": "The amud finishes the case of a broken jug seal and gives more examples of scraps that may or may not be moved, such as reed shreds from a mat and small cloth remnants. It then turns to Rabbi Meir and Rabbi Yehuda on the shards of an old oven, which the Gemara links to their dispute on whether an oven resting over a pit can become impure. It ends by opening a Mishnah on a stone inside a water-drawing gourd, which continues on 125b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אם זרקה מבעוד יום לאשפה — אסורה",
+      "en": "Continuing the jug seal, Rav Pappa says it is forbidden only if one threw it on the trash before Shabbat, since that shows he set it aside.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קרומיות של מחצלת — מותר לטלטלן בשבת",
+      "en": "Shmuel says reed shreds that came off a mat may be moved, because a mat is used to cover dirt and the shreds can cover filth too.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שירי פרוזמיות — אסור לטלטלן בשבת",
+      "en": "Rav forbids moving remnants of cloaks; Abaye limits this to rags smaller than three fingerbreadths square, which neither the poor nor the rich can use.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שברי תנור ישן הרי הן ככל הכלים הניטלין בחצר",
+      "en": "A Tosefta: Rabbi Meir allows moving the shards of an old oven in a courtyard and Rabbi Yehuda forbids it, and Rabbi Yosei reports in Rabbi Eliezer ben Yaakov's name that they may be moved and that an oven cover needs no handle.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "במאי קמיפלגי",
+      "en": "On what do they differ? Abaye says it is whether the shards serve a purpose that is not like the oven's own, but Rava objects that then they would dispute shards of any vessel, not specifically an oven.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בשברי דהאי תנור קמיפלגי",
+      "en": "Rava says their dispute is about an oven set loosely over a pit: Rabbi Yehuda says it is impure only if heating it from below also heats its top, and the Rabbis say it is impure anyway; this rests on how they read the verse about an oven and stove being broken.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "ורבנן נמי, הכתיב: יותץ",
+      "en": "Each side is asked about the part of the verse that seems to support the other; the Rabbis answer that 'broken' teaches that an oven attached to the ground is still impure, and Rabbi Yehuda answers that 'impure to you' refers to a later lighting, since Shmuel says the dispute is about the first lighting.",
+      "refTo": 6
+    },
+    {
+      "type": "c",
+      "he": "ליפלגו בתנור גופה",
+      "en": "Rav Ashi objects that if the case were this oven, they would dispute the oven itself and not its shards.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "ורבי יהודה: לא דמי, התם — הסקו מבפנים",
+      "en": "Rav Ashi says they dispute any oven's shards used as a baking board: Rabbi Meir argues that this is a use like the oven's own, and Rabbi Yehuda answers that an oven is fired from inside while standing, which the shard is not.",
+      "refTo": 8
+    },
+    {
+      "type": "p",
+      "he": "כמאן מטלטלינן האידנא כיסוי דתנורי דמתא מחסיא",
+      "en": "Ravina says that the oven covers without handles in Mechasya are moved in line with Rabbi Eliezer ben Yaakov.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "האבן שבקירויה, אם ממלאין בה ואינה נופלת",
+      "en": "Mishnah: if a stone in a drawing gourd stays in while filling, one may use the gourd on Shabbat, and if it falls out, one may not.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Shards of an old oven",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      {
+        "label": "Moving the shards in a courtyard",
+        "cells": ["Permitted", "Forbidden"]
+      },
+      {
+        "label": "Oven set loosely over a pit",
+        "cells": ["Impure in any case", "Impure only if the top is heated"]
+      },
+      {
+        "label": "Rav Ashi: shards as baking board",
+        "cells": ["Same use as the oven", "Not the same use"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

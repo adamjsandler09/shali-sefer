@@ -1,0 +1,91 @@
+{
+  "ref": "Shabbat 123b",
+  "summary": "The amud finishes the dispute over aligning an infant's limbs, then covers the reed for turning olives and Rabbi Yosei's two exceptions to 'all vessels may be moved', a large saw and a plow blade. A Tosefta says the permissions came in stages, and Abaye and Rava give different accounts of those stages. It closes by dating the stricter early mishnayot to the days of Nechemya, and the list of old mishnayot continues into 124a.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "אפיקטויזין בשבת",
+      "en": "Rav Nachman proves that treating the body is forbidden from the Mishnah banning an emetic drug on Shabbat, and Rav Sheshet answers that drinking it is not a normal act, while aligning an infant is.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מחט של יד — ליטול בה את הקוץ",
+      "en": "Rav Sheshet proves his side from the Mishnah's needle for removing a thorn; Rav Nachman answers that a thorn is only a foreign object lying in the skin, whereas aligning limbs changes the body itself.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "קנה של זיתים, אם יש קשר בראשו",
+      "en": "Mishnah: an olive-turning reed with a knot at its tip can become impure and one without cannot, but either may be moved on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "פשוטי כלי עץ אינן מקבלין טומאה",
+      "en": "Why can the reed with a knot become impure, since flat wooden items without a hollow do not? A baraita in Rabbi Nechemya's name says the reed has a small cavity near the knot that the worker checks for oil, so it counts as a receptacle.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "כל הכלים ניטלין, חוץ מן המסר הגדול ויתד של מחרישה",
+      "en": "Mishnah: Rabbi Yosei says all vessels may be moved except a large saw and a plow blade, which one sets aside.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי אוכלא דקצרי — כיתד של מחרישה דמיא",
+      "en": "Rav Nachman and Abaye add that a launderer's sprinkler, a shoemaker's knife, a butcher's knife and a carpenter's drawknife are treated like the plow blade, since their owners set them aside.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "בראשונה היו אומרים שלשה כלים ניטלין בשבת",
+      "en": "A Tosefta says that at first only three vessels could be moved, and the Sages then permitted more, again and again, until all vessels except the large saw and plow blade were allowed.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "התירו דבר שמלאכתו להיתר לצורך גופו",
+      "en": "Abaye lists the stages as permitted-use vessels for their own use, then for their place, then forbidden-use vessels for their own use, and finally even heavy items needing both hands; Rava says the stages were use or place, then moving from sun to shade, and finally items needing two people.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "איתיביה אביי: מדוכה, אם יש בה שום",
+      "en": "Abaye challenges Rava with the mortar and the festival pestle, which stay forbidden; Rava answers that those cases involve moving the item from sun to shade, which was never permitted.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "בימי נחמיה בן חכליה נשנית משנה זו",
+      "en": "Rabbi Chanina says the stricter mishnah was taught in the days of Nechemya, when Shabbat was treated lightly, citing the verse about people treading winepresses on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "קנין, ומקלות, גלוסטרא, ומדוכה — כולן קודם התרת כלים נשנו",
+      "en": "Rabbi Elazar says the mishnayot on the showbread rods, the Pesach poles, the door-bolt end and the mortar were taught before vessels were permitted; the rods were forbidden as set aside, and the discussion of the poles runs into the next amud.",
+      "refTo": 10
+    }
+  ],
+  "machlokes": {
+    "title": "Aligning an infant's limbs on Shabbat",
+    "cols": ["Rav Nachman", "Rav Sheshet"],
+    "rows": [
+      {
+        "label": "Aligning the limbs of a baby",
+        "cells": ["Forbidden", "Permitted"]
+      },
+      {
+        "label": "Reason",
+        "cells": ["Changes the body, like finishing a vessel", "It is the normal way; not a drug or cure"]
+      },
+      {
+        "label": "Thorn removal with a needle",
+        "cells": ["Different: a thorn is a foreign object", "Shows healing acts are permitted"]
+      }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
