@@ -1,0 +1,64 @@
+{
+  "ref": "Shabbat 73a",
+  "summary": "The amud ends the baraita discussion by showing it can fit both Rava and Abaye, so it proves nothing. It then lists two more disputes of Abaye and Rava on a mistaken act (throwing two cubits that went four, and throwing from what he thought was private ground) and explains why all three are needed. The amud ends with the Mishnah that lists the thirty-nine primary labors of Shabbat, and finishes with how its count connects to Rabbi Yochanan's rule.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אלא לאו, רישא בעבודה זרה וסיפא בשאר מצות",
+      "en": "The baraita's first clause compares Shabbat with idolatry and the second compares it with other mitzvot, where 'without intent' is eating fat thought permitted, which fits both Rava and Abaye (for Abaye, swallowing fat as if it were spit), so there is no proof.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נתכוון לזרוק שתים וזרק ארבע, רבא אמר: פטור",
+      "en": "Two more disputes: one who meant to throw two cubits in the public domain and threw four, and one who thought he stood in a private domain and threw into the public one; Rava exempts both and Abaye makes him liable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וצריכא: דאי אשמעינן קמייתא",
+      "en": "Why teach all three cases? In each one an argument could be made that Rava would agree with Abaye, so each case adds something.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "תנן ״אבות מלאכות ארבעים חסר אחת״, והוינן בה: מנינא למה לי",
+      "en": "Rabbi Yochanan's count (liability for each of the thirty-nine labors done in one lapse) works for Abaye by an error about measures, but for Rava it needs knowledge of Shabbat while not knowing the labors.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "דידע לה בתחומין, ואליבא דרבי עקיבא",
+      "en": "On Reish Lakish's view this is possible only by knowing the Torah law of Shabbat boundaries according to Rabbi Akiva.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אבות מלאכות ארבעים חסר אחת: הזורע, והחורש",
+      "en": "Mishnah: the thirty-nine primary labors begin with sowing, plowing, reaping, gathering, threshing, winnowing, selecting, grinding, sifting, kneading and baking.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הגוזז את הצמר, המלבנו, והמנפצו",
+      "en": "Next come the wool labors (shearing, whitening, combing, dyeing, spinning, weaving, tying, untying, sewing), then hunting and the hide labors (trapping, slaughtering, flaying, tanning).",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכותב שתי אותיות, והמוחק על מנת לכתוב שתי אותיות",
+      "en": "The list ends with writing two letters, erasing to write, building, dismantling, extinguishing, kindling, the final hammer blow, and carrying from one domain to another, thirty-nine in total.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A mistaken act on Shabbat",
+    "cols": ["Rava", "Abaye"],
+    "rows": [
+      { "label": "Meant to cut detached, cut attached", "cells": ["Exempt", "Liable"] },
+      { "label": "Meant to throw two cubits, threw four", "cells": ["Exempt", "Liable"] },
+      { "label": "Thought it was a private domain, it was public", "cells": ["Exempt", "Liable"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

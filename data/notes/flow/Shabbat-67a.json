@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 67a",
+  "summary": "The amud continues the folk remedies for fevers, boils and demons, then returns to the Mishnah's bells for princes and asks whose view that fits. A new Mishnah follows in which Rabbi Meir allows going out with a locust egg, fox tooth and nail from a crucified person as cures, while the Rabbis forbid them as Amorite practices. The Gemara limits the Amorite ban to things with no healing value and lists remedies that are not forbidden.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "לאשתא תילתא — לייתי שבעה סילוי משבעה דיקלי",
+      "en": "More remedies: for a fever that returns every third day, bind seven items taken from seven sources of each kind into the neckline of the garment.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רבי יוחנן: לאשתא צמירתא",
+      "en": "Rabbi Yochanan's cure for a burning fever: use an all-iron knife to cut a bush a little each day while reciting the verses of the burning bush and then say that God dwelt in the lowly bush, and so may the fever flee from the sick person.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולימא: ויאמר אל תקרב הלם",
+      "en": "Rav Acha son of Rava asks why 'do not come close' is not recited; Rav Ashi's answer is that the verses should be said in a different split, ending on the third day with that verse.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "לכיפה, לימא הכי",
+      "en": "Short spoken cures follow for boils, a wound, a demon, and the demon of the bathroom, each being a set formula to be recited.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ובני מלכים בזגין. מאן תנא",
+      "en": "Who is the tanna for 'princes with bells' applying to everyone? Rabbi Oshaya says Rabbi Shimon, who holds all Israel are royalty; Rava says it fits everyone if the bell is woven into the garment.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יוצאין בביצת החרגול ובשן שועל ובמסמר מן הצלוב",
+      "en": "Mishnah: Rabbi Meir allows going out on Shabbat with a locust egg, a fox tooth and a nail from a crucified person as cures, but the Rabbis forbid them even on weekdays as Amorite ways.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "דעבדי לשיחלא. ובשן של שועל — דעבדי לשינתא",
+      "en": "The Gemara explains the uses: the egg for earache, a live fox tooth to keep a sleeper awake, a dead one for one who cannot sleep, and the nail for infection.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "כל דבר שיש בו משום רפואה אין בו משום דרכי האמורי",
+      "en": "Abaye and Rava: anything that truly heals is not an Amorite practice.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אילן שמשיר פירותיו סוקרו וצובע אותו בסיקרא",
+      "en": "A baraita allows painting a fruit-shedding tree red though that cures nothing; the Gemara says the paint is so people notice and pray for it, as a leper announces his pain.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "מי שיש לו עצם בגרונו מביא מאותו המין",
+      "en": "Rabbi Chiyya bar Avin says everything in the Tosefta's Amorite list is forbidden except a few, such as placing a same-kind bone on one's head while reciting words for a bone stuck in the throat.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Locust egg, fox tooth, nail from a crucified person",
+    "cols": ["Rabbi Meir", "The Rabbis"],
+    "rows": [
+      { "label": "Going out with them on Shabbat", "cells": ["Permitted, as healing", "Forbidden"] },
+      { "label": "Using them on a weekday", "cells": ["Permitted, as healing", "Forbidden as Amorite ways"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

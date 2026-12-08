@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 68a",
+  "summary": "The amud completes the opening Mishnah, which says that one who forgot which labors are forbidden is liable for each primary category, and that several labors of the same category bring only one sin-offering. The Gemara asks why this Mishnah is called a 'great principle' and compares Shabbat with the Sabbatical Year, tithes and pe'ah. It then asks how someone could forget the essence of Shabbat, and Rav and Shmuel explain it as a captive child or a convert who never knew.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אב מלאכה ומלאכה. העושה מלאכות הרבה מעין מלאכה אחת",
+      "en": "Mishnah (continued): one who forgot that labors were forbidden is liable for each primary category; several labors of the same category bring only one sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא תנא כלל גדול",
+      "en": "Why does the Mishnah say 'great principle'? Perhaps because another 'principle' follows later, as with the Sabbatical Year, but tithes also have two principles and are not called 'great'.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שבת ושביעית דאית בהו אבות ותולדות — תנא גדול",
+      "en": "Rabbi Yosei bar Avin: Shabbat and the Sabbatical Year have primary categories and derivatives, so they are 'great', and tithes do not.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "ולבר קפרא, דתני כלל גדול במעשר",
+      "en": "But bar Kappara calls the principle of tithes 'great' and tithes have no primary and derivative labors, so Rabbi Yosei bar Avin's reason fails for him.",
+      "refTo": 3
+    },
+    {
+      "type": "a",
+      "he": "גדול עונשה של שבת יותר משל שביעית",
+      "en": "Rather, a principle is 'great' by its wider reach: Shabbat applies to detached and attached produce, the Sabbatical Year to attached plants and human and animal food, and tithes to human food only.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחת ומכניסו לקיום",
+      "en": "Bar Kappara says tithes are greater than pe'ah, since pe'ah requires five conditions (food, guarded, from the ground, gathered at once, stored) and tithes need only the first three.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מתניתין בתינוק שנשבה לבין הגוים",
+      "en": "Rav and Shmuel say the 'forgot the essence of Shabbat' case is a child captured among gentiles or a convert raised there; the Gemara asks how 'forgot' fits someone who never knew.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "מאי כל השוכח עיקר שבת — שהיתה שכוחה ממנו עיקרה של שבת",
+      "en": "The Gemara reads 'forgot' as the essence of Shabbat always having been missing from him; one who once knew and forgot is liable for each Shabbat, which is what 'knows the essence of Shabbat' means.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 64a",
+  "summary": "The amud finishes Rava's source for impurity of a mixed fabric-and-ornament object, then works out from a long baraita which woven and spun items, including goat-hair and horse-tail items, can become impure from a creeping animal and from a corpse. A verbal analogy on 'garment and leather' carries the rules between the two, and the Gemara checks that the analogy is free of refutation. It ends with Rabbi Elazar's reading of the Midianite war ornaments and the leaders' atonement, which continues on 64b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כלי כלי מהתם",
+      "en": "Rava's answer to the objection on 63b: the Midianite verse on impurity from a corpse is linked to ordinary impurity by the word 'vessel' in both places.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "מוסף שק על הבגד שטמא משום אריג",
+      "en": "The baraita adds a sack to a garment; since a garment is already woven, the Gemara reads it as a sack of goat hair, which is impure though not woven, and a poor man braids hairs into an ornament for his daughter.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מניין לרבות את הקילקלי ואת החבק",
+      "en": "A baraita derives from 'or a sack' that reins and a saddle band can be impure, but not ropes and cords, since a sack is spun and woven.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "יכול שאני מרבה את החבלים ואת המשיחות",
+      "en": "Perhaps ropes are impure from a corpse too, since that impurity is stricter than a creeping animal's; the baraita answers with a verbal analogy on 'garment and leather' that limits both to spun and woven items.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ומה בגד ועור האמור במת — טמא כל מעשה עזים",
+      "en": "The same analogy also brings goat-hair work into creeping-animal impurity, and 'or a sack' adds items made from a horse's or cow's tail.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא אפיקתיה לקילקלי וחבק",
+      "en": "That verse was used for reins and saddle bands; the Gemara answers that once the analogy gives those, the verse is free for the horse and cow tails.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ואין לי אלא בשרץ, בטומאת מת מניין",
+      "en": "Do tail items also become impure from a corpse? Logic is rejected, since a corpse's seven-day impurity is narrower than a creeping animal's, so the verbal analogy teaches that they do.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ומופנה. דאי לאו מופנה",
+      "en": "The analogy is sound only if the words 'garment and leather' are free (otherwise unneeded) in their places, or it could be refuted by the lentil-size rule of a creeping animal.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "שרץ איתקש לשכבת זרע",
+      "en": "The words are free, since creeping animals and corpses are both placed beside semen impurity, where garment and leather already appear; the Gemara adds that this works even if the analogy is free from one side only and can be refuted.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "עגיל — זה דפוס של דדין. כומז — זה דפוס של בית הרחם",
+      "en": "Rabbi Elazar reads the Midianite ornaments: the 'agil' is a mold shaped like the breasts and the 'kumaz' is a mold of the womb, which Rabba reads as an acronym for 'here is the place of lewdness'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם מידי עבירה יצאנו, מידי הרהור לא יצאנו",
+      "en": "Moses asked the officers if they had returned to sin; they said no actual sin occurred, but they were not free of improper thoughts, and so brought the ornaments as atonement.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

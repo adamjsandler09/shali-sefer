@@ -1,0 +1,51 @@
+{
+  "ref": "Shabbat 70a",
+  "summary": "The amud asks why the Mishnah makes one liable only once per Shabbat when the day was forgotten, but once per labor when the labors were forgotten. Rav Nachman answers by the number of lapses of knowledge, and Shmuel and Rabbi Natan give sources for dividing labors, with Rabbi Yosei and Rabbi Natan disagreeing over why kindling was singled out. The Gemara then points to Rabbi Yosei's other source from 'me'achat mehena', which continues on 70b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מאי שנא רישא ומאי שנא סיפא",
+      "en": "Why does the first case bring one offering per Shabbat but the last one offering per labor? Rav Safra says it depends on what he stopped for, but Rav Nachman says that fails and the real reason is the number of unwitting mistakes.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "חילוק מלאכות מנלן",
+      "en": "Where is the division of labors learned? Shmuel reads the double 'mot yumat' as many 'deaths' for one desecration, applied to the unwitting offender as payment of money.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ותיפוק ליה חילוק מלאכות מהיכא דנפקא ליה לרבי נתן",
+      "en": "Why not use Rabbi Natan's source: the plural 'these are the things' alludes to thirty-nine labors, and the singling out of kindling shows each primary labor is counted separately.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "שמואל סבר לה כרבי יוסי, דאמר: הבערה — ללאו יצאת",
+      "en": "Shmuel follows Rabbi Yosei, who holds kindling was singled out only as a plain prohibition, while Rabbi Natan says it was singled out to divide the labors.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ועשה מאחת מהנה",
+      "en": "Then Shmuel could use Rabbi Yosei's own source from 'me'achat mehena', teaching that sometimes one act counts as many and sometimes many acts count as one.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אחת שהיא הנה, הנה שהיא אחת",
+      "en": "Rabbi Yosei bar Chanina explains Rabbi Yosei's reasoning from the extra letters in 'achat' and 'mehena', which the Gemara illustrates next with the example of writing Shimon, continuing on 70b.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Why kindling is singled out",
+    "cols": ["Rabbi Yosei", "Rabbi Natan"],
+    "rows": [
+      { "label": "Purpose of the kindling verse", "cells": ["A plain prohibition (lav) only", "To divide labors"] },
+      { "label": "Source for division of labors", "cells": ["'Me'achat mehena'", "Kindling teaches each primary labor counts alone"] }
+    ],
+    "ruling": ["Shmuel follows this", "Not decided on this amud"]
+  }
+}

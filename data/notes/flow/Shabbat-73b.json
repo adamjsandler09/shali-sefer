@@ -1,0 +1,74 @@
+{
+  "ref": "Shabbat 73b",
+  "summary": "The amud begins the Gemara on the Mishnah's list of thirty-nine labors, first restating Rabbi Yochanan's reason for the count. It then goes through the first labors in order (sowing, plowing, reaping, gathering, threshing), with baraitot grouping related acts such as pruning, grafting and digging under one labor. It ends by asking why winnowing, selecting and sifting are listed separately, with Abaye and Rava starting to answer that each was done in the Tabernacle, which continues on 74a.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "מנינא למה לי? אמר רבי יוחנן",
+      "en": "Why does the Mishnah count thirty-nine? Rabbi Yochanan: so that one who did them all in one lapse is liable for each.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מכדי מכרב כרבי ברישא, ליתני חורש והדר ליתני זורע",
+      "en": "Why does the Mishnah list sowing before plowing? Because in Eretz Yisrael they sow first and then plow to cover the seed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הזורע, והזומר, והנוטע, והמבריך, והמרכיב — כולן מלאכה אחת הן",
+      "en": "A baraita groups sowing, pruning, planting, bending a branch into the ground and grafting as one labor, so doing several brings one sin-offering; Rabbi Ami says pruning counts as planting, and the others as sowing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "זומר וצריך לעצים — חייב שתים",
+      "en": "One who prunes and needs the wood owes two offerings (reaping and planting); Rav Yosef says the same of cutting alfalfa and Abaye of cutting beet leaves, which count as reaping and planting or sowing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "החורש והחופר והחורץ כולן מלאכה אחת הן",
+      "en": "Plowing, digging and making a furrow are one labor; Rav Sheshet and Rava say that leveling a mound or filling a hole is building if done in a house, and plowing if done in a field.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "החופר גומא בשבת ואינו צריך אלא לעפרה — פטור",
+      "en": "Rabbi Abba: one who digs only to use the dirt is exempt, because the hole is damage, so even Rabbi Yehuda, who obligates labor not needed for its own sake, agrees.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "הקוצר, הבוצר, והגודר והמסיק, והאורה — כולן מלאכה אחת",
+      "en": "Reaping, harvesting grapes, dates, olives and figs are one labor; Rav Pappa makes one who knocks down dates with a clod liable for two labors, but Rav Ashi exempts him because it is not the usual way.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמר רבא: האי מאן דכניף מילחא ממלחתא חייב משום מעמר",
+      "en": "Rava makes one who gathers salt from a salt pool liable for gathering; Abaye says gathering applies only to what grows from the ground.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הדש, והמנפץ, והמנפט — כולן מלאכה אחת הן",
+      "en": "Threshing, beating flax and beating cotton are one labor.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היינו זורה, היינו בורר, היינו מרקד",
+      "en": "Winnowing, selecting and sifting all separate food from waste, so why list all three? Abaye and Rava start to answer that every labor done in the Tabernacle counts, continuing on 74a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Gathering salt from a salt pool",
+    "cols": ["Rava", "Abaye"],
+    "rows": [
+      { "label": "Liable for gathering (me'amer)", "cells": ["Yes", "No, gathering applies only to produce of the ground"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 69a",
+  "summary": "The amud continues the question of what counts as 'unwitting' for a sin-offering. The Rabbis, who disagree with Munbaz, use the verses to link all mitzvot to idolatry, and Rabbi Yochanan and Reish Lakish debate whether forgetting that the punishment is karet is enough, or the person must not know the prohibition at all. The Gemara then tests this against the thirty-nine labors, a baraita that fits Munbaz, and Abaye's statement about an oath, which continues on 69b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "הוקשו כולם לעבודה זרה",
+      "en": "The Rabbis (against Munbaz) learn from the verses that all mitzvot are tied to idolatry: a sin-offering is owed for any mistake that would bring karet if deliberate.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ואלא מונבז, שגגה במאי",
+      "en": "How can Munbaz call someone unwitting if he knew the act was prohibited? The Gemara says he is unwitting about the sacrifice, which the Rabbis reject as not unwitting.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "ורבנן, שגגה במאי? רבי יוחנן אמר",
+      "en": "For the Rabbis, Rabbi Yochanan says being unaware of karet is enough, even knowing the prohibition; Reish Lakish says he must be unaware of both the prohibition and karet, and Rava learns this from 'that may not be done'.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מעם הארץ — פרט למשומד",
+      "en": "Rabbi Yochanan says that same verse is used instead to exclude an apostate, who does not bring a sin-offering for unwitting sins, as Rabbi Shimon ben Elazar explains from the phrase 'and he becomes guilty'.",
+      "refTo": 3
+    },
+    {
+      "type": "p",
+      "he": "אבות מלאכות ארבעים חסר אחת",
+      "en": "Rabbi Yochanan reads the Mishnah's count of thirty-nine primary labors as teaching that one who did all in one lapse is liable for each, in a case where he knew it was Shabbat but not that the labors were forbidden.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אלא לרבי שמעון בן לקיש, דאמר עד שישגוג בלאו ובכרת",
+      "en": "On Reish Lakish's view such a person knows nothing of Shabbat's labors; the Gemara answers that he knew Shabbat boundaries, which Rabbi Akiva counts as Torah law.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "שגג בזה ובזה — זהו שוגג האמור בתורה",
+      "en": "A baraita says one is liable to a sin-offering for being unwitting on Shabbat or on the labors, even if he only did not know that a sin-offering applies, which follows Munbaz.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "הכל מודים בשבועת ביטוי",
+      "en": "Abaye says all agree that for an oath, one brings an offering only if unaware of the prohibition itself; the Gemara asks why this needs saying, since it carries no karet.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "סלקא דעתך אמינא, הואיל וחייב קרבן — חידוש הוא",
+      "en": "Abaye's point is that the oath offering is a novelty, so one might have thought being unaware of the offering should be enough there.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "What makes a sin 'unwitting'",
+    "cols": ["Munbaz", "Rabbi Yochanan", "Reish Lakish"],
+    "rows": [
+      { "label": "Knew it was forbidden, unaware of the sacrifice", "cells": ["Unwitting, liable", "Not unwitting by itself", "Not unwitting"] },
+      { "label": "Knew it was forbidden, unaware of karet", "cells": ["Liable", "Unwitting, liable", "Not unwitting"] },
+      { "label": "Unaware of the prohibition and karet", "cells": ["Liable", "Liable", "Liable"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

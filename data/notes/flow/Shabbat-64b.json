@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 64b",
+  "summary": "The amud finishes the atonement offering of the Midianite war and then opens a Mishnah on what a woman may wear out on Shabbat: hair pieces, a woolen cap, a wig into the courtyard, padding, spices in the mouth, and false teeth. The Gemara explains why each hair case is needed and whether the courtyard leniency for a cap and wig is limited to those two items, as Rav says, or extends to all ornaments. It ends by asking whether an item forbidden for how it looks is forbidden even in private, which a tannaitic dispute continues on 65a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "מפני מה מנה הכתוב תכשיטין שבחוץ עם תכשיטין שבפנים",
+      "en": "Rav Sheshet: the verse lists outer ornaments with inner ones to teach that looking at even a woman's little finger counts as looking at her nakedness; that was the sin they atoned for.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "יוצאה אשה בחוטי שער, בין משלה בין משל חבירתה",
+      "en": "Mishnah: a woman may go out with hairpieces from her own hair, another's, or an animal's; with a totefet and sewn sarvitin; with a cap or wig to the courtyard; with ear or sandal padding; with spices in her mouth if not first placed on Shabbat; and Rabbi permits a false or gold tooth, while the Rabbis forbid it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "וצריכא, דאי אשמעינן דידה משום דלא מאיס",
+      "en": "Why teach all three hair cases? Her own hair is not repulsive, another woman's is of her own kind, and an animal's might make her remove it, so each case teaches something new.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "ובלבד שלא תצא ילדה בשל זקנה",
+      "en": "A Tosefta forbids a young woman wearing an old woman's hair; the Gemara says the case of the young woman is unlikely and is taught only to match the old woman's case.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל שאסרו חכמים לצאת בו לרשות הרבים, אסור לצאת בו לחצר",
+      "en": "Rav: everything the Sages forbade in the public domain is also forbidden in the courtyard, except a cap and wig.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "רבי ענני בר ששון משמיה דרבי ישמעאל אמר: הכל ככבול",
+      "en": "Rabbi Anani bar Sason, citing Rabbi Yishmael bar Yosei, says all ornaments may be worn in the courtyard like a cap; the Gemara notes he is a tanna and may disagree with the Mishnah.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ורב, מאי שנא הני",
+      "en": "Why does Rav permit these two? Ulla says so that she does not become unattractive to her husband, as Rabbi Akiva said of a niddah woman that restricting her adornment would lead to divorce.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור",
+      "en": "Rav: wherever the Sages forbade something because of how it looks, it is forbidden even in the innermost room.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "ולא בזוג אף על פי שפקוק. ותניא אידך: פוקק לה זוג",
+      "en": "The Mishnah forbids an animal wearing even a plugged bell because of how it looks, yet a baraita lets one plug it and walk in the courtyard; the Gemara says this is a dispute between tannaim, which a baraita opens next.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "Ornaments in the courtyard",
+    "cols": ["Rav", "Rabbi Yishmael bar Yosei (via Rabbi Anani)"],
+    "rows": [
+      { "label": "Cap and wig", "cells": ["Permitted in the courtyard", "Permitted in the courtyard"] },
+      { "label": "Other ornaments forbidden outside", "cells": ["Forbidden in the courtyard", "Permitted in the courtyard"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

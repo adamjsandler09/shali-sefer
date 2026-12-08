@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 66a",
+  "summary": "The amud finishes the Mishnah on the amputee's wooden leg and related supports, then asks which tanna permits and which forbids going out with it. Rav's reading, that Rabbi Meir permits and Rabbi Yosei forbids, is shown to be accepted even by Shmuel and Rav Huna, who first read it the other way. The amud ends with Abaye and Rava debating whether an artificial leg is impure from treading, which continues on 66b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "ורבי יוסי אוסר",
+      "en": "Mishnah: Rabbi Yosei forbids going out with the wooden leg; if it has a hollow for padding, it is a vessel that can become impure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "סמוכות שלו טמאין מדרס, ויוצאין בהן בשבת",
+      "en": "The Mishnah continues: the knee supports of one with both feet cut off are impure from treading, may be worn out on Shabbat and into the Temple courtyard, while a chair and hand supports of one who cannot walk are impure but may not be worn on Shabbat or in the courtyard.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היכי תנן? אמר ליה: לא ידענא",
+      "en": "Rava asks Rav Nachman who permits and who forbids the wooden leg, and what the halakha is; he says he does not know either.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אמר שמואל: אין הקיטע",
+      "en": "Shmuel and Rav Huna read the Mishnah as 'an amputee may not go out' (Rabbi Meir) with Rabbi Yosei permitting, and Rav Yosef accepts this reading.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ומחוי ליה רב: איפוך",
+      "en": "Rava bar Shira objects that Rav signaled to reverse the reading, so Rabbi Meir permits and Rabbi Yosei forbids, with the mnemonic 'samekh' in Yosei and in 'oser'.",
+      "refTo": 4
+    },
+    {
+      "type": "p",
+      "he": "ואף שמואל הדר ביה",
+      "en": "Shmuel changed his view: in a baraita on chalitza, a wooden sandal is valid like a shoe, which Shmuel attributes to Rabbi Meir who permits the wooden leg.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "ואף רב הונא הדר ביה",
+      "en": "Rav Huna changed too: in the baraita on a plasterers' sandal, Rabbi Akiva calls it impure and fit for chalitza and Shabbat, and Rav Huna says 'they agreed' means Rabbi Meir and 'they did not agree' means Rabbi Yosei.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "מאן לא הודו לו — רבי יוחנן בן נורי",
+      "en": "Rav Yosef instead says those who did not agree with Rabbi Akiva were Rabbi Yochanan ben Nuri, who calls straw items pure, and the sandal is impure because a plasterer walks home in it.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "אמר אביי: טמא טומאת מת, ואין טמא מדרס",
+      "en": "Abaye: a wooden leg with a pad hollow is impure only from a corpse, not from treading, since he does not lean fully on it.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "עגלה של קטן — טמאה מדרס",
+      "en": "Rava says it is impure even from treading, proving it from a child's wagon; Abaye replies that the child leans fully on the wagon, and shows his own proof from the old person's walking stick being pure.",
+      "refTo": 9
+    }
+  ],
+  "machlokes": {
+    "title": "Wooden leg on Shabbat (Rav's reading)",
+    "cols": ["Rabbi Meir", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Amputee going out in a wooden leg", "cells": ["Permitted (it counts as a shoe)", "Forbidden"] },
+      { "label": "Sandal that is not his, for chalitza", "cells": ["Valid, like a shoe", "Not stated"] }
+    ],
+    "ruling": ["Rav's reading, accepted later by Shmuel and Rav Huna", "Not decided on this amud"]
+  }
+}

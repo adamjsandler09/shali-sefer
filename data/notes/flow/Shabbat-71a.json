@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 71a",
+  "summary": "The amud finishes Rava's case of reaping and grinding in two lapses and shows how one offering can bring atonement for another act by 'drawing'. It then records Rabbi Zeira's question whether half-measures from two different lapses join together, and tests it against a Mishnah on forbidden foods eaten in one lapse. Reish Lakish's explanation of that Mishnah through Rabbi Yehoshua's rule that separate dishes count apart carries over to 71b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "קצירה גוררת קצירה, וטחינה גוררת טחינה",
+      "en": "Rava rules that the offering for one reaping draws atonement for the other reaping and its grinding, in the order where he learned of the Shabbat-lapse first; the parallel grinding stays unatoned.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומי אית ליה לרבא גרירה",
+      "en": "Abaye says grinding draws grinding too; the Gemara asks if Rava even holds in drawing, since he said an offering for one of three olive-bulks of forbidden fat covers only those in its own lapse.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "גרירה אית ליה, גרירה דגרירה לית ליה",
+      "en": "Rava accepted drawing from Abaye, but holds that atonement obtained by drawing cannot draw further atonement, which is why grinding does not draw grinding.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "חצי גרוגרת בשגגת שבת וזדון מלאכות",
+      "en": "Rabbi Zeira asks whether two half-measures, one in a lapse about Shabbat and one in a lapse about the labors, join to make a liable measure; he is told they are separate for sin-offerings and do not join.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אכל חלב וחלב בהעלם אחד — אינו חייב אלא אחת",
+      "en": "A Mishnah says that two halves of one kind of food in one lapse join, though two kinds do not, so it seems things that are separate for offerings can still join.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "תמחויין מחלקין",
+      "en": "Reish Lakish quoting bar Tutni: the Mishnah's case is food eaten from two separate dishes, following Rabbi Yehoshua that dishes divide, though only for liability and not to exempt.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והא הכא דחלוקין לחטאות, וקא מצטרפי",
+      "en": "The first clause still seems to contradict Rabbi Zeira's answer, since halves from two dishes join though dishes divide; Rabbi Zeira says Reish Lakish's answer was said about the last clause, where 'two types' means two dishes and half-measures do not join.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "מדסיפא מין אחד ושני תמחויין",
+      "en": "If the Mishnah's last clause is one food in two dishes, the Gemara asks what that shows about the first clause, which continues on 71b.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

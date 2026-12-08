@@ -1,0 +1,82 @@
+{
+  "ref": "Shabbat 63a",
+  "summary": "The amud finishes Rav's account of Jerusalem's arrogance, then opens a Mishnah forbidding a man to go out with weapons, where Rabbi Eliezer calls them ornaments and the Rabbis call them a disgrace. The Gemara ties this to the messianic era and to the verse 'gird your sword', which leads into a run of teachings about Torah scholars who sharpen, listen to and love one another. It ends with a teaching of Reish Lakish on keeping an evil dog, which continues on 63b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אמר רב חסדא: וכולן לזנות",
+      "en": "Rav Chisda: the Jerusalem boasts about bread, wine and couches (from 62b) were all hidden talk about women; Rachava adds that Jerusalem's firewood was cinnamon, whose scent spread through the land.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא יצא האיש לא בסייף ולא בקשת",
+      "en": "Mishnah: a man may not go out with a sword, bow, shield, club or spear, and one who does is liable; Rabbi Eliezer says they are his ornaments, while the Rabbis say they are a disgrace, as Isaiah says swords will become plowshares.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "בירית — טהורה ויוצאין בה בשבת",
+      "en": "The Mishnah adds that a woman's leg-garter is pure and may be worn out on Shabbat, but ankle chains are impure and may not.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאחר דתכשיטין הן לו, מפני מה הן בטלין לימות המשיח",
+      "en": "The Rabbis ask Rabbi Eliezer why weapons will be abolished if they are ornaments; he says they will not be needed, and Abaye adds that a light is no ornament at midday.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "אין בין העולם הזה לימות המשיח אלא שיעבוד גליות",
+      "en": "This baraita disagrees with Shmuel, who says the only change in the messianic era is the end of subjugation to the nations, and it fits with Rabbi Chiyya bar Abba, who says the prophets spoke only of the messianic era. Another version has Rabbi Eliezer say the weapons will not be abolished even then, which fits Shmuel.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "מאי טעמא דרבי אליעזר דאמר תכשיטין הן לו",
+      "en": "What is Rabbi Eliezer's source? The verse 'gird your sword upon your thigh, your glory and splendor'; Rav Kahana objects that it speaks of Torah, and Mar answers that a verse never leaves its plain meaning.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "דליגמר איניש והדר ליסבר",
+      "en": "Rav Kahana says he learned the whole Talmud by eighteen without knowing that rule, which teaches that one should first learn and then analyze.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שני תלמידי חכמים המחדדין זה לזה בהלכה",
+      "en": "Two scholars who sharpen each other in halakha succeed, reading 'vehadarcha' as 'vechidedcha'; they rise to greatness if they learn for the right reason and humbly, and earn the Torah's right hand of long life.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שני תלמידי חכמים הנוחין זה לזה בהלכה",
+      "en": "Reish Lakish: scholars who are pleasant with each other are listened to by God, and those who listen to each other are heard; if they do not, the Divine Presence departs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר רב חיננא בר אידי: כל העושה מצוה כמאמרה",
+      "en": "A related run of teachings says that a person who plans a mitzva and is prevented is credited as though he did it, and that one who does a mitzva properly hears no bad news.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "גדול המלוה יותר מן העושה צדקה",
+      "en": "Reish Lakish: lending is greater than giving charity, and entering a partnership with a poor person is greater still; scholars who err together are loved if they lack a teacher, and a scholar is worth keeping close even if he bears grudges.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Weapons on a man",
+    "cols": ["Rabbi Eliezer", "The Rabbis"],
+    "rows": [
+      { "label": "Status of weapons", "cells": ["His ornaments", "A disgrace"] },
+      { "label": "Going out on Shabbat", "cells": ["Not a burden", "Liable (a burden)"] },
+      { "label": "Proof", "cells": ["'Gird your sword' (Ps. 45)", "Swords to plowshares (Isa. 2)"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

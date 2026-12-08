@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 69b",
+  "summary": "The amud finishes Abaye's statements on the oath and teruma, then asks how a traveler who lost track of Shabbat should count his days. Rav Huna says to count six and then rest, and Chiyya bar Rav says to rest first and then count six, with a baraita refuting Chiyya bar Rav. The amud then asks for the Torah source for liability once per Shabbat versus once for many, which Rabba bar Avuh learns from two verses, and starts to explain the Mishnah's third case, which continues on 70a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "איזוהי שגגת שבועת ביטוי לשעבר",
+      "en": "A baraita on an oath about the past makes one liable if he knew the oath was forbidden but not that it requires a sacrifice; the Gemara says it is Munbaz, though another version calls this a refutation of Abaye.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הכל מודים בתרומה שאין חייבין עליה חומש",
+      "en": "Abaye also says everyone agrees that one owes the added fifth for teruma only if unaware of the prohibition; this teaches that death at the hand of Heaven is not like karet for this purpose, though Rava says it is, with the fifth like the offering.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היה מהלך בדרך או במדבר ואינו יודע אימתי שבת",
+      "en": "A traveler who lost track of Shabbat: Rav Huna says count six days then rest one, like the world's creation; Chiyya bar Rav says rest one and then count six, like Adam's first day.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "משמר יום אחד לששה",
+      "en": "A baraita fits Chiyya bar Rav's order, but another baraita says count six and rest one, which refutes him.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "בכל יום ויום עושה לו כדי פרנסתו",
+      "en": "Rava: each day the traveler may work only for his own food, including on the day he marks as Shabbat, which he sets apart by kiddush and havdala.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אם היה מכיר מקצת היום שיצא בו",
+      "en": "Rava: if he remembers the weekday he left, he may work on the same weekday each week, but not the day after, since he might have left on Friday with a caravan.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היודע עיקר שבת: מנהני מילי",
+      "en": "Where does the Torah teach the difference between one who knows Shabbat and one who does not? Rabba bar Avuh reads 'the Shabbat' as one offering for many Shabbatot and 'My Shabbatot' as one for each.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אדרבה, איפכא מסתברא",
+      "en": "Rav Nachman bar Yitzchak says the reverse is more logical, but he too learns the Mishnah from the two verses.",
+      "refTo": 7
+    },
+    {
+      "type": "n",
+      "he": "היודע שהוא שבת",
+      "en": "The Gemara turns to the Mishnah's third case, one who knows it is Shabbat, and asks how it differs from one who forgot the essence of Shabbat.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "A traveler who lost track of Shabbat",
+    "cols": ["Rav Huna", "Chiyya bar Rav"],
+    "rows": [
+      { "label": "Order of days", "cells": ["Count six, then rest one", "Rest one, then count six"] },
+      { "label": "Reason", "cells": ["Like the creation of the world", "Like Adam, who first rested"] }
+    ],
+    "ruling": ["Rav Huna (baraita refutes Chiyya bar Rav)", "Refuted"]
+  }
+}

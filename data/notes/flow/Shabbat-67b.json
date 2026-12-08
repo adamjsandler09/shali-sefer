@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 67b",
+  "summary": "The amud finishes perek 'Bameh Isha' with a baraita listing superstitious acts that fall under the ways of the Amorite, along with a few similar acts that are allowed because they truly work. It then begins the new perek 'Klal Gadol' with the great principle on how many sin-offerings are owed for labors done across many Shabbatot, depending on what the person forgot. The Mishnah is only begun here and continues on 68a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "האומר גד גדי, וסנוק לא אשכי ובושכי",
+      "en": "A baraita on the ways of the Amorite: saying 'gad gadi' is an Amorite practice, while Rabbi Yehuda says it is worse, since 'Gad' is the name of an idol; he says the same of 'donu dani', after the idol Dan.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האומר לעורב צרח, ולעורבתא שריקי",
+      "en": "Also Amorite: speaking to a raven as an omen, swapping husband's and wife's names for luck, asking to slaughter a rooster that crows at the wrong hour, or saying 'I will drink and leave over'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המבקעת ביצים בכותל, והטח בפני האפרוחים",
+      "en": "Also Amorite: cracking eggs on a wall before chicks, stirring a pot before chicks, and a woman dancing or counting seventy-one chicks so they do not die.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המרקדת לכותח, והמשתקת לעדשים, והמצווחת לגריסין",
+      "en": "Also Amorite: dancing for kutach, quieting people for lentils, screaming for barley, and a woman urinating before her pot so it cooks fast.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אבל נותנין קיסם של תות ושברי זכוכית בקדירה",
+      "en": "But one may put a mulberry chip or glass shards in a pot to cook faster since that works; the Rabbis forbid the glass only because of danger.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "נותנין בול של מלח לתוך הנר בשביל שתאיר",
+      "en": "Likewise one may place salt in a lamp so it burns brightly and mud under it so it lasts, and Rav Zutra says covering an oil lamp or uncovering a kerosene one for no reason breaks 'do not destroy'.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חמרא וחיי לפום רבנן",
+      "en": "Saying 'wine and life to the mouth of the Sages' is not Amorite, and Rabbi Akiva said it at the banquet for his son.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כלל גדול אמרו בשבת",
+      "en": "Mishnah (new perek): one who forgot the very essence of Shabbat and did many labors on many Shabbatot brings only one sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "היודע עיקר שבת, ועשה מלאכות הרבה בשבתות הרבה",
+      "en": "One who knows Shabbat exists but lost track of which day it is brings one sin-offering for each Shabbat, and one who knows it is Shabbat but forgot the labors are forbidden brings one for each; the Mishnah continues on 68a.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "'Gad gadi' and 'donu dani'",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "'Gad gadi'", "cells": ["Amorite practice", "Idolatry, worse than Amorite"] },
+      { "label": "'Donu dani'", "cells": ["Amorite practice", "Idolatry, worse than Amorite"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 70b",
+  "summary": "The amud finishes Rabbi Yosei's source for 'one that is many and many that are one', which Shmuel does not accept. Rava then asks about someone unaware of both Shabbat and the labors, and Rav Nachman, Rav Ashi and Ravina cannot separate the two. Rabbi Yochanan's thirty-nine-labor case is tested again, and the amud ends by opening Rava's complex case of a person who reaped and ground in two separate lapses, which continues on 71a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "אחת שהיא הנה — זדון שבת ושגגת מלאכות",
+      "en": "Rabbi Yosei's reading: 'one that is many' means knowing it is Shabbat but not the labors (liable for each labor), and 'many that are one' means forgetting Shabbat but knowing the labors (one offering); Shmuel does not accept this derivation.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "העלם זה וזה בידו, מהו",
+      "en": "Rava asks what holds for one unaware of both Shabbat and the labors; Rav Nachman says one offering for Shabbat, and Rava answers he should be liable for each labor.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "חזינן, אי משום שבת קא פריש",
+      "en": "Rav Ashi: see what made him stop, whether Shabbat or the labor; Ravina objects that each reason depends on the other, so there is no difference between the cases.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אי אמרת בשלמא העלם זה וזה בידו חייב על כל אחת ואחת",
+      "en": "Rabbi Yochanan's thirty-nine-labor case works if a double lapse makes one liable for each; otherwise it needs knowledge of Shabbat plus lack of knowledge of the labors.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "דידע לה בתחומין, ואליבא דרבי עקיבא",
+      "en": "On Reish Lakish's view that case works only because the person knew the Torah law of Shabbat boundaries, per Rabbi Akiva.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "קצר וטחן כגרוגרת בשגגת שבת וזדון מלאכות",
+      "en": "Rava's case: a man reaped and ground a fig-bulk each, first in a lapse about Shabbat only, then in a lapse about the labors only, and later learned of each in turn and set aside an offering; the ruling is stated on 71a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,88 @@
+{
+  "ref": "Shabbat 62a",
+  "summary": "The amud finishes the discussion of an amulet and the bathroom (continuing from 61b), explains the armor terms of the last Mishnah, and then opens the new Mishnah on what a woman may not wear in the public domain. The Gemara asks why a man's ring without a seal is forbidden while a woman's ring with one is, and then turns to the kovelet, where Rabbi Meir, the Rabbis and Rabbi Eliezer disagree.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "רבי אושעיא אומר: ובלבד שלא יאחזנו בידו",
+      "en": "A baraita of Rabbi Oshaya allows an amulet only if one does not hold it in his hand and carry it four cubits in the public domain, so there seems to be a difference between wearing and carrying an amulet.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הכא במאי עסקינן — במחופה עור",
+      "en": "The case is an amulet covered in leather; the writing is hidden, so God's name is not degraded when it is brought into a bathroom.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "תפילין דמחופות עור, ותניא: הנכנס לבית הכסא",
+      "en": "Tefillin are also covered in leather, yet a baraita says one removes them four cubits before the bathroom.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "התם משום שין",
+      "en": "There the reason is the shin, dalet and yod of the head-tefillin, which are halakhot from Sinai and must be kept respectfully, not the writing inside.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "שריון — זרדא. קסדא — אמר רב: סנוארתא",
+      "en": "The Gemara defines the armor in the last Mishnah: shiryon is scale armor, kasda is a leather cap worn under a helmet, and maggafayim is armor for the legs.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא תצא אשה במחט הנקובה, ולא בטבעת שיש עליה חותם",
+      "en": "Mishnah: a woman may not go out with a needle that has an eye, a sealed ring, a kulyar, a kovelet or a flask of balsam oil; Rabbi Meir says she is liable if she does, but the Rabbis exempt the kovelet and the balsam flask.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אמר עולא וחילופיהן באיש",
+      "en": "Ulla: for a man the reverse holds, so a sealed ring is exempt and an unsealed ring makes him liable, meaning an object fit for a man is not fit for a woman.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "מתיב רב יוסף: הרועים יוצאין בשקין",
+      "en": "Rav Yosef objects from a Tosefta that anyone may go out in a shepherd's sack, since an unusual garment still counts as clothing for anyone; Rav Yosef then explains that Ulla treats women as a people apart.",
+      "refTo": 7
+    },
+    {
+      "type": "c",
+      "he": "המוצא תפילין — מכניסן זוג זוג",
+      "en": "Abaye objects that a woman may bring found tefillin into the city on Shabbat, though tefillin are a time-bound mitzva; the Gemara answers that Rabbi Meir holds night and Shabbat are also times for tefillin, so women are obligated.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "והא הוצאה כלאחר יד היא",
+      "en": "Rabbi Meir's liability for a sealed ring seems wrong, since wearing a ring is carrying in an unusual way; the Gemara answers with a woman treasurer and, for the man's ring, Rava's case of carrying a ring on the finger for safekeeping or repair.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "לא תצא בכובלת, ואם יצתה — חייבת חטאת",
+      "en": "A baraita on the kovelet (a bundle of fragrant herbs): Rabbi Meir says she is liable; the Rabbis say it is forbidden but she is exempt if she went; Rabbi Eliezer allows it even to begin with.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "רבי אליעזר סבר: מאן דרכה למירמיה",
+      "en": "Rabbi Meir sees a burden, the Rabbis an ornament that might be taken out and shown, and Rabbi Eliezer says only a woman who smells bad wears it and she would not show it; Rabbi Eliezer's 'exempt' elsewhere answers Rabbi Meir, while here he answers the Rabbis.",
+      "refTo": 11
+    }
+  ],
+  "machlokes": {
+    "title": "Going out with a kovelet",
+    "cols": ["Rabbi Meir", "The Rabbis", "Rabbi Eliezer"],
+    "rows": [
+      { "label": "What it is", "cells": ["A burden", "An ornament", "An ornament"] },
+      { "label": "If she went out", "cells": ["Liable to a sin-offering", "Exempt", "Exempt"] },
+      { "label": "Ab initio", "cells": ["Forbidden", "Forbidden (she may show it)", "Permitted"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

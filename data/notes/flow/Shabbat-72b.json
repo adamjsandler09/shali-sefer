@@ -1,0 +1,58 @@
+{
+  "ref": "Shabbat 72b",
+  "summary": "The amud (continuing from 72a) takes up a case of a mistaken act on Shabbat: one who meant to pick up or cut a detached plant but cut an attached one. Rava exempts and Abaye makes him liable, and Rava brings a baraita on the strictures of Shabbat and other mitzvot. The Gemara tries to find what that baraita means by 'unwittingly without intent' in idolatry, and ends with a difficulty that Rava himself earlier did not consider exempting an ignorant person entirely, which continues on 73a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נתכוין להגביה את התלוש, וחתך את המחובר — פטור",
+      "en": "One who meant to lift a detached plant and cut an attached one is exempt; the dispute is over one who meant to cut a detached plant: Rava exempts him, since he did not intend a forbidden cut, and Abaye makes him liable, since he meant a cut.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "חומר שבת משאר מצות, וחומר שאר מצות משבת",
+      "en": "Rava's proof from a baraita: other mitzvot are stricter than Shabbat in that one who erred without intent is liable there but not on Shabbat; Shabbat is stricter in that two labors in one lapse bring two offerings.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אילימא דעבד קצירה וטחינה, דכוותה גבי שאר מצות אכל חלב ודם",
+      "en": "What is the first stricture? Reaping and grinding match eating fat and blood, which also bring two offerings, and reaping twice matches eating fat twice, which brings one in both cases.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "אעבודה זרה, וכדרבי אמי",
+      "en": "The 'other mitzvot' is idolatry: Rabbi Ami says one who slaughtered, burned incense and poured a libation in one lapse brings only one offering.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "שגג בלא מתכוין — חייב, מה שאין כן בשבת",
+      "en": "In the second stricture, what is idolatry done 'unwittingly without intent'? Thinking a statue was a synagogue shows a good heart, and bowing to a king's image either accepts it as a god (willful) or means nothing.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אלא מאהבה ומיראה",
+      "en": "It is bowing out of love or fear, which fits Abaye who makes that liable but not Rava who exempts it; so Rava says it is one who thought idolatry was permitted.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "עד כאן לא בעא מיניה רבא מרב נחמן",
+      "en": "That contradicts Rava's own question to Rav Nachman, who only asked whether such a person owes one offering or two, never that he is exempt completely.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Meant to cut detached produce, cut attached by mistake",
+    "cols": ["Rava", "Abaye"],
+    "rows": [
+      { "label": "Liability", "cells": ["Exempt", "Liable"] },
+      { "label": "Reason", "cells": ["He did not intend a forbidden cut", "He intended an ordinary cut"] },
+      { "label": "Proof", "cells": ["Baraita on unwitting without intent", "Not stated here"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

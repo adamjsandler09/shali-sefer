@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 68b",
+  "summary": "The amud finishes the dispute over a captive child or convert who never knew Shabbat: Rav and Shmuel make him liable while Rabbi Yochanan and Reish Lakish exempt him. A baraita names the captive child as the case of the Mishnah and brings Munbaz, who exempts him, along with his exchange with Rabbi Akiva. The Gemara finds the root of Munbaz's view in a juxtaposition of verses, and starts to say how the Rabbis use that verse, which continues on 69a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "אבל לא שכחה, מאי — חייב על כל מלאכה ומלאכה",
+      "en": "If 'forgot the essence' meant knowing and forgetting, 'knows it is Shabbat' would already follow from it; the Gemara concludes the Mishnah means one who knew and forgot, and Rav and Shmuel treat even a captive child or convert as the same and liable.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ורבי יוחנן ורבי שמעון בן לקיש דאמרי תרוייהו: דוקא הכיר ולבסוף שכח",
+      "en": "Rabbi Yochanan and Reish Lakish say liability applies only to one who knew and forgot; a captive child or convert who never knew is exempt.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "תינוק שנשבה לבין הגוים, וגר שנתגייר בין הגוים",
+      "en": "A baraita says such a child or convert is liable for one sin-offering in total for his many Shabbat labors, as for blood, fat and idolatry; Munbaz exempts him, which seems to challenge the other two.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הואיל ומזיד קרוי חוטא ושוגג קרוי חוטא",
+      "en": "Munbaz argued before Rabbi Akiva that, since both a deliberate and an unwitting sinner are called sinners, the unwitting one needs prior knowledge, as the deliberate one does.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "לדבריך, אין זה קרוי שוגג אלא מזיד",
+      "en": "Rabbi Akiva presses Munbaz's reasoning further, saying it would require knowledge at the time of the act, which makes the sin deliberate, not unwitting.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "אנן דאמרינן כמונבז",
+      "en": "Rabbi Yochanan and Reish Lakish answer that their view follows Munbaz, so the baraita's first opinion is no objection to them.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "מאי טעמא דמונבז? דכתיב: תורה אחת יהיה לכם לעשה בשגגה",
+      "en": "Munbaz's source is that the verse on an unwitting sin sits beside the verse on a defiant sinner, so the unwitting one is likened to the deliberate one, who needs prior knowledge.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ורבנן, האי תורה אחת מאי עבדי ליה",
+      "en": "The Rabbis, who do not learn this, are asked what they do with 'one law'; the answer starts with what Rabbi Yehoshua ben Levi taught his son and continues on 69a.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "A captive child or convert who never knew Shabbat",
+    "cols": ["Rav and Shmuel", "Rabbi Yochanan and Reish Lakish"],
+    "rows": [
+      { "label": "Liable to a sin-offering", "cells": ["Yes, as one who knew and forgot", "No, only if he once knew"] },
+      { "label": "Source", "cells": ["The Rabbis of the baraita", "Munbaz, from verse juxtaposition"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

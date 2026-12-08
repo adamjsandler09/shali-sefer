@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 65a",
+  "summary": "The amud first finishes the baraita on whether something forbidden for how it looks is forbidden even in private. It then goes through the items of the Mishnah one by one: cloth in the ear, sandal or for a woman's menstrual flow, spices in the mouth, and the dispute over a gold tooth. A new Mishnah follows about a coin on a foot wound, young girls' strings, and veils and cloaks, and the amud ends by testing Rav Huna's ruling on women who rub against one another, which continues on 65b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שוטחן בחמה, אבל לא כנגד העם",
+      "en": "The baraita on wet clothes on a Festival lets one spread them in the sun but not before others; Rabbi Eliezer and Rabbi Shimon forbid it even in private, so the tannaim differ on whether a look-alike ban applies in private.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "והוא שקשור באזנה",
+      "en": "Rami bar Yechezkel: cloth in the ear or sandal is allowed only if tied; Rava says the menstrual cloth needs no tying because it is repulsive and she will not carry it.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עשתה לה בית יד, מהו",
+      "en": "Rabbi Yirmeya asks if a woman who made a handgrip for the cloth may go out; Rabbi Abba and Rabbi Yochanan permit it.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "רבי יוחנן נפיק בהו לבי מדרשא",
+      "en": "Rabbi Yochanan and Rabbi Yannai went out with untied ear cloth and their colleagues disagreed, which seems to contradict Rami bar Yechezkel; the Gemara says they wore it stuck tight in the ear.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "פלפל לריח הפה, גלגל מלח לדורשיני",
+      "en": "Pepper is for mouth odor, a salt grain for toothache, and the Mishnah's 'anything in her mouth' means ginger or cinnamon.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "לא שנו אלא של זהב, אבל בשל כסף דברי הכל מותר",
+      "en": "On the false tooth, Rabbi Zeira says the dispute is only about gold, which she might remove to show; everyone allows silver.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "כל מידי דמיגניא ביה לא אתיא לאחויי",
+      "en": "Abaye: Rabbi, Rabbi Eliezer and Rabbi Shimon ben Elazar all hold that whatever is embarrassing to remove will not be removed and shown; Rabbi Shimon ben Elazar's rule is that what is worn under the hairnet is allowed and what is over it is not.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "יוצאה בסלע שעל הצינית",
+      "en": "Mishnah: a woman may go out with a coin on a foot sore, girls with strings or wood chips in their pierced ears, and Arab and Median women with veils and stone-fastened cloaks, so long as nothing is first fastened on Shabbat.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומאי שנא סלע",
+      "en": "Why a coin and not a shard, plate or blank disc? Abaye says its hardness, rust and image together help the wound.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "לא שביק להו יוצאות בחוטין, והאנן תנן",
+      "en": "Shmuel's father did not let his daughters go out with strings, against the Mishnah; the Gemara says theirs were colored and might be shown off, and his not letting them lie together may support Rav Huna on women rubbing against each other.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "A false tooth on Shabbat",
+    "cols": ["Rabbi (Yehuda HaNasi)", "The Rabbis"],
+    "rows": [
+      { "label": "Gold tooth", "cells": ["May go out", "May not go out"] },
+      { "label": "Silver tooth", "cells": ["May go out", "May go out"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

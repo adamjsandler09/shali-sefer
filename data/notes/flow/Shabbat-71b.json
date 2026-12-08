@@ -1,0 +1,58 @@
+{
+  "ref": "Shabbat 71b",
+  "summary": "The amud explains the Mishnah's half-measures through Rav Huna and Rabban Gamliel's rule that awareness does not interrupt half a measure. It then brings the dispute of Rabbi Yochanan and Reish Lakish on one who ate two olive-bulks of forbidden fat in one lapse and learned of them one at a time, each backed by a verse. Ravina and Rav Ashi try to define exactly when the two Sages differ, and the amud ends by opening a statement of Ulla on a doubtful guilt-offering, which continues on 72a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "אמר רב הונא: הכא במאי עסקינן — כגון שהיתה לו ידיעה בינתיים",
+      "en": "Rav Huna: the Mishnah's first clause deals with one who learned of it between the two halves, and it follows Rabban Gamliel that there is no awareness for half a measure.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אכל שני זיתי חלב בהעלם אחד, ונודע לו על הראשון",
+      "en": "Rabbi Yochanan says one who ate two olive-bulks of forbidden fat in one lapse and learned of each separately owes two sin-offerings, from 'for his sin... he shall bring'; Reish Lakish says one, from 'from his sin and it shall be forgiven'.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וריש לקיש, הכתיב: על חטאתו ... והביא",
+      "en": "Each is challenged by the other's verse: Reish Lakish says his verse is about learning of the second after atonement, and Rabbi Yochanan says his is about an olive-bulk and a half, where the half joins nothing.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "דאיתידע ליה קודם הפרשה פליגי",
+      "en": "Ravina asks exactly when they disagree: if he learned of the second before designating an animal (awareness divides versus designation divides), after designation (designation versus atonement divides), or in both cases.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "מסתברא בין בזו ובין בזו מחלוקת",
+      "en": "Rav Ashi: they disagree in both cases, since otherwise each Sage would have used the case where the other agrees to explain his verse.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "ודילמא ספוקי מספקא ליה",
+      "en": "Ravina replies that Rav Ashi's proof fails, since it may be only an 'if you say so' answer and the point remains uncertain.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "אמר עולא: למאן דאמר אשם ודאי",
+      "en": "Ulla begins a teaching on whether a definite guilt-offering needs earlier knowledge of the sin, which continues on 72a.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Two olive-bulks of forbidden fat in one lapse, learned of one at a time",
+    "cols": ["Rabbi Yochanan", "Reish Lakish"],
+    "rows": [
+      { "label": "Number of sin-offerings", "cells": ["Two", "One"] },
+      { "label": "Verse", "cells": ["'For his sin... he shall bring'", "'From his sin and it shall be forgiven'"] },
+      { "label": "Answer to the other's verse", "cells": ["An olive-bulk and a half", "Learned of the second after atonement"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}
