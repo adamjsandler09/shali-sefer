@@ -1,0 +1,75 @@
+{
+  "ref": "Shabbat 75b",
+  "summary": "The amud finishes the question of why slaughter is a labor, then runs through the last labors of the Mishnah's list: salting and tanning, smoothing, cutting, writing and erasing, and striking with a hammer. It closes the list of 39 and begins the new Mishnah's principle that one is liable for carrying out only an item fit to be stored. It continues into 76a.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "משום צובע אין, משום נטילת נשמה לא",
+      "en": "Is Rav saying slaughter is liable for dyeing but not for taking life? The text is amended to mean dyeing as well, and Rav explains that a butcher wants the blood-soaked neck so buyers see the meat is fresh.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היינו מולח והיינו מעבד",
+      "en": "Salting hides and tanning them are the same labor; Rabbi Yochanan and Reish Lakish say to drop one and list drafting (marking lines) instead.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "האי מאן דמלח בישרא — חייב משום מעבד",
+      "en": "Rabba bar Rav Huna says salting meat is liable as tanning, Rava says tanning does not apply to food, and Rav Ashi limits Rabba bar Rav Huna to meat salted heavily for a journey, not meat for the house.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המגרר ראשי כלונסות בשבת — חייב משום מחתך",
+      "en": "Several cases are assigned to labors of the list: rubbing hides between pillars is smoothing, planing the tops of posts is cutting, spreading a bandage is smoothing, and chiseling a stone, engraving a vessel, blowing glass or removing loose threads from a cloak is striking a blow with a hammer.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "מחק אות גדולה, ויש במקומה לכתוב שתים — חייב",
+      "en": "A baraita says writing one large letter with room for two is exempt, but erasing it is liable, which Rabbi Menachem son of Rabbi Yosei calls a greater stringency for erasing than writing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מידי דאית ביה גמר מלאכה חייב משום מכה בפטיש",
+      "en": "Rabba and Rabbi Zeira give the rule that any act that completes a piece of work is liable as striking with a hammer.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "אלו — לאפוקי מדרבי אליעזר",
+      "en": "The word 'these' excludes Rabbi Eliezer, who would count a subcategory in addition to its main labor, and the number 'less one' excludes Rabbi Yehuda, who added lining the warp and beating the weft, both of which the Sages say are already included.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל הכשר להצניע ומצניעין כמוהו והוציאו בשבת",
+      "en": "A new Mishnah: one carrying out an item that is fit to store and that people typically store is liable, while for one that is not, only the person who actually stores it is liable.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "לאפוקי מאי",
+      "en": "What does 'fit to store' exclude? Rav Pappa says the blood of a menstruating woman, Mar Ukva says wood of an idolatrous tree, and each position is tested against the other.",
+      "refTo": 8
+    },
+    {
+      "type": "n",
+      "he": "לא אמרו כל השיעורין הללו אלא למצניעיהן",
+      "en": "Rabbi Yosei bar Chanina says the Mishnah's objective test cannot be Rabbi Shimon's view, because Rabbi Shimon holds the minimum amounts apply only to those who store the item.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": {
+    "title": "What 'fit to store' excludes",
+    "cols": ["Rav Pappa", "Mar Ukva"],
+    "rows": [
+      { "label": "Item excluded", "cells": ["Blood of a menstruating woman", "Wood of an idolatrous tree"] },
+      { "label": "Reasoning", "cells": ["Idolatrous wood is even less storable", "Menstrual blood might be stored as cat food"] }
+    ],
+    "ruling": ["Not decided", "Not decided"]
+  }
+}

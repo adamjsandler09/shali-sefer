@@ -1,0 +1,73 @@
+{
+  "ref": "Shabbat 74a",
+  "summary": "The amud finishes explaining why the Mishnah's list of the 39 labors omits pounding, then turns to the labor of selecting (borer). A baraita that seems to permit and forbid selecting at once is explained in four different ways, and the amud closes with cases of selecting food from waste. It continues into 74b with grinding, cooking and the other labors of the list.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "וליחשב נמי כותש",
+      "en": "Why doesn't the Mishnah list pounding (removing the wheat's husk), which was also done in the Tabernacle?",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שכן עני אוכל פתו בלא כתישה",
+      "en": "Abaye: pounding is not an essential stage of making bread, since a poor man eats his bread without it; Rava instead says the Mishnah follows Rabbi, whose count of exactly 39 leaves no room to add pounding, and the Gemara settles on Abaye's reason.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "בורר ואוכל, בורר ומניח",
+      "en": "A baraita says one may select and eat, or select and put aside, yet also that one may not select and one who does is liable to bring a sin-offering.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "בורר ואוכל לבו ביום",
+      "en": "Ulla reads it as permitting selecting for use that same day and forbidding it for the next day.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "וכי מותר לאפות לבו ביום",
+      "en": "Rav Chisda objects that no other labor is permitted just because it is done for Shabbat itself, such as baking or cooking, so selecting should not be either.",
+      "refTo": 4
+    },
+    {
+      "type": "a",
+      "he": "בורר ואוכל פחות מכשיעור",
+      "en": "Rav Chisda instead says the permitted selecting is of less than the minimum measure (a dried fig-bulk) and the forbidden selecting is of the full measure; Rav Yosef objects that a smaller amount is still forbidden, even if no sin-offering is due.",
+      "refTo": 5
+    },
+    {
+      "type": "a",
+      "he": "בורר ואוכל ביד, בורר ומניח ביד",
+      "en": "Rav Yosef says selecting by hand is permitted, while using a large basket or plate is forbidden but exempt from a sin-offering, and using a sieve or sifter makes one liable.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "בורר ואוכל אוכל מתוך הפסולת",
+      "en": "Rav Hamnuna says the permitted way is taking food out of the waste, and taking waste out of the food is forbidden; Abaye objects that each of these answers adds details the baraita never states.",
+      "refTo": 7
+    },
+    {
+      "type": "a",
+      "he": "בורר ואוכל לאלתר",
+      "en": "Abaye says selecting for immediate eating or immediate setting aside is permitted, while selecting for later that day counts as selecting for storage and makes one liable; Rava approves this reading.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "רב אשי מתני: פטור",
+      "en": "When someone selects from two kinds of food, Rav Ashi teaches he is exempt and Rav Yirmeya of Difti teaches he is liable; the Gemara says the first is about a basket or plate and the second about a sieve or sifter.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ולא ידענא אי משום דסבר אוכל מתוך פסולת אסור",
+      "en": "Rav Dimi reports that Rav Beivai once served Rabbi Ami and Rabbi Asi a basket of fruit with the stems left on, but he could not tell whether this was because selecting food from waste is forbidden or to look generous; Chizkiyah also rules a person who removes boiled lupines from their shells is liable, because the shells are treated as the food.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

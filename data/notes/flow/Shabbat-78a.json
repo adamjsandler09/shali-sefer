@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 78a",
+  "summary": "The amud finishes the dispute about the small limb of a baby, then gives Abaye's rule for how the Sages set the measures for drinks: they follow the common use, going lenient or strict depending on the uses. It lists measures for blood, and a dispute about whether the measures apply to one who stores an item. It then opens the Mishnah on rope, reed, paper and tax receipts, continuing in 78b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "וליתא דרבי ינאי",
+      "en": "Rabbi Yannai's school is not accepted; Rabbi Shimon ben Elazar treats a small adult limb and a large baby limb as equal, but Rabbi Natan limits it to the adult, and a baraita shows Rabbi Shimon ben Elazar did say the baby's small limb.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כל מילתא דשכיחא ולא שכיחא, אזול רבנן בתר דשכיחא לקולא",
+      "en": "Abaye: when a liquid has a common and an uncommon use, the Sages follow the common one and are lenient, but when both uses are common they follow the smaller measure and are strict.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "דבש, אכילתו שכיחא רפואתו שכיחא",
+      "en": "Wine and milk follow their common use of drinking and eating, while honey, commonly used both to eat and as medicine, follows its healing use, a smaller measure.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "אלא מים, מכדי שתייתו שכיחא רפואתו לא שכיחא",
+      "en": "Water is commonly drunk and rarely used for healing, so why is its measure based on healing? Abaye says the law was taught in the Galilee, where wine is the usual drink, and Rava says water is a common eye remedy that does not cloud the sight.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "דם וכל מיני משקין ברביעית",
+      "en": "A baraita says blood is a quarter-log, but Rabbi Shimon ben Elazar and Rabban Shimon ben Gamliel each say it is enough for one eye, as blood of a wild chicken or a bat was used as an eye remedy.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "במה דברים אמורים — במוציא, אבל במצניע — כל שהוא חייב",
+      "en": "A Tosefta says these measures apply to one who carries out without storing, while a person who stores the item is liable for any amount; Rabbi Shimon says the opposite, that the measures are for those who store, and one who merely carries out needs a quarter-log.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "אטו מצניע לאו מוציא הוא",
+      "en": "Isn't one who stores also one who carries out? Abaye says it speaks of a student clearing space for his teacher's meal, who is liable for an item significant to all, and for another item only if his teacher had stored it.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "שופכין למאי חזו",
+      "en": "What is waste water good for? Rabbi Yirmeya says kneading clay, and the clay measure of a baraita is smaller because that clay was already kneaded.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "המוציא חבל — כדי לעשות אוזן לקופה",
+      "en": "Mishnah: the measure for rope is enough for a basket handle, for reed grass a loop for hanging a sifter (Rabbi Yehuda: a child's shoe measure), and for paper enough to write a tax receipt.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Do the liquid measures apply to a person who stores?",
+    "cols": ["Tanna Kamma", "Rabbi Shimon"],
+    "rows": [
+      { "label": "One who carries out without storing", "cells": ["Liable only for the measure", "Liable only for a quarter-log"] },
+      { "label": "One who stores", "cells": ["Liable for any amount", "Liable for the measures stated"] },
+      { "label": "Waste water to the public domain", "cells": ["Quarter-log", "Quarter-log"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

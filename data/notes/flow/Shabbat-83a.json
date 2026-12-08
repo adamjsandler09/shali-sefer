@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 83a",
+  "summary": "The amud continues the analysis of how an idol transmits impurity, testing Rabba's and Rabbi Elazar's explanations of the dispute against two baraitot. Each side shows how its reading fits, and Rav Ashi offers a different reading of the second baraita about the impurity of gentiles, idols and their accessories. It ends by asking how an idol could move another object, a question that carries on to 83b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "מה נדה אינה לאברין, אף עבודה זרה אינה לאברין",
+      "en": "For Rabbi Akiva the comparison to a menstruating woman teaches that an idol, like her, does not transmit impurity through a single limb, and Rav Chama bar Guria's question is raised according to Rabba's reading of Rabbi Akiva.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "עבודה זרה כשרץ ומשמשיה כשרץ",
+      "en": "A baraita has the Sages treating an idol and its accessories like a creeping animal and Rabbi Akiva treating the idol like a niddah; this fits Rabbi Elazar but is difficult for Rabba, who answers that 'like a creeping animal' in the Mishnah means only not by a heavy stone.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נכרי ונכרית, עבודה זרה ומשמשיה — הן ולא היסטן",
+      "en": "A second baraita says gentiles, an idol and its accessories transmit impurity themselves but not by being moved, which Rabba finds difficult since gentiles are treated as zavim by decree, and he emends it.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "ורבי אלעזר מתרץ לטעמיה",
+      "en": "Rabba and Rabbi Elazar each add words to the baraita to match their reading: Rabba adds the heavy stone to the cases, and Rabbi Elazar says the difference is in whether movement transmits impurity.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מתקיף לה רב אשי: מאי הן",
+      "en": "Rav Ashi objects that 'they' would be pointless and reads the baraita differently: others who move gentiles or an idol are impure, while accessories do not transmit impurity either way; Rabbi Akiva says the idol is like a gentile.",
+      "refTo": 4
+    },
+    {
+      "type": "q",
+      "he": "היא שהסיטה את אחרים היכי משכחת לה",
+      "en": "How can an idol move other things? Rami son of Rav Yeiva answers with a case from a Mishnah of a zav on a balance scale, which begins here and continues on the next amud.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

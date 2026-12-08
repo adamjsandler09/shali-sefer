@@ -1,0 +1,67 @@
+{
+  "ref": "Shabbat 79a",
+  "summary": "The amud finishes the dispute over carrying out a repaid promissory note, then asks whether hide and other materials have a different measure in raw or finished form. Rava presses Rav Nachman with cases of dye, seeds, manure and clay, each answered by the idea that nobody bothers to carry out a tiny amount of raw material. The amud closes on the stages of tanned hide and the amount for liability.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "עד שיאמר לוה",
+      "en": "On Abaye's reading, 'before repayment' and 'after' means the debtor's claim of having repaid; the Rabbis accept no unratified note, while Rabbi Yehuda lets the creditor collect.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "והכא בכותבין שובר קמיפלגי",
+      "en": "Rava says all agree an admitted note needs ratifying, and they differ on whether a receipt is written on repayment; Rav Ashi says Rabbi Yehuda holds the repaid note can be shown to a second creditor.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "המוציא עור, בכמה",
+      "en": "Rava asks Rav Nachman whether the measure for hide differs if it is tanned, or is carried out to be tanned; Rav Nachman says it does not differ.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "המלבן והמנפץ והצובע והטווה — שיעורו כמלא רוחב הסיט כפול",
+      "en": "He proves it from a Mishnah where wool for whitening, combing, dyeing or spinning has the same measure as woven thread, since it is destined to be spun.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "ולא שני בין מעובד לשאינו מעובד",
+      "en": "Rava objects from dyes: the baraita sets a smaller measure for soaked herbs than the Mishnah does for unsoaked ones, answered by Rav Nachman that nobody soaks herbs to dye a sample so small.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והרי זרעוני גינה, דמקמי דזרעינהו תנן",
+      "en": "Garden seeds carry a larger measure before sowing than manure after it, answered that nobody carries out a single seed to sow.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "והרי טיט, דמקמי דליגבליה",
+      "en": "Unkneaded clay needs waste water of a quarter-log but kneaded clay a small amount, answered the same way: nobody kneads clay just to make a bellows opening.",
+      "refTo": 5
+    },
+    {
+      "type": "p",
+      "he": "שלשה עורות הן: מצה, וחיפה, ודיפתרא",
+      "en": "Ulla names three stages of hide, matza, chifa and diftera, with their measures given as wrapping a small weight, an amulet, and writing a get respectively.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "קתני מיהת, כדי לצור בו משקולת קטנה",
+      "en": "The weight-wrapping measure for raw hide seems to differ from the amulet measure, answered that it speaks of fresh hide dried in the sun.",
+      "refTo": 8
+    },
+    {
+      "type": "c",
+      "he": "כשיעור לטומאה כך שיעור להוצאה",
+      "en": "A Tosefta ties the carrying measure for garment, sack and hide to the larger impurity measure; the answer is that it speaks of kortovela, hide tanned so it is unfit for writing.",
+      "refTo": 8
+    }
+  ],
+  "machlokes": null
+}

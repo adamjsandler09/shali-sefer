@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 84a",
+  "summary": "The amud continues the topic of which items can become impure, showing from the three types of wagon and chest that carrying by oxen counts as carrying. It reads a baraita on whether a zav's pressure from sitting makes an earthenware vessel or a ship impure, with Rav Zevid and Rav Pappa explaining it differently, and gives the verses that earthenware is pure from this kind of impurity. It ends with Rabbi Ila's objection about a reed mat, continuing on 84b.",
+  "steps": [
+    {
+      "type": "q",
+      "he": "טילטול על ידי שוורים שמיה טילטול",
+      "en": "Does carrying by oxen count as carrying? Yes, the Mishnah on three types of wagon shows even a stone wagon with a receptacle can become impure, even though it is drawn rather than carried.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלש תיבות הן: תיבה שפתחה מצדה",
+      "en": "By association, the Mishnah on chests: one opening from the side is impure by treading, one opening from the top by contact with a corpse, and a very large chest is pure of everything.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מדרס כלי חרס טהור. רבי יוסי אומר: אף הספינה",
+      "en": "A baraita says an earthenware vessel is pure from a zav's pressure and Rabbi Yosei says even the ship is pure.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "הכי קאמר: מדרס כלי חרס — טהור, ומגעו טמא",
+      "en": "Rav Zevid reads it as the first view making an earthenware ship impure like Chananya and Rabbi Yosei making it pure; Rav Pappa objects that 'even' would not make sense and reads it as Rabbi Yosei making even the Jordan ship impure.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "ומדרס כלי חרס מנלן דטהור",
+      "en": "Where is it learned that an earthenware vessel is pure from a zav's pressure? Chizkiyah and Rabbi Yishmael's school each use a verse that compares his or her bed to the person, so the bed must be one that can be purified in a mikveh, which earthenware cannot.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "מתיב רבי אילעא: מפץ במת מנין",
+      "en": "Rabbi Ila objects from a question about where it is derived that a reed mat is impure from a corpse, with the answer on the next amud.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

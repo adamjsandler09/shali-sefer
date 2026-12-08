@@ -1,0 +1,43 @@
+{
+  "ref": "Shabbat 84b",
+  "summary": "The amud finishes the argument between Rabbi Ila and Rabbi Chanina over whether a reed mat, a wooden item that cannot be purified, becomes impure from a corpse. Rabbi Chanina reconciles two verses about the bed of a zav. Rava gives his own source that earthenware with a sealed lid is always pure. A new Mishnah derives, from a verse in Isaiah, that a garden bed six handbreadths square may hold five kinds of seeds.",
+  "steps": [
+    {
+      "type": "p",
+      "he": "ודין הוא: ומה פכין קטנים שטהורין בזב — טמאים במת",
+      "en": "Rabbi Ila's inference: small pitchers, pure from a zav, are impure from a corpse, so a reed mat, impure from a zav, must be impure from a corpse.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "שאני התם הואיל ואיכא במינו",
+      "en": "The mat has no way of purification itself, but Rabbi Chanina says it is different because other vessels of its kind can be purified in a mikveh.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "תרי קראי כתיבי",
+      "en": "Two verses about a zav's bed are reconciled: one compares his bed to himself, requiring a mikveh-able vessel, and another includes every bed he lies on, so a vessel is impure if its kind can be purified, even if it cannot.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "וכל כלי פתוח אשר אין צמיד פתיל עליו",
+      "en": "Rava learns earthenware is pure from a zav's pressure from the verse saying only an open vessel without a sealed lid becomes impure, even if reserved for a menstruating wife.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מנין לערוגה שהיא ששה על ששה טפחים שזורעין בתוכה חמשה זרעונין",
+      "en": "Mishnah: a garden bed six handbreadths square can hold five kinds of seeds, four around the edges and one in the middle, as Isaiah says 'its seeds' in the plural.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי משמע",
+      "en": "How does the verse imply five? Rav Yehuda counts 'brings forth', 'its growth', two for 'its seeds' in the plural, and 'causes to grow'.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

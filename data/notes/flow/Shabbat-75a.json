@@ -1,0 +1,68 @@
+{
+  "ref": "Shabbat 75a",
+  "summary": "The amud completes the answer about tearing in the Tabernacle, then collects teachings of Rav Zutra bar Toviya, including a digression on astronomy and on the magosh. It returns to the Mishnah's list with trapping a deer or chilazon and slaughtering, and ends by asking under which labor slaughter is forbidden. The discussion continues onto 75b.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "שכן יריעה שנפל בה דרנא, קורעין בה ותופרין אותה",
+      "en": "Tearing was found in the Tabernacle: when a worm damaged a curtain, they tore it further and then sewed it so the tear was hidden.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המותח חוט של תפירה בשבת — חייב חטאת",
+      "en": "Rav, via Rav Zutra bar Toviya: pulling a stitch's thread tight on Shabbat is liable like sewing, learning even one thing from a magosh is a capital offense, and one who can calculate seasons and constellations yet does not must not be spoken with.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אמגושתא — רב ושמואל, חד אמר: חרשי, וחד אמר: גדופי",
+      "en": "Rav and Shmuel dispute whether the magosh are sorcerers or blasphemers; Rav's ruling on learning from them implies he said blasphemers, since the verse forbids learning to do sorcery but allows learning it to understand and teach.",
+      "refTo": 2
+    },
+    {
+      "type": "p",
+      "he": "מנין שמצוה על האדם לחשב תקופות ומזלות",
+      "en": "Bar Kappara reads Isaiah as condemning one who can calculate the seasons and does not, and Rabbi Yochanan derives the duty from Deuteronomy's verse that the Torah is your wisdom and understanding in the eyes of the nations.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הצד חלזון והפוצעו — אינו חייב אלא אחת",
+      "en": "Mishnah's trapping of a deer leads to a baraita: one who traps a chilazon and breaks its shell is liable once for trapping; Rabbi Yehuda says twice, counting breaking as threshing, which the Rabbis deny.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "קסברי אין דישה אלא לגדולי קרקע",
+      "en": "Rava explains the Rabbis hold threshing applies only to produce that grows from the ground.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "וליחייב נמי משום נטילת נשמה",
+      "en": "Why isn't he also liable for taking its life? Rabbi Yochanan says it speaks of a chilazon already dead, while Rava says even if it was alive he is exempt, since he did not intend to kill it.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+      "en": "Rabbi Shimon agrees one is liable for an inevitable result; the answer is that the trapper wants the chilazon alive for better dye, so the result goes against his interest.",
+      "refTo": 7
+    },
+    {
+      "type": "q",
+      "he": "שוחט משום מאי חייב",
+      "en": "Slaughtering was not done in the Tabernacle's building, so which labor makes one liable? Rav says dyeing, since the hide is colored by the blood, and Shmuel says taking life.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Why slaughtering on Shabbat is a primary labor",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Labor involved", "cells": ["Dyeing", "Taking a life"] }
+    ],
+    "ruling": ["Not decided yet on this amud", "Not decided yet on this amud"]
+  }
+}

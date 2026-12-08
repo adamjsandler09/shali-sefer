@@ -1,0 +1,62 @@
+{
+  "ref": "Shabbat 81a",
+  "summary": "The amud finishes the Mishnah's measures with bone, glass, pebble and stone, then turns to the stones one may carry on Shabbat for wiping in the bathroom. It records disputes over their size, rules about stones already used, and ends with a case asking about stones whose marking was washed away by rain. A new question from Rabba bar Rav Sheila begins at the end and continues on 81b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "עצם כדי לעשות תרווד",
+      "en": "Mishnah: bone is enough for a spoon (Rabbi Yehuda: a key), glass enough to scrape a bobbin, and a stone enough to throw at a bird (Rabbi Elazar bar Yaakov: at an animal).",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למימרא דשיעורא דרבי יהודה נפיש",
+      "en": "Rabbi Yehuda's key measure seems greater than the Sages' spoon, but Ulla explains he means only the teeth of a key, and a baraita says glass is enough to cut two threads together.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "משקל עשרה זוז",
+      "en": "Rabbi Yochanan says the stone must be large enough that an animal feels it, and Rabbi Elazar ben Yaakov gives its weight as ten zuz.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "אבנים של בית הכסא שיעורן בכמה",
+      "en": "Zunin asks what size stones one may take to the bathroom on Shabbat; the Sages say olive-, nut- or egg-bulk, but after he objects that no one weighs stones there, they decide one may take a handful.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "שלש אבנים מקורזלות מותר להכניס לבית הכסא",
+      "en": "A baraita permits three sharpened stones; Rabbi Meir sets their measure at a nut and Rabbi Yehuda at an egg, which Rav Chisda likens to their dispute over the minimum size of a citron.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אם יש מקום קבוע לבית הכסא — מלא היד",
+      "en": "Rabbi Yannai says with a fixed bathroom one may take a handful and otherwise an average stone, Rav Sheshet allows a stone with a mark showing prior use, and Rava forbids wiping in the weekday manner.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "והמקנח בצרור שקינח בו חברו",
+      "en": "A baraita lists wiping with a stone another person used as a cause of hemorrhoids, against allowing used stones; the Gemara answers that this speaks of a wet stone, or both sides, or another's stone.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "ירדו עליה גשמים ונטשטשו מהו",
+      "en": "Abaye asks about a marked stone whose mark was blurred by rain, and Rav Yosef says it is permitted if the mark is still visible.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Size of stones for the bathroom",
+    "cols": ["Rabbi Meir", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Minimum size of each sharpened stone", "cells": ["A nut", "An egg"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

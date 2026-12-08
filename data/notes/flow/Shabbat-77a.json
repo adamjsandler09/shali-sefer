@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 77a",
+  "summary": "The amud looks at the Mishnah's measure for wine, a cup of wine that is diluted to a quarter-log, and tests Rava's rule that wine is mixed with three parts of water. Abaye raises two challenges, then the Gemara compares the Mishnah's measures with a ruling on congealed wine and blood. It ends by asking how to spell the word for the milk measure, a question that continues on 77b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "כל חמרא דלא דרי על חד תלת מיא לאו חמרא הוא",
+      "en": "The wine measure equals what is mixed for a cup of a quarter-log, consistent with Rava's view that good wine bears three parts water to one part wine.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והמזוג שני חלקי מים ואחד יין",
+      "en": "Abaye objects from a Mishnah that dilutes wine two parts water to one part wine, and asks how water sitting in the jug can join the wine to make up the measure.",
+      "refTo": 1
+    },
+    {
+      "type": "a",
+      "he": "יין השירוני לחוד, דרפי",
+      "en": "Rava replies that wine of the Sharon is weak, or that the Mishnah's ratio is only for the red color, and that the measure only needs to be significant.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "יבש בכזית, דברי רבי נתן",
+      "en": "A baraita says congealed wine is measured by an olive-bulk, according to Rabbi Natan.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אף כשטמאו בית הלל, לא טמאו אלא בדם שיש בו רביעית",
+      "en": "Rav Yosef compares Rabbi Yosei son of Rabbi Yehuda, who said Beit Hillel make blood of a carcass impure only if it has a quarter-log, because that congeals to an olive-bulk.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "דילמא לא היא",
+      "en": "Abaye says the two may not match: thin wine and thick blood congeal differently, so each statement could be true only of its own substance.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "כדי גמיאה, או כדי גמיעה",
+      "en": "For milk, the Mishnah's measure is one gulp; the Sages ask whether the word is written with an alef or an ayin, and Rav Nachman bar Yitzchak points to the Torah's verse using the alef form.",
+      "refTo": null
+    }
+  ],
+  "machlokes": null
+}

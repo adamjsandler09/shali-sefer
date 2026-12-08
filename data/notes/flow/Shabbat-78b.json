@@ -1,0 +1,65 @@
+{
+  "ref": "Shabbat 78b",
+  "summary": "The amud completes the Mishnah's list of measures for materials such as paper, hide, parchment, ink, glue, wax, lime and clay. It then discusses the tax receipt and the repaid promissory note, with Rabbi Yehuda holding one is still liable after they have served their purpose. The amud explains what separates the Sages from Rabbi Yehuda and continues on 79a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "נייר מחוק — כדי לכרוך על צלוחית קטנה של פלייטון",
+      "en": "Mishnah: the measures for erased paper, hide, parchment, ink and the many other materials are each set by a small practical use, such as wrapping a perfume jar, making an amulet, or writing the Shema portion.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "חבל נמי ליחייב כדי לעשות תלאי לנפה ולכברה",
+      "en": "Why is rope measured by a basket handle and not a sifter loop like reed? Because rope is tough and cuts the vessel, so people do not use it for loops; a baraita then gives measures for palm leaves, bast, fat and soft padding.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "המוציא נייר חלק, אם יש בו כדי לכתוב שתי אותיות",
+      "en": "A baraita says blank paper is measured by space for two letters, which seems smaller than a tax receipt; Rav Sheshet says it means two letters of a tax receipt, and Rava says two normal letters plus a margin to hold.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "בית אחיזה לא צריך",
+      "en": "Another baraita asks for two letters of white space on erased paper, where a holding margin is not needed, which is difficult for Rava and is left unresolved.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "המוציא קשר מוכסין, עד שלא הראהו למוכס — חייב",
+      "en": "A tax receipt carried out before showing it to the tax collector makes one liable and afterwards one is exempt, but Rabbi Yehuda says one is still liable because it may be needed again.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו",
+      "en": "What is the practical difference? Abaye says tax runners who check later, Rava says a senior and a junior collector, and Rav Ashi says it can be shown to a second collector as proof of good standing.",
+      "refTo": 5
+    },
+    {
+      "type": "n",
+      "he": "המוציא שטר חוב, עד שלא פרעו — חייב",
+      "en": "The same dispute applies to a promissory note: before repayment one is liable, after repayment exempt, while Rabbi Yehuda says liable even after repayment.",
+      "refTo": null
+    },
+    {
+      "type": "a",
+      "he": "אסור לשהות שטר פרוע איכא בינייהו",
+      "en": "Rav Yosef says they disagree about whether it is forbidden to keep a repaid note, but Abaye says all agree it is forbidden and they differ on whether a note admitted by the debtor still needs court ratification.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": {
+    "title": "Carrying out a tax receipt or repaid note after its use",
+    "cols": ["Tanna Kamma", "Rabbi Yehuda"],
+    "rows": [
+      { "label": "Before use or repayment", "cells": ["Liable", "Liable"] },
+      { "label": "After showing receipt or repaying", "cells": ["Exempt", "Liable, as he still needs it"] },
+      { "label": "Reason (Rav Yosef)", "cells": ["Forbidden to keep a repaid note", "Permitted to keep it"] },
+      { "label": "Reason (Abaye)", "cells": ["Admitted note needs ratification", "Admitted note needs none"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

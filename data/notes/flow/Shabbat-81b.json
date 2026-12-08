@@ -1,0 +1,49 @@
+{
+  "ref": "Shabbat 81b",
+  "summary": "The amud finishes the question of carrying bathroom stones upstairs, answered by the principle of human dignity, and tests it against a baraita on toothpicks. It then lists related rules: not relieving oneself in a plowed field, wiping with a stone with grass on it, a perforated flowerpot, and wiping with a potsherd. It ends with the start of a story about a matron who used witchcraft against two Sages on a boat, which continues on 82a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "גדול כבוד הבריות שדוחה את לא תעשה שבתורה",
+      "en": "Rabba bar Rav Sheila asked Rav Chisda whether one may carry the stones up to the roof, and he said yes, since human dignity overrides a Torah prohibition.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "נוטל אדם קיסם משלפניו לחצות בו שיניו",
+      "en": "Ravina objects from a baraita where the Sages forbid taking a wood chip from the ground to clean the teeth on Shabbat; the Gemara answers that a person sets his meal's place ahead but does not fix the place of the bathroom.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "אסור לפנות בשדה ניר בשבת",
+      "en": "Rav Huna forbids relieving oneself in a plowed field on Shabbat; the reason is not treading the furrows, nor grass on clods, but the fear of moving earth from a high place to fill a hole, which is building or plowing.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "צרור שעלו בו עשבים — מותר לקנח בו",
+      "en": "Reish Lakish permits wiping with a stone with grass on it, and Rav Pappi infers one may carry a perforated flowerpot, but Rav Kahana objects and Abaye says lifting it from the ground onto pegs is detaching and the reverse is planting.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אסור לקנח בחרס בשבת. מאי טעמא",
+      "en": "Rabbi Yochanan forbids wiping with a potsherd on Shabbat; danger, witchcraft and removing hairs are rejected as reasons, and Rav Natan bar Oshaya says it is forbidden because a shard, as a utensil, might otherwise be used in place of a stone.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "הלכה כסתם משנה",
+      "en": "Rava teaches the reason as removing hairs, but this clashes with Rabbi Yochanan's own rule that the halakha follows an unattributed Mishnah permitting unintentional acts, so Rav Natan bar Oshaya's reason is accepted.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "מאי כשפים",
+      "en": "What is the witchcraft meant? A matron asked to sit on the boat of Rav Chisda and Rabba bar Rav Huna, they refused, and she stopped the boat with a spell until they freed it.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": null
+}

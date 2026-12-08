@@ -1,0 +1,37 @@
+{
+  "ref": "Shabbat 85a",
+  "summary": "The amud explains why a six-handbreadth garden bed may hold five kinds of seeds: the Sages hold a tradition that five seeds in such a space do not draw from each other. The tradition's reliability is shown through the early inhabitants of Seir, who knew the land's agriculture. It then measures the garden bed and its border, and begins Rav's limit that this applies to a solitary bed, which carries into 85b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "וקים להו לרבנן דחמשא בשיתא לא ינקי מהדדי",
+      "en": "The Sages hold a tradition that five kinds of seeds in a six-by-six area do not draw nourishment from each other, so the verse's plural 'its seeds' is only a hint.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "ומנלן דהא דקים להו לרבנן דחמשא בשיתא מילתא היא",
+      "en": "Where is it learned that such a tradition is reliable? Rabbi Yochanan reads 'you shall not move the border set by those of old' as referring to ancient measures, and Rabbi Yonatan applies it to the people of Seir, expert at knowing which land suits which crop.",
+      "refTo": 1
+    },
+    {
+      "type": "n",
+      "he": "ערוגה — תוכה ששה חוץ מגבוליה",
+      "en": "Rav Asi says the six handbreadths are the inside of the bed, with its borders extra, and Rabbi Yehuda says the border is a foot's width, a handbreadth, from the verse about watering with the foot.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ערוגה — בחורבה שנינו",
+      "en": "Rav limits the Mishnah to a bed in a ruin, not among other beds, because otherwise the seeds would intermingle.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והאיכא מקום קרנות",
+      "en": "But a solitary bed has corners where more kinds could be planted; the school of Rav says it speaks of one who fills the corners, and the challenge is why he doesn't leave the inside unfilled and plant outside, which carries on to 85b.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": null
+}

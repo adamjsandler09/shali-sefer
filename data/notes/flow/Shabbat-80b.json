@@ -1,0 +1,69 @@
+{
+  "ref": "Shabbat 80b",
+  "summary": "The amud finishes the measures for clay and lime, with the story of the Galilean who died after teaching Ma'aseh Merkavah and Rav Beivai's story of smearing his daughter with lime. It then gives a Mishnah with measures for earth, manure, sand and reed in which Rabbi Akiva and the Sages differ, and explains the 'easily cooked' egg that sets the measure for a thick reed. The discussion continues onto 81a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "המוציא שיער כדי לגבל בו את הטיט",
+      "en": "A baraita sets the measure for hair as enough to mix into clay, and clay as enough to make the opening for a goldsmith's bellows.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כדי לסוד אצבע קטנה שבבנות",
+      "en": "The lime measure is enough to spread on a small girl's finger, and Rav says poor girls were smeared with lime, rich girls with flour and royal girls with oil of myrrh, the oil of Esther's preparation.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "טפלה אבר אבר, שקל בה ארבע מאה זוזי",
+      "en": "Rav Beivai smeared his daughter limb by limb and was paid four hundred zuz for her, but a gentile's daughter smeared all at once died; Rav Nachman says only those who drink beer need it.",
+      "refTo": 2
+    },
+    {
+      "type": "q",
+      "he": "מאי כלכול ומאי אנדיפי",
+      "en": "What are the kilkul and andifi in Rabbi Yehuda's and Rabbi Nechemya's measures for lime? Rav says temple and the area below; this is challenged, and the explanations that follow include lime markings on a vessel or the forehead.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "אדרוש לכו כדדרש רבי נחמיה לחבריה",
+      "en": "A Galilean who offered to teach Ma'aseh Merkavah publicly, as Rabbi Nechemya taught it, was killed by a hornet stinging his forehead, which supports the meaning forehead.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "אדמה — כחותם המרצופין, דברי רבי עקיבא",
+      "en": "Mishnah: earth is the size of a seal on large sacks (Rabbi Akiva) or on letters (the Sages); manure is enough for a stalk of cabbage (Rabbi Akiva) or leek (the Sages); coarse sand a spoon of plaster; a reed enough for a quill.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאן תנא דחול מעלי ליה לסיד",
+      "en": "Who holds that sand improves plaster? Rav Chisda says Rabbi Yehuda, and Rava says even the Sages since the point is that it makes the plaster less white, which is permitted.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "קשר העליון או קשר התחתון",
+      "en": "A Tosefta says the quill reaches the finger joints; Rav Ashi asks which joint and the question stays unresolved.",
+      "refTo": 6
+    },
+    {
+      "type": "a",
+      "he": "אין לך ביצה קלה לבשל יותר מביצת תרנגולת",
+      "en": "The 'easily cooked' egg is a hen's egg, and Rav Nachman says liability is a dried fig-bulk's worth of it, matching the usual measure for food.",
+      "refTo": 6
+    }
+  ],
+  "machlokes": {
+    "title": "Measures for earth and manure",
+    "cols": ["Rabbi Akiva", "The Sages"],
+    "rows": [
+      { "label": "Earth", "cells": ["A seal of large sacks", "A seal of letters"] },
+      { "label": "Manure and fine sand", "cells": ["One cabbage stalk", "One leek"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

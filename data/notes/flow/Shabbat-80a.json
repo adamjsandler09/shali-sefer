@@ -1,0 +1,70 @@
+{
+  "ref": "Shabbat 80a",
+  "summary": "The amud finishes the Mishnah's measures for ink, eye shadow, wax, glue, tar and crushed earthenware, then focuses on Rava's rulings on what happens when someone carries out the measure in two parts. It looks at carrying half a fig twice, and the dispute between the Sages and Rabbi Yosei about two halves carried within one lapse. It continues onto 80b.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "שתי אותיות בדיו, שתי אותיות בקולמוס, שתי אותיות בקלמרין",
+      "en": "A Tosefta says ink is two letters' worth, whether dry, in the quill or in the inkwell, and Rava's question about whether one letter in each place combine is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הוציא שתי אותיות וכתבן כשהוא מהלך — חייב",
+      "en": "Rava says one who carries two letters of ink and writes them while walking is liable, since writing counts as placing, but one who carries and writes one letter and then another is exempt because the first ink dried in between.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הוציא חצי גרוגרת אחת והניחה, וחזר והוציא חצי גרוגרת",
+      "en": "Rava says two half-figs carried and set down are exempt if the first was lifted before the second was set down, but liable if the second was passed within three handbreadths of the first.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "תוך שלשה לרבנן צריך הנחה על גבי משהו",
+      "en": "This seems to contradict Rava's own rule that an object within three handbreadths must come to rest on something; the answer is that his rule speaks of throwing, while here he passes it in his hand.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "בהעלם אחד — חייב, בשתי העלמות — פטור",
+      "en": "A baraita says two half-figs carried in one lapse of awareness make one liable, but in two lapses exempt, while Rabbi Yosei says liability applies only when carried to one domain, not two.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "אפילו כרמלית. אבל פיסלא — לא",
+      "en": "How separate must the two places be? Rabba says only if a place where a sin-offering is owed lies between, Abaye says even a karmelit, and Rava says even a beam, based on his rule that domains for Shabbat are like domains for divorce papers.",
+      "refTo": 5
+    },
+    {
+      "type": "c",
+      "he": "עין אחת הא לא כחלי",
+      "en": "Women do not paint just one eye, so why is the eye shadow measure one eye? Rav Huna says modest women are veiled and show one eye, and a baraita giving two eyes for adornment is for village women.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "כדי ליתן על פי נקב קטן של יין",
+      "en": "Tosefta explains the measures for wax, glue and tar: for a small wine-barrel hole, for the board of a hunter's rod, and for making a hole small.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "למימרא דשיעורא דרבי יהודה נפיש",
+      "en": "Rabbi Yehuda's measure for crushed earthenware seems greater than the Sages' although usually it is smaller; the answer is that his tripod is for sealing cracks in a small stove, a small amount.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Two half-figs carried out",
+    "cols": ["Tanna Kamma", "Rabbi Yosei"],
+    "rows": [
+      { "label": "One lapse of awareness", "cells": ["Liable", "Liable only if to one domain"] },
+      { "label": "Two lapses of awareness", "cells": ["Exempt", "Exempt"] },
+      { "label": "To two separate domains", "cells": ["Liable if one lapse", "Exempt"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

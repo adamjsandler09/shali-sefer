@@ -1,0 +1,45 @@
+{
+  "ref": "Shabbat 85b",
+  "summary": "The amud completes Rav's reasoning that a five-seed bed is permitted only where one is not tempted to fill the corners with other kinds, and Shmuel's different view that a bed among beds is allowed if rows are slanted. It then asks how a furrow across the whole plot, or a bed with five circles, keeps different kinds separate. It breaks off with a question to Rav Ashi about the work space of vegetables, which continues on 86a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "גזירה שמא ימלא את הקרנות",
+      "en": "Rav's rule is a safeguard lest one fill the corners and break the prohibition of mixed kinds, and a triangle of one field jutting into another is allowed only in a large field, not a small bed.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ערוגה בין הערוגות שנינו",
+      "en": "Shmuel says the Mishnah applies even to a bed among other beds, if one angles one row one way and another the other way.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "הפקיע תלם אחד על פני כולה, מהו",
+      "en": "Does a single furrow across the whole plot separate the beds? Rav Sheshet says the mingling cancels the row and Rav Asi says it does not; Ravina objects from a Mishnah on single rows of cucumbers, gourds and beans, and Rav Ashi answers that those vines tangle.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "עושה ערוגה ששה על ששה ועוגל בה חמשה",
+      "en": "Rabbi Yochanan advises one who wants to fill a garden with vegetables to make a six-by-six bed, plant five circles in it, and fill the corners with whatever he wants.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "והא איכא דביני וביני",
+      "en": "What about the seeds between the circles? The school of Rabbi Yannai says he leaves the gaps barren, and Rav Ashi says he plants them at right angles to the circles; Ravina objects with a baraita on work space between vegetables, which continues on 86a.",
+      "refTo": 4
+    }
+  ],
+  "machlokes": {
+    "title": "Five seeds in a garden bed",
+    "cols": ["Rav", "Shmuel"],
+    "rows": [
+      { "label": "Where the Mishnah's rule applies", "cells": ["A bed in a ruin, away from other beds", "Even a bed among other beds"] },
+      { "label": "Reason", "cells": ["Safeguard against filling the corners", "Rows are slanted so they do not mingle"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

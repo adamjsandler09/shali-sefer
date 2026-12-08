@@ -1,0 +1,74 @@
+{
+  "ref": "Shabbat 82a",
+  "summary": "The amud completes the story of the matron's witchcraft, then gives practical advice about relieving oneself on Shabbat and during the week. It closes the perek 'HaMotzi Yayin' with the Mishnah on the measure of a pottery shard, where Rabbi Yehuda, Rabbi Meir and Rabbi Yosei disagree. It opens perek 'Amar Rabbi Akiva' with Rabbi Akiva's teaching that an idol transmits impurity by carrying, and continues on 82b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "דלא מקנח לכו בחספא",
+      "en": "The matron finishes her threat to the two Sages, accusing them of wiping with a shard, killing lice on their clothes and eating a vegetable before untying its bundle, all of which are said to invite witchcraft.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מאן דעייל לבית הכסא לא ליתיב בהדיא, ולא ליטרח טפי",
+      "en": "Rabba says he avoided Rav Chisda because he discussed trivial matters, such as not straining in the bathroom, but his father Rav Huna says these concern human health and he should go.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היו לפניו צרור וחרס",
+      "en": "If a stone and a shard are both available for wiping, Rav Huna says to use the stone and Rav Chisda says to use the shard; a baraita supports Rav Chisda unless it speaks of smooth vessel rims.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "היו לפניו צרור ועשבים",
+      "en": "Between a stone and grass, Rav Chisda and Rav Hamnuna disagree, with a baraita warning against flammable material resolved as dry grass.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "הוצרך ליפנות ואינו יכול ליפנות, אמר רב חסדא: יעמוד וישב",
+      "en": "For one who cannot relieve himself, Rav Chisda says to stand and sit repeatedly, Rav Chanan to move aside, Rav Hamnuna to touch the place with a stone, and the Rabbis to divert his thoughts; a baraita adds that before a regular meal one should walk first.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "חרס — כדי ליתן בין פצים לחברו, דברי רבי יהודה",
+      "en": "Mishnah: the measure for a shard is, according to Rabbi Yehuda, a piece to place between two pillars, Rabbi Meir a piece to rake fire, and Rabbi Yosei a piece that holds a quarter-log.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "לא ימצא במכתתו חרש לחתות אש מיקוד",
+      "en": "Rabbi Meir points to Isaiah's verse as a hint, and Rabbi Yosei answers with the verse's end about drawing water; Rabbi Meir says the verse says even the small item will not be found.",
+      "refTo": 6
+    },
+    {
+      "type": "q",
+      "he": "שיעורא דרבי מאיר נפיש, או שיעורא דרבי יוסי נפיש",
+      "en": "Which of the two measures is greater? By logic Rabbi Yosei's is greater, but by the verse Rabbi Meir's is, and Abaye says Rabbi Meir means a shard for a big fire.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "מניין לעבודה זרה שמטמאה במשא כנדה",
+      "en": "New perek: Rabbi Akiva derives from Isaiah's 'as a menstruating woman' that an idol makes people impure through carrying, just like a niddah.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "מי שהיה ביתו סמוך לעבודה זרה ונפל, אסור לבנותו",
+      "en": "A Mishnah from Avodah Zarah is cited: if a wall shared with an idolatrous house falls, one may not rebuild it in place but must build four cubits inside his own land.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Measure for carrying out a shard of earthenware",
+    "cols": ["Rabbi Yehuda", "Rabbi Meir", "Rabbi Yosei"],
+    "rows": [
+      { "label": "Measure", "cells": ["Enough to place between two pillars", "Enough to rake fire", "Enough to hold a quarter-log"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud", "Not decided on this amud"]
+  }
+}

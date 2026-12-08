@@ -1,0 +1,46 @@
+{
+  "ref": "Shabbat 82b",
+  "summary": "The amud finishes the Mishnah from Avodah Zarah about a shared wall and gives the dispute over how an idol is ritually impure: like a creeping animal (the Sages) or like a menstruating woman (Rabbi Akiva). Rabba and Rabbi Elazar each say that a different point is the real dispute, since each point is common ground for them. The question of how each side uses the verse's second comparison ends the amud and continues on 83a.",
+  "steps": [
+    {
+      "type": "n",
+      "he": "היה שלו ושל עבודה זרה, נידון מחצה על מחצה",
+      "en": "If the wall stood on ground shared with an idol's house, one counts half and half; the stones, wood and earth of an idol's house are impure like a creeping animal, and Rabbi Akiva says they are like a menstruating woman.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "תזרם דאמר קרא, נכרינהו מינך כזר",
+      "en": "Rabba reads Isaiah's 'cast them away' as making them foreign to you, and 'get out, you will say' as never saying to bring them in.",
+      "refTo": 1
+    },
+    {
+      "type": "q",
+      "he": "במשא דכולי עלמא לא פליגי דמטמאה",
+      "en": "Rabba says all agree an idol is impure by carrying, since it is compared to a niddah, and they dispute whether it also is impure through a heavy stone that supports a vessel, which is true of a niddah but not a creeping animal.",
+      "refTo": 1
+    },
+    {
+      "type": "c",
+      "he": "ולרבי עקיבא, למאי הלכתא איתקש לשרץ",
+      "en": "Why does the verse compare an idol to a creeping animal for Rabbi Akiva, and to a niddah for the Sages? The answer is that for Rabbi Akiva it covers items serving the idol, and for the Sages it teaches carrying and also that limbs do not transmit impurity.",
+      "refTo": 3
+    },
+    {
+      "type": "n",
+      "he": "ורבי אלעזר אמר: באבן מסמא דכולי עלמא לא פליגי דלא מטמאה",
+      "en": "Rabbi Elazar says the heavy-stone impurity is not in dispute and instead the dispute is about carrying: Rabbi Akiva holds it transmits impurity like a niddah, and the Sages that it does not, like a creeping animal.",
+      "refTo": 3
+    }
+  ],
+  "machlokes": {
+    "title": "Impurity of an idol",
+    "cols": ["Rabbi Akiva", "The Sages"],
+    "rows": [
+      { "label": "Compared to", "cells": ["A menstruating woman", "A creeping animal"] },
+      { "label": "Per Rabba: heavy-stone impurity", "cells": ["Transmits it", "Does not"] },
+      { "label": "Per Rabbi Elazar: impurity by carrying", "cells": ["Transmits it", "Does not"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

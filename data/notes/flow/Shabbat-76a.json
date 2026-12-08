@@ -1,0 +1,55 @@
+{
+  "ref": "Shabbat 76a",
+  "summary": "The amud finishes the idea of carrying only what is fit to be stored (including a view that one person's storing makes the item significant for all), then gives the Mishnah's measures for carrying out animal fodder and garlic and onion leaves. The Gemara asks whether fodder that is a significant amount for one animal but not another makes one liable, and whether substances with different measures join together. It continues onto 76b.",
+  "steps": [
+    {
+      "type": "c",
+      "he": "הא דלא כרבי שמעון בן אלעזר",
+      "en": "Rabbi Elazar says the Mishnah's rule, that only the one who stores an unfit item is liable, does not follow Rabbi Shimon ben Elazar, who holds that one person's storing makes the item significant for whoever carries it out.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוציא תבן — כמלא פי פרה",
+      "en": "Mishnah: the amount for liability is a cow's mouthful of straw, a camel's mouthful of etza, a lamb's mouthful of ears of grain and a goat's mouthful of grass; moist garlic and onion leaves are a dried fig-bulk and dry ones a goat's mouthful; different kinds do not join.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "המוציא תבן כמלא פי פרה לגמל",
+      "en": "If one carries out a cow's mouthful of straw for a camel, is he liable? Rabbi Yochanan first said liable and Reish Lakish exempt, and then Rabbi Yochanan changed his mind; Rav Yosef approved the change and Abaye argued the first view was sounder since the amount suits a cow.",
+      "refTo": 2
+    },
+    {
+      "type": "a",
+      "he": "דכולי עלמא לא פליגי דחייב",
+      "en": "Ravin reports that everyone agrees one is liable for straw carried for a camel; they differ only about a cow's mouthful of etza carried for a cow.",
+      "refTo": 3
+    },
+    {
+      "type": "c",
+      "he": "אכילה על ידי הדחק לא שמה אכילה",
+      "en": "Another version reverses the sides: Rabbi Yochanan exempts because eating only under duress does not count as eating, and Reish Lakish makes one liable because it does.",
+      "refTo": 4
+    },
+    {
+      "type": "c",
+      "he": "עמיר כמלא פי טלה. והתניא כגרוגרת",
+      "en": "The Mishnah gives a lamb's mouthful for ears of grain but a baraita says a dried fig-bulk; the Gemara answers they are the same amount.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "אין מצטרפין לחמור שבהן. אבל מצטרפין לקל שבהן",
+      "en": "Rabbi Yosei bar Chanina says a lenient item with a larger measure does not combine toward the stricter, smaller measure, but a stricter item does combine toward the larger measure.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "וכל דלא שוו בשיעורייהו מי מצטרפין",
+      "en": "Do items with different measures never join? A Mishnah on impurity says a garment, sack, hide and mat join together because each can be used for a seat covering, which suggests only items sharing such a use can join.",
+      "refTo": 7
+    }
+  ],
+  "machlokes": null
+}

@@ -1,0 +1,58 @@
+{
+  "ref": "Shabbat 76b",
+  "summary": "The amud finishes the objection about substances of different measures joining, then gives the Mishnah's rule that foods of the same measure join together, with exceptions such as shells and bran. It closes the perek 'Klal Gadol' and opens a new perek, 'HaMotzi Yayin', with the amounts of drink that make one liable for carrying out. The discussion goes on into 77a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "הכא נמי, חזיא לדוגמא",
+      "en": "Rava answers that the different substances join because they can be piled together as a merchant's sample, so they share a use.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "המוציא אוכלים כגרוגרת — חייב",
+      "en": "Mishnah: foods carried out join to a dried fig-bulk because their measures are equal, but not counting shells, seeds, stems or bran; Rabbi Yehuda says shells of lentils do count since they are cooked with the lentils.",
+      "refTo": null
+    },
+    {
+      "type": "c",
+      "he": "וסובן ומורסנן לא מצטרפין",
+      "en": "If bran does not join with food, why does it count toward the amount of flour that makes one separate challah? Abaye answers that a poor man eats bread with bran in it, but for Shabbat the item must suit everyone.",
+      "refTo": 2
+    },
+    {
+      "type": "c",
+      "he": "עדשים אין, פולין לא",
+      "en": "Rabbi Yehuda counts lentil shells but a baraita adds beans; the Gemara says the baraita speaks of fresh beans and the Mishnah of old ones, whose shells look like flies in the dish.",
+      "refTo": 2
+    },
+    {
+      "type": "n",
+      "he": "הדרן עלך כלל גדול",
+      "en": "The perek ends and a new one begins: one who carries out wine is liable for enough to mix a cup, milk a gulp, honey enough for a sore, oil enough for a small limb, water enough to mix eye salve, and other liquids a quarter-log.",
+      "refTo": null
+    },
+    {
+      "type": "n",
+      "he": "ולא נאמרו כל השיעורין הללו אלא למצניעיהן",
+      "en": "Rabbi Shimon says all liquids have a quarter-log measure, and all these amounts apply only to people who actually store them.",
+      "refTo": 5
+    },
+    {
+      "type": "q",
+      "he": "ומאי כוס יפה — כוס של ברכה",
+      "en": "What is a fine cup of wine? It is the cup of blessing, which must contain a quarter of a quarter-log of undiluted wine so that once mixed with water it holds a quarter-log.",
+      "refTo": 5
+    }
+  ],
+  "machlokes": {
+    "title": "Measure for carrying out liquids",
+    "cols": ["Tanna Kamma", "Rabbi Shimon"],
+    "rows": [
+      { "label": "Wine, milk, honey, oil, water", "cells": ["Each has its own small measure", "All a quarter-log"] },
+      { "label": "Other liquids and waste water", "cells": ["A quarter-log", "A quarter-log"] },
+      { "label": "Who the measures apply to", "cells": ["Stated in the Mishnah as general", "Only those who store them"] }
+    ],
+    "ruling": ["Not decided on this amud", "Not decided on this amud"]
+  }
+}

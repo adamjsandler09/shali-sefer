@@ -1,0 +1,63 @@
+{
+  "ref": "Shabbat 83b",
+  "summary": "The amud finishes Rami's example of how an idol could move a thing, then deals with two open questions about an idol's impurity: whether a broken part transmits it, and whether a piece smaller than an olive-bulk does. A baraita settles the second question, and the Gemara explains why the Torah's comparisons of an idol lean to leniency. It then reaches a Mishnah that a ship cannot become impure, with two sources for this, and closes with teachings on devotion to the study hall that continue on 84a.",
+  "steps": [
+    {
+      "type": "a",
+      "he": "כל הטמאות המסיטות טהורות, חוץ מהיסטו של זב",
+      "en": "In the zav's scale case, objects the zav moves without touching are impure, but if food tips the scale it stays pure; the baraita that only a zav transmits through moving fits Rabbi Akiva too, since it says 'a zav and its like'.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עבודה זרה ישנה לאברים, או אינה לאברים",
+      "en": "Rav Chama bar Guria asks whether a broken part of an idol transmits impurity, depending on whether an ordinary person could restore it; the question is left unresolved.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "עבודה זרה פחותה מכזית, מהו",
+      "en": "Rav Achadvoi asks whether an idol smaller than an olive-bulk is impure; Rav Yosef notes it cannot be about the prohibition, since even a fly-sized idol is forbidden, so it concerns impurity, which depends on whether it is like a creeping animal or a corpse.",
+      "refTo": null
+    },
+    {
+      "type": "p",
+      "he": "עבודה זרה פחותה מכזית אין בה טומאה כל עיקר",
+      "en": "A baraita answers that an idol below an olive-bulk is not impure, based on Kings' verse of casting the idol's powder on the graves, comparing it to a corpse.",
+      "refTo": 3
+    },
+    {
+      "type": "q",
+      "he": "אימא לחומרא",
+      "en": "Why not say the comparisons make the idol stricter? The answer is that idol impurity is rabbinic, and for a rabbinic rule we use such comparisons for leniency, not stringency.",
+      "refTo": 4
+    },
+    {
+      "type": "n",
+      "he": "מנין לספינה שהיא טהורה — שנאמר: דרך אניה בלב ים",
+      "en": "Mishnah: a ship cannot become impure, derived from Proverbs' 'the way of a ship in the midst of the sea', and Chananya derives it from a sack, so that only what is carried both full and empty can become impure.",
+      "refTo": null
+    },
+    {
+      "type": "q",
+      "he": "מאי בינייהו",
+      "en": "What is the practical difference between the two reasons? An earthenware ship, which is impure by the sack reason but pure by the verse, and a Jordan ship loaded on land, which is impure by the sack reason.",
+      "refTo": 6
+    },
+    {
+      "type": "n",
+      "he": "לעולם אל ימנע אדם את עצמו מבית המדרש",
+      "en": "Rav says one should never skip the study hall even for a moment, since this Mishnah's reason was unknown for years until Rabbi Chanina ben Akavya explained it; Rabbi Yonatan and Reish Lakish read 'a person who dies in a tent' as devotion to Torah even at death.",
+      "refTo": null
+    }
+  ],
+  "machlokes": {
+    "title": "Why a ship cannot become impure",
+    "cols": ["Verse: 'ship in the sea'", "Chananya: like a sack"],
+    "rows": [
+      { "label": "Earthenware ship", "cells": ["Pure", "Impure"] },
+      { "label": "Jordan ship loaded on land", "cells": ["Pure", "Impure"] }
+    ],
+    "ruling": ["Mishnah says ships are pure; Jordan ship impure by Rabbi Chanina ben Akavya", "Mishnah says ships are pure; Jordan ship impure by Rabbi Chanina ben Akavya"]
+  }
+}
